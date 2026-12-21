@@ -672,6 +672,14 @@ async function mostrarGrafo() {
 
 // ---------- sobre ----------
 
+const dataBr = (iso) => (iso ? iso.split("-").reverse().join("/") : "");
+function notaDeVersoes() {
+  const datas = estado.livros.map((l) => l.versao?.conferido_em).filter(Boolean).sort();
+  const baixados = estado.livros.map((l) => l.versao?.baixado_em).filter(Boolean).sort();
+  if (!baixados.length) return null;
+  return el("p", { class: "nota" }, `Os dados vêm dos arquivos baixados do site oficial em ${dataBr(baixados[0])}${baixados.at(-1) !== baixados[0] ? ` a ${dataBr(baixados.at(-1))}` : ""}. ${datas.length ? `Última conferência com o site oficial: ${dataBr(datas.at(-1))}, sem diferenças.` : ""} A coluna "Versão usada" mostra a versão e a revisão escritas nos créditos de cada livro, quando existem, e a data em que o PDF foi gerado.`);
+}
+
 function mostrarSobre() {
   const alvo = $("#lista-livros");
   if (alvo.childElementCount) return;
@@ -679,15 +687,16 @@ function mostrarSobre() {
     el(
       "table",
       { class: "tabela-livros" },
-      el("thead", {}, el("tr", {}, el("th", {}, "Livro"), el("th", {}, "Categoria"), el("th", {}, "Páginas"))),
+      el("thead", {}, el("tr", {}, el("th", {}, "Livro"), el("th", {}, "Categoria"), el("th", {}, "Versão usada"), el("th", {}, "Páginas"))),
       el(
         "tbody",
         {},
         estado.livros.map((l) =>
-          el("tr", {}, el("td", {}, l.url ? el("a", { href: l.url, target: "_blank", rel: "noopener" }, l.titulo) : l.titulo), el("td", {}, l.categoria + (l.canon === "oficial" ? "" : ` (${l.canon})`)), el("td", {}, String(l.paginas || "")))
+          el("tr", {}, el("td", {}, l.url ? el("a", { href: l.url, target: "_blank", rel: "noopener" }, l.titulo) : l.titulo), el("td", {}, l.categoria + (l.canon === "oficial" ? "" : ` (${l.canon})`)), el("td", { title: l.versao?.sha256 ? `Impressão digital do arquivo: ${l.versao.sha256}` : null }, l.versao?.rotulo || "sem versão declarada"), el("td", {}, String(l.paginas || "")))
         )
       )
     ),
+    notaDeVersoes(),
     el("p", { class: "nota" }, `${estado.entidades.length} verbetes e ${estado.relacoes.length} ligações no grafo.`)
   );
 }

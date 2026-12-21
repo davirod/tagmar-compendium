@@ -16,9 +16,26 @@
       {
         "txt": "002 - Livro de Introdução à Ambientação.txt",
         "paginas": 41,
-        "palavras": 18766
+        "palavras": 18766,
+        "versao": "4",
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "2a44a446211605164b158130c43fd48ec49976c3e70bae41a67cbbed1d743e25",
+      "bytes": 5503914,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2026-07-19",
+      "versao": "4",
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Introducao%20a%20Ambientacao%203.0.pdf",
+        "bytes": 5503914,
+        "modificado": "Sun, 19 Jul 2026 18:21:02 GMT",
+        "etag": "\"c4c3e5bab17dd1:0\""
+      }
+    }
   },
   {
     "id": 8,
@@ -37,9 +54,26 @@
       {
         "txt": "008 - Livro dos Reinos (revisado).txt",
         "paginas": 201,
-        "palavras": 112666
+        "palavras": 112666,
+        "versao": "3.02",
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "4a1982f2b2b94684ac74a2b610decb08b674f3282b95ae3979b037b050a86496",
+      "bytes": 42801676,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2025-09-07",
+      "versao": "3.02",
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20dos%20Reinos%203.02.pdf",
+        "bytes": 42801676,
+        "modificado": "Sun, 07 Jun 2026 01:46:22 GMT",
+        "etag": "\"22db6d711ff6dc1:0\""
+      }
+    }
   },
   {
     "id": 10,
@@ -58,9 +92,26 @@
       {
         "txt": "010 - Terras Selvagens.txt",
         "paginas": 236,
-        "palavras": 139447
+        "palavras": 139447,
+        "versao": null,
+        "revisao": "4"
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "ec956bffcb89944e437192a43e056e0930e8471b64fd051fe9088ba5a9b1279b",
+      "bytes": 8203319,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2018-07-24",
+      "versao": null,
+      "revisao": "4",
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Terras%20Selvagens.pdf",
+        "bytes": 8203319,
+        "modificado": "Thu, 25 Apr 2024 19:30:14 GMT",
+        "etag": "\"6e49fafe4697da1:0\""
+      }
+    }
   },
   {
     "id": 11,
@@ -79,9 +130,26 @@
       {
         "txt": "011 - Livro das Ordens Sacerdotais.txt",
         "paginas": 113,
-        "palavras": 56992
+        "palavras": 56992,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "48c0f8c2736a536c31afd65889d715a47b34c52b5c9ef4090dc72f2d077a3655",
+      "bytes": 7683023,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2026-07-21",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20das%20Ordens%20%20Sacerdotais.pdf",
+        "bytes": 7683023,
+        "modificado": "Tue, 21 Jul 2026 21:54:37 GMT",
+        "etag": "\"339e4d865b19dd1:0\""
+      }
+    }
   },
   {
     "id": 15,
@@ -99,7 +167,22 @@
     "zip_conteudo": [
       "Tagmar - Mapa dos Reinos & Terras Selvagens - v12.png"
     ],
-    "textos": []
+    "textos": [],
+    "versao": {
+      "sha256": "0074a3b659eb9dee30964ca6f35e0bd5fee69328dedb8119b3366f527e2168f7",
+      "bytes": 101797640,
+      "baixado_em": "2026-12-21",
+      "pdf_data": null,
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Mapa%20dos%20Reinos%20e%20Terras%20Selvagens.zip",
+        "bytes": 101797640,
+        "modificado": "Tue, 29 Apr 2025 16:25:10 GMT",
+        "etag": "\"508b504723b9db1:0\""
+      }
+    }
   },
   {
     "id": 17,
@@ -134,7 +217,22 @@
       "tagmar2 - mapa - Porto Livre.jpg",
       "tagmar2 - mapa - Verrogar.jpg"
     ],
-    "textos": []
+    "textos": [],
+    "versao": {
+      "sha256": "ed6dcda2e2109fa87c09905ae387fecb76bcd72cbaa855dcc59ef0b1c890e36e",
+      "bytes": 13978082,
+      "baixado_em": "2026-12-21",
+      "pdf_data": null,
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Mapas%20dos%20Reinos%20-%202.0.zip",
+        "bytes": 13978082,
+        "modificado": "Thu, 25 Apr 2024 19:30:00 GMT",
+        "etag": "\"bc4b81f64697da1:0\""
+      }
+    }
   },
   {
     "id": 38,
@@ -153,9 +251,26 @@
       {
         "txt": "038 - O Império.txt",
         "paginas": 261,
-        "palavras": 136448
+        "palavras": 136448,
+        "versao": null,
+        "revisao": "3"
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "058bd90f37d64a0f0a4eff2f14e1513d61915e2d03180c8df68c98b6d3e5ea03",
+      "bytes": 5380054,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2018-11-15",
+      "versao": null,
+      "revisao": "3",
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20O%20Imp%C3%A9rio.pdf",
+        "bytes": 5380054,
+        "modificado": "Thu, 25 Apr 2024 19:30:06 GMT",
+        "etag": "\"ad9980fa4697da1:0\""
+      }
+    }
   },
   {
     "id": 46,
@@ -174,9 +289,26 @@
       {
         "txt": "046 - Livro de Ambientacão.txt",
         "paginas": 96,
-        "palavras": 45994
+        "palavras": 45994,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "9fb9546471ba17a66aab731c901c4e69b0eace0e24c5930dca0040e061ed7645",
+      "bytes": 6314954,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2019-12-26",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Ambienta%C3%A7%C3%A3o.pdf",
+        "bytes": 6314954,
+        "modificado": "Thu, 25 Apr 2024 19:27:05 GMT",
+        "etag": "\"e5a6a8e4697da1:0\""
+      }
+    }
   },
   {
     "id": 51,
@@ -195,9 +327,26 @@
       {
         "txt": "051 - Livro dos Deuses.txt",
         "paginas": 97,
-        "palavras": 39962
+        "palavras": 39962,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "f4b4c449321f2b86f009f43d549e965b476a0644e91efc5d96a84c09bfa68138",
+      "bytes": 11709841,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2026-07-21",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20dos%20%20Deuses.pdf",
+        "bytes": 11709841,
+        "modificado": "Tue, 21 Jul 2026 21:58:30 GMT",
+        "etag": "\"65aa5c115c19dd1:0\""
+      }
+    }
   },
   {
     "id": 52,
@@ -212,7 +361,22 @@
     "arquivo": "052 - Mapa do O Império.png",
     "bytes": 34802540,
     "status": "baixado",
-    "textos": []
+    "textos": [],
+    "versao": {
+      "sha256": "c20bad3aa42b766ec277355bf2386adbee3b2579f291ec8172367d0efecb06f6",
+      "bytes": 34802540,
+      "baixado_em": "2026-12-21",
+      "pdf_data": null,
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Mapa%20do%20O%20Imp%C3%A9rio.png",
+        "bytes": 34802540,
+        "modificado": "Thu, 25 Apr 2024 19:29:26 GMT",
+        "etag": "\"d0ea54e24697da1:0\""
+      }
+    }
   },
   {
     "id": 57,
@@ -231,9 +395,26 @@
       {
         "txt": "057 - O Grande Calendário.txt",
         "paginas": 18,
-        "palavras": 1038
+        "palavras": 1038,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "084f05cd1893acd823ceb769891b7a3b7d799c64f2184bae6826081f8cc62845",
+      "bytes": 12035999,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2020-06-21",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20O%20Grande%20Calend%C3%A1rio.pdf",
+        "bytes": 12035999,
+        "modificado": "Thu, 25 Apr 2024 19:30:02 GMT",
+        "etag": "\"cfebaf74697da1:0\""
+      }
+    }
   },
   {
     "id": 69,
@@ -252,9 +433,26 @@
       {
         "txt": "069 - Senhores das Profundezas.txt",
         "paginas": 108,
-        "palavras": 44772
+        "palavras": 44772,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "151b7c147bdc8e8f882535172133ab0074fd894094f361f03bf6bc4a65ee210e",
+      "bytes": 15058795,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2023-11-19",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Senhores%20das%20Profundezas.pdf",
+        "bytes": 15058795,
+        "modificado": "Fri, 26 Apr 2024 11:35:32 GMT",
+        "etag": "\"b170d7d8cd97da1:0\""
+      }
+    }
   },
   {
     "id": 72,
@@ -273,9 +471,26 @@
       {
         "txt": "072 - Livro dos Colégios.txt",
         "paginas": 53,
-        "palavras": 25728
+        "palavras": 25728,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "71142954b37d57d015a2c85bffcfcb19c6ec8b5fbd56486076e0fe9a32978b4e",
+      "bytes": 6572561,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2026-07-21",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20dos%20Colegios.pdf",
+        "bytes": 6572561,
+        "modificado": "Tue, 21 Jul 2026 21:50:12 GMT",
+        "etag": "\"287875e85a19dd1:0\""
+      }
+    }
   },
   {
     "id": 31,
@@ -294,9 +509,26 @@
       {
         "txt": "031 - O Templo e O Casamento.txt",
         "paginas": 56,
-        "palavras": 22318
+        "palavras": 22318,
+        "versao": null,
+        "revisao": "2"
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "e64266599f47808b227efd38f70cb51dccaa40b6d54e02b368dbec59a3f0bbb2",
+      "bytes": 18957582,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2019-05-01",
+      "versao": null,
+      "revisao": "2",
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20O%20Templo%20e%20O%20Casamento.pdf",
+        "bytes": 18957582,
+        "modificado": "Thu, 25 Apr 2024 19:25:30 GMT",
+        "etag": "\"e080c7554697da1:0\""
+      }
+    }
   },
   {
     "id": 32,
@@ -315,9 +547,26 @@
       {
         "txt": "032 - O Arado de Ouro.txt",
         "paginas": 38,
-        "palavras": 13748
+        "palavras": 13748,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "a92fea46337bfda340c96ab2a8eb5be24bd2b4897165f3be3d5bf681a4e44e69",
+      "bytes": 5315648,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2020-03-30",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20O%20Arado%20de%20Ouro.pdf",
+        "bytes": 5315648,
+        "modificado": "Thu, 25 Apr 2024 19:25:26 GMT",
+        "etag": "\"a53b95534697da1:0\""
+      }
+    }
   },
   {
     "id": 33,
@@ -336,9 +585,26 @@
       {
         "txt": "033 - A Ilha dos Corvos.txt",
         "paginas": 34,
-        "palavras": 12104
+        "palavras": 12104,
+        "versao": null,
+        "revisao": "3"
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "ecd8643b62ea651ddcea9f085da03345202c230d51e307cebd8a991ce5264b1e",
+      "bytes": 4574958,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2020-09-26",
+      "versao": null,
+      "revisao": "3",
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20A%20llha%20dos%20Corvos.pdf",
+        "bytes": 4574958,
+        "modificado": "Thu, 25 Apr 2024 19:25:21 GMT",
+        "etag": "\"276c4c504697da1:0\""
+      }
+    }
   },
   {
     "id": 34,
@@ -361,9 +627,26 @@
         "txt": "034 - A Fronteira ~ Tagmar - Aventura Pronta - A Fronteira 2.1.0.txt",
         "paginas": 40,
         "palavras": 20866,
-        "interno": "Tagmar - Aventura Pronta - A Fronteira 2.1.0.pdf"
+        "interno": "Tagmar - Aventura Pronta - A Fronteira 2.1.0.pdf",
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "f2d497e04e09b282f35f8b4aa056f408cd64a2f58b42b33ac032461406ae1cd4",
+      "bytes": 3370169,
+      "baixado_em": "2026-12-21",
+      "pdf_data": null,
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20A%20Fronteira%202.1.0.zip",
+        "bytes": 3370169,
+        "modificado": "Thu, 25 Apr 2024 19:25:18 GMT",
+        "etag": "\"e393ab4e4697da1:0\""
+      }
+    }
   },
   {
     "id": 35,
@@ -382,9 +665,26 @@
       {
         "txt": "035 - A Vingança.txt",
         "paginas": 37,
-        "palavras": 17048
+        "palavras": 17048,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "55941aaadb46e3187bb984c65ef02b51a6385f320a1584d30f42edacd1133c00",
+      "bytes": 4732092,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2009-03-28",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20A%20Vinganca.pdf",
+        "bytes": 4732092,
+        "modificado": "Thu, 25 Apr 2024 19:25:22 GMT",
+        "etag": "\"6a41e0504697da1:0\""
+      }
+    }
   },
   {
     "id": 36,
@@ -407,9 +707,26 @@
         "txt": "036 - O Torneio ~ Tagmar - Aventura Pronta  - O Torneio.txt",
         "paginas": 66,
         "palavras": 35937,
-        "interno": "Tagmar - Aventura Pronta  - O Torneio.pdf"
+        "interno": "Tagmar - Aventura Pronta  - O Torneio.pdf",
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "146695d3d272a6bc53d1486b35e6a7a35cc341707cdd3561b9794c4c2d5fdfe5",
+      "bytes": 7051659,
+      "baixado_em": "2026-12-21",
+      "pdf_data": null,
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20%20-%20O%20Torneio.zip",
+        "bytes": 7051659,
+        "modificado": "Thu, 25 Apr 2024 19:25:16 GMT",
+        "etag": "\"9d84404d4697da1:0\""
+      }
+    }
   },
   {
     "id": 53,
@@ -424,7 +741,22 @@
     "arquivo": "053 - Mapa do Continente.jpg",
     "bytes": 47288026,
     "status": "baixado",
-    "textos": []
+    "textos": [],
+    "versao": {
+      "sha256": "14f61688af0627b55d34866bc38ad0e172a74789ae2f5847c4d192c2a41c5ce2",
+      "bytes": 47288026,
+      "baixado_em": "2026-12-21",
+      "pdf_data": null,
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Mapa%20do%20Continente.jpg",
+        "bytes": 47288026,
+        "modificado": "Thu, 25 Apr 2024 19:29:22 GMT",
+        "etag": "\"3f9d2de04697da1:0\""
+      }
+    }
   },
   {
     "id": 54,
@@ -439,7 +771,22 @@
     "arquivo": "054 - Mapa de Eredra.jpg",
     "bytes": 1990093,
     "status": "baixado",
-    "textos": []
+    "textos": [],
+    "versao": {
+      "sha256": "cd5d24e56a7ff9b1b27417ea095d5c5dd6cb9a5e36abf3ee3804ef8808aa945a",
+      "bytes": 1990093,
+      "baixado_em": "2026-12-21",
+      "pdf_data": null,
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Mapa%20de%20Eredra.jpg",
+        "bytes": 1990093,
+        "modificado": "Thu, 25 Apr 2024 19:29:09 GMT",
+        "etag": "\"2f1491d84697da1:0\""
+      }
+    }
   },
   {
     "id": 55,
@@ -458,9 +805,26 @@
       {
         "txt": "055 - A Grande Feira.txt",
         "paginas": 12,
-        "palavras": 4721
+        "palavras": 4721,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "57a74400f80f273ede456d7adaf7bbaf5bd32de98e7be67f4f4e9432a347fbd2",
+      "bytes": 1088373,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2019-12-01",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20A%20Grande%20Feira.pdf",
+        "bytes": 1088373,
+        "modificado": "Thu, 25 Apr 2024 19:25:19 GMT",
+        "etag": "\"4dcc314f4697da1:0\""
+      }
+    }
   },
   {
     "id": 56,
@@ -480,9 +844,26 @@
         "txt": "056 - A Torre Voadora de Ramat.txt",
         "paginas": 124,
         "palavras": 2830,
-        "ocr": 101
+        "ocr": 101,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "2cd7d3fe8c8e367296e2b442f52dd8a44f43f26866ba326227227830445fe1f6",
+      "bytes": 37514181,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2020-12-06",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20A%20Torre%20Voadora%20de%20Ramat.pdf",
+        "bytes": 37514181,
+        "modificado": "Thu, 25 Apr 2024 19:25:08 GMT",
+        "etag": "\"b52ea8484697da1:0\""
+      }
+    }
   },
   {
     "id": 71,
@@ -501,9 +882,26 @@
       {
         "txt": "071 - Aventuras nas Terras Selvagens (prévia 1).txt",
         "paginas": 278,
-        "palavras": 149734
+        "palavras": 149734,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "8f9658961dc2518ad5f478bed3069e7d7002b39da80e1157ceac9b490b675a5b",
+      "bytes": 4995111,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2024-06-15",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20ATS.pdf",
+        "bytes": 4995111,
+        "modificado": "Sat, 15 Jun 2024 13:44:03 GMT",
+        "etag": "\"bf29d8152abfda1:0\""
+      }
+    }
   },
   {
     "id": 60,
@@ -523,9 +921,26 @@
         "txt": "060 - RPG News 1.txt",
         "paginas": 4,
         "palavras": 1448,
-        "ocr": 4
+        "ocr": 4,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "fb697c6ec0d23a4e1ced88cac13738e25a38610e0d7e920a03aa766abdded466",
+      "bytes": 9387997,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2020-12-10",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/RPG%20News%201.pdf",
+        "bytes": 9387997,
+        "modificado": "Thu, 25 Apr 2024 19:24:34 GMT",
+        "etag": "\"a1776d344697da1:0\""
+      }
+    }
   },
   {
     "id": 61,
@@ -545,9 +960,26 @@
         "txt": "061 - RPG News 2.txt",
         "paginas": 8,
         "palavras": 3390,
-        "ocr": 8
+        "ocr": 8,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "224943accbf522daea2ecfe33e028833b722f2b19f2cf23cf0e913d3fc91058c",
+      "bytes": 14071306,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2020-12-10",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/RPG%20News%202.pdf",
+        "bytes": 14071306,
+        "modificado": "Thu, 25 Apr 2024 19:24:34 GMT",
+        "etag": "\"cacb81344697da1:0\""
+      }
+    }
   },
   {
     "id": 62,
@@ -567,9 +999,26 @@
         "txt": "062 - RPG News 3.txt",
         "paginas": 8,
         "palavras": 3385,
-        "ocr": 8
+        "ocr": 8,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "49171ace6c7789976bc3be15b9fc26159f7bc920178d33646dbdcf439ca605a8",
+      "bytes": 39404988,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2016-10-09",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/RPG%20News%203.pdf",
+        "bytes": 39404988,
+        "modificado": "Thu, 25 Apr 2024 19:24:47 GMT",
+        "etag": "\"f654f43b4697da1:0\""
+      }
+    }
   },
   {
     "id": 63,
@@ -589,9 +1038,26 @@
         "txt": "063 - RPG News 4.txt",
         "paginas": 8,
         "palavras": 3910,
-        "ocr": 8
+        "ocr": 8,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "f066679d3ac810a71cd45a8ac49b13a1c917b01482ed2e80c81feb58a41ae72b",
+      "bytes": 39464913,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2016-10-09",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/RPG%20News%204.pdf",
+        "bytes": 39464913,
+        "modificado": "Thu, 25 Apr 2024 19:24:51 GMT",
+        "etag": "\"e8a8713e4697da1:0\""
+      }
+    }
   },
   {
     "id": 64,
@@ -610,9 +1076,26 @@
       {
         "txt": "064 - RPG News 5.txt",
         "paginas": 18,
-        "palavras": 4274
+        "palavras": 4274,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "6aba0e9d122c80fa41a7218d0633347e923a87365d29da412873636357421379",
+      "bytes": 5700579,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2020-12-19",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/RPG%20News%205.pdf",
+        "bytes": 5700579,
+        "modificado": "Thu, 25 Apr 2024 19:24:52 GMT",
+        "etag": "\"57e6fd3e4697da1:0\""
+      }
+    }
   },
   {
     "id": 12,
@@ -631,9 +1114,26 @@
       {
         "txt": "012 - Crônica Tagmar - Volume 1.txt",
         "paginas": 55,
-        "palavras": 31613
+        "palavras": 31613,
+        "versao": null,
+        "revisao": "3"
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "702b2df2362e4b6e6ac8c36d6fe15bf60d503549ecc79cc2ca87e2d6f5075511",
+      "bytes": 1685309,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2018-08-01",
+      "versao": null,
+      "revisao": "3",
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Cronicas%20-%20Volume%201.pdf",
+        "bytes": 1685309,
+        "modificado": "Thu, 25 Apr 2024 19:27:19 GMT",
+        "etag": "\"3a58bf964697da1:0\""
+      }
+    }
   },
   {
     "id": 13,
@@ -652,9 +1152,26 @@
       {
         "txt": "013 - Traição & Magia.txt",
         "paginas": 57,
-        "palavras": 30980
+        "palavras": 30980,
+        "versao": null,
+        "revisao": "3"
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "c2cd5b8f634ab14f90fd897c5aec88e489d81e43a3a17dbc4f16654504bf5cd8",
+      "bytes": 1468982,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2018-06-14",
+      "versao": null,
+      "revisao": "3",
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Trai%C3%A7%C3%A3o%20e%20Magia.pdf",
+        "bytes": 1468982,
+        "modificado": "Thu, 25 Apr 2024 19:30:19 GMT",
+        "etag": "\"9c265e24797da1:0\""
+      }
+    }
   },
   {
     "id": 30,
@@ -673,9 +1190,26 @@
       {
         "txt": "030 - Crônicas de Tagmar - Volume 2.txt",
         "paginas": 55,
-        "palavras": 30492
+        "palavras": 30492,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "81470a586b22379d38e4e70435753802a3041d1de54bfd3690c88d03f62173d8",
+      "bytes": 1049252,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2018-09-22",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Cronicas%20-%20Volume%202.pdf",
+        "bytes": 1049252,
+        "modificado": "Thu, 25 Apr 2024 19:27:23 GMT",
+        "etag": "\"15ab6994697da1:0\""
+      }
+    }
   },
   {
     "id": 68,
@@ -694,9 +1228,26 @@
       {
         "txt": "068 - Crônicas de Tagmar Volume Único.txt",
         "paginas": 106,
-        "palavras": 61810
+        "palavras": 61810,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "22e1ded4b095e2dd59a5440bd01ae55696c5bd4046112ff007b6536babc30763",
+      "bytes": 3153582,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2023-11-04",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Cronicas%20-%20Volume%20Unico.pdf",
+        "bytes": 3153582,
+        "modificado": "Fri, 26 Apr 2024 11:35:29 GMT",
+        "etag": "\"e18b5d7cd97da1:0\""
+      }
+    }
   },
   {
     "id": 78,
@@ -715,9 +1266,26 @@
       {
         "txt": "078 - Estandarte Sangrento.txt",
         "paginas": 143,
-        "palavras": 33909
+        "palavras": 33909,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "0794b0c1db9e5bf14defdcaf11384d86520862dcaeb26348450866eefa263689",
+      "bytes": 4833875,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2026-09-29",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20Jogo%20-%20O%20Estandarte%20Sangrento.pdf",
+        "bytes": 4833875,
+        "modificado": "Sun, 25 Oct 2026 12:29:34 GMT",
+        "etag": "\"105f137e7c64dd1:0\""
+      }
+    }
   },
   {
     "id": 5,
@@ -736,9 +1304,26 @@
       {
         "txt": "005 - Guia de Magias para Principiantes 3.0.txt",
         "paginas": 40,
-        "palavras": 16086
+        "palavras": 16086,
+        "versao": null,
+        "revisao": "3"
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "7f1b7f1ef274e18fa8f01d8a1a47401295b94d769b28c05b4ad8b1a2490f1bf7",
+      "bytes": 2228361,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2019-12-25",
+      "versao": null,
+      "revisao": "3",
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Guia%20de%20Magias%20para%20Principiantes.pdf",
+        "bytes": 2228361,
+        "modificado": "Thu, 25 Apr 2024 19:25:41 GMT",
+        "etag": "\"3322285c4697da1:0\""
+      }
+    }
   },
   {
     "id": 21,
@@ -757,9 +1342,26 @@
       {
         "txt": "021 - Livro de Criaturas 3.0.txt",
         "paginas": 329,
-        "palavras": 135807
+        "palavras": 135807,
+        "versao": "3.02",
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "2b134298fadf717e5c1ba9c363d918f8ff1d620390b2a2fe544b2a7531e78155",
+      "bytes": 24486602,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2025-09-04",
+      "versao": "3.02",
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Criaturas%203.02.pdf",
+        "bytes": 24486602,
+        "modificado": "Sun, 19 Jul 2026 14:22:35 GMT",
+        "etag": "\"9632a7b8a17dd1:0\""
+      }
+    }
   },
   {
     "id": 23,
@@ -778,9 +1380,26 @@
       {
         "txt": "023 - Livro dos Objetos Mágicos.txt",
         "paginas": 144,
-        "palavras": 74678
+        "palavras": 74678,
+        "versao": "3.0",
+        "revisao": "2"
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "1ee8b44f9af5791213da4209106213c19036d0fa265f0bde2ab8e82323ca0c6e",
+      "bytes": 3633171,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2019-12-25",
+      "versao": "3.0",
+      "revisao": "2",
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20dos%20Objetos%20Magicos%203.0.pdf",
+        "bytes": 3633171,
+        "modificado": "Thu, 25 Apr 2024 19:28:39 GMT",
+        "etag": "\"42348c64697da1:0\""
+      }
+    }
   },
   {
     "id": 39,
@@ -800,9 +1419,26 @@
         "txt": "039 - Tabuleiro de Aventuras.txt",
         "paginas": 58,
         "palavras": 443,
-        "ocr": 10
+        "ocr": 10,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "c9c4350c3e9bf2f9946e1115b5fe639ddccdeba7fe34132de4d96afe036c3df1",
+      "bytes": 56891417,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2019-01-03",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20%20-%20Tabuleiros%20de%20Aventuras.pdf",
+        "bytes": 56891417,
+        "modificado": "Thu, 25 Apr 2024 19:25:14 GMT",
+        "etag": "\"16b69a4c4697da1:0\""
+      }
+    }
   },
   {
     "id": 40,
@@ -821,9 +1457,26 @@
       {
         "txt": "040 - Livro das Magias Perdidas.txt",
         "paginas": 211,
-        "palavras": 98016
+        "palavras": 98016,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "96dcda7079b137281c823586791e47bf865aeee0c9b4ae89c9251e2446222b1d",
+      "bytes": 4881069,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2020-12-19",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20das%20Magias%20Perdidas.pdf",
+        "bytes": 4881069,
+        "modificado": "Thu, 25 Apr 2024 19:26:44 GMT",
+        "etag": "\"fe817824697da1:0\""
+      }
+    }
   },
   {
     "id": 49,
@@ -842,9 +1495,26 @@
       {
         "txt": "049 - Livro de Magias 3.0.txt",
         "paginas": 189,
-        "palavras": 109459
+        "palavras": 109459,
+        "versao": "3.02 R4",
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "5a6b91e498bcf82f63fc38e7de8af6364d974dfadbe912ffe50ffa6167856750",
+      "bytes": 7985752,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2025-09-04",
+      "versao": "3.02 R4",
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Magias%203.02.pdf",
+        "bytes": 7985752,
+        "modificado": "Sun, 19 Jul 2026 14:25:44 GMT",
+        "etag": "\"d1e4207c8a17dd1:0\""
+      }
+    }
   },
   {
     "id": 50,
@@ -869,9 +1539,26 @@
         "txt": "050 - Ficha do Personagem ~ Tagmar - Ficha Manual 3.02 R5.txt",
         "paginas": 1,
         "palavras": 259,
-        "interno": "Tagmar - Ficha Manual 3.02 R5.pdf"
+        "interno": "Tagmar - Ficha Manual 3.02 R5.pdf",
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "bc3d4a6c2a6a0e3f3b909377e222a26336e8bbd3c2a149700b6438f18faa5821",
+      "bytes": 4675343,
+      "baixado_em": "2026-12-21",
+      "pdf_data": null,
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Ficha%20do%20Personagem%203.02-R6.zip",
+        "bytes": 4675343,
+        "modificado": "Mon, 23 Mar 2026 20:15:01 GMT",
+        "etag": "\"a612d4ba1bbdc1:0\""
+      }
+    }
   },
   {
     "id": 59,
@@ -890,9 +1577,26 @@
       {
         "txt": "059 - Tabelas de Resolução.txt",
         "paginas": 4,
-        "palavras": 4259
+        "palavras": 4259,
+        "versao": "3.0",
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "b9c6b8e94aa0ef8030160d613b0d4781c19f1e9beb8457b5aff7aae974d43c4a",
+      "bytes": 303652,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2022-11-19",
+      "versao": "3.0",
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Tabelas%20de%20Resolu%C3%A7%C3%A3o%203.0.pdf",
+        "bytes": 303652,
+        "modificado": "Thu, 25 Apr 2024 19:30:11 GMT",
+        "etag": "\"9d626afd4697da1:0\""
+      }
+    }
   },
   {
     "id": 66,
@@ -911,9 +1615,26 @@
       {
         "txt": "066 - Guia de Regras Resumidas.txt",
         "paginas": 50,
-        "palavras": 27898
+        "palavras": 27898,
+        "versao": "3.02",
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "a5a9f5ca54253125459f0ae1d84e41169e2696d5b62e97186369a74bee748a3e",
+      "bytes": 7985492,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2026-01-03",
+      "versao": "3.02",
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Guia%20de%20Regras%20Resumido%203.02.pdf",
+        "bytes": 7985492,
+        "modificado": "Sat, 03 Jan 2026 14:20:25 GMT",
+        "etag": "\"bfa5771abc7cdc1:0\""
+      }
+    }
   },
   {
     "id": 67,
@@ -943,33 +1664,58 @@
         "txt": "067 - Kit do Mestre ~ Tagmar - Envelope de Equipamento.txt",
         "paginas": 2,
         "palavras": 132,
-        "interno": "Tagmar - Envelope de Equipamento.PDF"
+        "interno": "Tagmar - Envelope de Equipamento.PDF",
+        "versao": null,
+        "revisao": null
       },
       {
         "txt": "067 - Kit do Mestre ~ Tagmar - Grid.txt",
         "paginas": 2,
         "palavras": 8,
-        "interno": "Tagmar - Grid.pdf"
+        "interno": "Tagmar - Grid.pdf",
+        "versao": null,
+        "revisao": null
       },
       {
         "txt": "067 - Kit do Mestre ~ Tagmar - Planilha para controle de EH e EF.txt",
         "paginas": 1,
         "palavras": 64,
-        "interno": "Tagmar - Planilha para controle de EH e EF.pdf"
+        "interno": "Tagmar - Planilha para controle de EH e EF.pdf",
+        "versao": null,
+        "revisao": null
       },
       {
         "txt": "067 - Kit do Mestre ~ Tagmar - Tabela Completa de Danos.txt",
         "paginas": 1,
         "palavras": 236,
-        "interno": "Tagmar - Tabela Completa de Danos.pdf"
+        "interno": "Tagmar - Tabela Completa de Danos.pdf",
+        "versao": null,
+        "revisao": null
       },
       {
         "txt": "067 - Kit do Mestre ~ Tagmar - Tabelas de Resoluç╞o 3.0.txt",
         "paginas": 4,
         "palavras": 4259,
-        "interno": "Tagmar - Tabelas de Resoluç╞o 3.0.pdf"
+        "interno": "Tagmar - Tabelas de Resoluç╞o 3.0.pdf",
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "c3fcf8f62512463b08744548bc0fcce6c3ad936b562fe273d8efe76081ffe7dd",
+      "bytes": 138398657,
+      "baixado_em": "2026-12-21",
+      "pdf_data": null,
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Kit%20do%20Mestre%20(completo)%20-%203.0.zip",
+        "bytes": 138398657,
+        "modificado": "Thu, 25 Apr 2024 19:26:37 GMT",
+        "etag": "\"3141d57d4697da1:0\""
+      }
+    }
   },
   {
     "id": 70,
@@ -988,9 +1734,26 @@
       {
         "txt": "070 - Guia Rápido de Criação de Personagens.txt",
         "paginas": 37,
-        "palavras": 12851
+        "palavras": 12851,
+        "versao": "3.0",
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "3bdb4cfbe0bade2d19cf684a7b973783ce8930f267941ad29669d5a2ba0841b0",
+      "bytes": 2517502,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2024-03-29",
+      "versao": "3.0",
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Guia%20R%C3%A1pido%20de%20Cria%C3%A7%C3%A3o%20de%20Personagem.pdf",
+        "bytes": 2517502,
+        "modificado": "Fri, 26 Apr 2024 11:35:28 GMT",
+        "etag": "\"3a0d7d6cd97da1:0\""
+      }
+    }
   },
   {
     "id": 73,
@@ -1009,9 +1772,26 @@
       {
         "txt": "073 - Novidades do Tagmar 3 Edição Revisada.txt",
         "paginas": 49,
-        "palavras": 18210
+        "palavras": 18210,
+        "versao": null,
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "8002cfa8d928d4ab97b63ec0e62168db4e8dea56ed84c98dae68810468b23b0c",
+      "bytes": 9567628,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2025-10-13",
+      "versao": null,
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Novidades%20do%20Tagmar%203%20Edi%C3%A7%C3%A3o%20Revisada.pdf",
+        "bytes": 9567628,
+        "modificado": "Mon, 13 Oct 2025 10:57:43 GMT",
+        "etag": "\"e1566233303cdc1:0\""
+      }
+    }
   },
   {
     "id": 74,
@@ -1040,9 +1820,26 @@
       {
         "txt": "075 - Livro dos Arquétipos.txt",
         "paginas": 66,
-        "palavras": 30918
+        "palavras": 30918,
+        "versao": null,
+        "revisao": "3.02"
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "8aefdc3b005d01cdb9027abd31dfefeebddcfc7059ede70129ee70a5acbc7804",
+      "bytes": 123996303,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2026-03-17",
+      "versao": null,
+      "revisao": "3.02",
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20dos%20Arquetipos.pdf",
+        "bytes": 123996303,
+        "modificado": "Tue, 17 Mar 2026 20:02:13 GMT",
+        "etag": "\"18888bf248b6dc1:0\""
+      }
+    }
   },
   {
     "id": 76,
@@ -1061,9 +1858,26 @@
       {
         "txt": "076 - Livro de Regras Complementares.txt",
         "paginas": 99,
-        "palavras": 52878
+        "palavras": 52878,
+        "versao": "3.02",
+        "revisao": "18/5/2026"
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "c33be5a172970c9cc89f3a2a5165680c4deb6b102e227b32adbffad9f55a737e",
+      "bytes": 11891947,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2026-05-16",
+      "versao": "3.02",
+      "revisao": "18/5/2026",
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Regras%20Complementares%20-%203.02.pdf",
+        "bytes": 11891947,
+        "modificado": "Sat, 16 May 2026 21:01:41 GMT",
+        "etag": "\"9fb2113277e5dc1:0\""
+      }
+    }
   },
   {
     "id": 77,
@@ -1082,8 +1896,25 @@
       {
         "txt": "077 - Livro de Regras 3 Edição Revisada.txt",
         "paginas": 220,
-        "palavras": 101667
+        "palavras": 101667,
+        "versao": "3.02",
+        "revisao": null
       }
-    ]
+    ],
+    "versao": {
+      "sha256": "315a4ed70b2211bc389660f526c762d8b75090b0ad734912d7568eb691c3f618",
+      "bytes": 35724574,
+      "baixado_em": "2026-12-21",
+      "pdf_data": "2026-05-31",
+      "versao": "3.02",
+      "revisao": null,
+      "conferido_em": "2026-12-21",
+      "servidor": {
+        "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Regras%203.0%20Edi%C3%A7%C3%A3o%20Revisada.pdf",
+        "bytes": 35724574,
+        "modificado": "Sun, 31 May 2026 12:56:22 GMT",
+        "etag": "\"dfee9de1fcf0dc1:0\""
+      }
+    }
   }
 ]

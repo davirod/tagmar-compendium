@@ -93,3 +93,14 @@ Conteúdo e código são distribuídos sob
 [Creative Commons Atribuição-NãoComercial-CompartilhaIgual 3.0 Brasil](https://creativecommons.org/licenses/by-nc-sa/3.0/br/),
 a mesma licença dos livros. Projeto de fã, sem fins lucrativos, não oficial e sem afiliação com o
 Projeto Tagmar.
+
+## De que versão dos livros vêm os dados
+
+Os livros do Tagmar são revisados de tempos em tempos. `python pipeline/11_versoes.py` grava em
+`fontes/catalogo.json`, para cada arquivo baixado, a impressão digital (sha256), a data em que o PDF
+foi gerado e a versão e a revisão escritas nos créditos, e copia um resumo para `site/data/livros.json`
+(a aba Sobre mostra a coluna "Versão usada"). Rode depois do passo 04, que reescreve o `livros.json`.
+
+`python pipeline/11_versoes.py --conferir` pergunta ao site oficial se algum livro mudou, sem baixar
+nada; o workflow `conferir-livros.yml` faz isso todo mês e abre uma issue quando há diferença. Depois
+de reprocessar um livro atualizado, rode `--conferir --gravar` para fixar a nova referência.

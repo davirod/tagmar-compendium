@@ -8,7 +8,16 @@
   "palavras": 18766,
   "trechos": 62,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=2",
-  "txt": "002 - Livro de Introdução à Ambientação.txt"
+  "txt": "002 - Livro de Introdução à Ambientação.txt",
+  "versao": {
+   "versao": "4",
+   "revisao": null,
+   "pdf_data": "2026-07-19",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "2a44a44621160516",
+   "rotulo": "versão 4 · PDF de 19/07/2026"
+  }
  },
  {
   "id": "008",
@@ -19,7 +28,16 @@
   "palavras": 112666,
   "trechos": 428,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=8",
-  "txt": "008 - Livro dos Reinos (revisado).txt"
+  "txt": "008 - Livro dos Reinos (revisado).txt",
+  "versao": {
+   "versao": "3.02",
+   "revisao": null,
+   "pdf_data": "2025-09-07",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "4a1982f2b2b94684",
+   "rotulo": "versão 3.02 · PDF de 07/09/2025"
+  }
  },
  {
   "id": "010",
@@ -30,7 +48,16 @@
   "palavras": 139447,
   "trechos": 568,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=10",
-  "txt": "010 - Terras Selvagens.txt"
+  "txt": "010 - Terras Selvagens.txt",
+  "versao": {
+   "versao": null,
+   "revisao": "4",
+   "pdf_data": "2018-07-24",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "ec956bffcb89944e",
+   "rotulo": "revisão 4 · PDF de 24/07/2018"
+  }
  },
  {
   "id": "011",
@@ -41,7 +68,16 @@
   "palavras": 56992,
   "trechos": 229,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=11",
-  "txt": "011 - Livro das Ordens Sacerdotais.txt"
+  "txt": "011 - Livro das Ordens Sacerdotais.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2026-07-21",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "48c0f8c2736a536c",
+   "rotulo": "PDF de 21/07/2026"
+  }
  },
  {
   "id": "038",
@@ -52,7 +88,16 @@
   "palavras": 136448,
   "trechos": 655,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=38",
-  "txt": "038 - O Império.txt"
+  "txt": "038 - O Império.txt",
+  "versao": {
+   "versao": null,
+   "revisao": "3",
+   "pdf_data": "2018-11-15",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "058bd90f37d64a0f",
+   "rotulo": "revisão 3 · PDF de 15/11/2018"
+  }
  },
  {
   "id": "046",
@@ -63,7 +108,16 @@
   "palavras": 45994,
   "trechos": 202,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=46",
-  "txt": "046 - Livro de Ambientacão.txt"
+  "txt": "046 - Livro de Ambientacão.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2019-12-26",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "9fb9546471ba17a6",
+   "rotulo": "PDF de 26/12/2019"
+  }
  },
  {
   "id": "051",
@@ -74,7 +128,16 @@
   "palavras": 39962,
   "trechos": 191,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=51",
-  "txt": "051 - Livro dos Deuses.txt"
+  "txt": "051 - Livro dos Deuses.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2026-07-21",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "f4b4c449321f2b86",
+   "rotulo": "PDF de 21/07/2026"
+  }
  },
  {
   "id": "057",
@@ -85,7 +148,16 @@
   "palavras": 1038,
   "trechos": 4,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=57",
-  "txt": "057 - O Grande Calendário.txt"
+  "txt": "057 - O Grande Calendário.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2020-06-21",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "084f05cd1893acd8",
+   "rotulo": "PDF de 21/06/2020"
+  }
  },
  {
   "id": "069",
@@ -96,7 +168,16 @@
   "palavras": 44772,
   "trechos": 195,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=69",
-  "txt": "069 - Senhores das Profundezas.txt"
+  "txt": "069 - Senhores das Profundezas.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2023-11-19",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "151b7c147bdc8e8f",
+   "rotulo": "PDF de 19/11/2023"
+  }
  },
  {
   "id": "072",
@@ -107,7 +188,16 @@
   "palavras": 25728,
   "trechos": 96,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=72",
-  "txt": "072 - Livro dos Colégios.txt"
+  "txt": "072 - Livro dos Colégios.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2026-07-21",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "71142954b37d57d0",
+   "rotulo": "PDF de 21/07/2026"
+  }
  },
  {
   "id": "031",
@@ -118,7 +208,16 @@
   "palavras": 22318,
   "trechos": 86,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=31",
-  "txt": "031 - O Templo e O Casamento.txt"
+  "txt": "031 - O Templo e O Casamento.txt",
+  "versao": {
+   "versao": null,
+   "revisao": "2",
+   "pdf_data": "2019-05-01",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "e64266599f47808b",
+   "rotulo": "revisão 2 · PDF de 01/05/2019"
+  }
  },
  {
   "id": "032",
@@ -129,7 +228,16 @@
   "palavras": 13748,
   "trechos": 62,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=32",
-  "txt": "032 - O Arado de Ouro.txt"
+  "txt": "032 - O Arado de Ouro.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2020-03-30",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "a92fea46337bfda3",
+   "rotulo": "PDF de 30/03/2020"
+  }
  },
  {
   "id": "033",
@@ -140,7 +248,16 @@
   "palavras": 12104,
   "trechos": 54,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=33",
-  "txt": "033 - A Ilha dos Corvos.txt"
+  "txt": "033 - A Ilha dos Corvos.txt",
+  "versao": {
+   "versao": null,
+   "revisao": "3",
+   "pdf_data": "2020-09-26",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "ecd8643b62ea651d",
+   "rotulo": "revisão 3 · PDF de 26/09/2020"
+  }
  },
  {
   "id": "034",
@@ -151,7 +268,16 @@
   "palavras": 20866,
   "trechos": 92,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=34",
-  "txt": "034 - A Fronteira ~ Tagmar - Aventura Pronta - A Fronteira 2.1.0.txt"
+  "txt": "034 - A Fronteira ~ Tagmar - Aventura Pronta - A Fronteira 2.1.0.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": null,
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "f2d497e04e09b282",
+   "rotulo": ""
+  }
  },
  {
   "id": "035",
@@ -162,7 +288,16 @@
   "palavras": 17048,
   "trechos": 78,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=35",
-  "txt": "035 - A Vingança.txt"
+  "txt": "035 - A Vingança.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2009-03-28",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "55941aaadb46e318",
+   "rotulo": "PDF de 28/03/2009"
+  }
  },
  {
   "id": "036",
@@ -173,7 +308,16 @@
   "palavras": 35937,
   "trechos": 156,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=36",
-  "txt": "036 - O Torneio ~ Tagmar - Aventura Pronta  - O Torneio.txt"
+  "txt": "036 - O Torneio ~ Tagmar - Aventura Pronta  - O Torneio.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": null,
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "146695d3d272a6bc",
+   "rotulo": ""
+  }
  },
  {
   "id": "055",
@@ -184,7 +328,16 @@
   "palavras": 4721,
   "trechos": 23,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=55",
-  "txt": "055 - A Grande Feira.txt"
+  "txt": "055 - A Grande Feira.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2019-12-01",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "57a74400f80f273e",
+   "rotulo": "PDF de 01/12/2019"
+  }
  },
  {
   "id": "056",
@@ -195,7 +348,16 @@
   "palavras": 2830,
   "trechos": 12,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=56",
-  "txt": "056 - A Torre Voadora de Ramat.txt"
+  "txt": "056 - A Torre Voadora de Ramat.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2020-12-06",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "2cd7d3fe8c8e3672",
+   "rotulo": "PDF de 06/12/2020"
+  }
  },
  {
   "id": "071",
@@ -206,7 +368,16 @@
   "palavras": 149734,
   "trechos": 642,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=71",
-  "txt": "071 - Aventuras nas Terras Selvagens (prévia 1).txt"
+  "txt": "071 - Aventuras nas Terras Selvagens (prévia 1).txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2024-06-15",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "8f9658961dc2518a",
+   "rotulo": "PDF de 15/06/2024"
+  }
  },
  {
   "id": "060",
@@ -217,7 +388,16 @@
   "palavras": 1448,
   "trechos": 6,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=60",
-  "txt": "060 - RPG News 1.txt"
+  "txt": "060 - RPG News 1.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2020-12-10",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "fb697c6ec0d23a4e",
+   "rotulo": "PDF de 10/12/2020"
+  }
  },
  {
   "id": "061",
@@ -228,7 +408,16 @@
   "palavras": 3390,
   "trechos": 13,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=61",
-  "txt": "061 - RPG News 2.txt"
+  "txt": "061 - RPG News 2.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2020-12-10",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "224943accbf522da",
+   "rotulo": "PDF de 10/12/2020"
+  }
  },
  {
   "id": "062",
@@ -239,7 +428,16 @@
   "palavras": 3385,
   "trechos": 14,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=62",
-  "txt": "062 - RPG News 3.txt"
+  "txt": "062 - RPG News 3.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2016-10-09",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "49171ace6c778997",
+   "rotulo": "PDF de 09/10/2016"
+  }
  },
  {
   "id": "063",
@@ -250,7 +448,16 @@
   "palavras": 3910,
   "trechos": 16,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=63",
-  "txt": "063 - RPG News 4.txt"
+  "txt": "063 - RPG News 4.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2016-10-09",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "f066679d3ac810a7",
+   "rotulo": "PDF de 09/10/2016"
+  }
  },
  {
   "id": "064",
@@ -261,7 +468,16 @@
   "palavras": 4274,
   "trechos": 14,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=64",
-  "txt": "064 - RPG News 5.txt"
+  "txt": "064 - RPG News 5.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2020-12-19",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "6aba0e9d122c80fa",
+   "rotulo": "PDF de 19/12/2020"
+  }
  },
  {
   "id": "012",
@@ -272,7 +488,16 @@
   "palavras": 31613,
   "trechos": 101,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=12",
-  "txt": "012 - Crônica Tagmar - Volume 1.txt"
+  "txt": "012 - Crônica Tagmar - Volume 1.txt",
+  "versao": {
+   "versao": null,
+   "revisao": "3",
+   "pdf_data": "2018-08-01",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "702b2df2362e4b6e",
+   "rotulo": "revisão 3 · PDF de 01/08/2018"
+  }
  },
  {
   "id": "013",
@@ -283,7 +508,16 @@
   "palavras": 30980,
   "trechos": 100,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=13",
-  "txt": "013 - Traição & Magia.txt"
+  "txt": "013 - Traição & Magia.txt",
+  "versao": {
+   "versao": null,
+   "revisao": "3",
+   "pdf_data": "2018-06-14",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "c2cd5b8f634ab14f",
+   "rotulo": "revisão 3 · PDF de 14/06/2018"
+  }
  },
  {
   "id": "030",
@@ -294,7 +528,16 @@
   "palavras": 30492,
   "trechos": 103,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=30",
-  "txt": "030 - Crônicas de Tagmar - Volume 2.txt"
+  "txt": "030 - Crônicas de Tagmar - Volume 2.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2018-09-22",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "81470a586b22379d",
+   "rotulo": "PDF de 22/09/2018"
+  }
  },
  {
   "id": "068",
@@ -305,7 +548,16 @@
   "palavras": 61810,
   "trechos": 200,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=68",
-  "txt": "068 - Crônicas de Tagmar Volume Único.txt"
+  "txt": "068 - Crônicas de Tagmar Volume Único.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2023-11-04",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "22e1ded4b095e2dd",
+   "rotulo": "PDF de 04/11/2023"
+  }
  },
  {
   "id": "078",
@@ -316,7 +568,16 @@
   "palavras": 33909,
   "trechos": 113,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=78",
-  "txt": "078 - Estandarte Sangrento.txt"
+  "txt": "078 - Estandarte Sangrento.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2026-09-29",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "0794b0c1db9e5bf1",
+   "rotulo": "PDF de 29/09/2026"
+  }
  },
  {
   "id": "005",
@@ -327,7 +588,16 @@
   "palavras": 16086,
   "trechos": 71,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=5",
-  "txt": "005 - Guia de Magias para Principiantes 3.0.txt"
+  "txt": "005 - Guia de Magias para Principiantes 3.0.txt",
+  "versao": {
+   "versao": null,
+   "revisao": "3",
+   "pdf_data": "2019-12-25",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "7f1b7f1ef274e18f",
+   "rotulo": "revisão 3 · PDF de 25/12/2019"
+  }
  },
  {
   "id": "021",
@@ -338,7 +608,16 @@
   "palavras": 135807,
   "trechos": 793,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=21",
-  "txt": "021 - Livro de Criaturas 3.0.txt"
+  "txt": "021 - Livro de Criaturas 3.0.txt",
+  "versao": {
+   "versao": "3.02",
+   "revisao": null,
+   "pdf_data": "2025-09-04",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "2b134298fadf717e",
+   "rotulo": "versão 3.02 · PDF de 04/09/2025"
+  }
  },
  {
   "id": "023",
@@ -349,7 +628,16 @@
   "palavras": 74678,
   "trechos": 268,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=23",
-  "txt": "023 - Livro dos Objetos Mágicos.txt"
+  "txt": "023 - Livro dos Objetos Mágicos.txt",
+  "versao": {
+   "versao": "3.0",
+   "revisao": "2",
+   "pdf_data": "2019-12-25",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "1ee8b44f9af57912",
+   "rotulo": "versão 3.0 · revisão 2 · PDF de 25/12/2019"
+  }
  },
  {
   "id": "040",
@@ -360,7 +648,16 @@
   "palavras": 98016,
   "trechos": 422,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=40",
-  "txt": "040 - Livro das Magias Perdidas.txt"
+  "txt": "040 - Livro das Magias Perdidas.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2020-12-19",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "96dcda7079b13728",
+   "rotulo": "PDF de 19/12/2020"
+  }
  },
  {
   "id": "049",
@@ -371,7 +668,16 @@
   "palavras": 109459,
   "trechos": 423,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=49",
-  "txt": "049 - Livro de Magias 3.0.txt"
+  "txt": "049 - Livro de Magias 3.0.txt",
+  "versao": {
+   "versao": "3.02 R4",
+   "revisao": null,
+   "pdf_data": "2025-09-04",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "5a6b91e498bcf82f",
+   "rotulo": "versão 3.02 R4 · PDF de 04/09/2025"
+  }
  },
  {
   "id": "059",
@@ -382,7 +688,16 @@
   "palavras": 4259,
   "trechos": 28,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=59",
-  "txt": "059 - Tabelas de Resolução.txt"
+  "txt": "059 - Tabelas de Resolução.txt",
+  "versao": {
+   "versao": "3.0",
+   "revisao": null,
+   "pdf_data": "2022-11-19",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "b9c6b8e94aa0ef80",
+   "rotulo": "versão 3.0 · PDF de 19/11/2022"
+  }
  },
  {
   "id": "066",
@@ -393,7 +708,16 @@
   "palavras": 27898,
   "trechos": 153,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=66",
-  "txt": "066 - Guia de Regras Resumidas.txt"
+  "txt": "066 - Guia de Regras Resumidas.txt",
+  "versao": {
+   "versao": "3.02",
+   "revisao": null,
+   "pdf_data": "2026-01-03",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "a5a9f5ca54253125",
+   "rotulo": "versão 3.02 · PDF de 03/01/2026"
+  }
  },
  {
   "id": "070",
@@ -404,7 +728,16 @@
   "palavras": 12851,
   "trechos": 106,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=70",
-  "txt": "070 - Guia Rápido de Criação de Personagens.txt"
+  "txt": "070 - Guia Rápido de Criação de Personagens.txt",
+  "versao": {
+   "versao": "3.0",
+   "revisao": null,
+   "pdf_data": "2024-03-29",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "3bdb4cfbe0bade2d",
+   "rotulo": "versão 3.0 · PDF de 29/03/2024"
+  }
  },
  {
   "id": "073",
@@ -415,7 +748,16 @@
   "palavras": 18210,
   "trechos": 92,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=73",
-  "txt": "073 - Novidades do Tagmar 3 Edição Revisada.txt"
+  "txt": "073 - Novidades do Tagmar 3 Edição Revisada.txt",
+  "versao": {
+   "versao": null,
+   "revisao": null,
+   "pdf_data": "2025-10-13",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "8002cfa8d928d4ab",
+   "rotulo": "PDF de 13/10/2025"
+  }
  },
  {
   "id": "075",
@@ -426,7 +768,16 @@
   "palavras": 30918,
   "trechos": 149,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=75",
-  "txt": "075 - Livro dos Arquétipos.txt"
+  "txt": "075 - Livro dos Arquétipos.txt",
+  "versao": {
+   "versao": null,
+   "revisao": "3.02",
+   "pdf_data": "2026-03-17",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "8aefdc3b005d01cd",
+   "rotulo": "revisão 3.02 · PDF de 17/03/2026"
+  }
  },
  {
   "id": "076",
@@ -437,7 +788,16 @@
   "palavras": 52878,
   "trechos": 255,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=76",
-  "txt": "076 - Livro de Regras Complementares.txt"
+  "txt": "076 - Livro de Regras Complementares.txt",
+  "versao": {
+   "versao": "3.02",
+   "revisao": "18/5/2026",
+   "pdf_data": "2026-05-16",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "c33be5a172970c9c",
+   "rotulo": "versão 3.02 · revisão 18/5/2026 · PDF de 16/05/2026"
+  }
  },
  {
   "id": "077",
@@ -448,6 +808,15 @@
   "palavras": 101667,
   "trechos": 486,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=77",
-  "txt": "077 - Livro de Regras 3 Edição Revisada.txt"
+  "txt": "077 - Livro de Regras 3 Edição Revisada.txt",
+  "versao": {
+   "versao": "3.02",
+   "revisao": null,
+   "pdf_data": "2026-05-31",
+   "baixado_em": "2026-12-21",
+   "conferido_em": "2026-12-21",
+   "sha256": "315a4ed70b2211bc",
+   "rotulo": "versão 3.02 · PDF de 31/05/2026"
+  }
  }
 ]
