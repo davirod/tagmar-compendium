@@ -60,6 +60,8 @@ export async function concluirLogin() {
 
 // ---------- modelos ----------
 
+const ROTEADOR_GRATIS = "openrouter/free";
+
 let modelosCache = null;
 export async function listarModelos() {
   if (modelosCache) return modelosCache;
@@ -80,7 +82,8 @@ export async function listarModelos() {
 }
 
 export function modeloPadrao(modelos) {
-  const gratis = modelos.filter((m) => m.gratis && m.ferramentas).sort((a, b) => b.contexto - a.contexto);
+  if (modelos.some((m) => m.id === ROTEADOR_GRATIS)) return ROTEADOR_GRATIS;
+  const gratis = modelos.filter((m) => m.gratis && m.ferramentas && !/^~|toolcall/i.test(m.id)).sort((a, b) => b.contexto - a.contexto);
   return gratis[0]?.id || "openrouter/auto";
 }
 
@@ -280,12 +283,17 @@ export async function perguntar({ pergunta, modo, historico = [], aoPasso = () =
   // Modelos grátis caem com frequência (limite de uso, provedor fora do ar): há uma fila de reservas.
   const escolhido = modeloAtual() || "openrouter/auto";
   const catalogo = await listarModelos().catch(() => []);
+  // "openrouter/free" é o roteador do próprio OpenRouter para o modelo grátis que estiver no ar.
+  // Ficam de fora os apelidos ("~...") e os modelos que só sabem chamar ferramentas, sem escrever resposta.
   const reservas = catalogo
-    .filter((m) => m.gratis && m.ferramentas && m.id !== escolhido)
+    .filter((m) => m.gratis && m.ferramentas && m.id !== escolhido && m.id !== ROTEADOR_GRATIS && !/^~|toolcall/i.test(m.id))
     .sort((a, b) => b.contexto - a.contexto)
-    .slice(0, 4)
+    .slice(0, 3)
     .map((m) => m.id);
-  const fila = [escolhido, ...reservas];
+  const fila = [escolhido, ...(escolhido === ROTEADOR_GRATIS ? [] : [ROTEADOR_GRATIS]), ...reservas];
+  const falhas = [];
+  const motivo = (e) =>
+    e.status === 429 ? "limite de uso atingido" : e.status === 404 ? "indisponível" : e.status === 402 ? "sem créditos" : e.status >= 400 ? "provedor com erro" : "resposta vazia";
   let modelo = fila.shift();
   const nomeDe = (id) => catalogo.find((m) => m.id === id)?.nome || id;
   const trocavel = (e) => e.name !== "AbortError" && e.status !== 401 && fila.length > 0;
@@ -301,13 +309,18 @@ export async function perguntar({ pergunta, modo, historico = [], aoPasso = () =
           ferramentas = ferr = null;
           continue;
         }
+        falhas.push(e.status || 0);
         if (!trocavel(e)) {
-          if (modelo !== escolhido) e.message += " Os modelos de reserva também falharam.";
+          if (falhas.length > 1) {
+            e.message = falhas.every((f) => f === 429)
+              ? "Todos os modelos grátis recusaram por limite de uso. O OpenRouter limita os pedidos grátis por dia em cada conta; espere, ou escolha um modelo pago em “IA”."
+              : `Nenhum modelo respondeu (o escolhido e ${falhas.length - 1} de reserva). Último erro: ${e.message}`;
+          }
           throw e;
         }
         const anterior = modelo;
         modelo = fila.shift();
-        aoPasso(`${nomeDe(anterior)} não respondeu; tentando ${nomeDe(modelo)}…`);
+        aoPasso(`${nomeDe(anterior)}: ${motivo(e)}; tentando ${nomeDe(modelo)}…`);
       }
     }
   };
