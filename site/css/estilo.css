@@ -330,6 +330,19 @@ table.resolucao:not(:has(.ativa)) td, table.resolucao td.ativa { opacity: 1; }
 table.resolucao td.ativa { border-left: 2px solid #1c1c1c; border-right: 2px solid #1c1c1c; }
 table.resolucao td.caiu { outline: 3px solid #1c1c1c; outline-offset: -1px; font-size: 1rem; font-weight: 800; position: relative; z-index: 1; box-shadow: 0 0 0 5px #fff, 0 0 0 7px #1c1c1c; }
 table.resolucao td.caiu2 { outline: 3px dashed #1c1c1c; outline-offset: -1px; font-size: 1rem; font-weight: 800; position: relative; z-index: 1; box-shadow: 0 0 0 5px #fff; }
+.rolar-modo { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); }
+.rolar-iniciativa { display: flex; flex-direction: column; gap: .6rem; align-items: flex-start; }
+.rolar-iniciativa[hidden], .rolar-acoes[hidden] { display: none; }
+.rolar-iniciativa textarea { width: 100%; box-sizing: border-box; padding: .6rem .7rem; border: 1px solid var(--linha); border-radius: 8px; background: var(--papel); color: var(--tinta); font: 1rem var(--sans); resize: vertical; }
+.rolar-ordem { font-family: var(--sans); padding-left: 1.6rem; margin: 1rem 0; }
+.rolar-ordem li { padding: .35rem 0; border-bottom: 1px solid var(--linha); }
+.rolar-ordem .rolar-dado-pequeno { display: inline-grid; place-items: center; min-width: 1.7rem; height: 1.7rem; margin: 0 .6rem; border: 2px solid #1c1c1c; border-radius: 6px; background: #fff; color: #111; font-weight: 700; }
+.rolar-ordem small { color: var(--tinta-2); }
+table.resistencia td { background: #fff; color: #111; }
+table.resistencia tr:nth-child(even) td { background: #d9d9d9; }
+table.resistencia tbody th { background: #1c1c1c; color: #fff; }
+table.resistencia tr.linha-ativa th { background: var(--acento); }
+table.resistencia td.caiu { background: var(--acento-2) !important; }
 .rolar-segunda { margin: .6rem 0; padding: .7rem 1rem; border: 1px dashed var(--linha); border-radius: 10px; font-family: var(--sans); }
 .rolar-segunda > p { margin: 0 0 .6rem; }
 .rolar-segunda select { padding: .35rem .5rem; border: 1px solid var(--linha); border-radius: 8px; background: var(--papel); color: var(--tinta); font: inherit; max-width: 100%; }
