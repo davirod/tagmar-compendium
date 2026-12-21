@@ -35,3 +35,4 @@ create policy "caderno: apagar o que é meu" on public.caderno_itens
   for delete to authenticated using (user_id = auth.uid());
 
 revoke all on public.caderno_itens from anon;
+grant select, insert, update, delete on public.caderno_itens to authenticated;
