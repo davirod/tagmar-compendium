@@ -209,6 +209,12 @@ table.dados thead th {
 table.dados tbody th { font-weight: 600; white-space: nowrap; }
 table.dados .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 table.dados tbody tr:hover > * { background: color-mix(in srgb, var(--acento-2) 9%, transparent); }
+table.dados.do-livro { font-size: .84rem; }
+table.dados.do-livro th, table.dados.do-livro td { padding: .34rem .5rem; white-space: nowrap; }
+table.dados.do-livro tbody tr:has(th:empty) > *, table.dados.do-livro td:not(.num) { text-align: left; }
+table.dados.do-livro.com-texto td { white-space: normal; min-width: 5rem; }
+table.dados.do-livro.com-texto td:has(+ td:last-child), table.dados.do-livro.com-texto td:last-child { min-width: 11rem; }
+.campo-livro .nota { margin-top: .35rem; }
 table.dados.matriz td { text-align: right; font-variant-numeric: tabular-nums; }
 table.dados.pares tbody th { width: 1%; color: var(--tinta-2); }
 table.dados.niveis tbody th { width: 1%; text-align: right; color: var(--acento); font-size: 1rem; }

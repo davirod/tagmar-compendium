@@ -106,6 +106,120 @@ def slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", normalizar(s)).strip("-") or "x"
 
 
+TABELAS = RAIZ / "grafo" / "tabelas"
+SUPERADOS = re.compile(r"^(est[aá]gio|ef|eh|energia f[ií]sica.*|energia her[oó]ica.*|defesa|variantes)$", re.I)
+
+
+def tabela_util(t: dict) -> bool:
+    """Descarta sumários e 'tabelas' que são só texto diagramado em colunas."""
+    celulas = [c for linha in [t["cabecalho"], *t["linhas"]] for c in linha if c]
+    if any("....." in c for c in celulas):
+        return False
+    return bool(celulas) and sum(len(c) for c in celulas) / len(celulas) <= 120
+
+
+def carregar_tabelas():
+    if not TABELAS.exists():
+        return
+    for arq in sorted(TABELAS.glob("*.json"), key=lambda a: int(a.stem)):
+        for t in json.loads(arq.read_text(encoding="utf-8")):
+            if tabela_util(t):
+                yield f"{int(arq.stem):03d}", t
+
+
+def anexar_tabelas(entidades: dict, apelidos: dict) -> tuple[int, int, int]:
+    """Liga as tabelas lidas do PDF (09_tabelas.py) aos verbetes. Devolve (fichas, outras, sem dono)."""
+
+    def candidatos(nome, tipo=None):
+        achados = [entidades[c] for c in apelidos.get(chave(nome or ""), []) if c in entidades and (not tipo or c[1] == tipo)]
+        # quem tem exatamente esse nome vem antes de quem só o tem como apelido
+        return sorted(achados, key=lambda e: (normalizar(e["nome"]) != normalizar(nome or ""), -e["_mencoes"]))
+
+    def criaturas_do_nome(nome):
+        """Verbetes de criatura cujo nome abre o nome da linha, do mais específico ao mais geral."""
+        palavras, achados = nome.split(), []
+        for n in range(len(palavras), 0, -1):
+            cs = candidatos(" ".join(palavras[:n]), "criatura")
+            if cs:
+                achados.append(cs[0])
+        if not achados:  # PDMs das aventuras: só pelo nome completo
+            cs = candidatos(nome, "personagem")
+            achados = cs[:1]
+        return achados
+
+    fichas = outras = soltas = 0
+    sem_dono = []
+    for livro, t in carregar_tabelas():
+        cab = [normalizar(c) for c in t["cabecalho"]]
+        if {"est", "ef", "eh"} <= set(cab):
+            # ficha de combate do Livro de Criaturas: uma linha por variante da criatura.
+            # "Orco Comum" tem verbete próprio, mas a linha também entra na ficha do Orco,
+            # que é o verbete das outras variantes da mesma tabela.
+            por_linha = [criaturas_do_nome(l[0]) if l[0] else None for l in t["linhas"]]
+            principais = {id(c[0]) for c in por_linha if c}
+            alvos = []
+            for linha, cands in zip(t["linhas"], por_linha):
+                if cands is not None:
+                    alvos = list({id(c): c for c in [*cands[:1], *[c for c in cands[1:] if id(c) in principais]]}.values())
+                    if not cands:
+                        sem_dono.append(f"{livro} p.{t['pagina']}: {linha[0]}")
+                if not alvos:
+                    soltas += 1
+                    continue
+                for alvo in alvos:
+                    destino = next((x for x in alvo.setdefault("tabelas", []) if x["titulo"] == "Ficha de combate" and x["colunas"] == t["cabecalho"]), None)
+                    if destino is None:
+                        destino = {"titulo": "Ficha de combate", "colunas": t["cabecalho"], "linhas": [], "l": livro, "p": t["pagina"]}
+                        alvo["tabelas"].append(destino)
+                        fichas += 1
+                    # a mesma variante reaparece em apêndices e aventuras: vale a primeira tabela em que surgiu
+                    if linha[0]:
+                        destino["_pular"] = destino.setdefault("_vistos", {}).setdefault(linha[0], id(t)) != id(t)
+                    if not destino.get("_pular"):
+                        destino["linhas"].append(linha)
+            continue
+        if len(t["linhas"]) > 120:
+            soltas += 1
+            continue
+        donos = candidatos(t["titulo"])
+        perto = [e for e in donos if any(f["l"] == livro and abs(f["p"] - t["pagina"]) <= 2 for f in e["fontes"])]
+        dono = perto[0] if perto else None
+        if dono is None:
+            soltas += 1
+            continue
+        dono.setdefault("tabelas", []).append({"titulo": t["titulo"], "colunas": t["cabecalho"], "linhas": t["linhas"], "l": livro, "p": t["pagina"]})
+        outras += 1
+
+    # tabelas transcritas à mão de páginas que são imagem (grafo/tabelas_manuais.json)
+    manuais = RAIZ / "grafo" / "tabelas_manuais.json"
+    if manuais.exists():
+        for t in json.loads(manuais.read_text(encoding="utf-8")):
+            donos = candidatos(t.pop("verbete"), t.pop("tipo", None))
+            if donos:
+                dono = donos[0]
+                if not any(x["titulo"] == t["titulo"] for x in dono.get("tabelas", [])):
+                    dono.setdefault("tabelas", []).insert(0, t)
+                outras += 1
+            else:
+                soltas += 1
+
+    for e in entidades.values():
+        for x in e.get("tabelas", []):
+            for k in [k for k in x if k.startswith("_")]:
+                del x[k]
+    anexar_tabelas.sem_dono = sem_dono
+
+    # com a ficha de combate fiel ao livro, saem os campos que a extração anterior tinha montado do texto embaralhado
+    for e in entidades.values():
+        if any(x["titulo"] == "Ficha de combate" for x in e.get("tabelas", [])):
+            for k in [k for k in e["campos"] if SUPERADOS.match(k)]:
+                del e["campos"][k]
+            nota = e["campos"].get("Nota")
+            if isinstance(nota, str) and re.search(r"embaralh|ileg[ií]ve|convers[aã]o da tabela|tabela", nota, re.I):
+                del e["campos"]["Nota"]
+    return fichas, outras, soltas
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     livros = {l["id"]: l for l in json.loads(LIVROS.read_text(encoding="utf-8"))}
@@ -252,6 +366,8 @@ def main() -> None:
             vistos.add(marca)
             relacoes.append({"de": de["id"], "para": para["id"], "tipo": tipo})
 
+    fichas, outras_tabelas, tabelas_soltas = anexar_tabelas(entidades, apelidos)
+
     lista = []
     for e in entidades.values():
         e.pop("_mencoes")
@@ -273,6 +389,8 @@ def main() -> None:
         f"partes: {len(partes)}",
         f"verbetes: {len(lista)}  (sem nenhuma ligação: {sum(1 for e in lista if e['id'] not in ligados)})",
         f"ligações: {len(relacoes)}  (descartadas por ponta desconhecida: {sum(soltas.values())})",
+        "linhas de ficha de combate sem verbete: " + "; ".join(anexar_tabelas.sem_dono[:80]),
+        f"tabelas dos PDFs: {fichas} fichas de combate, {outras_tabelas} outras ligadas a verbetes, {tabelas_soltas} sem verbete (ficam só na busca)",
         "",
         "verbetes por tipo: " + ", ".join(f"{TIPOS[t][0]} {n}" for t, n in por_tipo.most_common()),
         "ligações por tipo: " + ", ".join(f"{t} {n}" for t, n in por_rel.most_common(30)),
@@ -282,7 +400,7 @@ def main() -> None:
         *avisos[:60],
     ]
     RELATORIO.write_text("\n".join(linhas), encoding="utf-8")
-    print("\n".join(linhas[:6]))
+    print("\n".join(linhas[:7]))
     print(f"-> {SAIDA} ({SAIDA.stat().st_size / 1e6:.1f} MB)")
 
 

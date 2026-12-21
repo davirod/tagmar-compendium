@@ -1,0 +1,5014 @@
+[
+ {
+  "pagina": 4,
+  "titulo": "Sumário",
+  "cabecalho": [
+   "1 2",
+   "Introdução 8 Características Básicas 10",
+   ""
+  ],
+  "linhas": [
+   [
+    "",
+    "2.1",
+    "Definição dos Atributos por Sorteio .................................................................................. 10"
+   ],
+   [
+    "",
+    "2.2",
+    "Calor e Frio Extremo .................................................................................................. 10"
+   ],
+   [
+    "",
+    "2.3",
+    "Loucura .................................................................................................................. 10 Obsessão (por pessoa ou objeto) .................................................................................. 11"
+   ],
+   [
+    "",
+    "",
+    "Compulsão (por ação) ............................................................................................... 11"
+   ],
+   [
+    "",
+    "",
+    "Alucinado ............................................................................................................... 11"
+   ],
+   [
+    "",
+    "",
+    "Esquecimento ......................................................................................................... 11"
+   ],
+   [
+    "",
+    "",
+    "Desorientação ......................................................................................................... 11"
+   ],
+   [
+    "",
+    "",
+    "Megalomania .......................................................................................................... 11"
+   ],
+   [
+    "",
+    "",
+    "Descontrole emocional.............................................................................................. 11"
+   ],
+   [
+    "",
+    "",
+    "Duas personalidades ................................................................................................ 11"
+   ],
+   [
+    "",
+    "",
+    "Paranoia................................................................................................................. 11"
+   ],
+   [
+    "3",
+    "Tique .................................................................................................................... 12 2.4 Quantificando os Atributos Principais .............................................................................. 12 Habilidades 16",
+    ""
+   ],
+   [
+    "",
+    "3.1",
+    "Tarefas aperfeiçoadas ................................................................................................. 16 Aquisição de Tarefas aperfeiçoadas ............................................................................ 17"
+   ],
+   [
+    "",
+    "3.2",
+    "Saltar .................................................................................................................... 19"
+   ],
+   [
+    "",
+    "3.3",
+    "Segurando a Respiração .............................................................................................. 19"
+   ],
+   [
+    "",
+    "3.4",
+    "Levantar, Puxar, Sustentar e Carregar Peso ....................................................................... 19"
+   ],
+   [
+    "",
+    "",
+    "Valores absolutos .................................................................................................... 19"
+   ],
+   [
+    "",
+    "",
+    "Valores relativos ..................................................................................................... 20"
+   ],
+   [
+    "",
+    "",
+    "Tipos de efeitos e danos ........................................................................................... 21"
+   ],
+   [
+    "",
+    "",
+    "Danificando Objetos ................................................................................................ 21"
+   ],
+   [
+    "",
+    "",
+    "Imobilização .......................................................................................................... 22"
+   ],
+   [
+    "",
+    "3.5",
+    "Interação Social ........................................................................................................ 23"
+   ],
+   [
+    "",
+    "",
+    "Primeira impressão ................................................................................................. 23 Modificadores estabelecidos ..................................................................................... 24"
+   ],
+   [
+    "",
+    "",
+    "Modificadores de situação ........................................................................................ 24"
+   ],
+   [
+    "",
+    "",
+    "Impressão duradoura .............................................................................................. 25"
+   ],
+   [
+    "",
+    "",
+    "Embates sociais ...................................................................................................... 25"
+   ],
+   [
+    "",
+    "3.6",
+    "Venenos e Drogas ...................................................................................................... 27 Fabricação de venenos e drogas ................................................................................. 27"
+   ],
+   [
+    "",
+    "",
+    "Método de aplicação dos venenos ............................................................................... 27 Efeito dos venenos .................................................................................................. 28"
+   ],
+   [
+    "",
+    "",
+    "Efeito das drogas .................................................................................................... 28"
+   ],
+   [
+    "",
+    "",
+    "Ciclo das drogas...................................................................................................... 28 Vício e abstinência .................................................................................................. 28"
+   ],
+   [
+    "",
+    "",
+    "Uso Viciante .......................................................................................................... 29 Exemplos de Venenos e Drogas ................................................................................. 29"
+   ],
+   [
+    "",
+    "3.7",
+    "Armadilhas ............................................................................................................. 35"
+   ],
+   [
+    "",
+    "",
+    "Tipos de armadilhas ................................................................................................ 35"
+   ],
+   [
+    "",
+    "",
+    "Nível da armadilha .................................................................................................. 35"
+   ],
+   [
+    "",
+    "",
+    "Custo-base ............................................................................................................ 35"
+   ],
+   [
+    "",
+    "",
+    "Pré-requisitos ........................................................................................................ 35"
+   ],
+   [
+    "",
+    "",
+    "Coletando materiais ................................................................................................ 36"
+   ],
+   [
+    "",
+    "",
+    "Trabalhando em conjunto ......................................................................................... 36 Finalizando e ativando as armadilhas ......................................................................... 36 Desativar e desmontar armadilhas ............................................................................. 37"
+   ],
+   [
+    "4",
+    "Armadilhas e seus efeitos ......................................................................................... 37 Exemplos de Armadilhas .......................................................................................... 38 Combate 53",
+    ""
+   ],
+   [
+    "",
+    "4.1",
+    "Clima e Terreno ........................................................................................................ 53"
+   ],
+   [
+    "",
+    "",
+    "Terrenos................................................................................................................ 53"
+   ],
+   [
+    "",
+    "",
+    "Climas .................................................................................................................. 53"
+   ],
+   [
+    "",
+    "4.2",
+    "EH em criaturas incorpóreas ......................................................................................... 53"
+   ]
+  ]
+ },
+ {
+  "pagina": 5,
+  "titulo": "",
+  "cabecalho": [
+   "",
+   "4.3",
+   "Moral – Como e quando fazer o teste ................................................................................ 53"
+  ],
+  "linhas": [
+   [
+    "",
+    "4.4",
+    "Alternativas ao Manusear Armas ................................................................................... 55"
+   ],
+   [
+    "5",
+    "Usando o seu Total em uma Arma Como Habilidade...................................................... 55 Empunhar Armas de Uma Mão Utilizando as Duas ....................................................... 55 Empunhar Armas de Duas Mãos Utilizando Apenas Uma ............................................... 55 Caracterizações 57",
+    ""
+   ],
+   [
+    "",
+    "5.1",
+    "Caracterizações de Fé .................................................................................................. 57"
+   ],
+   [
+    "",
+    "5.2",
+    "Fé {-4 ou 1} ............................................................................................................. 58 Relação com os deuses {-2 a 4} ................................................................................... 58 Caracterizações de Histórico ......................................................................................... 59"
+   ],
+   [
+    "",
+    "5.3",
+    "Dependente de Habitat {-1 a -5}✩ ............................................................................... 59 Herança {1 a 5} ........................................................................................................ 60 Memória{-3 a 1}✩ .................................................................................................... 60 Objeto Amaldiçoado {-1 a -3} ..................................................................................... 61 Ressonância Energética {5} Ⓤ .................................................................................... 61 Sexto Sentido {5} ✩Ⓤ .............................................................................................. 61 Sorte ✩{-3 a 3} ........................................................................................................ 61 Talentoso{3 a 5} ✩ ................................................................................................... 62 Treinamento pouco ortodoxo {2}✩Ⓤ .......................................................................... 62 Caracterizações de Origem ✩ ........................................................................................ 63"
+   ],
+   [
+    "",
+    "5.4",
+    "Abadom ................................................................................................................ 65 Acordo .................................................................................................................. 65 Âmiem .................................................................................................................. 65 Azanti ................................................................................................................... 66 Calco .................................................................................................................... 66 Cidades-Estado ...................................................................................................... 67 Conti .................................................................................................................... 67 Dantsem ............................................................................................................... 68 Eredra .................................................................................................................. 68 Filanti ................................................................................................................... 68 Levânia ................................................................................................................. 69 Ludgrim ................................................................................................................ 69 Luna ..................................................................................................................... 70 Marana ................................................................................................................. 70 Plana .................................................................................................................... 70 Portis .................................................................................................................... 71 Porto Livre ............................................................................................................. 71 Verrogar ............................................................................................................... 71 Caracterizações de Personalidade ................................................................................... 73"
+   ],
+   [
+    "",
+    "5.5",
+    "Atenção {-1 ou 1} ...................................................................................................... 74 Auto representação {-1 ou 1} ...................................................................................... 74 Coragem {-3 a 3} ...................................................................................................... 74 Humor {-2 a 2} ........................................................................................................ 74 Mentalidade {-1 ou 1} ............................................................................................... 75 Noção {-1 ou 1} ........................................................................................................ 75 Temperamento {-3 a 3} ............................................................................................. 75 Visão de Mundo {-3 ou 1} .......................................................................................... 76 Fobia {-3 a -1}.......................................................................................................... 76 Código de Conduta {-4 a 0} ....................................................................................... 76 Compulsão {-1 ou -2}................................................................................................ 77 Crédulo {-2} ........................................................................................................... 78 Curioso {-2} ........................................................................................................... 78 Fanático {-2} .......................................................................................................... 78 Galanteador {-2} ..................................................................................................... 78 Impaciente {-1} ....................................................................................................... 78 Maluco {-1}............................................................................................................. 79 Ódio {-1 ou -2} ........................................................................................................ 79 Perfeccionista {-4 a 1} ............................................................................................... 79 Caracterizações Físicas................................................................................................ 80 Alergia {-1 a -3} ....................................................................................................... 81 Constituição física✩ ................................................................................................ 81 Aparência✩: .......................................................................................................... 82"
+   ]
+  ]
+ },
+ {
+  "pagina": 6,
+  "titulo": "",
+  "cabecalho": [
+   "5.6",
+   "Deficiência {-2 ou -4} ............................................................................................... 83 Dependência {-2 ou -3} ............................................................................................. 84 Sensibilidade a Venenos {-8 a 8} ✩ ............................................................................. 84 Potencial✩ {-4 a 6} .................................................................................................. 84 Resistência à dor✩ .................................................................................................. 85 Saúde✩ {-3 a 3} ....................................................................................................... 85 Sono✩ {-4 a 4} ........................................................................................................ 85 Caracterizações Sociais ............................................................................................... 86"
+  ],
+  "linhas": [
+   [
+    "5.7",
+    "Aliança {-4 a 3} ........................................................................................................ 86 Classe Social {-2 a 5} ................................................................................................ 87 Contatos {0 a 7} ....................................................................................................... 89 Dívidas {-3 a 2} ....................................................................................................... 89 Fama {-1 ou 1} ......................................................................................................... 90 Honra do clã/mestre {-2, 2 ou 5} ................................................................................. 91 Patrono {0 a 6} ........................................................................................................ 92 Adquirindo Caracterizações (Criação 5a Parte) ................................................................... 93 Acumulando Pontos ................................................................................................ 93 Caracterizações Iniciais ☆ ........................................................................................ 93 Caracterizações Muito Raras Ⓤ ................................................................................. 93 Anulando Caracterizações ........................................................................................ 93 Lendo as tabelas de caracterizações ............................................................................ 93"
+   ]
+  ]
+ },
+ {
+  "pagina": 10,
+  "titulo": "",
+  "cabecalho": [
+   "Resultado",
+   "Atributo"
+  ],
+  "linhas": [
+   [
+    "22",
+    "6"
+   ],
+   [
+    "21",
+    "5"
+   ],
+   [
+    "20",
+    "4"
+   ],
+   [
+    "18 a 19",
+    "3"
+   ],
+   [
+    "16 a 17",
+    "2"
+   ],
+   [
+    "13 a 15",
+    "1"
+   ],
+   [
+    "9 a 12",
+    "0"
+   ],
+   [
+    "4 a 8",
+    "-1"
+   ],
+   [
+    "1 a 3",
+    "-2"
+   ]
+  ]
+ },
+ {
+  "pagina": 12,
+  "titulo": "níveis a mais de dificuldade quando ele interage nestas situações.",
+  "cabecalho": [
+   "Agilidade",
+   "Equivalência criatura",
+   "Significado"
+  ],
+  "linhas": [
+   [
+    "-2",
+    "Humano idoso",
+    "Doentio"
+   ],
+   [
+    "-1",
+    "Anão comum",
+    "Reflexos retardados"
+   ],
+   [
+    "0",
+    "Humano comum",
+    "Reflexos naturais"
+   ],
+   [
+    "1",
+    "Elfo comum",
+    "Ágil"
+   ],
+   [
+    "2",
+    "Pequenino comum",
+    "Muito ágil"
+   ],
+   [
+    "3",
+    "Gorila",
+    "Mágico natural"
+   ],
+   [
+    "4",
+    "Tigre",
+    "Sorrateiro naturalmente"
+   ],
+   [
+    "5",
+    "Onça",
+    "Movimentos precisos e graciosos naturalmente"
+   ],
+   [
+    "6",
+    "Fada",
+    "Quase absolutamente silencioso"
+   ],
+   [
+    "7",
+    "Elemental do ar médio",
+    "Arremesso com precisão sobre-humana"
+   ],
+   [
+    "8",
+    "-",
+    "Mãos/manipuladores que não tremem"
+   ],
+   [
+    "9",
+    "-",
+    "Quase invisível quando quer"
+   ],
+   [
+    "10",
+    "-",
+    "Reação tão rápida quanto o pensamento"
+   ]
+  ]
+ },
+ {
+  "pagina": 12,
+  "titulo": "efeitos de certas magias.",
+  "cabecalho": [
+   "Aura",
+   "Equivalência criatura",
+   "Significado"
+  ],
+  "linhas": [
+   [
+    "-2",
+    "-",
+    "Desligado da natureza"
+   ],
+   [
+    "-1",
+    "Trol",
+    "Péssima percepção extrassensorial"
+   ],
+   [
+    "0",
+    "Humano comum",
+    "Afinidade média"
+   ],
+   [
+    "1",
+    "Lobisomem",
+    "Alguma ligação com o karma"
+   ],
+   [
+    "2",
+    "Duende",
+    "Sensitivo"
+   ],
+   [
+    "3",
+    "Dragão jovem",
+    "Manipulador nato de magia"
+   ],
+   [
+    "4",
+    "Ninfa",
+    "Grande resistência e influência sobre o karma"
+   ],
+   [
+    "5",
+    "Quimera",
+    "Sensitivo muito habilidoso"
+   ],
+   [
+    "6",
+    "Dragão imperial adulto",
+    "Fluidez perfeita karma-corpo"
+   ],
+   [
+    "7",
+    "Dragão imperial do fogo ancestral",
+    "Presença parcialmente integrada ao ambiente natural"
+   ],
+   [
+    "8",
+    "Dragão imperial dourado ancestral",
+    "Sua presença está em mais de um plano de existência"
+   ],
+   [
+    "9",
+    "-",
+    "Manipulação Karma-magia-corpo sem perdas"
+   ],
+   [
+    "10",
+    "Leviatã",
+    "Integração perfeita ao ambiente / percebido a quilômetros por sensitivos"
+   ]
+  ]
+ },
+ {
+  "pagina": 13,
+  "titulo": "",
+  "cabecalho": [
+   "Carisma",
+   "Equivalência criatura",
+   "Significado"
+  ],
+  "linhas": [
+   [
+    "-2",
+    "Fantasmas",
+    "Mentalidade de escravo"
+   ],
+   [
+    "-1",
+    "Minotauro",
+    "Voz fraca, facilmente dominado"
+   ],
+   [
+    "0",
+    "Humano comum",
+    "Indiferente na multidão"
+   ],
+   [
+    "1",
+    "Cavalo",
+    "Alegre, confiante"
+   ],
+   [
+    "2",
+    "Sátiro",
+    "Determinado"
+   ],
+   [
+    "3",
+    "Sereia",
+    "Líder nato"
+   ],
+   [
+    "4",
+    "Ninfa",
+    "Inabalável"
+   ],
+   [
+    "5",
+    "Dragão imperial do fogo adulto",
+    "autoconhecimento perfeito"
+   ],
+   [
+    "6",
+    "Dragão imperial do fogo ancestral",
+    "Cativante/imponente à primeira vista"
+   ],
+   [
+    "7",
+    "Desalmado",
+    "Vontade inquebrável"
+   ],
+   [
+    "8",
+    "-",
+    "Imponência incontestável"
+   ],
+   [
+    "9",
+    "-",
+    "Voz inesquecível (literalmente)"
+   ],
+   [
+    "10",
+    "-",
+    "Imagem inesquecível (literalmente)"
+   ]
+  ]
+ },
+ {
+  "pagina": 13,
+  "titulo": "ferimentos, a sobreviver aos golpes recebidos.",
+  "cabecalho": [
+   "Físico",
+   "Equivalência criatura",
+   "Significado"
+  ],
+  "linhas": [
+   [
+    "-2",
+    "Elemental do ar",
+    "Doentio"
+   ],
+   [
+    "-1",
+    "Gnomo",
+    "Frágil"
+   ],
+   [
+    "0",
+    "Humano comum",
+    "Saudável"
+   ],
+   [
+    "1",
+    "Cavalo comum",
+    "Atlético"
+   ],
+   [
+    "2",
+    "Mamute",
+    "Pele dura"
+   ],
+   [
+    "3",
+    "Lobisomem",
+    "Mal precisa de remédios"
+   ],
+   [
+    "4",
+    "Hidra",
+    "Corpo fechado"
+   ],
+   [
+    "5",
+    "Gorila gigante",
+    "Sobre-humano"
+   ],
+   [
+    "6",
+    "Rinoceronte",
+    "Incansável"
+   ],
+   [
+    "7",
+    "Demônio tipo V",
+    "Pele dura como metal"
+   ],
+   [
+    "8",
+    "Tartaruga dragão",
+    "Sobrevivente improvável"
+   ],
+   [
+    "9",
+    "-",
+    "Inquebrável"
+   ],
+   [
+    "10",
+    "Leviatã",
+    "Impenetrável"
+   ]
+  ]
+ },
+ {
+  "pagina": 13,
+  "titulo": "Impenetrável",
+  "cabecalho": [
+   "Força",
+   "Equivalência criatura",
+   "Peso máximo erguido*"
+  ],
+  "linhas": [
+   [
+    "-2",
+    "Pequenino comum",
+    "10"
+   ],
+   [
+    "-1",
+    "Falcão",
+    "20"
+   ],
+   [
+    "0",
+    "Homem comum",
+    "40"
+   ],
+   [
+    "1",
+    "Homem forte",
+    "90"
+   ],
+   [
+    "2",
+    "Como um bestial",
+    "190"
+   ],
+   [
+    "3",
+    "Urso",
+    "340"
+   ],
+   [
+    "4",
+    "Touro",
+    "540"
+   ],
+   [
+    "5",
+    "Gorila",
+    "790"
+   ],
+   [
+    "6",
+    "Elefante",
+    "1090"
+   ]
+  ]
+ },
+ {
+  "pagina": 14,
+  "titulo": "",
+  "cabecalho": [
+   "7",
+   "Dragão do fogo",
+   "1440"
+  ],
+  "linhas": [
+   [
+    "8",
+    "Gorila gigante",
+    "1840"
+   ],
+   [
+    "9",
+    "Dragão imperial adulto",
+    "2290"
+   ],
+   [
+    "10",
+    "Leviatã",
+    "2790"
+   ]
+  ]
+ },
+ {
+  "pagina": 14,
+  "titulo": "Habilidades como Navegação, Medicina etc.;",
+  "cabecalho": [
+   "Intelecto",
+   "Equivalência criatura",
+   "Faixa de QI"
+  ],
+  "linhas": [
+   [
+    "-2",
+    "Ciclope",
+    "41 ~ 70"
+   ],
+   [
+    "-1",
+    "Ogro",
+    "71 ~ 100"
+   ],
+   [
+    "0",
+    "Humano comum",
+    "101 ~ 115"
+   ],
+   [
+    "1",
+    "Elfo dourado comum",
+    "116 ~ 130"
+   ],
+   [
+    "2",
+    "Esfinge",
+    "131 ~ 145"
+   ],
+   [
+    "3",
+    "Ninfa",
+    "145 ~ 160"
+   ],
+   [
+    "4",
+    "Quimera",
+    "161 ~ 175"
+   ],
+   [
+    "5",
+    "Demônio tipo V",
+    "176 ~ 190"
+   ],
+   [
+    "6",
+    "Dragão imperial do fogo adulto",
+    "191 ~ 205"
+   ],
+   [
+    "7",
+    "Dragão imperial do fogo ancestral",
+    "206 ~ 220"
+   ],
+   [
+    "8",
+    "Enviado tipo V",
+    "221 ~ 235"
+   ],
+   [
+    "9",
+    "Dragão de areia",
+    "236 ~ 250"
+   ],
+   [
+    "10",
+    "Dragão imperial dourado ancestral",
+    "251 ~265"
+   ]
+  ]
+ },
+ {
+  "pagina": 14,
+  "titulo": "concentração. É de extrema importância para Rastreadores.",
+  "cabecalho": [
+   "Percepção",
+   "Equivalência criatura",
+   "Significado"
+  ],
+  "linhas": [
+   [
+    "-2",
+    "-",
+    "Sentidos precários"
+   ],
+   [
+    "-1",
+    "Ogro",
+    "Desatento"
+   ],
+   [
+    "0",
+    "Humano comum",
+    "Natural"
+   ],
+   [
+    "1",
+    "Tigre",
+    "Bons sentidos"
+   ],
+   [
+    "2",
+    "Lobo",
+    "Atento"
+   ],
+   [
+    "3",
+    "Águia",
+    "Sempre alerta"
+   ],
+   [
+    "4",
+    "Gato",
+    "Compenetrado"
+   ],
+   [
+    "5",
+    "Dragão imperial do fogo maduro",
+    "Olhos de águia"
+   ],
+   [
+    "6",
+    "Gigante de duas cabeças",
+    "Radar"
+   ],
+   [
+    "7",
+    "Dragão imperial do fogo ancestral",
+    "Deve possuir um sexto sentido"
+   ],
+   [
+    "8",
+    "Dragão imperial dourado ancestral",
+    "Talvez possua um sétimo sentido"
+   ],
+   [
+    "9",
+    "-",
+    "Multitarefa até o limite do intelecto"
+   ],
+   [
+    "10",
+    "-",
+    "Percepção em 360º para múltiplos sentidos"
+   ]
+  ]
+ },
+ {
+  "pagina": 17,
+  "titulo": "questão.",
+  "cabecalho": [
+   "Habilidade",
+   "Tarefas aperfeiçoadas"
+  ],
+  "linhas": [
+   [
+    "Ações Furtivas",
+    "misturar-se a multidão; andar em silêncio; falar discretamente; seguir; ocultar objetos; esconder-se nas sombras; esconder-se atrás de outros objetos; despistar examinador."
+   ],
+   [
+    "Acrobacias",
+    "andar sobre cordas; saltos mortais; cair em pé; equilibrar-se em pisos escorregadios; mudar de posição rapidamente; equilibrar-se em plataforma estreita; escorregar com direção; piruetas apoiando-se com as mãos."
+   ],
+   [
+    "Agricultura",
+    "prever o clima; reconhecer frutas, legumes e vegetais; identificar pragas; melhorar produção; encontrar onde há água subterrânea; operar moinhos, arados e outros equipamentos rurais; espalhar pragas; racionar e estimar quantidade necessária de suprimentos."
+   ],
+   [
+    "Aplicar Esforço",
+    "salto em distância; salto em altura; levantar peso; sustentar peso; segurar a respiração; quebrar ou esmagar; arrastar ou puxar; arrombar portas."
+   ],
+   [
+    "Arte",
+    "criar arte; identificar arte; criar opiniões; mudar opiniões; impressionar com arte; distrair com arte; trabalhar com materiais improvisados; alterar ou restaurar arte."
+   ],
+   [
+    "Carpintaria",
+    "construir embarcações; construir armas; construir estruturas; reparar objetos e estruturas; trabalhar com materiais improvisados; reconhecer madeiras; recuperar flechas; expulsar e prevenir pragas de madeira."
+   ],
+   [
+    "Códigos",
+    "escrever em código; criar chave de código; decifrar chave de código antigo; alterar chave de código sem alterar complexidade; transferir mensagem codificada; deduzir autores de uma chave de código; reconhecer erro de decifração; aperfeiçoar chave de código."
+   ],
+   [
+    "Corrida",
+    "correr com obstáculos; correr em linha reta; correr em terreno acidentado; corre em multidões; correr em locais apertados; correr em ladeiras; correr contracorrente; correr com baixa visibilidade."
+   ],
+   [
+    "Destravar Fechaduras",
+    "destrancar cofres; destrancar cadeados; destrancar fechaduras; trabalhar com ferramentas improvisadas; trabalhar sob tensão; trancar cofres; trancar cadeados; trancar fechaduras; trabalhar em posição desconfortável."
+   ],
+   [
+    "Empatia",
+    "seduzir a curto prazo; seduzir a longo prazo; desconfiar de mentiras; transmitir as próprias emoções; entender sentimentos; familiarizar-se com estranhos; exibir próprios atributos; dizer o que se quer ouvir."
+   ],
+   [
+    "Enganação",
+    "maquiagem; máscaras; falsificar documentos; reconhecer falsificação; mentira deslavada; falsificar objetos; arremedo; imitar animais."
+   ],
+   [
+    "Engenharia",
+    "projetar muralhas; projetar máquinas de guerra; projetar pontes; projetar edificações; encontrar falhas em projetos; encontrar pontos fracos de estruturas; sabotar máquina de guerra; projetar demolição."
+   ],
+   [
+    "Escalar Superfícies",
+    "correr na vertical; muralhas; árvores; escalar rápido; escalar sem ferramentas; ferir-se e continuar; auxiliar escalada; planejar escalada."
+   ],
+   [
+    "Escapar",
+    "livrar-se de cordas; livrar-se de animais; livrar-se de mãos/braços; livrar-se de tentáculos; espremer-se; escapar ou morrer; tentar de novo; escapar com tempo de sobra."
+   ],
+   [
+    "Escrita",
+    "ler linguagens antigas; ler escritas ruins; reconhecer alfabeto; traduzir e transcrever; disfarçar a própria escrita; reconhecer escrita; criar alfabetos; ensinar a escrever."
+   ],
+   [
+    "Etiqueta",
+    "realeza; comerciantes; clericato; plebe; histórias de clãs; heráldica; festas; ambientar-se."
+   ],
+   [
+    "Extrair informação",
+    "provocar sofrimento físico; provocar sofrimento psicológico; assustar; confundir; induzir contradições; manter vivo; interrogatório amigável; impor dano psicológico permanente."
+   ]
+  ]
+ },
+ {
+  "pagina": 18,
+  "titulo": "",
+  "cabecalho": [
+   "Furtar Objetos",
+   "pegar objetos de cintos; plantar objetos em trajes; furtar na multidão; furtar objetos vigiados; trocar objetos de lugar; roubar e correr; furtar de vítimas distraídas; colocar objetos em locais visíveis discretamente."
+  ],
+  "linhas": [
+   [
+    "Jogatina",
+    "bom em jogo(s) de carta; bom em jogo(s) de tabuleiro; trapacear; deduzir probabilidades; procurar trapaceiro; preparar conjunto de jogo para trapaça; blefar em jogos; aumentar apostas."
+   ],
+   [
+    "Lidar com Animais",
+    "lidar com grupos; treinar animais; animais gigantes; criaturas místicas; acalmar os ânimos; tratar animais; lidar com animais de fazenda; distrair criatura."
+   ],
+   [
+    "Liderança",
+    "comandar soldados; comandar conscritos; inspirar confiança; inspirar medo; discursar para multidões; conquistar pequenos grupos; manter moral alta; transmitir mensagens entre comandados."
+   ],
+   [
+    "Línguas",
+    "falar bonito; compreender conversa; disfarçar sotaque; ler lábios; reconhecer idiomas; reconhecer sotaques; falar um dialeto; traduzir simultaneamente."
+   ],
+   [
+    "Malabarismo",
+    "mágico de circo; malabarista de circo; pegar objetos arremessados contra você; impressionar com armas leves; impressionar com armas médias; impressionar com armas pesadas; malabarismo com cordas, correntes e chicotes; manipular objetos com os pés."
+   ],
+   [
+    "Manusear Armadilhas",
+    "detectar armadilhas; desarmar armadilhas; trabalhar sob pressão; construir armadilhas simples; construir armadilhas complexas; inventar armadilhas; sabotar armadilha; modificar armadilha."
+   ],
+   [
+    "Medicina",
+    "diagnosticar; estabilizar; tratar doenças; encontrar plantas medicinais; preparar remédios; tratar sob condições não ideais; realizar procedimentos cirúrgicos."
+   ],
+   [
+    "Misticismo",
+    "preparar misturas alquímicas; destilar misturas; reconhecer vestígios de magias; magias arcanas não infernais; magias divinas; magias arcanas infernais; identificar criatura mágica; reconhecer item arcano."
+   ],
+   [
+    "Montar Animais",
+    "montar animal indomado; montar criatura exótica; saltar com a montaria; controlar montaria assustada; correr com a montaria; desmontar; conduzir montado e sem rédeas; conduzir várias criaturas, com rédeas."
+   ],
+   [
+    "Natação",
+    "nadar contra a correnteza; nadar a favor da correnteza; mergulhar; não desistir (tentar novamente); nadar em ondas; desviar de pedras; nadar por muito tempo; nadar para a superfície."
+   ],
+   [
+    "Náutica",
+    "operar pequena embarcação; comandar tripulação; manter rota; mapear rota; abordar embarcação; posicionar para combate a distância; cruzar tempestades; navegar a velocidade máxima."
+   ],
+   [
+    "Navegação",
+    "orientar-se pelas estrelas; mapear e ler mapas; orientar-se no subterrâneo; estabelece pontos de referência em terra; estabelece pontos de referência no mar; percorrer labirintos; confiar nos instintos; reconhecer erros de cartografia."
+   ],
+   [
+    "Negociação",
+    "mercadorias baratas; pinturas e esculturas; armas e armaduras; pedras preciosas; joias; somas vultosas; extorquir; escambo."
+   ],
+   [
+    "Operação de Cerco",
+    "operar máquinas de guerra; coordenar máquinas de guerra; desestabilizar moral; atravessar cerco; atravessar defesas; interceptar suprimentos; planejar cerco; sobreviver cercado."
+   ],
+   [
+    "Persuasão",
+    "arremedo; atuação séria; atuação cômica; convencer; ameaçar; humilhar; prolongar discussões; provocar."
+   ],
+   [
+    "Religião",
+    "cerimônias e rituais sagrados; cerimônias e rituais profanos; reconhecer itens sagrados; reconhecer itens profanos; símbolos; doutrinas; ordens sagradas; cultos profanos."
+   ],
+   [
+    "Sabedoria",
+    "histórias; geografia; heróis; clãs; ameaças locais; lendas; comportamento social; símbolos."
+   ],
+   [
+    "Seguir Trilhas",
+    "ocultar trilha; rastrear odor; perseguir montarias; perseguir humanoides; encontrar rastros; conhecimento em terrenos e climas ruins; perseguir na cidade."
+   ],
+   [
+    "Sensitividade",
+    "pressentir karma arcano não infernal; pressentir karma divino; pressentir karma infernal; sentir auras alteradas; sentir auras em objetos; pressentir o perigo; pressentir maldade."
+   ],
+   [
+    "Sobrevivência",
+    "encontrar abrigo; encontrar ervas comestíveis; caçar; pescar; preparar bebidas; preparar alimentos; reconhecer o perigo; alimentar dezenas de pessoas."
+   ],
+   [
+    "Trabalho em Metal",
+    "trabalhar com ferramentas improvisadas; consertar armas; consertar armaduras; construir armas; construir armaduras; melhorar armas e armaduras; cunhar moedas; ferreiro."
+   ],
+   [
+    "Trabalhos Manuais",
+    "alfaiate; tecelão; sapateiro/curtidor; chapeleiro; cabeleireiro; trabalhar com ferramentas improvisadas; construir armaduras; reparar armaduras; melhorar armaduras;"
+   ],
+   [
+    "Usar os Sentidos",
+    "perceber armadilhas; encontrar passagens secretas; discriminar odores e sabores; ouvir através do sólido; manter guarda; reconhecer ao tato; reconhecer sons; enxergar na penumbra."
+   ],
+   [
+    "Venefício",
+    "aplicar veneno em arma; fabricar veneno; preparar antídotos; fabricar droga; disfarçar veneno em bebida; disfarçar veneno em alimento; fabricar drogas; coletar ingredientes."
+   ]
+  ]
+ },
+ {
+  "pagina": 19,
+  "titulo": "Tabela de comprimento e altura de saltos",
+  "cabecalho": [
+   "Força",
+   "-2",
+   "-1",
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "linhas": [
+   [
+    "Comprimento (m)",
+    "1",
+    "1,4",
+    "1,8",
+    "2,2",
+    "2,6",
+    "3",
+    "3,5",
+    "4",
+    "4,5"
+   ],
+   [
+    "Altura (m)",
+    "0,1",
+    "0,2",
+    "0,3",
+    "0,5",
+    "0,7",
+    "0,9",
+    "1,1",
+    "1,3",
+    "1,5"
+   ]
+  ]
+ },
+ {
+  "pagina": 57,
+  "titulo": "não seguem os preceitos divinos, mesmo que apenas superficialmente.",
+  "cabecalho": [
+   "Caracterizações de fé",
+   "-4",
+   "-2",
+   "1",
+   "3",
+   "4"
+  ],
+  "linhas": [
+   [
+    "Fé",
+    "",
+    "-",
+    "Fiel",
+    "-",
+    "-"
+   ],
+   [
+    "Relação com os deuses",
+    "Ateu",
+    "Perseguição divina",
+    "-",
+    "-",
+    "Proteção dos deuses"
+   ],
+   [
+    "",
+    "",
+    "",
+    "-",
+    "Deus(a) patrono/matrona",
+    "-"
+   ]
+  ]
+ },
+ {
+  "pagina": 59,
+  "titulo": "",
+  "cabecalho": [
+   "Caracterizações de",
+   "-5",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "linhas": [
+   [
+    "Histórico",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Dependente de habitat",
+    "Endêmico",
+    "-",
+    "Restrito",
+    "Amplo",
+    "Comum",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Herança",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Mínima",
+    "Pequena",
+    "Média",
+    "Grande",
+    "Enorme"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Item mágico menor",
+    "-",
+    "Item mágico maior"
+   ],
+   [
+    "Memória",
+    "-",
+    "-",
+    "Senil",
+    "-",
+    "Memória",
+    "Memória",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "fraca",
+    "eidética",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Objeto amaldiçoado",
+    "-",
+    "-",
+    "Objeto dominante",
+    "Objeto prejudicial",
+    "Objeto inoportuno",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Ressonância",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Magia"
+   ],
+   [
+    "energética",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "ressonante"
+   ],
+   [
+    "Sexto sentido",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Reação ao perigo"
+   ],
+   [
+    "Sorte",
+    "-",
+    "-",
+    "Azarado",
+    "-",
+    "Azarado",
+    "-",
+    "-",
+    "Sortudo",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "extremo",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Talento",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Mestre de armas"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Especialista",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "nato",
+    "",
+    ""
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Gênio arcano",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Gênio",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "militar",
+    ""
+   ],
+   [
+    "Treinamento",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Pouco ortodoxo",
+    "-",
+    "-",
+    "-"
+   ]
+  ]
+ },
+ {
+  "pagina": 63,
+  "titulo": "cultura daquela nação.",
+  "cabecalho": [
+   "Caracterizações de Origem",
+   "Nome",
+   "Custo"
+  ],
+  "linhas": [
+   [
+    "",
+    "Conhecedor de dragões",
+    "1"
+   ],
+   [
+    "",
+    "Escambista",
+    "1"
+   ],
+   [
+    "Abadom",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Sobrevivente",
+    "1"
+   ],
+   [
+    "",
+    "Trauma de dragões",
+    "-1"
+   ],
+   [
+    "Acordo",
+    "Carrancudo",
+    "-1"
+   ],
+   [
+    "",
+    "Duro de negócio",
+    "1"
+   ],
+   [
+    "",
+    "Minerador nato",
+    "1"
+   ],
+   [
+    "",
+    "Muito desconfiado",
+    "-1"
+   ],
+   [
+    "",
+    "Bênção de Palier",
+    "2"
+   ],
+   [
+    "",
+    "Mateiro",
+    "1"
+   ],
+   [
+    "Âmien",
+    "Pouco adaptável",
+    "-1"
+   ],
+   [
+    "",
+    "Prestígio em Âmien",
+    "1"
+   ],
+   [
+    "",
+    "Tradição élfica",
+    "1"
+   ],
+   [
+    "Azanti",
+    "Inconformado",
+    "-1"
+   ],
+   [
+    "",
+    "Preparado para a guerra",
+    "1"
+   ],
+   [
+    "",
+    "Simpatias contra magias",
+    "2"
+   ],
+   [
+    "",
+    "Educação refinada",
+    "1"
+   ],
+   [
+    "Calco",
+    "Multicultural",
+    "1"
+   ],
+   [
+    "",
+    "Teórico",
+    "-1"
+   ],
+   [
+    "Cidades-Estado",
+    "Bravo piense",
+    "2"
+   ],
+   [
+    "",
+    "Carpintaria torbelina",
+    "1"
+   ],
+   [
+    "",
+    "Enderiano abastado",
+    "2"
+   ],
+   [
+    "",
+    "Estrangeirismos novoportenhos",
+    "1"
+   ],
+   [
+    "",
+    "Mercador quizano",
+    "1"
+   ],
+   [
+    "",
+    "Revoltoso estepano",
+    "1"
+   ],
+   [
+    "",
+    "Homem do mar",
+    "1"
+   ],
+   [
+    "",
+    "Malandragem mulina",
+    "1"
+   ],
+   [
+    "Conti",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Mateiro",
+    "1"
+   ],
+   [
+    "",
+    "Mequinho",
+    "-1"
+   ],
+   [
+    "Dantsem",
+    "Cavaleiro de criaturas",
+    "1"
+   ],
+   [
+    "",
+    "Desapropriado",
+    "-1"
+   ],
+   [
+    "",
+    "Mestre de feras",
+    "1"
+   ],
+   [
+    "",
+    "Multicultural",
+    "1"
+   ]
+  ]
+ },
+ {
+  "pagina": 64,
+  "titulo": "",
+  "cabecalho": [
+   "",
+   "Treinamento precário",
+   "-1"
+  ],
+  "linhas": [
+   [
+    "",
+    "Experiente em apostas",
+    "1"
+   ],
+   [
+    "",
+    "Ligado a terra",
+    "1"
+   ],
+   [
+    "Eredra",
+    "Povo de fé",
+    "1"
+   ],
+   [
+    "",
+    "Rebelde",
+    "1"
+   ],
+   [
+    "",
+    "Supersticioso",
+    "-1"
+   ],
+   [
+    "Filanti",
+    "Formalidade filantiana",
+    "1"
+   ],
+   [
+    "",
+    "Histórias de Gironde",
+    "1"
+   ],
+   [
+    "",
+    "Simpatias contra magias",
+    "2"
+   ],
+   [
+    "",
+    "Artesão Brual",
+    "1"
+   ],
+   [
+    "",
+    "Beduíno",
+    "1"
+   ],
+   [
+    "Levânia",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Justiça implacável",
+    "1"
+   ],
+   [
+    "",
+    "Mácula Bankdi",
+    "-1"
+   ],
+   [
+    "Ludgrim",
+    "Bilíngue",
+    "1"
+   ],
+   [
+    "",
+    "Mateiro",
+    "1"
+   ],
+   [
+    "",
+    "Sempre alerta",
+    "1"
+   ],
+   [
+    "",
+    "Tolerância",
+    "1"
+   ],
+   [
+    "",
+    "Artista lunense",
+    "2"
+   ],
+   [
+    "",
+    "Assolado pela Peste",
+    "-1"
+   ],
+   [
+    "Luna",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Medicina lunense",
+    "1"
+   ],
+   [
+    "",
+    "Sob a lâmina da Navalha",
+    "1"
+   ],
+   [
+    "Marana",
+    "Culinária pequenina",
+    "1"
+   ],
+   [
+    "",
+    "Desiludido",
+    "-1"
+   ],
+   [
+    "",
+    "Educação refinada",
+    "1"
+   ],
+   [
+    "",
+    "Retórica maranense",
+    "1"
+   ],
+   [
+    "",
+    "Comerciante nato",
+    "1"
+   ],
+   [
+    "",
+    "Defensor representante",
+    "1"
+   ],
+   [
+    "Plana",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Negociante sem fronteiras",
+    "2"
+   ],
+   [
+    "",
+    "Trapaceiro",
+    "1"
+   ],
+   [
+    "Portis",
+    "Conhecimento histórico",
+    "1"
+   ],
+   [
+    "",
+    "Magia runense",
+    "1"
+   ],
+   [
+    "",
+    "Supervaloriza magos",
+    "-1"
+   ],
+   [
+    "",
+    "Tradição portiana",
+    "2"
+   ],
+   [
+    "",
+    "Bandidagem no sangue",
+    "1"
+   ],
+   [
+    "",
+    "Boemia bandida",
+    "1"
+   ],
+   [
+    "Porto Livre",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Pirataria",
+    "1"
+   ],
+   [
+    "",
+    "Procurado",
+    "-2"
+   ],
+   [
+    "Verrogar",
+    "Mentalidade de soldado",
+    "-1"
+   ],
+   [
+    "",
+    "Preparado para servir",
+    "1"
+   ],
+   [
+    "",
+    "Tradição belicosa",
+    "1"
+   ],
+   [
+    "",
+    "Treinamento militar",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 73,
+  "titulo": "de uma hora para outra e pode exigir várias sessões de jogo.",
+  "cabecalho": [
+   "Caracterizações de",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "",
+    "-4",
+    "-3",
+    "-2",
+    "-1",
+    "1",
+    "2",
+    "3"
+   ],
+   [
+    "personalidade",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Atenção",
+    "-",
+    "-",
+    "-",
+    "Distraído",
+    "Vigilante",
+    "-",
+    "-"
+   ],
+   [
+    "Auto-representação",
+    "-",
+    "-",
+    "-",
+    "Fanfarrão",
+    "Modesto",
+    "-",
+    "-"
+   ],
+   [
+    "Código de conduta",
+    "Vida pela honra",
+    "Penitente",
+    "Honrado",
+    "Palavra de valor",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Coragem",
+    "-",
+    "Covardia 3",
+    "Covardia 2",
+    "Covardia 1",
+    "Bravura 1",
+    "Bravura 2",
+    "Bravura 3"
+   ],
+   [
+    "Fobia",
+    "-",
+    "Fobia comum",
+    "Fobia ocasional",
+    "Fobia incomum",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Humor",
+    "-",
+    "-",
+    "Ranzinza",
+    "Mal-humorado",
+    "Bem- humorado",
+    "Contagiante",
+    "-"
+   ],
+   [
+    "Mentalidade",
+    "-",
+    "-",
+    "-",
+    "Inconstante",
+    "Persistente",
+    "-",
+    "-"
+   ],
+   [
+    "Noção",
+    "-",
+    "-",
+    "-",
+    "Imprudência",
+    "Bom senso",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "Incomum ou",
+    "Comum ou",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Ódio",
+    "-",
+    "-",
+    "",
+    "",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "grupo pequeno",
+    "grupo grande",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Perfeccionista",
+    "Insuportável",
+    "Exigente",
+    "Chato",
+    "Seletivo",
+    "Requintado",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Coração de",
+    ""
+   ],
+   [
+    "Temperamento",
+    "-",
+    "Esquentado",
+    "Coração mole",
+    "-",
+    "-",
+    "",
+    "Frieza lógica"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "pedra",
+    ""
+   ],
+   [
+    "Visão de mundo",
+    "-",
+    "Pessimista",
+    "-",
+    "-",
+    "Otimista",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Alcoólatra",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Arrogante",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Cleptomaníaco",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Ganancioso",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Guloso",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Compulsão",
+    "-",
+    "-",
+    "-",
+    "Mentiroso",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Mitomaníaco",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Preguiçoso",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Vingativo",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Outras caracterizações",
+    "-",
+    "-",
+    "Crédulo",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Curioso",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Fanático",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Galanteador",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Impaciente",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Maluco",
+    "-",
+    "-",
+    "-"
+   ]
+  ]
+ },
+ {
+  "pagina": 80,
+  "titulo": "auxílio de magias poderosas.",
+  "cabecalho": [
+   "Caracterização",
+   "-8",
+   "-6",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "1",
+   "2",
+   "3",
+   "4",
+   "6",
+   "8"
+  ],
+  "linhas": [
+   [
+    "Alergia",
+    "-",
+    "-",
+    "-",
+    "Comum",
+    "Incomu m",
+    "Raro",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Estatura",
+    "-",
+    "-",
+    "-",
+    "Nanico",
+    "-",
+    "Baixo",
+    "Grande",
+    "-",
+    "-",
+    "Gigante",
+    "-",
+    "-"
+   ],
+   [
+    "Estrutura corporal",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Magro | Obeso",
+    "Normal",
+    "-",
+    "Atlético | Robusto",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Beleza",
+    "-",
+    "-",
+    "-",
+    "Horroros",
+    "Muito",
+    "-",
+    "-",
+    "Muito",
+    "Deslumb",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "o",
+    "feio",
+    "",
+    "",
+    "belo",
+    "rante",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Característica única",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Aspecto inofensiv o",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Marca",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "exótica",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Pele cadavéric a",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Deficiência",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Caolho",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Hiperme tropia",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Maneta",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Míope",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Perneta",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Problema s na fala",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Dependência",
+    "-",
+    "-",
+    "-",
+    "Pesada",
+    "Leve",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Sensibilidade a venenos",
+    "Fraqueza I",
+    "Fraqueza II",
+    "Fraqueza III",
+    "-",
+    "Fraqueza IV",
+    "Fraqueza V",
+    "Imunida de I",
+    "Imunida de II",
+    "-",
+    "Imunida de III",
+    "Imunida de IV",
+    "Imunida de V"
+   ],
+   [
+    "Potencial",
+    "-",
+    "-",
+    "Mediocri",
+    "-",
+    "Inábil",
+    "-",
+    "-",
+    "-",
+    "Hábil",
+    "-",
+    "Primazia",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "dade",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Resistência à dor",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Hiperalg esia",
+    "-",
+    "-",
+    "Resistênc ia extrema",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Saúde",
+    "-",
+    "-",
+    "-",
+    "Muito",
+    "-",
+    "Deficient",
+    "Saúde de",
+    "-",
+    "Corpo",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "deficient",
+    "",
+    "e",
+    "ferro",
+    "",
+    "fechado",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "e",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 81,
+  "titulo": "• Alergia a algo Comum (aparece toda sessão).",
+  "cabecalho": [
+   "Rótulo",
+   "Nanico",
+   "Baixo",
+   "Comum",
+   "Grande",
+   "Gigante"
+  ],
+  "linhas": [
+   [
+    "Custo",
+    "-3",
+    "-1",
+    "0",
+    "1",
+    "4"
+   ],
+   [
+    "Humano",
+    "<1,43m",
+    "1,44m ~ 1,59m",
+    "1,60m ~ 1,94m",
+    "1,95m ~2,11m",
+    ">2,12m"
+   ],
+   [
+    "Meio-elfo",
+    "<1,34m",
+    "1,35m ~ 1,50m",
+    "1,51m ~ 1,85m",
+    "1,86m ~2,02m",
+    ">2,03m"
+   ],
+   [
+    "Elfo",
+    "<1,30m",
+    "1,31m ~ 1,46m",
+    "1,47m ~ 1,79m",
+    "1,80m ~ 1,96m",
+    ">1,97m"
+   ],
+   [
+    "Anão",
+    "<1,11m",
+    "1,12m ~ 1,24m",
+    "1,25m ~ 1,53m",
+    "1,54m ~ 1,67m",
+    ">1,68m"
+   ],
+   [
+    "Pequenino",
+    "<0,91m",
+    "0,92m ~ 1,02m",
+    "1,03m ~ 1,25m",
+    "1,26m ~ 1,37m",
+    ">1,38m"
+   ]
+  ]
+ },
+ {
+  "pagina": 82,
+  "titulo": "comum.",
+  "cabecalho": [
+   "Rótulo",
+   "Magro",
+   "Atlético",
+   "Normal",
+   "Robusto",
+   "Obeso"
+  ],
+  "linhas": [
+   [
+    "Custo",
+    "-2",
+    "2",
+    "0",
+    "2",
+    "-2"
+   ],
+   [
+    "Humano",
+    "< 44 kg ~ 64 kg",
+    "< 44 kg ~ 64 kg",
+    "47 kg ~ 94 kg",
+    "60 kg ~ 105 kg",
+    "> 90 kg ~ 132 kg"
+   ],
+   [
+    "Meio-elfo",
+    "< 39 kg ~ 57 kg",
+    "< 39 kg ~ 57 kg",
+    "42 kg ~ 84 kg",
+    "54 kg ~ 94 kg",
+    "> 80 kg ~ 118 kg"
+   ],
+   [
+    "Elfo",
+    "< 30 kg ~ 44 kg",
+    "< 30 kg ~ 44 kg",
+    "33 kg ~ 65 kg",
+    "42 kg ~ 74 kg",
+    "> 62 kg ~ 91 kg"
+   ],
+   [
+    "Anão",
+    "< 30 kg ~ 44 kg",
+    "< 30 kg ~ 44 kg",
+    "33 kg ~ 65 kg",
+    "43 kg ~ 74 kg",
+    "> 62 kg ~ 91 kg"
+   ],
+   [
+    "Pequenino",
+    "< 17 kg ~ 25 kg",
+    "< 17 kg ~ 25 kg",
+    "18 kg ~ 37 kg",
+    "23 kg ~ 40 kg",
+    "> 25 kg ~ 51 kg"
+   ]
+  ]
+ },
+ {
+  "pagina": 82,
+  "titulo": "mesmo por raças muito diferentes, como um dragão.",
+  "cabecalho": [
+   "Rótulo",
+   "Horroroso",
+   "Muito feio",
+   "Feio, Comum ou belo",
+   "Muito belo",
+   "Deslumbrante"
+  ],
+  "linhas": [
+   [
+    "Custo",
+    "-3",
+    "-2",
+    "0",
+    "2",
+    "3"
+   ],
+   [
+    "Impressão",
+    "-1 Nv. no resultado",
+    "-1 Nv. no resultado",
+    "-",
+    "+1 Nv. no resultado",
+    "+1 Nv. no resultado"
+   ],
+   [
+    "Contra",
+    "Qualquer",
+    "Semelhantes",
+    "-",
+    "Semelhantes",
+    "Qualquer"
+   ]
+  ]
+ },
+ {
+  "pagina": 83,
+  "titulo": "entre elas.",
+  "cabecalho": [
+   "Característica",
+   "Custo"
+  ],
+  "linhas": [
+   [
+    "Aspecto inofensivo",
+    "1"
+   ],
+   [
+    "Marca exótica",
+    "1"
+   ],
+   [
+    "Pele cadavérica",
+    "-1"
+   ]
+  ]
+ },
+ {
+  "pagina": 83,
+  "titulo": "recuperação chega a ser duas vezes mais lenta.",
+  "cabecalho": [
+   "Deficiência",
+   "Custo"
+  ],
+  "linhas": [
+   [
+    "Caolho",
+    "-2"
+   ],
+   [
+    "Hipermetropia",
+    "-2"
+   ],
+   [
+    "Maneta",
+    "-2"
+   ],
+   [
+    "Míope",
+    "-2"
+   ],
+   [
+    "Perneta",
+    "-4"
+   ],
+   [
+    "Problemas na fala",
+    "-2"
+   ]
+  ]
+ },
+ {
+  "pagina": 84,
+  "titulo": "diferença (6-3=3, nesse caso).",
+  "cabecalho": [
+   "Imunidade",
+   "Custo da Imunidade",
+   "Venenos",
+   "Custo da Fraqueza",
+   "Sensibilidade"
+  ],
+  "linhas": [
+   [
+    "Imunidade I",
+    "1",
+    "Tipo I",
+    "-8",
+    "Fraqueza I"
+   ],
+   [
+    "Imunidade II",
+    "2",
+    "Tipo II",
+    "-6",
+    "Fraqueza II"
+   ],
+   [
+    "Imunidade III",
+    "4",
+    "Tipo III",
+    "-4",
+    "Fraqueza III"
+   ],
+   [
+    "Imunidade IV",
+    "6",
+    "Tipo IV",
+    "-2",
+    "Fraqueza IV"
+   ],
+   [
+    "Imunidade V",
+    "8",
+    "Tipo V",
+    "-1",
+    "Fraqueza V"
+   ]
+  ]
+ },
+ {
+  "pagina": 84,
+  "titulo": "Potencial✩ {-4 a 6}",
+  "cabecalho": [
+   "-",
+   "Mediocridade",
+   "Inábil",
+   "Comum",
+   "Hábil",
+   "Primazia"
+  ],
+  "linhas": [
+   [
+    "Custo",
+    "-4",
+    "-2",
+    "0",
+    "3",
+    "6"
+   ],
+   [
+    "Efeito",
+    "13 pts.",
+    "14 pts.",
+    "15 pts.",
+    "16 pts.",
+    "17 pts."
+   ]
+  ]
+ },
+ {
+  "pagina": 85,
+  "titulo": "Saúde✩ {-3 a 3}",
+  "cabecalho": [
+   "-",
+   "Saúde muito deficiente",
+   "Saúde deficiente",
+   "Normal",
+   "Saúde de Ferro",
+   "Corpo Fechado"
+  ],
+  "linhas": [
+   [
+    "Custo",
+    "-3",
+    "-1",
+    "0",
+    "1",
+    "3"
+   ],
+   [
+    "Benefício",
+    "-5 RF",
+    "-4 RF",
+    "RF = Estágio + Físico",
+    "RF = Estágio + Físico + 4",
+    "RF = Estágio + Físico + 10"
+   ],
+   [
+    "",
+    "Morte com -12 de EF.",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 85,
+  "titulo": "iminente.",
+  "cabecalho": [
+   "-",
+   "Sonolento",
+   "Sono pesado",
+   "Sono leve",
+   "Sono consciente"
+  ],
+  "linhas": [
+   [
+    "Custo",
+    "-4",
+    "-2",
+    "1",
+    "4"
+   ],
+   [
+    "Efeito",
+    "+1 Nv. Dif. por 1 hora",
+    "+1 Nv. Dif.",
+    "-1 Nv. Dif.",
+    "Teste desnecessário"
+   ]
+  ]
+ },
+ {
+  "pagina": 86,
+  "titulo": "condição de calmaria, mesmo que ele esteja em pé (como em guarda).",
+  "cabecalho": [
+   "Caracterização",
+   "-5",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "linhas": [
+   [
+    "social",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Aliança",
+    "-",
+    "Arqui- inimigo",
+    "Inimigo",
+    "Rival",
+    "Inimigo invejoso",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Seguidor",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Aliado",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Escravo",
+    "Ex-",
+    "Pessoa Livre",
+    "Pequeno",
+    "Artífice",
+    "Grande",
+    "Baixa",
+    "Alta"
+   ],
+   [
+    "Classe social",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "escravo",
+    "",
+    "comerciante",
+    "",
+    "comerciante",
+    "nobreza",
+    "nobreza"
+   ],
+   [
+    "Contatos",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Dívida",
+    "Dívida",
+    "Dívida",
+    "sem dívidas",
+    "Dívida de",
+    "Dívida de",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Dívida",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "eterna",
+    "longa",
+    "curta",
+    "",
+    "honra",
+    "vida",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Fama",
+    "-",
+    "-",
+    "-",
+    "-",
+    "má fama",
+    "desconhecido",
+    "boa fama",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "clã ou",
+    "-",
+    "-",
+    "-",
+    "Mestre/clã",
+    "-",
+    "-",
+    "Mentor"
+   ],
+   [
+    "Honra do",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "mestre",
+    "",
+    "",
+    "",
+    "famoso",
+    "",
+    "",
+    ""
+   ],
+   [
+    "clã/mestre",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "desonrado",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Patrono",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial"
+   ]
+  ]
+ },
+ {
+  "pagina": 89,
+  "titulo": "importantes do mundo.",
+  "cabecalho": [
+   "Classe social",
+   "Contatos comerciais",
+   "Contatos Criminosos",
+   "Contatos na nobreza"
+  ],
+  "linhas": [
+   [
+    "Escravo",
+    "3",
+    "0",
+    "7"
+   ],
+   [
+    "Ex-escravo",
+    "2",
+    "1",
+    "6"
+   ],
+   [
+    "Pessoa livre",
+    "1",
+    "2",
+    "5"
+   ],
+   [
+    "Pequeno comerciante",
+    "0",
+    "3",
+    "4"
+   ],
+   [
+    "Artífice",
+    "1",
+    "4",
+    "3"
+   ],
+   [
+    "Grande comerciante",
+    "2",
+    "5",
+    "2"
+   ],
+   [
+    "Baixa nobreza",
+    "3",
+    "6",
+    "1"
+   ],
+   [
+    "Alta nobreza",
+    "4",
+    "7",
+    "0"
+   ]
+  ]
+ },
+ {
+  "pagina": 92,
+  "titulo": "é, a sua personalidade e seu objetivo.",
+  "cabecalho": [
+   "Classes sociais",
+   "Patrono de guerra",
+   "Patrono comercial",
+   "Patrono político"
+  ],
+  "linhas": [
+   [
+    "Escravo",
+    "1",
+    "4",
+    "6"
+   ],
+   [
+    "Ex-escravo",
+    "0",
+    "3",
+    "5"
+   ],
+   [
+    "Aldeão/ cidadão",
+    "1",
+    "2",
+    "4"
+   ],
+   [
+    "Pequeno Comerciante",
+    "2",
+    "1",
+    "3"
+   ],
+   [
+    "Artífice",
+    "3",
+    "0",
+    "2"
+   ],
+   [
+    "Grande comerciante",
+    "4",
+    "1",
+    "1"
+   ],
+   [
+    "Baixa nobreza",
+    "5",
+    "2",
+    "0"
+   ],
+   [
+    "Alta nobreza",
+    "6",
+    "3",
+    "1"
+   ]
+  ]
+ },
+ {
+  "pagina": 94,
+  "titulo": "Caracterizações de Fé",
+  "cabecalho": [
+   "Caracterizações de fé",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "linhas": [
+   [
+    "Fé",
+    "Ateu",
+    "-",
+    "-",
+    "-",
+    "Fiel",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Relação com os deuses",
+    "",
+    "-",
+    "Perseguição divina",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Proteção dos deuses"
+   ],
+   [
+    "",
+    "",
+    "-",
+    "",
+    "-",
+    "-",
+    "-",
+    "Deus(a) patrono/matrona",
+    "-"
+   ]
+  ]
+ },
+ {
+  "pagina": 94,
+  "titulo": "Caracterizações de Histórico",
+  "cabecalho": [
+   "Caracterizações de",
+   "-5",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "linhas": [
+   [
+    "Histórico",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Dependente de habitat",
+    "Endêmico",
+    "-",
+    "Restrito",
+    "Amplo",
+    "Comum",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Herança",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Mínima",
+    "Pequena",
+    "Média",
+    "Grande",
+    "Enorme"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Item mágico menor",
+    "-",
+    "Item mágico maior"
+   ],
+   [
+    "Memória",
+    "-",
+    "-",
+    "Senil",
+    "-",
+    "Memória",
+    "Memória",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "fraca",
+    "eidética",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Objeto amaldiçoado",
+    "-",
+    "-",
+    "Objeto dominante",
+    "Objeto prejudicial",
+    "Objeto inoportuno",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Ressonância",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Magia"
+   ],
+   [
+    "energética",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "ressonante"
+   ],
+   [
+    "Sexto sentido",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Reação ao perigo"
+   ],
+   [
+    "Sorte",
+    "-",
+    "-",
+    "Azarado",
+    "-",
+    "Azarado",
+    "-",
+    "-",
+    "Sortudo",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "extremo",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Talento",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Mestre de armas"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Especialista",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "nato",
+    "",
+    ""
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Gênio arcano",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Gênio",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "militar",
+    ""
+   ],
+   [
+    "Treinamento",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Pouco ortodoxo",
+    "-",
+    "-",
+    "-"
+   ]
+  ]
+ },
+ {
+  "pagina": 95,
+  "titulo": "Caracterizações de Origem ✩",
+  "cabecalho": [
+   "Caracterizações de Origem",
+   "Nome",
+   "Custo"
+  ],
+  "linhas": [
+   [
+    "Abadom",
+    "Conhecedor de dragões",
+    "1"
+   ],
+   [
+    "",
+    "Escambista",
+    "1"
+   ],
+   [
+    "",
+    "Sobrevivente",
+    "1"
+   ],
+   [
+    "",
+    "Trauma de dragões",
+    "-1"
+   ],
+   [
+    "",
+    "Carrancudo",
+    "-1"
+   ],
+   [
+    "",
+    "Duro de negócio",
+    "1"
+   ],
+   [
+    "Acordo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Minerador nato",
+    "1"
+   ],
+   [
+    "",
+    "Muito desconfiado",
+    "-1"
+   ],
+   [
+    "Âmiem",
+    "Bênção de Palier",
+    "2"
+   ],
+   [
+    "",
+    "Mateiro",
+    "1"
+   ],
+   [
+    "",
+    "Pouco adaptável",
+    "-1"
+   ],
+   [
+    "",
+    "Prestígio em Âmiem",
+    "1"
+   ],
+   [
+    "",
+    "Tradição élfica",
+    "1"
+   ],
+   [
+    "",
+    "Inconformado",
+    "-1"
+   ],
+   [
+    "Azanti",
+    "Preparado para a guerra",
+    "1"
+   ],
+   [
+    "",
+    "Simpatias contra magias",
+    "2"
+   ],
+   [
+    "Calco",
+    "Educação refinada",
+    "1"
+   ],
+   [
+    "",
+    "Multicultural",
+    "1"
+   ],
+   [
+    "",
+    "Teórico",
+    "-1"
+   ],
+   [
+    "",
+    "Bravo piense",
+    "2"
+   ],
+   [
+    "",
+    "Carpintaria torbelina",
+    "1"
+   ],
+   [
+    "",
+    "Enderiano abastado",
+    "2"
+   ],
+   [
+    "Cidades-Estado",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Estrangeirismos novoportenhos",
+    "2"
+   ],
+   [
+    "",
+    "Mercador quizano",
+    "1"
+   ],
+   [
+    "",
+    "Revoltoso estepano",
+    "1"
+   ],
+   [
+    "",
+    "Homem do mar",
+    "1"
+   ],
+   [
+    "",
+    "Malandragem mulina",
+    "1"
+   ],
+   [
+    "Conti",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Mateiro",
+    "1"
+   ],
+   [
+    "",
+    "Mequinho",
+    "-1"
+   ],
+   [
+    "",
+    "Cavaleiro de criaturas",
+    "1"
+   ],
+   [
+    "",
+    "Desapropriado",
+    "-1"
+   ],
+   [
+    "Dantsem",
+    "Mestre de feras",
+    "1"
+   ],
+   [
+    "",
+    "Multicultural",
+    "1"
+   ],
+   [
+    "",
+    "Treinamento precário",
+    "-1"
+   ],
+   [
+    "Eredra",
+    "Experiente em apostas",
+    "1"
+   ],
+   [
+    "",
+    "Ligado a terra",
+    "1"
+   ],
+   [
+    "",
+    "Povo de fé",
+    "1"
+   ],
+   [
+    "",
+    "Rebelde",
+    "1"
+   ],
+   [
+    "",
+    "Supersticioso",
+    "-1"
+   ],
+   [
+    "",
+    "Formalidade filantiana",
+    "1"
+   ],
+   [
+    "Filanti",
+    "Histórias de Gironde",
+    "1"
+   ],
+   [
+    "",
+    "Simpatias contra magias",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 96,
+  "titulo": "",
+  "cabecalho": [
+   "Levânia",
+   "Artesão Brual",
+   "1"
+  ],
+  "linhas": [
+   [
+    "",
+    "Beduíno",
+    "1"
+   ],
+   [
+    "",
+    "Justiça implacável",
+    "1"
+   ],
+   [
+    "",
+    "Mácula Bankdi",
+    "-1"
+   ],
+   [
+    "",
+    "Bilíngue",
+    "1"
+   ],
+   [
+    "",
+    "Mateiro",
+    "1"
+   ],
+   [
+    "Ludgrim",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Sempre alerta",
+    "1"
+   ],
+   [
+    "",
+    "Tolerância",
+    "1"
+   ],
+   [
+    "Luna",
+    "Artista lunense",
+    "2"
+   ],
+   [
+    "",
+    "Assolado pela Peste",
+    "-1"
+   ],
+   [
+    "",
+    "Medicina lunense",
+    "1"
+   ],
+   [
+    "",
+    "Sob a lâmina da Navalha",
+    "1"
+   ],
+   [
+    "",
+    "Culinária pequenina",
+    "1"
+   ],
+   [
+    "",
+    "Desiludido",
+    "-1"
+   ],
+   [
+    "Marana",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Educação refinada",
+    "1"
+   ],
+   [
+    "",
+    "Retórica maranense",
+    "1"
+   ],
+   [
+    "Plana",
+    "Comerciante nato",
+    "1"
+   ],
+   [
+    "",
+    "Defensor representante",
+    "1"
+   ],
+   [
+    "",
+    "Negociante sem fronteiras",
+    "2"
+   ],
+   [
+    "",
+    "Trapaceiro",
+    "1"
+   ],
+   [
+    "",
+    "Conhecimento histórico",
+    "1"
+   ],
+   [
+    "",
+    "Magia runense",
+    "1"
+   ],
+   [
+    "Portis",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Supervaloriza magos",
+    "-1"
+   ],
+   [
+    "",
+    "Tradição portiana",
+    "2"
+   ],
+   [
+    "Porto Livre",
+    "Bandidagem no sangue",
+    "1"
+   ],
+   [
+    "",
+    "Boemia bandida",
+    "1"
+   ],
+   [
+    "",
+    "Pirataria",
+    "1"
+   ],
+   [
+    "",
+    "Procurado",
+    "-2"
+   ],
+   [
+    "",
+    "Mentalidade de soldado",
+    "-1"
+   ],
+   [
+    "",
+    "Preparado para servir",
+    "1"
+   ],
+   [
+    "Verrogar",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Tradição belicosa",
+    "1"
+   ],
+   [
+    "",
+    "Treinamento militar",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 97,
+  "titulo": "Caracterizações de Personalidade",
+  "cabecalho": [
+   "Caracterizações",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "1",
+   "2",
+   "3"
+  ],
+  "linhas": [
+   [
+    "Atenção",
+    "-",
+    "-",
+    "-",
+    "Distraído",
+    "Vigilante",
+    "-",
+    "-"
+   ],
+   [
+    "Auto-representação",
+    "-",
+    "-",
+    "-",
+    "Fanfarrão",
+    "Modesto",
+    "-",
+    "-"
+   ],
+   [
+    "Código de conduta",
+    "Vida pela honra",
+    "Penitente",
+    "Honrado",
+    "Palavra de valor",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Coragem",
+    "-",
+    "Covardia 3",
+    "Covardia 2",
+    "Covardia 1",
+    "Bravura 1",
+    "Bravura 2",
+    "Bravura 3"
+   ],
+   [
+    "Fobia",
+    "-",
+    "Fobia comum",
+    "Fobia ocasional",
+    "Fobia incomum",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Humor",
+    "-",
+    "-",
+    "Ranzinza",
+    "Mal-humorado",
+    "Bem-",
+    "Contagiante",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "humorado",
+    "",
+    ""
+   ],
+   [
+    "Mentalidade",
+    "-",
+    "-",
+    "-",
+    "Inconstante",
+    "Persistente",
+    "-",
+    "-"
+   ],
+   [
+    "Noção",
+    "-",
+    "-",
+    "-",
+    "Imprudência",
+    "Bom senso",
+    "-",
+    "-"
+   ],
+   [
+    "Ódio",
+    "-",
+    "-",
+    "Incomum ou grupo pequeno",
+    "Comum ou grupo grande",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Perfeccionista",
+    "Insuportável",
+    "Exigente",
+    "Chato",
+    "Seletivo",
+    "Requintado",
+    "-",
+    "-"
+   ],
+   [
+    "Temperamento",
+    "-",
+    "Esquentado",
+    "Coração mole",
+    "-",
+    "-",
+    "Coração de pedra",
+    "Frieza lógica"
+   ],
+   [
+    "Visão de mundo",
+    "-",
+    "Pessimista",
+    "-",
+    "-",
+    "Otimista",
+    "-",
+    "-"
+   ],
+   [
+    "Compulsão",
+    "-",
+    "-",
+    "Alcoólatra",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Arrogante",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Cleptomaníaco",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Ganancioso",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Guloso",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Mentiroso",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Mitomaníaco",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Preguiçoso",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Vingativo",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Outras caracterizações",
+    "-",
+    "-",
+    "Crédulo",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Curioso",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Fanático",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Galanteador",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Impaciente",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Maluco",
+    "-",
+    "-",
+    "-"
+   ]
+  ]
+ },
+ {
+  "pagina": 98,
+  "titulo": "Caracterizações Físicas",
+  "cabecalho": [
+   "Caracterizaçã",
+   "-8",
+   "-6",
+   "-5",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "8"
+  ],
+  "linhas": [
+   [
+    "o",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Alergia",
+    "-",
+    "-",
+    "",
+    "-",
+    "Comum",
+    "Incomu m",
+    "Raro",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Estatura",
+    "-",
+    "-",
+    "",
+    "-",
+    "Nanico",
+    "-",
+    "Baixo",
+    "Grande",
+    "-",
+    "-",
+    "Gigante",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Estrutura corporal",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Magro | Obeso",
+    "Normal",
+    "-",
+    "Atlético | Robusto",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "Horror",
+    "Muito",
+    "-",
+    "-",
+    "Muito",
+    "Deslumb",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Beleza",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "oso",
+    "feio",
+    "",
+    "",
+    "belo",
+    "rante",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Característica única",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Aspecto inofensi vo",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Marca",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "exótica",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "-",
+    "Pele cadavéric a",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Caolho",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Hiperm etropia",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Maneta",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Deficiência",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Míope",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "Perneta",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Problem as na fala",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Dependência",
+    "-",
+    "-",
+    "",
+    "-",
+    "Pesada",
+    "Leve",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Sensibilidade a venenos",
+    "Fraque za I",
+    "Fraque za II",
+    "",
+    "Fraque za III",
+    "-",
+    "Fraquez a IV",
+    "Fraqueza V",
+    "Imunid ade I",
+    "Imunida de II",
+    "-",
+    "Imunida de III",
+    "",
+    "Imunid ade IV",
+    "Imunid ade V"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Medioc",
+    "",
+    "-",
+    "Inábil",
+    "-",
+    "-",
+    "-",
+    "Hábil",
+    "-",
+    "Primazi",
+    "",
+    "-"
+   ],
+   [
+    "Potencial",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "ridade",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "a",
+    "",
+    ""
+   ],
+   [
+    "Resistência à dor",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Hiperalg esia",
+    "-",
+    "-",
+    "Resistên cia extrema",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "Muito",
+    "-",
+    "Deficiente",
+    "Saúde",
+    "-",
+    "Corpo",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Saúde",
+    "",
+    "",
+    "",
+    "",
+    "deficien",
+    "",
+    "",
+    "de ferro",
+    "",
+    "fechado",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "te",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Sono",
+    "-",
+    "-",
+    "",
+    "Sonole nto",
+    "-",
+    "Sono pesado",
+    "-",
+    "Sono leve",
+    "-",
+    "-",
+    "conscien te",
+    "",
+    "-",
+    "-"
+   ]
+  ]
+ },
+ {
+  "pagina": 99,
+  "titulo": "Caracterizações Sociais",
+  "cabecalho": [
+   "Caracterização",
+   "-5",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "linhas": [
+   [
+    "social",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Aliança",
+    "-",
+    "Arqui- inimigo",
+    "Inimigo",
+    "Rival",
+    "Inimigo invejoso",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Seguidor",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Aliado",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Escravo",
+    "Ex-escravo",
+    "Pequeno",
+    "Artífice",
+    "Grande",
+    "Baixa",
+    "Alta"
+   ],
+   [
+    "Classe social",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "comerciante",
+    "",
+    "comerciante",
+    "nobreza",
+    "nobreza"
+   ],
+   [
+    "Contatos",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Dívida",
+    "Dívida longa",
+    "Dívida",
+    "Dívida de",
+    "Dívida de",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Dívida",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "eterna",
+    "",
+    "curta",
+    "honra",
+    "vida",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Fama",
+    "-",
+    "-",
+    "-",
+    "-",
+    "má fama",
+    "boa fama",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Honra do",
+    "-",
+    "-",
+    "-",
+    "clã ou mestre",
+    "-",
+    "-",
+    "Mestre/clã",
+    "-",
+    "-",
+    "Mentor"
+   ],
+   [
+    "clã/mestre",
+    "",
+    "",
+    "",
+    "desonrado",
+    "",
+    "",
+    "famoso",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Patrono",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial"
+   ]
+  ]
+ }
+]

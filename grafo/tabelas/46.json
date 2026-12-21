@@ -1,0 +1,2328 @@
+[
+ {
+  "pagina": 4,
+  "titulo": "Sumário",
+  "cabecalho": [
+   "1",
+   "Introdução ............................................................................................................................... 5"
+  ],
+  "linhas": [
+   [
+    "2 3",
+    "1.1 Prólogo: Extratos do \"Livro de Maudi\" .......................................................................................... 6 A História de Tagmar ........................................................................................................... 12 Os Deuses de Tagmar .......................................................................................................... 24"
+   ],
+   [
+    "4",
+    "3.1 Blator ............................................................................................................................................ 24 3.2 Cambu .......................................................................................................................................... 24 3.3 Crezir ............................................................................................................................................ 24 3.4 Crisagom ....................................................................................................................................... 25 3.5 Cruine ........................................................................................................................................... 25 3.6 Ganis ............................................................................................................................................. 25 3.7 Lena .............................................................................................................................................. 25 3.8 Liris ............................................................................................................................................... 26 3.9 Maira ............................................................................................................................................. 26 3.10 Palier ............................................................................................................................................. 26 3.11 Parom ........................................................................................................................................... 26 3.12 Plandis .......................................................................................................................................... 27 3.13 Quiris ............................................................................................................................................ 27 3.14 Selimom ........................................................................................................................................ 27 3.15 Sevides .......................................................................................................................................... 27 3.16 Tanis ............................................................................................................................................. 28 Cosmologia ........................................................................................................................... 30"
+   ],
+   [
+    "5",
+    "4.1 Relatório ao Grande conselho da Levânia sobre os fragmentos de textos encontrados no Deserto de Blirga .................................................................................................................................. 30 4.2 Sobre os céus e a terra ................................................................................................................. 33 As Regiões de Tagmar .......................................................................................................... 36"
+   ],
+   [
+    "6",
+    "5.1 Geografia ...................................................................................................................................... 37 5.2 Clima ............................................................................................................................................. 37 5.3 Região dos Reinos ........................................................................................................................ 38 5.4 Região das Terras selvagens ......................................................................................................... 55 5.5 Região do Império ....................................................................................................................... 60 Os Aventureiros .................................................................................................................... 64"
+   ],
+   [
+    "7",
+    "6.1 Raças para Role-play .................................................................................................................... 64 6.2 As Profissões para Role-play ........................................................................................................ 68 Calendário de Tagmar .......................................................................................................... 74"
+   ],
+   [
+    "8",
+    "7.1 Introdução .................................................................................................................................... 74 7.2 Calendário .................................................................................................................................... 74 7.3 As luas de Tagmar ........................................................................................................................ 76 7.4 Dias comemorativos ..................................................................................................................... 77 As Línguas de Tagmar .......................................................................................................... 80"
+   ],
+   [
+    "8.1 Região dos Reinos ........................................................................................................................ 80 8.2 Região das Terras Selvagens ........................................................................................................ 82 8.3 Região do Império ....................................................................................................................... 83 8.4 As línguas, idiomas e suas variações raciais ................................................................................. 83 8.5 Outras línguas ............................................................................................................................... 85 9 Cronologia de Tagmar .......................................................................................................... 86 10 Considerações Finais ............................................................................................................ 95 10.1 Como você pode Ajudar no Projeto Tagmar ............................................................................. 95",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 76,
+  "titulo": "como sua correspondência com os meses do calendário gregoriano.",
+  "cabecalho": [
+   "Meses gregorianos",
+   "Meses de Tagmar",
+   "Deus homenageado",
+   "Estação do ano"
+  ],
+  "linhas": [
+   [
+    "Janeiro",
+    "Mês do Conflito",
+    "Blator",
+    "Verão"
+   ],
+   [
+    "Fevereiro",
+    "Mês da Água",
+    "Ganis",
+    ""
+   ],
+   [
+    "Março",
+    "Mês da Paz",
+    "Selimom",
+    ""
+   ],
+   [
+    "Abril",
+    "Mês da Semente",
+    "Sevides",
+    ""
+   ],
+   [
+    "Maio",
+    "Mês do Ouro",
+    "Cambu",
+    "Outono"
+   ],
+   [
+    "Junho",
+    "Mês do Talento",
+    "Parom",
+    ""
+   ],
+   [
+    "Julho",
+    "Mês da Paixão",
+    "Plandis",
+    "Inverno"
+   ],
+   [
+    "Agosto",
+    "Mês do Sangue",
+    "Crezir",
+    ""
+   ],
+   [
+    "Setembro",
+    "Mês da Sabedoria",
+    "Palier",
+    ""
+   ],
+   [
+    "Outubro",
+    "Mês da Rosa",
+    "Lena",
+    ""
+   ],
+   [
+    "Novembro",
+    "Mês da Vida",
+    "Maira",
+    "Primavera"
+   ],
+   [
+    "Dezembro",
+    "Mês da Justiça",
+    "Crisagom",
+    ""
+   ],
+   [
+    "Dia extra",
+    "Dia de Cruine",
+    "Cruine",
+    "----------"
+   ]
+  ]
+ },
+ {
+  "pagina": 77,
+  "titulo": "seguintes:",
+  "cabecalho": [
+   "Dia da Semana",
+   "Origem do Nome"
+  ],
+  "linhas": [
+   [
+    "Anaesi",
+    "Relativo a Anaes, tia de Sivom"
+   ],
+   [
+    "Basvo",
+    "Relativo a Basva, tio de Sivom"
+   ],
+   [
+    "Calcato",
+    "Relativo a Calco, filho de Sivom"
+   ],
+   [
+    "Moldio",
+    "Relativo ao povo dos Moldas"
+   ],
+   [
+    "Sagaeti",
+    "Relativo a Sagae, espada de Sivom"
+   ],
+   [
+    "Saverieto",
+    "Relativo a Saverios, filho de Calco, neto de Sivom"
+   ],
+   [
+    "Sivonte",
+    "Relativo a Sivom, 1º. grande líder dos Moldas"
+   ]
+  ]
+ },
+ {
+  "pagina": 78,
+  "titulo": "festividades dedicadas às divindades.",
+  "cabecalho": [
+   "Mês",
+   "Estação",
+   "Dia",
+   "Festividade",
+   "Deus Homenageado"
+  ],
+  "linhas": [
+   [
+    "Mês do Conflito",
+    "Verão",
+    "2",
+    "Festival da Benção Militar*",
+    "Blator"
+   ],
+   [
+    "",
+    "",
+    "12",
+    "Amor da Deusa",
+    "Crezir"
+   ],
+   [
+    "",
+    "",
+    "17",
+    "Adoração a Maira Mon",
+    "Maira"
+   ],
+   [
+    "",
+    "",
+    "1",
+    "Dia do Mar*",
+    "Ganis"
+   ],
+   [
+    "",
+    "",
+    "5",
+    "Jejum da Piedade",
+    "Blator"
+   ],
+   [
+    "Mês da Água",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "11",
+    "Festa da Carne",
+    "Lena"
+   ],
+   [
+    "",
+    "",
+    "19",
+    "Culto a Elevação",
+    "Palier"
+   ],
+   [
+    "Mês da Paz",
+    "",
+    "5",
+    "Condecoração Póstuma",
+    "Blator"
+   ],
+   [
+    "",
+    "",
+    "9",
+    "Vitória da Justiça",
+    "Crizagom"
+   ],
+   [
+    "",
+    "",
+    "15",
+    "Festa da Prosperidade",
+    "Ganis/Sevides"
+   ],
+   [
+    "",
+    "",
+    "20",
+    "Dia do Amor e Paz*",
+    "Selimom"
+   ],
+   [
+    "",
+    "Outono",
+    "2",
+    "Adoração a Maira Vet",
+    "Maira"
+   ],
+   [
+    "",
+    "",
+    "7",
+    "Festa da Fertilidade*",
+    "Sevides"
+   ],
+   [
+    "Mês da Semente",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "13",
+    "Festa da Purificação de Parom",
+    "Parom"
+   ],
+   [
+    "",
+    "",
+    "30",
+    "Festa da Fartura",
+    "Sevides/Cambu"
+   ],
+   [
+    "Mês do Ouro",
+    "",
+    "1",
+    "Festa da Fartura",
+    "Sevides/Cambu"
+   ],
+   [
+    "",
+    "",
+    "9",
+    "Dia das Ilusões",
+    "Plandis"
+   ],
+   [
+    "",
+    "",
+    "21",
+    "Dia da Multiplicação*",
+    "Cambu"
+   ],
+   [
+    "",
+    "",
+    "20",
+    "Jornada da Paz",
+    "Selimom"
+   ],
+   [
+    "Mês do Talento",
+    "",
+    "24",
+    "Festa dos Artíficies*",
+    "Parom"
+   ],
+   [
+    "",
+    "",
+    "30",
+    "Festa da Colheita",
+    "Liris"
+   ],
+   [
+    "Mês da Paixão",
+    "Inverno",
+    "1",
+    "Noite dos prazeres",
+    "Lena"
+   ],
+   [
+    "",
+    "",
+    "13",
+    "Batismo de Fogo",
+    "Crezir"
+   ],
+   [
+    "",
+    "",
+    "19",
+    "Representação de Plandis*",
+    "Plandis"
+   ],
+   [
+    "",
+    "",
+    "3",
+    "Festival de renascimento de Maira",
+    "Maira"
+   ],
+   [
+    "Mês do Sangue",
+    "",
+    "9",
+    "Festa da Iluminação",
+    "Plandis"
+   ],
+   [
+    "",
+    "",
+    "23",
+    "Oferenda de Sangue*",
+    "Crezir"
+   ]
+  ]
+ },
+ {
+  "pagina": 79,
+  "titulo": "",
+  "cabecalho": [
+   "Mês da Sabedoria",
+   "",
+   "4",
+   "Memorial dos Ancestrais",
+   "Crizagom"
+  ],
+  "linhas": [
+   [
+    "",
+    "",
+    "6",
+    "Dia da Magia*",
+    "Palier"
+   ],
+   [
+    "",
+    "",
+    "20",
+    "Adoração a Maira Nil",
+    "Maira"
+   ],
+   [
+    "",
+    "Primavera",
+    "1",
+    "Festa do Plantio",
+    "Quiris"
+   ],
+   [
+    "Mês da Rosa",
+    "",
+    "12",
+    "Festa dos Amantes*",
+    "Lena"
+   ],
+   [
+    "",
+    "",
+    "27",
+    "Festa da Vitória",
+    "Blator"
+   ],
+   [
+    "Mês da Vida",
+    "",
+    "13",
+    "Culto à Tríade*",
+    "Maira"
+   ],
+   [
+    "",
+    "",
+    "26",
+    "Dia da Sobra",
+    "Ganis"
+   ],
+   [
+    "",
+    "",
+    "16",
+    "Festa dos Povos",
+    "Selimom"
+   ],
+   [
+    "Mês da Justiça",
+    "",
+    "27",
+    "Noite do entendimento entre os povos",
+    "Cambu"
+   ],
+   [
+    "",
+    "",
+    "29",
+    "Noite dos Justos*",
+    "Crizagom"
+   ],
+   [
+    "Dia da Renovação",
+    "Ano Novo",
+    "---",
+    "Festa do Ciclo Natural da Vida*",
+    "Cruine"
+   ]
+  ]
+ },
+ {
+  "pagina": 87,
+  "titulo": "Cronologia de Tagmar",
+  "cabecalho": [
+   "Ano",
+   "Reinos",
+   "Terras Selvagens",
+   "Império"
+  ],
+  "linhas": [
+   [
+    "0",
+    "Grande cataclismo",
+    "Grande cataclismo",
+    "Grande cataclismo"
+   ],
+   [
+    "1",
+    "Início das Migrações",
+    "---",
+    "---"
+   ],
+   [
+    "2",
+    "---",
+    "Início da reconstrução do Reino sob a liderança do Conselho dos Lordes. Os mortos se levantam e vagam pelos mangues destruindo um império rico e poderoso que existia nos mangues. (não Tindael, mas outro império)",
+    "---"
+   ],
+   [
+    "4",
+    "Fundação de Âmiem",
+    "---",
+    "---"
+   ],
+   [
+    "5",
+    "---",
+    "Novo Lar recebe o nome de Guainbar. Os Sekbete e Napóis sobrevivem e criam seus reinos",
+    "---"
+   ],
+   [
+    "7",
+    "Fundação de Gainbar (ou Novo Lar, reino élfico)",
+    "Eldair eleita capital do novo Reino de",
+    "---"
+   ],
+   [
+    "",
+    "",
+    "Lar, limitado à floresta de Siltam.",
+    ""
+   ],
+   [
+    "12",
+    "---",
+    "Migração de bestiais próximos a região da Torre Norte",
+    "---"
+   ],
+   [
+    "15",
+    "Fundação do Reino de Abadom",
+    "---",
+    "---"
+   ],
+   [
+    "17",
+    "---",
+    "Apareceram os Gouras e os transmorfos",
+    "---"
+   ],
+   [
+    "49",
+    "---",
+    "Os mortos recuaram para os mangues e",
+    "---"
+   ],
+   [
+    "",
+    "",
+    "os salgueiros dos mangues se",
+    ""
+   ],
+   [
+    "",
+    "",
+    "proliferaram",
+    ""
+   ],
+   [
+    "86",
+    "---",
+    "---",
+    "Os primeiros contatos amigáveis entre os Tessaldarianos e Bestiais ocorrreu. Foi um contato rápido e amistoso e percebeu-se que eram de uma vida simples e pouco desenvolvida em todos os ramos do conhecimento"
+   ],
+   [
+    "100",
+    "---",
+    "Primeira ampliação em Blur e",
+    "A tribo nômade Híctia se estabelece ao norte próximo a montanha dos deuses ao descobrir naquela região diversos oásis, graças a especial bênção de Bismaral e Sarina"
+   ],
+   [
+    "",
+    "",
+    "descoberta de novos veios de minérios.",
+    ""
+   ],
+   [
+    "",
+    "",
+    "Florestas de Siltam são chamadas de “O",
+    ""
+   ],
+   [
+    "",
+    "",
+    "Último Refúgio dos Elfos”. Primeiros",
+    ""
+   ],
+   [
+    "",
+    "",
+    "contatos com Âmiem e Ludgrim.",
+    ""
+   ],
+   [
+    "",
+    "",
+    "Surgimento dos primeiros meio elfos.",
+    ""
+   ],
+   [
+    "111",
+    "Fundação de Efrim em Eredra",
+    "---",
+    "Inicio da construção da cidade de Vaaloer"
+   ],
+   [
+    "114",
+    "---",
+    "Ocorre um período entre guerras",
+    "---"
+   ],
+   [
+    "",
+    "",
+    "étnicas (Napósi, Gouras e Sekbets)",
+    ""
+   ],
+   [
+    "129",
+    "---",
+    "---",
+    "As Torres Rubras de Vrichem e Mechur foram recuperadas nos escombros das Muralhas dos Deuses"
+   ],
+   [
+    "138",
+    "---",
+    "Descoberta de rios subterrâneos em",
+    "---"
+   ],
+   [
+    "",
+    "",
+    "Blur e criação de duas novas alas.",
+    ""
+   ],
+   [
+    "146",
+    "---",
+    "---",
+    "Reinicio das atividades comerciais entre as cidades birsas"
+   ],
+   [
+    "150",
+    "---",
+    "",
+    "A rápida prosperidade dos Híctios permite o surgimento das primeiras cidades, cada uma delas independente política e economicamente, mas mantendo um acordo de ajuda militar em caso de necessidade. Surgem as cidades-estado"
+   ],
+   [
+    "",
+    "",
+    "---",
+    ""
+   ],
+   [
+    "165",
+    "---",
+    "---",
+    "Domínio das rotas marítimas pelas Guildas Birsas de Comércio"
+   ],
+   [
+    "173",
+    "---",
+    "---",
+    "Finalizada a construção das últimas alas de Vaaloer"
+   ],
+   [
+    "180",
+    "Fundação de Sadom (Levânia).",
+    "---",
+    "---"
+   ]
+  ]
+ },
+ {
+  "pagina": 88,
+  "titulo": "",
+  "cabecalho": [
+   "194",
+   "Fundação de Runa sobre ruínas",
+   "---",
+   ""
+  ],
+  "linhas": [
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "ancestrais.",
+    "",
+    ""
+   ],
+   [
+    "200",
+    "---",
+    "Primeiros anões do clã Vurbom saem de Blur em busca de condições melhores.",
+    "---"
+   ],
+   [
+    "205",
+    "Chegada dos Moldas ao Vale do Frefo",
+    "---",
+    "---"
+   ],
+   [
+    "212",
+    "Construção de Moldazi",
+    "---",
+    "---"
+   ],
+   [
+    "290",
+    "Nascimento de Sivom, futuro líder",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "dos Moldas.",
+    "",
+    ""
+   ],
+   [
+    "301",
+    "---",
+    "---",
+    "Criação do Conselho Dercam, composto pelos quatro Dercans"
+   ],
+   [
+    "303",
+    "---",
+    "Início das invetidas dos orcos a Blur.",
+    "---"
+   ],
+   [
+    "320",
+    "Sivom reúne seu povo para a guerra no Vale.",
+    "---",
+    "A redescoberta dos 3 discos lunares nas ruínas da antiga cidade capital do reino. O aumento do culto a deusa lunar"
+   ],
+   [
+    "321",
+    "É forjada Sagae, a pacificadora.",
+    "---",
+    "---"
+   ],
+   [
+    "340",
+    "Construção do porto de Muli.",
+    "---",
+    "---"
+   ],
+   [
+    "342",
+    "Surgimento da União das Planícies",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "Ocidentais, ou Plana.",
+    "",
+    ""
+   ],
+   [
+    "344",
+    "Fim da guerra. Queda de Korumba e tomada de Saravos.",
+    "---",
+    "---"
+   ],
+   [
+    "345",
+    "Construção de Saravossa. Sagasta,",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "entronização de Sivom.",
+    "",
+    ""
+   ],
+   [
+    "350",
+    "---",
+    "---",
+    "Expansão rumo ao sul leva ao primeiro contato com povos do deserto. Em troca de caminhos seguros pelo deserto o povo híctio oferece acesso a fontes de água. No entanto alguns quiseram que pela força os povos do deserto fossem subjugados"
+   ],
+   [
+    "351",
+    "Morre Sivom, o rei dos Moldas.",
+    "---",
+    "---"
+   ],
+   [
+    "353",
+    "Calco é coroado rei da Moldânia. Divisão cultural do reino entre a Escola Filosófica de Calco e a Escola de Guerra, localizada em Moldazi.",
+    "Construção da fortaleza de Tar-Neldor e fim das investidas de orcos.",
+    "A vinda de grupos humanos para se estabelecerem na região. Primeiro confrontos e o surgimento dos adoradores das Luas vermelhas"
+   ],
+   [
+    "391",
+    "Morte de Calco e coroação de seu",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "filho, Saverios. Início da Primeira",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "Dinastia.",
+    "",
+    ""
+   ],
+   [
+    "400",
+    "Fundação de Verrogar",
+    "Início do período em que os anões de Blur se isolam completamente do mundo exterior, exceto por algumas relações comerciais.",
+    "Primeiro contato entre os Hictios e os Birsos"
+   ],
+   [
+    "405",
+    "",
+    "---",
+    "A escrita e os costumes bestiais avançam"
+   ],
+   [
+    "",
+    "Fundação de Léom, futura capital de",
+    "",
+    "rapidamente e grande parte das comunidades"
+   ],
+   [
+    "",
+    "",
+    "",
+    "passam a fabricar instrumentos simples e rústicos"
+   ],
+   [
+    "",
+    "Dantsem",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "para seu próprio uso e também para troca, no"
+   ],
+   [
+    "",
+    "",
+    "",
+    "escambo entre as pequenas aldeias bestiais"
+   ],
+   [
+    "407",
+    "---",
+    "---",
+    "O culto as Luas Vermelhas aumenta e várias das antigas cidades são governados por servos do culto. Um grande período sombrio na história Tessaldariana, com sacrifício de humanos recolhidos nas cidades humanas na Península"
+   ],
+   [
+    "420",
+    "Contato com o Império da Levânia e",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "com o reino ancestral de Abadom.",
+    "",
+    ""
+   ],
+   [
+    "423",
+    "Contato com os povos de Runa.",
+    "---",
+    "---"
+   ],
+   [
+    "424",
+    "Contato com tribos da atual Filanti.",
+    "---",
+    "---"
+   ]
+  ]
+ },
+ {
+  "pagina": 89,
+  "titulo": "",
+  "cabecalho": [
+   "425",
+   "Morre Léom, guerra entre as tribos da região do rio Aura",
+   "---",
+   "---"
+  ],
+  "linhas": [
+   [
+    "426",
+    "Contato com os povos da região árida",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "das Cidades-Estados.",
+    "",
+    ""
+   ],
+   [
+    "432",
+    "Contado com os Verrogaris.",
+    "---",
+    "---"
+   ],
+   [
+    "433",
+    "",
+    "---",
+    "Apesar do Conselho Dercam, o poder central é"
+   ],
+   [
+    "",
+    "---",
+    "",
+    "incapaz de manter o controle nas províncias ao sul e"
+   ],
+   [
+    "",
+    "",
+    "",
+    "das áreas mais externas"
+   ],
+   [
+    "440",
+    "Fundação de Dantsem",
+    "---",
+    "---"
+   ],
+   [
+    "468",
+    "---",
+    "---",
+    "Finalizada a cidadela subterrânea Chadizar"
+   ],
+   [
+    "500",
+    "---",
+    "---",
+    "Com o apoio dos radicais, um dos governadores, chamado Anri Nadab, unifica pela força militar as cidades-estado, nascendo assim o Império Híctio"
+   ],
+   [
+    "501",
+    "",
+    "---",
+    "Rumores dos desejos expansionistas do novo"
+   ],
+   [
+    "",
+    "---",
+    "",
+    "império Híctio , leva a uma corrida armamentista"
+   ],
+   [
+    "",
+    "",
+    "",
+    "das cidades-estado birsas"
+   ],
+   [
+    "546",
+    "---",
+    "---",
+    "Servos são enviados para as cidades humanas do império Hictio, sua função é começar a base da nova sociedade secreta Arcondi"
+   ],
+   [
+    "561",
+    "Fim da Primeira Dinastia.",
+    "---",
+    "---"
+   ],
+   [
+    "562",
+    "Tomada da Sagasta e entronização de “Carom de Moldazi”.",
+    "---",
+    "---"
+   ],
+   [
+    "565",
+    "Início da Campanha Militar. Criação",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "do Marco de Plana.",
+    "",
+    ""
+   ],
+   [
+    "567",
+    "Declaração de Guerra aos povos do Denégrio e a Cidade de Runa.",
+    "---",
+    "---"
+   ],
+   [
+    "570",
+    "Mudança da capital de Abadom para",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "Tronum",
+    "",
+    ""
+   ],
+   [
+    "580",
+    "---",
+    "---",
+    "Tentativa de dominação hictia as cidades Birsas. O Império Híctio tenta dominar os bisos, mas a habilidade marítima dos birsos era superior e a invasão foi rechaçada"
+   ],
+   [
+    "585",
+    "Fim da Guerra e o surgimento da",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "Moldânia Inferior.",
+    "",
+    ""
+   ],
+   [
+    "586",
+    "Instituição da Escravidão na Grande Moldânia.",
+    "---",
+    "---"
+   ],
+   [
+    "600",
+    "",
+    "Final do período em que os anões de Blur se isolam completamente do mundo exterior, exceto por algumas relações comerciais.",
+    "As primeiras tropas Hictias comandandas por Anri"
+   ],
+   [
+    "",
+    "",
+    "",
+    "NadabIII netodoprimerioAnriNadab teve"
+   ],
+   [
+    "",
+    "---",
+    "",
+    ", , contato com os clãs de bestiais nômades e percebeu"
+   ],
+   [
+    "",
+    "",
+    "",
+    "o grande potencial que estes tinham como mão-de-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "obra escrava"
+   ],
+   [
+    "612",
+    "---",
+    "Tratados comercias assinados entre os anões e os Sangar, próximo ao Domo de Arminus e os Napóis, nos mangues.",
+    "---"
+   ],
+   [
+    "625",
+    "",
+    "---",
+    "O rei-feiticeiro Danugou entre em contato com o"
+   ],
+   [
+    "",
+    "---",
+    "",
+    "Dercam do clã Treldorcais propondo uma aliança."
+   ],
+   [
+    "",
+    "",
+    "",
+    "Ele é seduzido pela magia de Danugou, o corruptor"
+   ],
+   [
+    "639",
+    "---",
+    "---",
+    "Os poucos bestiais nômades livres ainda corriam pelo território. As incursões cada vez mais freqüentes levaram muitos dos clãs a extinção e as aldeias bestiais foram um dos poucos pontos de segurança que garantiram a sobrevivência desta raça"
+   ],
+   [
+    "650",
+    "",
+    "---",
+    "Primeira rebelião dos bestiais, rapidamente contida."
+   ],
+   [
+    "",
+    "---",
+    "",
+    "Um grupo de embaixadores bestais procurou ajuda"
+   ],
+   [
+    "",
+    "",
+    "",
+    "dos Tessaldarianos. Várias das antigas aldeias foram"
+   ],
+   [
+    "",
+    "",
+    "",
+    "destruídas e estes estavam beirando o extermínio"
+   ]
+  ]
+ },
+ {
+  "pagina": 90,
+  "titulo": "",
+  "cabecalho": [
+   "656",
+   "O Cisma de Saravossa, a Igreja de Selimom se retira da cidade.",
+   "---",
+   "---"
+  ],
+  "linhas": [
+   [
+    "678",
+    "O banimento das Igrejas de Palier e",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "Cambu.",
+    "",
+    ""
+   ],
+   [
+    "690",
+    "---",
+    "---",
+    "Aliança entre Bestiais e Birsos contra os Hictios. Apoio na segunda rebelião Bestial"
+   ],
+   [
+    "709",
+    "",
+    "---",
+    "Os arcondi invocam os bestiais através da magia e"
+   ],
+   [
+    "",
+    "---",
+    "",
+    "estes não podem resistir às ordens de seus antigos"
+   ],
+   [
+    "",
+    "",
+    "",
+    "mestres"
+   ],
+   [
+    "710",
+    "---",
+    "---",
+    "Retorno dos Reis Feiticeiros, os arcondi, aliados aos Tessaldarianos treldorcais aproveitam-se da guerra civil e subjulgam os Império Híctio. Fim do Império Híctio. Nova dominação Arcondi"
+   ],
+   [
+    "750",
+    "",
+    "---",
+    "As cidades-estado birsas são novamente dominadas"
+   ],
+   [
+    "",
+    "---",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "pelos Arcondi"
+   ],
+   [
+    "756",
+    "---",
+    "---",
+    "Mudança na rota para o norte em direção ao Monte Kavadiz"
+   ],
+   [
+    "789",
+    "",
+    "---",
+    "Silzastrels e seus aliados humanos, os paladinos,"
+   ],
+   [
+    "",
+    "---",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "conseguem por fim ao reinado dos arcondi."
+   ],
+   [
+    "800",
+    "---",
+    "---",
+    "Com o objetivo de retornar a harmonia original, surgem no norte as cidades-estados díctineas, a partir da reconstrução das antigas cidades híctias destruídas pelos arcondi. Radicais condenados ao exílio. Começa a caçada aos aliados dos Reis Feiticeiros"
+   ],
+   [
+    "805",
+    "",
+    "---",
+    "Os sobreviventes dos campos de escravos se unem"
+   ],
+   [
+    "",
+    "",
+    "",
+    "formando um grande clã bestial, não mais como um"
+   ],
+   [
+    "",
+    "---",
+    "",
+    "povo nômade ou criaturas selvagens, agora como"
+   ],
+   [
+    "",
+    "",
+    "",
+    "um grande clã, habitando nas colônias"
+   ],
+   [
+    "",
+    "",
+    "",
+    "Tessaldarianas"
+   ],
+   [
+    "812",
+    "---",
+    "---",
+    "Criação do Colégio díctineo de magia"
+   ],
+   [
+    "820",
+    "Construção da Catedral dos Mares,",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "Fundada o Colégio Birso de Magia"
+   ],
+   [
+    "",
+    "em Muli.",
+    "",
+    ""
+   ],
+   [
+    "830",
+    "Transferência da capital de Sivonti de Moldazi para Muli. Golpe de estado e Blator é considerado o deus único da Moldânia.",
+    "---",
+    "---"
+   ],
+   [
+    "850",
+    "",
+    "---",
+    "Radicais se estabelecem ao sul. Início das guerras"
+   ],
+   [
+    "",
+    "---",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "pelo poder entre os radicais"
+   ],
+   [
+    "882",
+    "Fim do Império e Divisão da Grande Moldânia em dois reinos a Moldânia Superior e a Moldânia Inferior. Início da Terceira Dinastia. Independência de Plana. Alvór I assume o trono da Moldânia Superior. Filam de Chats assume o trono da Moldânia Inferior.",
+    "---",
+    "---"
+   ],
+   [
+    "885",
+    "A Moldânia Inferior assina um",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "Tratado de Paz com Verrogar.",
+    "",
+    ""
+   ],
+   [
+    "890",
+    "A Moldânia Inferior reconhece a República de Luna.",
+    "---",
+    "---"
+   ],
+   [
+    "900",
+    "",
+    "Donatar, Filho da Luz, sobe ao trono em Guainbar. E envia expedições em busca de ruínas do antigo Lar.",
+    ""
+   ],
+   [
+    "",
+    "---",
+    "",
+    "---"
+   ],
+   [
+    "920",
+    "---",
+    "---",
+    "Aparição de Aktur a Senaquerib. Início da campanha de unificação"
+   ],
+   [
+    "921",
+    "",
+    "---",
+    "Criação do Colégio Imperial de magia com a"
+   ],
+   [
+    "",
+    "---",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "descoberta da magia transmutadora"
+   ]
+  ]
+ },
+ {
+  "pagina": 91,
+  "titulo": "",
+  "cabecalho": [
+   "922",
+   "---",
+   "---",
+   "Primeiras rebeliões rapidamente aniquiladas e muitos empalamentos"
+  ],
+  "linhas": [
+   [
+    "923",
+    "---",
+    "---",
+    "Surgimento dos primeiros soldados transmutados"
+   ],
+   [
+    "924",
+    "---",
+    "---",
+    "Chegada dos Crinsom e a assinatura do “grande pacto”. E o surgimento do culto a Tanis"
+   ],
+   [
+    "940",
+    "Morte de Filam, mudança de nome do reino da Moldânia para Filanti.",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "Unificação e formação do Império Aktar"
+   ],
+   [
+    "941",
+    "---",
+    "---",
+    "Início da escravização dos bestiais, que são usados como mão de obra escrava pelos Crinsom. Rebelião de bestiais contida pelos Crinsom. Punições severas e diversas mortes"
+   ],
+   [
+    "942",
+    "---",
+    "---",
+    "Expansão do Império Aktar, com a criação das"
+   ],
+   [
+    "",
+    "",
+    "",
+    "demais cidades"
+   ],
+   [
+    "949",
+    "---",
+    "---",
+    "Ruptura dentro do poder e revoltas começam a ocorrer. Os 3 discos lunares são roubados do templo da Lua. Tropas Crinsons participam de ataques as cidade de Ebla e Alakh, auxiliando as tropas de Senaquerib"
+   ],
+   [
+    "951",
+    "---",
+    "---",
+    "O Conselho Dercans consegue depor os Fanáticos"
+   ],
+   [
+    "",
+    "",
+    "",
+    "da Sagrada Aliança e reassumir o poder. Safdar,"
+   ],
+   [
+    "",
+    "",
+    "",
+    "após ser coroado imperador renova o Grande Pacto"
+   ],
+   [
+    "",
+    "",
+    "",
+    "com os Crinsons"
+   ],
+   [
+    "952",
+    "---",
+    "Evam encontrou o oásis de Eudam, nome da floresta que circunda o Domo. Foi batizado de Domo de Arminus, em homenagem ao mago do grupo que passou meses estudando a estrutura. Fundação da colônia de Bismosr.",
+    "Tropas Crinsons participam de ataques as cidade de Nim, Nipor e Husar, auxiliando as tropas de Senaquerib"
+   ],
+   [
+    "959",
+    "---",
+    "---",
+    "Hanzalah, após ser coroado imperador renova o"
+   ],
+   [
+    "",
+    "",
+    "",
+    "Grande Pacto com os Crinsons"
+   ],
+   [
+    "990",
+    "Aza se retira para o norte, onde funda Azanti e constrói Zanta.",
+    "---",
+    "---"
+   ],
+   [
+    "1020",
+    "Fundação da Teocracia de Eredra",
+    "---",
+    "---"
+   ],
+   [
+    "1048",
+    "---",
+    "---",
+    "As tropas do Império Aktar alcançam a Península de Tessaltar. Uma grande batalha dá inicio e apesar do número superior, o império Aktar é obrigado a fugir para não ser aniquilado"
+   ],
+   [
+    "1090",
+    "---",
+    "Tribos orcos da Cadeia Morânica se organizaram sob um forte líder, o orco guerreiro Druai-Rir. Esse orco liderou os povos bárbaros das cadeias Morânicas contra Eldair.",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "1100",
+    "Invasão dos Orcos na região que seria futuramente o reino de Ludgrim. Os Bankdis se preparam para invadir Âmiem.",
+    "---",
+    "---"
+   ],
+   [
+    "1110",
+    "O Clã Bankdis expande sua dominação dentro da Levânia.",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "1112",
+    "---",
+    "Fim da nação élfica. Elfos, homens e meio elfos lutam lado a lado contra invasão dos orcos. Donatar venceu Druai-Rir. Donatar cai em combate vítima de uma flecha envenenada.",
+    "---"
+   ],
+   [
+    "1116",
+    "Expulsão dos Orcos e fundação do reino de Ludgrim",
+    "Fundação do Reino de Ludgrim por humanos e meio-elfos.",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "1135",
+    "Os Bankdis conquistam Sadom, a última cidade da Levânia.",
+    "---",
+    "---"
+   ],
+   [
+    "1140",
+    "Ras'Zoul, filho de Alevos, se torna o",
+    "Anões em Blur recebem noticias da",
+    "---"
+   ]
+  ]
+ },
+ {
+  "pagina": 92,
+  "titulo": "",
+  "cabecalho": [
+   "",
+   "Imperador da Levânia, surgimento da",
+   "Seita e iniciam a construção da fortaleza de Tar",
+   ""
+  ],
+  "linhas": [
+   [
+    "",
+    "Seita e inicia de sua expansão.",
+    "",
+    ""
+   ],
+   [
+    "1145",
+    "Os Bankdis se infiltram em Ludgrim",
+    "Término da construção de Tar-Inciel. Chegada dos primeiros Bankdis em Ludgrim.",
+    "---"
+   ],
+   [
+    "1150",
+    "Os Bankdis viajam para o extremo sul",
+    "Mical primeiro elfo de Siltam a pisar em Lar. Nova invasão de orcos a Siltam.",
+    ""
+   ],
+   [
+    "",
+    "e recrutam tribos selvagens de orcos e",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "orgros e Trols.",
+    "",
+    ""
+   ],
+   [
+    "1157",
+    "A Fúria do Sul O sul cai, vitima da barbárie de monstros e selvagens. (neste ponto eles dominam a Levânia, Eredra, Ludgrim)",
+    "---",
+    "---"
+   ],
+   [
+    "1170",
+    "",
+    "Sobreviventes de Siltam chegam a Lar com notícias sobre a Seita. Eldair é abandonada.",
+    ""
+   ],
+   [
+    "",
+    "---",
+    "",
+    "---"
+   ],
+   [
+    "1173",
+    "---",
+    "Os preparativos para o inicio da dominação dos Elfos Sombrios começa. Um grande exército começa a ser formado.",
+    "---"
+   ],
+   [
+    "1174",
+    "---",
+    "Ataque dos Elfos Sombrios a Lar.",
+    "---"
+   ],
+   [
+    "1190",
+    "Primeira tentativa de invasão Âmiem pelos Bankdis.",
+    "---",
+    "---"
+   ],
+   [
+    "1197",
+    "Os Bankdis se infiltram em Verrogar.",
+    "---",
+    "---"
+   ],
+   [
+    "1200",
+    "A queda dos deuses no sul, e o crescimento da Seita (neste ponto eles dominam também Levânia, Ludgrim, Eredra e Verrogar)",
+    "---",
+    "---"
+   ],
+   [
+    "1220",
+    "Invocação das 13 Portas do Inferno",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "Invasão dos demônios em Tagmar.",
+    "",
+    ""
+   ],
+   [
+    "1224",
+    "União da antiga Grande Moldania na Aliança dos Povos (com exceção de Filanti).",
+    "---",
+    "---"
+   ],
+   [
+    "1232",
+    "Invasão de Dantsem, por Verrogar",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "com o apoio dos Bankdis.",
+    "",
+    ""
+   ],
+   [
+    "1241",
+    "Dantsem se rende aos Verrogaris.",
+    "---",
+    "---"
+   ],
+   [
+    "1242",
+    "",
+    "---",
+    "Sacerdotes tessaldarianos são recebidos nas aldeias"
+   ],
+   [
+    "",
+    "---",
+    "",
+    "e vilas bestiais e trazem o culto da deusa da lua."
+   ],
+   [
+    "",
+    "",
+    "",
+    "Estes são conhecidos como os Aucham Enemor e"
+   ],
+   [
+    "",
+    "",
+    "",
+    "vistos como mensageiros de uma nova fé"
+   ],
+   [
+    "1245",
+    "Invasão de Abadom pelas forças Bankdis vindas de Levânia",
+    "---",
+    "---"
+   ],
+   [
+    "1250",
+    "",
+    "---",
+    "As cidades tessaldarianas são obrigadas a contribuir"
+   ],
+   [
+    "",
+    "",
+    "",
+    "anualmente com mão-de-obra para o império."
+   ],
+   [
+    "",
+    "Invasão de Marana e Âmiem por",
+    "",
+    "Pequenas revoltas são contidas. Uma grande parte"
+   ],
+   [
+    "",
+    "Verrogar.",
+    "",
+    "das tribos de bestiais se converte como a religião"
+   ],
+   [
+    "",
+    "",
+    "",
+    "Tessaldariana e passam a integrar os Adoradores da"
+   ],
+   [
+    "",
+    "",
+    "",
+    "Lua"
+   ],
+   [
+    "1252",
+    "Derrota dos Bankdis em Abadom",
+    "---",
+    "---"
+   ],
+   [
+    "1275",
+    "Segunda invasão de Abadom pelas",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "forças Bankdis",
+    "",
+    ""
+   ],
+   [
+    "1278",
+    "---",
+    "Fundação da última ala em Blur.",
+    "---"
+   ],
+   [
+    "1287",
+    "A Grande Traição acontece em",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "Abadom",
+    "",
+    ""
+   ],
+   [
+    "1289",
+    "Queda de Marana.",
+    "---",
+    "---"
+   ],
+   [
+    "1290",
+    "Filanti se une a Aliança dos Povos.",
+    "---",
+    "---"
+   ]
+  ]
+ },
+ {
+  "pagina": 93,
+  "titulo": "",
+  "cabecalho": [
+   "1291",
+   "---",
+   "---",
+   "Arsupnípal, após ser coroado imperador renova o Grande Pacto com os Crinsons"
+  ],
+  "linhas": [
+   [
+    "1300",
+    "Invasão de Luna pelos Bankdis",
+    "---",
+    "Conquista das cidades-estado birsas vassalas"
+   ],
+   [
+    "1310",
+    "Queda de Luna",
+    "---",
+    "---"
+   ],
+   [
+    "1312",
+    "",
+    "---",
+    "Onda de invasão de caçadores Crinsons na região"
+   ],
+   [
+    "",
+    "Invasão de Runa pelos Bankdis",
+    "",
+    "do litoral da Baia de Tessaldar. Os bestiais"
+   ],
+   [
+    "",
+    "",
+    "",
+    "aprisionados são levados para as minas e os grandes"
+   ],
+   [
+    "",
+    "",
+    "",
+    "festivais a deusa Tanis"
+   ],
+   [
+    "1340",
+    "Tronum, a capital de Abadom, cai sobre o poder Bankdis",
+    "---",
+    "---"
+   ],
+   [
+    "1342",
+    "Invocação da Besta Infernal, queda de",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "Runa",
+    "",
+    ""
+   ],
+   [
+    "1347",
+    "Invasão de Plana pelos Bankdis.",
+    "---",
+    "---"
+   ],
+   [
+    "1348",
+    "Invasão de Filanti pelos Bankdis.",
+    "---",
+    "---"
+   ],
+   [
+    "1350",
+    "---",
+    "---",
+    "Tentativa de invasão das cidades-estado díctineas rechaçado"
+   ],
+   [
+    "1365",
+    "Fundação de Acordo",
+    "---",
+    "---"
+   ],
+   [
+    "1389",
+    "3ª tentativa de invasão de Âmiem",
+    "---",
+    "---"
+   ],
+   [
+    "1390",
+    "Trégua entre os Senhores Infernais.",
+    "Início do Levante dos Mortos",
+    ""
+   ],
+   [
+    "",
+    "Morte de Alvór XI da Moldânia. Os",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "demonistas conseguem invadir",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Âmiem.",
+    "",
+    ""
+   ],
+   [
+    "1391",
+    "Fuga de Malim e corajosos aventureiros para Acordo. Plana é subjugada ao poder demonista.",
+    "---",
+    "---"
+   ],
+   [
+    "1392",
+    "A aparição do Grande Sábio.",
+    "---",
+    "---"
+   ],
+   [
+    "1393",
+    "Inicio da Jornada pela Unificação.",
+    "---",
+    "---"
+   ],
+   [
+    "1402",
+    "Morrigalti é vencido em Âmiem, ele é",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "o 1º Príncipe do Inferno derrotado.",
+    "",
+    ""
+   ],
+   [
+    "1403",
+    "Batalha dos Mil Mártires (em Azanti)",
+    "---",
+    "---"
+   ],
+   [
+    "1405",
+    "Unificação. A Batalha Final acontece",
+    "Final do Levante dos Mortos",
+    ""
+   ],
+   [
+    "",
+    "e se dá a Revoada dos Demônios",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "(expulsão)",
+    "",
+    ""
+   ],
+   [
+    "1406",
+    "O Norte se liberta da dominação Bankdi, Filanti assume o controle de Azanti",
+    "---",
+    "---"
+   ],
+   [
+    "1407",
+    "O Sul se Liberta da Dominação",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "bankdi",
+    "",
+    ""
+   ],
+   [
+    "1420",
+    "Invasão dos Dragões em Abadom",
+    "---",
+    "---"
+   ],
+   [
+    "1449",
+    "Morte do Mais Sábio",
+    "---",
+    "---"
+   ],
+   [
+    "1450",
+    "Fim da Unificação",
+    "---",
+    "---"
+   ],
+   [
+    "1451",
+    "Grande parte das nações, começando",
+    "---",
+    ""
+   ],
+   [
+    "",
+    "por Verrogar, declararam sua",
+    "",
+    "---"
+   ],
+   [
+    "",
+    "independência de Saravossa.",
+    "",
+    ""
+   ],
+   [
+    "1452",
+    "A Moldania se separa em duas nações, Calco e Conti.",
+    "---",
+    "---"
+   ],
+   [
+    "1457",
+    "",
+    "Reaproximação de Lar a nações vizinhas, principalmente Âmiem e Ludgrim.",
+    ""
+   ],
+   [
+    "",
+    "---",
+    "",
+    "---"
+   ],
+   [
+    "1468",
+    "Fundação da Magocracia de Portis",
+    "---",
+    "---"
+   ],
+   [
+    "1476",
+    "---",
+    "Sai a expedição de Edil Nargo.",
+    "---"
+   ]
+  ]
+ },
+ {
+  "pagina": 94,
+  "titulo": "",
+  "cabecalho": [
+   "1478",
+   "---",
+   "---",
+   "Sarktom, após ser coroado imperador renova o Grande Pacto com os Crinsons"
+  ],
+  "linhas": [
+   [
+    "",
+    "---",
+    "Chegada da expedição e começa a",
+    "---"
+   ],
+   [
+    "1480",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "construção do forte estrela do mar.",
+    ""
+   ],
+   [
+    "1483",
+    "---",
+    "Os humanos travam contato com os Napois.",
+    "---"
+   ],
+   [
+    "",
+    "---",
+    "",
+    "Derrota de Sarktom, imperador de Aktar, pelas cidades-estado birsas do sul, na Batalha de Oscamad"
+   ],
+   [
+    "1485",
+    "",
+    "---",
+    ""
+   ],
+   [
+    "1486",
+    "---",
+    "---",
+    "Assassinato de Sarktom por Banípal, meio-irmão de Assur, filho de Sarktom"
+   ],
+   [
+    "",
+    "---",
+    "",
+    "Assur combate, derrota e esfola seu meio-irmão Banípal"
+   ],
+   [
+    "1487",
+    "",
+    "---",
+    ""
+   ],
+   [
+    "1488",
+    "---",
+    "Ocorre motim e Colizei Prada foge com um navio, forte é atacado e destruído por Sekbets e Elfos Sombrios.",
+    "Assur ascende ao trono como novo Imperador Aktar e renova o Grande Pacto com os Crinsons"
+   ],
+   [
+    "",
+    "---",
+    "Os humanos são presos pelos Sekbete e",
+    "---"
+   ],
+   [
+    "1489",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "Elfos Sombrios.",
+    ""
+   ],
+   [
+    "1490",
+    "---",
+    "---",
+    "Últimas rebeliões oligarcas contidas por Assur"
+   ],
+   [
+    "1491",
+    "---",
+    "Edil vence o Labirinto.",
+    "---"
+   ],
+   [
+    "1492",
+    "---",
+    "---",
+    "Submissão das cidades-estado birsas do sul por Assur"
+   ],
+   [
+    "",
+    "---",
+    "Uno é fundada e os humanos travam",
+    "---"
+   ],
+   [
+    "1494",
+    "",
+    "contato com os Gouras e os Mortos",
+    ""
+   ],
+   [
+    "",
+    "",
+    "vivos.",
+    ""
+   ],
+   [
+    "1495",
+    "Inicio da guerra entre Verrogar e Dantsem, quando Verrogar conquista um acesso ao mar.",
+    "---",
+    "---"
+   ],
+   [
+    "1496",
+    "---",
+    "Reconstruído o forte estrela do mar",
+    "---"
+   ],
+   [
+    "1498",
+    "---",
+    "---",
+    "Nova tentativa fracassada de invasão do Império Aktar às cidades-estado dictíneas. Tiuz, filho de Assur é capturado por Asana"
+   ],
+   [
+    "",
+    "---",
+    "Chega o barco de Adonias e é forjada a",
+    "Assur rechaça rebeliões das Cidades-estado Birsas e de uma tentativa de golpe por oligarcas aktares"
+   ],
+   [
+    "1499",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "aliança entre Adonias e Edil",
+    ""
+   ],
+   [
+    "1500",
+    "Dias atuais",
+    "Dias atuais",
+    "Dias atuais"
+   ]
+  ]
+ }
+]

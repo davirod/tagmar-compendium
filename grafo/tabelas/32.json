@@ -1,0 +1,388 @@
+[
+ {
+  "pagina": 8,
+  "titulo": "O Mestre do Jogo deverá agir da seguinte forma:",
+  "cabecalho": [
+   "Tabela de Preços da Taberna",
+   "Preço"
+  ],
+  "linhas": [
+   [
+    "Quarto simples",
+    "4 m.c."
+   ],
+   [
+    "Quarto casal",
+    "1 m.p."
+   ],
+   [
+    "Quarto casal luxo",
+    "3 m.p."
+   ],
+   [
+    "Caneca de vinho de Tória",
+    "1 m.c."
+   ],
+   [
+    "Caneca de vinho de Conti",
+    "2 m.c."
+   ],
+   [
+    "Jarra de vinho de Tória",
+    "7 m.c."
+   ],
+   [
+    "Jarra de vinho de Conti",
+    "1 m.p."
+   ],
+   [
+    "Prato feito",
+    "2 m.c."
+   ],
+   [
+    "Refeição simples",
+    "2 m.c."
+   ],
+   [
+    "Refeição completa",
+    "6 m.c."
+   ],
+   [
+    "Provisões para uma semana",
+    "2 m.p."
+   ]
+  ]
+ },
+ {
+  "pagina": 22,
+  "titulo": "observação de sua aproximação e facilitar as Ações Furtivas.",
+  "cabecalho": [
+   "Horário",
+   "",
+   "Local",
+   "",
+   "Ações Furtivas",
+   "",
+   "Usar os Sentidos",
+   ""
+  ],
+  "linhas": [
+   [
+    "Dia",
+    "",
+    "Clareira",
+    "",
+    "Impossível",
+    "",
+    "Rotineira",
+    ""
+   ],
+   [
+    "",
+    "",
+    "Floresta",
+    "",
+    "Média",
+    "",
+    "Média",
+    ""
+   ],
+   [
+    "Noite",
+    "",
+    "Clareira",
+    "",
+    "Difícil",
+    "",
+    "Fácil",
+    ""
+   ],
+   [
+    "",
+    "",
+    "Floresta",
+    "",
+    "Fácil",
+    "",
+    "Difícil",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 33,
+  "titulo": "Lista de PDM e Criaturas",
+  "cabecalho": [
+   "Nome",
+   "Est",
+   "Def",
+   "EF",
+   "EH",
+   "Tipo de Ataque",
+   "L",
+   "M",
+   "P",
+   "100",
+   "75",
+   "50",
+   "25",
+   "RF",
+   "RM",
+   "Moral"
+  ],
+  "linhas": [
+   [
+    "Soldados (milícia)",
+    "2",
+    "L5(L2)",
+    "40",
+    "28",
+    "Espada",
+    "7",
+    "4",
+    "1",
+    "18",
+    "14",
+    "10",
+    "6",
+    "2",
+    "2",
+    "3"
+   ],
+   [
+    "Arqueiros (milícia)",
+    "2",
+    "L5(L2)",
+    "36",
+    "28",
+    "Arco de Guerra",
+    "2",
+    "3",
+    "4",
+    "22",
+    "17",
+    "12",
+    "7",
+    "2",
+    "2",
+    "3"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Espada",
+    "7",
+    "4",
+    "1",
+    "18",
+    "14",
+    "10",
+    "6",
+    "2",
+    "",
+    ""
+   ],
+   [
+    "Guardas",
+    "2",
+    "L5(L2)",
+    "36",
+    "28",
+    "Lança de Guarda",
+    "6",
+    "4",
+    "2",
+    "18",
+    "14",
+    "10",
+    "6",
+    "2",
+    "2",
+    "3"
+   ],
+   [
+    "Sentinelas",
+    "2",
+    "M4(M1)",
+    "42",
+    "28",
+    "Arco de Guerra",
+    "2",
+    "3",
+    "4",
+    "22",
+    "17",
+    "12",
+    "7",
+    "2",
+    "2",
+    "4"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Espada",
+    "7",
+    "4",
+    "1",
+    "18",
+    "14",
+    "10",
+    "6",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Tenente da guarda",
+    "3",
+    "M4(M2)",
+    "43",
+    "37",
+    "Espada de Mão e Meia",
+    "6",
+    "6",
+    "8",
+    "23",
+    "18",
+    "13",
+    "8",
+    "3",
+    "3",
+    "6"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Combate Desarmado",
+    "10",
+    "6",
+    "3",
+    "7",
+    "6",
+    "5",
+    "4",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Cultistas",
+    "2",
+    "L0",
+    "13",
+    "5",
+    "Cajado",
+    "3",
+    "0",
+    "-2",
+    "8",
+    "6",
+    "4",
+    "2",
+    "1",
+    "1",
+    "3"
+   ],
+   [
+    "Aranha Gigante",
+    "4",
+    "L2",
+    "16",
+    "56",
+    "Picada",
+    "7",
+    "5",
+    "1",
+    "24",
+    "19",
+    "14",
+    "9",
+    "4",
+    "4",
+    "3"
+   ],
+   [
+    "Cão Comum",
+    "1",
+    "L2",
+    "8",
+    "0",
+    "Mordida",
+    "4",
+    "3",
+    "2",
+    "9",
+    "7",
+    "5",
+    "3",
+    "1",
+    "1",
+    "1"
+   ],
+   [
+    "Mastim Infernal",
+    "3",
+    "L2",
+    "15",
+    "24",
+    "Hálito Flamejante",
+    "5",
+    "5",
+    "5",
+    "13",
+    "10",
+    "7",
+    "4",
+    "4",
+    "4",
+    "5"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Mordida",
+    "6",
+    "5",
+    "4",
+    "13",
+    "10",
+    "7",
+    "4",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Zumbi Consciente",
+    "4",
+    "L1",
+    "18",
+    "32",
+    "Mordida",
+    "6",
+    "5",
+    "4",
+    "15",
+    "12",
+    "9",
+    "6",
+    "5",
+    "5",
+    "6"
+   ]
+  ]
+ }
+]

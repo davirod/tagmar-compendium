@@ -1,0 +1,1943 @@
+[
+ {
+  "pagina": 4,
+  "titulo": "",
+  "cabecalho": [
+   "1",
+   "Sumário Introdução 8"
+  ],
+  "linhas": [
+   [
+    "2",
+    "1.1 Como você pode Ajudar no Projeto Tagmar .......................................................................... 8 As Profissões e as Magias 10"
+   ],
+   [
+    "3",
+    "2.1 Rastreadores ............................................................................................................ 10 As Trilhas............................................................................................................... 10 2.2 Bardos ................................................................................................................... 12 As Confrarias ......................................................................................................... 12 2.3 Sacerdotes ............................................................................................................... 15 Ordens .................................................................................................................. 15 2.4 Magos .................................................................................................................... 18 2.5 Colégios .................................................................................................................. 18 Colégio Alquímico ................................................................................................... 18 Colégio do Conhecimento ......................................................................................... 18 Colégio Elemental ................................................................................................... 19 Colégio das Ilusões .................................................................................................. 19 Colégio Naturalista .................................................................................................. 19 Colégio Necromântico.............................................................................................. 19 Descrição das Magias 22 Abrigo .................................................................................................................. 22 Adestramento ......................................................................................................... 23 Aeroataque ............................................................................................................ 24 Aeromanipulação .................................................................................................... 24 Alucinação ............................................................................................................. 25 Amizade ................................................................................................................26 Análise ..................................................................................................................26 Animação Metálica .................................................................................................. 27 Animação Vegetal................................................................................................... 28 Anulação Mística .....................................................................................................29 Apelo ................................................................................................................... 30 Aprimorar Habilidades ........................................................................................... 30 Área de Paz ............................................................................................................ 31 Armadilha .............................................................................................................. 31 Armadilha Natural .................................................................................................. 32 Armadura Elemental................................................................................................ 33 Armadura Natural ................................................................................................... 33 Arqueirismo ........................................................................................................... 33 Assimilação ............................................................................................................ 34 Assombração .......................................................................................................... 35 Ataque Impetuoso ................................................................................................... 36 Ataque Térmico ...................................................................................................... 36 Ato Falho ............................................................................................................... 37 Aura ameaçadora .................................................................................................... 38 Aura Divina ............................................................................................................ 38 Aura Emocional ...................................................................................................... 39 Aura Mágica .......................................................................................................... 40 Ausência ............................................................................................................... 40 Auxílio Incerto ........................................................................................................ 41 Auxílio Natural ....................................................................................................... 43 Avaliação ............................................................................................................... 43 Azar ...................................................................................................................... 44 Barreira Mística ...................................................................................................... 45 Bênção .................................................................................................................. 46 Bênção Selvagem .................................................................................................... 46 Biogerminação ....................................................................................................... 47 Bloqueio ................................................................................................................48 Boato ....................................................................................................................48 Bola de Fogo ........................................................................................................... 49 Bote ...................................................................................................................... 49 Bravura ................................................................................................................ 50 Caçada Marcada ..................................................................................................... 51 Campo Abençoado .................................................................................................. 51"
+   ]
+  ]
+ },
+ {
+  "pagina": 11,
+  "titulo": "2 As Profissões e as Magias",
+  "cabecalho": [
+   "Rastreadores",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Abrigo",
+    "1",
+    "Elo Animal",
+    "2"
+   ],
+   [
+    "Adestramento",
+    "1",
+    "Força Mútua",
+    "2"
+   ],
+   [
+    "Aprimorar Habilidades",
+    "2",
+    "Habilidade Animal",
+    "2"
+   ],
+   [
+    "Arqueirismo",
+    "2",
+    "Proteção Animal",
+    "2"
+   ],
+   [
+    "Camuflagem",
+    "1",
+    "Rastreamento",
+    "2"
+   ],
+   [
+    "Despistamento",
+    "1",
+    "Resistência",
+    "2"
+   ],
+   [
+    "Dominação Animal",
+    "1",
+    "Visão Animal",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 12,
+  "titulo": "lado.",
+  "cabecalho": [
+   "",
+   "Caçadores",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    "",
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "Armadilha Natural",
+    "",
+    "",
+    "1",
+    "",
+    "",
+    "Garras",
+    "",
+    "",
+    "1",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Arqueirismo",
+    "",
+    "",
+    "1",
+    "",
+    "",
+    "Intuição",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Benção Selvagem",
+    "",
+    "",
+    "2",
+    "",
+    "",
+    "Olhar do Predador",
+    "",
+    "",
+    "1",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Bote",
+    "",
+    "",
+    "2",
+    "",
+    "",
+    "Rastreamento",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Caçada Marcada",
+    "",
+    "",
+    "2",
+    "",
+    "",
+    "Vigília",
+    "",
+    "",
+    "1",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Destreza Animal",
+    "",
+    "",
+    "2",
+    "",
+    "",
+    "Visão de Cena",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Faro",
+    "",
+    "",
+    "2",
+    "",
+    "",
+    "Visão Térmica",
+    "",
+    "",
+    "2",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 12,
+  "titulo": "Florestais.",
+  "cabecalho": [
+   "",
+   "Guardiões",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    "",
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "Benção Selvagem",
+    "",
+    "",
+    "2",
+    "",
+    "",
+    "Mimetismo Animal",
+    "",
+    "",
+    "1",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Convocação Animal",
+    "",
+    "",
+    "1",
+    "",
+    "",
+    "Pele de Arvore",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Destreza Animal",
+    "",
+    "",
+    "2",
+    "",
+    "",
+    "Proteção Natural",
+    "",
+    "",
+    "2",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Força Mútua",
+    "",
+    "",
+    "1",
+    "",
+    "",
+    "Sentido Natural",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Habilidade Animal",
+    "",
+    "",
+    "1",
+    "",
+    "",
+    "Vigília",
+    "",
+    "",
+    "1",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Herbologia",
+    "",
+    "",
+    "1",
+    "",
+    "",
+    "Vínculo Vital",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Licantropia Lupina",
+    "",
+    "",
+    "2",
+    "",
+    "",
+    "Visão de Cena",
+    "",
+    "",
+    "1",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 12,
+  "titulo": "de suas explorações.",
+  "cabecalho": [
+   "",
+   "Exploradores",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    "",
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "Aprimorar",
+    "",
+    "",
+    "1",
+    "",
+    "",
+    "Habilidade Animal",
+    "",
+    "",
+    "1",
+    "",
+    ""
+   ],
+   [
+    "",
+    "bilid d Conhecimento",
+    "",
+    "",
+    "2",
+    "",
+    "",
+    "Intuição",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "i í i Conhecimento",
+    "",
+    "",
+    "1",
+    "",
+    "",
+    "Lendas",
+    "",
+    "",
+    "1",
+    "",
+    ""
+   ],
+   [
+    "",
+    "N l Deslocamento Natural",
+    "",
+    "",
+    "1",
+    "",
+    "",
+    "Orientação",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Destreza Animal",
+    "",
+    "",
+    "2",
+    "",
+    "",
+    "Proteção Natural",
+    "",
+    "",
+    "2",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Detecção de Magia",
+    "",
+    "",
+    "2",
+    "",
+    "",
+    "Sentido Natural",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Faro",
+    "",
+    "",
+    "1",
+    "",
+    "",
+    "Visão de Cena",
+    "",
+    "",
+    "2",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 13,
+  "titulo": "2.2 Bardos",
+  "cabecalho": [
+   "Bardos (lista Básica)",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Amizade",
+    "3",
+    "Linguagem",
+    "2"
+   ],
+   [
+    "Canção do Animo",
+    "2",
+    "Memorização",
+    "1"
+   ],
+   [
+    "Distração",
+    "1",
+    "Modificar Espírito",
+    "2"
+   ],
+   [
+    "Empatia",
+    "1",
+    "Sedução",
+    "1"
+   ],
+   [
+    "Escrita",
+    "1",
+    "Silêncio",
+    "2"
+   ],
+   [
+    "Lendas",
+    "1",
+    "Ventriloquismo",
+    "1"
+   ]
+  ]
+ },
+ {
+  "pagina": 13,
+  "titulo": "estar em condições de falar e/ou cantar.",
+  "cabecalho": [
+   "Arautos",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Ausência",
+    "2",
+    "Identificação",
+    "2"
+   ],
+   [
+    "Boato",
+    "3",
+    "Leitura Labial",
+    "2"
+   ],
+   [
+    "Contatos musicais",
+    "1",
+    "Manipular Confiança",
+    "2"
+   ],
+   [
+    "Detectar Intenção",
+    "2",
+    "Motivação",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 13,
+  "titulo": "principal objeto de estudo.",
+  "cabecalho": [
+   "Artistas",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Aura Ameaçadora",
+    "2",
+    "Fascínio",
+    "2"
+   ],
+   [
+    "Canção de Alento",
+    "2",
+    "Malabarismo",
+    "1"
+   ],
+   [
+    "Canção do Sono",
+    "3",
+    "Ruído",
+    "2"
+   ],
+   [
+    "Canção do Tormento",
+    "2",
+    "Tensão",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 13,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Eruditos",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Aura Emocional",
+    "2",
+    "Leitura",
+    "1"
+   ],
+   [
+    "Conhecimento",
+    "2",
+    "Leitura de Hábitos",
+    "2"
+   ],
+   [
+    "Convivência",
+    "2",
+    "Lenda Viva",
+    "2"
+   ],
+   [
+    "Criptograma Místico",
+    "2",
+    "Perspicácia",
+    "3"
+   ]
+  ]
+ },
+ {
+  "pagina": 16,
+  "titulo": "",
+  "cabecalho": [
+   "Milagres comuns a todos os sacerdotes",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Apelo",
+    "2",
+    "Ordens",
+    "1"
+   ],
+   [
+    "Bênção",
+    "2",
+    "Quebra de Encantos",
+    "1"
+   ],
+   [
+    "Curas Físicas",
+    "2",
+    "Recuperação Física",
+    "2"
+   ],
+   [
+    "Curas Heroicas",
+    "2",
+    "Regeneração",
+    "2"
+   ],
+   [
+    "Detecção de Magia",
+    "1",
+    "Resistência",
+    "2"
+   ],
+   [
+    "Esconjuração",
+    "1",
+    "Ressurreição",
+    "2"
+   ],
+   [
+    "Maldições",
+    "1",
+    "Sagração",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 17,
+  "titulo": "",
+  "cabecalho": [
+   "Blator",
+   "",
+   "",
+   "",
+   "",
+   "Cambu",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo",
+    "",
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Bênção",
+    "1",
+    "Degeneração Física",
+    "1",
+    "",
+    "Avaliação",
+    "1",
+    "Lendas",
+    "1"
+   ],
+   [
+    "Bravura",
+    "1",
+    "Força Sagrada",
+    "2",
+    "",
+    "Corrente",
+    "2",
+    "Linguagem",
+    "1"
+   ],
+   [
+    "Convocação",
+    "1",
+    "Forçar Disputa",
+    "1",
+    "",
+    "Curas Espirituais",
+    "2",
+    "Modificar Espírito",
+    "2"
+   ],
+   [
+    "Corrente",
+    "2",
+    "Ira Divina",
+    "2",
+    "",
+    "Curas Físicas",
+    "1",
+    "Ressurreição",
+    "1"
+   ],
+   [
+    "Covardia",
+    "2",
+    "Relâmpagos",
+    "2",
+    "",
+    "Detectar Intenção",
+    "2",
+    "Runas",
+    "1"
+   ],
+   [
+    "Curas Heroicas",
+    "1",
+    "Velocidade",
+    "2",
+    "",
+    "Empatia",
+    "1",
+    "Santuário Natural",
+    "1"
+   ],
+   [
+    "Dádivas da Guerra",
+    "1",
+    "Visão de Batalhas",
+    "1",
+    "",
+    "Ira Divina",
+    "2",
+    "Sexto Sentido",
+    "2"
+   ],
+   [
+    "Crezir",
+    "",
+    "",
+    "",
+    "",
+    "Crizagom",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo",
+    "",
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Ataque Impetuoso",
+    "2",
+    "Degeneração Física",
+    "1",
+    "",
+    "Bênção",
+    "1",
+    "Dádivas da Guerra",
+    "1"
+   ],
+   [
+    "Bênção",
+    "1",
+    "Forçar Disputa",
+    "1",
+    "",
+    "Bravura",
+    "1",
+    "Ira Divina",
+    "2"
+   ],
+   [
+    "Bravura",
+    "1",
+    "Ira Divina",
+    "2",
+    "",
+    "Cobertura",
+    "1",
+    "Presença",
+    "2"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Intimidadora",
+    ""
+   ],
+   [
+    "Convocação",
+    "1",
+    "Marca da Morte",
+    "1",
+    "",
+    "Convocação",
+    "1",
+    "Proteção Divina",
+    "1"
+   ],
+   [
+    "Corrente",
+    "2",
+    "Relâmpagos",
+    "2",
+    "",
+    "Coordenação",
+    "2",
+    "Relâmpagos",
+    "2"
+   ],
+   [
+    "Curas Heroicas",
+    "1",
+    "Ritual de Sangue",
+    "2",
+    "",
+    "Corrente",
+    "2",
+    "Velocidade",
+    "2"
+   ],
+   [
+    "Dádivas da Guerra",
+    "1",
+    "Velocidade",
+    "2",
+    "",
+    "Curas Heroicas",
+    "1",
+    "Vigor",
+    "1"
+   ]
+  ]
+ },
+ {
+  "pagina": 17,
+  "titulo": "Intimidadora",
+  "cabecalho": [
+   "Cruine",
+   "",
+   "",
+   "",
+   "",
+   "Ganis",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo",
+    "",
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Aura Divina",
+    "1",
+    "Necropotência",
+    "2",
+    "",
+    "Auxílio Natural",
+    "2",
+    "Hidrotolerância",
+    "1"
+   ],
+   [
+    "Corrente",
+    "2",
+    "Piroproteção",
+    "2",
+    "",
+    "Comunhão Natural",
+    "2",
+    "Ira Divina",
+    "2"
+   ],
+   [
+    "Curas Espirituais",
+    "2",
+    "Proteção Divina",
+    "1",
+    "",
+    "Controle Climático",
+    "2",
+    "Purificação",
+    "1"
+   ],
+   [
+    "Ira Divina",
+    "2",
+    "Resistência",
+    "1",
+    "",
+    "Corrente",
+    "2",
+    "Recuperação Física",
+    "1"
+   ],
+   [
+    "Lâmina de Luz",
+    "1",
+    "Ressurreição",
+    "1",
+    "",
+    "Curas Espirituais",
+    "1",
+    "Regeneração",
+    "1"
+   ],
+   [
+    "Manipulação de Luz",
+    "1",
+    "Sexto Sentido",
+    "1",
+    "",
+    "Forma Fluida",
+    "1",
+    "Relâmpagos",
+    "1"
+   ],
+   [
+    "Necroconhecimento",
+    "1",
+    "Velocidade",
+    "2",
+    "",
+    "Hidromanipulação",
+    "2",
+    "Ser de Água",
+    "1"
+   ]
+  ]
+ },
+ {
+  "pagina": 17,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Lena",
+   "",
+   "",
+   "",
+   "",
+   "Maira",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo",
+    "",
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Corrente",
+    "2",
+    "Modificar Espírito",
+    "2",
+    "",
+    "Auxílio Natural",
+    "2",
+    "Ira Divina",
+    "2"
+   ],
+   [
+    "Curas Espirituais",
+    "1",
+    "Primor",
+    "2",
+    "",
+    "Campo abençoado",
+    "1",
+    "Purificação",
+    "1"
+   ],
+   [
+    "Detectar Intenção",
+    "2",
+    "Purificação",
+    "1",
+    "",
+    "Comunhão Natural",
+    "1",
+    "Relâmpagos",
+    "1"
+   ],
+   [
+    "Elo Empático",
+    "1",
+    "Recuperação Física",
+    "1",
+    "",
+    "Controle Climático",
+    "2",
+    "Ressurreição",
+    "1"
+   ],
+   [
+    "Empatia",
+    "1",
+    "Regeneração",
+    "1",
+    "",
+    "Corrente",
+    "2",
+    "Santuário Natural",
+    "2"
+   ],
+   [
+    "Esplendor",
+    "2",
+    "Restauração",
+    "1",
+    "",
+    "Curas Espirituais",
+    "1",
+    "Transformação Metálica [Mon]",
+    "1"
+   ],
+   [
+    "Ira Divina",
+    "2",
+    "Sedução",
+    "1",
+    "",
+    "Curas Físicas",
+    "1",
+    "Unidade",
+    "1"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Natural [Vet]",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Elo Animal [Nil]",
+    "1",
+    "Visão Noturna",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 18,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Sevides",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "Magia",
+    "",
+    "",
+    "Custo"
+   ],
+   [
+    "Animação Vegetal",
+    "",
+    "",
+    "1",
+    "Curas Físicas",
+    "",
+    "",
+    "1"
+   ],
+   [
+    "",
+    "Auxílio Natural",
+    "",
+    "1",
+    "",
+    "Geomanipulação",
+    "",
+    "1"
+   ],
+   [
+    "Bênção",
+    "",
+    "",
+    "1",
+    "Ira Divina",
+    "",
+    "",
+    "2"
+   ],
+   [
+    "",
+    "Campo abençoado",
+    "",
+    "1",
+    "",
+    "Purificação",
+    "",
+    "1"
+   ],
+   [
+    "Controle Climático",
+    "",
+    "",
+    "2",
+    "Santuário Natural",
+    "",
+    "",
+    "2"
+   ],
+   [
+    "",
+    "Corrente",
+    "",
+    "2",
+    "",
+    "Serenidade",
+    "",
+    "2"
+   ],
+   [
+    "Curas Espirituais",
+    "",
+    "",
+    "1",
+    "Sexto Sentido",
+    "",
+    "",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 18,
+  "titulo": "",
+  "cabecalho": [
+   "Palier",
+   "",
+   "",
+   "",
+   "",
+   "Parom",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo",
+    "",
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Anulação Mística",
+    "2",
+    "Manipulação de Luz",
+    "1",
+    "",
+    "Avaliação",
+    "1",
+    "Ira Divina",
+    "2"
+   ],
+   [
+    "Corrente",
+    "2",
+    "Proteção Mental",
+    "2",
+    "",
+    "Conjurar objetos",
+    "1",
+    "Onda Destrutiva",
+    "2"
+   ],
+   [
+    "Curas Espirituais",
+    "1",
+    "Ressurreição",
+    "1",
+    "",
+    "Controle Mecânico",
+    "2",
+    "Relâmpagos",
+    "2"
+   ],
+   [
+    "Fogo Divino",
+    "2",
+    "Restauração",
+    "1",
+    "",
+    "Corrente",
+    "1",
+    "Ressurreição",
+    "1"
+   ],
+   [
+    "Ira Divina",
+    "2",
+    "Runas",
+    "2",
+    "",
+    "Fabricação Divina",
+    "2",
+    "Restauração",
+    "1"
+   ],
+   [
+    "Leitura",
+    "1",
+    "Sagração",
+    "1",
+    "",
+    "Forma de Pedra",
+    "1",
+    "Runas",
+    "1"
+   ],
+   [
+    "Lendas",
+    "1",
+    "Sexto Sentido",
+    "1",
+    "",
+    "Ícone Sagrado",
+    "2",
+    "Sagração",
+    "1"
+   ],
+   [
+    "Plandis",
+    "",
+    "",
+    "",
+    "",
+    "Selimom",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo",
+    "",
+    "Magia",
+    "Custo",
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Ato Falho",
+    "1",
+    "Ira Divina",
+    "1",
+    "",
+    "Área de Paz",
+    "1",
+    "Proteção Divina",
+    "2"
+   ],
+   [
+    "Auxílio Incerto",
+    "2",
+    "Modificar Espírito",
+    "1",
+    "",
+    "Cobertura",
+    "2",
+    "Purificação",
+    "1"
+   ],
+   [
+    "Azar",
+    "1",
+    "Obstinação",
+    "2",
+    "",
+    "Comando de Paz",
+    "1",
+    "Ressurreição",
+    "1"
+   ],
+   [
+    "Convocação",
+    "1",
+    "Previsibilidade",
+    "1",
+    "",
+    "Corrente",
+    "2",
+    "Restauração",
+    "1"
+   ],
+   [
+    "Corrente",
+    "2",
+    "Relâmpagos",
+    "2",
+    "",
+    "Curas Espirituais",
+    "1",
+    "Sacrifício",
+    "2"
+   ],
+   [
+    "Curas Espirituais",
+    "2",
+    "Resistência",
+    "1",
+    "",
+    "Curas Físicas",
+    "1",
+    "Serenidade",
+    "2"
+   ],
+   [
+    "Curas Heroicas",
+    "1",
+    "Sorte",
+    "2",
+    "",
+    "Escudo Protetor",
+    "2",
+    "Vigor",
+    "1"
+   ]
+  ]
+ },
+ {
+  "pagina": 19,
+  "titulo": "",
+  "cabecalho": [
+   "Nome",
+   "Custo",
+   "Nome",
+   "Custo"
+  ],
+  "linhas": [
+   [
+    "Amizade",
+    "2",
+    "Manipulação de Luz",
+    "1"
+   ],
+   [
+    "Análise",
+    "1",
+    "Mutação",
+    "2"
+   ],
+   [
+    "Bola de Fogo",
+    "2",
+    "Quebra de Encantos",
+    "2"
+   ],
+   [
+    "Contatos Mentais",
+    "1",
+    "Raio Elétrico",
+    "2"
+   ],
+   [
+    "Desintegração",
+    "2",
+    "Sono",
+    "1"
+   ],
+   [
+    "Detecção de Magia",
+    "2",
+    "Telecinese",
+    "1"
+   ],
+   [
+    "Invisibilidade",
+    "2",
+    "Transformação",
+    "2"
+   ],
+   [
+    "Levitação",
+    "1",
+    "Transporte",
+    "2"
+   ],
+   [
+    "",
+    "",
+    "Dimensional",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 21,
+  "titulo": "",
+  "cabecalho": [
+   "",
+   "Elemental",
+   "",
+   "",
+   "",
+   "",
+   "Necromântico",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Nome",
+    "Custo",
+    "Nome",
+    "Custo",
+    "",
+    "Nome",
+    "Custo",
+    "Nome",
+    "Custo"
+   ],
+   [
+    "Aeroataque",
+    "1",
+    "Elemental da Terra",
+    "1",
+    "",
+    "Assombração",
+    "1",
+    "Mutação",
+    "1"
+   ],
+   [
+    "Aeromanipulação",
+    "1",
+    "Geomanipulação",
+    "1",
+    "",
+    "Círculo de Proteção",
+    "1",
+    "Necroanimação",
+    "1"
+   ],
+   [
+    "Armadura Elemental",
+    "1",
+    "Geoproteção",
+    "1",
+    "",
+    "Controle",
+    "1",
+    "Necroconhecimento",
+    "1"
+   ],
+   [
+    "Bola de Fogo",
+    "1",
+    "Hidromanipulação",
+    "1",
+    "",
+    "Criação",
+    "1",
+    "Paralisia",
+    "1"
+   ],
+   [
+    "Dardos de Gelo",
+    "1",
+    "Meteoros",
+    "1",
+    "",
+    "Degeneração Física",
+    "1",
+    "Pesadelo",
+    "1"
+   ],
+   [
+    "Desintegração",
+    "1",
+    "Piroproteção",
+    "1",
+    "",
+    "Doenças",
+    "1",
+    "Possessão",
+    "2"
+   ],
+   [
+    "Domínio",
+    "2",
+    "Piromanipulação",
+    "1",
+    "",
+    "Esconjuração",
+    "1",
+    "Putrefação",
+    "1"
+   ],
+   [
+    "Elemental da Água",
+    "1",
+    "Prisão",
+    "2",
+    "",
+    "Escuridão",
+    "1",
+    "Toque Gélido",
+    "1"
+   ],
+   [
+    "Elemental do Ar",
+    "1",
+    "Resistência Elemental",
+    "1",
+    "",
+    "Maldições",
+    "2",
+    "Transformação",
+    "1"
+   ],
+   [
+    "Elemental do Fogo",
+    "1",
+    "Retorno",
+    "1",
+    "",
+    "Medo",
+    "1",
+    "Visão Noturna",
+    "1"
+   ]
+  ]
+ },
+ {
+  "pagina": 21,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Ilusão",
+   "",
+   "",
+   "",
+   "",
+   "Naturalista",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Nome",
+    "Custo",
+    "Nome",
+    "Custo",
+    "",
+    "Nome",
+    "Custo",
+    "Nome",
+    "Custo"
+   ],
+   [
+    "Amizade",
+    "1",
+    "Invisibilidade",
+    "1",
+    "",
+    "Animação Vegetal",
+    "1",
+    "Escudo térmico",
+    "1"
+   ],
+   [
+    "Alucinação",
+    "1",
+    "Medo",
+    "1",
+    "",
+    "Armadura Natural",
+    "1",
+    "Feixes Incandescentes",
+    "1"
+   ],
+   [
+    "Armadilha",
+    "1",
+    "Pesadelo",
+    "1",
+    "",
+    "Ataque térmico",
+    "1",
+    "Fitogênese",
+    "1"
+   ],
+   [
+    "Barreira mística",
+    "2",
+    "Possessão",
+    "1",
+    "",
+    "Biogerminação",
+    "2",
+    "Mutação",
+    "1"
+   ],
+   [
+    "Clarividência",
+    "2",
+    "Projeção",
+    "1",
+    "",
+    "Chuva Ácida",
+    "2",
+    "Prisão vegetal",
+    "1"
+   ],
+   [
+    "Covardia",
+    "1",
+    "Pseudoconsciência",
+    "1",
+    "",
+    "Conjuração Natural",
+    "1",
+    "Proteção Vegetal",
+    "1"
+   ],
+   [
+    "Empatia",
+    "1",
+    "Pseudomatéria",
+    "1",
+    "",
+    "Controle Climático",
+    "1",
+    "Raízes Místicas",
+    "1"
+   ],
+   [
+    "Escuridão",
+    "1",
+    "Sugestão",
+    "1",
+    "",
+    "Desertificação",
+    "1",
+    "Relâmpagos",
+    "1"
+   ],
+   [
+    "Ilusões",
+    "1",
+    "Ventriloquismo",
+    "1",
+    "",
+    "Desintegração",
+    "1",
+    "Sentido Natural",
+    "1"
+   ],
+   [
+    "Imagem",
+    "1",
+    "Vínculo",
+    "1",
+    "",
+    "Domínio Natural",
+    "1",
+    "Terremoto",
+    "1"
+   ]
+  ]
+ },
+ {
+  "pagina": 21,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Alquímico",
+   "",
+   "",
+   "",
+   "",
+   "Conhecimento",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Nome",
+    "Custo",
+    "Nome",
+    "Custo",
+    "",
+    "Nome",
+    "Custo",
+    "Nome",
+    "Custo"
+   ],
+   [
+    "Animação Metálica",
+    "1",
+    "Escudo Místico",
+    "1",
+    "",
+    "Anulação Mística",
+    "1",
+    "Onda Psíquica",
+    "1"
+   ],
+   [
+    "Anulação Mística",
+    "1",
+    "Explosão Mística",
+    "1",
+    "",
+    "Criptograma Místico",
+    "1",
+    "Plano Místico",
+    "1"
+   ],
+   [
+    "Assimilação",
+    "2",
+    "Detecção de Magia",
+    "1",
+    "",
+    "Detecção de Magia",
+    "1",
+    "Previsibilidade",
+    "1"
+   ],
+   [
+    "Aura Mágica",
+    "1",
+    "Geoanimação",
+    "1",
+    "",
+    "Domínio Mental",
+    "2",
+    "Projeção Sensorial",
+    "1"
+   ],
+   [
+    "Bloqueio",
+    "1",
+    "Libertação",
+    "1",
+    "",
+    "Escrituras Místicas",
+    "1",
+    "Proteção Mental",
+    "1"
+   ],
+   [
+    "Cataclisma",
+    "1",
+    "Mutualidade",
+    "1",
+    "",
+    "Esquecimento",
+    "1",
+    "Quebra de Encantos",
+    "1"
+   ],
+   [
+    "Conversão Energética",
+    "1",
+    "Quebra de Encantos",
+    "1",
+    "",
+    "Lágrima de Dragão",
+    "1",
+    "Refletir",
+    "1"
+   ],
+   [
+    "Encantamento",
+    "1",
+    "Réplicas",
+    "2",
+    "",
+    "Leitura",
+    "1",
+    "Restauração",
+    "1"
+   ],
+   [
+    "Encolhimento",
+    "1",
+    "Retenção Mágica",
+    "1",
+    "",
+    "Marca Arcana",
+    "1",
+    "Sósia",
+    "2"
+   ],
+   [
+    "Escrituras Místicas",
+    "1",
+    "Transmutação",
+    "1",
+    "",
+    "Memorização",
+    "1",
+    "Visão Mística",
+    "1"
+   ]
+  ]
+ }
+]

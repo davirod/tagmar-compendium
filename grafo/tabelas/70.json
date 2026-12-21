@@ -1,0 +1,6205 @@
+[
+ {
+  "pagina": 4,
+  "titulo": "Sumário",
+  "cabecalho": [
+   "1",
+   "Introdução 4"
+  ],
+  "linhas": [
+   [
+    "2",
+    "1.1 Como você pode ajudar no Projeto Tagmar................................................................... 4 Criação de Personagem 5"
+   ],
+   [
+    "3",
+    "2.1 Roteiro de Criação ......................................................................................................... 5 2.2 Características Básicas .................................................................................................... 5 Determinando o Estágio & Experiência ......................................................................... 5 Escolhendo Raça ............................................................................................................ 5 Escolhendo a Profissão ................................................................................................... 5 Escolhendo um Deus ..................................................................................................... 6 Determinando as Posses Iniciais .................................................................................... 6 Calculando a Resistência Física....................................................................................... 8 Calculando a Resistência à Magia ................................................................................... 8 Calculando a Velocidade Base ....................................................................................... 9 Determinando a Defesa e Absorção ............................................................................... 9 Energia Física ............................................................................................................... 11 Energia Heroica............................................................................................................ 11 Calculando o Karma ..................................................................................................... 11 Poderes Especiais ......................................................................................................... 11 Outras características .................................................................................................... 11 Escolhendo a Especialização da Profissão .................................................................... 12 2.3 Habilidades .................................................................................................................. 12 Considerações especiais ao se adquirir ou aumentar o nível em uma Habilidade ........ 14 2.4 Combate ....................................................................................................................... 15 Posses Iniciais (parte 2)................................................................................................. 16 Fazendo sua Tabela de Armas ..................................................................................... 16 Adquirindo Técnicas de Combate ................................................................................ 19 Aprimoramento das Técnicas de Combate .................................................................. 20 Lista das Técnicas de combate ..................................................................................... 20 2.5 Magia ............................................................................................................................ 23 Anotando as Magias na Ficha como se Fossem Armas ................................................ 24 2.6 Lista das Magias ............................................................................................................ 24 2.7 Caracterizações ............................................................................................................. 25 Acumulando Pontos ..................................................................................................... 26 Lendo as tabelas de caracterizações .............................................................................. 26 2.8 Pertences & Afins ......................................................................................................... 31 Armas, Armaduras ....................................................................................................... 31 Passando de Estágio 33 3.1 Passando de Estágio ..................................................................................................... 33 Atributos ....................................................................................................................... 33 Habilidades .................................................................................................................. 33 Energia Heroica............................................................................................................ 34 Pontos para Aumentar os Atributos ............................................................................. 35"
+   ]
+  ]
+ },
+ {
+  "pagina": 7,
+  "titulo": "ficha não se pode mais mudar de profissão.",
+  "cabecalho": [
+   "Profissões",
+   "",
+   "",
+   "Humano",
+   "",
+   "",
+   "Meio-Elfos",
+   "",
+   "",
+   "Elfos Florestais",
+   "",
+   "",
+   "Elfos Dourados",
+   "",
+   "",
+   "Anões",
+   "",
+   "",
+   "Pequeninos"
+  ],
+  "linhas": [
+   [
+    "Guerreiro",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    ""
+   ],
+   [
+    "Ladino",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim"
+   ],
+   [
+    "Sacerdote",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    ""
+   ],
+   [
+    "Mago",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Não",
+    "",
+    "",
+    "Não"
+   ],
+   [
+    "Rastreador",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Não",
+    "",
+    "",
+    "Não",
+    ""
+   ],
+   [
+    "Bardo",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Sim",
+    "",
+    "",
+    "Não",
+    "",
+    "",
+    "Sim"
+   ]
+  ]
+ },
+ {
+  "pagina": 7,
+  "titulo": "Sim",
+  "cabecalho": [
+   "Deus",
+   "Esfera de Atuação"
+  ],
+  "linhas": [
+   [
+    "Blator",
+    "Guerra, conflito."
+   ],
+   [
+    "Cambu",
+    "Diplomacia, comércio, inter-relações."
+   ],
+   [
+    "Crezir",
+    "Fúria, matança, prazer da luta."
+   ],
+   [
+    "Crizagom",
+    "Honra, estratégia, bravura."
+   ],
+   [
+    "Cruine",
+    "Morte, protetor das almas, reencarnação."
+   ],
+   [
+    "Ganis",
+    "Água, mar."
+   ],
+   [
+    "Lena",
+    "Prazer erótico e prazer no trabalho."
+   ],
+   [
+    "Liris",
+    "Colheita."
+   ],
+   [
+    "Maira mon",
+    "Natureza em aspecto mineral."
+   ],
+   [
+    "Maira nil",
+    "Natureza em aspecto animal."
+   ],
+   [
+    "Maira vet",
+    "Natureza em aspecto vegetal."
+   ],
+   [
+    "Palier",
+    "Conhecimento, magia."
+   ],
+   [
+    "Parom",
+    "Artífices."
+   ],
+   [
+    "Plandis",
+    "Paixão cega, loucura, inconsequência."
+   ],
+   [
+    "Quiris",
+    "Plantio."
+   ],
+   [
+    "Selimon",
+    "Paz, amor."
+   ],
+   [
+    "Sevides",
+    "Agricultura, fertilidade."
+   ]
+  ]
+ },
+ {
+  "pagina": 8,
+  "titulo": "",
+  "cabecalho": [
+   "Profissões",
+   "",
+   "",
+   "Equipamentos"
+  ],
+  "linhas": [
+   [
+    "Bardo",
+    "",
+    "",
+    "Roupa comum, calçado comum, cinto, mochila de couro, cantil, lamparina a óleo, capa, par de botas,"
+   ],
+   [
+    "",
+    "",
+    "",
+    "chapéu, instrumento musical, uma arma de dano máximo 12 e 15 M.P."
+   ],
+   [
+    "Guerreiro",
+    "",
+    "Roupa comum, botas, mochila de couro, cantil, cinto, armadura de couro leve, escudo pequeno, uma arma de dano máximo 16 e 15 M.P.",
+    ""
+   ],
+   [
+    "Ladino",
+    "",
+    "",
+    "Roupa comum, calçado comum, mochila de couro, escudo pequeno, navalha, 10 pítons para alpinismo,"
+   ],
+   [
+    "",
+    "",
+    "",
+    "manto com capuz, 20 metros de corda, uma arma de dano máximo 12 e 15 M.P."
+   ],
+   [
+    "Mago",
+    "",
+    "Roupa comum, calçado comum, mochila de couro, manto com capuz, cinto, pederneiras, mochila de couro, pena e tinta, pergaminho, uma arma de dano máximo 8 e 15 M.P.",
+    ""
+   ],
+   [
+    "Rastreador",
+    "",
+    "",
+    "Roupa comum, mochila de couro, armadura couro leve, cinto, pederneiras, capa, par de luvas, par de botas,"
+   ],
+   [
+    "",
+    "",
+    "",
+    "uma arma de dano máximo 16 e 15 M.P."
+   ],
+   [
+    "Sacerdote",
+    "",
+    "Roupa comum, calçado comum ou botas, mochila de couro, símbolo sagrado de ferro, água abençoada, manto com capuz, cinto, pederneiras, uma arma de dano máximo 16 e 15 M.P.",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 8,
+  "titulo": "convencer as pessoas etc.",
+  "cabecalho": [
+   "Atributo",
+   "Anão",
+   "Elfo Dourado",
+   "Elfo Floresta",
+   "Humano",
+   "Meio Elfo",
+   "Pequenino"
+  ],
+  "linhas": [
+   [
+    "Agilidade",
+    "-1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "2"
+   ],
+   [
+    "Aura",
+    "0",
+    "2",
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Carisma",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "1"
+   ],
+   [
+    "Físico",
+    "2",
+    "-1",
+    "-1",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "Força",
+    "1",
+    "-1",
+    "-1",
+    "0",
+    "0",
+    "-2"
+   ],
+   [
+    "Intelecto",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Percepção",
+    "0",
+    "0",
+    "2",
+    "0",
+    "0",
+    "1"
+   ]
+  ]
+ },
+ {
+  "pagina": 9,
+  "titulo": "",
+  "cabecalho": [
+   "Resultado",
+   "Atributo"
+  ],
+  "linhas": [
+   [
+    "22",
+    "6"
+   ],
+   [
+    "21",
+    "5"
+   ],
+   [
+    "20",
+    "4"
+   ],
+   [
+    "18 a 19",
+    "3"
+   ],
+   [
+    "16 a 17",
+    "2"
+   ],
+   [
+    "13 a 15",
+    "1"
+   ],
+   [
+    "9 a 12",
+    "0"
+   ],
+   [
+    "4 a 8",
+    "-1"
+   ],
+   [
+    "1 a 3",
+    "-2"
+   ]
+  ]
+ },
+ {
+  "pagina": 10,
+  "titulo": "",
+  "cabecalho": [
+   "Raça",
+   "Velocidade da Raça"
+  ],
+  "linhas": [
+   [
+    "Anão",
+    "16"
+   ],
+   [
+    "Elfo Dourado",
+    "18"
+   ],
+   [
+    "Elfo Florestal",
+    "18"
+   ],
+   [
+    "Humano",
+    "20"
+   ],
+   [
+    "Meio-Elfo",
+    "17"
+   ],
+   [
+    "Pequenino",
+    "14"
+   ]
+  ]
+ },
+ {
+  "pagina": 10,
+  "titulo": "na defesa.",
+  "cabecalho": [
+   "",
+   "",
+   "",
+   "Físico",
+   "Força",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Equipamentos de Defesa",
+    "Defesa Base",
+    "Absorção",
+    "",
+    "",
+    "P",
+    "A",
+    "E",
+    "M",
+    "H"
+   ],
+   [
+    "",
+    "",
+    "",
+    "Mínimo",
+    "Mínima",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Nada",
+    "L0",
+    "0",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   [
+    "Couro Leve",
+    "L1",
+    "+8",
+    "-2",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   [
+    "Couro Rígido",
+    "L2",
+    "+12",
+    "-1",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   [
+    "Cota de Malha Parcial",
+    "M1",
+    "+18",
+    "0",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   [
+    "Cota de Malha Completa",
+    "M2",
+    "+22",
+    "0",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   [
+    "Couraça Parcial",
+    "P1",
+    "+28",
+    "1",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   [
+    "Couraça Completa",
+    "P2",
+    "+32",
+    "1",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   [
+    "Escudo Pequeno",
+    "+1",
+    "+4",
+    "---",
+    "-1",
+    "1 m",
+    "1 m",
+    "1 m",
+    "1m",
+    "1m"
+   ],
+   [
+    "Escudo Grande",
+    "+1",
+    "+8",
+    "---",
+    "0",
+    "2 m",
+    "1 m",
+    "1 m",
+    "1 m",
+    "1 m"
+   ],
+   [
+    "Escudo Torre",
+    "+2",
+    "+12",
+    "---",
+    "1",
+    "X",
+    "1 m",
+    "1 m",
+    "1 m",
+    "1 m"
+   ],
+   [
+    "Elmo Aberto",
+    "---",
+    "+2",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ],
+   [
+    "Elmo Fechado",
+    "---",
+    "+4",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---",
+    "---"
+   ]
+  ]
+ },
+ {
+  "pagina": 12,
+  "titulo": "",
+  "cabecalho": [
+   "",
+   "Raça",
+   "EF Básica",
+   ""
+  ],
+  "linhas": [
+   [
+    "Anão",
+    "",
+    "15",
+    ""
+   ],
+   [
+    "",
+    "Elfo Dourado",
+    "13",
+    ""
+   ],
+   [
+    "",
+    "Elfo Florestal",
+    "14",
+    ""
+   ],
+   [
+    "",
+    "Humano",
+    "17",
+    ""
+   ],
+   [
+    "",
+    "Meio-Elfo",
+    "15",
+    ""
+   ],
+   [
+    "",
+    "Pequenino",
+    "11",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 12,
+  "titulo": "quando o personagem estiver utilizando seus equipamentos de defesa.",
+  "cabecalho": [
+   "",
+   "Profissões",
+   "EH Básica",
+   ""
+  ],
+  "linhas": [
+   [
+    "Bardo",
+    "",
+    "9",
+    ""
+   ],
+   [
+    "",
+    "Guerreiro",
+    "18",
+    ""
+   ],
+   [
+    "Ladino",
+    "",
+    "12",
+    ""
+   ],
+   [
+    "",
+    "Mago",
+    "6",
+    ""
+   ],
+   [
+    "Rastreador",
+    "",
+    "15",
+    ""
+   ],
+   [
+    "",
+    "Sacerdote",
+    "12",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 13,
+  "titulo": "Caracterizações. Veja no Capítulo VI - Caracterizações.",
+  "cabecalho": [
+   "",
+   "Humanos",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "Meio-Elfos",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "Elfos",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "Anões",
+   "",
+   "",
+   "",
+   "",
+   "Pequeninos",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "",
+    "Altura",
+    "",
+    "",
+    "Peso",
+    "",
+    "",
+    "Altura",
+    "",
+    "",
+    "Peso",
+    "",
+    "",
+    "Altura",
+    "",
+    "",
+    "Peso",
+    "",
+    "",
+    "Altura",
+    "",
+    "",
+    "Peso",
+    "",
+    "Altura",
+    "",
+    "",
+    "Peso"
+   ],
+   [
+    "177",
+    "",
+    "",
+    "77",
+    "",
+    "",
+    "168",
+    "",
+    "",
+    "69",
+    "",
+    "",
+    "163",
+    "",
+    "",
+    "53",
+    "",
+    "",
+    "139",
+    "",
+    "",
+    "53",
+    "",
+    "114",
+    "",
+    "",
+    "30",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 13,
+  "titulo": "A aquisição de Habilidades pode acontecer em duas situações:",
+  "cabecalho": [
+   "Profissão",
+   "Pontos para Aquisição",
+   "Grupos Penalizados",
+   "Habilidades Aperfeiçoadas"
+  ],
+  "linhas": [
+   [
+    "Bardo",
+    "16",
+    "Nenhum",
+    "Arte"
+   ],
+   [
+    "Guerreiro",
+    "14",
+    "Influência",
+    "Aplicar Esforço"
+   ],
+   [
+    "Ladino",
+    "22",
+    "Nenhum",
+    "Ações Furtivas"
+   ],
+   [
+    "Mago",
+    "12",
+    "Manobra",
+    "Misticismo"
+   ],
+   [
+    "Rastreador",
+    "14",
+    "Profissional",
+    "Seguir Trilhas"
+   ],
+   [
+    "Sacerdote",
+    "12",
+    "Subterfúgio",
+    "Religião"
+   ]
+  ]
+ },
+ {
+  "pagina": 14,
+  "titulo": "isto as tabelas a seguir.",
+  "cabecalho": [
+   "Profissional",
+   "Custo",
+   "Ajuste",
+   "",
+   "Manobra",
+   "Custo",
+   "Ajuste",
+   "",
+   "Conhecimento",
+   "Custo",
+   "Ajuste"
+  ],
+  "linhas": [
+   [
+    "Agricultura",
+    "1",
+    "INT",
+    "",
+    "Acrobacias♘",
+    "2",
+    "AGI",
+    "",
+    "Escrita ...",
+    "2",
+    "INT"
+   ],
+   [
+    "Carpintaria",
+    "1",
+    "AGI",
+    "",
+    "Aplicar Esforço ♘",
+    "1",
+    "FOR",
+    "",
+    "Línguas ...",
+    "2",
+    "INT"
+   ],
+   [
+    "Engenharia",
+    "2",
+    "INT",
+    "",
+    "Corrida ♘",
+    "1",
+    "FIS",
+    "",
+    "Medicina",
+    "1",
+    "INT"
+   ],
+   [
+    "Náutica",
+    "1",
+    "INT",
+    "",
+    "Escalar Superfícies ♘",
+    "2",
+    "FOR",
+    "",
+    "Misticismo",
+    "1",
+    "INT"
+   ],
+   [
+    "Operação de Cerco",
+    "1",
+    "PER",
+    "",
+    "Malabarismo ♘",
+    "2",
+    "AGI",
+    "",
+    "Religião",
+    "1",
+    "INT"
+   ],
+   [
+    "Trabalho em Metal",
+    "2",
+    "FIS",
+    "",
+    "Montar Animais ♘",
+    "1",
+    "FIS",
+    "",
+    "Sabedoria ...",
+    "2",
+    "CAR"
+   ],
+   [
+    "Trabalhos Manuais",
+    "2",
+    "AGI",
+    "",
+    "Natação ♘",
+    "1",
+    "FIS",
+    "",
+    "Venefício",
+    "1",
+    "INT"
+   ]
+  ]
+ },
+ {
+  "pagina": 14,
+  "titulo": "INT",
+  "cabecalho": [
+   "Subterfúgio",
+   "Custo",
+   "Ajuste",
+   "",
+   "Influência",
+   "Custo",
+   "Ajuste",
+   "",
+   "Geral",
+   "Custo",
+   "Ajuste"
+  ],
+  "linhas": [
+   [
+    "Ações Furtivas",
+    "2",
+    "AGI",
+    "",
+    "Arte...",
+    "1",
+    "CAR",
+    "",
+    "Lidar com Animais",
+    "1",
+    "CAR"
+   ],
+   [
+    "Códigos",
+    "2",
+    "INT",
+    "",
+    "Empatia",
+    "2",
+    "CAR",
+    "",
+    "Manusear Armadilhas",
+    "2",
+    "PER"
+   ],
+   [
+    "Destravar Fechaduras",
+    "1",
+    "AGI",
+    "",
+    "Etiqueta",
+    "1",
+    "CAR",
+    "",
+    "Navegação",
+    "1",
+    "PER"
+   ],
+   [
+    "Enganação",
+    "2",
+    "PER",
+    "",
+    "Extrair Informação",
+    "2",
+    "PER",
+    "",
+    "Seguir Trilhas",
+    "1",
+    "PER"
+   ],
+   [
+    "Escapar",
+    "1",
+    "AGI",
+    "",
+    "Liderança",
+    "1",
+    "CAR",
+    "",
+    "Sensitividade",
+    "2",
+    "AUR"
+   ],
+   [
+    "Furtar Objetos",
+    "1",
+    "AGI",
+    "",
+    "Negociação",
+    "1",
+    "CAR",
+    "",
+    "Sobrevivência",
+    "1",
+    "PER"
+   ],
+   [
+    "Jogatina",
+    "1",
+    "PER",
+    "",
+    "Persuasão",
+    "2",
+    "CAR",
+    "",
+    "Usar os Sentidos",
+    "2",
+    "PER"
+   ]
+  ]
+ },
+ {
+  "pagina": 16,
+  "titulo": "este número na ficha.",
+  "cabecalho": [
+   "",
+   "Profissão",
+   "",
+   "",
+   "Pontos para Grupos de Armas",
+   ""
+  ],
+  "linhas": [
+   [
+    "Bardo",
+    "",
+    "",
+    "3",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Guerreiro",
+    "",
+    "",
+    "10",
+    ""
+   ],
+   [
+    "",
+    "Ladino",
+    "",
+    "",
+    "7",
+    ""
+   ],
+   [
+    "",
+    "Mago",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Rastreador",
+    "",
+    "",
+    "5",
+    ""
+   ],
+   [
+    "",
+    "Sacerdote",
+    "",
+    "",
+    "5",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 17,
+  "titulo": "Machado de Guerra e 3 é o Atributo Força.",
+  "cabecalho": [
+   "",
+   "",
+   "",
+   "",
+   "Força",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Tipo",
+    "Custo",
+    "Arma",
+    "Alcance",
+    "",
+    "Bônus",
+    "L",
+    "M",
+    "P",
+    "25",
+    "50",
+    "75",
+    "100",
+    "Pq",
+    "An",
+    "El",
+    "ME",
+    "Hu"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "Min.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "CD",
+    "1",
+    "Combate Desarmado",
+    "-",
+    "-2",
+    "AGI",
+    "3",
+    "-1",
+    "-4",
+    "1",
+    "2",
+    "3",
+    "4",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Manopla",
+    "-",
+    "-1",
+    "AGI",
+    "2",
+    "0",
+    "-4",
+    "2",
+    "4",
+    "6",
+    "8",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "CI",
+    "1",
+    "Boleadeira",
+    "20m",
+    "-1",
+    "AGI",
+    "-1",
+    "1",
+    "3",
+    "X",
+    "X",
+    "X",
+    "X",
+    "2m",
+    "2m",
+    "2m",
+    "2m",
+    "2m"
+   ],
+   [
+    "",
+    "",
+    "Rede",
+    "5m",
+    "-1",
+    "AGI",
+    "0",
+    "2",
+    "3",
+    "X",
+    "X",
+    "X",
+    "X",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "CL",
+    "1",
+    "Faca",
+    "-",
+    "-2",
+    "AGI",
+    "3",
+    "-2",
+    "-3",
+    "1",
+    "2",
+    "3",
+    "4",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Punhal",
+    "20m",
+    "-2",
+    "AGI",
+    "3",
+    "-2",
+    "-3",
+    "2",
+    "4",
+    "6",
+    "8",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "CLD",
+    "1",
+    "Bumerangue",
+    "40m",
+    "-1",
+    "PER",
+    "2",
+    "0",
+    "-4",
+    "1",
+    "2",
+    "3",
+    "4",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Bumerangue de Corte",
+    "",
+    "-1",
+    "PER",
+    "2",
+    "0",
+    "-4",
+    "2",
+    "4",
+    "6",
+    "8",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Funda Projétil de Pedra",
+    "60m",
+    "-1",
+    "PER",
+    "2",
+    "-1",
+    "-3",
+    "1",
+    "2",
+    "3",
+    "4",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Funda Projétil de Metal",
+    "",
+    "-1",
+    "PER",
+    "2",
+    "-1",
+    "-3",
+    "2",
+    "4",
+    "6",
+    "8",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "EL",
+    "",
+    "Malho",
+    "-",
+    "-1",
+    "AGI",
+    "1",
+    "0",
+    "-3",
+    "1",
+    "2",
+    "3",
+    "4",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "1",
+    "Cajado",
+    "-",
+    "-1",
+    "AGI",
+    "2",
+    "-1",
+    "-3",
+    "2",
+    "4",
+    "6",
+    "8",
+    "2m",
+    "2m",
+    "2m",
+    "2m",
+    "2m"
+   ],
+   [
+    "",
+    "",
+    "Porrete",
+    "-",
+    "-1",
+    "AGI",
+    "1",
+    "0",
+    "-3",
+    "2",
+    "4",
+    "6",
+    "8",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "CmE",
+    "",
+    "Gládio",
+    "-",
+    "0",
+    "AGI",
+    "2",
+    "1",
+    "-3",
+    "3",
+    "6",
+    "9",
+    "12",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Rapieira",
+    "-",
+    "0",
+    "AGI",
+    "4",
+    "0",
+    "-4",
+    "3",
+    "6",
+    "9",
+    "12",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "2",
+    "Cimitarra",
+    "-",
+    "1",
+    "AGI",
+    "2",
+    "1",
+    "-3",
+    "4",
+    "8",
+    "12",
+    "16",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Espada",
+    "-",
+    "1",
+    "AGI",
+    "3",
+    "0",
+    "-3",
+    "4",
+    "8",
+    "12",
+    "16",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Sabre Élfico",
+    "-",
+    "1",
+    "AGI",
+    "3",
+    "0",
+    "-3",
+    "4",
+    "8",
+    "12",
+    "16",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "CmM",
+    "2",
+    "Machado",
+    "-",
+    "0",
+    "AGI",
+    "0",
+    "3",
+    "-3",
+    "3",
+    "6",
+    "9",
+    "12",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Machadinha",
+    "25m",
+    "0",
+    "AGI",
+    "1",
+    "2",
+    "-3",
+    "3",
+    "6",
+    "9",
+    "12",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Machado Crescente",
+    "-",
+    "1",
+    "AGI",
+    "0",
+    "3",
+    "-3",
+    "4",
+    "8",
+    "12",
+    "16",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Machado de Batalha",
+    "-",
+    "1",
+    "AGI",
+    "1",
+    "2",
+    "-3",
+    "4",
+    "8",
+    "12",
+    "16",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ]
+  ]
+ },
+ {
+  "pagina": 18,
+  "titulo": "",
+  "cabecalho": [
+   "",
+   "",
+   "",
+   "",
+   "Força",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Tipo",
+    "Custo",
+    "Arma",
+    "Alcance",
+    "",
+    "Bônus",
+    "L",
+    "M",
+    "P",
+    "25",
+    "50",
+    "75",
+    "100",
+    "Pq",
+    "An",
+    "El",
+    "ME",
+    "Hu"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "Min.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "EM",
+    "",
+    "Clava",
+    "-",
+    "0",
+    "AGI",
+    "1",
+    "1",
+    "-2",
+    "3",
+    "6",
+    "9",
+    "12",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Maça",
+    "-",
+    "0",
+    "AGI",
+    "-1",
+    "1",
+    "0",
+    "3",
+    "6",
+    "9",
+    "12",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "2",
+    "Martelo de Guerra",
+    "25m",
+    "0",
+    "AGI",
+    "0",
+    "1",
+    "-1",
+    "3",
+    "6",
+    "9",
+    "12",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Maça de Armas",
+    "-",
+    "1",
+    "AGI",
+    "-2",
+    "1",
+    "1",
+    "4",
+    "8",
+    "12",
+    "16",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Mangual Leve",
+    "-",
+    "1",
+    "AGI",
+    "-1",
+    "1",
+    "0",
+    "4",
+    "8",
+    "12",
+    "16",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "PmA",
+    "2",
+    "Arco Simples",
+    "120m",
+    "0",
+    "PER",
+    "3",
+    "1",
+    "-4",
+    "3",
+    "6",
+    "9",
+    "12",
+    "2m",
+    "2m",
+    "2m",
+    "2m",
+    "2m"
+   ],
+   [
+    "",
+    "",
+    "Arco Composto",
+    "200m",
+    "0",
+    "PER",
+    "3",
+    "1",
+    "-4",
+    "4",
+    "8",
+    "12",
+    "16",
+    "X",
+    "2m",
+    "2m",
+    "2m",
+    "2m"
+   ],
+   [
+    "PmL",
+    "",
+    "Lança Leve",
+    "40m",
+    "0",
+    "AGI",
+    "3",
+    "-1",
+    "-2",
+    "3",
+    "6",
+    "9",
+    "12",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Arpão",
+    "30m",
+    "0",
+    "AGI",
+    "2",
+    "1",
+    "-3",
+    "3",
+    "6",
+    "9",
+    "12",
+    "1m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "2",
+    "Lança de Guarda",
+    "-",
+    "1",
+    "AGI",
+    "2",
+    "0",
+    "-2",
+    "4",
+    "8",
+    "12",
+    "16",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Lança Pesada",
+    "-",
+    "1",
+    "AGI",
+    "-1",
+    "2",
+    "-1",
+    "4",
+    "8",
+    "12",
+    "16",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Tridente",
+    "30m",
+    "1",
+    "AGI",
+    "2",
+    "-1",
+    "-1",
+    "4",
+    "8",
+    "12",
+    "16",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "CpE",
+    "",
+    "Espada de Mão e Meia",
+    "-",
+    "1",
+    "FOR",
+    "3",
+    "0",
+    "-2",
+    "5",
+    "10",
+    "15",
+    "20",
+    "X",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "3",
+    "(Com Duas Mãos)",
+    "-",
+    "",
+    "FOR",
+    "-2",
+    "1",
+    "3",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "2m",
+    "2m",
+    "2m",
+    "2m"
+   ],
+   [
+    "",
+    "",
+    "Montante",
+    "-",
+    "2",
+    "FOR",
+    "-2",
+    "2",
+    "3",
+    "6",
+    "12",
+    "18",
+    "24",
+    "X",
+    "X",
+    "X",
+    "2m",
+    "2m"
+   ],
+   [
+    "CpM",
+    "",
+    "Machado de Guerra",
+    "-",
+    "1",
+    "FOR",
+    "0",
+    "3",
+    "-2",
+    "5",
+    "10",
+    "15",
+    "20",
+    "X",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "3",
+    "(Com Duas Mãos)",
+    "-",
+    "",
+    "FOR",
+    "-2",
+    "3",
+    "1",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "2m",
+    "2m",
+    "2m",
+    "2m"
+   ],
+   [
+    "",
+    "",
+    "Axa de Armas",
+    "-",
+    "2",
+    "FOR",
+    "-2",
+    "3",
+    "2",
+    "6",
+    "12",
+    "18",
+    "24",
+    "X",
+    "X",
+    "X",
+    "2m",
+    "2m"
+   ],
+   [
+    "EP",
+    "",
+    "Mangual",
+    "-",
+    "1",
+    "FOR",
+    "-1",
+    "1",
+    "1",
+    "5",
+    "10",
+    "15",
+    "20",
+    "X",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "3",
+    "(Com Duas Mãos)",
+    "-",
+    "",
+    "FOR",
+    "-2",
+    "1",
+    "3",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "2m",
+    "2m",
+    "2m",
+    "2m"
+   ],
+   [
+    "",
+    "",
+    "Marreta de Guerra",
+    "-",
+    "2",
+    "FOR",
+    "-3",
+    "2",
+    "4",
+    "6",
+    "12",
+    "18",
+    "24",
+    "X",
+    "X",
+    "X",
+    "2m",
+    "2m"
+   ],
+   [
+    "PP",
+    "3",
+    "Lança de Justa",
+    "-",
+    "1",
+    "FOR",
+    "1",
+    "1",
+    "2",
+    "5",
+    "10",
+    "15",
+    "20",
+    "X",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Lança de Cavalaria",
+    "-",
+    "2",
+    "FOR",
+    "0",
+    "2",
+    "3",
+    "6",
+    "12",
+    "18",
+    "24",
+    "X",
+    "X",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "PpA",
+    "3",
+    "Arco de Guerra",
+    "160m",
+    "1",
+    "PER",
+    "0",
+    "1",
+    "2",
+    "5",
+    "10",
+    "15",
+    "20",
+    "X",
+    "2m",
+    "2m",
+    "2m",
+    "2m"
+   ],
+   [
+    "",
+    "",
+    "Arco Longo Élfico",
+    "300m",
+    "2",
+    "PER",
+    "-2",
+    "2",
+    "3",
+    "6",
+    "12",
+    "18",
+    "24",
+    "X",
+    "X",
+    "2m",
+    "2m",
+    "2m"
+   ],
+   [
+    "PpB",
+    "3",
+    "Besta",
+    "80m",
+    "1",
+    "PER",
+    "0",
+    "1",
+    "2",
+    "5",
+    "10",
+    "15",
+    "20",
+    "2m",
+    "1m",
+    "1m",
+    "1m",
+    "1m"
+   ],
+   [
+    "",
+    "",
+    "Besta Pesada",
+    "140m",
+    "2",
+    "PER",
+    "-1",
+    "1",
+    "3",
+    "6",
+    "12",
+    "18",
+    "24",
+    "2m",
+    "2m",
+    "2m",
+    "2m",
+    "2m"
+   ]
+  ]
+ },
+ {
+  "pagina": 20,
+  "titulo": "Adquirindo Técnicas de Combate",
+  "cabecalho": [
+   "Profissão",
+   "Pontos de Aquisição"
+  ],
+  "linhas": [
+   [
+    "Bardo",
+    "6"
+   ],
+   [
+    "Guerreiro",
+    "12"
+   ],
+   [
+    "Ladino",
+    "12"
+   ],
+   [
+    "Mago",
+    "3"
+   ],
+   [
+    "Rastreador",
+    "9"
+   ],
+   [
+    "Sacerdote",
+    "9"
+   ]
+  ]
+ },
+ {
+  "pagina": 21,
+  "titulo": "Bardo, Mago, Rastreador e Sacerdote",
+  "cabecalho": [
+   "Técnicas",
+   "Custo",
+   "Ajuste",
+   "Categoria"
+  ],
+  "linhas": [
+   [
+    "Aparar",
+    "2",
+    "Força",
+    "Proteção🛡"
+   ],
+   [
+    "Ataque Oportuno",
+    "1",
+    "Percepção",
+    "Precisão☉"
+   ],
+   [
+    "Carga",
+    "1",
+    "Físico",
+    "Precisão☉"
+   ],
+   [
+    "Combate Montado",
+    "2",
+    "Físico",
+    "Perícia"
+   ],
+   [
+    "Combate não letal",
+    "1",
+    "Percepção",
+    "Agressão☠"
+   ],
+   [
+    "Concentração",
+    "1",
+    "Intelecto",
+    "Perícia"
+   ],
+   [
+    "Desviar",
+    "2",
+    "Agilidade",
+    "Proteção🛡"
+   ],
+   [
+    "Esquiva",
+    "1",
+    "Agilidade",
+    "Proteção🛡"
+   ],
+   [
+    "Imprevisibilidade",
+    "2",
+    "Percepção",
+    "Postura"
+   ],
+   [
+    "Luta às Cegas",
+    "1",
+    "Percepção",
+    "Suporte♖"
+   ],
+   [
+    "Provocar",
+    "2",
+    "-",
+    "Suporte♖"
+   ],
+   [
+    "Resistência à Dor",
+    "2",
+    "Físico",
+    "Perícia"
+   ]
+  ]
+ },
+ {
+  "pagina": 22,
+  "titulo": "Ladinos e suas especializações (Guildas)",
+  "cabecalho": [
+   "Profissão/Especialização",
+   "Técnicas",
+   "Custo",
+   "Custo Reduzido em 1",
+   "Ajuste",
+   "Categoria"
+  ],
+  "linhas": [
+   [
+    "",
+    "Ambidestria",
+    "2",
+    "Guilda dos Ladrões",
+    "-",
+    "Ataque♐"
+   ],
+   [
+    "",
+    "Aparar",
+    "2",
+    "-",
+    "Força",
+    "Proteção🛡"
+   ],
+   [
+    "",
+    "Aprimorar",
+    "2",
+    "-",
+    "-",
+    "Perícia"
+   ],
+   [
+    "",
+    "Ataque Oportuno",
+    "1",
+    "-",
+    "Percepção",
+    "Precisão☉"
+   ],
+   [
+    "",
+    "Atirar em Movimento",
+    "2",
+    "-",
+    "Agilidade",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Carga",
+    "1",
+    "-",
+    "Físico",
+    "Precisão☉"
+   ],
+   [
+    "",
+    "Combate Montado",
+    "2",
+    "-",
+    "Físico",
+    "Perícia"
+   ],
+   [
+    "",
+    "Combate não Letal",
+    "1",
+    "-",
+    "Percepção",
+    "Agressão☠"
+   ],
+   [
+    "",
+    "Concentração",
+    "1",
+    "-",
+    "Intelecto",
+    "Perícia"
+   ],
+   [
+    "Ladino",
+    "Desviar",
+    "2",
+    "-",
+    "Agilidade",
+    "Proteção🛡"
+   ],
+   [
+    "",
+    "Disparo Rápido",
+    "2",
+    "Guilda dos Assassinos",
+    "-",
+    "Ataque♐"
+   ],
+   [
+    "",
+    "Esquiva",
+    "1",
+    "-",
+    "Agilidade",
+    "Proteção🛡"
+   ],
+   [
+    "",
+    "Golpe Duplo",
+    "2",
+    "Guilda dos Piratas",
+    "-",
+    "Ataque♐"
+   ],
+   [
+    "",
+    "Imprevisibilidade",
+    "2",
+    "Guilda dos Assassinos",
+    "Percepção",
+    "Postura"
+   ],
+   [
+    "",
+    "Luta às Cegas",
+    "1",
+    "-",
+    "Percepção",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Provocar",
+    "2",
+    "-",
+    "-",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Remover Debilitações",
+    "1",
+    "-",
+    "-",
+    "Perícia"
+   ],
+   [
+    "",
+    "Resistência à Dor",
+    "2",
+    "-",
+    "Físico",
+    "Perícia"
+   ],
+   [
+    "",
+    "Resistência Extrema",
+    "2",
+    "-",
+    "Aura",
+    "Perícia"
+   ],
+   [
+    "Guilda dos Assassinos",
+    "Dano Agravado",
+    "2",
+    "-",
+    "-",
+    "Agressão☠"
+   ],
+   [
+    "Guilda dos Ladrões",
+    "Posicionamento",
+    "1",
+    "-",
+    "-",
+    "Postura"
+   ],
+   [
+    "",
+    "Postura Defensiva",
+    "2",
+    "-",
+    "-",
+    "Postura"
+   ],
+   [
+    "Guilda dos Piratas",
+    "Contra-Ataque",
+    "1",
+    "-",
+    "-",
+    "Precisão☉"
+   ],
+   [
+    "",
+    "Postura Ofensiva",
+    "2",
+    "-",
+    "-",
+    "Postura"
+   ]
+  ]
+ },
+ {
+  "pagina": 23,
+  "titulo": "Guerreiros e suas especializações (Academias)",
+  "cabecalho": [
+   "Profissão/Especialização",
+   "Técnicas",
+   "Custo",
+   "Custo Reduzido em 1",
+   "Ajuste",
+   "Categoria"
+  ],
+  "linhas": [
+   [
+    "Guerreiro",
+    "Ambidestria",
+    "2",
+    "Academia dos Gladiadores",
+    "-",
+    "Ataque♐"
+   ],
+   [
+    "",
+    "Aparar",
+    "2",
+    "Academia de Infantaria",
+    "Força",
+    "Proteção🛡"
+   ],
+   [
+    "",
+    "Aprimorar",
+    "2",
+    "Academia dos Gladiadores",
+    "-",
+    "Perícia"
+   ],
+   [
+    "",
+    "Ataque Oportuno",
+    "1",
+    "-",
+    "Percepção",
+    "Precisão☉"
+   ],
+   [
+    "",
+    "Atirar em Movimento",
+    "2",
+    "Academia dos Arqueiros",
+    "Agilidade",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Atravessar o Oponente",
+    "1",
+    "-",
+    "Físico",
+    "Ataque♐"
+   ],
+   [
+    "",
+    "Carga",
+    "1",
+    "-",
+    "Físico",
+    "Precisão☉"
+   ],
+   [
+    "",
+    "Carga de Arremesso",
+    "1",
+    "-",
+    "Força",
+    "Precisão☉"
+   ],
+   [
+    "",
+    "Combate com Escudo",
+    "2",
+    "Academia dos Cavaleiros",
+    "Força",
+    "Proteção🛡"
+   ],
+   [
+    "",
+    "Combate Montado",
+    "2",
+    "Academia dos Cavaleiros",
+    "Físico",
+    "Perícia"
+   ],
+   [
+    "",
+    "Combate não Letal",
+    "1",
+    "-",
+    "Percepção",
+    "Agressão☠"
+   ],
+   [
+    "",
+    "Concentração",
+    "1",
+    "-",
+    "Intelecto",
+    "Perícia"
+   ],
+   [
+    "",
+    "Conduzir o Oponente",
+    "1",
+    "-",
+    "Percepção",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Contra-Ataque",
+    "2",
+    "Academia dos Gladiadores",
+    "Agilidade",
+    "Precisão☉"
+   ],
+   [
+    "",
+    "Dano Agravado",
+    "2",
+    "Academia de Infantaria",
+    "Força",
+    "Agressão☠"
+   ],
+   [
+    "",
+    "Desviar",
+    "2",
+    "Academia dos Gladiadores",
+    "Agilidade",
+    "Proteção🛡"
+   ],
+   [
+    "",
+    "Disparo Rápido",
+    "2",
+    "Academia dos Arqueiros",
+    "-",
+    "Ataque♐"
+   ],
+   [
+    "",
+    "Escolta",
+    "1",
+    "-",
+    "Percepção",
+    "Proteção🛡"
+   ],
+   [
+    "",
+    "Esquiva",
+    "1",
+    "-",
+    "Agilidade",
+    "Proteção🛡"
+   ],
+   [
+    "",
+    "Golpe Duplo",
+    "2",
+    "Academia de Infantaria",
+    "-",
+    "Ataque♐"
+   ],
+   [
+    "",
+    "Heroísmo",
+    "2",
+    "Academia dos Cavaleiros",
+    "Físico",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Imprevisibilidade",
+    "2",
+    "Academia dos Arqueiros",
+    "Percepção",
+    "Postura"
+   ],
+   [
+    "",
+    "Leitura da Batalha",
+    "2",
+    "Academia dos Cavaleiros",
+    "Percepção",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Luta às Cegas",
+    "1",
+    "-",
+    "Percepção",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Provocar",
+    "2",
+    "-",
+    "-",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Pugilato",
+    "1",
+    "-",
+    "Agilidade",
+    "Ataque♐"
+   ],
+   [
+    "",
+    "Segundo Fôlego",
+    "1",
+    "-",
+    "Físico",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Remover Debilitações",
+    "1",
+    "-",
+    "-",
+    "Perícia"
+   ],
+   [
+    "",
+    "Resistência à Dor",
+    "2",
+    "-",
+    "Físico",
+    "Perícia"
+   ],
+   [
+    "",
+    "Resistência Extrema",
+    "2",
+    "Academia de Infantaria",
+    "Aura",
+    "Perícia"
+   ],
+   [
+    "",
+    "Voz de Comando",
+    "1",
+    "-",
+    "Percepção",
+    "Perícia"
+   ],
+   [
+    "",
+    "Estilhaçar",
+    "2",
+    "-",
+    "Força",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Força Interior",
+    "1",
+    "-",
+    "Físico",
+    "Agressão☠"
+   ],
+   [
+    "",
+    "Golpe Giratório",
+    "2",
+    "-",
+    "Agilidade",
+    "Ataque♐"
+   ],
+   [
+    "Academia de Infantaria",
+    "Golpe Letal",
+    "2",
+    "-",
+    "Força",
+    "Agressão☠"
+   ],
+   [
+    "",
+    "Inibir Ataque",
+    "2",
+    "-",
+    "Percepção",
+    "Proteção🛡"
+   ],
+   [
+    "",
+    "Posicionamento",
+    "1",
+    "-",
+    "Percepção",
+    "Postura"
+   ],
+   [
+    "",
+    "Pressionar o Oponente",
+    "2",
+    "-",
+    "Percepção",
+    "Precisão☉"
+   ]
+  ]
+ },
+ {
+  "pagina": 24,
+  "titulo": "",
+  "cabecalho": [
+   "Profissão/Especialização",
+   "Técnicas",
+   "Custo",
+   "Custo Reduzido em 1",
+   "Ajuste",
+   "Categoria"
+  ],
+  "linhas": [
+   [
+    "Academia dos Arqueiros",
+    "Ajustar Disparo",
+    "2",
+    "-",
+    "Percepção",
+    "Precisão☉"
+   ],
+   [
+    "",
+    "Combate com Arco",
+    "1",
+    "-",
+    "Agilidade",
+    "Postura"
+   ],
+   [
+    "",
+    "Direcionamento",
+    "1",
+    "-",
+    "Percepção",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Disparo Certeiro",
+    "1",
+    "-",
+    "Percepção",
+    "Ataque⚔"
+   ],
+   [
+    "",
+    "Flechadas Múltiplas",
+    "2",
+    "-",
+    "-",
+    "Ataque⚔"
+   ],
+   [
+    "",
+    "Mira",
+    "2",
+    "-",
+    "Percepção",
+    "Precisão☉"
+   ],
+   [
+    "",
+    "Resguardar",
+    "2",
+    "-",
+    "-",
+    "Proteção🛡"
+   ],
+   [
+    "",
+    "Ricochetear",
+    "2",
+    "-",
+    "Percepção",
+    "Ataque♐"
+   ],
+   [
+    "Academia dos Cavaleiros",
+    "Animosidade",
+    "1",
+    "-",
+    "Físico",
+    "Perícia"
+   ],
+   [
+    "",
+    "Carga Montada",
+    "2",
+    "-",
+    "Físico",
+    "Precisão☉"
+   ],
+   [
+    "",
+    "Centaurizar",
+    "2",
+    "-",
+    "Percepção",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Defletir Ataque",
+    "2",
+    "-",
+    "Percepção",
+    "Ataque♐"
+   ],
+   [
+    "",
+    "Expectativa",
+    "2",
+    "-",
+    "-",
+    "Precisão☉"
+   ],
+   [
+    "",
+    "Explorar Fraqueza",
+    "1",
+    "-",
+    "Percepção",
+    "Precisão☉"
+   ],
+   [
+    "",
+    "Postura Defensiva",
+    "2",
+    "-",
+    "Percepção",
+    "Postura"
+   ],
+   [
+    "Academia dos Gladiadores",
+    "Brutalizar",
+    "2",
+    "-",
+    "Força",
+    "Agressão☠"
+   ],
+   [
+    "",
+    "Desequilibrar",
+    "1",
+    "-",
+    "Força",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Fúria",
+    "2",
+    "-",
+    "Percepção",
+    "Postura"
+   ],
+   [
+    "",
+    "Intimidar",
+    "1",
+    "-",
+    "Carisma",
+    "Suporte♖"
+   ],
+   [
+    "",
+    "Postura Ofensiva",
+    "2",
+    "-",
+    "Agilidade",
+    "Postura"
+   ],
+   [
+    "",
+    "Retalhar",
+    "2",
+    "-",
+    "-",
+    "Ataque♐"
+   ],
+   [
+    "",
+    "Sangramento",
+    "2",
+    "-",
+    "-",
+    "Agressão☠"
+   ]
+  ]
+ },
+ {
+  "pagina": 24,
+  "titulo": "seu total. Este é a quantidade de pontos para adquirir novas magias.",
+  "cabecalho": [
+   "",
+   "Profissão",
+   "",
+   "",
+   "Atributo usado para comprar",
+   ""
+  ],
+  "linhas": [
+   [
+    "Sacerdote",
+    "",
+    "",
+    "Carisma",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Mago",
+    "",
+    "",
+    "Intelecto",
+    ""
+   ],
+   [
+    "Rastreador",
+    "",
+    "",
+    "Percepção",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Bardo",
+    "",
+    "",
+    "Carisma",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 25,
+  "titulo": "e as listas das especializações são encontradas no Livro de Magias.",
+  "cabecalho": [
+   "",
+   "Rastreadores",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "Custo",
+    "",
+    "Magia",
+    ""
+   ],
+   [
+    "",
+    "Magia",
+    "",
+    "Custo",
+    "",
+    "Custo"
+   ],
+   [
+    "Abrigo",
+    "",
+    "1",
+    "",
+    "Elo Animal",
+    "2"
+   ],
+   [
+    "Adestramento",
+    "",
+    "1",
+    "",
+    "Força Mútua",
+    ""
+   ],
+   [
+    "",
+    "Adestramento",
+    "",
+    "1",
+    "",
+    "2"
+   ],
+   [
+    "Aprimorar Habilidades",
+    "",
+    "2",
+    "",
+    "Habilidade Animal",
+    "2"
+   ],
+   [
+    "Arqueirismo",
+    "",
+    "2",
+    "",
+    "Proteção Animal",
+    ""
+   ],
+   [
+    "",
+    "Arqueirismo",
+    "",
+    "2",
+    "",
+    "2"
+   ],
+   [
+    "Camuflagem",
+    "",
+    "1",
+    "",
+    "Rastreamento",
+    "2"
+   ],
+   [
+    "Despistamento",
+    "",
+    "1",
+    "",
+    "Resistência",
+    ""
+   ],
+   [
+    "",
+    "Despistamento",
+    "",
+    "1",
+    "",
+    "2"
+   ],
+   [
+    "Dominação Animal",
+    "",
+    "1",
+    "",
+    "Visão Animal",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 25,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Bardos",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "Custo",
+    "Magia",
+    "",
+    "Custo",
+    ""
+   ],
+   [
+    "",
+    "",
+    "Custo",
+    "",
+    "Magia",
+    "",
+    "Custo"
+   ]
+  ]
+ },
+ {
+  "pagina": 25,
+  "titulo": "efeitos 1, 2 e 4 do encanto.",
+  "cabecalho": [
+   "Arma",
+   "Alcan.",
+   "L",
+   "M",
+   "P",
+   "100",
+   "75",
+   "50",
+   "25"
+  ],
+  "linhas": [
+   [
+    "Raio Elétrico 1",
+    "5m",
+    "7",
+    "7",
+    "7",
+    "19",
+    "15",
+    "11",
+    "7"
+   ],
+   [
+    "Raio Elétrico 2",
+    "15m",
+    "7",
+    "7",
+    "7",
+    "23",
+    "18",
+    "13",
+    "8"
+   ],
+   [
+    "Raio Elétrico 4",
+    "30m",
+    "7",
+    "7",
+    "7",
+    "31",
+    "24",
+    "17",
+    "10"
+   ]
+  ]
+ },
+ {
+  "pagina": 26,
+  "titulo": "",
+  "cabecalho": [
+   "Amizade",
+   "",
+   "3",
+   "Linguagem",
+   "2"
+  ],
+  "linhas": [
+   [
+    "Canção do Animo",
+    "",
+    "2",
+    "Memorização",
+    "1"
+   ],
+   [
+    "",
+    "Canção do Animo",
+    "",
+    "",
+    "1"
+   ],
+   [
+    "Distração",
+    "",
+    "1",
+    "Modificar Espírito",
+    "2"
+   ],
+   [
+    "Empatia",
+    "",
+    "1",
+    "Sedução",
+    "1"
+   ],
+   [
+    "",
+    "Empatia",
+    "",
+    "",
+    "1"
+   ],
+   [
+    "Escrita",
+    "",
+    "1",
+    "Silêncio",
+    "2"
+   ],
+   [
+    "Lendas",
+    "",
+    "1",
+    "Ventriloquismo",
+    "1"
+   ],
+   [
+    "",
+    "Lendas",
+    "",
+    "",
+    "1"
+   ]
+  ]
+ },
+ {
+  "pagina": 26,
+  "titulo": "",
+  "cabecalho": [
+   "",
+   "Sacerdotes",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Milagre",
+    "",
+    "Custo",
+    "Milagre",
+    "Custo",
+    ""
+   ],
+   [
+    "",
+    "Milagre",
+    "",
+    "",
+    "Custo",
+    ""
+   ],
+   [
+    "Apelo",
+    "",
+    "2",
+    "Ordens",
+    "1",
+    ""
+   ],
+   [
+    "Bênção",
+    "",
+    "2",
+    "Quebra de Encantos",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Bênção",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Curas Físicas",
+    "",
+    "2",
+    "Recuperação Física",
+    "2",
+    ""
+   ],
+   [
+    "Curas Heroicas",
+    "",
+    "2",
+    "Regeneração",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Curas Heroicas",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Detecção de Magia",
+    "",
+    "1",
+    "Resistência",
+    "2",
+    ""
+   ],
+   [
+    "Esconjuração",
+    "",
+    "1",
+    "Ressurreição",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Esconjuração",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Maldições",
+    "",
+    "1",
+    "Sagração",
+    "2",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 26,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Magos",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "Custo",
+    "Magia",
+    "",
+    "Custo",
+    ""
+   ],
+   [
+    "",
+    "",
+    "Custo",
+    "",
+    "Magia",
+    "",
+    "Custo"
+   ],
+   [
+    "Amizade",
+    "",
+    "2",
+    "Manipulação de Luz",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Análise",
+    "",
+    "1",
+    "Mutação",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "",
+    "1",
+    "",
+    "Mutação",
+    "",
+    "2"
+   ],
+   [
+    "de Fogo",
+    "",
+    "2",
+    "Quebra de Encantos",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Contatos Mentais",
+    "",
+    "1",
+    "Raio Elétrico",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "",
+    "1",
+    "",
+    "Raio Elétrico",
+    "",
+    "2"
+   ],
+   [
+    "Desintegração",
+    "",
+    "2",
+    "Sono",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Detecção de Magia",
+    "",
+    "2",
+    "Telecinese",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "",
+    "2",
+    "",
+    "Telecinese",
+    "",
+    "1"
+   ],
+   [
+    "Invisibilidade",
+    "",
+    "2",
+    "Transformação",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Levitação",
+    "",
+    "1",
+    "Transporte Dimensional",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "",
+    "1",
+    "",
+    "Transporte Dimensional",
+    "",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 27,
+  "titulo": "Caracterizações de Fé",
+  "cabecalho": [
+   "Caracterizações de fé",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "linhas": [
+   [
+    "Fé",
+    "Ateu",
+    "-",
+    "-",
+    "-",
+    "Fiel",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Relação com os deuses",
+    "",
+    "-",
+    "Perseguição divina",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Proteção dos deuses"
+   ],
+   [
+    "",
+    "",
+    "-",
+    "",
+    "-",
+    "-",
+    "-",
+    "Deus(a) patrono/matrona",
+    "-"
+   ]
+  ]
+ },
+ {
+  "pagina": 27,
+  "titulo": "Caracterizações de Histórico",
+  "cabecalho": [
+   "Caracterizações de",
+   "-5",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "linhas": [
+   [
+    "Histórico",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Dependente de habitat",
+    "Endêmico",
+    "-",
+    "Restrito",
+    "Amplo",
+    "Comum",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Herança",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Mínima",
+    "Pequena",
+    "Média",
+    "Grande",
+    "Enorme"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Item mágico menor",
+    "-",
+    "Item mágico maior"
+   ],
+   [
+    "Memória",
+    "-",
+    "-",
+    "Senil",
+    "-",
+    "Memória",
+    "Memória",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "fraca",
+    "eidética",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Objeto amaldiçoado",
+    "-",
+    "-",
+    "Objeto dominante",
+    "Objeto prejudicial",
+    "Objeto inoportuno",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Ressonância",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Magia"
+   ],
+   [
+    "energética",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "ressonante"
+   ],
+   [
+    "Sexto sentido",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Reação ao perigo"
+   ],
+   [
+    "Sorte",
+    "-",
+    "-",
+    "Azarado",
+    "-",
+    "Azarado",
+    "-",
+    "-",
+    "Sortudo",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "extremo",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Talento",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Mestre de armas"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Especialista",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "nato",
+    "",
+    ""
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Gênio arcano",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Gênio",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "militar",
+    ""
+   ],
+   [
+    "Treinamento",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Pouco ortodoxo",
+    "-",
+    "-",
+    "-"
+   ]
+  ]
+ },
+ {
+  "pagina": 28,
+  "titulo": "Caracterizações de Origem ✩",
+  "cabecalho": [
+   "Caracterizações de Origem",
+   "Nome",
+   "Custo"
+  ],
+  "linhas": [
+   [
+    "Abadom",
+    "Conhecedor de dragões",
+    "1"
+   ],
+   [
+    "",
+    "Escambista",
+    "1"
+   ],
+   [
+    "",
+    "Sobrevivente",
+    "1"
+   ],
+   [
+    "",
+    "Trauma de dragões",
+    "-1"
+   ],
+   [
+    "",
+    "Carrancudo",
+    "-1"
+   ],
+   [
+    "",
+    "Duro de negócio",
+    "1"
+   ],
+   [
+    "Acordo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Minerador nato",
+    "1"
+   ],
+   [
+    "",
+    "Muito desconfiado",
+    "-1"
+   ],
+   [
+    "Âmiem",
+    "Bênção de Palier",
+    "2"
+   ],
+   [
+    "",
+    "Mateiro",
+    "1"
+   ],
+   [
+    "",
+    "Pouco adaptável",
+    "-1"
+   ],
+   [
+    "",
+    "Prestígio em Âmiem",
+    "1"
+   ],
+   [
+    "",
+    "Tradição élfica",
+    "1"
+   ],
+   [
+    "",
+    "Inconformado",
+    "-1"
+   ],
+   [
+    "Azanti",
+    "Preparado para a guerra",
+    "1"
+   ],
+   [
+    "",
+    "Simpatias contra magias",
+    "2"
+   ],
+   [
+    "Calco",
+    "Educação refinada",
+    "1"
+   ],
+   [
+    "",
+    "Multicultural",
+    "1"
+   ],
+   [
+    "",
+    "Teórico",
+    "-1"
+   ],
+   [
+    "",
+    "Bravo piense",
+    "2"
+   ],
+   [
+    "",
+    "Carpintaria torbelina",
+    "1"
+   ],
+   [
+    "",
+    "Enderiano abastado",
+    "2"
+   ],
+   [
+    "Cidades-Estado",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Estrangeirismos novoportenhos",
+    "2"
+   ],
+   [
+    "",
+    "Mercador quizano",
+    "1"
+   ],
+   [
+    "",
+    "Revoltoso estepano",
+    "1"
+   ],
+   [
+    "",
+    "Homem do mar",
+    "1"
+   ],
+   [
+    "",
+    "Malandragem mulina",
+    "1"
+   ],
+   [
+    "Conti",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Mateiro",
+    "1"
+   ],
+   [
+    "",
+    "Mequinho",
+    "-1"
+   ],
+   [
+    "",
+    "Cavaleiro de criaturas",
+    "1"
+   ],
+   [
+    "",
+    "Desapropriado",
+    "-1"
+   ],
+   [
+    "Dantsem",
+    "Mestre de feras",
+    "1"
+   ],
+   [
+    "",
+    "Multicultural",
+    "1"
+   ],
+   [
+    "",
+    "Treinamento precário",
+    "-1"
+   ],
+   [
+    "Eredra",
+    "Experiente em apostas",
+    "1"
+   ],
+   [
+    "",
+    "Ligado a terra",
+    "1"
+   ],
+   [
+    "",
+    "Povo de fé",
+    "1"
+   ],
+   [
+    "",
+    "Rebelde",
+    "1"
+   ],
+   [
+    "",
+    "Supersticioso",
+    "-1"
+   ],
+   [
+    "",
+    "Formalidade filantiana",
+    "1"
+   ],
+   [
+    "Filanti",
+    "Histórias de Gironde",
+    "1"
+   ],
+   [
+    "",
+    "Simpatias contra magias",
+    "2"
+   ],
+   [
+    "Levânia",
+    "Artesão Brual",
+    "1"
+   ],
+   [
+    "",
+    "Beduíno",
+    "1"
+   ],
+   [
+    "",
+    "Justiça implacável",
+    "1"
+   ],
+   [
+    "",
+    "Mácula Bankdi",
+    "-1"
+   ],
+   [
+    "Ludgrim",
+    "Bilíngue",
+    "1"
+   ]
+  ]
+ },
+ {
+  "pagina": 29,
+  "titulo": "",
+  "cabecalho": [
+   "",
+   "Mateiro",
+   "1"
+  ],
+  "linhas": [
+   [
+    "",
+    "Sempre alerta",
+    "1"
+   ],
+   [
+    "",
+    "Tolerância",
+    "1"
+   ],
+   [
+    "Luna",
+    "Artista lunense",
+    "2"
+   ],
+   [
+    "",
+    "Assolado pela Peste",
+    "-1"
+   ],
+   [
+    "",
+    "Medicina lunense",
+    "1"
+   ],
+   [
+    "",
+    "Sob a lâmina da Navalha",
+    "1"
+   ],
+   [
+    "",
+    "Culinária pequenina",
+    "1"
+   ],
+   [
+    "",
+    "Desiludido",
+    "-1"
+   ],
+   [
+    "Marana",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Educação refinada",
+    "1"
+   ],
+   [
+    "",
+    "Retórica maranense",
+    "1"
+   ],
+   [
+    "Plana",
+    "Comerciante nato",
+    "1"
+   ],
+   [
+    "",
+    "Defensor representante",
+    "1"
+   ],
+   [
+    "",
+    "Negociante sem fronteiras",
+    "2"
+   ],
+   [
+    "",
+    "Trapaceiro",
+    "1"
+   ],
+   [
+    "",
+    "Conhecimento histórico",
+    "1"
+   ],
+   [
+    "",
+    "Magia runense",
+    "1"
+   ],
+   [
+    "Portis",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Supervaloriza magos",
+    "-1"
+   ],
+   [
+    "",
+    "Tradição portiana",
+    "2"
+   ],
+   [
+    "Porto Livre",
+    "Bandidagem no sangue",
+    "1"
+   ],
+   [
+    "",
+    "Boemia bandida",
+    "1"
+   ],
+   [
+    "",
+    "Pirataria",
+    "1"
+   ],
+   [
+    "",
+    "Procurado",
+    "-2"
+   ],
+   [
+    "",
+    "Mentalidade de soldado",
+    "-1"
+   ],
+   [
+    "",
+    "Preparado para servir",
+    "1"
+   ],
+   [
+    "Verrogar",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Tradição belicosa",
+    "1"
+   ],
+   [
+    "",
+    "Treinamento militar",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 30,
+  "titulo": "Caracterizações de Personalidade",
+  "cabecalho": [
+   "Caracterizações",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "1",
+   "2",
+   "3"
+  ],
+  "linhas": [
+   [
+    "Atenção",
+    "-",
+    "-",
+    "-",
+    "Distraído",
+    "Vigilante",
+    "-",
+    "-"
+   ],
+   [
+    "Auto-representação",
+    "-",
+    "-",
+    "-",
+    "Fanfarrão",
+    "Modesto",
+    "-",
+    "-"
+   ],
+   [
+    "Código de conduta",
+    "Vida pela honra",
+    "Penitente",
+    "Honrado",
+    "Palavra de valor",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Coragem",
+    "-",
+    "Covardia 3",
+    "Covardia 2",
+    "Covardia 1",
+    "Bravura 1",
+    "Bravura 2",
+    "Bravura 3"
+   ],
+   [
+    "Fobia",
+    "-",
+    "Fobia comum",
+    "Fobia ocasional",
+    "Fobia incomum",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Humor",
+    "-",
+    "-",
+    "Ranzinza",
+    "Mal-humorado",
+    "Bem-",
+    "Contagiante",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "humorado",
+    "",
+    ""
+   ],
+   [
+    "Mentalidade",
+    "-",
+    "-",
+    "-",
+    "Inconstante",
+    "Persistente",
+    "-",
+    "-"
+   ],
+   [
+    "Noção",
+    "-",
+    "-",
+    "-",
+    "Imprudência",
+    "Bom senso",
+    "-",
+    "-"
+   ],
+   [
+    "Ódio",
+    "-",
+    "-",
+    "Incomum ou grupo pequeno",
+    "Comum ou grupo grande",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Perfeccionista",
+    "Insuportável",
+    "Exigente",
+    "Chato",
+    "Seletivo",
+    "Requintado",
+    "-",
+    "-"
+   ],
+   [
+    "Temperamento",
+    "-",
+    "Esquentado",
+    "Coração mole",
+    "-",
+    "-",
+    "Coração de pedra",
+    "Frieza lógica"
+   ],
+   [
+    "Visão de mundo",
+    "-",
+    "Pessimista",
+    "-",
+    "-",
+    "Otimista",
+    "-",
+    "-"
+   ],
+   [
+    "Compulsão",
+    "-",
+    "-",
+    "Alcoólatra",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Arrogante",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Cleptomaníaco",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Ganancioso",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Guloso",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Mentiroso",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Mitomaníaco",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Preguiçoso",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Vingativo",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Outras caracterizações",
+    "-",
+    "-",
+    "Crédulo",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Curioso",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Fanático",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Galanteador",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Impaciente",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Maluco",
+    "-",
+    "-",
+    "-"
+   ]
+  ]
+ },
+ {
+  "pagina": 31,
+  "titulo": "Caracterizações Físicas",
+  "cabecalho": [
+   "Caracterização",
+   "-8",
+   "-6",
+   "-5",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "8"
+  ],
+  "linhas": [
+   [
+    "Alergia",
+    "-",
+    "-",
+    "",
+    "-",
+    "Comum",
+    "Incomu m",
+    "Raro",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Estatura",
+    "-",
+    "-",
+    "",
+    "-",
+    "Nanico",
+    "-",
+    "Baixo",
+    "Grande",
+    "-",
+    "-",
+    "Gigante",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Estrutura corporal",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Magro | Obeso",
+    "Normal",
+    "-",
+    "Atlético | Robusto",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "Horror",
+    "Muito",
+    "-",
+    "-",
+    "Muito",
+    "Deslumb",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Beleza",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "oso",
+    "feio",
+    "",
+    "",
+    "belo",
+    "rande",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Característica única",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Aspecto inofensi vo",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Marca",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "exótica",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "-",
+    "Pele cadavérica",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Caolho",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Hiperm etropia",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Maneta",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Deficiência",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Míope",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "Perneta",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Problem as na fala",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Dependência",
+    "-",
+    "-",
+    "",
+    "-",
+    "Pesada",
+    "Leve",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Sensibilidade a venenos",
+    "Fraquez a I",
+    "Fraquez a II",
+    "",
+    "Fraquez a III",
+    "-",
+    "Fraquez a IV",
+    "Fraqueza V",
+    "Imunida de I",
+    "Imunida de II",
+    "-",
+    "Imunida de III",
+    "",
+    "Imunida de IV",
+    "Imunid ade V"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Medioc",
+    "",
+    "-",
+    "Inábil",
+    "-",
+    "-",
+    "-",
+    "Hábil",
+    "-",
+    "Primazi",
+    "",
+    "-"
+   ],
+   [
+    "Potencial",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "ridade",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "a",
+    "",
+    ""
+   ],
+   [
+    "Resistência à dor",
+    "-",
+    "-",
+    "",
+    "-",
+    "-",
+    "Hiperalg esia",
+    "-",
+    "-",
+    "Resistênc ia extrema",
+    "-",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "",
+    "-",
+    "Muito",
+    "-",
+    "Deficiente",
+    "Saúde",
+    "-",
+    "Corpo",
+    "-",
+    "",
+    "-",
+    "-"
+   ],
+   [
+    "Saúde",
+    "",
+    "",
+    "",
+    "",
+    "deficien",
+    "",
+    "",
+    "de ferro",
+    "",
+    "fechado",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "te",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Sono",
+    "-",
+    "-",
+    "",
+    "Sonole nto",
+    "-",
+    "Sono pesado",
+    "-",
+    "Sono leve",
+    "-",
+    "-",
+    "conscient e",
+    "",
+    "-",
+    "-"
+   ]
+  ]
+ },
+ {
+  "pagina": 31,
+  "titulo": "Caracterizações Sociais",
+  "cabecalho": [
+   "Caracterização",
+   "-5",
+   "-4",
+   "-3",
+   "-2",
+   "-1",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "linhas": [
+   [
+    "social",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Aliança",
+    "-",
+    "Arqui- inimigo",
+    "Inimigo",
+    "Rival",
+    "Inimigo invejoso",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Seguidor",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "Aliado",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "-",
+    "Escravo",
+    "Ex-escravo",
+    "Pequeno",
+    "Artífice",
+    "Grande",
+    "Baixa",
+    "Alta"
+   ],
+   [
+    "Classe social",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "comerciante",
+    "",
+    "comerciante",
+    "nobreza",
+    "nobreza"
+   ],
+   [
+    "Contatos",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial"
+   ],
+   [
+    "",
+    "-",
+    "-",
+    "Dívida",
+    "Dívida longa",
+    "Dívida",
+    "Dívida de",
+    "Dívida de",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Dívida",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "eterna",
+    "",
+    "curta",
+    "honra",
+    "vida",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Fama",
+    "-",
+    "-",
+    "-",
+    "-",
+    "má fama",
+    "boa fama",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Honra do",
+    "-",
+    "-",
+    "-",
+    "clã ou mestre",
+    "-",
+    "-",
+    "Mestre/clã",
+    "-",
+    "-",
+    "Mentor"
+   ],
+   [
+    "clã/mestre",
+    "",
+    "",
+    "",
+    "desonrado",
+    "",
+    "",
+    "famoso",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Patrono",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial",
+    "Especial"
+   ]
+  ]
+ },
+ {
+  "pagina": 32,
+  "titulo": "Preço",
+  "cabecalho": [
+   "Armas",
+   "Preço"
+  ],
+  "linhas": [
+   [
+    "Arco composto",
+    "20 m.p."
+   ],
+   [
+    "Arco de guerra",
+    "25 m.p."
+   ],
+   [
+    "Arco Longo Élfico",
+    "12 m.o. (*)"
+   ],
+   [
+    "Arco simples",
+    "10 m.p."
+   ],
+   [
+    "Arpão",
+    "60 m.p."
+   ],
+   [
+    "Axa de armas",
+    "50 m.p."
+   ],
+   [
+    "Besta",
+    "16 m.o. (*)"
+   ],
+   [
+    "Besta Pesada",
+    "32 m.o. (*)"
+   ],
+   [
+    "Boleadeira",
+    "4 m.p."
+   ],
+   [
+    "Bumerangue",
+    "20 m.c."
+   ],
+   [
+    "Bumerangue de Corte",
+    "12 m.p."
+   ],
+   [
+    "Cajado",
+    "5 m.c."
+   ],
+   [
+    "Cimitarra",
+    "50 m.p."
+   ],
+   [
+    "Clava",
+    "15 m.c."
+   ],
+   [
+    "Espada",
+    "40 m.p."
+   ],
+   [
+    "Espada de mão e meia",
+    "60 m.p."
+   ],
+   [
+    "Faca",
+    "2 m.p."
+   ],
+   [
+    "Flecha (10 unidades)",
+    "10 m.c."
+   ],
+   [
+    "Funda",
+    "12 m.c."
+   ],
+   [
+    "Gládio",
+    "12 m.p."
+   ],
+   [
+    "Lança de cavalaria",
+    "60 m.p."
+   ],
+   [
+    "Lança de guarda",
+    "17 m.p."
+   ],
+   [
+    "Lança de justa",
+    "35 m.p."
+   ],
+   [
+    "Lança leve",
+    "8 m.p."
+   ],
+   [
+    "Lança pesada",
+    "15 m.p."
+   ],
+   [
+    "Maça",
+    "15 m.p."
+   ],
+   [
+    "Maça de armas",
+    "30 m.p."
+   ],
+   [
+    "Machadinha",
+    "6 m.p."
+   ],
+   [
+    "Machado",
+    "10 m.p."
+   ],
+   [
+    "Machado crescente",
+    "22 m.p."
+   ],
+   [
+    "Machado de batalha",
+    "12 m.p."
+   ],
+   [
+    "Machado de guerra",
+    "35 m.p."
+   ]
+  ]
+ },
+ {
+  "pagina": 33,
+  "titulo": "",
+  "cabecalho": [
+   "Malho",
+   "12 m.p."
+  ],
+  "linhas": [
+   [
+    "Mangual",
+    "30 m.p."
+   ],
+   [
+    "Mangual leve",
+    "25 m.p."
+   ],
+   [
+    "Manopla",
+    "2 m.p."
+   ],
+   [
+    "Marreta de guerra",
+    "30 m.p."
+   ],
+   [
+    "Martelo de guerra",
+    "11 m.p."
+   ],
+   [
+    "Montante",
+    "80 m.p."
+   ],
+   [
+    "Porrete",
+    "3 m.c."
+   ],
+   [
+    "Projetil de metal/funda",
+    "2 m.c."
+   ],
+   [
+    "Projetil de pedra/funda",
+    "-"
+   ],
+   [
+    "Punhal",
+    "5 m.p."
+   ],
+   [
+    "Rapieira",
+    "60 m.p."
+   ],
+   [
+    "Rede",
+    "80 m.p."
+   ],
+   [
+    "Sabre Élfico",
+    "28 m.o (*)"
+   ],
+   [
+    "Tridente",
+    "8 m.p."
+   ]
+  ]
+ },
+ {
+  "pagina": 34,
+  "titulo": "seguir.",
+  "cabecalho": [
+   "",
+   "Estágio",
+   "",
+   "",
+   "De",
+   "",
+   "",
+   "Até",
+   "Estágio",
+   "",
+   "",
+   "De",
+   "",
+   "",
+   "Até",
+   ""
+  ],
+  "linhas": [
+   [
+    "1",
+    "",
+    "",
+    "0",
+    "",
+    "",
+    "10",
+    "",
+    "21",
+    "",
+    "586",
+    "",
+    "",
+    "645",
+    "",
+    ""
+   ],
+   [
+    "",
+    "2",
+    "",
+    "",
+    "11",
+    "",
+    "",
+    "20",
+    "22",
+    "",
+    "",
+    "646",
+    "",
+    "",
+    "705",
+    ""
+   ],
+   [
+    "3",
+    "",
+    "",
+    "21",
+    "",
+    "",
+    "30",
+    "",
+    "23",
+    "",
+    "706",
+    "",
+    "",
+    "765",
+    "",
+    ""
+   ],
+   [
+    "",
+    "4",
+    "",
+    "",
+    "31",
+    "",
+    "",
+    "45",
+    "24",
+    "",
+    "",
+    "766",
+    "",
+    "",
+    "825",
+    ""
+   ],
+   [
+    "5",
+    "",
+    "",
+    "46",
+    "",
+    "",
+    "60",
+    "",
+    "25",
+    "",
+    "826",
+    "",
+    "",
+    "895",
+    "",
+    ""
+   ],
+   [
+    "",
+    "6",
+    "",
+    "",
+    "61",
+    "",
+    "",
+    "75",
+    "26",
+    "",
+    "",
+    "896",
+    "",
+    "",
+    "965",
+    ""
+   ],
+   [
+    "7",
+    "",
+    "",
+    "76",
+    "",
+    "",
+    "95",
+    "",
+    "27",
+    "",
+    "966",
+    "",
+    "",
+    "1035",
+    "",
+    ""
+   ],
+   [
+    "",
+    "8",
+    "",
+    "",
+    "96",
+    "",
+    "",
+    "115",
+    "28",
+    "",
+    "",
+    "1036",
+    "",
+    "",
+    "1105",
+    ""
+   ],
+   [
+    "9",
+    "",
+    "",
+    "116",
+    "",
+    "",
+    "135",
+    "",
+    "29",
+    "",
+    "1106",
+    "",
+    "",
+    "1185",
+    "",
+    ""
+   ],
+   [
+    "",
+    "10",
+    "",
+    "",
+    "136",
+    "",
+    "",
+    "165",
+    "30",
+    "",
+    "",
+    "1186",
+    "",
+    "",
+    "1265",
+    ""
+   ],
+   [
+    "11",
+    "",
+    "",
+    "166",
+    "",
+    "",
+    "195",
+    "",
+    "31",
+    "",
+    "1266",
+    "",
+    "",
+    "1345",
+    "",
+    ""
+   ],
+   [
+    "",
+    "12",
+    "",
+    "",
+    "196",
+    "",
+    "",
+    "225",
+    "32",
+    "",
+    "",
+    "1346",
+    "",
+    "",
+    "1425",
+    ""
+   ],
+   [
+    "13",
+    "",
+    "",
+    "226",
+    "",
+    "",
+    "265",
+    "",
+    "33",
+    "",
+    "1426",
+    "",
+    "",
+    "1515",
+    "",
+    ""
+   ],
+   [
+    "",
+    "14",
+    "",
+    "",
+    "266",
+    "",
+    "",
+    "305",
+    "34",
+    "",
+    "",
+    "1516",
+    "",
+    "",
+    "1605",
+    ""
+   ],
+   [
+    "15",
+    "",
+    "",
+    "306",
+    "",
+    "",
+    "345",
+    "",
+    "35",
+    "",
+    "1606",
+    "",
+    "",
+    "1695",
+    "",
+    ""
+   ],
+   [
+    "",
+    "16",
+    "",
+    "",
+    "346",
+    "",
+    "",
+    "385",
+    "36",
+    "",
+    "",
+    "1696",
+    "",
+    "",
+    "1785",
+    ""
+   ],
+   [
+    "17",
+    "",
+    "",
+    "386",
+    "",
+    "",
+    "435",
+    "",
+    "37",
+    "",
+    "1786",
+    "",
+    "",
+    "1885",
+    "",
+    ""
+   ],
+   [
+    "",
+    "18",
+    "",
+    "",
+    "436",
+    "",
+    "",
+    "485",
+    "38",
+    "",
+    "",
+    "1886",
+    "",
+    "",
+    "1985",
+    ""
+   ],
+   [
+    "19",
+    "",
+    "",
+    "486",
+    "",
+    "",
+    "535",
+    "",
+    "39",
+    "",
+    "1986",
+    "",
+    "",
+    "2085",
+    "",
+    ""
+   ],
+   [
+    "",
+    "20",
+    "",
+    "",
+    "536",
+    "",
+    "",
+    "585",
+    "40",
+    "",
+    "",
+    "2086",
+    "",
+    "",
+    "2185",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 35,
+  "titulo": "3. Guardar os pontos que sobraram na sua ficha;",
+  "cabecalho": [
+   "Profissão",
+   "Pontos para Aquisição",
+   "Grupos Penalizados",
+   "Habilidades Aprimoradas"
+  ],
+  "linhas": [
+   [
+    "Bardo",
+    "16",
+    "Nenhum",
+    "Arte"
+   ],
+   [
+    "Guerreiro",
+    "14",
+    "Influência",
+    "Aplicar Esforço"
+   ],
+   [
+    "Ladino",
+    "22",
+    "Nenhum",
+    "Ações Furtivas"
+   ],
+   [
+    "Mago",
+    "12",
+    "Manobra",
+    "Misticismo"
+   ],
+   [
+    "Rastreador",
+    "14",
+    "Profissional",
+    "Seguir Trilhas"
+   ],
+   [
+    "Sacerdote",
+    "12",
+    "Subterfúgio",
+    "Religião"
+   ]
+  ]
+ },
+ {
+  "pagina": 35,
+  "titulo": "no capítulo IV.",
+  "cabecalho": [
+   "Profissão",
+   "Pontos para Grupos de Armas",
+   "Pontos para Técnicas de Combate"
+  ],
+  "linhas": [
+   [
+    "Bardo",
+    "3",
+    "6"
+   ],
+   [
+    "Guerreiro",
+    "10",
+    "12"
+   ],
+   [
+    "Ladino",
+    "7",
+    "12"
+   ],
+   [
+    "Mago",
+    "1",
+    "3"
+   ],
+   [
+    "Rastreador",
+    "5",
+    "9"
+   ],
+   [
+    "Sacerdote",
+    "5",
+    "9"
+   ]
+  ]
+ },
+ {
+  "pagina": 35,
+  "titulo": "Magia",
+  "cabecalho": [
+   "Profissão",
+   "",
+   "Atributo usado para comprar"
+  ],
+  "linhas": [
+   [
+    "Sacerdote",
+    "",
+    "Carisma"
+   ],
+   [
+    "Mago",
+    "",
+    "Intelecto"
+   ],
+   [
+    "Rastreador",
+    "",
+    "Percepção"
+   ],
+   [
+    "Bardo",
+    "",
+    "Carisma"
+   ]
+  ]
+ },
+ {
+  "pagina": 36,
+  "titulo": "",
+  "cabecalho": [
+   "1d10",
+   "",
+   "Guerreiro",
+   "",
+   "Ladino",
+   "",
+   "Sacerdote",
+   "",
+   "Mago",
+   "",
+   "Rastreador",
+   "",
+   "Bardo",
+   ""
+  ],
+  "linhas": [
+   [
+    "1-2",
+    "",
+    "6",
+    "",
+    "4",
+    "",
+    "4",
+    "",
+    "2",
+    "",
+    "5",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "3-4-5",
+    "",
+    "7",
+    "",
+    "5",
+    "",
+    "5",
+    "",
+    "3",
+    "",
+    "6",
+    "",
+    "4",
+    ""
+   ],
+   [
+    "6-7-8",
+    "",
+    "8",
+    "",
+    "6",
+    "",
+    "6",
+    "",
+    "4",
+    "",
+    "7",
+    "",
+    "5",
+    ""
+   ],
+   [
+    "9-10",
+    "",
+    "9",
+    "",
+    "7",
+    "",
+    "7",
+    "",
+    "5",
+    "",
+    "8",
+    "",
+    "6",
+    ""
+   ]
+  ]
+ }
+]

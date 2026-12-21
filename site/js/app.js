@@ -255,6 +255,13 @@ function mostrarExplorar(id) {
     el("h1", {}, e.nome),
     e.aliases?.length ? el("p", { class: "nota" }, `Também: ${e.aliases.join(", ")}`) : null,
     el("div", { html: md(e.resumo || "") }),
+    ...(e.tabelas || []).map((t) =>
+      el("section", { class: "campo campo-livro" }, [
+        el("h3", {}, t.titulo || "Tabela"),
+        tabela({ cabecalho: t.colunas.map((c) => c || ""), linhas: t.linhas.map((l) => l.map((c) => c || "\u00a0")), classe: t.linhas.some((l) => l.some((c) => c.length > 45)) ? "do-livro com-texto" : "do-livro" }),
+        el("p", { class: "nota" }, `Como está no livro: ${tituloLivro(t.l)}, p. ${t.p}.${t.nota ? ` ${t.nota}` : ""}`),
+      ])
+    ),
     ...renderCampos(campos),
     reservados.length
       ? el("details", { class: "reservado", ...(modo === "mestre" ? { open: "" } : {}) }, [
@@ -296,7 +303,7 @@ async function carregarTrechosDaFicha(e, alvo) {
     const blocos = [];
     const nomes = [e.nome, ...(e.aliases || [])].map(normalizar);
     for (const f of e.fontes.slice(0, 4)) {
-      const ts = await lerPaginas(f.l, f.p, f.p);
+      const ts = (await lerPaginas(f.l, f.p, f.p)).filter((t) => !/:T\d/.test(t.id)); // tabelas já aparecem na ficha
       const melhor = ts.find((t) => nomes.some((n) => normalizar(t.t).includes(n))) || ts[0];
       if (melhor && !blocos.includes(melhor)) blocos.push(melhor);
     }

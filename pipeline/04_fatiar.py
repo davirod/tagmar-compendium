@@ -107,6 +107,26 @@ def fatiar(caminho: Path, livro: str) -> list[dict]:
     return trechos
 
 
+TABELAS = RAIZ / "grafo" / "tabelas"
+
+
+def trechos_de_tabelas(item_id: int, livro: str) -> list[dict]:
+    """Um trecho por tabela lida do PDF (09_tabelas.py), em Markdown: no texto corrido elas saem embaralhadas."""
+    arq = TABELAS / f"{item_id}.json"
+    if not arq.exists():
+        return []
+    saida = []
+    for t in json.loads(arq.read_text(encoding="utf-8")):
+        celulas = [c for linha in [t["cabecalho"], *t["linhas"]] for c in linha if c]
+        if not celulas or any("....." in c for c in celulas) or sum(len(c) for c in celulas) / len(celulas) > 120:
+            continue  # sumários e texto diagramado em colunas
+        linha_md = lambda l: "| " + " | ".join(c.replace("|", "/") for c in l) + " |"
+        corpo = [linha_md(t["cabecalho"]), "|" + "---|" * len(t["cabecalho"]), *map(linha_md, t["linhas"])]
+        titulo = f"Tabela: {t['titulo']}" if t["titulo"] else "Tabela"
+        saida.append({"id": f"{livro}:T{len(saida) + 1:04d}", "p": [t["pagina"]], "s": titulo, "t": titulo + "\n" + "\n".join(corpo)})
+    return saida
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     catalogo = json.loads(CATALOGO.read_text(encoding="utf-8"))
@@ -121,6 +141,8 @@ def main() -> None:
             livro = f"{item['id']:03d}" + (chr(ord("a") + k) if len(item["textos"]) > 1 else "")
             titulo = item["titulo"] + (f" — {Path(t['interno']).stem}" if t.get("interno") and len(item["textos"]) > 1 else "")
             trechos = fatiar(TXT / t["txt"], livro)
+            if len(item["textos"]) == 1:
+                trechos += trechos_de_tabelas(item["id"], livro)
             (SAIDA / "trechos" / f"{livro}.json").write_text(json.dumps(trechos, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             livros.append(
                 {

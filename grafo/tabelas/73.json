@@ -1,0 +1,1069 @@
+[
+ {
+  "pagina": 5,
+  "titulo": "Sumário",
+  "cabecalho": [
+   "1",
+   "Introdução 7"
+  ],
+  "linhas": [
+   [
+    "2",
+    "1.1 Resumo das mudanças do Tagmar 3 Edição Revisada ................................................... 7 Características básicas 10"
+   ],
+   [
+    "3",
+    "2.1 Testes de Resistência Física (RF) e à Magia (RM) ........................................................ 11 Habilidades 13"
+   ],
+   [
+    "4",
+    "3.1 Escolhendo a Habilidade ............................................................................................. 13 3.2 Total na Habilidade ...................................................................................................... 13 3.3 O Total nas Habilidades Sem Nível ............................................................................. 13 3.4 Penalidades por Carga, Armadura e Elmo ................................................................... 14 3.5 Teste Resistido ............................................................................................................. 14 Combate 16 4.1 Sequência de Combate ................................................................................................. 16 4.2 Como Interpretar a Rodada de 15 Segundos? .............................................................. 17 4.3 Definindo a Coluna de Resolução (Coluna de Ataque) ................................................ 17 4.4 Dano nos Equipamentos de Defesa ............................................................................. 18 4.5 Ataques à Distância ...................................................................................................... 18 4.6 Defensor Flanqueado ................................................................................................... 19 4.7 Posses Iniciais ............................................................................................................... 19 4.8 Grupo de Armas Aprimorados .................................................................................... 20 4.9 Uso de Arcos e Bestas a Curtas Distancias ................................................................... 20 4.10 Técnicas de Combate ................................................................................................... 20 Entendendo o Texto das Técnicas de Combate ........................................................... 21 Requisitos para Usar uma Técnica de Combate ........................................................... 21 Aplicando os Efeitos das Técnicas de Combate ........................................................... 22 4.11 Descrição das Técnicas de Combate ............................................................................ 23 Ajustar Disparo............................................................................................................. 23 Ambidestria .................................................................................................................. 23 Animosidade ................................................................................................................ 23 Aparar .......................................................................................................................... 23 Ataque Oportuno ......................................................................................................... 24 Atirar em Movimento ................................................................................................... 24 Atravessar o Oponente ................................................................................................. 25 Brutalizar ...................................................................................................................... 25 Carga ............................................................................................................................ 25 Carga de Arremesso ..................................................................................................... 26 Carga Montada ............................................................................................................. 26 Centaurizar ................................................................................................................... 26 Combate com Arco ...................................................................................................... 27 Combate com Escudo .................................................................................................. 27 Combate Montado ....................................................................................................... 28 Combate Não Letal ...................................................................................................... 28 Concentração................................................................................................................ 28 Conduzir o Oponente .................................................................................................. 29 Contra-ataque ............................................................................................................... 29 Dano Agravado ............................................................................................................ 29 Defletir Ataque ............................................................................................................. 30 Desequilibrar ................................................................................................................ 30 Desviar ......................................................................................................................... 30 Direcionamento ............................................................................................................ 31 Disparo Certeiro ........................................................................................................... 31 Disparo Rápido ............................................................................................................ 32 Escolta .......................................................................................................................... 32 Esquiva ......................................................................................................................... 32 Estilhaçar ...................................................................................................................... 33 Expectativa.................................................................................................................... 33"
+   ]
+  ]
+ },
+ {
+  "pagina": 19,
+  "titulo": "95% — olhando através de uma brecha de um portão.",
+  "cabecalho": [
+   "Situação",
+   "Penalidade"
+  ],
+  "linhas": [
+   [
+    "Alvo andando",
+    "0"
+   ],
+   [
+    "Alvo em corrida de fundo",
+    "-5"
+   ],
+   [
+    "Alvo em corrida curta",
+    "-10"
+   ],
+   [
+    "Pouca cobertura (até 40%)",
+    "-3"
+   ],
+   [
+    "Mediana cobertura (até 75%)",
+    "-6"
+   ],
+   [
+    "Muita cobertura (até 95%)",
+    "-10"
+   ],
+   [
+    "Alvo longe (entre 50% e 75% do alcance)",
+    "-5"
+   ],
+   [
+    "Alvo perto do limite do alcance (>75% do alcance)",
+    "-10"
+   ]
+  ]
+ },
+ {
+  "pagina": 20,
+  "titulo": "",
+  "cabecalho": [
+   "FE",
+   "F",
+   "FD"
+  ],
+  "linhas": [
+   [
+    "E",
+    "Defensor",
+    "D"
+   ],
+   [
+    "CE",
+    "C",
+    "CD"
+   ]
+  ]
+ },
+ {
+  "pagina": 20,
+  "titulo": "da ficha do personagem.",
+  "cabecalho": [
+   "Profissões",
+   "Equipamentos",
+   "",
+   "",
+   "Defesa",
+   "",
+   "Absorção"
+  ],
+  "linhas": [
+   [
+    "",
+    "",
+    "",
+    "",
+    "Base",
+    "",
+    ""
+   ],
+   [
+    "Bardo",
+    "",
+    "Armadura de couro rígido, roupa comum, calçado comum, cinto, mochila de couro, cantil,",
+    "L2",
+    "",
+    "",
+    "+12"
+   ],
+   [
+    "",
+    "",
+    "lamparina a óleo, capa, chapéu, instrumento musical, uma arma de dano máximo 16 e 5 M.P.",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Guerreiro",
+    "Armadura de couro rígido, escudo pequeno, elmo aberto, roupa comum, botas, mochila de couro, cantil, cinto, uma arma de dano máximo 16 e 1 M.P.",
+    "",
+    "L3",
+    "",
+    "",
+    "+18"
+   ],
+   [
+    "Ladino",
+    "",
+    "Armadura de couro rígido, escudo pequeno, roupa comum, calçado comum, mochila de couro,",
+    "L3",
+    "",
+    "",
+    "+16"
+   ],
+   [
+    "",
+    "",
+    "navalha, 10 pítons para alpinismo, manto com capuz, 20 metros de corda, uma arma de dano",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "máximo 12 e 3 M.P.",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Mago",
+    "Roupa comum, calçado comum, mochila de couro, manto com capuz, cinto, pederneiras, mochila de couro, pena e tinta, pergaminho, uma arma de dano máximo 8 e 15 M.P.",
+    "",
+    "L0",
+    "",
+    "",
+    "0"
+   ],
+   [
+    "Rastreador",
+    "",
+    "Armadura de couro rígido, roupa comum, botas, mochila de couro, cinto, pederneiras, capa, par de",
+    "L2",
+    "",
+    "",
+    "+12"
+   ],
+   [
+    "",
+    "",
+    "luvas, uma arma de dano máximo 16 e 5 M.P.",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Sacerdote",
+    "Armadura de couro rígido, escudo pequeno, elmo aberto, roupa comum, calçado comum ou botas, mochila de couro, símbolo sagrado de ferro, água abençoada, manto com capuz, cinto, pederneiras, uma arma de dano máximo 16 e 1 M.P.",
+    "",
+    "L3",
+    "",
+    "",
+    "+18"
+   ]
+  ]
+ },
+ {
+  "pagina": 28,
+  "titulo": "Combate com Escudo. O Dano deve ser somado ao atributo Força.",
+  "cabecalho": [
+   "Escudo",
+   "L",
+   "M",
+   "P",
+   "25%",
+   "50%",
+   "75%",
+   "100%",
+   "Ataques defensáveis"
+  ],
+  "linhas": [
+   [
+    "Escudo pequeno",
+    "2",
+    "1",
+    "0",
+    "3",
+    "6",
+    "9",
+    "12",
+    "Armas arremessáveis, projéteis, magias indiretas de alvo (como raio elétrico)."
+   ],
+   [
+    "Escudo grande",
+    "1",
+    "2",
+    "0",
+    "3",
+    "6",
+    "9",
+    "12",
+    "Armas arremessáveis, projéteis, magias indiretas de alvo (como raio elétrico)."
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Armas arremessáveis, projéteis, magias indiretas de alvo ou de área (como bola"
+   ],
+   [
+    "Escudo Torre",
+    "0",
+    "1",
+    "2",
+    "2",
+    "4",
+    "6",
+    "8",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "de fogo)."
+   ]
+  ]
+ },
+ {
+  "pagina": 45,
+  "titulo": "personalização e individualização para os personagens.",
+  "cabecalho": [
+   "Profissão",
+   "Pontos de aquisição"
+  ],
+  "linhas": [
+   [
+    "Bardo",
+    "6"
+   ],
+   [
+    "Guerreiro",
+    "12"
+   ],
+   [
+    "Ladino",
+    "12"
+   ],
+   [
+    "Mago",
+    "3"
+   ],
+   [
+    "Rastreador",
+    "9"
+   ],
+   [
+    "Sacerdote",
+    "9"
+   ]
+  ]
+ },
+ {
+  "pagina": 46,
+  "titulo": "Há três tipos de lista:",
+  "cabecalho": [
+   "Bardo, Mago, Rastreador e Sacerdote",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Técnicas",
+    "Custo",
+    "Ajuste"
+   ],
+   [
+    "Ambidestria",
+    "2",
+    "-"
+   ],
+   [
+    "Aparar",
+    "2",
+    "-"
+   ],
+   [
+    "Ataque Oportuno",
+    "1",
+    "Percepção"
+   ],
+   [
+    "Carga",
+    "1",
+    "Físico"
+   ],
+   [
+    "Combate com Arco",
+    "2",
+    "-"
+   ],
+   [
+    "Combate Montado",
+    "2",
+    "-"
+   ],
+   [
+    "Combate Não Letal",
+    "1",
+    "-"
+   ],
+   [
+    "Concentração",
+    "1",
+    "-"
+   ],
+   [
+    "Desviar",
+    "2",
+    "Agilidade"
+   ],
+   [
+    "Esquiva",
+    "1",
+    "Agilidade"
+   ],
+   [
+    "Imprevisibilidade",
+    "2",
+    "-"
+   ],
+   [
+    "Luta às Cegas",
+    "1",
+    "Percepção"
+   ],
+   [
+    "Provocar",
+    "2",
+    "Carisma"
+   ],
+   [
+    "Resistência à Dor",
+    "2",
+    "Físico"
+   ]
+  ]
+ },
+ {
+  "pagina": 47,
+  "titulo": "Ladinos e suas especializações (Guildas)",
+  "cabecalho": [
+   "Profissão/Especialização",
+   "Técnicas",
+   "Custo",
+   "Custo Reduzido em 1",
+   "Ajuste"
+  ],
+  "linhas": [
+   [
+    "Ladino",
+    "Ambidestria",
+    "2",
+    "Guilda dos Ladrões",
+    "-"
+   ],
+   [
+    "",
+    "Aparar",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Ataque Oportuno",
+    "1",
+    "-",
+    "Percepção"
+   ],
+   [
+    "",
+    "Atirar em Movimento",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Carga",
+    "1",
+    "-",
+    "Físico"
+   ],
+   [
+    "",
+    "Combate com Arco",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Combate Montado",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Combate Não Letal",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Concentração",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Conduzir o Oponente",
+    "2",
+    "Guilda dos Piratas",
+    "Percepção"
+   ],
+   [
+    "",
+    "Defletir Ataque",
+    "2",
+    "-",
+    ""
+   ],
+   [
+    "",
+    "Desviar",
+    "2",
+    "-",
+    "Agilidade"
+   ],
+   [
+    "",
+    "Disparo Certeiro",
+    "2",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Disparo Rápido",
+    "2",
+    "Guilda dos Assassinos",
+    "-"
+   ],
+   [
+    "",
+    "Explorar Fraqueza",
+    "2",
+    "-",
+    ""
+   ],
+   [
+    "",
+    "Esquiva",
+    "1",
+    "-",
+    "Agilidade"
+   ],
+   [
+    "",
+    "Golpe Duplo",
+    "2",
+    "Guilda dos Piratas",
+    "-"
+   ],
+   [
+    "",
+    "Golpe Letal",
+    "2",
+    "-",
+    ""
+   ],
+   [
+    "",
+    "Imprevisibilidade",
+    "2",
+    "Guilda dos Assassinos",
+    "-"
+   ],
+   [
+    "",
+    "Intimidar",
+    "2",
+    "-",
+    "Carisma"
+   ],
+   [
+    "",
+    "Luta às Cegas",
+    "1",
+    "-",
+    "Percepção"
+   ],
+   [
+    "",
+    "Provocar",
+    "2",
+    "-",
+    "Carisma"
+   ],
+   [
+    "",
+    "Pugilato",
+    "2",
+    "Guilda dos Ladrões",
+    "Agilidade"
+   ],
+   [
+    "",
+    "Remover Debilitações",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Resistência à Dor",
+    "2",
+    "-",
+    "Físico"
+   ],
+   [
+    "",
+    "Resistência Extrema",
+    "2",
+    "-",
+    "Aura"
+   ],
+   [
+    "Guilda dos Assassinos",
+    "Dano Agravado",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Mira",
+    "1",
+    "-",
+    "Percepção"
+   ],
+   [
+    "Guilda dos Ladrões",
+    "Posicionamento",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Postura Defensiva",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "Guilda dos Piratas",
+    "Contra-ataque",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Postura Ofensiva",
+    "2",
+    "-",
+    "-"
+   ]
+  ]
+ },
+ {
+  "pagina": 48,
+  "titulo": "Guerreiros e suas especializações (Academias)",
+  "cabecalho": [
+   "Profissão/Especialização",
+   "Técnicas",
+   "Custo",
+   "Custo Reduzido em 1",
+   "Ajuste"
+  ],
+  "linhas": [
+   [
+    "Guerreiro",
+    "Ambidestria",
+    "2",
+    "Academia dos Gladiadores",
+    "-"
+   ],
+   [
+    "",
+    "Aparar",
+    "2",
+    "Academia de Infantaria",
+    "-"
+   ],
+   [
+    "",
+    "Ataque Oportuno",
+    "1",
+    "-",
+    "Percepção"
+   ],
+   [
+    "",
+    "Atirar em Movimento",
+    "2",
+    "Academia dos Arqueiros",
+    "-"
+   ],
+   [
+    "",
+    "Atravessar o Oponente",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Carga",
+    "1",
+    "-",
+    "Físico"
+   ],
+   [
+    "",
+    "Carga de Arremesso",
+    "1",
+    "-",
+    "Força"
+   ],
+   [
+    "",
+    "Combate com Escudo",
+    "2",
+    "Academia dos Cavaleiros",
+    "Força"
+   ],
+   [
+    "",
+    "Combate com Arco",
+    "2",
+    "Academia dos Arqueiros",
+    "-"
+   ],
+   [
+    "",
+    "Combate Montado",
+    "2",
+    "Academia dos Cavaleiros",
+    "-"
+   ],
+   [
+    "",
+    "Combate Não Letal",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Concentração",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Conduzir o Oponente",
+    "1",
+    "-",
+    "Percepção"
+   ],
+   [
+    "",
+    "Contra-ataque",
+    "2",
+    "Academia dos Gladiadores",
+    "-"
+   ],
+   [
+    "",
+    "Dano Agravado",
+    "2",
+    "Academia de Infantaria",
+    "-"
+   ],
+   [
+    "",
+    "Desviar",
+    "2",
+    "Academia dos Gladiadores",
+    "Agilidade"
+   ],
+   [
+    "",
+    "Disparo Rápido",
+    "2",
+    "Academia dos Arqueiros",
+    "-"
+   ],
+   [
+    "",
+    "Escolta",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Esquiva",
+    "1",
+    "-",
+    "Agilidade"
+   ],
+   [
+    "",
+    "Golpe Duplo",
+    "2",
+    "Academia de Infantaria",
+    "-"
+   ],
+   [
+    "",
+    "Heroísmo",
+    "2",
+    "Academia dos Cavaleiros",
+    "-"
+   ],
+   [
+    "",
+    "Imprevisibilidade",
+    "2",
+    "Academia dos Arqueiros",
+    "-"
+   ],
+   [
+    "",
+    "Leitura da Batalha",
+    "2",
+    "Academia dos Cavaleiros",
+    "-"
+   ],
+   [
+    "",
+    "Luta às Cegas",
+    "1",
+    "-",
+    "Percepção"
+   ],
+   [
+    "",
+    "Provocar",
+    "2",
+    "-",
+    "Carisma"
+   ],
+   [
+    "",
+    "Pugilato",
+    "1",
+    "-",
+    "Agilidade"
+   ],
+   [
+    "",
+    "Remover Debilitações",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Resistência à Dor",
+    "2",
+    "Academia dos Gladiadores",
+    "Físico"
+   ],
+   [
+    "",
+    "Resistência Extrema",
+    "2",
+    "Academia de Infantaria",
+    "Aura"
+   ],
+   [
+    "",
+    "Segundo Fôlego",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Voz de Comando",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "Academia de Infantaria",
+    "Estilhaçar",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Força Interior",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Golpe Giratório",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Golpe Letal",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Inibir Ataques",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Posicionamento",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Pressionar o Oponente",
+    "2",
+    "-",
+    "Força"
+   ]
+  ]
+ },
+ {
+  "pagina": 49,
+  "titulo": "",
+  "cabecalho": [
+   "Profissão/Especialização",
+   "Técnicas",
+   "Custo",
+   "Custo Reduzido em 1",
+   "Ajuste"
+  ],
+  "linhas": [
+   [
+    "Academia dos Arqueiros",
+    "Ajustar Disparo",
+    "2",
+    "-",
+    "Percepção"
+   ],
+   [
+    "",
+    "Direcionamento",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Disparo Certeiro",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Flechadas Múltiplas",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Mira",
+    "2",
+    "-",
+    "Percepção"
+   ],
+   [
+    "",
+    "Resguardar",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Ricochetear",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "Academia dos Cavaleiros",
+    "Animosidade",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Carga Montada",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Centaurizar",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Defletir Ataque",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Expectativa",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Explorar Fraqueza",
+    "1",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Postura Defensiva",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "Academia dos Gladiadores",
+    "Brutalizar",
+    "2",
+    "-",
+    ""
+   ],
+   [
+    "",
+    "Desequilibrar",
+    "1",
+    "-",
+    "Força"
+   ],
+   [
+    "",
+    "Fúria",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Intimidar",
+    "1",
+    "-",
+    "Carisma"
+   ],
+   [
+    "",
+    "Postura Ofensiva",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Retalhar",
+    "2",
+    "-",
+    "-"
+   ],
+   [
+    "",
+    "Sangramento",
+    "2",
+    "-",
+    "-"
+   ]
+  ]
+ }
+]

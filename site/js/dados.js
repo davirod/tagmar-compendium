@@ -127,6 +127,10 @@ export function cartaoEntidade(e, { comVizinhos = true, maxVizinhos = 40, reserv
     if (!reservados && campoReservado(k)) continue;
     linhas.push(`- ${k}: ${Array.isArray(v) ? v.join(", ") : v}`);
   }
+  for (const t of e.tabelas || []) {
+    const linha = (l) => `| ${l.join(" | ")} |`;
+    linhas.push(`\n${t.titulo || "Tabela"} (${tituloLivro(t.l)}, p. ${t.p}):`, linha(t.colunas), `|${"---|".repeat(t.colunas.length)}`, ...t.linhas.slice(0, 60).map(linha), "");
+  }
   if (comVizinhos) {
     const vs = vizinhos(e.id);
     if (vs.length) {

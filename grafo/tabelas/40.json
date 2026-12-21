@@ -1,0 +1,2821 @@
+[
+ {
+  "pagina": 4,
+  "titulo": "Sumário",
+  "cabecalho": [
+   "1",
+   "Introdução ............................................................................................................................ 10"
+  ],
+  "linhas": [
+   [
+    "2 3",
+    "1.1 Como você pode ajudar no Projeto Tagmar ..................................................................... 10 Prólogo ................................................................................................................................. 12 Regras das Magias Perdidas e Ancestrais ............................................................................ 22 3.1 Uso das Magias Ancestrais e Perdidas no Jogo ................................................................. 22"
+   ],
+   [
+    "",
+    "Restrições Sobre o Aprendizado de Magias Perdidas e Ancestrais .......................................... 22 3.2 Magias Ancestrais .............................................................................................................. 22"
+   ],
+   [
+    "",
+    "Como invocar uma Magia Ancestral ........................................................................................ 23 Aprendendo Magia Ancestral .................................................................................................. 24 3.3 Magias Perdidas ................................................................................................................ 25"
+   ],
+   [
+    "4",
+    "Usando Magia Perdida ............................................................................................................ 25 Aprendendo Magia Perdida .................................................................................................... 25 Magias Perdidas .................................................................................................................... 27 4.1 Rastreadores ...................................................................................................................... 27 4.2 Bardos ............................................................................................................................... 28 4.3 Magos ................................................................................................................................ 29 4.4 Sacerdotes ......................................................................................................................... 31 4.5 Descrição das Magias Perdidas ......................................................................................... 33 Acerto Zem ............................................................................................................................. 33 Adrenalina ............................................................................................................................... 33 Ajuda de Ganis ........................................................................................................................ 34 Ajuda de Parom ...................................................................................................................... 34 Amplificador Sonoro ............................................................................................................... 35 Aniquilação ............................................................................................................................. 35 Apontar Sufocante ................................................................................................................... 36 Aprimoramento Animal .......................................................................................................... 37 Aprisionar ................................................................................................................................ 37 Arapuca ................................................................................................................................... 38 Argila ....................................................................................................................................... 39 Arma de Ganis ........................................................................................................................ 39 Arma de Platina ....................................................................................................................... 40 Arma Flamejante ..................................................................................................................... 40 Armadura de Musgos .............................................................................................................. 41 Armadura de Sangue ............................................................................................................... 42 Asas Divinas ............................................................................................................................ 42 Ataque de Riso ........................................................................................................................ 43 Ataque Telecinético................................................................................................................. 44 Autossuficiência ....................................................................................................................... 44 Bastão de Luz .......................................................................................................................... 45 Batismo ................................................................................................................................... 45 Bioproteção ............................................................................................................................. 46 Bis ........................................................................................................................................... 47 Bloqueio Místico ..................................................................................................................... 47 Braços de Chumbo.................................................................................................................. 48 Bruma dos Derrotados ............................................................................................................ 49 Bruma Ilusória ........................................................................................................................ 49 Caminhar nas Águas ................................................................................................................ 50 Campo de Trevas .................................................................................................................... 51 Canção da Discórdia ............................................................................................................... 51 Canção do Controle ................................................................................................................ 52 Captação da Verdade .............................................................................................................. 52"
+   ]
+  ]
+ },
+ {
+  "pagina": 27,
+  "titulo": "magias podem inverter a mais adversa situação.",
+  "cabecalho": [
+   "",
+   "Magias Comuns",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Aprimoramento Animal",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Armadura de Musgos",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Hibernar",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Lágrimas de Nil",
+    "",
+    "",
+    "1",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Odor Irresistível",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Sangue Fervente",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Sutra Físico",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Unguento",
+    "",
+    "",
+    "2",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 27,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Trilha dos Caçadores",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "Custo",
+    ""
+   ],
+   [
+    "Adrenalina",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Zoofagia",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Arapuca",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Movimento Selvagem",
+    "",
+    "1",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 27,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Trilha dos Exploradores",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "Custo",
+    ""
+   ],
+   [
+    "Familiaridade Natural",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Instinto Defensivo",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Muda de Karma",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Tremor Sensorial",
+    "",
+    "2",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 27,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Trilha dos Guardiões",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Terreno Hostil",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Região Inviolável",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Rugido Intimidador",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Teriantropia",
+    "",
+    "",
+    "2",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 28,
+  "titulo": "determinadas confrarias conseguem decifrar como realizar a magia.",
+  "cabecalho": [
+   "",
+   "Lista Básica dos Bardos",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Amplificador Sonoro",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Bis",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Canção da Discórdia",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Canção do Controle",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Dueto Mágico",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Invocar Instrumento",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Ruído Extenuante",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Melodia Zem",
+    "",
+    "",
+    "2",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 28,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Confraria dos Arautos",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Engodo",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Escárnio",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Postura Imponente",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Reminiscência",
+    "",
+    "",
+    "1",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 28,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Confraria dos Artistas",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Argila",
+    "1"
+   ],
+   [
+    "Contorcionismo",
+    "1"
+   ],
+   [
+    "Criação Sonora",
+    "3"
+   ],
+   [
+    "Máscara",
+    "2"
+   ],
+   [
+    "Confraria dos Eruditos",
+    ""
+   ],
+   [
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Desatinar",
+    "2"
+   ],
+   [
+    "Leitura Espelhada",
+    "1"
+   ],
+   [
+    "Localizar Objeto",
+    "1"
+   ],
+   [
+    "Rompimento de Harmonia",
+    "3"
+   ]
+  ]
+ },
+ {
+  "pagina": 30,
+  "titulo": "",
+  "cabecalho": [
+   "Magias comuns",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "Custo",
+    ""
+   ],
+   [
+    "Autossuficiência",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Braços de Chumbo",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Cristalização",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Elasticidade",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Intuição",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Irradiar Dardos",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Lança de Éter",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Língua de Serpente",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "Negação Mistica",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Parede de Cristal",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "Permanência",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "Respiração Arcana",
+    "",
+    "1",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 30,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Colégio Necromântico",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Apontar Sufocante",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Aprisionar",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Campo de Trevas",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Carne em Vermes",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Conjuração Demoníaca",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Criatura Disforme",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Desfazer",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Domínio Demoníaco",
+    "",
+    "",
+    "1",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 30,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Colégio Elemental",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Arma Flamejante",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Granizo",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Hálito Flamejante",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Muralha Elemental",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Pele ígnea",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Plumas ao Ar",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Receptáculo de Elementos",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Petrificação",
+    "",
+    "",
+    "3",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 30,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Colégio Alquímico",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Encantar Objetos",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Esvaecimento",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Fortalecimento Metálico",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Gaseificação",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Intangibilidade",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Magnetismo",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Membros Metálicos",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Toque Ácido",
+    "",
+    "",
+    "1",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 30,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Colégio Conhecimento",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Ataque Telecinético",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Bloqueio Místico",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Escrituras",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Esfera Dourada",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Ondas Sonoras",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Ponte Etérea",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Visão Periférica",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Visão Penetrante",
+    "",
+    "",
+    "1",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 30,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Colégio Ilusionista",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Alteração Sensorial",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Bruma Ilusória",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Espaço da Fantasia",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Fera de Luz",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Inimizade",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Mimetismo",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Réplicas Ilusórias",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Visão Arcana",
+    "",
+    "",
+    "1",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 30,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Colégio Naturalista",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Bioproteção",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Cuspir Projetil",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Desidratação",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Muralha de Espinhos",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Ossos de Aço",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Secreção",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Teia Viscosa",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Terra em Lama",
+    "",
+    "",
+    "1",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 31,
+  "titulo": "",
+  "cabecalho": [
+   "",
+   "Magias comuns",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Armadura de Sangue",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Asas Divinas",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Bastão de Luz",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Confidências",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Flecha Divina",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Heroísmo",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Milagre Análogo",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Oferenda",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Redenção dos Oprimidos",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Tocar a Memória",
+    "",
+    "",
+    "3",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 31,
+  "titulo": "Perdidos.",
+  "cabecalho": [
+   "",
+   "Blator",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Armadura de Sangue",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Bruma dos Derrotados",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Escudo de Karma",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Grito de Guerra",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Ossos de Ferro",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Tempestade Vitoriosa",
+    "",
+    "",
+    "3",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 31,
+  "titulo": "Perdidos.",
+  "cabecalho": [
+   "",
+   "Cambu",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Arma de Platina",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Captação da Verdade",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Contrato",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Detectar/Ocultar Riqueza",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Penhor Sagrado",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Piedade",
+    "",
+    "",
+    "2",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 31,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Crezir",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Armadura de Sangue",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Bruma dos Derrotados",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Descontrole",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Matança",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Aniquilação",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Toque de Fúria",
+    "",
+    "",
+    "2",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 31,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Crizagom",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Desafio de Honra",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Escudo de Karma",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Heroísmo",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Maldição da Justiça",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Raio Sagrado",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Ultima Batalha",
+    "",
+    "",
+    "3",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 31,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Cruine",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Heroísmo",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Laço Mortal",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Morte Anunciada",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Presença Mortal",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Reciprocidade",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Transferência Celeste",
+    "",
+    "",
+    "2",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 31,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Ganis",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Ajuda de Ganis",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Arma de Ganis",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Caminhar na Água",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Cristalização",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Batismo",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Guardião das Águas",
+    "",
+    "",
+    "1",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 32,
+  "titulo": "",
+  "cabecalho": [
+   "",
+   "Lena",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Acerto Zem",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Carinho de Lena",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Distúrbio Fisiológico",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Impotência",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Manjar de Lena",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Rejeição",
+    "",
+    "",
+    "2",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 32,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Palier",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Asas Divinas",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Chuva Etérea",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Escudo de Karma",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Espelho d’Água",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Proteção Translúcida",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Visão Espelhada",
+    "",
+    "",
+    "2",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 32,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Plandis",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Manipulação Mental",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Desatenção",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Descontrole",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Fúria Insana",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Rejeição",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Tocar Memória",
+    "",
+    "",
+    "1",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 32,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Selimom",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Desatenção",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Dreno de Vida",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Passagem Vital",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Piedade",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Raio Sagrado",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Redenção dos Oprimidos",
+    "",
+    "",
+    "1",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 32,
+  "titulo": "Custo",
+  "cabecalho": [
+   "",
+   "Sevides, Liris e Quiris",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "",
+    "",
+    "Custo",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Frutos",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Inverno",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Lamina de Sevides",
+    "",
+    "",
+    "3",
+    ""
+   ],
+   [
+    "",
+    "Plantio do Irmão",
+    "",
+    "",
+    "1",
+    ""
+   ],
+   [
+    "",
+    "Sagrada Ceia",
+    "",
+    "",
+    "2",
+    ""
+   ],
+   [
+    "",
+    "Verão",
+    "",
+    "",
+    "2",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 32,
+  "titulo": "",
+  "cabecalho": [
+   "Maira",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Asas Divinas",
+    "1"
+   ],
+   [
+    "Distúrbio Fisiológico",
+    "2"
+   ],
+   [
+    "Divindades Naturais",
+    "2"
+   ],
+   [
+    "Força de Montanha",
+    "1"
+   ],
+   [
+    "Nutrição Natural",
+    "3"
+   ],
+   [
+    "Véu de Maira",
+    "2"
+   ],
+   [
+    "Parom",
+    ""
+   ],
+   [
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Acerto Zem",
+    "1"
+   ],
+   [
+    "Ajuda de Parom",
+    "1"
+   ],
+   [
+    "Forja Fria",
+    "2"
+   ],
+   [
+    "Mestre Artífice",
+    "2"
+   ],
+   [
+    "Segredo de Artífice",
+    "2"
+   ],
+   [
+    "Toque de Magma",
+    "3"
+   ]
+  ]
+ },
+ {
+  "pagina": 98,
+  "titulo": "milagre de determinado deus designado na tabela:",
+  "cabecalho": [
+   "",
+   "Deus",
+   "",
+   "",
+   "Milagre",
+   ""
+  ],
+  "linhas": [
+   [
+    "Sevides/ Quiris / Liris",
+    "",
+    "",
+    "Campo Abençoado",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Ganis",
+    "",
+    "",
+    "Controle Climático",
+    ""
+   ],
+   [
+    "Blator",
+    "",
+    "",
+    "Força Sagrada",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Crizagom",
+    "",
+    "",
+    "Coordenação",
+    ""
+   ],
+   [
+    "Crezir",
+    "",
+    "",
+    "Ataque Impetuoso",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Maira",
+    "",
+    "",
+    "Auxílio Natural",
+    ""
+   ],
+   [
+    "Selimom",
+    "",
+    "",
+    "Área de Paz",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Lena",
+    "",
+    "",
+    "Persistência",
+    ""
+   ],
+   [
+    "Plandis",
+    "",
+    "",
+    "Obstinação",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Cambu",
+    "",
+    "",
+    "Contatos",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 99,
+  "titulo": "",
+  "cabecalho": [
+   "Cruine",
+   "",
+   "",
+   "Aura Divina",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "",
+    "Palier",
+    "",
+    "",
+    "Detecção de Magia",
+    ""
+   ],
+   [
+    "Parom",
+    "",
+    "",
+    "Onda Destrutiva",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "pagina": 139,
+  "titulo": "seus segredos aos mais aptos dentre todos.",
+  "cabecalho": [
+   "Caminhos Ocultos Comum a Todas as Trilhas",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Ambiente Natural",
+    "1"
+   ],
+   [
+    "Curas Naturais",
+    "3"
+   ],
+   [
+    "Caçadores",
+    ""
+   ],
+   [
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Emboscada",
+    "3"
+   ],
+   [
+    "Marca do Caçador",
+    "3"
+   ]
+  ]
+ },
+ {
+  "pagina": 139,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Exploradores",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Poder Ancestral",
+    "4"
+   ],
+   [
+    "Infatigável",
+    "2"
+   ],
+   [
+    "Guardiões",
+    ""
+   ],
+   [
+    "Magia",
+    "Custo"
+   ],
+   [
+    "Guardião Espiritual.",
+    "2"
+   ],
+   [
+    "Fusão Natural",
+    "4"
+   ]
+  ]
+ },
+ {
+  "pagina": 140,
+  "titulo": "criatividade para desvendar os enigmas das Arte dos Antigos.",
+  "cabecalho": [
+   "Lista Comum a Todas as Confrarias",
+   "",
+   ""
+  ],
+  "linhas": [
+   [
+    "Magias",
+    "",
+    "Custo"
+   ],
+   [
+    "Prolongamento",
+    "",
+    "3"
+   ],
+   [
+    "Narrativa Real",
+    "",
+    "3"
+   ],
+   [
+    "Soneto da Morte",
+    "",
+    "1"
+   ],
+   [
+    "Artistas",
+    "",
+    ""
+   ],
+   [
+    "Magias",
+    "",
+    "Custo"
+   ],
+   [
+    "Cântico da Vitória",
+    "",
+    "3"
+   ],
+   [
+    "Horror",
+    "",
+    "4"
+   ],
+   [
+    "Arautos",
+    "",
+    ""
+   ],
+   [
+    "Magias",
+    "",
+    "Custo"
+   ],
+   [
+    "Arte da Guerra",
+    "",
+    "4"
+   ],
+   [
+    "Sugestão Coletiva",
+    "",
+    "3"
+   ],
+   [
+    "Eruditos",
+    "",
+    ""
+   ],
+   [
+    "Magias",
+    "",
+    "Custo"
+   ],
+   [
+    "Acorde Místico",
+    "",
+    "4"
+   ],
+   [
+    "Dúvida",
+    "",
+    "3"
+   ]
+  ]
+ },
+ {
+  "pagina": 141,
+  "titulo": "mas nem por isso mais fracos.",
+  "cabecalho": [
+   "Milagres Comuns a Todos os Sacerdotes",
+   ""
+  ],
+  "linhas": [
+   [
+    "Milagre",
+    "Custo"
+   ],
+   [
+    "Expulsão",
+    "3"
+   ],
+   [
+    "Proteção Celestial",
+    "4"
+   ],
+   [
+    "Proteção Elemental",
+    "1"
+   ],
+   [
+    "Solo Divino",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 141,
+  "titulo": "mas nem por isso mais fracos.",
+  "cabecalho": [
+   "Blator",
+   ""
+  ],
+  "linhas": [
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Honra",
+    "2"
+   ],
+   [
+    "Terror",
+    "4"
+   ]
+  ]
+ },
+ {
+  "pagina": 141,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Ganis",
+   ""
+  ],
+  "linhas": [
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Lagrima de Ganis",
+    "3"
+   ],
+   [
+    "Unidade com o Mar",
+    "3"
+   ]
+  ]
+ },
+ {
+  "pagina": 141,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Lena",
+   ""
+  ],
+  "linhas": [
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Estender Juventude",
+    "2"
+   ],
+   [
+    "Visão do Amor",
+    "4"
+   ]
+  ]
+ },
+ {
+  "pagina": 141,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Maira",
+   ""
+  ],
+  "linhas": [
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Alma de Pedra (Mon)",
+    "2"
+   ],
+   [
+    "Chamado de Nil (Nil)",
+    "1"
+   ],
+   [
+    "Fito Manipulação (Vet)",
+    "2"
+   ],
+   [
+    "Geo Conhecimento (Mon)",
+    "2"
+   ],
+   [
+    "Restauração Vegetal (Vet)",
+    "2"
+   ],
+   [
+    "Transformação Animal (Nil)",
+    "3"
+   ]
+  ]
+ },
+ {
+  "pagina": 141,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Sevides/Liris/Quiris",
+   ""
+  ],
+  "linhas": [
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Avatar do Sol",
+    "4"
+   ],
+   [
+    "Fertilidade (Sevides)",
+    "2"
+   ],
+   [
+    "Florescimento(Quiris)",
+    "2"
+   ],
+   [
+    "Provedor (Liris)",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 141,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Palier",
+   ""
+  ],
+  "linhas": [
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Antecipação",
+    "5"
+   ],
+   [
+    "Verdade Absoluta",
+    "1"
+   ]
+  ]
+ },
+ {
+  "pagina": 141,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Plandis",
+   ""
+  ],
+  "linhas": [
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Privação Sensorial",
+    "2"
+   ],
+   [
+    "Premonição",
+    "4"
+   ]
+  ]
+ },
+ {
+  "pagina": 141,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Cambu",
+   ""
+  ],
+  "linhas": [
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Diplomacia",
+    "2"
+   ],
+   [
+    "Troca Absoluta",
+    "4"
+   ],
+   [
+    "Crizagom",
+    ""
+   ],
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Honra",
+    "2"
+   ],
+   [
+    "Martírio",
+    "4"
+   ]
+  ]
+ },
+ {
+  "pagina": 141,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Crezir",
+   ""
+  ],
+  "linhas": [
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Genocídio",
+    "2"
+   ],
+   [
+    "Terror",
+    "4"
+   ],
+   [
+    "Cruine",
+    ""
+   ],
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Retorno do Mártir",
+    "4"
+   ],
+   [
+    "Julgamento de Cruine",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 141,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Parom",
+   ""
+  ],
+  "linhas": [
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Ferramentas",
+    "2"
+   ],
+   [
+    "Perfeição",
+    "4"
+   ],
+   [
+    "Selimom",
+    ""
+   ],
+   [
+    "Milagres",
+    "Custo"
+   ],
+   [
+    "Recuperação Divina",
+    "2"
+   ],
+   [
+    "Retorno do Mártir",
+    "4"
+   ]
+  ]
+ },
+ {
+  "pagina": 142,
+  "titulo": "capaz de feitos incríveis e, ao mesmo tempo, assustadores.",
+  "cabecalho": [
+   "Encantos Arcanos Comuns a todos os Colégios",
+   ""
+  ],
+  "linhas": [
+   [
+    "Nome",
+    "Custo"
+   ],
+   [
+    "Centro de Poder",
+    "1"
+   ],
+   [
+    "Interdição Dimensional",
+    "2"
+   ],
+   [
+    "Transformação Coletiva",
+    "2"
+   ],
+   [
+    "Forma Espectral",
+    "1"
+   ],
+   [
+    "Vôo",
+    "2"
+   ]
+  ]
+ },
+ {
+  "pagina": 142,
+  "titulo": "algo a ser temido.",
+  "cabecalho": [
+   "Alquímico",
+   ""
+  ],
+  "linhas": [
+   [
+    "Nome",
+    "Custo"
+   ],
+   [
+    "Animação Mágica",
+    "4"
+   ],
+   [
+    "Esfera Karmática",
+    "4"
+   ],
+   [
+    "Fusão Corpórea",
+    "4"
+   ],
+   [
+    "Redoma Intangível",
+    "4"
+   ]
+  ]
+ },
+ {
+  "pagina": 142,
+  "titulo": "algo a ser temido.",
+  "cabecalho": [
+   "Conhecimento",
+   ""
+  ],
+  "linhas": [
+   [
+    "Nome",
+    "Custo"
+   ],
+   [
+    "Aprimoramento",
+    "4"
+   ],
+   [
+    "Dreno de Mana",
+    "4"
+   ],
+   [
+    "Esfera Karmática",
+    "4"
+   ],
+   [
+    "Invasão Mental",
+    "4"
+   ]
+  ]
+ },
+ {
+  "pagina": 142,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Elemental",
+   ""
+  ],
+  "linhas": [
+   [
+    "Nome",
+    "Custo"
+   ],
+   [
+    "Aura Elemental",
+    "4"
+   ],
+   [
+    "Energia Primordial",
+    "4"
+   ],
+   [
+    "Imolação",
+    "4"
+   ],
+   [
+    "Inferno",
+    "4"
+   ]
+  ]
+ },
+ {
+  "pagina": 142,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Ilusão",
+   ""
+  ],
+  "linhas": [
+   [
+    "Nome",
+    "Custo"
+   ],
+   [
+    "Ilusão Completa",
+    "4"
+   ],
+   [
+    "Prisão Imaginária",
+    "4"
+   ],
+   [
+    "Privação Sensorial",
+    "4"
+   ],
+   [
+    "Verdade Absoluta",
+    "4"
+   ]
+  ]
+ },
+ {
+  "pagina": 142,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Naturalista",
+   ""
+  ],
+  "linhas": [
+   [
+    "Nome",
+    "Custo"
+   ],
+   [
+    "Animação Final",
+    "4"
+   ],
+   [
+    "Biosfera",
+    "4"
+   ],
+   [
+    "Domínio Climático",
+    "4"
+   ],
+   [
+    "Raízes Profundas",
+    "4"
+   ]
+  ]
+ },
+ {
+  "pagina": 142,
+  "titulo": "Custo",
+  "cabecalho": [
+   "Necromântico",
+   ""
+  ],
+  "linhas": [
+   [
+    "Nome",
+    "Custo"
+   ],
+   [
+    "Ataque Infernal",
+    "4"
+   ],
+   [
+    "Cárcere de Almas",
+    "4"
+   ],
+   [
+    "Encarnação",
+    "4"
+   ],
+   [
+    "Manipulação Infernal",
+    "4"
+   ]
+  ]
+ }
+]
