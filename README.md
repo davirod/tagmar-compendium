@@ -35,6 +35,11 @@ subtítulo, lista, sequência de passos, fato curto, contador (número com unida
 tabela, nota. [`site/js/app.js`](site/js/app.js) só desenha o bloco do tipo que recebeu. Para um
 tipo novo de conteúdo, ensine o motor a reconhecê-lo e acrescente um `case` em `renderBloco`.
 
+O texto dos livros passa antes por [`pipeline/estrutura.py`](pipeline/estrutura.py), que tira
+cabeçalhos e rodapés repetidos, junta as linhas de um mesmo parágrafo, emenda o parágrafo cortado
+na virada de página e marca títulos (`## `), itens de lista (`• `), passos (`1) `) e falas (`— `).
+Na tela, nomes de verbetes citados no texto viram links e fichas longas ganham um índice.
+
 ## Estrutura
 
 | pasta | conteúdo |

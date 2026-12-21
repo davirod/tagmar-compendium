@@ -11,7 +11,8 @@
 //   tabela, definicoes, niveis, matriz, variantes  (ver campos.js)
 //   tabela-livro { titulo, colunas, linhas, l, p, nota? }  tabela copiada do PDF
 //   aviso       { titulo, itens: [texto] }        nota editorial
-//   omitido     { linhas }                        resto de tabela embaralhada no texto do livro
+//   fala        { texto }                         fala de personagem num conto
+//   solto       { itens: [texto] }                colunas de tabela ou ficha que o PDF entrega fora de ordem
 
 import { analisarCampos } from "./campos.js";
 
@@ -182,16 +183,16 @@ export function montarFicha(e, entradas = Object.entries(e.campos || {}), { agru
 
 // ---------- texto corrido de livro: parágrafos, subtítulos, listas e restos de tabela ----------
 
-const ehMarcador = (l) => /^[•●▪◦\-–*]\s+/.test(l);
-const ehNumerado = (l) => /^\d{1,2}[.)]\s+\S/.test(l) && !/^\d+\.\d/.test(l);
+// O pipeline (pipeline/estrutura.py) já entrega o texto marcado: "## título", "• item", "1) passo", "— fala".
+const ehMarcador = (l) => /^•\s+/.test(l);
+const ehNumerado = (l) => /^\d{1,2}\)\s+\S/.test(l);
 function ehResto(l) {
+  if (/^(## |• |— )/.test(l)) return false;
   const ts = l.split(/\s+/).filter(Boolean);
   if (ts.length < 4) return false;
   const secos = ts.filter((t) => /^[+\-−(]?\d[\d.,%()/]*$/.test(t) || /^[A-ZÀ-Ú]{1,3}\d*$/.test(t) || t === "/").length;
   return secos / ts.length >= 0.5 && !/[a-zà-ú]{4,}\s+[a-zà-ú]{4,}\s+[a-zà-ú]{4,}/.test(l);
 }
-const ehSubtitulo = (l) =>
-  l.length <= 64 && l.split(/\s+/).length <= 9 && /^(\d+(\.\d+)*\.?\s+)?[A-ZÀ-Ú"“]/.test(l) && !/[.,;:!?]$/.test(l) && !/\(\s*[+-]?\d+\s*\)/.test(l) && !ehMarcador(l);
 
 export function blocosDeTexto(texto) {
   const linhas = String(texto || "").split(/\n+/).map(limpar).filter(Boolean);
@@ -204,20 +205,29 @@ export function blocosDeTexto(texto) {
         (classes[i] = "resto"), (mudou = true);
     });
   }
+  // três ou mais linhas curtas seguidas, sem pontuação: colunas de tabela ou de ficha fora de ordem
+  const curta = (i) => classes[i] === "resto" || (classes[i] === "texto" && linhas[i].length <= 34 && !/[.!?:;,]$/.test(linhas[i]));
+  for (let i = 0; i < linhas.length; ) {
+    let j = i;
+    while (j < linhas.length && curta(j)) j++;
+    if (j - i >= 3) for (let k = i; k < j; k++) classes[k] = "resto";
+    i = Math.max(j, i + 1);
+  }
   linhas.forEach((l, i) => {
-    if (classes[i] === "texto" && i < linhas.length - 1 && classes[i + 1] !== "resto" && ehSubtitulo(l)) classes[i] = "subtitulo";
+    if (l.startsWith("## ")) classes[i] = classes[i + 1] === "resto" && l.length < 30 ? "resto" : "subtitulo";
   });
 
   const blocos = [];
   const ultimo = () => blocos[blocos.length - 1];
   linhas.forEach((l, i) => {
     const c = classes[i];
-    if (c === "resto") ultimo()?.tipo === "omitido" ? ultimo().linhas++ : blocos.push({ tipo: "omitido", linhas: 1 });
+    if (c === "resto") ultimo()?.tipo === "solto" ? ultimo().itens.push(l.replace(/^## /, "")) : blocos.push({ tipo: "solto", itens: [l.replace(/^## /, "")] });
     else if (c === "item" || c === "passo") {
       const tipo = c === "item" ? "lista" : "passos";
-      const item = l.replace(c === "item" ? /^[•●▪◦\-–*]\s+/ : /^\d{1,2}[.)]\s+/, "");
+      const item = l.replace(c === "item" ? /^•\s+/ : /^\d{1,2}\)\s+/, "");
       ultimo()?.tipo === tipo && !ultimo().titulo ? ultimo().itens.push(item) : blocos.push({ tipo, itens: [item] });
-    } else if (c === "subtitulo") blocos.push({ tipo: "subtitulo", texto: l });
+    } else if (c === "subtitulo") blocos.push({ tipo: "subtitulo", texto: l.slice(3) });
+    else if (l.startsWith("— ")) blocos.push({ tipo: "fala", texto: l.slice(2) });
     else ultimo()?.tipo === "paragrafos" ? ultimo().itens.push(...paragrafos(l, 420)) : blocos.push({ tipo: "paragrafos", itens: paragrafos(l, 420) });
   });
 

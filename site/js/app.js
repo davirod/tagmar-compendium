@@ -69,6 +69,59 @@ function renderSecao(s) {
   return el("section", { class: `campo campo-${s.tipo}` }, el("h3", {}, s.titulo), corpo);
 }
 
+// ---------- ligações automáticas: nomes de verbetes citados no texto viram links ----------
+
+let nomesLigaveis = null;
+let verbeteAberto = "";
+function mapaDeNomes() {
+  if (nomesLigaveis) return nomesLigaveis;
+  nomesLigaveis = new Map();
+  const por = (nome, e, proprio) => {
+    const k = normalizar(nome).trim();
+    if (k.length < 4) return;
+    const atual = nomesLigaveis.get(k);
+    if (!atual || (proprio && !atual.proprio) || (proprio === atual.proprio && grau(e.id) > grau(atual.id))) nomesLigaveis.set(k, { id: e.id, proprio });
+  };
+  for (const e of estado.entidades) {
+    por(e.nome, e, true);
+    for (const a of e.aliases || []) por(a, e, false);
+  }
+  return nomesLigaveis;
+}
+
+// Devolve o texto como nós do DOM, com link no primeiro uso de cada verbete citado.
+function rico(texto) {
+  const t = String(texto ?? "");
+  const mapa = mapaDeNomes();
+  const palavras = [...t.matchAll(/[A-Za-zÀ-ú0-9][A-Za-zÀ-ú0-9'’-]*/g)];
+  const nos = [];
+  const usados = new Set();
+  let cursor = 0;
+  for (let i = 0; i < palavras.length; i++) {
+    const ini = palavras[i].index;
+    if (ini < cursor || !/[A-ZÀ-Ú]/.test(t[ini])) continue;
+    for (let n = Math.min(6, palavras.length - i); n >= 1; n--) {
+      const ult = palavras[i + n - 1];
+      const fim = ult.index + ult[0].length;
+      const alvo = mapa.get(normalizar(t.slice(ini, fim)));
+      if (!alvo || alvo.id === verbeteAberto || usados.has(alvo.id)) continue;
+      // "O mestre", "A guerra": artigo + palavra comum não é citação de verbete
+      if (n > 1 && !palavras.slice(i + 1, i + n).some((w) => /^[A-ZÀ-Ú0-9]/.test(w[0]))) continue;
+      // palavra única só liga se for o nome próprio do verbete e não estiver abrindo a frase
+      if (n === 1 && (!alvo.proprio || ult[0].length < 5 || ini === 0 || /[.!?:]\s*$|^\s*$/.test(t.slice(Math.max(0, ini - 3), ini)))) continue;
+      if (ini > cursor) nos.push(t.slice(cursor, ini));
+      const e = estado.porId.get(alvo.id);
+      nos.push(el("a", { class: "cita", href: `#/explorar/${encodeURIComponent(e.id)}`, title: `${tipoInfo(e.tipo).rotulo}: ${e.nome}` }, t.slice(ini, fim)));
+      usados.add(alvo.id);
+      cursor = fim;
+      i += n - 1;
+      break;
+    }
+  }
+  if (cursor < t.length) nos.push(t.slice(cursor));
+  return nos;
+}
+
 const valorDeFato = (f) =>
   f.numero
     ? el("dd", { class: "contador" }, [f.numero.qualificador ? el("small", {}, f.numero.qualificador + " ") : null, el("b", {}, f.numero.numero), f.numero.unidade ? el("small", {}, " " + f.numero.unidade) : null])
@@ -83,13 +136,21 @@ function renderBloco(b) {
     case "fatos":
       return el("dl", { class: "fatos" }, b.itens.map((f) => el("div", {}, el("dt", {}, f.rotulo), valorDeFato(f))));
     case "paragrafos":
-      return secao(b.itens.length === 1 ? el("p", {}, valorComNiveis(b.itens[0])) : b.itens.map((t) => el("p", {}, t)));
+      if (b.itens.length === 1) {
+        const v = valorComNiveis(b.itens[0]);
+        return secao(el("p", {}, v.nodeType === 3 ? rico(b.itens[0]) : v));
+      }
+      return secao(b.itens.map((t) => el("p", {}, rico(t))));
+    case "fala":
+      return el("p", { class: "fala" }, "— ", rico(b.texto));
+    case "lista":
+      return secao(el("ul", {}, b.itens.map((i) => el("li", {}, rico(i)))));
     case "passos":
-      return secao([b.antes ? el("p", { class: "nota" }, b.antes) : null, el("ol", { class: "passos" }, b.itens.map((i) => el("li", {}, i)))]);
+      return secao([b.antes ? el("p", { class: "nota" }, b.antes) : null, el("ol", { class: "passos" }, b.itens.map((i) => el("li", {}, rico(i))))]);
     case "aviso":
       return el("aside", { class: "aviso" }, el("h3", {}, b.titulo), b.itens.map((t) => el("p", {}, t)));
-    case "omitido":
-      return el("p", { class: "nota omitido" }, "(Aqui o livro traz uma tabela; ela aparece inteira na ficha, acima.)");
+    case "solto":
+      return el("details", { class: "solto" }, el("summary", {}, `Dados de tabela neste trecho (${b.itens.length} linhas, fora de ordem no PDF)`), el("p", {}, b.itens.join(" · ")));
     case "tabela-livro":
       return secao([
         tabela({ cabecalho: b.colunas.map((c) => c || ""), linhas: b.linhas.map((l) => l.map((c) => c || "\u00a0")), classe: b.linhas.some((l) => l.some((c) => c.length > 45)) ? "do-livro com-texto" : "do-livro" }),
@@ -274,13 +335,14 @@ function mostrarExplorar(id) {
     grupos.get(rotulo).push(v.outro);
   }
   const trechos = el("div", {}, el("p", { class: "nota" }, "Carregando trechos dos livros…"));
+  verbeteAberto = e.id;
   const ficha0 = montarFicha(e, campos);
   const partes = [
     el("a", { class: "voltar", href: "#/explorar" }, "‹ Todos os verbetes"),
     el("div", { class: "tipo", style: `color:${info.cor}` }, [info.rotulo, ...ficha0.selos.map((x) => el("span", { class: "selo" }, x))]),
     el("h1", {}, e.nome),
     e.aliases?.length ? el("p", { class: "nota" }, `Também: ${e.aliases.join(", ")}`) : null,
-    el("div", { class: "resumo", html: md(paragrafos(e.resumo || "", 380).join("\n\n")) }),
+    el("div", { class: "resumo" }, paragrafos(e.resumo || "", 380).map((t) => el("p", {}, rico(t)))),
     ...ficha0.blocos.map(renderBloco),
     reservados.length
       ? el("details", { class: "reservado", ...(modo === "mestre" ? { open: "" } : {}) }, [
@@ -313,6 +375,12 @@ function mostrarExplorar(id) {
     e.fontes?.length ? trechos : null,
   ];
   ficha.replaceChildren(...partes.filter(Boolean));
+  // índice da ficha: aparece quando há pelo menos três partes com título
+  const titulos = $$("h2", ficha);
+  if (titulos.length >= 3)
+    $(".resumo", ficha).after(
+      el("nav", { class: "indice", "aria-label": "Nesta ficha" }, el("span", {}, "Nesta ficha"), titulos.map((h) => el("button", { type: "button", onclick: () => h.scrollIntoView({ behavior: "smooth", block: "start" }) }, h.textContent)))
+    );
   ficha.scrollTop = 0;
   if (e.fontes?.length) carregarTrechosDaFicha(e, trechos);
 }
@@ -320,12 +388,22 @@ function mostrarExplorar(id) {
 async function carregarTrechosDaFicha(e, alvo) {
   try {
     const blocos = [];
+    let reserva = null;
     const nomes = [e.nome, ...(e.aliases || [])].map(normalizar);
     for (const f of e.fontes.slice(0, 4)) {
       const ts = (await lerPaginas(f.l, f.p, f.p)).filter((t) => !/:T\d/.test(t.id)); // tabelas já aparecem na ficha
-      const melhor = ts.find((t) => nomes.some((n) => normalizar(t.t).includes(n))) || ts[0];
-      if (melhor && !blocos.includes(melhor)) blocos.push(melhor);
+      // prefere o trecho que mais fala do verbete; créditos e licença só em último caso
+      const nota = (t) => {
+        const texto = normalizar(t.t);
+        const cita = nomes.reduce((n, nome) => n + (nome.length >= 4 ? texto.split(nome).length - 1 : 0), 0);
+        return cita - (/creditos|licenciamento|creative commons|sumario/.test(texto.slice(0, 400)) ? 100 : 0);
+      };
+      const melhor = [...ts].sort((x, y) => nota(y) - nota(x))[0];
+      if (!melhor || blocos.includes(melhor)) continue;
+      if (nota(melhor) > 0) blocos.push(melhor); // o trecho cita o verbete pelo nome
+      else if (nota(melhor) > -100) reserva ??= melhor;
     }
+    if (!blocos.length && reserva) blocos.push(reserva);
     if (estado.porId.get(decodeURIComponent(location.hash.split("/")[2] || ""))?.id !== e.id) return;
     alvo.replaceChildren(
       ...blocos.map((t) => el("blockquote", { class: "trecho" }, el("cite", {}, rotuloTrecho(t)), blocosDeTexto(t.t).map((b) => (b.tipo === "subtitulo" ? el("h4", {}, b.texto) : renderBloco(b))))),

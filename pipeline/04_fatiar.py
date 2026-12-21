@@ -19,40 +19,13 @@ SAIDA = RAIZ / "site" / "data"
 ALVO, MINIMO, MAXIMO = 280, 110, 430  # palavras por trecho
 CANON = {"R3": "oficial", "AB": "oficial", "AV": "aventura", "LI": "literatura", "EX": "extraoficial", "IF": "informativo"}
 REPETIDOS = {67}  # Kit do Mestre: as mesmas tabelas do item 59
-MARCA = re.compile(r"^===== página (\d+) =====$")
-NUMERADO = re.compile(r"^(\d+(?:\.\d+)*)\.?\s+([A-ZÀ-Ú][^\d]{1,80})$")
-SUMARIO = re.compile(r"\.{6,}\s*\d+\s*$")
-FIM_FRASE = re.compile(r"[.,;:!?…]$")
+from estrutura import NUMERADO, estruturar
 
-
-def eh_titulo(linha: str, proxima: str) -> bool:
-    if len(linha) > 72 or len(linha) < 3 or FIM_FRASE.search(linha):
-        return False
-    if linha[0] in "•-–—*·○" or not (linha[0].isupper() or linha[0].isdigit()):
-        return False
-    if len(linha.split()) > 10 or sum(c.isdigit() for c in linha) > len(linha) / 3:
-        return False
-    if linha[0].isdigit() and not NUMERADO.match(linha):
-        return False
-    return len(proxima) > 60 or bool(NUMERADO.match(linha))
-
-
-def linhas_do_livro(caminho: Path):
-    """Devolve (pagina, linha) sem números de página soltos nem linhas de sumário."""
-    pagina = 0
-    for bruta in caminho.read_text(encoding="utf-8").splitlines():
-        m = MARCA.match(bruta)
-        if m:
-            pagina = int(m.group(1))
-            continue
-        linha = re.sub(r"\s+", " ", bruta).strip()
-        if not linha or linha.isdigit() or SUMARIO.search(linha):
-            continue
-        yield pagina, linha
+eh_titulo = lambda linha: linha.startswith("## ")
 
 
 def fatiar(caminho: Path, livro: str) -> list[dict]:
-    linhas = list(linhas_do_livro(caminho))
+    linhas = estruturar(caminho)
     trechos, atual, palavras = [], [], 0
     capitulo, sub = "", ""
     secao_atual = ""
@@ -69,16 +42,15 @@ def fatiar(caminho: Path, livro: str) -> list[dict]:
         atual, palavras = [], 0
 
     for i, (pag, linha) in enumerate(linhas):
-        proxima = linhas[i + 1][1] if i + 1 < len(linhas) else ""
         n = len(linha.split())
-        if eh_titulo(linha, proxima):
+        if eh_titulo(linha):
             if palavras >= MINIMO:
                 fechar()
-            m = NUMERADO.match(linha)
-            if m:
-                capitulo, sub = linha, ""
+            nome = linha[3:]
+            if NUMERADO.match(nome):
+                capitulo, sub = nome, ""
             else:
-                sub = linha
+                sub = nome
             if not atual:
                 secao_atual = " › ".join(x for x in (capitulo, sub) if x)
         elif palavras + n > MAXIMO and palavras >= MINIMO:
@@ -101,7 +73,7 @@ def fatiar(caminho: Path, livro: str) -> list[dict]:
             linha, n = bloco.strip(), len(bloco.split())
         atual.append((pag, linha))
         palavras += n
-        if palavras >= ALVO and not eh_titulo(linha, proxima):
+        if palavras >= ALVO and not eh_titulo(linha):
             fechar()
     fechar()
     return trechos

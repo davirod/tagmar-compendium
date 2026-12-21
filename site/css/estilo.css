@@ -209,7 +209,20 @@ main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 .trecho dl.fatos { margin: .5rem 0; }
 .trecho p { margin: .45rem 0; }
 .trecho ul { margin: .3rem 0; padding-left: 1.15rem; }
-.trecho .omitido { font-style: italic; }
+.trecho details.solto { margin: .5rem 0; font-family: var(--sans); }
+.trecho details.solto summary { cursor: pointer; font-size: .8rem; color: var(--tinta-2); }
+.trecho details.solto p { margin: .3rem 0 0; font-size: .8rem; line-height: 1.5; color: var(--tinta-2); }
+a.cita { color: inherit; text-decoration: underline; text-decoration-color: var(--acento); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a.cita:hover { color: var(--acento); }
+.ficha nav.indice { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin: .2rem 0 1rem; }
+.ficha nav.indice span { font: 600 .7rem var(--sans); text-transform: uppercase; letter-spacing: .07em; color: var(--tinta-2); margin-right: .2rem; }
+.ficha nav.indice button {
+  font: 500 .8rem var(--sans); color: var(--tinta); background: none; border: 1px solid var(--linha);
+  border-radius: 99px; padding: .2rem .65rem; cursor: pointer;
+}
+.ficha nav.indice button:hover { border-color: var(--acento); color: var(--acento); }
+.ficha h2 { scroll-margin-top: .6rem; }
+.trecho p.fala { padding-left: 1rem; text-indent: -1rem; }
 .ficha .campo { margin: 1.35rem 0; }
 .ficha .campo h3 {
   font: 600 .74rem var(--sans); text-transform: uppercase; letter-spacing: .08em;
