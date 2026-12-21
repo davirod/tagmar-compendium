@@ -171,7 +171,7 @@ const chipEntidade = (e) =>
 
 // ---------- navegação ----------
 
-const ABAS = ["perguntar", "explorar", "grafo", "rolar", "caderno", "sobre"];
+const ABAS = ["perguntar", "explorar", "grafo", "mapa", "rolar", "caderno", "sobre"];
 let rolarPronto = false;
 function rota() {
   const [, aba = "perguntar", resto = ""] = location.hash.split("/");
@@ -187,6 +187,7 @@ function rota() {
     rolarPronto = true;
     import("./rolar.js").then((m) => m.montar($("#rolar"))).catch((e) => ((rolarPronto = false), $("#rolar").replaceChildren(el("p", { class: "erro" }, `Não consegui abrir o rolador: ${e.message}`))));
   }
+  if (atual === "mapa") import("./mapa.js").then((m) => m.montar($("#mapa"), decodeURIComponent(resto))).catch((e) => $("#mapa").replaceChildren(el("p", { class: "erro" }, `Não consegui abrir o mapa: ${e.message}`)));
   if (atual === "caderno") mostrarCaderno();
   if (atual === "sobre") mostrarSobre();
 }
@@ -337,6 +338,9 @@ function mostrarExplorar(id) {
   const todos = Object.entries(e.campos || {});
   const campos = todos.filter(([k]) => !campoReservado(k));
   const reservados = todos.filter(([k]) => campoReservado(k));
+  // Locais que têm o nome escrito no mapa oficial ganham um mapinha com o marcador.
+  const noMapa = el("div", { class: "ficha-mapa" });
+  import("./mapa.js").then((m) => m.miniatura(noMapa, e.id)).then((tem) => tem && noMapa.prepend(el("h2", {}, "No mapa"))).catch(() => {});
   const grupos = new Map();
   for (const v of vizinhos(e.id)) {
     const rotulo = (v.sentido === "saida" ? "" : "← ") + v.tipo.replace(/_/g, " ");
@@ -376,6 +380,7 @@ function mostrarExplorar(id) {
         "Perguntar ao Compendium sobre isto"
       )
     ),
+    noMapa,
     el("h2", {}, "Minhas notas"),
     blocoDeNotas(e),
     grupos.size ? el("h2", {}, "Ligações") : null,

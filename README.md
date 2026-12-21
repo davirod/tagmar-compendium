@@ -104,3 +104,21 @@ foi gerado e a versão e a revisão escritas nos créditos, e copia um resumo pa
 `python pipeline/11_versoes.py --conferir` pergunta ao site oficial se algum livro mudou, sem baixar
 nada; o workflow `conferir-livros.yml` faz isso todo mês e abre uma issue quando há diferença. Depois
 de reprocessar um livro atualizado, rode `--conferir --gravar` para fixar a nova referência.
+
+## O mapa
+
+A aba **Mapa** mostra o mapa oficial do Mundo Conhecido (Reinos e Terras Selvagens), com o norte para cima,
+régua de escala e medida de distâncias em linha reta. A escala vem da régua de 400 km impressa no próprio mapa
+(1275 pixels na imagem original).
+
+Os locais do grafo são marcados onde o **nome** deles está escrito no mapa. O passo `pipeline/12_mapa.py` faz isso:
+
+```
+python pipeline/12_mapa.py ladrilhos   # corta o mapa em ladrilhos (site/mapa/)
+python pipeline/12_mapa.py ocr         # lê os nomes escritos no mapa (pipeline/mapa_ocr.json)
+python pipeline/12_mapa.py locais      # casa os nomes com os verbetes (site/data/mapa.json)
+```
+
+Para corrigir ou acrescentar um local à mão, crie `pipeline/mapa_correcoes.json` com `{"id-do-verbete": [x, y]}`
+(em pixels da imagem original; `null` tira o local do mapa) e rode `locais` de novo.
+O mapa do Império e os mapas de cada reino ainda não estão no site.
