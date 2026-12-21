@@ -1,0 +1,200 @@
+{
+  "livro": "021",
+  "paginas": [305, 313],
+  "entidades": [
+    {
+      "nome": "Feratus",
+      "tipo": "criatura",
+      "aliases": ["Feratuses"],
+      "resumo": "Criaturas aladas criadas inicialmente pelo Rei-feiticeiro Vrishen para serem escravos e soldados alados. Têm forma de morcego gigante com características humanoides, grandes orelhas, focinho e dentes de morcego, tórax semelhante ao humano, asas nos membros superiores e penugem negra, às vezes marrom ou ruiva. Têm inteligência semelhante à humana e obedecem perfeitamente ao senhor, mas não têm escrita nem fala, só gritos potentes. Enxergam no escuro e ouvem a centenas de metros. Vivem em comunidades de 20 a 50 em cavernas, presos ao teto, e caçam em bandos de até 8, de preferência à noite.",
+      "campos": {
+        "Categoria": "Raças Selvagens",
+        "Aparência": "Morcego gigante humanoide, grandes orelhas, focinho e dentes de morcego, penugem negra com tons marrom ou ruivo",
+        "Comportamento": "Hábitos noturnos; machos e fêmeas partem em pares nas rondas e caçadas; atacam em bandos de até 8 e, contra adversário poderoso, só à noite e de forma traiçoeira; carnívoros que caçam animais grandes e humanos, principalmente crianças; machos competitivos, com cicatrizes de combates",
+        "Organização": "Grupo Médio (comunidades de 20 a 50)",
+        "Habitat": "Montanhas dos deuses",
+        "Estágio": "6",
+        "Energia física (EF)": "16",
+        "Energia heroica (EH)": "48",
+        "Defesa": "L2",
+        "Ataques": "Garras, Mordida, Ruído",
+        "Habilidades": "Usar os Sentidos(13) / Ataque Oportuno(10), Esquiva(8), Imprevisibilidade(10)",
+        "Peso e altura": "60 Kg / 2 m",
+        "Atributos": "INT(0), AUR(0), CAR(0), FOR(0), FIS(1), AGI(2), PER(4)",
+        "Pontos fortes": ["Visão na completa escuridão e audição a centenas de metros", "Voam", "Atacam em número"],
+        "Pontos fracos": "De dia, quando convocados, a visão fica prejudicada e não conseguem iniciar ataque ou ação"
+      },
+      "paginas": [305]
+    },
+    {
+      "nome": "Goblin",
+      "tipo": "criatura",
+      "aliases": ["Goblins", "Goblim"],
+      "resumo": "Criatura pequena de pele esverdeada, magra, de cabeça desproporcionalmente grande, orelhas pontudas, boca pequena, nariz empinado e enormes olhos, com mãos pequenas e fortes e agilidade prodigiosa. Mestres do subterfúgio, escondem-se primorosamente nas florestas. Sua sociedade é cruel, de ladrões de poucos escrúpulos, e seus líderes roubam gemas e metais preciosos de humanos, anões ou elfos indiscriminadamente; muitos viram mercenários, não dos melhores. A tribo é chefiada por um Rei, que concentra o tesouro e distribui itens mágicos à sua conveniência.",
+      "campos": {
+        "Categoria": "Raças Selvagens",
+        "Comportamento": "Um líder para cada 40 goblins comuns; um Senhor das Garras (que monta lobos selvagens) para cada 10 membros; um Mestre da Garra por clã; ao menos um Sacerdote; Mago Menor com mais de 50 membros, Mago Médio entre 100 e 150, Mago Maior acima de 150; um Rei no topo, que normalmente monta um Feral",
+        "Organização": "Grupo Médio ou Grande",
+        "Habitat": "Florestas",
+        "Estágio": "Comum 1; Senhor das Garras 2; Mago Menor 3; Líder 5; Mestre das Garras 5; Mago Médio 6; Sacerdote 6; Rei 8; Mago Maior 9",
+        "Energia física (EF)": "Comum 7; Senhor das Garras 8; Mago Menor 7; Líder 8; Mestre das Garras 9; Mago Médio 7; Sacerdote 7; Rei 10; Mago Maior 8",
+        "Energia heroica (EH)": "Comum 0; Senhor das Garras 14; Mago Menor 21; Líder 35; Mestre das Garras 35; Mago Médio 42; Sacerdote 36; Rei 64; Mago Maior 63",
+        "Defesa": "Comum L2; Senhor das Garras M2; Mago Menor L1; Líder M3; Mestre das Garras M4; Mago Médio L1; Sacerdote M2; Rei M4; Mago Maior L1",
+        "Ataques": "Arco simples, Lança leve, Gládio, Punhal",
+        "Habilidades": "Comum: Ações Furtivas(4), Escalar Superfícies(2), Manusear Armadilhas(1), Usar os Sentidos(0); Rei: Ações Furtivas(14), Escalar Superfícies(10), Liderança(11), Línguas(7), Montar Animais(11), Persuasão(7), Usar os Sentidos(8) / Ataque Oportuno(9), Esquiva(12), Imprevisibilidade(9), Voz de Comando(9) (demais papéis têm perfis próprios no livro)",
+        "Magias e poderes especiais": "Senhor das Garras: Empatia Animal 5 e Elo Animal 4 (1x/dia, com lobos ou Ferais); Mestre das Garras e Rei: Empatia Animal 5 e Elo Animal 7 (1x/dia); Mago Menor: Raio Elétrico 3, Invisibilidade 2, Transformação 2, Telecinese 3; Mago Médio: Raio Elétrico 3, Invisibilidade 6, Transformação 2, Telecinese 3, Alucinação 4, Ilusões 3, Pseudomatéria 4; Mago Maior: Raio Elétrico 5, Invisibilidade 6, Transformação 2, Telecinese 5, Alucinação 4, Ilusões 3, Pseudomatéria 8, Análise 4, Armadilha 3; Sacerdote: Curas Físicas 3, Curas Espirituais 4, Corrente 6, Runas 5",
+        "Peso e altura": "Comum 13 Kg / 0,96 m; Senhor das Garras 16 Kg / 1,04 m; Líder 16 Kg / 1 m; Mestre das Garras 21 Kg / 1,08 m; Rei 24 Kg / 1,36 m; magos e sacerdote entre 1,12 e 1,24 m",
+        "Atributos": "Comum: INT(-1), AUR(0), CAR(-1), FOR(0), FIS(0), AGI(2), PER(-1); Rei: INT(3), AUR(1), CAR(2), FOR(2), FIS(1), AGI(4), PER(1)",
+        "Pontos fortes": ["Passos leves e agilidade prodigiosa", "Esconder-se nas florestas", "Cavalgam lobos selvagens ou Ferais"],
+        "Pontos fracos": "Comuns têm armadura de couro leve e lanças; só um quarto tem arco simples com 12 flechas",
+        "Tesouro": "Todo o tesouro da tribo fica nas mãos do Rei",
+        "Variantes": ["Goblin Comum", "Goblin Senhor das Garras", "Goblin Mago Menor", "Goblin Líder", "Goblin Mestre das Garras", "Goblin Mago Médio", "Goblin Sacerdote", "Goblin Rei", "Goblin Mago Maior"]
+      },
+      "paginas": [306, 307, 308]
+    },
+    {
+      "nome": "Goura",
+      "tipo": "criatura",
+      "aliases": ["Gouras", "Homem-Rã", "Homens-Rãs"],
+      "resumo": "Criatura meio-homem, meio-rã que vive no litoral dos Mangues: humanoide de pele esverdeada e fina como membrana, pernas longas e fortes, grandes olhos negros, boca sem lábios com dentes de serra e mãos e pés em nadadeiras, com manchas e listras variadas. Adoradores de Cupaqui, são a raça mais pacífica dos mangues, embora muito agressivos com invasores. Frios, pragmáticos e sem emoções aparentes, não mentem nem entendem conceitos abstratos, e têm memória perfeita. Surgiram, acredita-se, de aventureiros engolidos pela lama que ingeriram água podre. São governados pelo Grande Goura, que habita Rarumá.",
+      "campos": {
+        "Categoria": "Raças Selvagens",
+        "Comportamento": "Organizam-se em tribos dedicadas à caça e à religião; pacifistas passivos, mas extremamente agressivos com invasores e frios e metódicos em combate; constroem cabanas de Hidrófitas sobre jangadas e canoas de Vitórias-Régias; quase incapazes de aprender o que não seja essencial; temem a extinção porque os girinos são presas fáceis",
+        "Organização": "Grupo Médio ou Grande",
+        "Habitat": "Mangues",
+        "Estágio": "Comum 1; Fêmea 1; Filhote 1; Sacerdote 1; Ladrão 3; Capitão 5; Rastreador 6; Sumo Sacerdote 6; Comandante 7; Campeão 10; Mestre das Armas 10; O Grande 11",
+        "Energia física (EF)": "Comum 14(17); Fêmea 10; Filhote 4; Sacerdote 12(19); Ladrão 12(15); Capitão 17(22); Rastreador 14(18); Sumo Sacerdote 12(22); Comandante 17(25); Campeão 21(30); Mestre das Armas 20(30); O Grande 25(35)",
+        "Energia heroica (EH)": "Comum 5; Fêmea 0; Filhote 0; Sacerdote 7; Ladrão 21; Capitão 40; Rastreador 42; Sumo Sacerdote 42; Comandante 56; Campeão 100; Mestre das Armas 90; O Grande 132",
+        "Defesa": "Comum L2; Fêmea L1; Filhote L1; Sacerdote M1; Ladrão L3; Capitão M2; Rastreador P2; Sumo Sacerdote M1; Comandante M3; Campeão P5; Mestre das Armas P4; O Grande P3",
+        "Ataques": "Lança leve, Arpão, Punhal, Rede, Tridente, Funda/projétil de pedra",
+        "Habilidades": "Comum: Escalar Superfícies(3), Natação(3), Usar os Sentidos(5); O Grande: Escalar Superfícies(17), Liderança(15), Persuasão(15), Usar os Sentidos(16) / Ataque Oportuno(14), Golpe Giratório(14), Luta às Cegas(14) (demais papéis têm perfis próprios)",
+        "Magias e poderes especiais": "Sacerdote: até 3 magias de nível 1 da lista Básica de Sacerdote; Rastreador: magias Básicas de Rastreador (6 de nível 1, 3 de nível 3, 2 de nível 6); o Grande Goura tem acesso a magia divina e a milagres",
+        "Peso e altura": "Comum 49 Kg; Fêmea 25 Kg; Filhote 5 Kg; Sacerdote 42 Kg; Ladrão 36 Kg; Capitão 64 Kg; Rastreador 55 Kg; Sumo Sacerdote 42 Kg; Comandante 64 Kg; Campeão 81 Kg; Mestre das Armas 81 Kg; O Grande 100 Kg",
+        "Atributos": "Comum: INT(-1), AUR(0), CAR(0), FOR(0), FIS(0), AGI(2), PER(2); O Grande: INT(2), AUR(2), CAR(2), FOR(4), FIS(5), AGI(3), PER(3)",
+        "Pontos fortes": ["Respiram debaixo d'água e são exímios caçadores e nadadores", "Memória perfeita", "Fortes em bando"],
+        "Pontos fracos": ["Incapazes de mentir ou de entender abstrações como humor, amor e ódio", "Girinos são presas fáceis e os mais fortes devoram os mais fracos", "Quase incapazes de aprender o que não seja essencial"],
+        "Variantes": ["Goura Comum", "Goura Fêmea", "Goura Filhote", "Goura Sacerdote", "Goura Ladrão", "Goura Capitão", "Goura Rastreador", "Goura Sumo Sacerdote", "Goura Comandante", "Goura Campeão", "Goura Mestre das Armas", "Goura O Grande"]
+      },
+      "paginas": [308, 309, 310]
+    },
+    {
+      "nome": "Ieti",
+      "tipo": "criatura",
+      "aliases": ["Ietis"],
+      "resumo": "Criaturas de aparência de gorila, cobertas de pelos que as protegem do frio severo. São inteligentes e astutas, com linguagem própria sem som gutural, sociáveis e de boa índole, pacíficas e cooperativas, mas irritadiças e obstinadas se a honra ou os costumes são desafiados. Vivem em comunidades de médio porte em geleiras e planícies geladas, lideradas por um Patriarca Ancião e pelo líder de combate (Rocha Braço). Domesticam mamutes como montarias e para moradia e alimento, e costumam se dar bem com os Rúbeos, trocando armas por condições de caça.",
+      "campos": {
+        "Categoria": "Raças Selvagens",
+        "Comportamento": "Fêmeas, menores e esguias, coletam frutas, raízes e tubérculos e criam as crias; em combate, o grupo de caça faz de batedor e o grupo principal ataca com Encontrão ou carga de mamutes (inimigos jogados a 12 m) e depois combate corpo a corpo",
+        "Organização": "Grupo Médio",
+        "Habitat": "Geleiras e Planícies Geladas",
+        "Estágio": "Comum 8; Líder 10",
+        "Energia física (EF)": "Comum 46(50); Líder 49(54)",
+        "Energia heroica (EH)": "Comum 72; Líder 100",
+        "Defesa": "Comum M2; Líder M3",
+        "Ataques": "Encontrão, Porrete, Punhos (comum); Lança pesada, Punhos (líder)",
+        "Habilidades": "Comum: Lidar com Animais(13), Montar Animais(12), Seguir Trilhas(7), Usar os Sentidos(8) / Carga Montada(10), Esquiva(9), Imprevisibilidade(10); Líder: Ações Furtivas(12), Lidar com Animais(17), Liderança(7), Montar Animais(17), Seguir Trilhas(9), Usar os Sentidos(10) / Carga Montada(13), Esquiva(12), Imprevisibilidade(12), Voz de Comando(12)",
+        "Peso e altura": "Comum 500 Kg / 3 a 3,5 m; Líder 550 Kg / 3,5 a 3,8 m",
+        "Atributos": "Comum: INT(0), AUR(-1), CAR(-1), FOR(5), FIS(2), AGI(1), PER(2); Líder: INT(0), AUR(-1), CAR(0), FOR(6), FIS(3), AGI(2), PER(2)",
+        "Pontos fortes": ["Proteção natural contra o frio", "Uso de mamutes como montarias e em cargas", "Técnica de Encontrão"],
+        "Variantes": ["Ieti Comum (8)", "Ieti Líder (10)"]
+      },
+      "paginas": [312, 313]
+    },
+    {
+      "nome": "Vrishen",
+      "tipo": "personagem",
+      "aliases": ["Rei-feiticeiro Vrishen"],
+      "resumo": "Rei-feiticeiro que criou os primeiros Feratus para serem seus escravos e soldados alados.",
+      "campos": { "Profissão": "Rei-feiticeiro", "Cargo": "Rei" },
+      "paginas": [305]
+    },
+    {
+      "nome": "Montanhas dos Deuses",
+      "tipo": "regiao",
+      "aliases": ["Montanhas dos deuses"],
+      "resumo": "Cordilheira citada como habitat dos Feratus.",
+      "campos": { "Terreno": "Montanhas" },
+      "paginas": [305]
+    },
+    {
+      "nome": "Feral",
+      "tipo": "criatura",
+      "aliases": ["Ferais"],
+      "resumo": "Animal montado normalmente pelo Rei dos goblins e sobre o qual Senhores das Garras, Mestres das Garras e Reis têm poder de empatia e elo animal.",
+      "campos": {},
+      "paginas": [306, 307]
+    },
+    {
+      "nome": "Cupaqui",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus em forma de homem-sapo gigante e exageradamente obeso, reconhecido como uma das formas de Selimom e adorado pelos Gouras. Há uma estátua de 30 metros dele num trono de ossos de grandes animais marinhos no litoral dos Mangues, de autoria desconhecida.",
+      "campos": { "Símbolo": "Homem-sapo obeso", "Seguidores": "Gouras" },
+      "paginas": [308]
+    },
+    {
+      "nome": "Selimom",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus do qual Cupaqui é uma das formas; segundo sacerdotes, instrui o Grande Goura por sonhos e visões e o habilita a realizar milagres.",
+      "campos": {},
+      "paginas": [308, 309]
+    },
+    {
+      "nome": "Ilha Galpas",
+      "tipo": "regiao",
+      "aliases": ["ilha Galpas"],
+      "resumo": "Ilha cujo ponto de partida no litoral dos Mangues é marcado pela estátua de Cupaqui.",
+      "campos": {},
+      "paginas": [308]
+    },
+    {
+      "nome": "Rarumá",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "A maior aldeia do povo-rã, onde habita o líder Grande Goura.",
+      "campos": { "Governante": "Grande Goura", "Reino": "Mangues" },
+      "paginas": [309]
+    },
+    {
+      "nome": "Rúbeo",
+      "tipo": "povo",
+      "aliases": ["Rúbeos"],
+      "resumo": "Povo que se relaciona bem com os Ietis, fornecendo-lhes boas armas em troca de condições de caça em suas rotas.",
+      "campos": {},
+      "paginas": [312]
+    },
+    {
+      "nome": "Mamute",
+      "tipo": "criatura",
+      "aliases": ["Mamutes"],
+      "resumo": "Animal capturado, domesticado e treinado pelos Ietis como montaria, para construir moradias e como alimento (carne e leite).",
+      "campos": {},
+      "paginas": [312]
+    }
+  ],
+  "relacoes": [
+    { "de": "Feratus", "para": "Raças Selvagens", "tipo": "tipo_de" },
+    { "de": "Goblin", "para": "Raças Selvagens", "tipo": "tipo_de" },
+    { "de": "Goura", "para": "Raças Selvagens", "tipo": "tipo_de" },
+    { "de": "Ieti", "para": "Raças Selvagens", "tipo": "tipo_de" },
+    { "de": "Vrishen", "para": "Feratus", "tipo": "criou" },
+    { "de": "Feratus", "para": "Vrishen", "tipo": "serve_a" },
+    { "de": "Feratus", "para": "Montanhas dos Deuses", "tipo": "habita" },
+    { "de": "Goblin", "para": "Humano", "tipo": "inimigo_de" },
+    { "de": "Goblin", "para": "Anão", "tipo": "inimigo_de" },
+    { "de": "Goblin", "para": "Elfo", "tipo": "inimigo_de" },
+    { "de": "Goblin", "para": "Feral", "tipo": "usa" },
+    { "de": "Goura", "para": "Mangues", "tipo": "habita" },
+    { "de": "Goura", "para": "Cupaqui", "tipo": "cultua" },
+    { "de": "Goura", "para": "Rarumá", "tipo": "habita" },
+    { "de": "Cupaqui", "para": "Selimom", "tipo": "parte_de" },
+    { "de": "Selimom", "para": "Goura", "tipo": "patrono_de" },
+    { "de": "Cupaqui", "para": "Ilha Galpas", "tipo": "relacionado_a" },
+    { "de": "Rarumá", "para": "Mangues", "tipo": "fica_em" },
+    { "de": "Ilha Galpas", "para": "Mangues", "tipo": "fica_em" },
+    { "de": "Ieti", "para": "Rúbeo", "tipo": "aliado_de" },
+    { "de": "Ieti", "para": "Rúbeo", "tipo": "comercia_com" },
+    { "de": "Ieti", "para": "Mamute", "tipo": "usa" }
+  ]
+}

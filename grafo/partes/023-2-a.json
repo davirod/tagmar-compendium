@@ -1,0 +1,639 @@
+{
+ "livro": "023",
+ "paginas": [
+  77,
+  82
+ ],
+ "entidades": [
+  {
+   "nome": "Escudo de Khan",
+   "tipo": "item",
+   "resumo": "Escudo grande de tecnologia esquecida, dotado de inteligência própria e personalidade desconfiada, que outrora carregou o cavaleiro Khan pelos ares. Seus poderes se revelam conforme o usuário progride em Combater com Escudo. Só pode ser usado por fiéis de Blator.",
+   "campos": {
+    "Tipo": "Escudo Grande +2 defesa, +5 absorção",
+    "Poderes": [
+     "Três lâminas engatilhadas paralelas à superfície, reveladas puxando a alça para trás; cada uma funciona como adaga",
+     "12º nível em Combater com Escudo: o escudo se apresenta e resmunga telepaticamente, dando +2 na técnica de combate em uso",
+     "15º nível: move-se livremente no ar, como telecinese",
+     "18º nível: ataque giratório por até 15 m contra até 4 oponentes, dano de adaga (4x se for um único oponente)",
+     "21º nível: carrega 50 kg com velocidade base 50, ou 100 kg com velocidade base 25; alcance do ataque 25 m, até 5 oponentes ou 5x contra um só",
+     "25º nível: bônus em técnicas e telecinese (fora de ataque) funcionam automaticamente"
+    ],
+    "Requisitos": "Fiel de Blator; mínimo 10 níveis em Combater com Escudo; habilidades ativadas por teste de dificuldade rotineira usando o nível em Combate com Escudo",
+    "História": "Pertenceu ao cavaleiro Khan, que se movia no ar sobre ele durante uma batalha contra descrentes; só o escudo sobreviveu. Com o surgimento da Seita, caiu em mãos perigosas e ocultou suas habilidades, adormecendo a consciência até um fiel o encontrar nos escombros de uma fortaleza inimiga.",
+    "Nota": "O início do verbete (nome do item, Origem, Raridade) está na página anterior à fatia; o nome 'Escudo de Khan' é provisório, derivado da história."
+   },
+   "paginas": [
+    77,
+    78
+   ]
+  },
+  {
+   "nome": "Khan",
+   "tipo": "personagem",
+   "resumo": "Cavaleiro de fé que voou sobre seu escudo sagrado em batalha contra um exército de descrentes; do seu destino só restou o escudo.",
+   "campos": {
+    "Profissão": "Cavaleiro"
+   },
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "nome": "Balinar",
+   "tipo": "personagem",
+   "resumo": "Companheiro de Khan na missão de avaliar a tropa inimiga antes de uma grande batalha.",
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "resumo": "Divindade cujos fiéis e sacerdotes aparecem nas histórias de objetos mágicos; é o deus dos anões (os filhos de Blator).",
+   "paginas": [
+    78,
+    81,
+    86
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "resumo": "Organização maligna comandada por Ras'Zoul, que conquistou terras do sul com os bankdis e usava demonistas e mercenários.",
+   "paginas": [
+    77,
+    79
+   ]
+  },
+  {
+   "nome": "Baluarte de Ganis",
+   "tipo": "item",
+   "resumo": "Bracelete de coral que cria, com um comando mental, um escudo de água em torno de quem o usa. Um dos tesouros mais bem guardados dos servos de Ganis.",
+   "campos": {
+    "Tipo": "Bracelete que cria Escudo Grande",
+    "Origem": "Divina",
+    "Raridade": "Única",
+    "Descrição": "Bracelete de coral com combinações de cores únicas (ornado em corais de aço)",
+    "Poderes": "Cria, sobre toda a água num raio de 100 m, um Escudo Grande +3 de defesa e +25 de absorção; o tamanho varia com a água absorvida, máximo 2 m de raio",
+    "Requisitos": "Só sacerdotes de Ganis, e deve haver água nas proximidades",
+    "História": "Encontrado por Cirval Limardã no coral de uma ilha de sereias, quando uma onda enorme virou redemoinho e parede d'água centrada em seu braço.",
+    "Onde está": "Guardado pelos servos de Ganis"
+   },
+   "paginas": [
+    78,
+    79
+   ]
+  },
+  {
+   "nome": "Ganis",
+   "tipo": "divindade",
+   "resumo": "Senhora das Águas, deusa cultuada em templos junto ao mar; o Leviatã é sua criatura.",
+   "campos": {
+    "Domínios": "Águas"
+   },
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Cirval Limardã",
+   "tipo": "personagem",
+   "resumo": "Pirata nascido em Portis e criado em Porto Livre, que perdeu um olho aos 20 anos, converteu-se à fé em Ganis e encontrou o Baluarte de Ganis numa ilha de sereias.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Pirata, depois sacerdote de Ganis",
+    "Cargo": "Sacerdote de Ganis"
+   },
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Porto Livre",
+   "tipo": "cidade",
+   "resumo": "Cidade de piratas e bucaneiros, onde Cirval Limardã foi criado pelo tio.",
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "cidade",
+   "resumo": "Cidade onde nasceu Cirval Limardã.",
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Templo de Ganis",
+   "tipo": "local",
+   "resumo": "Pequeno templo próximo a Porto Livre onde Cirval foi acolhido e doutrinado.",
+   "campos": {
+    "Onde fica": "Próximo a Porto Livre"
+   },
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Sereia",
+   "tipo": "criatura",
+   "resumo": "Criatura que entoa canções hipnóticas; uma dúzia delas habitava uma ilha de corais no mar de Tagmar e encantou os homens de Cirval.",
+   "campos": {
+    "Comportamento": "Canto hipnótico que encanta marinheiros"
+   },
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Camuflagem do Assassino sem Rosto",
+   "tipo": "item",
+   "resumo": "Armadura de couro leve feita de retalhos de couros diferentes, forjada por demonistas num ritual com sacrifício de 15 criaturas. Permite ao usuário mudar de aparência.",
+   "campos": {
+    "Tipo": "Couro Leve +3 defesa, +10 absorção",
+    "Origem": "Profana",
+    "Raridade": "Único",
+    "Descrição": "Conjunto de pedaços de couro diferentes, parecendo mais retalhos que armadura; cobre do pé à cabeça",
+    "Poderes": "Uma vez por semana muda a aparência do usuário como a magia Mutação (7)",
+    "Maldições": "Se não for usada por demonista, a Mutação pode despertar as almas atormentadas dos sacrificados e causar loucura, salvo teste de Resistência à Magia de força 7",
+    "História": "Entregue por Ras'Zoul a um mercenário (o Assassino sem Rosto) que matava e substituía generais e dissidentes. Descoberta após a libertação do sul, em pergaminhos nas ruínas do palácio de Ras. O ritual sacrificou humanos, anões, elfos, bestiais, orcos e trols, e usou suas almas como componentes finais."
+   },
+   "paginas": [
+    79
+   ]
+  },
+  {
+   "nome": "Assassino sem Rosto",
+   "tipo": "personagem",
+   "resumo": "Mercenário a serviço da Seita e de Ras'Zoul que substituía generais e dissidentes; sua verdadeira identidade nunca foi descoberta.",
+   "campos": {
+    "Profissão": "Mercenário",
+    "Segredo": "Identidade impossível de identificar pelos manuscritos"
+   },
+   "paginas": [
+    79
+   ]
+  },
+  {
+   "nome": "Ras'Zoul",
+   "tipo": "personagem",
+   "resumo": "Imperador da Seita e ditador dos bankdis no sul de Tagmar; usou demonistas, o Assassino sem Rosto e a Escama do Leviatã.",
+   "campos": {
+    "Cargo": "Imperador da Seita"
+   },
+   "paginas": [
+    79,
+    84
+   ]
+  },
+  {
+   "nome": "Levânia",
+   "tipo": "reino",
+   "resumo": "Império cujas personalidades foram alvo do Assassino sem Rosto.",
+   "paginas": [
+    79
+   ]
+  },
+  {
+   "nome": "Sadom",
+   "tipo": "reino",
+   "resumo": "Reino cujas tropas lutaram contra as tropas bankdis.",
+   "paginas": [
+    79
+   ]
+  },
+  {
+   "nome": "Bankdi",
+   "tipo": "povo",
+   "resumo": "Povo que conquistou o sul de Tagmar e instaurou uma ditadura sob Ras'Zoul, escravizando clãs e tribos orcas.",
+   "aliases": [
+    "Bankdis"
+   ],
+   "paginas": [
+    79,
+    84
+   ]
+  },
+  {
+   "nome": "Mutação",
+   "tipo": "magia",
+   "resumo": "Magia de nível 7 que muda a aparência de quem a recebe.",
+   "campos": {
+    "Níveis": "7"
+   },
+   "paginas": [
+    79
+   ]
+  },
+  {
+   "nome": "Cannisium, A Fera Demoníaca",
+   "tipo": "item",
+   "resumo": "Escudo pequeno monstruoso, com tentáculos e uma boca de dentes, que é um demônio menor deformado. Prende armas e absorve os poderes das mágicas.",
+   "aliases": [
+    "Canissium"
+   ],
+   "campos": {
+    "Tipo": "Escudo Pequeno +2 defesa, +5 absorção",
+    "Origem": "Demoníaca",
+    "Raridade": "Única",
+    "Descrição": "Aberração com tentáculos móveis na face externa e uma boca de dentes no centro",
+    "Poderes": [
+     "Até 6 tentáculos, que podem ser cortados e crescem em poucos dias",
+     "Agarra a arma do oponente: o oponente faz teste de força contra a força correspondente ao número de tentáculos livres; se falhar, arma comum é devorada em 5 turnos, arma mágica tem os poderes absorvidos e usáveis pelo usuário na próxima ação",
+     "Rosna e morde quem se aproxima; devora ou amassa objetos comuns"
+    ],
+    "Requisitos": "Domar exige teste de Lidar com Animais (muito difícil) a cada seis meses",
+    "Maldições": "Se o teste falhar, o escudo ataca o usuário",
+    "História": "Forjado nos planos infernais por um poderoso demônio a partir de um lacaio punido; perdeu a mente e virou besta. Caído numa fuga, escondeu-se em uma fenda entre montanhas.",
+    "Onde está": "Vive numa fenda entre as montanhas nas Terras Selvagens, alimentando-se de pequenos animais",
+    "Nota": "O texto grafa 'Cannisium' no título e 'Canissium' no corpo."
+   },
+   "paginas": [
+    79,
+    80
+   ]
+  },
+  {
+   "nome": "Terras Selvagens",
+   "tipo": "regiao",
+   "resumo": "Região de Tagmar com montanhas e fendas selvagens.",
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Corações de Luz",
+   "tipo": "item",
+   "resumo": "Par de armaduras brancas de brilho pálido, formadas na redenção dos sacerdotes gêmeos Ridel e Belmak, só usáveis por servos de Selimom.",
+   "campos": {
+    "Tipo": "Cota de Malha Parcial +3 (par)",
+    "Origem": "Divina",
+    "Raridade": "Únicas",
+    "Descrição": "Armaduras brancas com brilho pálido e poucos adornos de gemas brancas",
+    "Poderes": [
+     "Armadura de Belmak: energia similar a Pacifismo (7)",
+     "Armadura de Ridel: similar a Área de Paz (8)",
+     "Ambas invocam o poder com o pensamento 3 vezes por semana"
+    ],
+    "Requisitos": "Só servos de Selimom, mesmo fora da Ordem",
+    "História": "Surgiram no topo de uma montanha após os irmãos reviverem sua falha em impedir um combate de sacerdotes de Blator."
+   },
+   "paginas": [
+    80,
+    81
+   ]
+  },
+  {
+   "nome": "Ridel",
+   "tipo": "personagem",
+   "resumo": "Sacerdote de Selimom, irmão gêmeo de Belmak, dono da armadura similar a Área de Paz.",
+   "campos": {
+    "Profissão": "Sacerdote de Selimom"
+   },
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Belmak",
+   "tipo": "personagem",
+   "resumo": "Sacerdote de Selimom, irmão gêmeo de Ridel, dono da armadura similar a Pacifismo.",
+   "aliases": [
+    "BelmaK"
+   ],
+   "campos": {
+    "Profissão": "Sacerdote de Selimom"
+   },
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "resumo": "Divindade da paz, cultuada pela Ordem da Paz.",
+   "paginas": [
+    80,
+    81
+   ]
+  },
+  {
+   "nome": "Ordem da Paz",
+   "tipo": "organizacao",
+   "resumo": "Ordem sacerdotal de Selimom.",
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Pacifismo",
+   "tipo": "magia",
+   "resumo": "Magia de nível 7 à qual se assemelha o poder da armadura de Belmak.",
+   "campos": {
+    "Níveis": "7"
+   },
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Área de Paz",
+   "tipo": "magia",
+   "resumo": "Magia de nível 8 à qual se assemelha o poder da armadura de Ridel.",
+   "campos": {
+    "Níveis": "8"
+   },
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Coroa de Plandis",
+   "tipo": "item",
+   "resumo": "Pequena coroa de ferro, anel com uma pedra que muda de cor, presente de Plandis aos Filhos. Permite ler mentes, mas enlouquece e leva o usuário a um fim trágico.",
+   "campos": {
+    "Tipo": "Elmo Aberto +2 absorção",
+    "Origem": "Divina",
+    "Raridade": "Única",
+    "Descrição": "Coroa de ferro pura e simples, sem joias, com uma pequena pedra que muda constantemente de cor",
+    "Poderes": "Lê a mente de qualquer pessoa que falhe em teste de resistência à magia contra força 13",
+    "Maldições": "Quem falhar sete vezes em teste de Carisma (médio) perde a sanidade; mesmo quem só possui o item faz um teste por mês. Nenhum usuário sobreviveu: todos se suicidaram ou morreram de inanição isolados.",
+    "História": "Todos os usuários impediram crimes cruéis como se soubessem o que ocorreria, mas enlouqueciam com o tempo."
+   },
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Plandis",
+   "tipo": "divindade",
+   "resumo": "Divindade cujos discípulos são indisciplinados e imprevisíveis, assim como seus artefatos; criou a Coroa de Plandis.",
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Crânio de Ferro",
+   "tipo": "item",
+   "resumo": "Elmo anão de runas élficas verdes, criado por magos élficos escravizados para anular encantos mentais, que protege quem está num raio de 100 m.",
+   "campos": {
+    "Tipo": "Elmo Fechado +3 defesa, +5 absorção",
+    "Origem": "Arcana",
+    "Raridade": "Única",
+    "Descrição": "Elmo cinza de estilo anão, mais largo que um humano, cheio de runas élficas que brilham em verde",
+    "Poderes": "Protege o usuário e todos num raio de 100 m de efeitos mágicos mentais, positivos ou negativos",
+    "Material": "Anilien",
+    "História": "Forçados por sacerdotes de Blator durante os conflitos entre elfos e anões no Segundo Ciclo, três magos élficos capturados criaram o elmo em menos de um mês; a batalha seguinte foi um massacre de elfos."
+   },
+   "paginas": [
+    81,
+    82
+   ]
+  },
+  {
+   "nome": "Segundo Ciclo",
+   "tipo": "evento",
+   "resumo": "Era da história de Tagmar marcada por muitos conflitos, entre eles guerras entre elfos e anões e a criação de armaduras como Nebular.",
+   "paginas": [
+    81,
+    82
+   ]
+  },
+  {
+   "nome": "Anilien",
+   "tipo": "conceito",
+   "resumo": "Material de que é feito o Elmo Crânio de Ferro.",
+   "paginas": [
+    82
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "resumo": "Divindade dos elfos (filhos de Palier), que tinham vantagem sobre os anões pela Magia Arcana.",
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Elfo",
+   "tipo": "raca",
+   "resumo": "Raça dos filhos de Palier, com vantagem em Magia Arcana e encantos mentais.",
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Anão",
+   "tipo": "raca",
+   "resumo": "Raça dos filhos de Blator, cujos sacerdotes resistiam mal à magia élfica de controle mental.",
+   "paginas": [
+    81
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Escudo de Khan",
+   "para": "Blator",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Khan",
+   "para": "Escudo de Khan",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Balinar",
+   "para": "Khan",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Escudo de Khan",
+   "para": "Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Baluarte de Ganis",
+   "para": "Ganis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cirval Limardã",
+   "para": "Baluarte de Ganis",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Cirval Limardã",
+   "para": "Ganis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Cirval Limardã",
+   "para": "Porto Livre",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cirval Limardã",
+   "para": "Portis",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Templo de Ganis",
+   "para": "Porto Livre",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo de Ganis",
+   "para": "Ganis",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Sereia",
+   "para": "Cirval Limardã",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Camuflagem do Assassino sem Rosto",
+   "para": "Assassino sem Rosto",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Ras'Zoul",
+   "para": "Camuflagem do Assassino sem Rosto",
+   "tipo": "criou"
+  },
+  {
+   "de": "Assassino sem Rosto",
+   "para": "Ras'Zoul",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Assassino sem Rosto",
+   "para": "Seita",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ras'Zoul",
+   "para": "Seita",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ras'Zoul",
+   "para": "Bankdi",
+   "tipo": "governa"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Seita",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Sadom",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Assassino sem Rosto",
+   "para": "Levânia",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Camuflagem do Assassino sem Rosto",
+   "para": "Mutação",
+   "tipo": "usa"
+  },
+  {
+   "de": "Cannisium, A Fera Demoníaca",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Corações de Luz",
+   "para": "Selimom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ridel",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Belmak",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ridel",
+   "para": "Ordem da Paz",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Belmak",
+   "para": "Ordem da Paz",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ridel",
+   "para": "Belmak",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Ordem da Paz",
+   "para": "Selimom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Corações de Luz",
+   "para": "Pacifismo",
+   "tipo": "usa"
+  },
+  {
+   "de": "Corações de Luz",
+   "para": "Área de Paz",
+   "tipo": "usa"
+  },
+  {
+   "de": "Ridel",
+   "para": "Corações de Luz",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Belmak",
+   "para": "Corações de Luz",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Plandis",
+   "para": "Coroa de Plandis",
+   "tipo": "criou"
+  },
+  {
+   "de": "Crânio de Ferro",
+   "para": "Segundo Ciclo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Crânio de Ferro",
+   "para": "Anilien",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elfo",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Anão",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Elfo",
+   "para": "Anão",
+   "tipo": "em_guerra_com"
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "livro": "011",
+ "paginas": [
+  102,
+  113
+ ],
+ "entidades": [
+  {
+   "nome": "Ordem de Crizagom",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem da Justiça",
+    "Cavaleiros da Justiça",
+    "Paladinos de Crizagom"
+   ],
+   "resumo": "Ordem sacerdotal e militar de Crizagom, deus da honra e da justiça, cujos membros são os Cavaleiros da Justiça ou paladinos de Crizagom. No epílogo, seu sacerdote supremo sagra Kerdal em Zanta, capital de Azanti, em 1380 D.C.; seu lema é \"justiça, honra e força\". Suas montarias são tidas como as melhores de Tagmar.",
+   "campos": {
+    "Sede": "Zanta, capital de Azanti",
+    "Líder": "Sacerdote supremo (não nomeado)",
+    "Doutrina": "Justiça, honra e força",
+    "Benefícios e restrições em jogo": "Sacerdotes combatem com espada, escudo e martelo de guerra; o martelo sagrado só pode ser empunhado por quem tem direito divino; milagres incluem cura e dominação de criaturas.",
+    "Nota": "O epílogo do livro apresenta a Ordem apenas por conto; o capítulo dedicado a ela fica fora desta fatia."
+   },
+   "paginas": [
+    102,
+    112,
+    113
+   ]
+  },
+  {
+   "nome": "Crizagom",
+   "tipo": "divindade",
+   "aliases": [
+    "deus da justiça",
+    "deus da honra e da justiça"
+   ],
+   "resumo": "Deus da honra e da justiça, cujos sacerdotes jamais fogem de uma batalha. Aparece em sonhos a Kerdal e a Targo como guerreiro de armadura luminosa. Seus moradores fervorosos vivem em Azanti.",
+   "campos": {
+    "Domínios": [
+     "honra",
+     "justiça"
+    ],
+    "Símbolo": "Martelo de guerra no escudo",
+    "Dogmas": "Justiça, honra e força",
+    "Seguidores": "Cavaleiros da Justiça; moradores de Azanti",
+    "Saudação": "Resposta: \"Honra e justiça\""
+   },
+   "paginas": [
+    102,
+    112
+   ]
+  },
+  {
+   "nome": "Kerdal",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Meio-elfo sacerdote de Crizagom, que há noventa anos veio de Abadom a Filanti para combater a Seita, tendo sobrevivido a todos os seus companheiros. Atormentado por um sonho recorrente, é encontrado por Targo em Leand e sagrado paladino de Crizagom em Zanta, em 1380 D.C.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Profissão": "Sacerdote e paladino de Crizagom",
+    "Idade": "mais de cem anos de combate à Seita",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    102,
+    103,
+    112,
+    113
+   ]
+  },
+  {
+   "nome": "Targo",
+   "tipo": "personagem",
+   "aliases": [
+    "Mestre Targo",
+    "Cavaleiro da Ordem da Justiça"
+   ],
+   "resumo": "Grande sacerdote guerreiro da Ordem de Crizagom, que comanda oitenta acólitos e usa um martelo de guerra sagrado. Sonhou com um leão marcado com o símbolo de seu deus e se torna tutor de Kerdal.",
+   "campos": {
+    "Profissão": "Sacerdote guerreiro de Crizagom",
+    "Cargo": "Cavaleiro da Ordem da Justiça",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    104,
+    108,
+    112
+   ]
+  },
+  {
+   "nome": "Andis",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Jovem acólito de Targo que se sacrifica para salvar seu mestre de um demônio guardião e morre dizendo \"Por Crizagom... justiça, honra e força\".",
+   "campos": {
+    "Profissão": "Acólito de Crizagom",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    108,
+    109,
+    110
+   ]
+  },
+  {
+   "nome": "Chats",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade cuja queda, por uma horda bankdi, assombra os sonhos de Kerdal; era onde ficava o Palácio Imperial.",
+   "campos": {
+    "Conhecida por": "Queda para a horda bankdi"
+   },
+   "paginas": [
+    102
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "País do norte de Tagmar, atacado pela Seita há mais de 30 anos. Antes dele já haviam caído Luna, Abadom, o reino de Runa e Plana. Atravessado pela cordilheira de Keiss, com cidades como Mutina, Capela, Rapso e Fétor.",
+   "campos": {
+    "Terreno": "Cordilheira de Keiss, floresta de Gironde, rio Lara",
+    "Perigos": "Guerra contra a Seita, orcos, bruxos bankdi",
+    "Religião": "Crizagom (parte de seus confrades)"
+   },
+   "paginas": [
+    103,
+    104
+   ]
+  },
+  {
+   "nome": "Leand",
+   "tipo": "cidade",
+   "aliases": [
+    "vila de Leand"
+   ],
+   "resumo": "Vila de dezenas de casas de madeira em um vale bonito junto a Keiss, transformada em armadilha pela Seita, que nela transformou os aldeões em desmortos.",
+   "campos": {
+    "Reino": "Filanti",
+    "Perigos": "Zumbis, orcos e demônios guerreiros no conto"
+   },
+   "paginas": [
+    105,
+    106
+   ]
+  },
+  {
+   "nome": "Fétor",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade a nordeste de Filanti, perto do rio Lara, ameaçada por exército demonista vindo de Runa.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    103,
+    113
+   ]
+  },
+  {
+   "nome": "Cordilheira de Keiss",
+   "tipo": "regiao",
+   "aliases": [
+    "Keiss",
+    "montanhas de Keiss"
+   ],
+   "resumo": "Cordilheira que atravessa grande parte de Filanti, habitada por tribos de orcos.",
+   "campos": {
+    "Habitantes": "Tribos de orcos"
+   },
+   "paginas": [
+    104,
+    105
+   ]
+  },
+  {
+   "nome": "Mutina",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de Filanti onde se esperava ataque em larga escala vindo do sul.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "nome": "Capela",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de Filanti esperando ataque vindo do Lago Denégrio.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "nome": "Rapso",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de Filanti esperando ataque do outro lado da floresta de Gironde, vindo de Luna.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "nome": "Floresta de Gironde",
+   "tipo": "regiao",
+   "aliases": [
+    "Gironde"
+   ],
+   "resumo": "Floresta ao sul de Filanti, cuja fronteira já pertencia às Trevas.",
+   "campos": {},
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "nome": "Luna",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino do norte que foi o primeiro a cair diante da Seita, depois dominado.",
+   "campos": {},
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "nome": "Zanta",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital de Azanti, onde Kerdal é sagrado cavaleiro da justiça em 1380 D.C.",
+   "campos": {
+    "Reino": "Azanti"
+   },
+   "paginas": [
+    113
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade com sacerdotes guerreiros vindos da Moldânia que lutam em Filanti; sua bênção pedida é \"destrua teus inimigos\".",
+   "campos": {
+    "Domínios": [
+     "guerra",
+     "destruição dos inimigos"
+    ]
+   },
+   "paginas": [
+    105,
+    113
+   ]
+  },
+  {
+   "nome": "Ganis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade das águas, invocada na bênção final: que envolva em suas águas para que sejam vida e não morte.",
+   "campos": {
+    "Domínios": [
+     "água"
+    ]
+   },
+   "paginas": [
+    113
+   ]
+  },
+  {
+   "nome": "Cambu",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade dos negócios e do dinheiro, invocada na bênção final do conto.",
+   "campos": {
+    "Domínios": [
+     "negócios",
+     "dinheiro"
+    ]
+   },
+   "paginas": [
+    113
+   ]
+  },
+  {
+   "nome": "Demônio Guardião",
+   "tipo": "criatura",
+   "aliases": [
+    "Demônio guardião",
+    "defensores negros"
+   ],
+   "resumo": "Demônio grande de pele avermelhada, olhos dourados, chifres e cota de malha incandescente, envolto em chamas baixas, que empunha machado de guerra flamejante, lança bolas de fogo e provoca terror mágico. Atua como guardião de um bruxo bankdi.",
+   "campos": {
+    "Categoria": "Demônios",
+    "Ataques": "Machado de guerra flamejante, soco, bola de fogo, hálito flamejante e magia de terror",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    109,
+    110,
+    111,
+    112
+   ]
+  },
+  {
+   "nome": "Demônio Guerreiro",
+   "tipo": "criatura",
+   "aliases": [
+    "demônios guerreiros"
+   ],
+   "resumo": "Demônio de pés de bode, chifres longos, olhos vermelhos e corpo musculoso e animalesco; ataca com garras e hálito de fogo, muito rápido.",
+   "campos": {
+    "Categoria": "Demônios",
+    "Ataques": "Garras, chutes, hálito de fogo",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    106,
+    107
+   ]
+  },
+  {
+   "nome": "Desmorto",
+   "tipo": "criatura",
+   "aliases": [
+    "Desmortos",
+    "zumbis"
+   ],
+   "resumo": "Mortos-vivos de garras, feitos aqui dos aldeões de Leand, ainda com as roupas da vila.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Ataques": "Garras",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    107,
+    108
+   ]
+  },
+  {
+   "nome": "Bruxo Bankdi",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Bruxo bankdi infiltrado entre tribos de orcos, que lidera um exército e transformou os moradores de Leand em desmortos.",
+   "campos": {
+    "Raça": "Bankdi",
+    "Profissão": "Bruxo",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    104,
+    112
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Crizagom",
+   "para": "Ordem de Crizagom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Zanta",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Zanta",
+   "para": "Azanti",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Ordem de Crizagom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Targo",
+   "para": "Ordem de Crizagom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Targo",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Andis",
+   "para": "Targo",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Andis",
+   "para": "Ordem de Crizagom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Targo",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Chats",
+   "para": "Bankdi",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Leand",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Fétor",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mutina",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Capela",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rapso",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cordilheira de Keiss",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Gironde",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Leand",
+   "para": "Cordilheira de Keiss",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Filanti",
+   "para": "Seita",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Orco",
+   "para": "Cordilheira de Keiss",
+   "tipo": "habita"
+  },
+  {
+   "de": "Bruxo Bankdi",
+   "para": "Orco",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Bruxo Bankdi",
+   "para": "Seita",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Demônio Guardião",
+   "para": "Bruxo Bankdi",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Desmorto",
+   "para": "Leand",
+   "tipo": "habita"
+  },
+  {
+   "de": "Demônio Guerreiro",
+   "para": "Leand",
+   "tipo": "habita"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Targo",
+   "para": "Demônio Guardião",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Abadom",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Guerra da Seita",
+   "tipo": "participou_de"
+  }
+ ]
+}

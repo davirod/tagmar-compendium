@@ -1,0 +1,387 @@
+{
+ "livro": "011",
+ "paginas": [
+  59,
+  64
+ ],
+ "entidades": [
+  {
+   "nome": "Ordem da Deusa dos Mares",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Ordem sacerdotal cujo nome não aparece na fatia, pois ela começa no fim do capítulo. Seus membros se reconhecem como Filhas e Filhos da Deusa e vestem um manto que fica azul após a cerimônia de iniciação. Diz-se que conhece magias antigas que permitem respirar debaixo d'água por horas ou dias e que guarda mapas de cidades submersas da época do cataclismo.",
+   "campos": {
+    "Nota": "O nome da ordem e da deusa não aparece na fatia (o texto começa no meio do capítulo); o nome do verbete é provisório, deduzido das relíquias ligadas ao mar.",
+    "Líder": "Portadora da Vontade (título)",
+    "Hierarquia": [
+     "Portadora da Vontade",
+     "Sacerdotisas e Sacerdotes",
+     "Filhas e Filhos da Deusa"
+    ],
+    "Juramento": "Cerimônia de iniciação com cânticos sagrados e incensos; o novato recebe a compreensão do dom dado pela Deusa no nascimento e, ao fim, o manto azul de Filha ou Filho da Deusa.",
+    "Saudação": "Beijo na testa de quem se cumprimenta, dizendo: \"Que a Deusa te guarde em teu seio\".",
+    "Relíquias": [
+     "Cajados dos Mares (boato)",
+     "mapas antigos de cidades submersas (boato)",
+     "magias de respirar debaixo d'água (lenda)"
+    ]
+   },
+   "paginas": [
+    59
+   ]
+  },
+  {
+   "nome": "Cajados dos Mares",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Série de objetos mágicos que, segundo boatos, pertencem à Ordem da Deusa dos Mares. Ninguém sabe o que fazem exatamente.",
+   "campos": {
+    "Tipo": "Série de cajados",
+    "Onde está": "Boato: com a Ordem da Deusa dos Mares"
+   },
+   "paginas": [
+    59
+   ]
+  },
+  {
+   "nome": "Ordem de Lena",
+   "tipo": "organizacao",
+   "aliases": [
+    "Os Primorosos",
+    "Ordem das Rosas",
+    "Jardim das Delícias de Lena"
+   ],
+   "resumo": "Ordem sacerdotal da deusa Lena, cujos membros se chamam Primorosos: ricos, belos e artistas, dedicados ao êxtase, ao prazer e à perfeição. Tem sede escondida em Porto Livre e pelo menos um grande templo na capital de cada reino de Tagmar, onde qualquer um que possa pagar é bem acolhido. É sustentada em grande parte pelos Barões de Porto Livre.",
+   "campos": {
+    "Sede": "O Jardim das Rosas, em Porto Livre",
+    "Líder": "Os Amantes: Jarek e Alexia (Sumo Sacerdote e Sumo Sacerdotisa)",
+    "Hierarquia": "Um homem e uma mulher comandam a Ordem em uníssono como Sumo Sacerdote e Sumo Sacerdotisa (\"Os amantes\"). Aparentemente não há outra distinção hierárquica. Segue a estrutura das Ordens Clericais.",
+    "Objetivo": "Levar o êxtase a todos os primorosos, os merecedores da revelação de que a vida é um prazer a ser vivido.",
+    "Doutrina": [
+     "Goze a vida com intensidade e busque o prazer e a perfeição em todas as suas formas",
+     "Aceite apenas o que há de melhor, conviva apenas com o que há de melhor"
+    ],
+    "Requisitos de ingresso": "Ser primoroso em algo (riqueza, beleza ou arte). Os Amantes submetem o candidato a uma maratona de averiguação de potenciais; se aprovado, há uma cerimônia de iniciação que é uma orgia regada a vinho.",
+    "Símbolo": "Rosa rubra; os iniciados são tatuados com ela, no local e tamanho que escolherem.",
+    "Saudação": "Selinho nos lábios e as palavras \"Amor, êxtase e prazer\".",
+    "Peculiaridades": "Vestes belas e extravagantes, luxo e joias, maquiagem para homens e mulheres (os sacerdotes homens usam ao menos sombra e batom). Não há homogeneidade étnica.",
+    "Ramos": [
+     "Sedutores: atraem e selecionam novos fiéis",
+     "Guardiões do prazer: defendem a fé e protegem o povo para que possa usufruir dos prazeres"
+    ],
+    "Relíquias": "Boatos de poções do amor, tônicos fortificantes e poções rejuvenescedoras, talvez um elixir da longa vida; nada confirmado.",
+    "Presença": "Pelo menos um grande templo em cada capital de reino, talvez exceto Azanti."
+   },
+   "paginas": [
+    61,
+    62,
+    63,
+    64
+   ]
+  },
+  {
+   "nome": "Lena",
+   "tipo": "divindade",
+   "aliases": [
+    "Deusa do amor",
+    "Rainha das rosas",
+    "Senhora das rosas"
+   ],
+   "resumo": "Deusa do amor, do prazer, das coisas bem feitas e do perfeccionismo. A lenda diz que, após a queda da seita e a invasão demoníaca, caminhou entre os mortais no corpo de uma jovem que perdera a alma para os demônios, reunindo ricos, artistas e beldades em festas e orgias e escolhendo-os como \"primorosos\". Seu símbolo máximo é a rosa.",
+   "campos": {
+    "Domínios": [
+     "amor",
+     "prazer",
+     "perfeição",
+     "beleza"
+    ],
+    "Símbolo": "Rosa",
+    "Personalidade": "Entediada com os outros deuses do panteão; considera o prazer o que realmente importa na vida.",
+    "Seguidores": "Ricos, belos e artistas (Primorosos)",
+    "Dogmas": "Prazer, perfeição e o melhor de tudo; a vida é curta e deve ser vivida como uma festa perpétua.",
+    "Nota": "Demônios acreditam que luxúria é igual a amor e por isso são facilmente destruídos pelo amor de Lena."
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Cariel",
+   "tipo": "personagem",
+   "aliases": [
+    "Jovem Cariel"
+   ],
+   "resumo": "Jovem sacerdote de Lena, louro e de olhos azuis, protagonista do conto de abertura do capítulo. Resiste à tentação de uma súcubo às margens do Lago da Espuma invocando Lena e a destrói.",
+   "campos": {
+    "Profissão": "Sacerdote de Lena",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    61,
+    62
+   ]
+  },
+  {
+   "nome": "Tamira",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Súcubo enviada para tentar Cariel, sacerdote de Lena, cuja beleza era seu maior dom. Foi esconjurada por ele em nome de Lena e deixou apenas cinzas.",
+   "campos": {
+    "Raça": "Súcubo (demônio)",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    61
+   ]
+  },
+  {
+   "nome": "Lago da Espuma",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Lago de águas frias cercado por montanhas, onde o conto de Cariel e Tamira se passa.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    61
+   ]
+  },
+  {
+   "nome": "Alina",
+   "tipo": "personagem",
+   "aliases": [
+    "Alina face de anjo"
+   ],
+   "resumo": "Jovem de 22 anos, de beleza divina, escolhida por Lena para dar continuidade a sua obra entre os primorosos. Com os ricos e poderosos da região nas mãos, construiu o Jardim das Rosas.",
+   "campos": {
+    "Idade": "22 anos (na época)",
+    "Cargo": "Fundadora da Ordem de Lena"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "O Jardim das Rosas",
+   "tipo": "local",
+   "aliases": [
+    "Jardim das Rosas"
+   ],
+   "resumo": "Sede da Ordem de Lena: um complexo enorme e luxuoso no trecho mais intocado de Porto Livre, com jardins temáticos, casas de banho e relaxamento e salas de reunião. Sua localização exata é secreta e guardada por mercenários que eliminam curiosos.",
+   "campos": {
+    "Onde fica": "Área mais inexplorada de Porto Livre, em meio à floresta",
+    "Função": "Sede da Ordem de Lena",
+    "Perigos": "Mercenários pagos para \"apagar\" curiosos"
+   },
+   "paginas": [
+    62,
+    63
+   ]
+  },
+  {
+   "nome": "Porto Livre",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Território onde fica a sede da Ordem de Lena, descrito como o local de maior presença de degenerados de toda Tagmar. É governado por Barões.",
+   "campos": {
+    "Governante": "Os Barões de Porto Livre",
+    "Conhecida por": "Maior presença de degenerados de Tagmar"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Barões de Porto Livre",
+   "tipo": "organizacao",
+   "aliases": [
+    "Barões"
+   ],
+   "resumo": "Líderes de Porto Livre, assíduos frequentadores do Jardim das Rosas e seus maiores mantenedores e benfeitores. Mercenários a seu serviço guardam o segredo da localização da sede.",
+   "campos": {
+    "Objetivo": "Proteger e sustentar a Ordem de Lena"
+   },
+   "paginas": [
+    63
+   ]
+  },
+  {
+   "nome": "Azanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Pequeno ducado, não um reino, cujos moradores são fervorosos seguidores de Crizagom. É provavelmente a única capital sem grande templo da Ordem de Lena.",
+   "campos": {
+    "Governo": "Ducado",
+    "Religião": "Crizagom"
+   },
+   "paginas": [
+    63
+   ]
+  },
+  {
+   "nome": "Crizagom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade fervorosamente seguida pelos moradores de Azanti.",
+   "campos": {
+    "Seguidores": "Moradores de Azanti"
+   },
+   "paginas": [
+    63
+   ]
+  },
+  {
+   "nome": "Alexia",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo Sacerdotisa de Lena, ruiva de olhos azuis com 31 anos, dita de raízes em Filanti. Lidera a Ordem com Jarek há mais de cinco anos; é famosa pela voz sedutora.",
+   "campos": {
+    "Profissão": "Sacerdotisa de Lena",
+    "Cargo": "Sumo Sacerdotisa, uma d'Os Amantes",
+    "Idade": "31 anos"
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Jarek",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo Sacerdote de Lena, de 42 anos, pele muito negra, olhos verdes e físico avantajado. Lidera a Ordem com Alexia há mais de cinco anos.",
+   "campos": {
+    "Profissão": "Sacerdote de Lena",
+    "Cargo": "Sumo Sacerdote, um d'Os Amantes",
+    "Idade": "42 anos"
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino citado como possível origem de Alexia, líder da Ordem de Lena.",
+   "campos": {},
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "A Seita"
+   ],
+   "resumo": "Culto demoníaco combatido por várias ordens sacerdotais; a guerra contra ela e a invasão demoníaca devastaram Tagmar.",
+   "campos": {},
+   "paginas": [
+    62,
+    67
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Lena",
+   "para": "Ordem de Lena",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Lena",
+   "para": "O Jardim das Rosas",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "O Jardim das Rosas",
+   "para": "Porto Livre",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Alina",
+   "para": "Ordem de Lena",
+   "tipo": "criou"
+  },
+  {
+   "de": "Alina",
+   "para": "O Jardim das Rosas",
+   "tipo": "criou"
+  },
+  {
+   "de": "Alina",
+   "para": "Lena",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Jarek",
+   "para": "Ordem de Lena",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Alexia",
+   "para": "Ordem de Lena",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Jarek",
+   "para": "Ordem de Lena",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Alexia",
+   "para": "Ordem de Lena",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Alexia",
+   "para": "Filanti",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Cariel",
+   "para": "Ordem de Lena",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Cariel",
+   "para": "Lena",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Tamira",
+   "para": "Cariel",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cariel",
+   "para": "Lago da Espuma",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Barões de Porto Livre",
+   "para": "Porto Livre",
+   "tipo": "governa"
+  },
+  {
+   "de": "Barões de Porto Livre",
+   "para": "Ordem de Lena",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Azanti",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Lena",
+   "para": "Azanti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cajados dos Mares",
+   "para": "Ordem da Deusa dos Mares",
+   "tipo": "pertence_a"
+  }
+ ]
+}

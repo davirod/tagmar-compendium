@@ -1,0 +1,1043 @@
+{
+ "livro": "021",
+ "paginas": [
+  32,
+  55
+ ],
+ "entidades": [
+  {
+   "nome": "Animais",
+   "tipo": "criatura",
+   "aliases": [
+    "Animais Domésticos",
+    "Animais Selvagens"
+   ],
+   "resumo": "Categoria do Livro de Criaturas (capítulo 6.1) que reúne os animais comuns do mundo de Tagmar, de aves e felinos a baleias e elefantes, com versões domésticas, selvagens e treinadas de guerra quando existem.",
+   "campos": {},
+   "paginas": [
+    32
+   ]
+  },
+  {
+   "nome": "Águia",
+   "tipo": "criatura",
+   "aliases": [
+    "Águias"
+   ],
+   "resumo": "Ave de rapina que faz ninho no topo de montanhas. Após o acasalamento o casal permanece junto por toda a vida, e cada ninho é guardado por duas águias. Tem excelente visão, muita agilidade e velocidade em voo, e pode ser domesticada com Treinar Animais (rolamento Difícil, uma tentativa a cada 3 meses).",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Solitário",
+    "Habitat": "Montanhas",
+    "Estágio": "3",
+    "Energia física (EF)": "4",
+    "Energia heroica (EH)": "36",
+    "Defesa": "L4",
+    "Ataques": "Bicada, Garras",
+    "Habilidades": "Usar os Sentidos(16)",
+    "Técnicas de Combate": "Ataque Oportuno(6), Carga Aérea(7), Esquiva(7), Imprevisibilidade(6)",
+    "Atributos": "INT(i), AUR(0), CAR(1), FOR(0), FIS(0), AGI(4), PER(3)",
+    "Peso e altura": "4 kg, 0,8 m, envergadura 2 m",
+    "Valores": "Bicada L8/M6/P2, dano 4/3/2/1; Garras L10/M7/P4, dano 8/6/4/2; RF 3, RM 3, Moral 4, VB 60 (leitura provável da tabela)",
+    "Pontos fortes": "Excelente visão, muita agilidade e velocidade em voo."
+   },
+   "paginas": [
+    32
+   ]
+  },
+  {
+   "nome": "Avestruz",
+   "tipo": "criatura",
+   "aliases": [
+    "Avestruzes"
+   ],
+   "resumo": "Ave não voadora de grande porte, originária das Terras Selvagens, perto das Estepes Vítreas, e hoje presente também ao sul de Lar. Adapta-se melhor a desertos (pássaro-camelo para os povos do deserto), é domesticada há muito pelos herdeiros de Tindael para alimento e transporte e serve de montaria para quem pesa até 65 kg (a cavalaria rápida de Tindael a usava). Machos grandes são territoriais e agressivos, atacam com coices poderosos (as bicadas são pouco efetivas) e a época de acasalamento, de quase metade do ano, os torna imprevisíveis. Seu couro é dos mais resistentes que se conhece e a bile dissolve até pedras.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Médio (selvagens vivem em grupos de 10 a 40 aves)",
+    "Habitat": "Fazendas e pastos; desertos, estepes e montanhas ao norte e leste das Estepes Vítreas, até Uno e o sul de Lar",
+    "Comportamento": "Prefere fugir, salvo para proteger comida ou ninho; seminômade; obtém a água dos alimentos; engole terra e pedras com o alimento; ninhos comunitários de 20 a 50 ovos, chocados pelas fêmeas de dia e pelos machos à noite; gestação de cerca de 35 dias; vida de até 70 anos.",
+    "Ataques": "Bicada, Coice",
+    "Variantes": [
+     "Domesticado (Est 2, EF 25, EH 12, L3)",
+     "Selvagem (Est 3, EF 22, EH 24, L4)",
+     "Treinado de montaria ou carga (Est 4, EF 23, EH 36, L4)",
+     "Treinado de montaria de guerra (Est 5, EF 24(29), EH 50, L5)"
+    ],
+    "Habilidades": "Domesticado: Corrida(4), Usar os Sentidos(4). Selvagem: Corrida(8), Usar os Sentidos(5). Treinado: Corrida(10), Usar os Sentidos(6). Montaria de guerra: Corrida(12), Usar os Sentidos(9)",
+    "Técnicas de Combate": "Selvagem: Carga(4), Esquiva(7), Imprevisibilidade(4). Treinado: Carga(6), Esquiva(8), Imprevisibilidade(5)",
+    "Atributos": "Domesticado INT(i) AUR(0) CAR(0) FOR(2) FIS(1) AGI(3) PER(1); Selvagem CAR(2) AGI(4); Treinado FIS(2) AGI(4); Guerra CAR(1) FOR(4) FIS(3) AGI(5) PER(2)",
+    "Peso e altura": "Domesticado 150 kg, 1,8 a 2,7 m; Selvagem e treinado 120 kg, 2 a 2,7 m",
+    "Pontos fortes": "Visão aguçada e alta velocidade; carrega até 130 kg quando treinado; couro muito resistente.",
+    "Pontos fracos": "Imprevisível e agressivo na época de acasalamento; filhotes criados sem bando têm dificuldade de se alimentar.",
+    "Tesouro": "Couro (muito valorizado no norte de Tagmar), carne, ovos, plumagem e bile (antídoto de venenos tipo I e II e de infecções alimentares).",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    33,
+    34
+   ]
+  },
+  {
+   "nome": "Baleia",
+   "tipo": "criatura",
+   "aliases": [
+    "Baleias",
+    "Baleia Predadora",
+    "Baleia Tagmariana"
+   ],
+   "resumo": "Grande mamífero marinho encontrado em praticamente todos os mares de Tagmar, em duas espécies. A Baleia Predadora (terror dos mares para os marinheiros de Conti e das Ilhas Independentes) mede de 9 a 18 m, pesa de 6.000 a 25.000 kg, caça em pequenos grupos organizados, ataca presas variadas e até as colossais Baleias Tagmarianas. A Baleia Tagmariana mede de 25 a 38 m, pesa de 10.000 a 45.000 kg, filtra pequenos organismos com barbatanas, é pacífica e mergulha ao ser atacada; é muito caçada por baleeiros de Conti por carne, gordura, ossos e espermacete.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Mares e oceanos",
+    "Comportamento": "Podem prender a respiração por até 20 minutos; emitem um sonar e as 'canções das baleias' para comunicação. Predadoras atacam em ataques coordenados e movidas pelo apetite; as Tagmarianas migram para águas quentes no outono para criar seu único filhote e fogem na primeira oportunidade.",
+    "Ataques": "Predadora: Cauda, Mordida. Tagmariana: Cabeçada, Cauda",
+    "Variantes": [
+     "Baleia Predadora (Est 14, EF 254, EH 182, L3)",
+     "Baleia Tagmariana (Est 16, EF 334, EH 176, L2)"
+    ],
+    "Habilidades": "Predadora: Ações Furtivas(7), Usar os Sentidos(13). Tagmariana: Usar os Sentidos(13)",
+    "Técnicas de Combate": "Predadora: Ataque Oportuno(17)",
+    "Atributos": "INT(i), AUR(0), CAR(-1), FOR(7), FIS(6), AGI(2), PER(3) (ambas)",
+    "Peso e altura": "Predadora 15500 kg; Tagmariana 27000 kg, 25 a 38 m",
+    "Valores": "VB 20 a 30 nadando",
+    "Pontos fortes": "Mordida devastadora e cauda potente; grande profundidade de mergulho.",
+    "Pontos fracos": "As Tagmarianas são pacíficas e presas fáceis; todas precisam subir à superfície para respirar.",
+    "Tesouro": "Carne, gordura, ossos e espermacete (óleo usado na iluminação das cidades).",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    35,
+    36
+   ]
+  },
+  {
+   "nome": "Búfalo",
+   "tipo": "criatura",
+   "aliases": [
+    "Búfalos",
+    "Búfalo Comum",
+    "Búfalo Lanoso"
+   ],
+   "resumo": "Bovídeo de corpo em barril, peito largo e cabeça massiva com chifres fortes, entre os animais selvagens mais perigosos e difíceis de caçar. Vive em manadas de 50 a 500 (podendo chegar a milhares); os lanosos migram no inverno para o norte da região das geleiras, passando pelo Domo de Arminus. Fêmeas defendem a cria até depois de morta. Reage a ameaças com a manobra Cerco Intimidador e líderes usam vocalizações que funcionam como a técnica Voz de Comando. Os verrogarianos acreditam ter sido agraciados por terem búfalos selvagens em seu território.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Grande (variável: pequeno ou grande)",
+    "Habitat": "Campos, planícies e pântanos (comum); regiões frias e geleiras (lanoso)",
+    "Comportamento": "Leões, onças e lobos são inimigos naturais; só atacam filhotes, idosos ou feridos. Filhotes não têm EH e EF de 15 a 30. Em carga que atinja 100% na EH ou a EF, o oponente é lançado a 8 m e derrubado. Cerco Intimidador: berros e corrida por até 3 rodadas sem atacar; oponentes fazem teste de Moral Difícil ou maior (+1 nível por 5 búfalos adultos, até Absurdo com 15 ou mais) e, depois, os búfalos correm contra eles, exigindo Acrobacia Difícil para não ser atropelado (queda, uma chifrada e 1 a 5 coices). Chamado entre mãe e filho dá à manada +4 colunas, +10 EH e Moral 12.",
+    "Ataques": "Cabeçada, Chifres, Coice",
+    "Variantes": [
+     "Búfalo Comum (Est 4, EF 64(69), EH 36, L1)",
+     "Búfalo Lanoso (Est 5, EF 68(76), EH 50, L3)"
+    ],
+    "Habilidades": "Comum: Corrida(8), Natação(9), Seguir Trilhas(6), Usar os Sentidos(6). Lanoso: Corrida(11), Natação(12), Seguir Trilhas(7), Usar os Sentidos(10)",
+    "Técnicas de Combate": "Carga de Quadrúpede(8) comum, (10) lanoso",
+    "Atributos": "Comum: INT(i) AUR(0) CAR(2) FOR(4) FIS(4) AGI(0) PER(1); Lanoso: CAR(2) FOR(5) FIS(5) AGI(1) PER(2)",
+    "Peso e altura": "Comum 900 kg; Lanoso 1000 kg; 1,5 a 2 m de altura, 2 a 3 m de comprimento",
+    "Valores": "Comum RF 8, RM 4, Moral 8, VB 25; Lanoso RF 10, RM 5, Moral 9, VB 25",
+    "Pontos fortes": "Força, combatividade e ação coordenada da manada; lanosos têm pelagem contra o frio e olfato mais forte.",
+    "Pontos fracos": "Filhotes são indefesos, sem chifres.",
+    "Tesouro": "Carne, leite, couro e pelagem; a pele de um lanoso chega a valer 2 a 3 moedas de ouro.",
+    "Nota": "Búfalos domesticados seguem a ficha do Touro. Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Camelo",
+   "tipo": "criatura",
+   "aliases": [
+    "Camelos",
+    "Dromedário"
+   ],
+   "resumo": "Animal muito forte e resistente, usado para tração ou guerra, em duas espécies: o dromedário (uma corcova) e o camelo-bactriano (duas). É excelente em combate montado, melhor ainda em seu habitat, nas terras do Império e no Deserto de Blirga, em Levânia; rumores dizem que vive ali desde que Maira lançou uma maldição na região, há cerca de 1000 anos (500 D.C.). É teimoso, mal humorado e de treinamento difícil (às vezes um ano). Ao se sentir ameaçado cospe no agressor e luta até a morte.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Médio",
+    "Habitat": "Desertos e locais quentes",
+    "Comportamento": "Anda 16 horas sem parar e até 140 km por dia por 3 a 4 dias; vive até 3 semanas sem água e 2 semanas sem comida; suporta de 50 graus a -29 graus; carrega até 450 kg. Impõe medo aos cavalos em ambientes pequenos.",
+    "Ataques": "Coice, Mordida, Patada",
+    "Variantes": [
+     "Camelo Comum (Est 3, EF 46, EH 21, M1)",
+     "Camelo de Guerra Leve (Est 4, EF 50(56), EH 36, M2)",
+     "Camelo de Guerra Pesado (Est 5, EF 55(61), EH 50, M3)"
+    ],
+    "Habilidades": "Comum: Seguir Trilhas(7), Sobrevivência(7), Usar os Sentidos(7). Guerra Leve: (8) cada. Guerra Pesado: (9) cada",
+    "Técnicas de Combate": "Guerra Leve: Carga de Quadrúpede(6), Esquiva(5), Imprevisibilidade(6). Guerra Pesado: Carga de Quadrúpede(8), Esquiva(6), Imprevisibilidade(7)",
+    "Atributos": "Comum INT(i) AUR(0) CAR(-1) FOR(4) FIS(2) AGI(1) PER(2); Guerra Leve FOR(5); Guerra Pesado FOR(5) FIS(3)",
+    "Peso e altura": "Comum 500 kg; Guerra Leve 600 kg; Guerra Pesado 700 kg, 2,75 a 2,8 m",
+    "Valores": "VB 28",
+    "Pontos fortes": "Mordida capaz de esmagar um crânio, patada que derruba seres de até o dobro do peso, esmaga o adversário no chão com o Pedestal do peito, resistência ao calor, ao frio e à falta de água.",
+    "Pontos fracos": "Teimoso e pouco obediente mesmo após treino.",
+    "Tesouro": "Leite nutritivo, carne, pelo (tendas, cobertores, roupas, cordas) e fezes secas como combustível.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    39,
+    40
+   ]
+  },
+  {
+   "nome": "Cão",
+   "tipo": "criatura",
+   "aliases": [
+    "Cães",
+    "Alão",
+    "Cão de raça"
+   ],
+   "resumo": "Existe em formas e tamanhos variados, mas o cão de raça, ou alão, é encontrado apenas em Tagmar: maior, mais forte e mais inteligente (aprende truques na metade do tempo), de até 1,5 m, com grandes mandíbulas, pelo ralo e faro melhor que o dos cães comuns. Cães comuns podem ser treinados como Guardas (Usar os Sentidos 5), Cães de Caça (Seguir Trilhas 8) ou Cães de Guerra, que atacam o adversário escolhido, recuam sob ordem e ignoram medos instintivos; cada treino leva 5 meses.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Campos, planícies e cidades",
+    "Ataques": "Mordida",
+    "Variantes": [
+     "Cão Comum (Est 1, EF 8, EH 0, L2)",
+     "Cão de raça Alão (Est 2, EF 10, EH 14, L2)"
+    ],
+    "Habilidades": "Comum: Ações Furtivas(3), Seguir Trilhas(7). Alão: Seguir Trilhas(10), Usar os Sentidos(6)",
+    "Técnicas de Combate": "Comum: Ataque Oportuno(4), Bote(1), Carga de Quadrúpede(1), Esquiva(3), Imprevisibilidade(4). Alão: Ataque Oportuno(6), Carga Aérea(4), Esquiva(4), Imprevisibilidade(6)",
+    "Atributos": "Comum INT(i) AUR(0) CAR(1) FOR(1) FIS(0) AGI(2) PER(3); Alão FOR(2) PER(4)",
+    "Peso e altura": "Comum 16 kg, 0,2 a 1,5 m; Alão 25 kg",
+    "Valores": "Comum: L4 M3 P2, dano 9/7/5/3, RF 1, RM 1, Moral 1, VB 20. Alão: L5 M4 P3, dano 10/8/6/4, RF 2, RM 2, Moral 3, VB 20",
+    "Pontos fortes": "Faro e adestrabilidade; alões treinados como Cães de Caça têm Seguir Trilhas 12."
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Cavalo",
+   "tipo": "criatura",
+   "aliases": [
+    "Cavalos",
+    "Pônei"
+   ],
+   "resumo": "Mamífero de grande porte, herbívoro e exímio corredor. Uma lenda fala de planície atrás de um aglomerado de montanhas onde vivem cavalos selvagens vermelho-sangue, maiores e mais ferozes, presentes de Crezir para Maira. Cada localidade os usa de um modo: em Eredra, instrumento de execução de condenados; em Dantsem e Verrogar, montarias de guerra da elite; Filanti tem o melhor ecossistema para criá-los. Cavalos comuns são medrosos (fogo, animais selvagens, seres fantásticos); o cavalo de guerra leve só teme criaturas sobrenaturais, e o pesado não teme nada.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Médio",
+    "Habitat": "Campos, cidades, planícies e tundras",
+    "Ataques": "Coice, Mordida, Patada",
+    "Comportamento": "Corredores correm por horas; saltadores vencem obstáculos de até 1,80 m (os demais, 1,20 m). Ao se ferirem ou ameaçarem, empinam e tentam fugir, exigindo Montar Animais do cavaleiro. Pôneis podem ser treinados como cavalos de guerra leves, mantendo suas características físicas.",
+    "Variantes": [
+     "Cavalo Comum (Est 3, EF 49, EH 24, L1)",
+     "Cavalo Selvagem (Est 3, EF 74, EH 36, L2) — os cavalos da lenda",
+     "Cavalo de Guerra Leve (Est 5, EF 57(101), EH 50, M3) — EF com Cota de Malha Completa",
+     "Cavalo de Guerra Pesado (Est 7, EF 64(128), EH 70, P3) — EF com Couraça Completa"
+    ],
+    "Técnicas de Combate": "Comum: Ataque Oportuno(4), Carga de Quadrúpede(6), Desequilibrar(8), Imprevisibilidade(4). Selvagem: (5), (8), (8), (5). Guerra Leve: Ataques múltiplos(5), Carga de Quadrúpede(8), Desequilibrar(10), Imprevisibilidade(6). Guerra Pesado: Ataque Oportuno(8), Carga de Quadrúpede(10), Defletir Ataque(8), Imprevisibilidade(8)",
+    "Atributos": "Comum INT(i) AUR(0) CAR(1) FOR(5) FIS(3) AGI(1) PER(1); Selvagem CAR(0) FOR(5) FIS(5) AGI(2) PER(2)",
+    "Peso e altura": "Comum 550 kg, 1,6 m; Selvagem 1200 kg, 2,1 m; Guerra Leve 750 kg, 1,6 m; Guerra Pesado 950 kg, 1,8 m",
+    "Valores": "VB 33 a 35 conforme a variante",
+    "Pontos fortes": "Cavalos de guerra atacam sem prejudicar o cavaleiro; o pesado é agressivo e só aceita o dono.",
+    "Pontos fracos": "Cavalos comuns são medrosos e avessos ao combate.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    42,
+    43
+   ]
+  },
+  {
+   "nome": "Cobra Constritora",
+   "tipo": "criatura",
+   "aliases": [
+    "Cobras Constritoras"
+   ],
+   "resumo": "Serpente que, ao contrário do que se diz, mesmo nos maiores exemplares não consegue engolir nada maior que um pequenino, e por isso não costuma atacar criaturas maiores sem se sentir ameaçada. Em combate se enrola no adversário; após obter 100% de dano na EH ou dar dano na EF, passa a causar 6 de dano na EF por rodada sem rolamento, e a vítima se livra com Escapar (difícil).",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Solitário",
+    "Habitat": "Florestas e bosques",
+    "Estágio": "3",
+    "Energia física (EF)": "20",
+    "Energia heroica (EH)": "36",
+    "Defesa": "L2",
+    "Ataques": "Bote",
+    "Técnicas de Combate": "Ataque Oportuno(4), Bote(3)",
+    "Atributos": "INT(i), AUR(0), CAR(-1), FOR(2), FIS(0), AGI(2), PER(1)",
+    "Peso e altura": "100 kg, 4 a 9 m de comprimento",
+    "Valores": "Bote L6 M3 P0, dano 18/14/10/6; RF 3, RM 3, Moral 4, VB 8"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Cobra Venenosa",
+   "tipo": "criatura",
+   "aliases": [
+    "Cobras Venenosas",
+    "Cobra"
+   ],
+   "resumo": "Réptil escamado carnívoro, de corpo alongado, sem membros, com língua bífida; espécies como Coral, Víbora, Urutu-Cruzeiro e Cascavéis. Sua origem é desconhecida (xamãs a ligam a lagartos ou a répteis marinhos). Vive no mundo todo exceto onde faz sempre intenso frio, com maior variedade nos trópicos. Evita animais bem maiores, ataca só se ameaçada e se camufla na vegetação. Se o bote causar dano na EF ou 100% na EH, a vítima faz Resistência Física contra o veneno.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Solitário",
+    "Habitat": "Florestas, bosques, planícies e colinas",
+    "Estágio": "1",
+    "Energia física (EF)": "2",
+    "Energia heroica (EH)": "12",
+    "Defesa": "L1",
+    "Ataques": "Mordida",
+    "Habilidades": "Ações Furtivas(3), Escalar Superfícies(1), Escapar(3), Usar os Sentidos(3)",
+    "Técnicas de Combate": "Bote(1), Esquiva(2), Imprevisibilidade(2)",
+    "Atributos": "INT(i), AUR(0), CAR(-1), FOR(0), FIS(0), AGI(1), PER(1)",
+    "Peso e altura": "1 kg, 0,5 a 2 m de comprimento",
+    "Valores": "L3 M2 P1, dano 4/3/2/1; RF 1, RM 1, Moral 1, VB 5",
+    "Magias e poderes especiais": "Veneno de três tipos de ação: proteolítica (Veneno Necrosante, Tipo I), coagulatória (Veneno Mortal, Tipo V) e neurotóxica (Veneno Paralisante, Tipo III).",
+    "Pontos fracos": "Botas de cano alto e armaduras com perneiras podem impedir a picada; se picado, Medicina pode combater o veneno."
+   },
+   "paginas": [
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "nome": "Veneno Necrosante",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Veneno Tipo I, de ação proteolítica, extraído de cobras muito perigosas (Jararaca, Urutu), viscoso para não se desgrudar das armas. Só funciona injetado na corrente sanguínea, por dano na EF ou golpe de 100% na EH com arma de corte ou perfuração embebida; para produzi-lo é preciso uma dose de veneno natural.",
+   "campos": {
+    "Tipo": "Veneno injetável (Tipo I)",
+    "Poderes": "Força de Ataque 3. Se a vítima passa na RF: dor progressiva e -1 coluna em testes físicos por 24 horas. Se falha: inchaço e manchas (-2 colunas), depois bolhas e febre alta (-3 colunas); em cerca de 12 horas, sem antídoto, a área necrosa e deve ser removida com Medicina (dificuldade a definir pelo Mestre).",
+    "Duração do efeito": "Variável"
+   },
+   "paginas": [
+    45
+   ]
+  },
+  {
+   "nome": "Veneno Mortal",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Veneno Tipo V, de ação coagulatória, extraído de cobras muito perigosas (Cascavéis), viscoso para aderir às armas. Só funciona injetado, por dano na EF ou golpe de 100% na EH com arma de corte ou perfuração embebida; exige uma dose de veneno natural para ser produzido.",
+   "campos": {
+    "Tipo": "Veneno injetável (Tipo V)",
+    "Poderes": "Força de Ataque 15. Se a vítima passa na RF, os efeitos demoram 2 horas para começar. Se falha: após 30 minutos, dores musculares (principalmente na nuca), perda de visão parcial (dado par) ou total (dado ímpar) e possível vômito; morre em 6 horas sem antídoto. Redutor de -2 colunas em qualquer atividade por hora sob o veneno.",
+    "Duração do efeito": "4 a 6 horas"
+   },
+   "paginas": [
+    45
+   ]
+  },
+  {
+   "nome": "Veneno Paralisante",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Veneno Tipo III, de ação neurotóxica, extraído de cobras ou escorpiões (para produzi-lo é preciso veneno de escorpião laranja ou similar), viscoso para aderir às armas. Só funciona injetado por dano na EF ou golpe de 100% na EH com arma de corte ou perfuração.",
+   "campos": {
+    "Tipo": "Veneno injetável (Tipo III)",
+    "Poderes": "Força de Ataque 8. Se a vítima passa na resistência: grande dor e -1 coluna até limpar o ferimento com Medicina Fácil (risco de infecção após 24 h). Se falha: -4 colunas em qualquer teste, exceto resistência, por 1 hora; depois -1 coluna até tratar o ferimento (risco de infecção após 12 h).",
+    "Duração do efeito": "1 hora, com efeitos colaterais"
+   },
+   "paginas": [
+    45,
+    46
+   ]
+  },
+  {
+   "nome": "Coruja",
+   "tipo": "criatura",
+   "aliases": [
+    "Corujas"
+   ],
+   "resumo": "Ave de rapina que simboliza sabedoria e mistério para uns povos e mau augúrio para outros. Há muitas espécies, de cores que a camuflam. Sua penugem permite voo silencioso, a visão é ampla e apurada, gira a cabeça até 270 graus e tem visão noturna parcial; a audição localiza uma fonte sonora com precisão. De temperamento calmo, discreto e tímido, afugenta inimigos mais que luta. Fica mansa se criada desde filhote e vive de 15 a 20 anos.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Solitário ou Grupo Pequeno",
+    "Habitat": "Qualquer um",
+    "Estágio": "1",
+    "Energia física (EF)": "3",
+    "Defesa": "L3",
+    "Ataques": "Bicada, Garras",
+    "Habilidades": "Ações Furtivas(7), Seguir Trilhas(9), Usar os Sentidos(9)",
+    "Técnicas de Combate": "Ataque Oportuno(5), Bote(1), Carga Aérea(4), Esquiva(4), Imprevisibilidade(5)",
+    "Atributos": "INT(i), AUR(0), CAR(0), FOR(-2), FIS(-1), AGI(3), PER(4)",
+    "Peso e altura": "5 kg, 0,75 m, envergadura 2 m",
+    "Valores": "VB 50 voando e 5 andando (leitura provável)",
+    "Magias e poderes especiais": "Menos um nível de dificuldade em Ações Furtivas em voo; menos um nível em Examinar (visão); menos dois níveis em Examinar (audição); visão noturna parcial.",
+    "Pontos fortes": "Voo silencioso, visão e audição apuradas.",
+    "Pontos fracos": "Pouca força para ferir criaturas de porte médio a grande.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    47,
+    48
+   ]
+  },
+  {
+   "nome": "Corvo",
+   "tipo": "criatura",
+   "aliases": [
+    "Corvos"
+   ],
+   "resumo": "Ave atraída por objetos coloridos e brilhantes, que costuma colecionar. Capturado jovem, pode ser domesticado e ensinado a imitar ruídos, palavras e frases, como os papagaios. Tem visão aguçada e voo ágil, embora não muito veloz.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Planícies temperadas",
+    "Estágio": "1",
+    "Energia física (EF)": "2",
+    "Energia heroica (EH)": "5",
+    "Defesa": "L1",
+    "Ataques": "Bicada, Garras",
+    "Habilidades": "Acrobacias(5), Arte(1), Usar os Sentidos(6)",
+    "Técnicas de Combate": "Ataque Oportuno(3), Carga Aérea(2), Esquiva(2), Imprevisibilidade(3)",
+    "Atributos": "INT(i), AUR(0), CAR(0), FOR(-1), FIS(0), AGI(1), PER(2)",
+    "Peso e altura": "2 kg, 0,15 a 0,3 m",
+    "Valores": "VB 30"
+   },
+   "paginas": [
+    48
+   ]
+  },
+  {
+   "nome": "Crocodilo",
+   "tipo": "criatura",
+   "aliases": [
+    "Crocodilos"
+   ],
+   "resumo": "Grande réptil carnívoro de 3 a mais de 7 m, com placas córneas, cauda poderosa e dentes ferozes. Espreita imóvel em lamaçais ou águas turvas, com olhos e narinas salientes e camuflagem escura. Ao ferir a EF, agarra a vítima e a arrasta ao fundo com movimento rotatório: além do dano, a vítima disputa Força contra o Crocodilo (Força 3), e no fundo, se falhar em Resistência Física contra força de ataque 6, perde a consciência; pode usar Escapar (muito difícil) para se livrar e sofre 7 de dano automático na EF por rodada enquanto agarrada. Acuado ou protegendo o ninho, ganha +4 em todos os ataques.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Rios, pântanos, lagos e mangues de águas turvas",
+    "Estágio": "5",
+    "Energia física (EF)": "64",
+    "Energia heroica (EH)": "40",
+    "Defesa": "M2",
+    "Ataques": "Cauda, Mordida",
+    "Técnicas de Combate": "Ataque Oportuno(5), Bote(5), Prender(muito difícil)",
+    "Atributos": "INT(i), AUR(0), CAR(0), FOR(4), FIS(1), AGI(2), PER(0)",
+    "Peso e altura": "1000 kg, 3 a 7 m de comprimento",
+    "Valores": "VB 25 andando (valor de natação ilegível na tabela)",
+    "Tesouro": "Não acumula tesouros, mas a pele vale grandes quantias no comércio das grandes cidades.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Dentes de Sabre",
+   "tipo": "criatura",
+   "aliases": [
+    "Dente de Sabre",
+    "Dentes-de-sabre"
+   ],
+   "resumo": "Felino que lembra um tigre marrom de cabeça achatada, longos dentes de cerca de 30 cm em forma de sabre, patas da frente mais curtas e cauda pequena. Com ossos flexíveis, escala montanhas; faro e audição como os do lobo. Vive sozinho, salvo no período reprodutivo, quando forma grupos de macho, fêmea e até três crias. Caça de tocaia, entre arbustos ou no alto de penhascos, e seu bote é um salto de até 5 m com as duas garras, equivalente a um ataque de carga. Pode atacar mordendo, com uma garra ou com as duas (cada ataque com -25% de dano nesse caso).",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Terras Selvagens, entre a muralha de Goguistá e os mangues",
+    "Estágio": "9",
+    "Energia física (EF)": "48",
+    "Energia heroica (EH)": "81",
+    "Defesa": "L4",
+    "Ataques": "Garras, Mordida",
+    "Técnicas de Combate": "Ataque Oportuno(11), Bote(9), Carga de Quadrúpede(11), Esquiva(13), Imprevisibilidade(11)",
+    "Atributos": "INT(i), AUR(0), CAR(-1), FOR(6), FIS(2), AGI(4), PER(2)",
+    "Peso e altura": "550 kg, 1,5 a 1,8 m, 3 m de comprimento",
+    "Valores": "RF 11, RM 9, Moral 16, VB 25 (leitura provável)",
+    "Tesouro": "O par de dentes vale de 2 a 3 moedas de ouro nos principais mercados.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Elefante",
+   "tipo": "criatura",
+   "aliases": [
+    "Elefantes",
+    "Elefante de Guerra"
+   ],
+   "resumo": "Grande herbívoro cinzento, de orelhas volumosas, presas de marfim de até 3 m e tromba flexível. Vive em grupos de até mais de 100, conduzidos pela fêmea mais velha e mais forte, que se sacrifica atacando primeiro; é temido por destruir tudo no caminho. Em combate usa carga devastadora (+8 colunas), pisoteia caídos e empala com as presas; ao ferir a EF com a tromba, imobiliza o adversário, o arremessa e tenta transpassá-lo na queda (+5 na coluna das presas). Capturado até 5 meses de vida, pode ser treinado como Elefante de Guerra, com armadura leve, ponteiras de aço (+3 de dano) e torres de madeira para até 3 soldados além do condutor.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Grande",
+    "Habitat": "Florestas, campos e savanas",
+    "Ataques": "Patada, Presa, Tromba",
+    "Comportamento": "Defendendo um filhote: +5 em todas as colunas de resolução, +20 EH, Moral 20, atacantes são 'inimigo odiado' no teste de Moral, e é comum entrarem em Fúria.",
+    "Variantes": [
+     "Elefante Comum (Est 7, EF 145, EH 77, M0)",
+     "Elefante de Guerra (Est 9, EF 146, EH 108, P1)"
+    ],
+    "Habilidades": "Comum: Natação(7), Usar os Sentidos(8)",
+    "Técnicas de Combate": "Comum: Carga de Quadrúpede(11), Fúria(8). Guerra: Carga de Quadrúpede(14), Fúria(11)",
+    "Atributos": "Comum INT(i) AUR(0) CAR(0) FOR(6) FIS(4) AGI(0) PER(1); Guerra FOR(5) FIS(5) AGI(1) PER(2)",
+    "Peso e altura": "5000 kg; Comum 3 m de altura, 6 m de comprimento; Guerra 4 m, 8 m",
+    "Valores": "VB 18",
+    "Pontos fortes": "Fúria lendária, força extraordinária e inteligência quase racional.",
+    "Tesouro": "Filhotes valem até 20 moedas de ouro nos grandes centros comerciais.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    51,
+    52
+   ]
+  },
+  {
+   "nome": "Falcão",
+   "tipo": "criatura",
+   "aliases": [
+    "Falcões"
+   ],
+   "resumo": "Ave de rapina que faz ninhos em locais altos, como cavidades nas rochas. Pode ser treinada com Lidar com Animais (rolamento Difícil, cada tentativa leva 3 meses). Tem excelente agilidade e soberba velocidade em voo.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Solitário",
+    "Habitat": "Colinas e montanhas",
+    "Estágio": "1",
+    "Energia física (EF)": "2",
+    "Energia heroica (EH)": "12",
+    "Defesa": "L4",
+    "Ataques": "Bicada, Garras",
+    "Habilidades": "Usar os Sentidos(15)",
+    "Técnicas de Combate": "Ataque Oportuno(3), Bote(1), Carga Aérea(5), Esquiva(5), Imprevisibilidade(3)",
+    "Atributos": "INT(i), AUR(0), CAR(0), FOR(-1), FIS(0), AGI(4), PER(2)",
+    "Peso e altura": "1 kg, 0,3 m, envergadura 1 m",
+    "Valores": "VB 80"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Gato",
+   "tipo": "criatura",
+   "aliases": [
+    "Gatos"
+   ],
+   "resumo": "Felino valioso para magos e rastreadores como companheiro e ajudante: tem grande variedade de Habilidades, é muito inteligente e aprende truques complexos, como abrir portas ou apanhar objetos. Tem audição apurada e visão noturna invejável, e não sofre os ajustes de escuridão parcial ao lutar nessas condições.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Solitário ou Grupo Pequeno",
+    "Habitat": "Qualquer um",
+    "Estágio": "1",
+    "Energia física (EF)": "2",
+    "Energia heroica (EH)": "5",
+    "Defesa": "L4",
+    "Ataques": "Mordida",
+    "Habilidades": "Ações Furtivas(11), Acrobacias(11), Escalar Superfícies(4), Usar os Sentidos(7)",
+    "Técnicas de Combate": "Ataque Oportuno(5), Bote(1), Carga de Quadrúpede(1), Esquiva(5), Imprevisibilidade(5)",
+    "Atributos": "INT(i), AUR(0), CAR(1), FOR(-1), FIS(0), AGI(4), PER(4)",
+    "Peso e altura": "1 kg, 0,15 a 0,25 m",
+    "Valores": "L6 M5 P4, dano 3/2/1/0; RF 1, RM 1, Moral 1, VB 20"
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Gorila",
+   "tipo": "criatura",
+   "aliases": [
+    "Gorilas",
+    "Gorila Comum",
+    "Gorila das Montanhas",
+    "Gorila Élfico"
+   ],
+   "resumo": "Poderoso humanoide de grande fúria e força, entre os animais selvagens mais difíceis de enfrentar: forte, rápido, feroz e inteligente, nunca cai duas vezes na mesma armadilha e guarda o cheiro de um caçador por meses. Prefere uma corrida curta para bater com os punhos, usando a força da carga; raramente morde. Vive em grupos de 12 a 40, com um macho dominante e um harém de fêmeas. Pacífico se deixado em paz. Há três espécies em Tagmar: o Gorila Comum (trópicos, até 250 kg e 2 m, o menos inteligente), o Gorila das Montanhas (Gorila Élfico, o mais inteligente dos primatas, nas florestas temperadas de Âmien, Lar e Ludgrim, usa ferramentas simples e entende sinais e alguns sons de Malês) e o Gorila Gigante (tratado entre os Animais Gigantes).",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Médio",
+    "Habitat": "Florestas tropicais e temperadas",
+    "Ataques": "Mordida, Punhos",
+    "Comportamento": "Sentimentais, com rostos expressivos que geram empatia com raças inteligentes.",
+    "Variantes": [
+     "Gorila Comum (Est 6, EF 34, EH 48, M3)",
+     "Gorila das Montanhas (Est 7, EF 34, EH 56, M3)"
+    ],
+    "Habilidades": "Comum: Fúria(8). Montanhas: Acrobacias(9), Escalar Superfícies(14), Seguir Trilhas(11), Trabalhos Manuais(4)",
+    "Técnicas de Combate": "Comum: Carga(9), Fúria(8). Montanhas: Carga(10), Fúria(10)",
+    "Atributos": "Comum INT(0) AUR(0) CAR(1) FOR(6) FIS(3) AGI(3) PER(2); Montanhas INT(1) PER(3)",
+    "Peso e altura": "250 kg, 2,2 m",
+    "Valores": "VB 20; Punhos L10 M9 P8, dano 22/18/14/10 (leitura provável)",
+    "Pontos fortes": "Braços que erguem até duas toneladas; inteligência e memória.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "nome": "Rei dos Gorilas",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Símio lendário, inteligente e nobre, que segundo as vilas de meio-elfos de Ludgrim governa todos os gorilas das florestas de Ludgrim até Âmien, habita ruínas élficas no coração de Ludgrim e pode conceder inteligência a qualquer animal selvagem. Uma variação diz que seria um Sacerdote de Maira Nil; outros o chamam pai de todos os Rastreadores e Guardião mais velho e sábio do Mundo Conhecido.",
+   "campos": {
+    "Onde está": "Ruínas élficas no coração de Ludgrim (lenda)",
+    "Segredo": "Existência não confirmada; é uma lenda das vilas de meio-elfos."
+   },
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "nome": "Terras Selvagens",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região onde se origina o avestruz e vivem criaturas como o Dentes de Sabre; citada como próxima da geleira e do Império.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Estepes Vítreas",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região das Terras Selvagens onde se originam os avestruzes.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Muro",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Montanhas que o avestruz atravessou, vindo das Estepes Vítreas para o sul de Lar; seus povos chamam gulosos de 'estômago de avestruz'.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Cadeia Ergoniana",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Cadeia de montanhas a leste das Estepes Vítreas, entre as quais e o Muro vivem avestruzes.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Uno",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Terra alcançada pelas populações de avestruz ao norte e leste das Estepes Vítreas.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Lar",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região (floresta élfica) onde vivem avestruzes ao sul e onde habitam gorilas das montanhas; alguns elfos rastreadores usam avestruzes como montaria.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Tindael",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Antigo reino cuja cavalaria rápida usava avestruzes como montaria antes de seu declínio; seus herdeiros domesticaram o animal.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Deserto de Blirga",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Deserto em Levânia, a oeste do Mundo Conhecido, onde vivem camelos desde a maldição que Maira teria lançado há cerca de 1000 anos.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Levânia",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Terra a oeste do Mundo Conhecido onde fica o Deserto de Blirga.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade citada no Livro de Criaturas: teria lançado uma maldição que deu origem ao Deserto de Blirga e recebeu os cavalos vermelho-sangue como presente de Crezir, segundo a lenda.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade que, segundo a lenda, deu a Maira os cavalos selvagens vermelho-sangue.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Eredra",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino onde cavalos são usados como instrumentos de morte de condenados e onde um jovem teria enfrentado sozinho um búfalo numa arena.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Dantsem",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Local onde cavalos servem de montarias de guerra da elite.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Local onde cavalos são montarias de guerra da elite e cujos habitantes, os verrogarianos, creem ter sido agraciados com rebanhos selvagens de búfalos.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino que tem o melhor ecossistema para a criação de cavalos.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Conti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Terra cujos marinheiros temem a Baleia Predadora e cujos baleeiros caçam a Baleia Tagmariana.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Domo de Arminus",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Lugar pelo qual passam, ao norte da região das geleiras, as manadas migrantes de búfalos lanosos.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Âmien",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Floresta onde vivem os Gorilas das Montanhas.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região de florestas com vilas de meio-elfos, terra dos Gorilas das Montanhas e, na lenda, do Rei dos Gorilas.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Muralha de Goguistá",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Muralha que marca o limite oeste da região das Terras Selvagens onde vive o Dentes de Sabre.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Elfo Florestal",
+   "tipo": "raca",
+   "aliases": [],
+   "resumo": "Elfo das florestas, que conhece os Gorilas das Montanhas.",
+   "campos": {},
+   "paginas": []
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Águia",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Avestruz",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Avestruz",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Avestruz",
+   "para": "Estepes Vítreas",
+   "tipo": "habita"
+  },
+  {
+   "de": "Avestruz",
+   "para": "Lar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Avestruz",
+   "para": "Uno",
+   "tipo": "habita"
+  },
+  {
+   "de": "Avestruz",
+   "para": "Tindael",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Baleia",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Baleia",
+   "para": "Conti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Baleia",
+   "para": "Ilhas Independentes",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Búfalo",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Búfalo",
+   "para": "Domo de Arminus",
+   "tipo": "habita"
+  },
+  {
+   "de": "Búfalo",
+   "para": "Leão",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Búfalo",
+   "para": "Onça Pintada",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Búfalo",
+   "para": "Lobo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Búfalo",
+   "para": "Verrogar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Búfalo",
+   "para": "Touro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Camelo",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Camelo",
+   "para": "Império",
+   "tipo": "habita"
+  },
+  {
+   "de": "Camelo",
+   "para": "Deserto de Blirga",
+   "tipo": "habita"
+  },
+  {
+   "de": "Camelo",
+   "para": "Maira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cão",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Cavalo",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Cavalo",
+   "para": "Filanti",
+   "tipo": "habita"
+  },
+  {
+   "de": "Cavalo",
+   "para": "Crezir",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cavalo",
+   "para": "Maira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cavalo",
+   "para": "Eredra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cavalo",
+   "para": "Dantsem",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cavalo",
+   "para": "Verrogar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cobra Constritora",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Cobra Venenosa",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Cobra Venenosa",
+   "para": "Veneno Necrosante",
+   "tipo": "usa"
+  },
+  {
+   "de": "Cobra Venenosa",
+   "para": "Veneno Mortal",
+   "tipo": "usa"
+  },
+  {
+   "de": "Cobra Venenosa",
+   "para": "Veneno Paralisante",
+   "tipo": "usa"
+  },
+  {
+   "de": "Coruja",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Corvo",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Crocodilo",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Crocodilo",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dentes de Sabre",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dentes de Sabre",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dentes de Sabre",
+   "para": "Muralha de Goguistá",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dentes de Sabre",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Elefante",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Falcão",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Gato",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Gorila",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Gorila",
+   "para": "Âmien",
+   "tipo": "habita"
+  },
+  {
+   "de": "Gorila",
+   "para": "Lar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Gorila",
+   "para": "Ludgrim",
+   "tipo": "habita"
+  },
+  {
+   "de": "Gorila",
+   "para": "Rei dos Gorilas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Gorila",
+   "para": "Elfo Florestal",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Gorila",
+   "para": "Gorila Gigante",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Rei dos Gorilas",
+   "para": "Ludgrim",
+   "tipo": "habita"
+  },
+  {
+   "de": "Rei dos Gorilas",
+   "para": "Gorila",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Estepes Vítreas",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Deserto de Blirga",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Muralha de Goguistá",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  }
+ ]
+}

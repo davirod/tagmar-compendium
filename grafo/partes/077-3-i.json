@@ -1,0 +1,485 @@
+{
+ "livro": "077",
+ "paginas": [
+  216,
+  220
+ ],
+ "entidades": [
+  {
+   "nome": "Ficha de Personagem",
+   "tipo": "conceito",
+   "resumo": "Folha do personagem com os campos: Características (Nome, Profissão e Raça, Deus, Estágio, Experiência, Idade, Altura/Peso), Atributos Primários, Atributos Secundários, Habilidades por grupo, Magia, Combate, Pertences e Pontos Acumulados.",
+   "campos": {
+    "Campos": {
+     "Atributos Primários": [
+      "Aura",
+      "Agilidade",
+      "Carisma",
+      "Físico",
+      "Força",
+      "Intelecto",
+      "Percepção"
+     ],
+     "Atributos Secundários": [
+      "Resistência Física",
+      "Resistência à Magia",
+      "Velocidade Básica"
+     ],
+     "Grupos de Habilidades": [
+      "Profissional (Agricultura, Carpintaria, Engenharia, Operações de Cerco, Náutica, Trabalho em Metal, Trabalhos Manuais)",
+      "Subterfúgio (Ações Furtivas, Códigos, Destravar Fechaduras, Enganação, Escapar, Furtar Objetos, Jogatina)",
+      "Manobra (Acrobacias, Aplicar Esforço, Corrida, Escalar Superfícies, Malabarismo, Montar Animais, Natação)",
+      "Influência (Arte, Empatia, Etiqueta, Extrair Informação, Liderança, Negociação, Persuasão)",
+      "Conhecimento (Escrita, Língua, Medicina, Misticismo, Religião, Sabedoria, Venefício)",
+      "Geral (Lidar com Animais, Manusear Armadilhas, Navegação, Seguir Trilhas, Sensitividade, Sobrevivência, Usar os Sentidos)"
+     ],
+     "Magia": "Nível, FA e Karma",
+     "Combate": "colunas L, M, P (0 a 8) e Dano (25/50/75/100%), Técnicas de Combate (Nível, FA), armas secundárias, alcance, equipamento de defesa/absorção, defesa ativa e passiva, EF e EH, grupos de armas (CD, CL, CLD, EL, CmE, CmM, EM, PmA, PmL, PpB, PpA, CpE, CpM, EP, PP)",
+     "Pontos Acumulados": "Atributos, Habilidades, Combate, Técnicas, Magias e Caracterizações"
+    }
+   },
+   "paginas": [
+    216
+   ]
+  },
+  {
+   "nome": "Tabela de Teste de Resistência",
+   "tipo": "regra",
+   "resumo": "Tabela que cruza a Força do Ataque (colunas, 1 a 20) com a Força de Defesa (linhas, -2 a 20) e dá um número de 2 a 20; o defensor joga 1d20 e resiste se tirar esse valor ou mais. Vale para Resistência Física e à Magia.",
+   "campos": {
+    "Como funciona": "Veja Ataques Mágicos Diretos e Resistência à Magia e Testes de Resistência.",
+    "Valores": {
+     "Valor na coluna de Força do Ataque 1, por Força de Defesa": {
+      "-2": 14,
+      "-1": 13,
+      "0": 12,
+      "1": 11,
+      "2": 10,
+      "3": 9,
+      "4": 8,
+      "5": 7,
+      "6": 7,
+      "7": 6,
+      "8": 6,
+      "9": 5,
+      "10": 5,
+      "11": 4,
+      "12": 4,
+      "13": 3,
+      "14": 3,
+      "15 a 20": 3
+     },
+     "Linha de Força de Defesa 0 (FA 1 a 13)": "12 13 14 15 15 16 16 17 17 18 18 19 19",
+     "Linha de Força de Defesa 3 (FA 1 a 16)": "9 10 11 12 13 14 15 15 16 16 17 17 18 18 19 19"
+    },
+    "Nota": "A tabela chegou embaralhada na conversão do PDF (sobretudo as linhas de Força de Defesa altas); só a coluna da Força do Ataque 1 e as linhas 0 e 3 foram reconstruídas, com o padrão de aumento de 1 ponto a cada coluna alternando com 0. As demais células não foram registradas."
+   },
+   "paginas": [
+    217
+   ]
+  },
+  {
+   "nome": "Tabela de Atenuação de Queda",
+   "tipo": "regra",
+   "resumo": "Tabela usada em quedas: a cor do dado altera a distância considerada na queda.",
+   "campos": {
+    "Valores": {
+     "Verde": "+2 metros",
+     "Branco": "nada",
+     "Amarelo": "-2 metros",
+     "Laranja": "-4 metros",
+     "Vermelho": "-6 metros",
+     "Azul": "-8 metros",
+     "Cinza": "-10 metros",
+     "Dano por queda": "1 na EF a cada 2 metros; -2 metros se a queda for intencional"
+    }
+   },
+   "paginas": [
+    217
+   ]
+  },
+  {
+   "nome": "Tabela de Críticos de Quedas",
+   "tipo": "regra",
+   "resumo": "Efeito crítico da queda conforme a altura.",
+   "campos": {
+    "Valores": {
+     "Menos de 4 m": "nenhum crítico",
+     "4 a 7 m": "torção de um pé, manca por dois dias",
+     "8 a 11 m": "quebra um braço (sorteie qual), cura em três semanas",
+     "12 a 15 m": "quebra uma perna (sorteie qual), cura em um mês",
+     "16 a 19 m": "quebra as duas pernas, um mês de cama",
+     "20 a 24 m": "quebra uma perna e um braço, inconsciente por uma hora",
+     "25 a 29 m": "hemorragia interna: cura por magia ou morre em um dia",
+     "30 a 34 m": "quebra da bacia, inconsciente por 3 dias, cura em 6 meses",
+     "35 a 39 m": "paraplégico",
+     "40 a 50 m": "tetraplégico",
+     "Mais de 50 m": "morte instantânea"
+    },
+    "Nota": "Resultados associados às alturas pela ordem das duas colunas (11 faixas para 11 resultados)."
+   },
+   "paginas": [
+    217
+   ]
+  },
+  {
+   "nome": "Tabela de Recuperação",
+   "tipo": "regra",
+   "resumo": "Ritmo de recuperação de EF, EH e Karma.",
+   "campos": {
+    "Valores": {
+     "EF": "1 ponto por dia (se EF > 0), descansando ou com esforços leves",
+     "EH": "2 pontos por hora dormindo; 1 ponto por hora descansando ou com esforço leve",
+     "Karma com o Focus": "1 ponto a cada 4 horas ininterruptas de descanso; 100% com 8 horas de sono; 50% com 4 horas de sono",
+     "Karma sem o Focus": "Ritual de Recuperação, de 12 horas ininterruptas: recupera 2 de Karma e causa 4 de dano na EF"
+    },
+    "Como funciona": "Recuperação de outras quantidades ou com EF <= 0 só com a Habilidade Medicina ou magias de cura. Esforço pesado impede a recuperação de EF ou EH, exceto por magia."
+   },
+   "paginas": [
+    217
+   ]
+  },
+  {
+   "nome": "Tabela de Críticos",
+   "tipo": "regra",
+   "resumo": "Tabelas de efeito crítico por tipo de dano e cor/percentual do dano: corte, esmagamento, penetração, garras/mordida, magia, falha crítica e combate desarmado, mais colunas para criaturas muito pesadas. Efeitos variam de ajustes de -2 a -5 a desarme, paralisia, inconsciência, mutilação e morte instantânea.",
+   "campos": {
+    "Valores": {
+     "Corte (100%)": "o oponente é decapitado",
+     "Esmagamento (100%)": "afundamento torácico destrói os pulmões",
+     "Penetração (100%)": "golpe perfura o coração",
+     "Garras/Mordida (100%)": "a força do golpe rasga a carótida",
+     "Magia (100%)": "impacto total da magia mata o adversário",
+     "Magia (25%)": "magia evocada com maestria: economiza 1 de Karma ou dá +2 na FA",
+     "Falha": "um golpe ruim que erra o adversário; as falhas piores causam descontrole (-3/-4 nas rodadas seguintes), ataque precipitado (25% de dano em si mesmo), ataque desastroso (50% de dano em si mesmo), tropeção que impede o próximo ataque ou ataque no companheiro mais próximo",
+     "Combate desarmado e criaturas pesadas": "colunas por peso do atacante (10 a 50 vezes, acima de 50 vezes): 100% paralisa, mata ou nocauteia por 1 hora ou meia hora; níveis menores impõem ajustes de -3 a -5 por rodadas e redução da velocidade base"
+    },
+    "Nota": "A tabela chegou embaralhada; só as entradas de topo (100%) e alguns resultados identificáveis foram registrados, sem associar cada linha de 75/50/25% às cores."
+   },
+   "paginas": [
+    218
+   ]
+  },
+  {
+   "nome": "Tabelas de Críticos Opcionais",
+   "tipo": "regra",
+   "resumo": "Tabelas opcionais de crítico por arma leve, média e pesada, para corte, penetração e esmagamento, mais detalhadas.",
+   "campos": {
+    "Valores": {
+     "Corte, 100%": "Leve: corte na carótida, morte em 2 turnos, sem magia ou milagre que estanque; Médio: golpe certeiro no meio da testa, morte instantânea; Pesado: o oponente é cortado ao meio",
+     "Penetração, 100%": "Leve: flechada certeira no coração ou flecha que atravessa a garganta; Médio: golpe perfura o coração ou o olho alcançando o cérebro; Pesado: a arma empala o adversário, que morre na hora",
+     "Esmagamento, 100%": "Leve: pancada na cabeça mata em duas rodadas, sem cura; Médio: parte o elmo e causa afundamento craniano fatal; Pesado: afundamento torácico destrói a ossatura e mata na hora"
+    },
+    "Nota": "Linhas de 75%, 50% e 25% (por exemplo cortes inutilizando braço por um dia, flecha presa que dá -6 até ser retirada, golpes na cabeça com elmo que se parte) não foram associadas a Leve/Médio/Pesado, pois a tabela está embaralhada."
+   },
+   "paginas": [
+    219
+   ]
+  },
+  {
+   "nome": "Penalidades na Movimentação",
+   "tipo": "regra",
+   "resumo": "Penalidades em colunas de movimento por terreno, visão, carga e situações especiais.",
+   "aliases": [
+    "Penalidade na Movimentação"
+   ],
+   "campos": {
+    "Valores": {
+     "Terreno": {
+      "Piso inclinado 30º": 1,
+      "Piso inclinado 45º": 2,
+      "Piso inclinado 60º (pode precisar de apoio para escalada)": 3,
+      "Piso inclinado 90º (só com apoio de escalada)": 4,
+      "Mata muito fechada que obstrui a visão e arranha o corpo": 1,
+      "Obstáculo, teto na altura do ombro": 1,
+      "Obstáculo, teto na altura do abdômen": 2,
+      "Obstáculo, teto na altura da cintura": 3,
+      "Obstáculo, teto na altura da coxa": 4,
+      "Obstáculo, terreno irregular": "1 ou 2",
+      "Líquido até os joelhos": 1,
+      "Líquido até a cintura": 2,
+      "Líquido até o peito (acima é necessária Natação)": 3,
+      "Areia solta ou neve": 1
+     },
+     "Visão": {
+      "Visibilidade baixa": 1,
+      "Visibilidade muito baixa": 2,
+      "Visibilidade nula": 4
+     },
+     "Carga": {
+      "Medianamente carregado": 1,
+      "Muito carregado": 2,
+      "Totalmente carregado": 3
+     },
+     "Situações especiais": {
+      "Movimentar e atacar (ou atacar e movimentar)": 1,
+      "Movimentar e executar magia instantânea": 1,
+      "Movimentar e executar uma Habilidade (ou atacar e executar Habilidade)": 1,
+      "Caído que teve de se levantar para se locomover": 1,
+      "Caído locomovendo-se sem levantar": 3,
+      "Ferido (a critério do Mestre)": "1 a 3",
+      "Sob veneno ou magia específica": "1 a 3",
+      "Área ocupada por personagem hostil": 2,
+      "Piso escorregadio, altas temperaturas": 1,
+      "Correnteza": "1 ou 2",
+      "Vento": "1 ou 2",
+      "Condição extrema de temperatura": 1,
+      "Líquido muito viscoso (lama)": 1
+     },
+     "Outras situações": [
+      "Correr em combate expõe a defesa: todos os atacantes recebem +2 colunas de resolução",
+      "Cruzar área ocupada por personagem hostil exige teste médio de Acrobacias bem-sucedido",
+      "Largar, sacar ou guardar arma não afeta o movimento",
+      "Recuperar na mesma rodada arma caída próxima (quadrados adjacentes) exige abdicar da iniciativa"
+     ]
+    }
+   },
+   "paginas": [
+    220
+   ]
+  },
+  {
+   "nome": "Corridas x Penalidades",
+   "tipo": "regra",
+   "resumo": "Multiplicador de movimento na corrida de fundo e na corrida curta conforme a penalidade na movimentação.",
+   "campos": {
+    "Valores": {
+     "Penalidade 0": "Corrida de fundo x3, corrida curta x6",
+     "Penalidade 1": "Corrida de fundo x2, corrida curta x3",
+     "Penalidade 2": "Corrida de fundo x2, corrida curta não pode",
+     "Penalidade maior que 2": "não pode correr"
+    },
+    "Nota": "Valores associados pela ordem das duas colunas."
+   },
+   "paginas": [
+    220
+   ]
+  },
+  {
+   "nome": "Níveis de Ferimento",
+   "tipo": "regra",
+   "resumo": "Efeito do nível de EF negativo no personagem.",
+   "campos": {
+    "Valores": {
+     "EF 0 a -5": "ferido e fora de combate, mas consciente",
+     "EF -6 a -10": "ferido, fora de combate e inconsciente",
+     "EF -11 a -15": "inconsciente e gravemente ferido; precisa de cuidados médicos ou morre",
+     "EF menor que -15": "o personagem morreu"
+    }
+   },
+   "paginas": [
+    220
+   ]
+  },
+  {
+   "nome": "Saltar",
+   "tipo": "regra",
+   "resumo": "Distância de salto em função da Força.",
+   "campos": {
+    "Valores": {
+     "Força -2": "1 m de comprimento, 0,1 m de altura",
+     "Força -1": "1,4 m; 0,2 m",
+     "Força 0": "1,8 m; 0,3 m",
+     "Força 1": "2,2 m; 0,5 m",
+     "Força 2": "2,6 m; 0,7 m",
+     "Força 3": "3 m; 0,9 m",
+     "Força 4": "3,5 m; 1,1 m",
+     "Força 5": "4 m; 1,3 m",
+     "Força 6": "4,5 m; 1,5 m"
+    }
+   },
+   "paginas": [
+    220
+   ]
+  },
+  {
+   "nome": "Modificadores de Ataque",
+   "tipo": "regra",
+   "resumo": "Penalidades e bônus em colunas de resolução para ataques, por distância, cobertura, terreno, clima e situação.",
+   "campos": {
+    "Valores": {
+     "Ataque a distância": {
+      "Alvo andando": 0,
+      "Alvo em corrida de fundo": -4,
+      "Alvo em corrida curta": -7,
+      "Pouca cobertura (até 40%)": -2,
+      "Mediana cobertura (até 75%)": -4,
+      "Muita cobertura (até 95%)": -10,
+      "Quase no limite do alcance (75% da distância máxima)": -3,
+      "No limite do alcance": -6
+     },
+     "Terreno": {
+      "Plano com pouca ou sem vegetação": "sem modificadores",
+      "Plano com vegetação abundante": "montados -2",
+      "Plano com vegetação densa": "montados -4, ataques à distância -2",
+      "Irregular com pouca ou sem vegetação": "montados -2",
+      "Irregular com vegetação abundante": "montados -4, à distância -2",
+      "Irregular com vegetação densa": "combate montado impossível, à distância -4",
+      "Pantanoso": "impossível ataque de Carga ou montado",
+      "Desértico": "montados -2",
+      "Navegando": "combate montado impossível, à distância -2",
+      "Dentro da água": "combate à distância e montado impossíveis, corpo a corpo só com armas específicas"
+     },
+     "Clima": {
+      "Vento forte": "-2 para ataques à distância",
+      "Precipitação leve (chuva ou neve)": "-2 para todos os combatentes",
+      "Precipitação pesada (granizo)": "-4 para todos",
+      "Precipitação com ventos fortes (nevascas, tempestades)": "combate à distância impossível e -4 para todos"
+     },
+     "Situação vantajosa": "+2 (atacante em posição acima, defensor em terreno desvantajoso ou outra situação vantajosa)"
+    },
+    "Nota": "Tabela embaralhada; associações feitas pela ordem de leitura dos rótulos e valores, com a última linha da seção de Terreno (dentro da água) incompleta no texto."
+   },
+   "paginas": [
+    220
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Ficha de Personagem",
+   "para": "Estágio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ficha de Personagem",
+   "para": "Habilidades",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ficha de Personagem",
+   "para": "Karma",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Teste de Resistência",
+   "para": "Resistência Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Teste de Resistência",
+   "para": "Resistência à Magia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Teste de Resistência",
+   "para": "Ataques Mágicos Diretos e Resistência à Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tabela de Teste de Resistência",
+   "para": "Força do Ataque",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Teste de Resistência",
+   "para": "Força de Defesa",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Atenuação de Queda",
+   "para": "Quedas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tabela de Críticos de Quedas",
+   "para": "Quedas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tabela de Atenuação de Queda",
+   "para": "Energia Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Recuperação",
+   "para": "Recuperando o Karma",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Recuperação",
+   "para": "Energia Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Recuperação",
+   "para": "Energia Heroica",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Recuperação",
+   "para": "Focus",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Recuperação",
+   "para": "Ritual de Recuperação",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Recuperação",
+   "para": "Medicina",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabelas de Críticos Opcionais",
+   "para": "Tabela de Críticos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Críticos",
+   "para": "Ataques Mágicos Indiretos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Penalidades na Movimentação",
+   "para": "Peso Carregado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Penalidades na Movimentação",
+   "para": "Velocidade Base",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Corridas x Penalidades",
+   "para": "Penalidades na Movimentação",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Corridas x Penalidades",
+   "para": "Corrida",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Níveis de Ferimento",
+   "para": "Energia Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Saltar",
+   "para": "Força",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Modificadores de Ataque",
+   "para": "Penalidades na Movimentação",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Modificadores de Ataque",
+   "para": "Combate Montado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Penalidades na Movimentação",
+   "para": "Natação",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Penalidades na Movimentação",
+   "para": "Acrobacias",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

@@ -1,0 +1,676 @@
+{
+ "livro": "023",
+ "paginas": [
+  112,
+  119
+ ],
+ "entidades": [
+  {
+   "nome": "Infusão de Karma",
+   "tipo": "item",
+   "resumo": "Poção rala azulada feita da erva Lozasdiel, de Dartel, que recupera até 15 Karma de usuários de magia e milagres, com efeitos colaterais.",
+   "campos": {
+    "Tipo": "Poção",
+    "Origem": "Arcana",
+    "Raridade": "Raro",
+    "Fórmula": "Conhecida",
+    "Ingrediente": "Lozasdiel",
+    "Descrição": "Frasco redondo de 130 ml com a runa élfica de mana, líquido ralo azulado com partículas de ervas, aroma de enxofre e sabor de espinafre",
+    "Poderes": "Ajuste -2 em testes de habilidade que exijam concentração por 2 horas; depois recupera até 15 pontos de Karma",
+    "Maldições": "Sonolência e alergias; a quantidade certa de erva é incerta e pode levar ao coma",
+    "História": "Erva encontrada em expedições a Dartel; nasce em pequenas quantidades sem local específico, e a Terra das Brumas dificulta a coleta."
+   },
+   "paginas": [
+    112,
+    113
+   ]
+  },
+  {
+   "nome": "Lozasdiel",
+   "tipo": "conceito",
+   "resumo": "Erva azulada de cheiro de enxofre encontrada em Dartel, ingrediente da Infusão de Karma.",
+   "paginas": [
+    113
+   ]
+  },
+  {
+   "nome": "Dartel",
+   "tipo": "regiao",
+   "resumo": "Região de expedições perigosas, também chamada Terra das Brumas, onde nasce a erva Lozasdiel.",
+   "aliases": [
+    "Terra das Brumas"
+   ],
+   "campos": {
+    "Perigos": "Dificuldades impostas pela Terra das Brumas"
+   },
+   "paginas": [
+    113
+   ]
+  },
+  {
+   "nome": "Óleo de Submersão",
+   "tipo": "item",
+   "resumo": "Óleo verde-dourado feito com fígado de Dragão Marinho de Gandara, que permite respirar na água e nadar melhor por um dia.",
+   "campos": {
+    "Tipo": "Óleo",
+    "Origem": "Arcana",
+    "Raridade": "Raro",
+    "Fórmula": "Conhecida",
+    "Ingrediente": "Fígado de Dragão Marinho de Gandara",
+    "Descrição": "Garrafa de 750 ml envolta em rede de cordas, óleo verde com tons dourados, aroma de bílis, rolha de madeira",
+    "Poderes": "Respirar sob a água e +3 em natação por um dia; o corpo todo deve ser untado"
+   },
+   "paginas": [
+    113
+   ]
+  },
+  {
+   "nome": "Dragão Marinho de Gandara",
+   "tipo": "criatura",
+   "resumo": "Criatura marinha que vive no fundo das águas dos Recifes de Gandara e sai nas noites de lua cheia para se alimentar.",
+   "campos": {
+    "Habitat": "Águas fundas dos Recifes de Gandara",
+    "Comportamento": "Sobe às águas rasas nas noites de lua cheia"
+   },
+   "paginas": [
+    113
+   ]
+  },
+  {
+   "nome": "Recifes de Gandara",
+   "tipo": "regiao",
+   "resumo": "Recifes marítimos próximos a Porto Livre, onde vive o Dragão Marinho de Gandara.",
+   "paginas": [
+    113
+   ]
+  },
+  {
+   "nome": "Pastilha das Visões",
+   "tipo": "item",
+   "resumo": "Pastilha multicolorida sagrada, nascida de dons de três devotos de Palier, que dá visões difusas do passado, presente ou futuro.",
+   "campos": {
+    "Tipo": "Pastilha",
+    "Origem": "Sagrada",
+    "Raridade": "Muito raro",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Pastilha multicolorida em forma de pequena barra de sal",
+    "Poderes": "Visões conturbadas e difusas de algo do passado, presente ou futuro; sem controle sobre o tipo nem a duração (de segundos a dias); o Mestre pode exigir teste de concentração para uma visão significativa",
+    "História": "Três devotos de Palier receberam os dons de ver o futuro, o passado e o presente e os transferiram para porções de sal, segundo a lenda dos Senhores das Visões."
+   },
+   "paginas": [
+    113,
+    114
+   ]
+  },
+  {
+   "nome": "Senhores das Visões",
+   "tipo": "personagem",
+   "resumo": "Três lendários devotos de Palier, com dons de ver futuro, passado e presente, que criaram as Pastilhas das Visões.",
+   "paginas": [
+    114
+   ]
+  },
+  {
+   "nome": "Pastilhas da Sonolência",
+   "tipo": "item",
+   "resumo": "Pastilha marrom de Casca de Salgueiro dos Mangues que, queimada, libera um gás de sono; criada por magos de Uno para defender a cidade.",
+   "campos": {
+    "Tipo": "Pastilha",
+    "Origem": "Arcana",
+    "Raridade": "Rara",
+    "Fórmula": "Conhecida",
+    "Ingrediente": "Casca de Salgueiro dos Mangues",
+    "Descrição": "Pastilha marrom escura cilíndrica; o veneno tem a mesma cor",
+    "Poderes": "Similar à magia Sono (9), área de 40 m²",
+    "Veneno": "Tipo IV: teste de Resistência Física contra força 11; falha causa coma; segunda exposição ou dose grande com falha causa morte",
+    "História": "Os arcanos de Uno atenderam o Capitão Edil; boatos dizem que uma guilda de assassinos destilou o veneno.",
+    "Nota": "Título grafado 'Pastilhas Da Sonolência' no texto."
+   },
+   "paginas": [
+    114
+   ]
+  },
+  {
+   "nome": "Salgueiro dos Mangues",
+   "tipo": "conceito",
+   "resumo": "Variação vegetal abundante na região central dos Mangues, cuja casca é analgésica; os Gouras fazem chá com ela.",
+   "paginas": [
+    114
+   ]
+  },
+  {
+   "nome": "Mangues",
+   "tipo": "regiao",
+   "resumo": "Região de pântanos com muitas criaturas, onde vivem os Gouras, perto de Uno.",
+   "campos": {
+    "Terreno": "Mangue",
+    "Perigos": "Inúmeras criaturas"
+   },
+   "paginas": [
+    102,
+    114
+   ]
+  },
+  {
+   "nome": "Pastilhas do Sono Infernal",
+   "tipo": "item",
+   "resumo": "Pastilha demoníaca em forma de osso queimada pelos bankdis, cujo cheiro causa pesadelos a quem se aproxima de quem a usou.",
+   "campos": {
+    "Tipo": "Pastilha",
+    "Origem": "Profana",
+    "Raridade": "Muito Rara",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Pastilha cinza escura com brilho perolado, casca queimada e quebradiça em forma de osso",
+    "Poderes": "Quem ficar mais de 5 rodadas junto a alguém que a usou há pelo menos 12 horas sofre efeito similar a Pesadelo (5) se falhar em Resistência à Magia (força 5)",
+    "História": "Criação dos sacerdotes demoníacos, usada pelos bankdis em meditações; o pesadelo arruinou campanhas de seus inimigos."
+   },
+   "paginas": [
+    114,
+    115
+   ]
+  },
+  {
+   "nome": "Poção Azafadaz",
+   "tipo": "item",
+   "resumo": "Poção arcana laranja criada pelo alquimista Dimas com pó de fada, que reduz o usuário a um décimo do tamanho e dá asas de libélula.",
+   "campos": {
+    "Tipo": "Poção",
+    "Origem": "Arcana",
+    "Raridade": "Muito Rara",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Frasco rebuscado com asa de borboleta e tampa de cogumelo; 420 ml de líquido laranja espesso e brilhoso, perfume muito doce",
+    "Poderes": "Tamanho /10, asas de libélula para voar (velocidade base normal), invisibilidade opcional e telecinese até 3 m com a força normal; objetos e roupas não encolhem salvo se a poção for parcialmente derramada sobre eles; transformação em 2 turnos, duração de 1 hora; cada frasco serve uma pessoa com objetos ou duas sem objetos",
+    "História": "Dimas misturou pó de fada capturada a uma poção de transformação; a fórmula virou segredo de membros selecionados do colégio alquímico, causando atrito com alquimistas, naturalistas, rastreadores e sacerdotes de Maira."
+   },
+   "paginas": [
+    115,
+    116
+   ]
+  },
+  {
+   "nome": "Dimas",
+   "tipo": "personagem",
+   "resumo": "Alquimista que estudava lendas da terra das brumas e criou a Poção Azafadaz com pó de fada.",
+   "campos": {
+    "Profissão": "Alquimista"
+   },
+   "paginas": [
+    115
+   ]
+  },
+  {
+   "nome": "Colégio Alquímico",
+   "tipo": "organizacao",
+   "resumo": "Colégio onde Dimas apresentou sua fórmula e foi homenageado; guarda o segredo da Poção Azafadaz.",
+   "paginas": [
+    115
+   ]
+  },
+  {
+   "nome": "Fada",
+   "tipo": "criatura",
+   "resumo": "Criatura da Terra das Brumas cujo pó brilhoso das asas é ingrediente da Poção Azafadaz.",
+   "campos": {
+    "Habitat": "Terra das Brumas"
+   },
+   "paginas": [
+    115
+   ]
+  },
+  {
+   "nome": "Poção da Fúria de Combate Orco",
+   "tipo": "item",
+   "resumo": "Poção fraca baseada no musgo Orcadio, que provoca fúria assassina similar à habilidade Fúria; a versão pura é segredo de feiticeiros da Seita.",
+   "campos": {
+    "Tipo": "Poção",
+    "Origem": "Arcana",
+    "Raridade": "Raro",
+    "Fórmula": "Conhecida",
+    "Ingrediente": "Orcadio",
+    "Descrição": "Frasco triangular de 250 ml com a runa élfica de orco, líquido vagamente verde-alaranjado de cheiro acre",
+    "Poderes": "Mesmos benefícios e desvantagens da habilidade Fúria, mas o usuário faz testes de Resistência Física para NÃO entrar em fúria; novo teste a cada mudança de situação estressante; pode agir em até 4 horas",
+    "Requisitos": "Preparada pouco antes de ser ingerida (chá quente) e conservada por 12 horas",
+    "História": "Espiões viram orcos beberem algo antes dos combates; alquimistas analisaram e descobriram o musgo Orcadio; sobreviventes de ataques orcos a Ludgrim relataram força assassina."
+   },
+   "paginas": [
+    115
+   ]
+  },
+  {
+   "nome": "Orcadio",
+   "tipo": "conceito",
+   "resumo": "Musgo batizado por alquimistas, ingrediente da Poção da Fúria de Combate Orco.",
+   "paginas": [
+    115
+   ]
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "cidade",
+   "resumo": "Cidade atacada no passado por orcos bárbaros e onde fica o Lago Galatel, bem vigiado pela guarda.",
+   "aliases": [
+    "Ludgrin"
+   ],
+   "paginas": [
+    115,
+    117
+   ]
+  },
+  {
+   "nome": "Poção da Invisibilidade",
+   "tipo": "item",
+   "resumo": "Poção rosa feita com o peixe pigi, do Lago Galatel, com efeito idêntico à magia Invisibilidade (6).",
+   "campos": {
+    "Tipo": "Poção",
+    "Origem": "Arcana",
+    "Raridade": "Raro",
+    "Fórmula": "Conhecida",
+    "Ingrediente": "Peixe Pigi",
+    "Descrição": "Frasco cilíndrico de 150 ml com líquido suavemente rosa e dois minúsculos olhos de peixe; cheira a peixe defumado, sabor amargo e agridoce",
+    "Poderes": "Idêntico à magia Invisibilidade (6)",
+    "História": "O peixe pigi só é achado no Lago Galatel, em Ludgrim, bem vigiado; boatos dizem que um jovem alquimista de Portis achou substituto, guardado numa torre da ilha flutuante no centro da capital."
+   },
+   "paginas": [
+    115,
+    116,
+    117
+   ]
+  },
+  {
+   "nome": "Peixe Pigi",
+   "tipo": "criatura",
+   "resumo": "Pequeno peixe encontrado apenas no Lago Galatel, em Ludgrim, ingrediente da Poção da Invisibilidade.",
+   "campos": {
+    "Habitat": "Lago Galatel"
+   },
+   "paginas": [
+    117
+   ]
+  },
+  {
+   "nome": "Lago Galatel",
+   "tipo": "regiao",
+   "resumo": "Lago de Ludgrim, vigiado pela guarda, onde vive o peixe pigi.",
+   "paginas": [
+    117
+   ]
+  },
+  {
+   "nome": "Poção da Ressurreição de Josar",
+   "tipo": "item",
+   "resumo": "Poção branca pulsante atribuída ao alquimista Josar, com efeitos de Ressurreição (10) e Regeneração (10); talvez nem exista.",
+   "campos": {
+    "Tipo": "Poção",
+    "Origem": "Sagrada",
+    "Raridade": "Muito Raro",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Frasco cilíndrico de 180 ml com líquido branco vívido e pulsante",
+    "Poderes": "Equivalente a Ressurreição (10) e Regeneração (10); revive quem não foi decapitado, em perfeitas condições se tomada até 3 dias após a morte (depois, efeitos colaterais como cegueira, perda mental e paralisia, piores com a demora)",
+    "História": "Josar, alquimista de Runa conhecido em Portis, foi enforcado por traição; achou-se citação da poção em suas anotações, e boatos dizem que ladinos roubaram frascos do laboratório.",
+    "Onde está": "Desconhecido"
+   },
+   "paginas": [
+    116,
+    117
+   ]
+  },
+  {
+   "nome": "Josar",
+   "tipo": "personagem",
+   "resumo": "Renomado alquimista de Runa, conhecido em Portis, enforcado por traição; teria criado uma poção de ressurreição.",
+   "campos": {
+    "Profissão": "Alquimista"
+   },
+   "paginas": [
+    117
+   ]
+  },
+  {
+   "nome": "Runa",
+   "tipo": "cidade",
+   "resumo": "Cidade de origem do alquimista Josar.",
+   "paginas": [
+    117
+   ]
+  },
+  {
+   "nome": "Poção Dracobrasil",
+   "tipo": "item",
+   "resumo": "Poção vermelha feita com sangue de dragão do fogo pelo Elfo Dourado, que protege da baforada dos dragões do fogo.",
+   "campos": {
+    "Tipo": "Poção",
+    "Origem": "Arcano",
+    "Raridade": "Raro",
+    "Fórmula": "Conhecido",
+    "Ingrediente": "Sangue de Dragão do Fogo",
+    "Descrição": "Frasco de 250 ml com líquido vermelho que emite calor sem queimar",
+    "Poderes": "Igual a Armadura Elemental (10), mas só contra a baforada dos Dragões do Fogo",
+    "História": "O mago O Elfo Dourado do Segundo Ciclo criou-a com o sangue do dragão que destruiu a vila de pequeninos; a fórmula se perdeu no Cataclismo, mas há versões para outros dragões, segundo boatos."
+   },
+   "paginas": [
+    118
+   ]
+  },
+  {
+   "nome": "O Elfo Dourado",
+   "tipo": "personagem",
+   "resumo": "Mago elfo dourado do Segundo Ciclo, afeiçoado aos pequeninos, que criou a Poção Dracobrasil após vingar sua vila destruída.",
+   "campos": {
+    "Raça": "Elfo Dourado",
+    "Profissão": "Mago"
+   },
+   "paginas": [
+    118
+   ]
+  },
+  {
+   "nome": "Pequenino",
+   "tipo": "raca",
+   "resumo": "Raça pequena e divertida que vivia em vila com o Elfo Dourado.",
+   "aliases": [
+    "Pequeninos"
+   ],
+   "paginas": [
+    118
+   ]
+  },
+  {
+   "nome": "Cataclismo",
+   "tipo": "evento",
+   "resumo": "Cataclismo após o qual se perderam fórmulas e artefatos, como a da Poção Dracobrasil, e que marcou o fim de uma era.",
+   "paginas": [
+    101,
+    118
+   ]
+  },
+  {
+   "nome": "Poção Vigor de Sevides",
+   "tipo": "item",
+   "resumo": "Suco púrpura da flor Edisselia, dádiva de Sevides ao povoado Filhos da Terra, que dá força e resistência sobre-humanas por 12 horas.",
+   "campos": {
+    "Tipo": "Poção",
+    "Origem": "Sagrada",
+    "Raridade": "Raro",
+    "Fórmula": "Conhecida",
+    "Ingrediente": "Edisselia",
+    "Descrição": "Frasco em forma de fruto de 150 ml com líquido púrpura",
+    "Poderes": "+10 EF (pode ultrapassar o máximo), +3 em Força e Físico (com tudo derivado) por 12 horas, sem fome, sede, sono ou cansaço",
+    "Maldições": "Ao fim, fome avassaladora e sono incontrolável com -8 em tudo; recupera-se com refeição e 10 horas de sono",
+    "História": "Sevides deu uma semente que floresceu em três dias; colhida na primeira Lua Nova, o suco permite trabalhar como cinco homens; o povoado guarda o local em segredo e o líder busca a dose mensal sozinho."
+   },
+   "paginas": [
+    118,
+    119
+   ]
+  },
+  {
+   "nome": "Edisselia",
+   "tipo": "conceito",
+   "resumo": "Flor púrpura dada por Sevides aos Filhos da Terra, cujo suco forma o Vigor de Sevides.",
+   "paginas": [
+    118
+   ]
+  },
+  {
+   "nome": "Filhos da Terra",
+   "tipo": "organizacao",
+   "resumo": "Seita agrícola fiel a Sevides que habita um povoado antigo a leste de Campo Branco, num território abandonado da Levânia.",
+   "campos": {
+    "Sede": "Povoado a leste de Campo Branco",
+    "Objetivo": "Louvar Sevides e preservar o segredo do Vigor de Sevides"
+   },
+   "paginas": [
+    118,
+    119
+   ]
+  },
+  {
+   "nome": "Campo Branco",
+   "tipo": "cidade",
+   "resumo": "Localidade a leste da qual fica o povoado dos Filhos da Terra.",
+   "paginas": [
+    118
+   ]
+  },
+  {
+   "nome": "Unguento da Transparência",
+   "tipo": "item",
+   "resumo": "Pasta cinza demoníaca que torna intangível a parte do corpo em que é aplicada, enganosamente vendida como invisibilidade.",
+   "campos": {
+    "Tipo": "Unguento",
+    "Origem": "Demoníaca",
+    "Raridade": "Muito Raro",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Cubo de vidro de 200 mg com tampa de vidro ornamentada, contendo pasta cinza com grãos brilhantes multicoloridos",
+    "Poderes": "A parte tratada fica intangível, atravessando objetos sólidos e sem ser tocada por matéria nem ar",
+    "Maldições": "Aplicado no rosto, impede respirar até ser removido pela magia Quebra de Encantos (7)",
+    "História": "Achado no 2º Ciclo e depois; seus criadores infernais os enviaram ao plano Material por maldade, e vendedores o oferecem em esquinas escuras."
+   },
+   "paginas": [
+    119
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Infusão de Karma",
+   "para": "Lozasdiel",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lozasdiel",
+   "para": "Dartel",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dragão Marinho de Gandara",
+   "para": "Recifes de Gandara",
+   "tipo": "habita"
+  },
+  {
+   "de": "Recifes de Gandara",
+   "para": "Porto Livre",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Óleo de Submersão",
+   "para": "Dragão Marinho de Gandara",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Pastilha das Visões",
+   "para": "Palier",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Senhores das Visões",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Senhores das Visões",
+   "para": "Pastilha das Visões",
+   "tipo": "criou"
+  },
+  {
+   "de": "Pastilhas da Sonolência",
+   "para": "Salgueiro dos Mangues",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Salgueiro dos Mangues",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Gouras",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Pastilhas da Sonolência",
+   "para": "Uno",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Nargo",
+   "para": "Pastilhas da Sonolência",
+   "tipo": "usa"
+  },
+  {
+   "de": "Pastilhas do Sono Infernal",
+   "para": "Bankdi",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Poção Azafadaz",
+   "para": "Dimas",
+   "tipo": "criou"
+  },
+  {
+   "de": "Dimas",
+   "para": "Colégio Alquímico",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Poção Azafadaz",
+   "para": "Fada",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fada",
+   "para": "Dartel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Poção Azafadaz",
+   "para": "Maira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Poção da Fúria de Combate Orco",
+   "para": "Orcadio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Poção da Fúria de Combate Orco",
+   "para": "Orco",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Orco",
+   "para": "Ludgrim",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Poção da Fúria de Combate Orco",
+   "para": "Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Poção da Invisibilidade",
+   "para": "Peixe Pigi",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Peixe Pigi",
+   "para": "Lago Galatel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Lago Galatel",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Poção da Invisibilidade",
+   "para": "Portis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Josar",
+   "para": "Poção da Ressurreição de Josar",
+   "tipo": "criou"
+  },
+  {
+   "de": "Josar",
+   "para": "Runa",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Josar",
+   "para": "Portis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Poção Dracobrasil",
+   "para": "O Elfo Dourado",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "O Elfo Dourado",
+   "para": "Poção Dracobrasil",
+   "tipo": "criou"
+  },
+  {
+   "de": "O Elfo Dourado",
+   "para": "Elfo Dourado",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "O Elfo Dourado",
+   "para": "Pequenino",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Dragão do Fogo",
+   "para": "Pequenino",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Dragão do Fogo",
+   "para": "O Elfo Dourado",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Poção Dracobrasil",
+   "para": "Dragão do Fogo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Poção Dracobrasil",
+   "para": "Cataclismo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Poção Vigor de Sevides",
+   "para": "Sevides",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Poção Vigor de Sevides",
+   "para": "Edisselia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Filhos da Terra",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Filhos da Terra",
+   "para": "Campo Branco",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Campo Branco",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Poção Vigor de Sevides",
+   "para": "Filhos da Terra",
+   "tipo": "pertence_a"
+  }
+ ]
+}

@@ -1,0 +1,731 @@
+{
+ "livro": "010",
+ "paginas": [
+  50,
+  63
+ ],
+ "entidades": [
+  {
+   "nome": "Sekbet",
+   "tipo": "raca",
+   "aliases": [
+    "Sekbets"
+   ],
+   "resumo": "Povo meio-humano, meio-réptil de cabeça e cauda de crocodilo, hostil e selvagem, que vive nos vales da Ergoniana até as bordas dos Mangues e adora lutar. Maiores que humanos, andam arqueados, são excelentes nadadores, rastreadores e guerreiros, e vivem em pequenas aldeias onde o chefe é o mais forte e os sacerdotes, de escamas vermelhas, têm grande prestígio. Aliados dos Elfos Sombrios, em guerra com os Napóis.",
+   "campos": {
+    "Aparência": "Humanoides com cabeça e cauda de crocodilo, pele verde-musgo (fêmeas verde-claro, sacerdotes vermelhos), olhos amarelos de pupila vertical",
+    "Temperamento": "Brutais mas fiéis à palavra, desprezam as raças dos reinos; comerciam e barganham",
+    "Pontos fortes": [
+     "Olfato muito desenvolvido",
+     "Nadadores que enxergam sob a água",
+     "Rastreadores"
+    ],
+    "Pontos fracos": "Incapazes de magia arcana; só divina e de rastreadores",
+    "Onde vive": "Vales da Ergoniana, Vale Ranovel, templos Mini-rum e Lui-rem",
+    "Peso e altura": "Quase 2 m sem a cauda e ao menos 100 kg",
+    "Organização": "Aldeias com chefe tribal; hierarquia por combate singular; sacerdotes por nascimento; fêmeas servas e uma ninhada de até cinco ovos na vida",
+    "Religião": "Arnor, Urir e Malemom"
+   },
+   "paginas": [
+    52,
+    53
+   ]
+  },
+  {
+   "nome": "Goura",
+   "tipo": "raca",
+   "aliases": [
+    "Gouras",
+    "Goura",
+    "Golras",
+    "Golrais"
+   ],
+   "resumo": "Criaturas meio-homem, meio-rã da região litorânea dos Mangues, de pele esverdeada e fina, olhos negros e dentes serrilhados. Sem emoções, pragmáticos e a raça mais pacífica (passiva) dos Mangues, caçadores e nadadores excelentes com memória perfeita. Governados pelo Grande Goura, único com emoções e acesso à magia divina, vivem em Rarumá e adoram Cupaqui.",
+   "campos": {
+    "Aparência": "Pele esverdeada em membrana, pernas longas, mãos e pés com membranas",
+    "Temperamento": "Sem emoções, incapazes de mentir ou de entender abstrações; agressivos contra invasores, frios em combate",
+    "Pontos fortes": [
+     "Respiram debaixo d'água",
+     "Memória perfeita",
+     "Caçadores",
+     "Imunes ao desespero dos salgueiros"
+    ],
+    "Pontos fracos": "Mal aprendem coisas novas; sem arte nem abstração",
+    "Onde vive": "Litoral dos Mangues, perto da Floresta Petrificada",
+    "Organização": "Tribos governadas pelo Grande Goura; casas em jangadas",
+    "Religião": "Cupaqui (forma de Selimom)",
+    "Armas": "Lança, funda e rede"
+   },
+   "paginas": [
+    53,
+    54
+   ]
+  },
+  {
+   "nome": "Napól",
+   "tipo": "raca",
+   "aliases": [
+    "Napóis",
+    "Napois",
+    "Napól",
+    "Napósi",
+    "Naipos",
+    "povo-ave"
+   ],
+   "resumo": "Povo de aspecto humano coberto de penas, com asas, cauda de ave de rapina, bico curvo, patas com garras e visão de falcão. Honrados, boêmios, comerciantes e falcoeiros, habitam os lugares mais altos da Ergoniana. Regidos por uma rainha, de capital Arborus, estão em guerra com os Sekbet por templos antigos e comem carne de mortos-vivos.",
+   "campos": {
+    "Aparência": "Humanoides com penas, asas, bico e patas de ave de rapina",
+    "Temperamento": "Honrados, perfeccionistas, boêmios, bons comerciantes; severos com infratores",
+    "Pontos fortes": [
+     "Visão extraordinária",
+     "Voo",
+     "Falcoaria e comunicação com aves"
+    ],
+    "Pontos fracos": [
+     "Não usam magia arcana",
+     "Carga limitada em voo",
+     "Precisam de espaço para decolar"
+    ],
+    "Onde vive": "Colônias nos paredões da Cadeia Ergoniana e Vale Ranovel",
+    "Organização": "Reino governado por uma rainha; classes: governantes e comerciantes, militares, clero, artistas",
+    "Religião": "Pi-Toutucam (forma de Cambu), Lena, Plandis, Crisagom e Maira",
+    "Expectativa de vida": "Cerca de 120 anos, média de 70",
+    "Língua": "Escrita cuneiforme antiga resgatada",
+    "Hábito alimentar": "Necrófagos, preferem mortos-vivos"
+   },
+   "paginas": [
+    54,
+    55,
+    56
+   ]
+  },
+  {
+   "nome": "Arborus",
+   "tipo": "cidade",
+   "aliases": [
+    "Arboris",
+    "Arborus: A cidade das Aves"
+   ],
+   "resumo": "Capital dos Napóis, no Vale Ranovel, a mais de 160 m do chão nas encostas da Ergoniana, alcançada por voo ou escadas de corda. Tem pórticos, passadiços, paredes de granito com baixos-relevos e cerca de 5.000 habitantes. Vive em guerra armada contra os Sekbet.",
+   "campos": {
+    "Reino": "Napóis",
+    "População": "Cerca de 5.000",
+    "Governante": "Rainha Perse",
+    "Conhecida por": "Cidade encravada em penhascos, arte e poesia em baixo-relevo"
+   },
+   "paginas": [
+    55,
+    63
+   ]
+  },
+  {
+   "nome": "Rainha Perse",
+   "tipo": "personagem",
+   "aliases": [
+    "Perse",
+    "Perse, a Alta Branca"
+   ],
+   "resumo": "Rainha dos Napóis, chamada a Alta Branca, que assumiu após um atentado que matou a mãe, Sissa. Soube-se então que nem todos estão satisfeitos com o reinado. Recebeu Edil Nargo e seus homens, mas incomodou-se com a mudança de espírito dele.",
+   "campos": {
+    "Raça": "Napól",
+    "Cargo": "Rainha dos Napóis",
+    "Onde está": "Arborus"
+   },
+   "paginas": [
+    55,
+    60
+   ]
+  },
+  {
+   "nome": "Sissa",
+   "tipo": "personagem",
+   "aliases": [
+    "Sissa, a Cinza Prateada"
+   ],
+   "resumo": "Antiga rainha dos Napóis, mãe de Perse, morta em um atentado.",
+   "campos": {
+    "Raça": "Napól",
+    "Cargo": "Antiga rainha"
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Rarumá",
+   "tipo": "cidade",
+   "aliases": [
+    "A cidade flutuante"
+   ],
+   "resumo": "Maior aldeia dos Goura e residência do Grande Goura, no litoral dos Mangues perto da Floresta Petrificada: cabanas de madeira fixadas por cipós que flutuam nas cheias. Fabricam excelentes canoas que trocam com Uno por armas de ferro e armaduras leves; evitam as águas salgadas.",
+   "campos": {
+    "Reino": "Goura",
+    "Governante": "Grande Goura",
+    "Conhecida por": "Casas flutuantes e canoas"
+   },
+   "paginas": [
+    54,
+    63
+   ]
+  },
+  {
+   "nome": "Grande Goura",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder extremamente obeso dos Goura, tido como encarnação de Cupaqui, escolhido pelo anterior. É juiz, júri e executor e o único Goura com emoções e magia, apenas divina.",
+   "campos": {
+    "Raça": "Goura",
+    "Cargo": "Rei dos Goura",
+    "Onde está": "Rarumá"
+   },
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "nome": "Cupaqui",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus-sapo gigante e obeso dos Goura, reconhecido como forma de Selimom. Há uma estátua de 30 metros dele num trono de ossos no litoral, de autoria desconhecida.",
+   "campos": {
+    "Domínios": "Povo-rã",
+    "Seguidores": "Goura",
+    "Símbolo": "Homem-sapo obeso"
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade de que Cupaqui é uma das formas.",
+   "campos": {},
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Arnor",
+   "tipo": "divindade",
+   "aliases": [
+    "Arnor, Senhor da Guerra"
+   ],
+   "resumo": "Senhor da Guerra dos Sekbet, forma de Blator, lagarto de quatro braços armados com machado, maça, espada montante e lança pesada.",
+   "campos": {
+    "Domínios": "Guerra",
+    "Seguidores": "Sekbet",
+    "Símbolo": "Lagarto de quatro braços"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Urir",
+   "tipo": "divindade",
+   "aliases": [
+    "Urir, O Bravo"
+   ],
+   "resumo": "Forma de Crisagom entre os Sekbet, lagarto alto e esguio com lança de duas pontas, símbolo de justiça e equidade.",
+   "campos": {
+    "Domínios": "Justiça",
+    "Seguidores": "Sekbet"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Malemom",
+   "tipo": "divindade",
+   "aliases": [
+    "Malemom, a Furiosa"
+   ],
+   "resumo": "Forma de Crezir entre os Sekbet, lagarto que protege as ninhadas, devora covardes e abençoa quem gosta de combater.",
+   "campos": {
+    "Domínios": "Ninhadas e combate",
+    "Seguidores": "Sekbet"
+   },
+   "paginas": [
+    52,
+    53
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade de que Malemom é uma manifestação.",
+   "campos": {},
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Pi-Toutucam",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus-pássaro dos Napóis, identificado como expressão de Cambu.",
+   "campos": {
+    "Seguidores": "Napól"
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Lena",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus-ave do panteão Napól.",
+   "campos": {},
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Plandis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus-ave do panteão Napól.",
+   "campos": {},
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus-ave do panteão Napól; segundo os Napóis, pôs o Monte Grendel como farol para as almas perdidas.",
+   "campos": {},
+   "paginas": [
+    55,
+    58
+   ]
+  },
+  {
+   "nome": "Rocar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos sacerdotes mais influentes dos Sekbet, em Lui-rem.",
+   "campos": {
+    "Raça": "Sekbet",
+    "Profissão": "Sacerdote",
+    "Onde está": "Lui-rem"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Sertres",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos sacerdotes mais influentes dos Sekbet, em Mini-rum.",
+   "campos": {
+    "Raça": "Sekbet",
+    "Profissão": "Sacerdote",
+    "Onde está": "Mini-rum"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Sorek",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Comandante sekbet de Mini-rum.",
+   "campos": {
+    "Raça": "Sekbet",
+    "Cargo": "Líder de Mini-rum",
+    "Onde está": "Mini-rum"
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Faror",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Comandante sekbet de Lui-rem.",
+   "campos": {
+    "Raça": "Sekbet",
+    "Cargo": "Líder de Lui-rem",
+    "Onde está": "Lui-rem"
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Lui-rem",
+   "tipo": "local",
+   "aliases": [
+    "Luirem",
+    "Lui-ren",
+    "Lui-rem (A Arena)",
+    "A Arena"
+   ],
+   "resumo": "Templo em pirâmide de degraus a noroeste do Vale Ranovel, invadido pelos Sekbets; seu andar sem paredes é a arena das lutas de sucessão dos líderes tribais. Os Napóis o consideram sagrado, um teatro construído por seus ancestrais, e o disputam. Há cárcere para prisioneiros.",
+   "campos": {
+    "Onde fica": "Noroeste do Vale Ranovel",
+    "Função": "Arena sekbet e templo disputado",
+    "Perigos": "Principal centro sekbet, em guerra com os Napóis"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Mini-rum",
+   "tipo": "local",
+   "aliases": [
+    "Mini-run",
+    "Minirum",
+    "O Labirinto"
+   ],
+   "resumo": "Templo sekbet em pirâmide de degraus, ao menos duas vezes maior que Lui-rem, que é um imenso labirinto de armadilhas e criaturas onde se provam os corajosos e se julgam criminosos. Diz-se que suas profundezas levam a Caridrândia ou aos reinos inferiores. Só dois seres vivos o venceram: Edil Nargo e Cassel.",
+   "campos": {
+    "Onde fica": "Mangues, vales da Ergoniana",
+    "Função": "Labirinto sagrado e tribunal sekbet",
+    "Perigos": [
+     "Armadilhas",
+     "Vermes",
+     "Monstros infernais"
+    ]
+   },
+   "paginas": [
+    58,
+    60
+   ]
+  },
+  {
+   "nome": "Guerra Sekbet–Napól",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Guerra acirrada que dura até hoje, iniciada quando os Sekbet ocuparam ruínas sagradas próximas aos Napóis. Os Sekbet, em maior número e aliados dos Elfos Sombrios, mantêm posição, mas não conseguem atacar as colônias dos Napóis nos paredões.",
+   "campos": {
+    "Quando": "Há alguns anos até os dias atuais",
+    "Onde": "Vale Ranovel e Ergoniana"
+   },
+   "paginas": [
+    53,
+    55
+   ]
+  },
+  {
+   "nome": "Aliança Sekbet–Elfos Sombrios",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Os Elfos Sombrios dão aos Sekbets armas e armaduras de metal e auxílio mágico em troca de proteção armada a templos e salões secretos; a influência dos elfos sombrios afasta fiéis e preocupa os sacerdotes.",
+   "campos": {},
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Toram",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Comerciante de Uno que negocia com os Goura.",
+   "campos": {
+    "Profissão": "Comerciante",
+    "Onde está": "Uno"
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Jorel",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote de Cruine em Uno.",
+   "campos": {
+    "Profissão": "Sacerdote de Cruine",
+    "Onde está": "Uno"
+   },
+   "paginas": [
+    54,
+    56
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Sekbet",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Vale Ranovel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Cadeia Ergoniana",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Elfo Sombrio",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Napól",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Arnor",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Urir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Malemom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Goura",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Goura",
+   "para": "Rarumá",
+   "tipo": "habita"
+  },
+  {
+   "de": "Goura",
+   "para": "Cupaqui",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Goura",
+   "para": "Uno",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Goura",
+   "para": "Napól",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Napól",
+   "para": "Vale Ranovel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Napól",
+   "para": "Cadeia Ergoniana",
+   "tipo": "habita"
+  },
+  {
+   "de": "Napól",
+   "para": "Arborus",
+   "tipo": "habita"
+  },
+  {
+   "de": "Napól",
+   "para": "Pi-Toutucam",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napól",
+   "para": "Lena",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napól",
+   "para": "Plandis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napól",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napól",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napól",
+   "para": "Uno",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Napól",
+   "para": "Blur",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Arborus",
+   "para": "Vale Ranovel",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Arborus",
+   "para": "Napól",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Rainha Perse",
+   "para": "Arborus",
+   "tipo": "governa"
+  },
+  {
+   "de": "Rainha Perse",
+   "para": "Napól",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Rainha Perse",
+   "para": "Sissa",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Rarumá",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rarumá",
+   "para": "Floresta Petrificada",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Grande Goura",
+   "para": "Rarumá",
+   "tipo": "governa"
+  },
+  {
+   "de": "Grande Goura",
+   "para": "Goura",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Cupaqui",
+   "para": "Selimom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Malemom",
+   "para": "Crezir",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Arnor",
+   "para": "Blator",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Urir",
+   "para": "Crisagom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Pi-Toutucam",
+   "para": "Cambu",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Rocar",
+   "para": "Sekbet",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Sertres",
+   "para": "Sekbet",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Sorek",
+   "para": "Mini-rum",
+   "tipo": "governa"
+  },
+  {
+   "de": "Faror",
+   "para": "Lui-rem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Lui-rem",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mini-rum",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Lui-rem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Mini-rum",
+   "tipo": "habita"
+  },
+  {
+   "de": "Mini-rum",
+   "para": "Caridrândia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Guerra Sekbet–Napól",
+   "para": "Vale Ranovel",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Guerra Sekbet–Napól",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Napól",
+   "para": "Guerra Sekbet–Napól",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Guerra Sekbet–Napól",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Aliança Sekbet–Elfos Sombrios",
+   "para": "Sekbet",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Toram",
+   "para": "Uno",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Jorel",
+   "para": "Uno",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Jorel",
+   "para": "Cruine",
+   "tipo": "cultua"
+  }
+ ]
+}

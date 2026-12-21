@@ -1,0 +1,568 @@
+{
+ "livro": "010",
+ "paginas": [
+  59,
+  63
+ ],
+ "entidades": [
+  {
+   "nome": "Edil Nargo",
+   "tipo": "personagem",
+   "aliases": [
+    "Capitão Edil Nargo",
+    "Capitão Nargo",
+    "Edil"
+   ],
+   "resumo": "Experiente cavaleiro da corte de Portis que, em 1476, financiou a expedição ao sul e fundou o Forte Estrela do Mar e depois Uno. Venceu o labirinto de Mini-rum, que o deixou mais forte e determinado. Exímio guerreiro, treina os guardiões de Uno e mantém em segredo dos soldados a origem do dinheiro (Adonias).",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Cavaleiro e capitão",
+    "Cargo": "Capitão de Uno",
+    "Onde está": "Uno",
+    "Objetivos": "Desconhecidos; permanece nos Mangues",
+    "Segredo": "A maioria pensa que são mantidos pela Magocracia de Runa, mas o dinheiro vem de Adonias"
+   },
+   "paginas": [
+    59,
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "nome": "Expedição de Edil Nargo",
+   "tipo": "evento",
+   "aliases": [
+    "Expedição de Portis"
+   ],
+   "resumo": "Expedição que saiu de Runa (Portis) em 1476, com 150 cavaleiros e dois barcos com mais 200 pessoas, partindo dos portos de Quessedir em Porto Livre, em busca das terras assombradas dos Mangues. Fundou o Forte Estrela do Mar, passou por motim, escravidão e fundou Uno.",
+   "campos": {
+    "Quando": "1476 D.C.",
+    "Onde": "Mangues",
+    "Consequências": [
+     "Fundação do Forte Estrela do Mar em 1480",
+     "Fundação de Uno",
+     "Contato com Napóis, Sekbet e Goura"
+    ]
+   },
+   "paginas": [
+    59,
+    60,
+    61
+   ]
+  },
+  {
+   "nome": "Cassel",
+   "tipo": "personagem",
+   "aliases": [
+    "Pirata Cassel"
+   ],
+   "resumo": "Pirata do grupo de Edil Nargo que venceu Mini-rum com ele; coordena o Forte Estrela do Mar e o porto, e traz o navio Valente das Marés e a Flecha Azul entre Dian, Quessedir e os Mangues.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Pirata",
+    "Onde está": "Forte Estrela do Mar"
+   },
+   "paginas": [
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "nome": "Colizei Prada",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Futuro pirata que liderou o motim e fugiu com a fragata restante da expedição, levando grande parte dos víveres.",
+   "campos": {
+    "Profissão": "Pirata"
+   },
+   "paginas": [
+    59
+   ]
+  },
+  {
+   "nome": "Alfor",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfo rastreador que acompanhou Edil Nargo em Mini-rum.",
+   "campos": {
+    "Raça": "Elfo",
+    "Profissão": "Rastreador"
+   },
+   "paginas": [
+    61
+   ]
+  },
+  {
+   "nome": "Ongur",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Guerreiro anão que acompanhou Edil Nargo em Mini-rum.",
+   "campos": {
+    "Raça": "Anão",
+    "Profissão": "Guerreiro"
+   },
+   "paginas": [
+    61
+   ]
+  },
+  {
+   "nome": "Rassadi",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote de Blator que acompanhou Edil Nargo em Mini-rum e morreu lá.",
+   "campos": {
+    "Profissão": "Sacerdote de Blator",
+    "Situação": "Morto"
+   },
+   "paginas": [
+    61
+   ]
+  },
+  {
+   "nome": "Adonias",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mercador natural de Conti, na verdade pirata, dono do navio Valente das Marés, que naufragou perto do Forte Estrela do Mar. Firmou aliança comercial com Edil Nargo: financia suas empreitadas e garante compra dos tesouros dos Mangues.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Mercador e pirata",
+    "Segredo": "Seu barco e bens eram fruto de pilhagem"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Viguinier Alonsi",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago arcano, o maior estudioso de Uno, aluno de Iênim Calaudra; seus conhecimentos da natureza foram providenciais para a sobrevivência dos colonos.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Mago arcano",
+    "Onde está": "Uno"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Iênim Calaudra",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfo dourado, líder dos magocratas de Runa e mestre de Viguinier Alonsi.",
+   "campos": {
+    "Raça": "Elfo Dourado",
+    "Cargo": "Líder dos magocratas de Runa",
+    "Onde está": "Runa"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Magocracia de Runa",
+   "tipo": "organizacao",
+   "aliases": [
+    "Grandes Magos de Portis"
+   ],
+   "resumo": "Governo de magos de Runa, em Portis, a quem se pediu auxílio financeiro; a maioria em Uno pensa que ela os mantém.",
+   "campos": {
+    "Sede": "Runa",
+    "Líder": "Iênim Calaudra"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Quessedir",
+   "tipo": "cidade",
+   "aliases": [
+    "portos de Quessedir"
+   ],
+   "resumo": "Porto em Porto Livre, de onde partiu a expedição de Edil Nargo e onde há guildas de piratas que levam aventureiros aos Mangues por preços exorbitantes.",
+   "campos": {
+    "Conhecida por": "Guildas de piratas"
+   },
+   "paginas": [
+    59,
+    62
+   ]
+  },
+  {
+   "nome": "Dian",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Ponto de encontro para onde o barco de Cassel retorna; base para viagens aos Mangues e ao Domo de Arminus.",
+   "campos": {
+    "Conhecida por": "Porto ligado ao Domo de Arminus"
+   },
+   "paginas": [
+    59,
+    62
+   ]
+  },
+  {
+   "nome": "Maginor",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Ruínas de onde vieram livros antigos que descreviam um mundo habitado por mortos e cheio de tesouros; uma jovem elfa sobrevivente trouxe um deles.",
+   "campos": {
+    "Função": "Ruínas antigas"
+   },
+   "paginas": [
+    59
+   ]
+  },
+  {
+   "nome": "Conti",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade natal do mercador Adonias.",
+   "campos": {},
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Dantsem",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Local perto do qual ventos estranhos arrastaram o navio de Adonias para os mares gelados.",
+   "campos": {},
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Ganis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade a quem os marujos eram devotos e a quem foi dedicado o Forte Estrela do Mar.",
+   "campos": {
+    "Seguidores": "Marujos"
+   },
+   "paginas": [
+    60
+   ]
+  },
+  {
+   "nome": "Valente das Marés",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Navio belo, lento e robusto de Adonias, restaurado em oito meses no Forte Estrela do Mar com o apoio dos Goura.",
+   "campos": {
+    "Tipo": "Navio",
+    "Onde está": "Forte Estrela do Mar / Dian"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Flecha Azul",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Barco leve e veloz, de faixa azul, cedido por Adonias para as viagens de Cassel.",
+   "campos": {
+    "Tipo": "Navio",
+    "Onde está": "Rota Forte Estrela do Mar–Quessedir"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Guardiões de Uno",
+   "tipo": "organizacao",
+   "aliases": [
+    "guerreiros de Uno"
+   ],
+   "resumo": "Guerreiros treinados por Edil Nargo para vigiar as oito torres de Uno e defendê-la dos mortos; sem patentes além do Capitão, os experientes são medidos pelos mortos-vivos abatidos.",
+   "campos": {
+    "Sede": "Uno",
+    "Líder": "Edil Nargo",
+    "Membros": "Cerca de 170 homens de armas, mulheres admitidas"
+   },
+   "paginas": [
+    61,
+    62
+   ]
+  },
+  {
+   "nome": "Rota dos Mangues",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Para chegar aos Mangues é preciso bons contatos com guildas de piratas de Quessedir e muito dinheiro, ou ser aventureiro renomado contratado como mercenário. Viagens saem em datas que evitem o inverno das Geleiras e as cheias dos Mangues. A cada seis meses um barco sai do Forte Estrela do Mar levando plantas, animais e relíquias. Mercenários em Uno ganham 1 m.o. por mês mais 5% a 30% das relíquias; de 5 a 8 grupos exploram a região em incursões de cerca de 30 dias.",
+   "campos": {
+    "Valores": "1 m.o./mês + 5% a 30% das relíquias; incursões de 30 dias"
+   },
+   "paginas": [
+    62,
+    63
+   ]
+  },
+  {
+   "nome": "Fortaleza de Uno",
+   "tipo": "local",
+   "aliases": [
+    "Uno (fortaleza)"
+   ],
+   "resumo": "Assentamento no Monte Grendel, nas ruínas de uma velha fortaleza de pedra de uma civilização desaparecida; no 19º ano acomoda até 500 pessoas, com oito torres de vigia e sinais de fogo. Cultiva arroz, grãos e legumes e negocia com Goura e Sekbet.",
+   "campos": {
+    "Onde fica": "Monte Grendel",
+    "Função": "Colônia humana e base de exploração",
+    "Perigos": "Incursões de mortos-vivos",
+    "Governante": "Edil Nargo"
+   },
+   "paginas": [
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "nome": "Pulgur",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Minério incomum na região, que pode servir para confeccionar objetos mágicos; boatos dizem que os Napóis sabem onde achá-lo por amizade com Blur, o que negam.",
+   "campos": {
+    "Tipo": "Minério",
+    "Poderes": "Confecção de objetos mágicos"
+   },
+   "paginas": [
+    55
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Edil Nargo",
+   "para": "Uno",
+   "tipo": "governa"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Portis",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Expedição de Edil Nargo",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Forte Estrela do Mar",
+   "tipo": "criou"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Uno",
+   "tipo": "criou"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Mini-rum",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Cassel",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Adonias",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Rainha Perse",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Guardiões de Uno",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Guardiões de Uno",
+   "para": "Uno",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Expedição de Edil Nargo",
+   "para": "Mangues",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Expedição de Edil Nargo",
+   "para": "Quessedir",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Cassel",
+   "para": "Forte Estrela do Mar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cassel",
+   "para": "Mini-rum",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Colizei Prada",
+   "para": "Expedição de Edil Nargo",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Colizei Prada",
+   "para": "Edil Nargo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Alfor",
+   "para": "Edil Nargo",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Ongur",
+   "para": "Edil Nargo",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Rassadi",
+   "para": "Edil Nargo",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Rassadi",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Alfor",
+   "para": "Mini-rum",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Ongur",
+   "para": "Mini-rum",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Rassadi",
+   "para": "Mini-rum",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Adonias",
+   "para": "Conti",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Adonias",
+   "para": "Valente das Marés",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Flecha Azul",
+   "para": "Adonias",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Viguinier Alonsi",
+   "para": "Uno",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Viguinier Alonsi",
+   "para": "Iênim Calaudra",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Iênim Calaudra",
+   "para": "Magocracia de Runa",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Magocracia de Runa",
+   "para": "Runa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Runa",
+   "para": "Portis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Quessedir",
+   "para": "Porto Livre",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dian",
+   "para": "Domo de Arminus",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Maginor",
+   "para": "Expedição de Edil Nargo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Adonias",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Forte Estrela do Mar",
+   "para": "Ganis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fortaleza de Uno",
+   "para": "Uno",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fortaleza de Uno",
+   "para": "Monte Grendel",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rota dos Mangues",
+   "para": "Quessedir",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Rota dos Mangues",
+   "para": "Uno",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Pulgur",
+   "para": "Cadeia Ergoniana",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Uno",
+   "para": "Goura",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Uno",
+   "para": "Sekbet",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Uno",
+   "para": "Napól",
+   "tipo": "aliado_de"
+  }
+ ]
+}

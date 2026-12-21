@@ -1,0 +1,1071 @@
+{
+ "livro": "051",
+ "paginas": [
+  24,
+  40
+ ],
+ "entidades": [
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [
+    "Deusa da Fúria",
+    "Senhora da Matança",
+    "deusa da destruição"
+   ],
+   "resumo": "Deusa da fúria, da destruição e do prazer na luta, filha de Blator e terceira da tríade dos deuses da guerra. Defende a ordem a todo custo, usando o próprio caos para destruí-lo, e é também vista como impulso pela vida e instinto de sobrevivência. Seu culto cresce com os conflitos, rivalizando com Blator em Verrogar.",
+   "campos": {
+    "Domínios": [
+     "Fúria",
+     "Destruição",
+     "Prazer na luta",
+     "Impulso de sobrevivência"
+    ],
+    "Símbolo": "Relâmpago",
+    "Cor": "Cobre",
+    "Aparência": "Mulher belíssima, de porte avantajado, pele branca, longos cabelos cor de fogo, olhos muito azuis, armadura completa de cobre com detalhes negros e enorme montante",
+    "Temperamento": "Muito instável, ira fácil, mas zelosa com os fiéis e capaz de audácia diplomática",
+    "Descendentes": [
+     "Lena",
+     "Plandis (união com Selimom)"
+    ],
+    "Relações com outros deuses": "Ama Selimom; só respeita o irmão Crizagom; indignação e admiração por Blator; maior desafeto é Palier (rejeita magia em batalha); acha Parom calado e Cambu falante; relação difícil com Maira; vê em Cruine o elo do ciclo da destruição; Cruine tem preferência por ela, segundo boato",
+    "Reinos onde mais atua": [
+     "Verrogar",
+     "Dantsem",
+     "Levânia"
+    ],
+    "Popularidade": "Baixa em geral, crescente em regiões de conflito",
+    "Festas": [
+     "Batismo de Fogo (13º dia do mês da Paixão)",
+     "Oferenda de Sangue (23º dia do mês do Sangue)",
+     "Amor da Deusa (12º dia do mês do Conflito)"
+    ],
+    "Doutrinas do culto": [
+     "Destruir o caos usando os meios necessários",
+     "Combater o caos com o próprio caos",
+     "Batalhar com fúria cega até a vitória",
+     "Prazer no sofrimento alheio leva ao caos; piedade no campo leva à fraqueza",
+     "Honrar a coragem, mesmo de adversários",
+     "Respeitar a hierarquia religiosa"
+    ]
+   },
+   "paginas": [
+    25,
+    26,
+    27,
+    29
+   ]
+  },
+  {
+   "nome": "Ordem de Crezir",
+   "tipo": "organizacao",
+   "aliases": [
+    "sacerdotes de Crezir"
+   ],
+   "resumo": "Ordem sacerdotal de Crezir, de sacerdotes que vestem trajes de guerra suntuosos mesmo em paz. Tem pouca importância política em tempos de paz, mas em guerra os governantes temem sua ira. Não aceita rendição; fuga é vergonha. Seguidores que usam a doutrina para a crueldade gratuita sofrem a fúria da deusa.",
+   "campos": {
+    "Sede": "Ninho dos Dragões (ordem guerreira dos Dragões Vermelhos)",
+    "Templo": "Pedra escura, torres pequenas e saliências pontiagudas, escultura de raio, detalhes de cobre, uma só entrada e janelas altas e pequenas, interior escuro com archotes e fitas pretas e acobreadas, altar de sacrifícios",
+    "Vestimenta": "Couraças parciais ou cotas de malha, armas de corte e túnica preta com raio cobre",
+    "Locais sagrados": [
+     "Ninho dos Dragões",
+     "Altares dos templos (só sacerdotes e ligados ao culto)"
+    ],
+    "Itens sagrados": "Tesouro de dragões derrotados, armadura de escamas de dragão para o líder; armas consagradas",
+    "Influência política": "Pouca em paz; temida em guerra"
+   },
+   "paginas": [
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Dragões Vermelhos",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Ordem guerreira de Crezir, cuja fortaleza é o Ninho dos Dragões. A lenda diz que possui força militar capaz de devastar qualquer exército do mundo conhecido.",
+   "campos": {
+    "Sede": "Ninho dos Dragões",
+    "Objetivo": "Guerra em nome de Crezir"
+   },
+   "paginas": [
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Ninho dos Dragões",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Fortaleza dos Dragões Vermelhos encravada em lugar pouco conhecido da Cordilheira do Dragão (montes Crassius), a noroeste da cidade de Treva, em Verrogar, quase na divisa com Dartel e o grande deserto. Praticamente inacessível a quem não é da Ordem; guarda tesouro de dragões derrotados.",
+   "campos": {
+    "Onde fica": "Cordilheira do Dragão, noroeste de Treva, em Verrogar",
+    "Função": "Fortaleza da ordem guerreira de Crezir"
+   },
+   "paginas": [
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Cordilheira do Dragão",
+   "tipo": "regiao",
+   "aliases": [
+    "montes Crassius",
+    "Montes Crassius"
+   ],
+   "resumo": "Cordilheira, também chamada montes Crassius, onde se esconde o Ninho dos Dragões.",
+   "campos": {
+    "Terreno": "Cordilheira"
+   },
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Treva",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de Verrogar; o Ninho dos Dragões fica a noroeste dela.",
+   "campos": {
+    "Reino": "Verrogar"
+   },
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Dartel",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino próximo ao Ninho dos Dragões, que faz divisa com Verrogar e o grande deserto.",
+   "campos": {},
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Fogo",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Titã derrotado por Crezir com as mãos nuas na guerra contra os titãs; ela chegou a arrancar-lhe um membro.",
+   "campos": {
+    "Raça": "Titã"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Desastre Bankdi",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Desastre do qual Tagmar renasceu; após ele, Crezir passou a ter grande quantidade de fiéis.",
+   "campos": {},
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Crizagom",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus da Honra e da Justiça",
+    "Lorde da Justiça",
+    "Mestre da Estratégia",
+    "Senhor da Guerra Justa"
+   ],
+   "resumo": "Deus da honra e da justiça, filho de Blator e irmão de Crezir; símbolo máximo da nobreza dos sentimentos, e não do sangue. Atua em tribunais e campos de batalha, sempre justo e imparcial, e intercede pelos mortais no Tribunal dos Mortos de Cruine. Seus devotos incluem cavaleiros, sacerdotes e paladinos.",
+   "campos": {
+    "Domínios": [
+     "Honra",
+     "Justiça",
+     "Nobreza de espírito",
+     "Guerra justa"
+    ],
+    "Símbolo": "Balança entre os povos; espada com a ponta no chão entre os guerreiros",
+    "Cor": "Prateado",
+    "Aparência": "Guerreiro altivo com armadura prateada, capa azul esvoaçante, escudo triangular no braço esquerdo e martelo de guerra com gemas; por vezes montado em grande alazão",
+    "Temperamento": "Determinado, forte, vontade férrea; implacável com o mal e a injustiça",
+    "Descendentes": "Sem evidências",
+    "Relações com outros deuses": "Boas com todos; grande amizade com Selimom e Sevides; Blator se orgulha dele; Crezir o procura por conselhos; Palier indiferente; Cambu e Lena o evitam; Parom não hostil; Plandis o ignora; Maira e Ganis raramente se relacionam; intercede no Tribunal de Cruine",
+    "Reinos onde mais atua": [
+     "Azanti",
+     "Filanti"
+    ],
+    "Popularidade": "Alta entre guerreiros e magistrados; baixa em regiões rurais, entre elfos e navegantes (que preferem a justiça de Ganis)",
+    "Festas": [
+     "Vitória da Justiça (9º dia do mês da Paz) em Zanta",
+     "Memorial dos Ancestrais (4º dia do mês da Sabedoria)",
+     "Noite dos Justos (29º dia do mês da Justiça)"
+    ],
+    "Doutrinas do culto": [
+     "Defender a verdade a qualquer custo",
+     "Viver os preceitos de honra e justiça",
+     "Espalhar a mensagem de honra, verdade e justiça",
+     "Ser exemplo de honestidade e coragem"
+    ]
+   },
+   "paginas": [
+    32,
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "nome": "Ordem Sagrada dos Bravos Cavaleiros da Justiça",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem de Crizagom",
+    "Ordem dos Cavaleiros da Justiça",
+    "Bravos Cavaleiros da Justiça"
+   ],
+   "resumo": "Ordem de cavaleiros e paladinos de Crizagom, fundada por Magnus Supramati, o primeiro Paladino. Tem influência limitada até em Azanti, seu reino natal, mas é bem recebida em qualquer corte e mais influente no campo jurídico e militar.",
+   "campos": {
+    "Sede": "Azanti (monumento aos Mil Mártires na sede da ordem)",
+    "Líder": "Sumo sacerdote de Crizagom",
+    "Templo": "Paredes grossas de pedra com reforço de metal; grandes templos funcionam como fortalezas e abrigo para camponeses",
+    "Vestimenta": "Túnica azul escura com prata; em missão, armadura Honra, escudo triangular Bravura e arma Justiça (geralmente martelo de guerra)",
+    "Itens sagrados": [
+     "Alma dos Mártires",
+     "Chifre de unicórnio (veracidade duvidosa)",
+     "Armadura, Escudo e Martelo de Guerra de Crizagom"
+    ],
+    "Locais sagrados": [
+     "Catedral de Azanti",
+     "Grandes Templos",
+     "Monumento aos Mil Mártires",
+     "Criptas e monumentos de guerreiros de Crizagom"
+    ]
+   },
+   "paginas": [
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "nome": "Magnus Supramati",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Primeiro Paladino e fundador da Ordem Sagrada dos Bravos Cavaleiros da Justiça. É o maior nome celebrado hoje no Memorial dos Ancestrais.",
+   "campos": {
+    "Profissão": "Paladino",
+    "Cargo": "Fundador da Ordem Sagrada dos Bravos Cavaleiros da Justiça"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Catedral de Crizagom em Zanta",
+   "tipo": "local",
+   "aliases": [
+    "Grande Catedral de Crizagom",
+    "Catedral de Azanti"
+   ],
+   "resumo": "Grande catedral de Crizagom em Zanta, onde o sumo sacerdote lidera a Vitória da Justiça. Zanta possui ainda um muro de mármore branco com os nomes dos campeões da justiça, gravados por um enviado dos céus.",
+   "campos": {
+    "Onde fica": "Zanta",
+    "Função": "Templo principal do culto de Crizagom"
+   },
+   "paginas": [
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "nome": "Zanta",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade com a grande Catedral de Crizagom e muro com os nomes dos campeões da justiça. Foi capturada pelos demonistas na guerra contra a Seita.",
+   "campos": {
+    "Conhecida por": "Catedral de Crizagom"
+   },
+   "paginas": [
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "nome": "Azanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino natal da Ordem Sagrada dos Bravos Cavaleiros da Justiça, onde o culto de Crizagom é mais forte.",
+   "campos": {
+    "Religião": "Crizagom"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino onde o culto de Crizagom é mais forte.",
+   "campos": {
+    "Religião": "Crizagom"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "a Seita"
+   ],
+   "resumo": "Seita demonista que proliferou em Tagmar e foi derrotada e expulsa do mundo na guerra de resistência celebrada na Vitória da Justiça.",
+   "campos": {
+    "Objetivo": "Dominar Tagmar com demônios"
+   },
+   "paginas": [
+    32,
+    33
+   ]
+  },
+  {
+   "nome": "Guerra contra a Seita",
+   "tipo": "evento",
+   "aliases": [
+    "guerra contra a seita"
+   ],
+   "resumo": "Guerra de resistência contra a Seita e os demonistas, na qual Zanta foi capturada. Crizagom cedeu a Alma dos Mártires a um paladino e uma armadura relíquia foi forjada em um Templo de Todos os Deuses. Blator reunia-se com Cruine durante o conflito.",
+   "campos": {
+    "Consequências": "Seita expulsa de Tagmar; relíquia da armadura perdida com a queda de Zanta"
+   },
+   "paginas": [
+    33,
+    35,
+    38
+   ]
+  },
+  {
+   "nome": "Demonistas",
+   "tipo": "organizacao",
+   "aliases": [
+    "seitas demonistas"
+   ],
+   "resumo": "Seitas que servem demônios; capturaram Zanta na guerra contra a Seita. Seu crescimento leva a Ordem de Cruine a pressionar os reinos.",
+   "campos": {},
+   "paginas": [
+    35,
+    39
+   ]
+  },
+  {
+   "nome": "Alma dos Mártires",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Espada de mão e meia cedida por Crizagom a um de seus paladinos durante a guerra contra a Seita.",
+   "campos": {
+    "Tipo": "Espada de mão e meia, relíquia divina",
+    "Onde está": "Com a ordem (a ordem a guarda)"
+   },
+   "paginas": [
+    35
+   ]
+  },
+  {
+   "nome": "Armadura, Escudo e Martelo de Guerra de Crizagom",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Conjunto forjado em um dos Templos de Todos os Deuses durante a guerra contra a Seita e usado pelo sumo sacerdote. Perdeu-se quando Zanta foi capturada; seus poderes, que se diz enormes, são desconhecidos.",
+   "campos": {
+    "Tipo": "Armadura, escudo e martelo",
+    "Onde está": "Perdido"
+   },
+   "paginas": [
+    35
+   ]
+  },
+  {
+   "nome": "Templos de Todos os Deuses",
+   "tipo": "local",
+   "aliases": [
+    "Templo de Todos os Deuses"
+   ],
+   "resumo": "Templos onde, durante a guerra contra a Seita, foi forjada a armadura de Crizagom.",
+   "campos": {},
+   "paginas": [
+    35
+   ]
+  },
+  {
+   "nome": "Biblioteca de Portis",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Acervo de onde se extrai o livro A Origem dos Deuses.",
+   "campos": {},
+   "paginas": [
+    32
+   ]
+  },
+  {
+   "nome": "Tribunal dos Mortos",
+   "tipo": "local",
+   "aliases": [
+    "Tribunal de Cruine"
+   ],
+   "resumo": "Tribunal no reino de Cruine onde as almas passam pelo Julgamento Final. Crizagom intercede ali pelos mortais e é o primeiro que veem ao chegar.",
+   "campos": {
+    "Onde fica": "Reino de Cruine"
+   },
+   "paginas": [
+    33,
+    34,
+    38
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus da Morte e da Vida",
+    "juiz das almas"
+   ],
+   "resumo": "Deus que zela pelo pós-morte: julga as almas, pune ou recompensa e reconduz os que reencarnam. Imparcial e discreto, odeia apenas mortos-vivos e demônios, que deturpam o ciclo da vida. Segundo o livro, não é o deus da morte, mas do pós-morte, e símbolo de renovação.",
+   "campos": {
+    "Domínios": [
+     "Pós-morte",
+     "Julgamento das almas",
+     "Reencarnação",
+     "Ciclo da vida"
+    ],
+    "Símbolo": "Círculo preto sobre círculo branco (eclipse); círculo metade preto metade branco (ciclo)",
+    "Cor": "Preto",
+    "Aparência": "Juiz de olhos cobertos pelo capuz de um manto preto diante de uma balança, ou homem de cabelos negros cobrindo o rosto sentado em trono de pedra, vestido de negro e com coroa negra",
+    "Temperamento": "Imparcial, silencioso, discreto e hospitaleiro; visto como impiedoso",
+    "Descendentes": "Não há conhecidos",
+    "Relações com outros deuses": "Diplomática e cordial; Crizagom toma parte nos julgamentos; Blator o visitava na guerra contra a Seita; boato de que Crezir é a preferida; Palier diz que decifrá-lo é impossível",
+    "Reinos onde mais atua": [
+     "Luna",
+     "Telas",
+     "regiões que fazem fronteira com Verrogar"
+    ],
+    "Popularidade": "Cultuado por magistrados, juízes e grávidas; respeitado e temido por todos",
+    "Festas": "Festa do Ciclo Natural da Vida (último dia do ano, Dia de Cruine)",
+    "Doutrinas do culto": [
+     "Não tolerar deturpações do ciclo da vida; eliminar mortos-vivos e demônios",
+     "Respeitar a vida que a mãe carrega",
+     "Honrar os mortos e rezar por seu descanso",
+     "Sempre enterrar os mortos, até indigentes"
+    ]
+   },
+   "paginas": [
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Ordem de Cruine",
+   "tipo": "organizacao",
+   "aliases": [
+    "ordem de Cruine",
+    "sacerdotes de Cruine"
+   ],
+   "resumo": "Ordem sacerdotal de Cruine que instrui os fiéis sobre o ciclo da vida e a aceitação da morte, cuida dos ritos fúnebres e administra cemitérios. As sacerdotisas são hábeis parteiras. Pressiona os reinos contra as seitas demonistas.",
+   "campos": {
+    "Templo": "Estilo gótico sóbrio, pouco iluminado; cemitério nos fundos e porão para embalsamar e preparar corpos",
+    "Vestimenta": "Longos mantos negros com capuz largo",
+    "Itens sagrados": [
+     "Grilhões de Cruine",
+     "Vingadoras Sagradas",
+     "Anel do Juiz Perfeito",
+     "Espelho de Cruine",
+     "Joia de Cruine"
+    ],
+    "Locais sagrados": "Santuário subterrâneo na cordilheira da Navalha; templos em Dameste, Telas e Saravossa"
+   },
+   "paginas": [
+    39,
+    40
+   ]
+  },
+  {
+   "nome": "Ordem da Noite Eterna",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Ordem fundada por Galana, morto-vivo arrependido, com sede em grande santuário subterrâneo nas cavernas da cordilheira da Navalha, em Luna. Seus membros usam as Vingadoras Sagradas contra mortos-vivos.",
+   "campos": {
+    "Sede": "Santuário subterrâneo da cordilheira da Navalha, em Luna",
+    "Líder": "Galana (fundadora)",
+    "Itens": "Vingadoras Sagradas"
+   },
+   "paginas": [
+    39,
+    40
+   ]
+  },
+  {
+   "nome": "Galana",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Ser morto-vivo que se arrependeu de seu destino e fundou a Ordem da Noite Eterna. Segundo a lenda, recebeu instruções do próprio Cruine e foi acolhida em seu reino.",
+   "campos": {
+    "Raça": "Morto-vivo",
+    "Cargo": "Fundadora da Ordem da Noite Eterna"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Cordilheira da Navalha",
+   "tipo": "regiao",
+   "aliases": [
+    "cordilheira da Navalha"
+   ],
+   "resumo": "Cordilheira em Luna, em cujas cavernas fica o principal santuário de Cruine.",
+   "campos": {
+    "Terreno": "Cordilheira com cavernas"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Luna",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino onde Cruine é cultuado como protetor contra a peste e onde fica o principal santuário do deus.",
+   "campos": {
+    "Religião": "Cruine"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Telas",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade perto d'Os Mangues onde Cruine é invocado contra os zumbis; tem templo cujos sacerdotes rezam pelo descanso dos zumbis.",
+   "campos": {
+    "Perigos": "Zumbis d'Os Mangues"
+   },
+   "paginas": [
+    36,
+    39
+   ]
+  },
+  {
+   "nome": "Os Mangues",
+   "tipo": "regiao",
+   "aliases": [
+    "Mangues"
+   ],
+   "resumo": "Região de onde crescem zumbis, que ameaçam Telas e arredores.",
+   "campos": {
+    "Perigos": "Zumbis"
+   },
+   "paginas": [
+    36,
+    39
+   ]
+  },
+  {
+   "nome": "Zumbi",
+   "tipo": "criatura",
+   "aliases": [
+    "Zumbis"
+   ],
+   "resumo": "Morto-vivo que prolifera em Os Mangues, contra o qual Cruine é invocado.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Habitat": "Os Mangues"
+   },
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "nome": "Dameste",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade próxima à fronteira com o Campo Branco, com grande templo de Cruine onde os sacerdotes rezam pelo descanso dos fantasmas.",
+   "campos": {},
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Campo Branco",
+   "tipo": "regiao",
+   "aliases": [
+    "campo branco"
+   ],
+   "resumo": "Região assombrada por fantasmas, ao lado de Dameste.",
+   "campos": {
+    "Perigos": "Fantasmas"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Saravossa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade com o maior templo de Cruine e o maior cemitério de Tagmar, onde grandes reis estão enterrados; peregrinos o visitam no dia de Cruine.",
+   "campos": {
+    "Conhecida por": "Maior cemitério e templo de Cruine; Biblioteca de Saravossa"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Grilhões de Cruine",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Lanças abençoadas que imobilizam mortos-vivos ao toque.",
+   "campos": {
+    "Tipo": "Lança abençoada",
+    "Poderes": "Imobiliza mortos-vivos ao toque"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Vingadoras Sagradas",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Espadas usadas pelos membros da Ordem da Noite Eterna.",
+   "campos": {
+    "Tipo": "Espadas"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Anel do Juiz Perfeito",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Anel que dá ao portador a capacidade de ver se alguém é culpado ou inocente de um crime de que é acusado.",
+   "campos": {
+    "Tipo": "Anel",
+    "Poderes": "Detecta culpa ou inocência"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Espelho de Cruine",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grande espelho que dizem ser portal para o reino dos mortos, com a inscrição de abandonar toda esperança; ninguém sabe se existe.",
+   "campos": {
+    "Tipo": "Espelho, portal",
+    "Onde está": "Desconhecido"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Joia de Cruine",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Suposta pedra negra e ovalada com a qual se diz poder entrar em contato com Cruine em seu reino.",
+   "campos": {
+    "Tipo": "Pedra negra"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Reino de Cruine",
+   "tipo": "local",
+   "aliases": [
+    "reino dos mortos",
+    "mundo dos mortos"
+   ],
+   "resumo": "Domínio de Cruine, uma caverna na penumbra de rocha maciça com trono de pedra, para onde vão as almas. Sede do Tribunal dos Mortos.",
+   "campos": {
+    "Função": "Pós-morte e julgamento das almas"
+   },
+   "paginas": [
+    37,
+    38
+   ]
+  },
+  {
+   "nome": "Crassius",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Comandante de uma tropa que, traído por seu irmão, foi aniquilado e morto após disparar contra ele; desperta no reino de Cruine. Personagem do prefácio de Cruine.",
+   "campos": {
+    "Profissão": "Comandante de tropa, arqueiro",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    37
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Crezir",
+   "para": "Blator",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Crizagom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Selimom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Lena",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Plandis",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Palier",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Fogo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Ordem de Crezir",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Crezir",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dragões Vermelhos",
+   "para": "Ordem de Crezir",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Dragões Vermelhos",
+   "para": "Ninho dos Dragões",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Crezir",
+   "para": "Ninho dos Dragões",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ninho dos Dragões",
+   "para": "Cordilheira do Dragão",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ninho dos Dragões",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Treva",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Dartel",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Levânia",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Crezir",
+   "para": "Desastre Bankdi",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Crizagom",
+   "para": "Blator",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Crizagom",
+   "para": "Selimom",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Crizagom",
+   "para": "Sevides",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Crizagom",
+   "para": "Cruine",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Crizagom",
+   "para": "Guerra contra os Titãs",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Crizagom",
+   "para": "Ordem Sagrada dos Bravos Cavaleiros da Justiça",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem Sagrada dos Bravos Cavaleiros da Justiça",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Magnus Supramati",
+   "para": "Ordem Sagrada dos Bravos Cavaleiros da Justiça",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ordem Sagrada dos Bravos Cavaleiros da Justiça",
+   "para": "Azanti",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Catedral de Crizagom em Zanta",
+   "para": "Zanta",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Azanti",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Filanti",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Seita",
+   "para": "Guerra contra a Seita",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Demonistas",
+   "para": "Guerra contra a Seita",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Demonistas",
+   "para": "Zanta",
+   "tipo": "governa"
+  },
+  {
+   "de": "Seita",
+   "para": "Demonistas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ordem Sagrada dos Bravos Cavaleiros da Justiça",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Crizagom",
+   "para": "Alma dos Mártires",
+   "tipo": "criou"
+  },
+  {
+   "de": "Alma dos Mártires",
+   "para": "Ordem Sagrada dos Bravos Cavaleiros da Justiça",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Armadura, Escudo e Martelo de Guerra de Crizagom",
+   "para": "Templos de Todos os Deuses",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Armadura, Escudo e Martelo de Guerra de Crizagom",
+   "para": "Ordem Sagrada dos Bravos Cavaleiros da Justiça",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Crizagom",
+   "para": "Tribunal dos Mortos",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Tribunal dos Mortos",
+   "para": "Reino de Cruine",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cruine",
+   "para": "Reino de Cruine",
+   "tipo": "governa"
+  },
+  {
+   "de": "Cruine",
+   "para": "Blator",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Crezir",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Demonistas",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Zumbi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Ordem de Cruine",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Cruine",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Cruine",
+   "para": "Demonistas",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ordem da Noite Eterna",
+   "para": "Ordem de Cruine",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ordem da Noite Eterna",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Galana",
+   "para": "Ordem da Noite Eterna",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Galana",
+   "para": "Ordem da Noite Eterna",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ordem da Noite Eterna",
+   "para": "Cordilheira da Navalha",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Cordilheira da Navalha",
+   "para": "Luna",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Luna",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Telas",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Telas",
+   "para": "Os Mangues",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Zumbi",
+   "para": "Os Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dameste",
+   "para": "Campo Branco",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Saravossa",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Biblioteca de Saravossa",
+   "para": "Saravossa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Grilhões de Cruine",
+   "para": "Ordem de Cruine",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Vingadoras Sagradas",
+   "para": "Ordem da Noite Eterna",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Anel do Juiz Perfeito",
+   "para": "Ordem de Cruine",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Espelho de Cruine",
+   "para": "Reino de Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Joia de Cruine",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Crassius",
+   "para": "Reino de Cruine",
+   "tipo": "fica_em"
+  }
+ ]
+}

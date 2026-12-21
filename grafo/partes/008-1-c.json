@@ -1,0 +1,1156 @@
+{
+ "livro": "008",
+ "paginas": [
+  27,
+  34
+ ],
+ "entidades": [
+  {
+   "nome": "Ludgrim",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Ludgrim",
+    "ludgrianos"
+   ],
+   "resumo": "Um dos maiores reinos do Mundo Conhecido, na parte mais meridional de Tagmar, formado em 1116 d.C. pela união de humanos, meio-elfos e elfos sob Eredil ('Ludgrim' significa 'União'). Tem muitas florestas, clima temperado com invernos rigorosos e neblina nas regiões baixas, e a maior população de meio-elfos do mundo. Próspero sob o rei Darniar, preocupa-se com a ameaça de Verrogar.",
+   "campos": {
+    "Capital": "Donatar",
+    "Governo": "Monarquia; a palavra do rei é lei, assessorada por um conselho liderado pelo Conselheiro-Mor",
+    "Governante": "Rei Darniar",
+    "Clima": "Temperado; verão fresco, inverno rigoroso que congela rios e lagos; neblina nas baixadas",
+    "Terreno": "Florestas densas, vales, montanhas ao sul",
+    "Raças": [
+     "Meio-elfos (maioria)",
+     "Humanos",
+     "Elfos",
+     "Pequeninos",
+     "Anões"
+    ],
+    "Idioma": "Malês (meridional), além de línguas élficas, anãs e pequeninas",
+    "Religião": [
+     "Selimom",
+     "Palier",
+     "Sevides",
+     "Maira Vet",
+     "Crizagom"
+    ],
+    "Economia": [
+     "Excedentes agrícolas",
+     "Especiarias para poções",
+     "Peixes Pigi",
+     "Instrumentos musicais",
+     "Lã",
+     "Minas nas montanhas"
+    ],
+    "Perigos": [
+     "Orcos e bárbaros do sul",
+     "Homens-fera da Floresta de Tambar",
+     "Neblina e densidade das florestas"
+    ],
+    "Magia": "Aceita, desde que não desrespeite as leis nem cause prejuízo a outros",
+    "Exército": "Grande, patrulha as fronteiras e tem os melhores arqueiros não élficos de Tagmar",
+    "Escravidão": "Só o estado tem escravos, como punição; servos são comuns e protegidos pelo governo"
+   },
+   "paginas": [
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "nome": "Donatar",
+   "tipo": "cidade",
+   "aliases": [
+    "Pérola do Sul"
+   ],
+   "resumo": "Capital de Ludgrim, conhecida como a Pérola do Sul, famosa por suas ovelhas de lã de ótima qualidade e por uma arquitetura que une traços élficos e humanos, com casas térreas misturadas à vegetação e ruas de brita. Tem o nome do príncipe élfico morto na guerra contra os orcos. Divide-se em quatro seções: a Nobre (Castelo Real), a central dos comerciantes, O Celeiro (fazendas) e a leste (prédios do governo, catedral de Selimom, biblioteca, milícia).",
+   "campos": {
+    "Reino": "Ludgrim",
+    "Governante": "Rei Darniar",
+    "Conhecida por": [
+     "Lã de ovelhas",
+     "Arquitetura élfico-humana",
+     "Catedral de Selimom"
+    ],
+    "Seções": [
+     "Seção Nobre (Castelo Real, mansões, melhores serviços)",
+     "Bairro dos Comerciantes (central; gatunos à noite)",
+     "O Celeiro (sul, fazendas)",
+     "Seção leste (governo, catedral, biblioteca central, milícia)"
+    ]
+   },
+   "paginas": [
+    32,
+    29
+   ]
+  },
+  {
+   "nome": "Grima",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade portuária a oeste de Ludgrim, com docas recém-ampliadas, de onde partem navios para cidades costeiras, principalmente da Levânia. Sofre com ladrões e assassinos e tem dezenas de tabernas, como O Refúgio do Náufrago e O Punhal Esquecido.",
+   "campos": {
+    "Reino": "Ludgrim",
+    "Conhecida por": [
+     "Porto",
+     "Tabernas",
+     "Criminalidade"
+    ],
+    "Rumores": "Dizem abrigar a Guilda do Punhal Negro, de assassinos, responsável por mortes de nobres, que atende até fora do reino."
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Serfa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade à beira da Estrada Real, nascida do assentamento de trabalhadores, com comércio intenso e lucrativo. Passa por momentos difíceis, pois a filha do governante, o Barão Randal, sofre de uma doença de origem desconhecida.",
+   "campos": {
+    "Reino": "Ludgrim",
+    "Governante": "Barão Randal",
+    "Rumores": "A doença da filha do Barão seria uma maldição lançada por uma antiga amante abandonada que se tornou maga e jurou vingança."
+   },
+   "paginas": [
+    33,
+    34
+   ]
+  },
+  {
+   "nome": "Forte Galatel",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Segunda maior estrutura militar de Ludgrim, perto da nascente do rio Galatel, abriga quase 300 soldados. Protege os peixes Pigi e envia tropas contra raças selvagens que cruzam a fronteira sul.",
+   "campos": {
+    "Onde fica": "Nascente do rio Galatel, Ludgrim",
+    "Função": "Patrulhar o rio e a fronteira sul",
+    "Guarnição": "Quase 300 soldados"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Timor",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Vila isolada nas colinas de Cartã, produtora do Meelbernil, bebida destilada de frutas que só crescem ali e que é muito procurada por bardos.",
+   "campos": {
+    "Reino": "Ludgrim",
+    "Conhecida por": "Meelbernil"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Meelbernil",
+   "tipo": "item",
+   "aliases": [
+    "Meelberne"
+   ],
+   "resumo": "Bebida amarga destilada do suco das frutas Meelberne, que crescem só em arbustos espinhosos das colinas de Cartã. Tem fama de relaxar a garganta e suavizar a voz; menosprezada por estrangeiros não élficos, é muito procurada por bardos.",
+   "campos": {
+    "Tipo": "Bebida",
+    "Onde está": "Timor"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Balinor",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Antiga vila próspera, hoje pequena cidade no centro de Ludgrim, num vale montanhoso entre o rio Galatel e a floresta de Siltam. Lucra com uma aliança entre seu prefeito e os anões da região, que dão proteção extra a quem cruza as montanhas e fornecem produtos forjados.",
+   "campos": {
+    "Reino": "Ludgrim",
+    "Governante": "Prefeito (não nomeado)",
+    "Conhecida por": "Aliança com os anões"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Agrimir",
+   "tipo": "cidade",
+   "aliases": [
+    "Grande Forte"
+   ],
+   "resumo": "Cidade mais isolada de Ludgrim, ao sul, perto das terras selvagens. Nasceu como o Grande Forte, maior instalação militar do reino, ordenado por Eredil e comandado por Agrimir com mais de 500 soldados e suas famílias, e ganhou o nome do primeiro habitante. Hoje vive de subsistência, com comércio pequeno, e é refúgio seguro para viajantes.",
+   "campos": {
+    "Reino": "Ludgrim",
+    "Conhecida por": "Antigo Grande Forte na fronteira sul"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Floresta de Siltam",
+   "tipo": "regiao",
+   "aliases": [
+    "Florestas de Siltam",
+    "Último Grande Refúgio"
+   ],
+   "resumo": "Floresta que é o lar dos elfos de Ludgrim, a sudoeste da capital. Refúgio élfico contra os orcos e depois da Seita, onde fica a Ordem do Alvorecer. Invasores são mortos; patrulheiros tentam levar para fora quem entra sem convite.",
+   "campos": {
+    "Terreno": "Floresta",
+    "Habitantes": "Elfos",
+    "Perigos": "Patrulheiros élficos mortais para intrusos"
+   },
+   "paginas": [
+    29,
+    33
+   ]
+  },
+  {
+   "nome": "Floresta de Tambar",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Floresta de Ludgrim onde se fala de uma comunidade de homens-fera responsável pelo desaparecimento de viajantes e caravanas. Uma tropa enviada pelo rei está com retorno atrasado em quase 15 dias.",
+   "campos": {
+    "Terreno": "Floresta",
+    "Perigos": [
+     "Homens-fera",
+     "Desaparecimento de caravanas"
+    ],
+    "Rumores": "O rei enviou uma tropa para investigar e ela está atrasada quase 15 dias."
+   },
+   "paginas": [
+    31,
+    34
+   ]
+  },
+  {
+   "nome": "Colinas de Cartã",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Colinas perto de Timor, com arbustos espinhosos onde crescem exclusivamente as frutas Meelberne.",
+   "campos": {
+    "Terreno": "Colinas"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Montanhas Morânicas",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Cadeia de montanhas ao sul de Ludgrim; na parte leste vive uma comunidade de anões e há minas recém-descobertas.",
+   "campos": {
+    "Terreno": "Montanhas",
+    "Habitantes": "Anões"
+   },
+   "paginas": [
+    28,
+    31
+   ]
+  },
+  {
+   "nome": "Terras Selvagens",
+   "tipo": "regiao",
+   "aliases": [
+    "Sul Selvagem"
+   ],
+   "resumo": "Terras ao sul de Ludgrim e Eredra, habitadas por bárbaros, orcos e outras bestas, e pelos clãs Volins. De lá vieram os exércitos que atacaram Ludgrim e Eredra.",
+   "campos": {
+    "Habitantes": [
+     "Bárbaros",
+     "Orcos",
+     "Trolls",
+     "Ogros",
+     "Clãs Volins"
+    ]
+   },
+   "paginas": [
+    28,
+    36
+   ]
+  },
+  {
+   "nome": "Mar do Afogado",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Mar a oeste de Ludgrim.",
+   "campos": {},
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Rio Galatel",
+   "tipo": "regiao",
+   "aliases": [
+    "Galatel"
+   ],
+   "resumo": "Rio de Ludgrim, onde vivem os pequenos peixes Pigi, principal ingrediente de poções de invisibilidade. Passa perto de Balinor, e o Forte Galatel guarda sua nascente.",
+   "campos": {
+    "Habitantes": "Peixes Pigi"
+   },
+   "paginas": [
+    28,
+    33
+   ]
+  },
+  {
+   "nome": "Rio Darniar",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio de Ludgrim; em 1112 d.C. os orcos já estavam a oeste dele, planejando atacar a Floresta de Siltam.",
+   "campos": {},
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Estrada do Rei",
+   "tipo": "local",
+   "aliases": [
+    "Estrada Real"
+   ],
+   "resumo": "Grande estrada recém-inaugurada que liga Donatar à cidade de Tanue, em Eredra, aumentando o contato entre os dois reinos. Serfa fica à sua beira.",
+   "campos": {
+    "Função": "Ligar Donatar a Tanue"
+   },
+   "paginas": [
+    28,
+    33
+   ]
+  },
+  {
+   "nome": "Pigi",
+   "tipo": "criatura",
+   "aliases": [
+    "peixe Pigi",
+    "peixes Pigi"
+   ],
+   "resumo": "Pequenos peixes do rio Galatel, principal ingrediente de poções de invisibilidade, protegidos pelo Forte Galatel.",
+   "campos": {
+    "Categoria": "Animais",
+    "Habitat": "Rio Galatel"
+   },
+   "paginas": [
+    28,
+    33
+   ]
+  },
+  {
+   "nome": "Eldair",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade élfica ancestral no vale de Sumuta, destruída pelos orcos e jamais reconstruída. O caminho até ela foi abandonado.",
+   "campos": {
+    "Conhecida por": "Destruição pelos orcos",
+    "Rumores": "Aventureiros contam, sem confiança, que esconde tesouros de outras épocas e perigos maiores que fantasmas."
+   },
+   "paginas": [
+    29,
+    34
+   ]
+  },
+  {
+   "nome": "Vale de Sumuta",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Vale onde ficava Eldair e onde os elfos e homens alcançaram os orcos em 1113 d.C., cercando-os.",
+   "campos": {},
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Acampamento das Três Bandeiras",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Acampamento aliado de elfos, humanos e meio-elfos no vale de Sumuta, atacado pelos orcos no início da primavera de 1114 d.C., quando morreu o príncipe Donatar.",
+   "campos": {},
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Guerra contra os Orcos",
+   "tipo": "evento",
+   "aliases": [
+    "invasão orca"
+   ],
+   "resumo": "Invasão de diversas tribos de orcos, por volta de 1100 d.C., que devastou as vilas élficas do sul. Em 1113, elfos aliados a humanos e meio-elfos, sob Donatar e Eredil, cercaram os orcos em Eldair; em 1114 os orcos foram derrotados após a morte de seu líder em combate singular com Donatar. Levou à união que formou Ludgrim.",
+   "campos": {
+    "Quando": "c. 1100-1114 d.C.",
+    "Onde": "Sul de Ludgrim, vale de Sumuta",
+    "Consequências": "Elfos aliados aos homens; formação de Ludgrim em 1116"
+   },
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Dominação Bankdi de Ludgrim",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Os Bankdis chegaram em 1145 d.C. pregando contra os 'deuses falsos', trouxeram bestas do sul em 1150 e tomaram Donatar em 1157, causando fome e escravidão por 250 anos. O rei e muitos elfos e meio-elfos resistiram em Siltam; em 1402 o Mais Sábio contatou a resistência e em 1407 as bestas foram expulsas e os Bankdis massacrados.",
+   "campos": {
+    "Quando": "1145-1407 d.C.",
+    "Onde": "Ludgrim"
+   },
+   "paginas": [
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Acordo de Siltam",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Acordo firmado em 1116 entre Ludgrim e os elfos de Siltam: nenhum homem ou meio-elfo entra na floresta sem permissão dos elfos, e as partes se comprometem a ajuda mútua. Teve a rainha Enora de Âmiem como mediadora e testemunha.",
+   "campos": {
+    "Quando": "1116 d.C."
+   },
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Darniar",
+   "tipo": "personagem",
+   "aliases": [
+    "Rei Darniar"
+   ],
+   "resumo": "Rei meio-elfo de Ludgrim, filho de Eredil, conhecido em todo o Mundo Conhecido como justo e digno. Gentil, educado e carismático, governa com um conselho e prepara o reino contra Verrogar.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Cargo": "Rei de Ludgrim",
+    "Onde está": "Donatar",
+    "Personalidade": "Gentil, carismático, de bom caráter"
+   },
+   "paginas": [
+    34,
+    27
+   ]
+  },
+  {
+   "nome": "Eredil",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Guerreiro e líder nato que, com Donatar, comandou os elfos e homens contra os orcos, foi eleito líder das tribos humanas e mestiças e unificou Ludgrim em 1116. Coroado primeiro rei menos de três anos depois, foi um magnífico diplomata sob Nidal. Pai de Darniar.",
+   "campos": {
+    "Cargo": "Primeiro rei de Ludgrim"
+   },
+   "paginas": [
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Donatar (príncipe élfico)",
+   "tipo": "personagem",
+   "aliases": [
+    "príncipe Donatar"
+   ],
+   "resumo": "Príncipe élfico de Siltam que convenceu os elfos a aceitar o auxílio dos homens e liderou o exército aliado contra os orcos. Morreu em 1114 por uma flecha envenenada após vencer o líder dos orcos em combate singular; a capital Donatar leva seu nome.",
+   "campos": {
+    "Raça": "Elfo",
+    "Cargo": "Príncipe élfico de Siltam"
+   },
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Nidal",
+   "tipo": "personagem",
+   "aliases": [
+    "Nindal"
+   ],
+   "resumo": "Elfo dourado de Âmiem, Conselheiro-Mor de Ludgrim desde a fundação do reino. Culto e polido, cuida das relações com outros reinos, rotas de comércio e interesses do reino no exterior, sendo o grande nome por trás de Darniar.",
+   "campos": {
+    "Raça": "Elfo dourado",
+    "Cargo": "Conselheiro-Mor",
+    "Onde está": "Donatar",
+    "Nota": "O livro escreve o nome também como 'Nindal'."
+   },
+   "paginas": [
+    30,
+    34
+   ]
+  },
+  {
+   "nome": "Galadriom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder sob o qual a maior parte dos elfos sobreviventes aos orcos se uniu para formar a comunidade da floresta de Siltam, aberta a todos os elfos, exceto os sombrios.",
+   "campos": {
+    "Raça": "Elfo",
+    "Cargo": "Líder dos elfos de Siltam"
+   },
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Barão Randal",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Governante de Serfa, cuja filha sofre de uma doença misteriosa.",
+   "campos": {
+    "Cargo": "Barão de Serfa"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Enora",
+   "tipo": "personagem",
+   "aliases": [
+    "rainha Enora"
+   ],
+   "resumo": "Rainha de Âmiem, famosa em todo o Mundo Conhecido, que mediou o acordo entre Ludgrim e os elfos de Siltam e impressionou-se com Eredil.",
+   "campos": {
+    "Cargo": "Rainha/regente de Âmiem"
+   },
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Gáltilo II",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filho da regente Enora, que a acompanhou à coroação de Eredil.",
+   "campos": {
+    "Cargo": "Filho de Enora"
+   },
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Guilda do Punhal Negro",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Temida guilda de assassinos que, segundo boatos, opera em Grima e seria responsável pela morte de nobres e pessoas importantes, aceitando encomendas até de fora do reino.",
+   "campos": {
+    "Sede": "Grima (boato)"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Ordem do Alvorecer",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Maior Ordem Sacerdotal dedicada a Selimom, situada, segundo dizem, a sudoeste de Donatar, em algum ponto da floresta de Siltam.",
+   "campos": {
+    "Sede": "Floresta de Siltam (localização incerta)",
+    "Objetivo": "Culto a Selimom"
+   },
+   "paginas": [
+    31
+   ]
+  },
+  {
+   "nome": "Catedral de Selimom",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Grande catedral de Donatar dedicada ao Deus da Paz, com torres de mármore e decoração com traços élficos; engenheiros elfos ajudaram a construí-la.",
+   "campos": {
+    "Onde fica": "Seção leste de Donatar"
+   },
+   "paginas": [
+    31,
+    32
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cujo culto é popular em Ludgrim, principalmente na capital e nas vilas próximas a comunidades élficas.",
+   "campos": {},
+   "paginas": [
+    31
+   ]
+  },
+  {
+   "nome": "Orco",
+   "tipo": "raca",
+   "aliases": [
+    "Orcos",
+    "orcos"
+   ],
+   "resumo": "Povo selvagem em tribos. Em Ludgrim, tribos orcas reuniram-se por volta de 1100 d.C. e invadiram o sul, devastando as vilas élficas até serem derrotadas em 1114. Também recrutados pelos Bankdis nas terras selvagens do sul.",
+   "campos": {
+    "Onde vive": "Terras Selvagens, ao sul"
+   },
+   "paginas": [
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Elfo",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos",
+    "elfos",
+    "Povo Belo"
+   ],
+   "resumo": "Raça ancestral chamada 'Povo Belo'. No sul de Tagmar, os elfos viviam em florestas, eram xenófobos com os humanos e tinham vilas destruídas pelos orcos. Os elfos de Ludgrim vivem em Siltam; muitos elfos ajudaram a construir o reino.",
+   "campos": {
+    "Onde vive": [
+     "Floresta de Siltam",
+     "Âmiem"
+    ],
+    "Temperamento": "Desconfiados e xenófobos com humanos, protetores de sua privacidade"
+   },
+   "paginas": [
+    28,
+    29
+   ]
+  },
+  {
+   "nome": "Elfo Dourado",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos Dourados",
+    "elfos dourados",
+    "nobres dourados"
+   ],
+   "resumo": "Subtipo de elfo; os de Âmiem são chamados de nobres dourados. Nidal é um elfo dourado.",
+   "campos": {
+    "Onde vive": "Âmiem"
+   },
+   "paginas": [
+    30,
+    31
+   ]
+  },
+  {
+   "nome": "Elfo Sombrio",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos Sombrios",
+    "elfos sombrios"
+   ],
+   "resumo": "Elfos não aceitos na comunidade de Siltam, que acolhe todos os elfos exceto eles.",
+   "campos": {},
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Anão",
+   "tipo": "raca",
+   "aliases": [
+    "Anões",
+    "anões"
+   ],
+   "resumo": "Em Ludgrim, os anões têm comunidade própria no leste das Montanhas Morânicas e aparecem em vilas como ferreiros ou mercenários. Aliam-se ao prefeito de Balinor.",
+   "campos": {
+    "Onde vive": "Montanhas Morânicas, leste"
+   },
+   "paginas": [
+    31,
+    33
+   ]
+  },
+  {
+   "nome": "Pequenino",
+   "tipo": "raca",
+   "aliases": [
+    "Pequeninos",
+    "pequeninos"
+   ],
+   "resumo": "Em Ludgrim são poucos, sem comunidade própria, vivendo em cidades e nas fazendas ao redor da capital, onde vendem fumo de excelente qualidade.",
+   "campos": {
+    "Onde vive": "Fazendas ao redor de Donatar"
+   },
+   "paginas": [
+    31
+   ]
+  },
+  {
+   "nome": "Homem-Fera",
+   "tipo": "raca",
+   "aliases": [
+    "homens-fera"
+   ],
+   "resumo": "Seres que, segundo boatos, formam uma comunidade na Floresta de Tambar.",
+   "campos": {
+    "Onde vive": "Floresta de Tambar (boato)"
+   },
+   "paginas": [
+    31
+   ]
+  },
+  {
+   "nome": "Humano",
+   "tipo": "raca",
+   "aliases": [
+    "Humanos",
+    "humanos",
+    "homens"
+   ],
+   "resumo": "Raça que se expandiu para o sul de Tagmar. Em Ludgrim, humanos e meio-elfos formam o grosso da população; em muitos reinos são maioria.",
+   "campos": {},
+   "paginas": [
+    28,
+    31
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Ludgrim",
+   "para": "Levânia",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Âmiem",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Eredra",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Terras Selvagens",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Mar do Afogado",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Montanhas Morânicas",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Donatar",
+   "para": "Ludgrim",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Donatar",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Grima",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Serfa",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Forte Galatel",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Forte Galatel",
+   "para": "Rio Galatel",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Timor",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Timor",
+   "para": "Colinas de Cartã",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Meelbernil",
+   "para": "Timor",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Balinor",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Balinor",
+   "para": "Rio Galatel",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Balinor",
+   "para": "Floresta de Siltam",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Agrimir",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Siltam",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Tambar",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Colinas de Cartã",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montanhas Morânicas",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Galatel",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Darniar",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Estrada do Rei",
+   "para": "Donatar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Estrada do Rei",
+   "para": "Tanue",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Pigi",
+   "para": "Rio Galatel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Eldair",
+   "para": "Vale de Sumuta",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Vale de Sumuta",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Acampamento das Três Bandeiras",
+   "para": "Vale de Sumuta",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Catedral de Selimom",
+   "para": "Donatar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ordem do Alvorecer",
+   "para": "Floresta de Siltam",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem do Alvorecer",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Guilda do Punhal Negro",
+   "para": "Grima",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Darniar",
+   "para": "Ludgrim",
+   "tipo": "governa"
+  },
+  {
+   "de": "Darniar",
+   "para": "Donatar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Darniar",
+   "para": "Eredil",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Darniar",
+   "para": "Meio-Elfo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Eredil",
+   "para": "Ludgrim",
+   "tipo": "governa"
+  },
+  {
+   "de": "Eredil",
+   "para": "Guerra contra os Orcos",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Eredil",
+   "para": "Donatar (príncipe élfico)",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Donatar (príncipe élfico)",
+   "para": "Guerra contra os Orcos",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Donatar (príncipe élfico)",
+   "para": "Donatar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Donatar (príncipe élfico)",
+   "para": "Floresta de Siltam",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Nidal",
+   "para": "Ludgrim",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Nidal",
+   "para": "Darniar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Nidal",
+   "para": "Donatar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Nidal",
+   "para": "Âmiem",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Nidal",
+   "para": "Elfo Dourado",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Galadriom",
+   "para": "Floresta de Siltam",
+   "tipo": "governa"
+  },
+  {
+   "de": "Barão Randal",
+   "para": "Serfa",
+   "tipo": "governa"
+  },
+  {
+   "de": "Enora",
+   "para": "Âmiem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Enora",
+   "para": "Acordo de Siltam",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Gáltilo II",
+   "para": "Enora",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Acordo de Siltam",
+   "para": "Floresta de Siltam",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Floresta de Siltam",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Âmiem",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Guerra contra os Orcos",
+   "para": "Vale de Sumuta",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Orco",
+   "para": "Guerra contra os Orcos",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Elfo",
+   "para": "Guerra contra os Orcos",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Elfo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dominação Bankdi de Ludgrim",
+   "para": "Ludgrim",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Dominação Bankdi de Ludgrim",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Grande Sábio",
+   "para": "Dominação Bankdi de Ludgrim",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Dominação Bankdi de Ludgrim",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Elfo",
+   "para": "Floresta de Siltam",
+   "tipo": "habita"
+  },
+  {
+   "de": "Elfo",
+   "para": "Âmiem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Elfo Dourado",
+   "para": "Âmiem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Elfo Dourado",
+   "para": "Elfo",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Elfo",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Meio-Elfo",
+   "para": "Ludgrim",
+   "tipo": "habita"
+  },
+  {
+   "de": "Humano",
+   "para": "Ludgrim",
+   "tipo": "habita"
+  },
+  {
+   "de": "Elfo",
+   "para": "Ludgrim",
+   "tipo": "habita"
+  },
+  {
+   "de": "Anão",
+   "para": "Montanhas Morânicas",
+   "tipo": "habita"
+  },
+  {
+   "de": "Anão",
+   "para": "Balinor",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Pequenino",
+   "para": "Ludgrim",
+   "tipo": "habita"
+  },
+  {
+   "de": "Homem-Fera",
+   "para": "Floresta de Tambar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Verrogar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Eredra",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Conti",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Calco",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Malês",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

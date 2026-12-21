@@ -1,0 +1,510 @@
+{
+  "livro": "032",
+  "paginas": [1, 38],
+  "entidades": [
+    {
+      "nome": "Solonius Primus",
+      "tipo": "personagem",
+      "aliases": ["Solonius", "Agente Divino"],
+      "resumo": "Sacerdote de Sevides de meia idade, um pouco gordo, bonachão, de olhos azuis profundos e cabeleira com mecha prateada. Culto e poliglota, ganhou a alcunha de 'Agente Divino' por ajudar pessoas a desvendar mistérios. Mora em Tória e foi quem convocou o grupo.",
+      "campos": {
+        "Raça": "Humano, criado por pequeninos",
+        "Profissão": "Sacerdote de Sevides",
+        "Cargo": "Designado por Augustus para investigar o roubo do arado",
+        "Onde está": "Preso na cela da área 19 da Cabana da Mina há 3 dias",
+        "Personalidade": "Gosta de comida, vinho e leitura",
+        "Idiomas": "Malês, Lanta, alguma coisa de Khurng e Voz de Pedra",
+        "Segredo": "Foi capturado por Zoster, que lhe roubou o frasco do remédio 'Beijo de Sevides'. Se estiver com o grupo, reconhece o frasco e o ministra a quem precise."
+      },
+      "paginas": [5, 7, 27, 28]
+    },
+    {
+      "nome": "Augustus Potos",
+      "tipo": "personagem",
+      "aliases": ["Augustus", "Grande Pai"],
+      "resumo": "Sumo-sacerdote de Sevides em Tória, careca, de longa barba branca e corpulento. Pertence à Geofilus, é líder nato e muito respeitado pela população, que o chama de 'Grande Pai'. Raramente se envolve nas questões da cidade, mas tem a palavra final quando o faz.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Sumo-sacerdote",
+        "Cargo": "Responsável pelos seguidores de Sevides em Tória, designado pelos superiores de Eredra",
+        "Onde está": "Casa em Tória",
+        "Objetivos": "Recuperar o arado sem que a população saiba do roubo",
+        "Segredo": "Sabe que o arado sagrado exposto na praça é uma réplica."
+      },
+      "paginas": [11, 28]
+    },
+    {
+      "nome": "Imiril Pégrande",
+      "tipo": "personagem",
+      "aliases": ["Imiril"],
+      "resumo": "Anão bêbado que pede dinheiro na taverna da Estalagem Trevo de Quatro Folhas. Foi aventureiro famoso, filho de anões mineiros de Acordo, e hoje vive de favores, dos mapas que desenha e do vício em bebida e jogo. Autor do livro 'Mapas de Calco'.",
+      "campos": {
+        "Raça": "Anão",
+        "Profissão": "Antigo guerreiro e cartógrafo",
+        "Onde está": "Taverna e quarto na Estalagem Trevo de Quatro Folhas",
+        "Segredo": "Em seu quarto está outro exemplar de 'Mapas de Calco' com a página que falta. Escreveu cartas pedindo dinheiro a antigos companheiros, como Rimbard. Lenda diz que teria o mapa de um tesouro nas montanhas de Acordo."
+      },
+      "paginas": [8, 12, 13, 29]
+    },
+    {
+      "nome": "Arantus",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Jovem de 18 anos, moreno e forte, um dos melhores soldados da milícia de Tória. Amigo pessoal de Augustus, luta bravamente por um amigo ou causa justa. A igreja o empresta ao grupo se tiver menos de cinco personagens.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Guerreiro",
+        "Estágio": "2",
+        "Atributos": "Físico 2, Agilidade 2, Força 4; Resistência Física 4, Resistência à Magia 2, Velocidade 22",
+        "Ataques": "Espada de Mão e Meia (uma mão) e Arco de Guerra",
+        "Defesa": "Ativa M3, Passiva M1; cota de malha parcial (absorção 18)",
+        "EF": "41",
+        "EH": "31",
+        "Técnicas de Combate": "Ataque Oportuno, Resistência à Dor, Contra-Ataque, Dano Agravado, Escolta, Golpe Duplo, Pugilato, Segundo Fôlego",
+        "Deus": "Sevides"
+      },
+      "paginas": [13, 30, 35]
+    },
+    {
+      "nome": "Leopoldi",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Acólito de Sevides, louro, magro e dedicado aos estudos, discípulo aplicado de Augustus e com aversão à violência. Foge dos combates mas ajuda os feridos depois. Também aparece como mensageiro que leva a carta de Solonius ao Barão Rimbard.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Sacerdote de Sevides",
+        "Estágio": "1",
+        "Atributos": "Físico 1, Aura 3, Carisma 3, Força 2; Resistência Física 2, Resistência à Magia 4, Velocidade 21",
+        "Magias": "Apelo, Curas Físicas, Esconjuração, Ordens, Contatos, Curas Heróicas, Solo Sagrado (F.A. 14 cada)",
+        "Ataques": "Maça de Armas; Combate Desarmado",
+        "EF": "32",
+        "Defesa": "Ativa L2, Passiva L1; couro leve e escudo pequeno",
+        "Onde está": "Oferecido ao grupo pela igreja de Sevides"
+      },
+      "paginas": [6, 13, 30, 34]
+    },
+    {
+      "nome": "Mildor",
+      "tipo": "personagem",
+      "aliases": ["Mildor, o eremita", "Mildor, o mago eremita"],
+      "resumo": "Mago naturalista humano de 68 anos (1,62 m, 58 kg), devoto de Maira Vet, que serviu ao rei de Calco e fundou a colônia mista de humanos e meio-elfos da Floresta de Aberdin. Hoje vive como eremita nas matas ao sul de Abrasil, com vários esconderijos, buscando a sabedoria de Palier e Maira. Evita combates.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Mago Naturalista",
+        "Estágio": "13",
+        "Onde está": "Cabana de Mildor, nas montanhas ao sul de Abrasil",
+        "Magias": "Amizade (10 com 10 pontos de Karma, 12 em outro trecho), Bola de Fogo, Raio Elétrico",
+        "Servos": "3 Plantores Soldados e 1 Plantor Líder",
+        "Objetivos": "Troca informação sobre a cabana dos bandidos por 3 morcegos da caverna",
+        "Segredo": "Viu, há 4 dias, pessoas de túnicas entrando numa cabana a um dia de viagem. Tem antídoto contra o veneno das aranhas. Pode instruir um mago do grupo que queira ingressar no Colégio Naturalista (Estágio 5). Não se sabe por que deixou a Floresta de Aberdin."
+      },
+      "paginas": [16, 17, 19, 29]
+    },
+    {
+      "nome": "Zoster Nospell",
+      "tipo": "personagem",
+      "aliases": ["Zoster", "Padre Zoster", "Demonista"],
+      "resumo": "Sacerdote demonista de meia idade que lidera a seita de Antredom na região de Tória. Roubou o arado de Sevides para ofertá-lo a Antredom e semear penúria e descrença. Escreve livros sobre o culto, como 'Exegese da Escassez'.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Demonista",
+        "Estágio": "4",
+        "Onde está": "Cabana da Mina, no templo (área 13) e quarto (área 15)",
+        "Atributos": "Físico 1, Aura 3, Agilidade 1, Carisma 3, Força 2; Resistência Física 5, Resistência à Magia 7, Velocidade 21",
+        "Magias": "Invisibilidade, Raio Elétrico, Doenças, Escuridão, Medo, Paralisia, Putrefação",
+        "Ataques": "Mangual (dano 5 7 7)",
+        "EF": "42",
+        "Defesa": "Ativa M3, Passiva M1; cota de malha parcial e escudo pequeno",
+        "Objetivos": "Causar fome e falta de fé nos seguidores de Sevides; já tem o arado e quer ofertá-lo a Antredom",
+        "Segredo": "Usa o Amuleto Elemental de Krogus. Foge pela passagem secreta com Escuridão quando for derrotar. Uma chave do baú de seu quarto fica escondida na manga da batina. Foi criado pelo culto de Quiris; expulso por heresia, formou com o irmão Aleki a seita de Antredom."
+      },
+      "paginas": [24, 25, 26, 28, 36]
+    },
+    {
+      "nome": "Aleki",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Irmão de Zoster, criado pelos sacerdotes de Liris em Eredra, expulso com ele por indisciplina e heresia. Cofundador da seita demoníaca de Antredom, hoje monta outra base em Plana.",
+      "campos": {
+        "Raça": "Humano",
+        "Onde está": "Plana, montando outra base",
+        "Segredo": "Recebe cartas de Zoster sobre a campanha contra os seguidores de Sevides."
+      },
+      "paginas": [26, 28]
+    },
+    {
+      "nome": "Príamo",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Garoto de 14 anos que se oferece perto da Cascatinha para guardar os cavalos do grupo e servir de guia. Quem jogou 'O Templo de Todos os Deuses' o reconhece.",
+      "campos": {
+        "Raça": "Humano",
+        "Onde está": "Cascatinha"
+      },
+      "paginas": [13]
+    },
+    {
+      "nome": "Cheval Torini",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Dono da Estalagem Trevo de Quatro Folhas, a quem se mostra a carta de Solonius para ser levado à mesa do encontro.",
+      "campos": {
+        "Cargo": "Estalajadeiro",
+        "Onde está": "Estalagem Trevo de Quatro Folhas"
+      },
+      "paginas": [7]
+    },
+    {
+      "nome": "Rolf, o lançador",
+      "tipo": "personagem",
+      "aliases": ["Rolf"],
+      "resumo": "Homem grande e muito forte que comanda a mesa de jogo de Roxi na taverna, atuando como crupier e banca.",
+      "campos": {
+        "Cargo": "Crupier da mesa de Roxi",
+        "Onde está": "Estalagem Trevo de Quatro Folhas"
+      },
+      "paginas": [8, 9]
+    },
+    {
+      "nome": "Raffestin",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Elfo bardo que diverte os fregueses da taverna e canta a canção que conta a história de Tória e do agricultor Maramar. Se houver um bardo no grupo, oferece ensiná-lo a entrar em sua Confraria ao Estágio 5, em troca de compor uma crônica da aventura.",
+      "campos": {
+        "Raça": "Elfo",
+        "Profissão": "Bardo",
+        "Onde está": "Estalagem Trevo de Quatro Folhas"
+      },
+      "paginas": [8, 9, 10]
+    },
+    {
+      "nome": "Fassete",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Cozinheiro da Cabana da Mina. Não resiste se capturado e diz que só viu os três guardas, as duas sentinelas e o 'Padre Zoster', além de visitantes de batinas.",
+      "campos": {
+        "Cargo": "Cozinheiro",
+        "Onde está": "Cozinha (área 6) da Cabana da Mina",
+        "Segredo": "Tem a chave da despensa (área 7); desconhece a porta secreta."
+      },
+      "paginas": [23]
+    },
+    {
+      "nome": "Maramar",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Agricultor de Calco cuja família foi morta e a casa incendiada por servos de Antredom. Sevides lhe deu um arado mágico amaldiçoado contra ladrões; com ele plantou as terras áridas do sul de Calco e fundou Tória.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Agricultor",
+        "Nota": "Em outra versão da lenda o agricultor não é nomeado. A canção também fala de 'servos de Antredom', enquanto a lenda da p. 6 fala só de um grupo hostil."
+      },
+      "paginas": [6, 9, 10]
+    },
+    {
+      "nome": "Rimbard",
+      "tipo": "personagem",
+      "aliases": ["Barão Rimbard"],
+      "resumo": "Barão, amigo de juventude de Solonius e de Imiril, casado e dono de terras e fortaleza. Recebe a carta de Solonius no início alternativo da aventura.",
+      "campos": {
+        "Cargo": "Barão",
+        "Nota": "Imiril o chama de 'Rimbardi' na carta."
+      },
+      "paginas": [6, 13]
+    },
+    {
+      "nome": "Hemilanor",
+      "tipo": "personagem",
+      "aliases": ["Rei Hemilanor"],
+      "resumo": "Rei de Calco, que passou pela Cerimônia de Gultar.",
+      "campos": {
+        "Cargo": "Rei de Calco"
+      },
+      "paginas": [29]
+    },
+    {
+      "nome": "Cardigam",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Mago que, aliado a piratas, aterrorizava a região do Lago Denégrio. A espada Aristarco foi forjada para destruí-lo.",
+      "campos": {
+        "Profissão": "Mago",
+        "Onde está": "Lago Denégrio, em Plana"
+      },
+      "paginas": [31]
+    },
+    {
+      "nome": "Blaster",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Guerreiro de Calco, irmão mais novo do ferreiro de Plana que criou Aristarco, a quem coube a espada e a missão contra Cardigam.",
+      "campos": {
+        "Profissão": "Guerreiro",
+        "Onde está": "Calco"
+      },
+      "paginas": [31]
+    },
+    {
+      "nome": "Krogus",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Poderoso mago elemental devoto de Palier que, com ajuda de Parom, criou o Amuleto Elemental de Krogus.",
+      "campos": {
+        "Profissão": "Mago elemental"
+      },
+      "paginas": [31]
+    },
+    {
+      "nome": "Sevides",
+      "tipo": "divindade",
+      "aliases": ["Deus que Caminha Sobre a Terra"],
+      "resumo": "Deus da agricultura, cultuado em toda Tória, onde seu templo é o solo cultivado e bem tratado. Segundo a lenda, só a terra tocada por seus pés é própria para o cultivo. Entregou o arado mágico a Maramar.",
+      "campos": {
+        "Domínios": "Agricultura",
+        "Seguidores": "Agricultores de Tória; seita Geofilus"
+      },
+      "paginas": [6, 28]
+    },
+    {
+      "nome": "Antredom",
+      "tipo": "divindade",
+      "aliases": ["O Sorriso dos Miseráveis", "O Príncipe da Fome", "O Pouco"],
+      "resumo": "Príncipe Demônio da Fome, a quem os cultistas de Zoster oferecem o arado para que não relegue a seita ao esquecimento. A seita espalha pragas e pestes que matam de fome seus inimigos.",
+      "campos": {
+        "Domínios": "Fome, escassez, avareza",
+        "Seguidores": "Zoster, Aleki e os cultistas"
+      },
+      "paginas": [24, 25, 26, 28]
+    },
+    {
+      "nome": "Quiris",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus cujo culto em Eredra criou Zoster; ele queria ser clérigo de Quiris.",
+      "campos": {},
+      "paginas": [28]
+    },
+    {
+      "nome": "Liris",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus cujos sacerdotes em Eredra criaram Aleki.",
+      "campos": {},
+      "paginas": [28]
+    },
+    {
+      "nome": "Parom",
+      "tipo": "divindade",
+      "aliases": ["Deus da Mão de Ouro"],
+      "resumo": "'O Deus da Mão de Ouro'. Ajudou Krogus a criar o amuleto, mas por trocismo o enterrou em lugar distante ao descobrir que o mago cultuava Palier.",
+      "campos": {},
+      "paginas": [31]
+    },
+    {
+      "nome": "Palier",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus da sabedoria, cultuado por Krogus; Mildor busca alcançar a sabedoria de Palier e Maira. O texto o descreve como 'o Deus que tudo sabe'.",
+      "campos": {},
+      "paginas": [17, 31]
+    },
+    {
+      "nome": "Maira Vet",
+      "tipo": "divindade",
+      "aliases": ["Maira"],
+      "resumo": "Divindade cultuada pelo mago Mildor.",
+      "campos": {},
+      "paginas": [17, 29]
+    },
+    {
+      "nome": "Blator",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus cultuado pelo ferreiro de Plana que forjou a espada Aristarco, em cuja oração o aço místico foi oferecido.",
+      "campos": {},
+      "paginas": [31]
+    },
+    {
+      "nome": "Cruine",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus cultuado pelo mago de Plana que cunhou a runa de Aristarco e lhe ofereceu sua essência.",
+      "campos": {},
+      "paginas": [31]
+    },
+    {
+      "nome": "Geofilus",
+      "tipo": "organizacao",
+      "aliases": ["seita Geofilus"],
+      "resumo": "Seita ou ordem espiritual dedicada ao culto de Sevides. Seus clérigos, cultistas e sacerdotes vivem em choupanas de palha perto das plantações, são vegetarianos e guardam só a riqueza necessária. São especialistas em Botânica e dizem cultivar o vegetal sagrado Geodesus Medicinalis.",
+      "campos": {
+        "Sede": "Tória",
+        "Líder": "Augustus Potos",
+        "Objetivo": "Cultuar Sevides e cuidar da terra",
+        "Membros": ["Augustus Potos", "Solonius Primus", "Leopoldi"]
+      },
+      "paginas": [6, 28]
+    },
+    {
+      "nome": "Seita de Antredom",
+      "tipo": "organizacao",
+      "aliases": ["Seita de Zoster", "cultistas de Antredom"],
+      "resumo": "Seita demoníaca fundada por Zoster e Aleki, que reúne jovens e mercenários para degradar a fé em Sevides e causar fome. Tem base na Cabana da Mina, perto de Tória, e outra em Plana.",
+      "campos": {
+        "Sede": "Cabana da Mina",
+        "Líder": "Zoster Nospell",
+        "Objetivo": "Roubar o arado, causar penúria e falta de fé na região",
+        "Membros": ["Zoster Nospell", "Aleki", "Cultistas", "Guardas e sentinelas"]
+      },
+      "paginas": [24, 25, 26, 28]
+    },
+    {
+      "nome": "Milícia de Tória",
+      "tipo": "organizacao",
+      "aliases": ["milícia local"],
+      "resumo": "Guarda de Tória formada por soldados contratados e por habitantes voluntários, reforçada na época do festival. Soldados bem pagos, de malha parcial, elmo, escudo, espada e punhal. Cada grupo de 20 soldados tem 1 tenente e 4 arqueiros; são quase 200 homens.",
+      "campos": {
+        "Sede": "Tória",
+        "Objetivo": "Manter a paz e a ordem",
+        "Segredo": "Ignora o roubo do arado. Prende personagens pegos em ações escusas, que serão soltos sob responsabilidade de Augustus."
+      },
+      "paginas": [14, 33]
+    },
+    {
+      "nome": "Colégio Naturalista",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Colégio de magos naturalistas em que Mildor pode introduzir um mago do grupo ao atingir o Estágio 5.",
+      "campos": {},
+      "paginas": [19]
+    },
+    {
+      "nome": "Culto de Quiris",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Seita de Eredra que recolheu órfãos de uma peste e criou Zoster, depois expulso por heresia.",
+      "campos": { "Sede": "Eredra" },
+      "paginas": [28]
+    },
+    {
+      "nome": "Culto de Liris",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Seita de Eredra que recolheu órfãos de uma peste e criou Aleki.",
+      "campos": { "Sede": "Eredra" },
+      "paginas": [28]
+    },
+    {
+      "nome": "Igreja de Parom",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Igreja do deus Parom, ajudada pelo mago Krogus numa grande façanha.",
+      "campos": {},
+      "paginas": [31]
+    }
+  ],
+  "relacoes": [
+    { "de": "Solonius Primus", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Solonius Primus", "para": "Cabana da Mina", "tipo": "relacionado_a" },
+    { "de": "Solonius Primus", "para": "Sevides", "tipo": "cultua" },
+    { "de": "Solonius Primus", "para": "Geofilus", "tipo": "membro_de" },
+    { "de": "Solonius Primus", "para": "Marana", "tipo": "originario_de" },
+    { "de": "Solonius Primus", "para": "Tória", "tipo": "habita" },
+    { "de": "Solonius Primus", "para": "Imiril Pégrande", "tipo": "aliado_de" },
+    { "de": "Solonius Primus", "para": "Zoster Nospell", "tipo": "inimigo_de" },
+    { "de": "Augustus Potos", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Augustus Potos", "para": "Tória", "tipo": "governa" },
+    { "de": "Augustus Potos", "para": "Geofilus", "tipo": "lidera" },
+    { "de": "Augustus Potos", "para": "Sevides", "tipo": "cultua" },
+    { "de": "Augustus Potos", "para": "Arantus", "tipo": "aliado_de" },
+    { "de": "Imiril Pégrande", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Imiril Pégrande", "para": "Estalagem Trevo de Quatro Folhas", "tipo": "habita" },
+    { "de": "Imiril Pégrande", "para": "Acordo", "tipo": "originario_de" },
+    { "de": "Imiril Pégrande", "para": "Rimbard", "tipo": "aliado_de" },
+    { "de": "Arantus", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Arantus", "para": "Milícia de Tória", "tipo": "membro_de" },
+    { "de": "Arantus", "para": "Sevides", "tipo": "cultua" },
+    { "de": "Leopoldi", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Leopoldi", "para": "Sevides", "tipo": "cultua" },
+    { "de": "Leopoldi", "para": "Geofilus", "tipo": "membro_de" },
+    { "de": "Leopoldi", "para": "Augustus Potos", "tipo": "serve_a" },
+    { "de": "Mildor", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Mildor", "para": "Cabana de Mildor", "tipo": "habita" },
+    { "de": "Mildor", "para": "Maira Vet", "tipo": "cultua" },
+    { "de": "Mildor", "para": "Palier", "tipo": "cultua" },
+    { "de": "Mildor", "para": "Floresta de Aberdin", "tipo": "relacionado_a" },
+    { "de": "Mildor", "para": "Colégio Naturalista", "tipo": "membro_de" },
+    { "de": "Mildor", "para": "Calco", "tipo": "serve_a" },
+    { "de": "Zoster Nospell", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Zoster Nospell", "para": "Seita de Antredom", "tipo": "lidera" },
+    { "de": "Zoster Nospell", "para": "Antredom", "tipo": "cultua" },
+    { "de": "Zoster Nospell", "para": "Cabana da Mina", "tipo": "habita" },
+    { "de": "Zoster Nospell", "para": "Eredra", "tipo": "originario_de" },
+    { "de": "Zoster Nospell", "para": "Culto de Quiris", "tipo": "originario_de" },
+    { "de": "Zoster Nospell", "para": "Aleki", "tipo": "parente_de" },
+    { "de": "Zoster Nospell", "para": "Sevides", "tipo": "inimigo_de" },
+    { "de": "Aleki", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Aleki", "para": "Seita de Antredom", "tipo": "membro_de" },
+    { "de": "Aleki", "para": "Antredom", "tipo": "cultua" },
+    { "de": "Aleki", "para": "Plana", "tipo": "habita" },
+    { "de": "Aleki", "para": "Culto de Liris", "tipo": "originario_de" },
+    { "de": "Príamo", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Príamo", "para": "Cascatinha", "tipo": "habita" },
+    { "de": "Cheval Torini", "para": "Estalagem Trevo de Quatro Folhas", "tipo": "governa" },
+    { "de": "Cheval Torini", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Rolf, o lançador", "para": "Estalagem Trevo de Quatro Folhas", "tipo": "habita" },
+    { "de": "Rolf, o lançador", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Raffestin", "para": "Estalagem Trevo de Quatro Folhas", "tipo": "habita" },
+    { "de": "Raffestin", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Fassete", "para": "Cabana da Mina", "tipo": "habita" },
+    { "de": "Fassete", "para": "Seita de Antredom", "tipo": "serve_a" },
+    { "de": "Fassete", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Maramar", "para": "Tória", "tipo": "criou" },
+    { "de": "Maramar", "para": "Sevides", "tipo": "cultua" },
+    { "de": "Maramar", "para": "Calco", "tipo": "habita" },
+    { "de": "Maramar", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Rimbard", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Hemilanor", "para": "Calco", "tipo": "governa" },
+    { "de": "Hemilanor", "para": "Cerimônia de Gultar", "tipo": "participou_de" },
+    { "de": "Hemilanor", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Cardigam", "para": "Lago Denégrio", "tipo": "habita" },
+    { "de": "Cardigam", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Blaster", "para": "Calco", "tipo": "habita" },
+    { "de": "Blaster", "para": "Cardigam", "tipo": "inimigo_de" },
+    { "de": "Blaster", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Krogus", "para": "Palier", "tipo": "cultua" },
+    { "de": "Krogus", "para": "Igreja de Parom", "tipo": "aliado_de" },
+    { "de": "Krogus", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Sevides", "para": "Tória", "tipo": "patrono_de" },
+    { "de": "Sevides", "para": "Geofilus", "tipo": "patrono_de" },
+    { "de": "Sevides", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Antredom", "para": "Seita de Antredom", "tipo": "patrono_de" },
+    { "de": "Antredom", "para": "Sevides", "tipo": "inimigo_de" },
+    { "de": "Antredom", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Quiris", "para": "Culto de Quiris", "tipo": "patrono_de" },
+    { "de": "Quiris", "para": "Eredra", "tipo": "relacionado_a" },
+    { "de": "Liris", "para": "Culto de Liris", "tipo": "patrono_de" },
+    { "de": "Parom", "para": "Igreja de Parom", "tipo": "patrono_de" },
+    { "de": "Parom", "para": "Palier", "tipo": "relacionado_a" },
+    { "de": "Palier", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Maira Vet", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Blator", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Cruine", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Quiris", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Liris", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Parom", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Geofilus", "para": "Tória", "tipo": "sede_em" },
+    { "de": "Geofilus", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Seita de Antredom", "para": "Cabana da Mina", "tipo": "sede_em" },
+    { "de": "Seita de Antredom", "para": "Geofilus", "tipo": "inimigo_de" },
+    { "de": "Seita de Antredom", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Milícia de Tória", "para": "Tória", "tipo": "sede_em" },
+    { "de": "Milícia de Tória", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Colégio Naturalista", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Culto de Quiris", "para": "Eredra", "tipo": "sede_em" },
+    { "de": "Culto de Liris", "para": "Eredra", "tipo": "sede_em" },
+    { "de": "Culto de Quiris", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Culto de Liris", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Igreja de Parom", "para": "O Arado de Ouro", "tipo": "aparece_em" }
+  ]
+}

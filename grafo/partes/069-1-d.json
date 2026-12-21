@@ -1,0 +1,687 @@
+{
+ "livro": "069",
+ "paginas": [
+  36,
+  42
+ ],
+ "entidades": [
+  {
+   "nome": "Branaxis",
+   "tipo": "divindade",
+   "aliases": [
+    "O Pesadelo Medonho",
+    "Pesadelo Medonho",
+    "Encarnação do Medo"
+   ],
+   "resumo": "Príncipe Infernal e titã-segundo, filho do deus caído Heldrom e da princesa Fulvina, de corpo deformado e pele fina que descama. Encarnação do medo, manipulador e vingativo, pretendia aprisionar os deuses e se alimentar de seu pavor, mas foi derrotado por Plandis: sua mente está selada numa urna escondida e seu corpo, no fundo do inferno. Ainda assim seu poder gera demônios que invadem sonhos.",
+   "campos": {
+    "Domínios": [
+     "Medo",
+     "Pesadelos"
+    ],
+    "Símbolo": "Pentagrama com chama negra no interior, envolto em dois círculos (susto, fobia, terror, pesadelo e pânico; os círculos representam a prisão de Plandis)",
+    "Cores": "Grafite",
+    "Aparência": "Homem alto, cabelos pretos curtos, olhos totalmente negros em rosto desfigurado, pele pálida, longa veste grafite que libera fumaça negra; muda de forma conforme o medo da vítima",
+    "Temperamento": "Manipulador e vingativo; nunca pretende matar, quer enlouquecer ou submeter; quanto mais forte o medo da vítima, mais poderoso fica",
+    "Seguidores": "Cultistas em três graus; assassinos",
+    "Descendentes": [
+     "Pesadelo",
+     "Enviado Silencioso"
+    ],
+    "Relação com os demais príncipes": "Odeia a mãe Fulvina que o rejeitou, mas deseja ser aceito por ela; teria boa relação com o pai Heldrom, que está preso em seus pesadelos",
+    "Relação com os deuses": "Queria manipular e matar os deuses e governar o plano material; derrotado por Plandis",
+    "Doutrinas": [
+     "Trair o culto é morte certa",
+     "Ajudar demônios a juntar almas",
+     "Espalhar medo e terror",
+     "Assassinar quem atrapalhe",
+     "Perseguir sacerdotes de Plandis",
+     "Achar a Urna de Branaxis e libertá-lo"
+    ],
+    "Reino": "Décimo primeiro reino infernal",
+    "Segredo": "A urna com sua consciência foi escondida por Plandis em outro reino ou plano"
+   },
+   "paginas": [
+    36,
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Plandis",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus louco",
+    "herói dos deuses"
+   ],
+   "resumo": "Deus tido por lunático, com reino de torre espiralada de piso xadrez e paredes espelhadas; seu pai é o Deus da Paz. Venceu Branaxis prendendo-o num sono eterno e selando sua consciência numa urna, libertando os deuses da maldição do titã-segundo. É alvo do ódio do culto de Branaxis, e sua ordem tem sede em local secreto.",
+   "campos": {
+    "Seguidores": "Sacerdotes de Plandis, alvo dos cultistas de Branaxis",
+    "Dias sagrados": "Dia 19 do Mês da Paixão",
+    "Parentesco": "Filho do Deus da Paz (provavelmente Selimom, não confirmado no texto)"
+   },
+   "paginas": [
+    36,
+    38
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa citada entre as vítimas dos medos de Branaxis.",
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus da Paz"
+   ],
+   "resumo": "Deus da Paz, cujo Dia do Amor e Paz cai no dia 20 do Mês da Paz; foi vítima do medo de Branaxis e, destruído por ele, matou milhares de guerreiros celestes.",
+   "campos": {
+    "Domínios": [
+     "Paz"
+    ],
+    "Dias sagrados": "Dia do Amor e Paz (dia 20 do Mês da Paz)"
+   },
+   "paginas": [
+    36,
+    38
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus forte como seu pai Blator, filho dele e enteado de Diatrimis, vencido por Branaxis em seu próprio medo.",
+   "paginas": [
+    36,
+    45
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus guerreiro, pai de Crezir e Crizagom, antigo consorte de Diatrimis, que o enfrentou e lhe abriu o crânio com seu machado de guerra.",
+   "campos": {
+    "Símbolo": "Machado de guerra"
+   },
+   "paginas": [
+    36,
+    44,
+    45
+   ]
+  },
+  {
+   "nome": "Pesadelo",
+   "tipo": "criatura",
+   "aliases": [
+    "Pesadelos"
+   ],
+   "resumo": "Demônio descendente de Branaxis nascido da energia do corpo adormecido do príncipe. Tem forma de cavalo negro alado, decrépito como zumbi; entra nos sonhos de suas vítimas e os torna quase reais; a vítima que morre no sonho pode morrer. Só pode ser invocado e controlado com o Livro do Medo.",
+   "campos": {
+    "Categoria": "Descendentes de Branaxis",
+    "Aparência": "Cavalo negro alado, decrépito como zumbi",
+    "Ataques": "Ataques dentro dos sonhos",
+    "Habilidades": "Entra nos sonhos e os manipula",
+    "Comportamento": "Humanos enlouquecem ao acordar ou vendem a alma aos gênios do mal",
+    "Pontos fracos": "Só obedece a quem tem o Livro do Medo"
+   },
+   "paginas": [
+    37,
+    38
+   ]
+  },
+  {
+   "nome": "Enviado Silencioso",
+   "tipo": "criatura",
+   "aliases": [
+    "Enviados Silenciosos"
+   ],
+   "resumo": "Demônio humanoide descendente de Branaxis, sem pupilas nem boca, com buracos no lugar do nariz e dos ouvidos, manto grafite e flutuação, com grandes garras. Ataca pessoas acordadas: paralisa, rouba a voz e as apavora até a morte com alucinações; os sobreviventes ficam loucos e mudos.",
+   "campos": {
+    "Categoria": "Descendentes de Branaxis",
+    "Aparência": "Humanoide sem pupila e boca, buracos no nariz e orelhas, flutua, manto grafite",
+    "Ataques": "Garras; paralisia e roubo da voz; alucinações do pior medo",
+    "Comportamento": "Atacam acordados, ao contrário dos Pesadelos"
+   },
+   "paginas": [
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Casa do Medo",
+   "tipo": "local",
+   "aliases": [
+    "Casa do Medo de Branaxis"
+   ],
+   "resumo": "Construção tenebrosa que surge em Tagmar ao menos uma vez a cada 10 anos ou com grandes concentrações de energia maligna, em trilhas de montanha, envolta em neblina de 1 km. Parece velha casa de três andares abandonada, mas quem entra vive seus piores pesadelos; só sai superando os medos ou com intervenção de Plandis. Às vezes aparece na Noite do Pesadelo.",
+   "campos": {
+    "Onde fica": "Aparece em trilhas montanhosas",
+    "Função": "Armadilha de Branaxis",
+    "Perigos": "Pesadelos, Estela, medos conjurados; quase impossível sair"
+   },
+   "paginas": [
+    40,
+    41
+   ]
+  },
+  {
+   "nome": "Livro do Medo",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Livro de capa negra com o símbolo de Branaxis em vermelho, em branco quando não usado. Derramando sangue na capa e clamando por Branaxis, lê-se inscrições que invocam Pesadelos e Enviados Silenciosos. Muitos exemplares foram queimados na guerra contra a seita Bankdi, mas surgiram novos; especula-se que a pele dos Olhos Negros mortos vira esses livros.",
+   "campos": {
+    "Tipo": "Livro demoníaco",
+    "Poderes": "Invoca Pesadelos e Enviados Silenciosos; base dos cultos de Invocação e do Rito do Medo; invoca parte da força de Branaxis",
+    "Requisitos": "Sangue na capa; leitura por 2º grau com 3 outros seguidores, ou sozinho por 3º grau"
+   },
+   "paginas": [
+    37,
+    40
+   ]
+  },
+  {
+   "nome": "Olhos Negros",
+   "tipo": "item",
+   "aliases": [
+    "Olho Negro"
+   ],
+   "resumo": "Olhos idênticos aos dos Pesadelos, concedidos aos seguidores de 3º grau. Dão a capacidade de saber todos os medos de uma pessoa e entrar no sonho dos que dormem; a longo prazo destroem a alma e o corpo vira Pesadelo controlado por Branaxis. Não podem ser retirados.",
+   "campos": {
+    "Tipo": "Olhos mágicos",
+    "Poderes": "Saber medos e aflições de qualquer pessoa; entrar e modificar sonhos",
+    "Maldições": "Destruição da alma; o corpo se torna Pesadelo; não podem ser retirados"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Urna de Branaxis",
+   "tipo": "item",
+   "aliases": [
+    "urna divina"
+   ],
+   "resumo": "Urna em que Plandis prendeu a consciência de Branaxis, escondida em local secreto de outro reino ou plano. Os cultistas a procuram para libertar o príncipe.",
+   "campos": {
+    "Tipo": "Urna divina",
+    "Onde está": "Local secreto de outro reino ou plano, escondida por Plandis"
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Culto de Branaxis",
+   "tipo": "organizacao",
+   "aliases": [
+    "Cultistas de Branaxis",
+    "Seguidores de Branaxis"
+   ],
+   "resumo": "Seita que age à noite e por guildas de assassinos, dividida em três graus (Iniciantes, Regentes do Culto e Olhos Negros), tatuados com o símbolo do príncipe, e que busca a Urna de Branaxis. Não usam vestimenta comum, para evitar perseguição. Realizam a Invocação do Livro do Medo (uma vez por mês) e o Rito do Medo. O templo é um casarão de três andares, replica da Casa do Medo, possivelmente perto de Dartel.",
+   "campos": {
+    "Líder": "Branaxis",
+    "Sede": "Casarão de 3 andares, possivelmente perto de Dartel",
+    "Hierarquia": [
+     "1º Grau: Iniciantes ao Culto",
+     "2º Grau: Regentes do Culto (participam de assassinato)",
+     "3º Grau: Olhos Negros"
+    ],
+    "Objetivo": "Libertar Branaxis e perseguir sacerdotes de Plandis",
+    "Requisitos de ingresso": "Tatuagem do símbolo; 2º grau exige participar de assassinato; 3º grau, provação dos demônios",
+    "Cultos": [
+     "Invocação do Livro do Medo (sacrifício de sacerdote, de preferência de Plandis)",
+     "Rito do Medo (ascensão ao 3º grau, vence o próprio medo ou morre)"
+    ]
+   },
+   "paginas": [
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "nome": "Noite do Pesadelo",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Dia 21 do Mês da Paz, um dia após o Dia do Amor e Paz de Selimom: seguidores de Branaxis invocam muitos Pesadelos para espalhar medo e caos; muitos enlouquecem ou se convertem. A Casa do Medo às vezes aparece nessa noite.",
+   "campos": {
+    "Quando": "Dia 21 do Mês da Paz"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Dia do Silêncio",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Dia 19 do Mês da Paixão, mesma data em que Plandis é homenageado: seguidores de Branaxis ficam em silêncio e, ao sacrificarem um sacerdote de Plandis, surgem Enviados Silenciosos para aterrorizar inimigos até a morte.",
+   "campos": {
+    "Quando": "Dia 19 do Mês da Paixão"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Dartel",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região de fronteira, de mistério, onde se acredita que fique perto o templo de Branaxis; o culto se espalhou até lá a partir de Abadom.",
+   "paginas": [
+    39,
+    41
+   ]
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino cujas atividades bélicas aumentam a suspeita do retorno dos seguidores de Diatrimis e cuja possível guerra com Dantsem preocupa seus líderes quanto à influência do culto de Branaxis.",
+   "paginas": [
+    40,
+    46
+   ]
+  },
+  {
+   "nome": "Luna",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino governado pelo Rei Navarro, onde os seguidores de Branaxis parecem imunes a uma peste que surge em novos focos conforme eles se espalham.",
+   "campos": {
+    "Governante": "Rei Navarro",
+    "Perigos": "Peste"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Navarro",
+   "tipo": "personagem",
+   "aliases": [
+    "Rei Navarro"
+   ],
+   "resumo": "Rei de Luna, preocupado com o culto de Branaxis, cujos seguidores não são afetados pela peste.",
+   "campos": {
+    "Cargo": "Rei de Luna"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Abadom",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino onde talvez o culto de Branaxis tenha se originado, em busca da sede secreta da ordem de Plandis; lá o culto provoca assassinatos de sacerdotes.",
+   "paginas": [
+    40,
+    41
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino citado na tentativa de dominação de Azanti.",
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Reino de Branaxis",
+   "tipo": "regiao",
+   "aliases": [
+    "Décimo Primeiro Inferno",
+    "décimo primeiro reino infernal"
+   ],
+   "resumo": "Décimo primeiro reino do inferno, dos condenados por assassinato. Sua cidade, Rubiniate, é uma necrópole de tumbas flutuantes e escadarias espiraladas onde condenados constroem sua própria tumba, enquanto demônios materializam seus medos; ao fim, a consciência é guardada em urna e o corpo espiritual é sepultado, num pesadelo sem fim. Quem se entrega renasce como Enviado Silencioso ou Pesadelo.",
+   "campos": {
+    "Capital": "Rubiniate",
+    "Governante": "Branaxis (aprisionado)",
+    "Habitantes": "Condenados por assassinato",
+    "Perigos": "Pesadelos, Estela, demônios que materializam medos"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Rubiniate",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade do reino de Branaxis, uma necrópole em mundo de pesadelos com tumbas flutuantes e pedreira onde condenados constroem escadas e tumbas.",
+   "campos": {
+    "Reino": "Reino de Branaxis",
+    "Governante": "Estela (guardiã)"
+   },
+   "paginas": [
+    41,
+    42
+   ]
+  },
+  {
+   "nome": "Estela",
+   "tipo": "personagem",
+   "aliases": [
+    "Estela, a Alma Fria, a Guardiã",
+    "A Alma Fria",
+    "A Devoradora",
+    "Guardiã de Branaxis"
+   ],
+   "resumo": "Guardiã de Branaxis que vaga por Rubiniate e às vezes aparece na Casa do Medo. Uma das duas primeiras vítimas da casa, devorou a irmã Evem e virou mulher alta de pele amarelada, dentes pontiagudos, cabeça cheia de pregos e peito sem coração; regenera devorando e fica mais forte alimentada. Na Casa do Medo se disfarça de bela vítima e seduz homens; sua fraqueza são outras mulheres, que estranham seus gestos.",
+   "campos": {
+    "Cargo": "Guardiã de Branaxis",
+    "Onde está": "Rubiniate e Casa do Medo",
+    "Pontos fortes": "Força e agilidade enormes, regeneração ao devorar, imobiliza vítimas e arranca pele e músculos",
+    "Pontos fracos": "Mulheres percebem algo estranho nela"
+   },
+   "paginas": [
+    41,
+    42
+   ]
+  },
+  {
+   "nome": "Evem",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Irmã de Estela, primeira vítima da Casa do Medo junto com ela; foi devorada por Estela.",
+   "paginas": [
+    41,
+    42
+   ]
+  },
+  {
+   "nome": "Seita Bankdi",
+   "tipo": "organizacao",
+   "aliases": [
+    "seita Bankdi",
+    "Bankdi",
+    "Seita"
+   ],
+   "resumo": "Seita demonista que travou uma guerra contra os deuses em Tagmar, na qual os Príncipes Infernais estiveram por último no plano material. Seus exércitos eram em maioria seguidores de Diatrimis; foi derrotada e exemplares do Livro do Medo foram queimados.",
+   "paginas": [
+    40,
+    46
+   ]
+  },
+  {
+   "nome": "Ordem de Plandis",
+   "tipo": "organizacao",
+   "aliases": [
+    "ordem de Plandis"
+   ],
+   "resumo": "Ordem sacerdotal de Plandis, com sede secreta que os seguidores de Branaxis procuram; seus sacerdotes são perseguidos e sacrificados.",
+   "paginas": [
+    41
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Branaxis",
+   "para": "Príncipes Infernais",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Branaxis",
+   "para": "Reino de Branaxis",
+   "tipo": "governa"
+  },
+  {
+   "de": "Reino de Branaxis",
+   "para": "Plano Infernal",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rubiniate",
+   "para": "Reino de Branaxis",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Rubiniate",
+   "para": "Reino de Branaxis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Estela",
+   "para": "Rubiniate",
+   "tipo": "governa"
+  },
+  {
+   "de": "Estela",
+   "para": "Branaxis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Estela",
+   "para": "Evem",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Estela",
+   "para": "Casa do Medo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Branaxis",
+   "para": "Heldrom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Branaxis",
+   "para": "Fulvina",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Branaxis",
+   "para": "Fulvina",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Branaxis",
+   "para": "Plandis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Plandis",
+   "para": "Branaxis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Plandis",
+   "para": "Urna de Branaxis",
+   "tipo": "criou"
+  },
+  {
+   "de": "Urna de Branaxis",
+   "para": "Branaxis",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Branaxis",
+   "para": "Pesadelo",
+   "tipo": "criou"
+  },
+  {
+   "de": "Branaxis",
+   "para": "Enviado Silencioso",
+   "tipo": "criou"
+  },
+  {
+   "de": "Pesadelo",
+   "para": "Branaxis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Enviado Silencioso",
+   "para": "Branaxis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Pesadelo",
+   "para": "Reino de Branaxis",
+   "tipo": "habita"
+  },
+  {
+   "de": "Enviado Silencioso",
+   "para": "Reino de Branaxis",
+   "tipo": "habita"
+  },
+  {
+   "de": "Culto de Branaxis",
+   "para": "Branaxis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Culto de Branaxis",
+   "para": "Ordem de Plandis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Culto de Branaxis",
+   "para": "Plandis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ordem de Plandis",
+   "para": "Plandis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Culto de Branaxis",
+   "para": "Livro do Medo",
+   "tipo": "usa"
+  },
+  {
+   "de": "Culto de Branaxis",
+   "para": "Olhos Negros",
+   "tipo": "usa"
+  },
+  {
+   "de": "Culto de Branaxis",
+   "para": "Dartel",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Culto de Branaxis",
+   "para": "Abadom",
+   "tipo": "habita"
+  },
+  {
+   "de": "Culto de Branaxis",
+   "para": "Luna",
+   "tipo": "habita"
+  },
+  {
+   "de": "Culto de Branaxis",
+   "para": "Azanti",
+   "tipo": "habita"
+  },
+  {
+   "de": "Culto de Branaxis",
+   "para": "Verrogar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Culto de Branaxis",
+   "para": "Dantsem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Culto de Branaxis",
+   "para": "Levânia",
+   "tipo": "habita"
+  },
+  {
+   "de": "Navarro",
+   "para": "Luna",
+   "tipo": "governa"
+  },
+  {
+   "de": "Azanti",
+   "para": "Filanti",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Dantsem",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Casa do Medo",
+   "para": "Branaxis",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Noite do Pesadelo",
+   "para": "Branaxis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Noite do Pesadelo",
+   "para": "Selimom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Dia do Silêncio",
+   "para": "Plandis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Dia do Silêncio",
+   "para": "Branaxis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Crezir",
+   "para": "Blator",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Branaxis",
+   "para": "Maira",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Branaxis",
+   "para": "Gânis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Branaxis",
+   "para": "Lena",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Branaxis",
+   "para": "Crezir",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Branaxis",
+   "para": "Selimom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Seita Bankdi",
+   "para": "Livro do Medo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Seita Bankdi",
+   "para": "Culto de Branaxis",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

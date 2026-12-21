@@ -1,0 +1,103 @@
+{
+  "livro": "057",
+  "paginas": [4, 4],
+  "entidades": [
+    {
+      "nome": "Grande Calendário de Tagmar",
+      "tipo": "conceito",
+      "aliases": ["Grande Calendário", "O Grande Calendário"],
+      "resumo": "Calendário criado pelos sábios elfos dourados de Saravossa, composto por um calendário para cada ano de um ciclo de 28 anos. Ao fim do 28º ano volta-se ao primeiro Período Lunar, o que o torna infinito. Serve para ver o dia da semana, o mês e a divindade que o representa, a estação, os solstícios e equinócios e as fases da Lua Agmarim de qualquer ano.",
+      "campos": {
+        "Duração do ciclo": "28 anos (28 Períodos Lunares)",
+        "Ano de Tagmar": "361 dias: 12 meses mais um dia extra dedicado a Cruine",
+        "Origem": "Elfos dourados de Saravossa",
+        "Como funciona": "Divida o ano desejado por 28 e use só a parte inteira (Índice). Multiplique o Índice por 28 (Ref., o último ano que foi Período Lunar 28). Subtraia: Ano – Ref = Período Lunar. Se der zero, é o Período Lunar 28.",
+        "Valores": "Exemplo: 1500/28 = 53,57; 53×28 = 1484; 1500–1484 = 16, logo o ano 1500 é o Período Lunar 16. O ano 1484 dá resultado 0, logo é o Período Lunar 28."
+      },
+      "paginas": [4]
+    },
+    {
+      "nome": "Período Lunar",
+      "tipo": "conceito",
+      "aliases": ["Períodos Lunares", "Primeiro Período Lunar"],
+      "resumo": "Nome dado pelos sábios de Saravossa ao calendário de cada ano dentro do Grande Calendário. São vinte e oito, correspondentes aos vinte e oito anos que completam um período, e depois do 28º volta-se ao primeiro.",
+      "campos": {
+        "Quantidade": "28 por Grande Calendário",
+        "Exemplo": "O ano 1500 de Tagmar é visto no Período Lunar 16"
+      },
+      "paginas": [4]
+    },
+    {
+      "nome": "Ano de Tagmar",
+      "tipo": "conceito",
+      "aliases": ["ano tagmariano"],
+      "resumo": "O ano de Tagmar tem 361 dias, compostos de 12 meses e mais um dia extra dedicado ao deus Cruine. Os elfos dourados o determinaram observando estrelas e luas por muitas vezes.",
+      "campos": {
+        "Dias": "361",
+        "Meses": "12",
+        "Dia extra": "dedicado a Cruine"
+      },
+      "paginas": [4]
+    },
+    {
+      "nome": "Dia de Cruine",
+      "tipo": "conceito",
+      "aliases": ["dia extra de Cruine"],
+      "resumo": "Dia extra do ano de Tagmar, além dos 12 meses, dedicado ao deus Cruine.",
+      "campos": {},
+      "paginas": [4]
+    },
+    {
+      "nome": "Terceiro Ciclo",
+      "tipo": "evento",
+      "aliases": [],
+      "resumo": "Ciclo de referência do Grande Calendário: o primeiro dia do primeiro mês do primeiro ano do Terceiro Ciclo é a posição à qual luas e dias retornam a cada 28 anos. O primeiro ano do Terceiro Ciclo corresponde ao primeiro ano do Grande Calendário.",
+      "campos": {
+        "Nota": "O texto não explica o que são os ciclos anteriores nem a duração do Terceiro Ciclo."
+      },
+      "paginas": [4]
+    },
+    {
+      "nome": "Agmarim",
+      "tipo": "conceito",
+      "aliases": ["Lua Agmarim"],
+      "resumo": "Uma das luas de Tagmar. O Grande Calendário permite ver suas fases em qualquer ano.",
+      "campos": {},
+      "paginas": [4]
+    },
+    {
+      "nome": "Cruine",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus ao qual é dedicado o dia extra do ano de Tagmar. Citado aqui apenas nessa função; cada mês também é representado por uma divindade.",
+      "campos": {},
+      "paginas": [4]
+    },
+    {
+      "nome": "Saravossa",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Lugar de onde vieram os sábios elfos dourados que criaram o Grande Calendário.",
+      "campos": {},
+      "paginas": [4]
+    },
+    {
+      "nome": "Elfo Dourado",
+      "tipo": "raca",
+      "aliases": ["Elfos Dourados"],
+      "resumo": "Raça de longa vida. Seus sábios, privilegiados pela longevidade, observaram estrelas e luas de Tagmar e criaram o Grande Calendário.",
+      "campos": {},
+      "paginas": [4]
+    }
+  ],
+  "relacoes": [
+    { "de": "Elfo Dourado", "para": "Grande Calendário de Tagmar", "tipo": "criou" },
+    { "de": "Elfo Dourado", "para": "Saravossa", "tipo": "habita" },
+    { "de": "Período Lunar", "para": "Grande Calendário de Tagmar", "tipo": "parte_de" },
+    { "de": "Ano de Tagmar", "para": "Grande Calendário de Tagmar", "tipo": "relacionado_a" },
+    { "de": "Dia de Cruine", "para": "Ano de Tagmar", "tipo": "parte_de" },
+    { "de": "Dia de Cruine", "para": "Cruine", "tipo": "relacionado_a" },
+    { "de": "Agmarim", "para": "Grande Calendário de Tagmar", "tipo": "relacionado_a" },
+    { "de": "Terceiro Ciclo", "para": "Grande Calendário de Tagmar", "tipo": "relacionado_a" }
+  ]
+}

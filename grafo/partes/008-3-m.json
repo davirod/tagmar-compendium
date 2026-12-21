@@ -1,0 +1,24 @@
+{
+  "livro": "008",
+  "paginas": [196, 200],
+  "entidades": [
+    {"nome": "Guainbar", "tipo": "reino", "aliases": ["Novo Lar"], "resumo": "Reino élfico fundado em 7 D.C., também chamado Novo Lar.", "campos": {}, "paginas": [196]},
+    {"nome": "Sadom", "tipo": "cidade", "resumo": "Cidade da Levânia fundada em 180 D.C.; foi a última cidade da Levânia a cair para os Bankdis, em 1135 D.C.", "campos": {"Reino": "Levânia"}, "paginas": [196, 197]},
+    {"nome": "Tronum", "tipo": "cidade", "resumo": "Capital de Abadom desde 570 D.C., caída sob poder Bankdi em 1340 D.C.", "campos": {"Reino": "Abadom"}, "paginas": [196, 198]},
+    {"nome": "Ludgrim", "tipo": "reino", "resumo": "Reino fundado em 1116 D.C. após a expulsão dos orcos da região; infiltrado e dominado pelos Bankdis.", "campos": {}, "paginas": [197]},
+    {"nome": "Rio Aura", "tipo": "regiao", "resumo": "Região de tribos que guerrearam após a morte de Leônio em 425 D.C.", "campos": {}, "paginas": [196]},
+    {"nome": "Alvór I", "tipo": "personagem", "resumo": "Assume o trono da Moldânia Superior em 882 D.C., início da Terceira Dinastia.", "campos": {"Cargo": "Rei da Moldânia Superior"}, "paginas": [197]},
+    {"nome": "Donatar", "tipo": "cidade", "resumo": "Lugar onde, no outono de 1500 D.C., um velho escriba termina de escrever seu grande livro e morre.", "campos": {}, "paginas": [200]},
+    {"nome": "Velho Escriba de Donatar", "tipo": "personagem", "resumo": "Escriba de longos cabelos brancos e saúde frágil que dedicou quase cinquenta anos a registrar a história de Tagmar, apoiado nos relatos de um amigo meio-elfo, falecido cerca de cinco anos antes. Conclui seu livro em Donatar e morre; outras histórias caberão a outros autores.", "campos": {"Profissão": "Escriba", "Onde está": "Donatar (outono de 1500 D.C.)"}, "paginas": [200]},
+    {"nome": "Epílogo: o fim do escriba", "tipo": "evento", "resumo": "No outono de 1500 D.C., em Donatar, o velho escriba conclui seu livro e morre.", "campos": {"Quando": "Outono de 1500 D.C.", "Onde": "Donatar"}, "paginas": [200]}
+  ],
+  "relacoes": [
+    {"de": "Epílogo: o fim do escriba", "para": "Donatar", "tipo": "ocorreu_em"},
+    {"de": "Velho Escriba de Donatar", "para": "Epílogo: o fim do escriba", "tipo": "participou_de"},
+    {"de": "Velho Escriba de Donatar", "para": "Donatar", "tipo": "fica_em"},
+    {"de": "Sadom", "para": "Levânia", "tipo": "fica_em"},
+    {"de": "Tronum", "para": "Abadom", "tipo": "capital_de"},
+    {"de": "Alvór I", "para": "Moldânia Superior", "tipo": "governa"},
+    {"de": "Rio Aura", "para": "Filanti", "tipo": "relacionado_a"}
+  ]
+}

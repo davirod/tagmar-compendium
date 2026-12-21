@@ -1,0 +1,416 @@
+{
+ "livro": "076",
+ "paginas": [
+  80,
+  85
+ ],
+ "entidades": [
+  {
+   "nome": "Caracterizações Físicas",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Caracterizações sobre estrutura corporal, saúde, tempo de reação e resistência, além de alguns dons místicos que afetam o corpo. Algumas são iniciais (☆); outras, uma vez adquiridas, não podem ser recompradas sem magias poderosas.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Caracterizações": [
+     "Alergia",
+     "Constituição Física",
+     "Aparência",
+     "Deficiência",
+     "Dependência",
+     "Sensibilidade a Venenos",
+     "Potencial",
+     "Resistência à Dor",
+     "Saúde",
+     "Sono"
+    ]
+   },
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Alergia",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Alergia {-1 a -3} a uma substância, planta, cheiro de criatura etc. Contato físico causa enjoos, tonturas e espirros, com -3 colunas em tarefas físicas e Resistência Física por 4 horas após afastar-se. Ingerir, inalar ou injetar exige RF imediata ou fica incapacitado por 4 rodadas, com enjoos e dores por um dia (-3 colunas em todas as ações físicas e mentais), evitáveis com tratamento de Medicina (Herbalismo ou Cura). Exposição prolongada pode causar perda de EF.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Rara (aparece a cada 4 sessões) -1; Incomum (a cada 2 sessões) -2; Comum (toda sessão) -3.",
+    "Nota": "A tabela traz Alergia nas faixas -4/-3/-2 etc. de forma embaralhada; os valores -1 a -3 vêm do título e da lista de frequência."
+   },
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Constituição Física",
+   "tipo": "regra",
+   "aliases": [
+    "Constituição física"
+   ],
+   "resumo": "Caracterização inicial (☆): o porte físico normal da raça não dá benefícios nem penalidades; faixas incomuns usam as caracterizações de Estatura e de Estrutura corporal.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Caracterizações": [
+     "Estatura",
+     "Estrutura Corporal"
+    ]
+   },
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Estatura",
+   "tipo": "regra",
+   "aliases": [
+    "Nanico",
+    "Gigante"
+   ],
+   "resumo": "Estatura {-3 a 4}: além do efeito narrativo, ser mais alto ou baixo afeta a capacidade de empunhar armas. Os rótulos são Nanico, Baixo, Comum, Grande e Gigante, e a faixa de altura depende da raça.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Custos: Nanico -3; Baixo -1; Comum 0; Grande 1; Gigante 4. Faixas (humano / meio-elfo / elfo / anão / pequenino): Nanico <1,43 / <1,34 / <1,30 / <1,11 / <0,91 m; Baixo 1,44-1,59 / 1,35-1,50 / 1,31-1,46 / 1,12-1,24 / 0,92-1,02; Comum 1,60-1,94 / 1,51-1,85 / 1,47-1,79 / 1,25-1,53 / 1,03-1,25; Grande 1,95-2,11 / 1,86-2,02 / 1,80-1,96 / 1,54-1,67 / 1,26-1,37; Gigante >2,12 / >2,03 / >1,97 / >1,68 / >1,38.",
+    "Como funciona": "Nanico: além das penalidades de Baixo, humanos e meio-elfos empunham armas como elfos, elfos como anões e anões como pequeninos; pequeninos não seguram armas de duas mãos e as médias de uma mão devem ser empunhadas com ambas. Baixo: não recebe o +1 na coluna P ao empunhar arma média de uma mão com as duas; armas de duas mãos usadas com uma têm penalidades -5 colunas P e -2 colunas M; requisitos de força inalterados. Grande: não recebe o redutor de colunas P ao usar com uma só mão arma de duas mãos da raça; requisitos e penalidade de força se mantêm. Gigante: usa armas maiores (pequeninos como anões, anões como elfos, elfos como humanos; humanos e meio-elfos usam com uma mão as que comuns só usam com duas); testes para esconder-se têm +1 nível de dificuldade."
+   },
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Estrutura Corporal",
+   "tipo": "regra",
+   "aliases": [
+    "Magro",
+    "Atlético",
+    "Robusto",
+    "Obeso"
+   ],
+   "resumo": "Estrutura corporal {-2 a 2}: pode vir da natureza ou da disciplina do personagem. Mestre e jogador devem usar bom senso com o peso em relação à estatura, pois a tabela é para estatura comum. Rótulos: Magro, Atlético, Normal, Robusto e Obeso.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Custos: Magro -2; Atlético 2; Normal 0; Robusto 2; Obeso -2. Pesos (humano / meio-elfo / elfo / anão / pequenino): Normal 47-94 / 42-84 / 33-65 / 33-65 / 18-37 kg; Robusto 60-105 / 54-94 / 42-74 / 43-74 / 23-40; Obeso >90-132 / >80-118 / >62-91 / >62-91 / >25-51.",
+    "Como funciona": "Atlético: esguio, rápido e flexível; exige Agilidade 2; VB básica +⅕ da raça e +2 colunas em ações furtivas, acrobacias, montar animais e escapar quando envolverem flexibilidade. Magro: Físico no máximo 2, EF básica só ⅘ da raça, -2 colunas em testes para resistir a quedas por choques ou encontrões. Obeso: VB básica ¾ do padrão; tarefas de manobra com +1 nível de dificuldade. Robusto: exige Força e Físico mínimos de 1; +¼ de EF básica da raça.",
+    "Nota": "A tabela de peso repete a linha de Magro na de Atlético (< 44 ~ 64 kg etc.), o que parece erro de diagramação."
+   },
+   "paginas": [
+    81,
+    82
+   ]
+  },
+  {
+   "nome": "Aparência",
+   "tipo": "regra",
+   "aliases": [
+    "Aparência (Caracterização)"
+   ],
+   "resumo": "Caracterização inicial (☆): a aparência influencia como os outros reagem, especialmente num primeiro contato. Compõe-se de Beleza e de Características Únicas.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Caracterizações": [
+     "Beleza",
+     "Características Únicas"
+    ]
+   },
+   "paginas": [
+    82
+   ]
+  },
+  {
+   "nome": "Beleza",
+   "tipo": "regra",
+   "aliases": [
+    "Horroroso",
+    "Muito feio",
+    "Muito belo",
+    "Deslumbrante"
+   ],
+   "resumo": "Beleza {-3 a 3}: critério subjetivo, de modo que variações brandas só afetam seres de culturas semelhantes ou fisicamente parecidos (elfos, humanos, orcos…), enquanto extremos podem ser reconhecidos até por raças muito diferentes, como um dragão. Elfos, anões, humanos, pequeninos e orcos compreendem beleza e feiura entre suas raças.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Horroroso -3: -1 nível no resultado de impressão contra qualquer um e -2 colunas em persuasão e empatia. Muito feio -2: -1 nível contra semelhantes. Feio, comum ou belo 0. Muito belo 2: +1 nível contra semelhantes. Deslumbrante 3: +1 nível contra qualquer um e +2 colunas em persuasão e empatia; pode causar paixão à primeira vista.",
+    "Nota": "O texto de Muito belo fala em 'bônus de +1 nível de dificuldade' e o de Deslumbrante em '-1 nível de dificuldade' em testes de impressão; o sentido é que a beleza melhora o resultado, como na tabela."
+   },
+   "paginas": [
+    82,
+    83
+   ]
+  },
+  {
+   "nome": "Características Únicas",
+   "tipo": "regra",
+   "aliases": [
+    "Aspecto inofensivo",
+    "Marca exótica",
+    "Pele cadavérica"
+   ],
+   "resumo": "Características únicas {-1 ou 1}: detalhes físicos que diferenciam o personagem; o jogador descreve em detalhes e pode combinar quaisquer delas. Três: Aspecto inofensivo, Marca exótica e Pele cadavérica.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Aspecto inofensivo {1}: parece inofensivo enquanto não age com hostilidade; +2 colunas em persuasão ao explorar isso e vence automaticamente a iniciativa na primeira rodada de combate que decide iniciar (avisando o mestre antes), ardil que não funciona de novo contra o mesmo inimigo. Marca exótica {1}: marca visível incomum na raça (cabelo naturalmente colorido, olhos de cores diferentes, pele pálida ou manchada, cicatriz de nascença, princípio de cauda, seis dedos), muito comum em meio-elfos; dá notoriedade mas facilita a identificação. Pele cadavérica {-1}: a pele conserva marcas de cortes e arranhões, e a recuperação pode ser duas vezes mais lenta conforme o dano."
+   },
+   "paginas": [
+    83
+   ]
+  },
+  {
+   "nome": "Deficiência",
+   "tipo": "regra",
+   "aliases": [
+    "Caolho",
+    "Hipermetropia",
+    "Maneta",
+    "Míope",
+    "Perneta",
+    "Problemas na Fala"
+   ],
+   "resumo": "Deficiência {-2 ou -4}: forma de deficiência física que prejudica consideravelmente o personagem. Seis tipos: Caolho, Hipermetropia, Maneta, Míope, Perneta (-4) e Problemas na Fala.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Caolho -2: dificuldade de determinar profundidade, -3 colunas em ataques à distância e em percepção visual do lado cego. Hipermetropia -2: -6 colunas em ações de combate e testes visuais corpo a corpo. Maneta -2: sem uma das mãos, não usa escudo nem armas restritas a duas mãos (só gancho ou punhal adaptado). Míope -2: -6 colunas em ações de combate e testes visuais à distância. Perneta -4: perdeu parte da perna abaixo do joelho, VB máxima pela metade e +1 nível de dificuldade em ações que dependam das duas pernas. Problemas na fala -2: +1 nível em testes que envolvam fala, inclusive ativar itens com palavras de poder; entender exige teste médio de Línguas (difícil se apressado); não lança magias de evocação ritual."
+   },
+   "paginas": [
+    83,
+    84
+   ]
+  },
+  {
+   "nome": "Dependência",
+   "tipo": "regra",
+   "aliases": [
+    "Dependência (Caracterização)"
+   ],
+   "resumo": "Dependência {-2 ou -3}: o personagem é fisicamente dependente de uma droga e sofre abstinência se não a usar dentro do ciclo. A força de ataque da droga é sempre o máximo do tipo. Pode vencer o vício, mas, se não recomprar a caracterização, ainda sente desejo ao ter contato (só não sofre abstinência se resistir). A critério do mestre, droga de tipo mais forte pode suprir a necessidade.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Droga tipo 1 ou 2 (força de ataque 8): -2; droga tipo 3 ou 4 (força de ataque 16): -3."
+   },
+   "paginas": [
+    84
+   ]
+  },
+  {
+   "nome": "Sensibilidade a Venenos",
+   "tipo": "regra",
+   "aliases": [
+    "Imunidade a Venenos",
+    "Fraqueza a Venenos"
+   ],
+   "resumo": "Sensibilidade a venenos {-8 a 8}, caracterização inicial (☆): o personagem nasceu com sensibilidade diferenciada a venenos, que pode melhorar ou amenizar com os pontos de estágio, pagando a diferença. Imunidade garante nenhum efeito de uma dose dos venenos do mesmo tipo ou inferiores; fraqueza faz os venenos do mesmo tipo ou mais fortes agirem com +8 de Força de Ataque.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Imunidade I a V custa 1, 2, 4, 6 e 8. Fraqueza I a V custa -8, -6, -4, -2 e -1. Exemplo: imunidade II não sofre venenos tipos I e II, mas é suscetível aos tipos III, IV e V; fraqueza III faz os tipos III, IV e V agirem com +8 de FA."
+   },
+   "paginas": [
+    84
+   ]
+  },
+  {
+   "nome": "Potencial",
+   "tipo": "regra",
+   "aliases": [
+    "Mediocridade",
+    "Inábil",
+    "Hábil",
+    "Primazia"
+   ],
+   "resumo": "Potencial {-4 a 6}, caracterização inicial (☆): pessoas nascem com potencial diferente; quem tem Primazia tem mais pontos de atributo e quem tem Mediocridade, menos. Níveis extremos afetam o limite racial dos atributos.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Mediocridade -4: 13 pontos; Inábil -2: 14; Comum 0: 15; Hábil 3: 16; Primazia 6: 17. Limite racial: modificador de raça +3 (Mediocridade), +4 (Inábil, Comum, Hábil) e +5 (Primazia).",
+    "Nota": "A tabela está embaralhada; a associação dos limites raciais a cada nível é a mais provável."
+   },
+   "paginas": [
+    84,
+    85
+   ]
+  },
+  {
+   "nome": "Resistência à Dor",
+   "tipo": "regra",
+   "aliases": [
+    "Resistência Extrema",
+    "Hiperalgesia"
+   ],
+   "resumo": "Caracterização inicial (☆). Resistência extrema {2}: efeitos relativos à dor em críticos ou magias não fazem efeito (o resto do crítico ou magia funciona). Hiperalgesia {-2}: alta sensibilidade à dor; não compra níveis da técnica de combate Resistência à Dor e testes para resistir à dor têm +1 nível de dificuldade.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Resistência extrema 2; Hiperalgesia -2."
+   },
+   "paginas": [
+    85
+   ]
+  },
+  {
+   "nome": "Saúde",
+   "tipo": "regra",
+   "aliases": [
+    "Saúde de Ferro",
+    "Corpo Fechado",
+    "Saúde deficiente",
+    "Saúde muito deficiente"
+   ],
+   "resumo": "Saúde {-3 a 3}, caracterização inicial (☆): a resistência a doenças é medida pela Resistência Física, e cada nível da caracterização dá bônus ou penalidade em RF. Saúde muito deficiente também faz perder EF a cada falha em teste de RF.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Saúde muito deficiente -3: -5 RF, morte com -12 de EF. Saúde deficiente -1: -4 RF. Normal 0: RF = Estágio + Físico. Saúde de Ferro 1: RF = Estágio + Físico + 4. Corpo Fechado 3: RF = Estágio + Físico + 10."
+   },
+   "paginas": [
+    85
+   ]
+  },
+  {
+   "nome": "Sono",
+   "tipo": "regra",
+   "aliases": [
+    "Sono leve",
+    "Sono pesado",
+    "Sono consciente",
+    "Sonolento"
+   ],
+   "resumo": "Sono {-4 a 4}, caracterização inicial (☆): a facilidade de despertar em risco. Sono leve é vantagem; sono pesado e sonolento são desvantagens.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Sonolento -4; Sono pesado -2; Sono leve 1; Sono consciente 4.",
+    "Como funciona": "Sono consciente: consciência superficial do entorno (quantas pessoas, conversas, cheiros, toques), o jogador escolhe acordar quando quiser sem teste; ao acordar para investigar testa Usar os Sentidos como acordado, senão com +2 níveis. Sono leve: testes para acordar com -1 nível de dificuldade e quem age por perto tem +1 nível em ações furtivas. Sono pesado: testes para acordar com +1 nível e, depois de acordar, testes perceptivos com +1 nível até o fim da próxima rodada. Sonolento: igual ao sono pesado, e testes perceptivos com +1 nível por 10 minutos (40 rodadas) após acordar; precisa de teste médio de Físico para não adormecer após 1 hora de calmaria, mesmo em pé."
+   },
+   "paginas": [
+    85,
+    86
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Caracterizações Físicas",
+   "para": "Caracterizações",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Alergia",
+   "para": "Caracterizações Físicas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Constituição Física",
+   "para": "Caracterizações Físicas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Estatura",
+   "para": "Constituição Física",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Estrutura Corporal",
+   "para": "Constituição Física",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Aparência",
+   "para": "Caracterizações Físicas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Beleza",
+   "para": "Aparência",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Características Únicas",
+   "para": "Aparência",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Deficiência",
+   "para": "Caracterizações Físicas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Dependência",
+   "para": "Caracterizações Físicas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Sensibilidade a Venenos",
+   "para": "Caracterizações Físicas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Potencial",
+   "para": "Caracterizações Físicas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Resistência à Dor",
+   "para": "Caracterizações Físicas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Saúde",
+   "para": "Caracterizações Físicas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Sono",
+   "para": "Caracterizações Físicas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Alergia",
+   "para": "Medicina",
+   "tipo": "usa"
+  },
+  {
+   "de": "Dependência",
+   "para": "Vício e Abstinência",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Dependência",
+   "para": "Venenos e Drogas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Sensibilidade a Venenos",
+   "para": "Venenos e Drogas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Beleza",
+   "para": "Primeira Impressão",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Estatura",
+   "para": "Empunhar Armas de Uma Mão Utilizando as Duas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Estatura",
+   "para": "Empunhar Armas de Duas Mãos Utilizando Apenas Uma",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Estrutura Corporal",
+   "para": "Agilidade",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Estrutura Corporal",
+   "para": "Físico",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Potencial",
+   "para": "Definição dos Atributos por Sorteio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Saúde",
+   "para": "Físico",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

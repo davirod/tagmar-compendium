@@ -1,0 +1,1096 @@
+{
+ "livro": "010",
+ "paginas": [
+  22,
+  34
+ ],
+ "entidades": [
+  {
+   "nome": "Tindael",
+   "tipo": "cidade",
+   "aliases": [
+    "A Jóia Central",
+    "Cidade dos Palácios"
+   ],
+   "resumo": "Antiga aldeia agrícola nas Estepes Centrais, às margens do rio Cristalida, que cresceu até ser capital do Império Central e a cidade mais importante do sul por mais de 300 anos. Sob o rei Edrom foi uma joia de beleza; depois do retorno sombrio do rei, esvaziou-se e acabou cristalizada com as estepes. Sua localização exata hoje é desconhecida.",
+   "campos": {
+    "Reino": "Império Central",
+    "Conhecida por": "Beleza, comércio e o rei imortal Edrom",
+    "Situação atual": "Congelada no tempo, transformada em cristal"
+   },
+   "paginas": [
+    22,
+    23,
+    26
+   ]
+  },
+  {
+   "nome": "Império Central",
+   "tipo": "reino",
+   "aliases": [
+    "Estepes Centrais (reino)",
+    "Reino de Tindael"
+   ],
+   "resumo": "Império humano das Estepes Centrais com capital em Tindael, próspero entreposto comercial entre os reinos do sul, aliado dos anões de Larcor. Caiu após a derrota de Drinve II, foi fragmentado em cinco partes, e depois reunificado por Edrom ressuscitado antes de ser cristalizado.",
+   "campos": {
+    "Capital": "Tindael",
+    "Governo": "Monarquia",
+    "Economia": "Agricultura, pecuária, comércio e cobrança de taxas",
+    "Religião": "Culto ao rei Edrom (depois da ressurreição)"
+   },
+   "paginas": [
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "nome": "Edrom",
+   "tipo": "personagem",
+   "aliases": [
+    "Edron",
+    "rei Edrom",
+    "Edrom I"
+   ],
+   "resumo": "Rei justo e sábio de Tindael, subiu ao trono aos 16 anos e governou por trinta anos em paz e prosperidade, até morrer de febre aos 46. Séculos depois foi ressuscitado por um ritual de sangue, mas voltou como criatura maligna e hematófaga que reinou por trezentos anos de terror, e foi destruído com a cristalização das estepes.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Rei do Império Central",
+    "Personalidade": "Justo e sábio em vida; cruel e desumano após o ritual",
+    "Pontos fracos": "Luz do sol causa queimaduras; sede de sangue; pode ser destruído por decapitação"
+   },
+   "paginas": [
+    22,
+    23,
+    25,
+    26
+   ]
+  },
+  {
+   "nome": "Edrom II",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Primogênito de Edrom, subiu ao trono aos 25 anos e governou por 36 prósperos anos, mantendo os princípios do pai.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Rei do Império Central"
+   },
+   "paginas": [
+    23,
+    24
+   ]
+  },
+  {
+   "nome": "Rei Cantrar",
+   "tipo": "personagem",
+   "aliases": [
+    "Cantrar (rei)"
+   ],
+   "resumo": "Filho de Edrom II, assumiu aos 34 anos e reinou 22 anos. Fundou a Academia Militar dos Guerreiros de Bronze, que deu origem à cidade de Cantrar.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Rei do Império Central"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Cedrasia",
+   "tipo": "personagem",
+   "aliases": [
+    "A Destemida"
+   ],
+   "resumo": "Única filha de Cantrar, assumiu aos 20 anos e reinou por 43. Concluiu as quatro fortificações dos pontos cardeais, as Quatro Torres Cardeais, e repeliu invasões com tropas diversas.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Rainha do Império Central"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Drinve",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filho de Cedrasia, assumiu aos 32 anos. Reuniu os magos do reino no Conselho dos Magos, sediado em Marrigal, e resistiu 17 anos até ser encontrado envenenado.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Rei do Império Central"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Drinve II",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filho de Drinve, assumiu aos 21 anos e morreu aos 23 na Batalha de Cantrar sem herdeiros, causando o fim do Império Central.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Rei do Império Central"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Batalha de Cantrar",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Batalha em que morreu Drinve II, tornando inevitável o fim do Império Central.",
+   "campos": {
+    "Onde": "Cantrar"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Academia Militar dos Guerreiros de Bronze",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Academia fundada pelo rei Cantrar que cresceu e deu origem à cidade de Cantrar.",
+   "campos": {
+    "Líder": "Rei Cantrar"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Conselho dos Magos",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Conselho reunido por Drinve com todos os magos do reino, incluindo arqueiros élficos com conhecimento mágico, sediado numa torre nova em Marrigal, para resistir aos invasores do leste.",
+   "campos": {
+    "Sede": "Marrigal",
+    "Líder": "Drinve"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Quatro Torres Cardeais",
+   "tipo": "local",
+   "aliases": [
+    "Torres Cardeais"
+   ],
+   "resumo": "Quatro fortificações nos pontos cardeais do Império Central, concluídas por Cedrasia: Torre do Norte, do Sul, do Leste e do Oeste (esta com localização guardada pelos nômades do Deserto Gélido). Cada uma tinha uma cidade.",
+   "campos": {
+    "Função": "Fortificação de fronteira",
+    "Perigos": "Ruínas, monstros e cristalização"
+   },
+   "paginas": [
+    24,
+    29
+   ]
+  },
+  {
+   "nome": "Torre Cardeal do Norte",
+   "tipo": "local",
+   "aliases": [
+    "Torre do Norte"
+   ],
+   "resumo": "Fortaleza e cidade ao norte do Império Central, preservada da cristalização mas devastada no Cataclismo e engolida por novas montanhas.",
+   "campos": {
+    "Onde fica": "Ao norte das Estepes, cercada de montanhas do Muro"
+   },
+   "paginas": [
+    28,
+    29
+   ]
+  },
+  {
+   "nome": "Torre Cardeal do Sul",
+   "tipo": "local",
+   "aliases": [
+    "Torre do Sul",
+    "cidadela da Torre Cardeal do Sul"
+   ],
+   "resumo": "Cidadela tragada pelo mar de Suz no Cataclismo; lendas dizem que suas ruínas formam um recife submerso.",
+   "campos": {
+    "Onde fica": "Submersa no Mar de Suz"
+   },
+   "paginas": [
+    28,
+    29
+   ]
+  },
+  {
+   "nome": "Torre Cardeal do Oeste",
+   "tipo": "local",
+   "aliases": [
+    "Torre do Oeste"
+   ],
+   "resumo": "Torre cuja localização é segredo dos nômades do Deserto Gélido.",
+   "campos": {
+    "Onde fica": "Deserto Gélido"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Torre do Leste",
+   "tipo": "cidade",
+   "aliases": [
+    "Torre Leste",
+    "Torre Cardeal do Leste",
+    "cidade da Torre Leste"
+   ],
+   "resumo": "Cidade em ruínas preservada da cristalização, na base das montanhas a leste das estepes, onde vivem os últimos descendentes de Tindael. Possui biblioteca com pergaminhos antigos. Um grupo foi poupado pelos deuses ali no Cataclismo para testemunhar a história.",
+   "campos": {
+    "Onde fica": "Sopé das montanhas a leste das Estepes Vítreas",
+    "População": "Menos de 150 humanos entre a cidade e as montanhas",
+    "Conhecida por": "Biblioteca com pergaminhos antigos; fim de rotas para as Estepes"
+   },
+   "paginas": [
+    28,
+    29,
+    32
+   ]
+  },
+  {
+   "nome": "Rio Cristalida",
+   "tipo": "regiao",
+   "aliases": [
+    "Cristalida"
+   ],
+   "resumo": "Grande rio de águas abundantes e cristalinas, com minerais que fertilizam o solo, às margens do qual nasceu Tindael. Seus afluentes vêm das montanhas do leste e do sul.",
+   "campos": {
+    "Terreno": "Rio fertilizante"
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Larcor",
+   "tipo": "reino",
+   "aliases": [
+    "reino de Larcor",
+    "reino das torres de ouro"
+   ],
+   "resumo": "Antigo reino anão do sul, aliado de Tindael, famoso pelas torres de ouro. Corrompido pela magia, foi destruído pelos deuses no Cataclismo e suas ruínas, na Ilha de Larcor, são habitadas por monstros.",
+   "campos": {
+    "Raças": "Anões",
+    "Capital": "Cidade de Larcor (ilha)",
+    "Situação atual": "Em ruínas"
+   },
+   "paginas": [
+    23,
+    28,
+    34
+   ]
+  },
+  {
+   "nome": "Ilha de Larcor",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Ilha montanhosa ao sul das estepes, cercada pelo mar de Suz, com as ruínas da primeira civilização anã. Sua existência nunca foi confirmada por marinheiro vivo.",
+   "campos": {
+    "Perigos": [
+     "Monstros nas ruínas",
+     "Mar amaldiçoado"
+    ]
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Cataclismo",
+   "tipo": "evento",
+   "aliases": [
+    "Cataclisma",
+    "grande Cataclismo"
+   ],
+   "resumo": "Ira dos deuses sobre Tagmar, principalmente no sul, causada pela cobiça e pela magia dos mortais, com terremotos, maremotos, fogo e tempestades. Marca o ano 0 D.C.",
+   "campos": {
+    "Quando": "0 D.C.",
+    "Consequências": [
+     "Torre Cardeal do Sul engolida pelo mar de Suz",
+     "Larcor destruída",
+     "Novas montanhas sobre a Torre do Norte",
+     "Deserto gelado a oeste"
+    ]
+   },
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Cristalização das Estepes",
+   "tipo": "evento",
+   "aliases": [
+    "magia dos cristais"
+   ],
+   "resumo": "Encantamento arcano conjurado por um rei feiticeiro para destruir Edrom e suas criaturas, que saiu de controle e transformou em cristal a cidade de Tindael e as estepes. Foi contido por uma luz vinda do céu na noite do Cataclismo.",
+   "campos": {
+    "Onde": "Estepes Centrais",
+    "Consequências": "Região sem vida, mal destruído"
+   },
+   "paginas": [
+    27,
+    28
+   ]
+  },
+  {
+   "nome": "Rainhas de Edrom",
+   "tipo": "organizacao",
+   "aliases": [
+    "Cinco Rainhas"
+   ],
+   "resumo": "As cinco esposas-rainhas de Edrom, Audrina, Ercí, Marregal, Rebalú e Cedrás, cada uma com talentos e magia próprios. As outras quinze rainhas foram apagadas dos registros.",
+   "campos": {
+    "Líder": "Edrom"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Audrina",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Uma das cinco rainhas de Edrom.",
+   "campos": {},
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Ercí",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Uma das cinco rainhas de Edrom.",
+   "campos": {},
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Marregal",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Uma das cinco rainhas de Edrom.",
+   "campos": {},
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Rebalú",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Uma das cinco rainhas de Edrom.",
+   "campos": {},
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Cedrás",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Uma das cinco rainhas de Edrom, decapitada por um soldado de caravana e desfeita em luz e fogo.",
+   "campos": {
+    "Situação": "Destruída"
+   },
+   "paginas": [
+    26,
+    27
+   ]
+  },
+  {
+   "nome": "Servo Noturno de Edrom",
+   "tipo": "criatura",
+   "aliases": [
+    "Servos noturnos",
+    "soldados de elite de Edrom"
+   ],
+   "resumo": "Tropa de elite de Edrom transformada em servos noturnos que se alimentam de sangue e perdem humanidade com o tempo; só trinta e dois foram vistos na coroação.",
+   "campos": {
+    "Categoria": "Servos de Edrom",
+    "Comportamento": "Caçam à noite e fogem da luz",
+    "Pontos fracos": "Luz do sol e de tochas causam repulsa; vulneráveis de dia"
+   },
+   "paginas": [
+    25,
+    27
+   ]
+  },
+  {
+   "nome": "Estepes das Vinte Mil Almas",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Grande planície a leste das estepes, perto da fronteira com um antigo reino místico, onde Edrom mandou deixar os corpos amaldiçoados das vinte mil vítimas do ritual.",
+   "campos": {
+    "Perigos": "Corpos amaldiçoados sem descanso"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Shin'tiar",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade fronteiriça mais a leste do império de Edrom, atacada por mais de mil criaturas; todos morreram, o que levou o reino vizinho a decidir acabar com o mal.",
+   "campos": {
+    "Onde fica": "Extremo leste do Império Central"
+   },
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Conselho de Reis Feiticeiros",
+   "tipo": "organizacao",
+   "aliases": [
+    "expedição do Oeste"
+   ],
+   "resumo": "Conselho de reis feiticeiros que enviou uma expedição de dois mil homens a Tindael; seu rei feiticeiro conjurou a magia dos cristais.",
+   "campos": {
+    "Objetivo": "Destruir Edrom e suas criaturas"
+   },
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "O Muro",
+   "tipo": "regiao",
+   "aliases": [
+    "Grande Muro",
+    "montanhas do Muro"
+   ],
+   "resumo": "Cadeia ao norte das Estepes Vítreas, com picos altos e quase intransponíveis; principal entrave para expansão militar dos povos do oeste sobre o Mundo Conhecido. Abriga gelo eterno, cavernas profundas e criaturas como gigantes e dragões.",
+   "campos": {
+    "Terreno": "Montanhas altas e íngremes, gelo eterno",
+    "Perigos": [
+     "Gigantes",
+     "Dragões",
+     "Raças selvagens",
+     "Salteadores"
+    ]
+   },
+   "paginas": [
+    28,
+    29,
+    32
+   ]
+  },
+  {
+   "nome": "Floresta Petrificada",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Floresta a sudeste das Estepes que as separa dos Mangues. Parte cristalizada, parte petrificada e parte intacta (a voltada para os Mangues), com fantasmas e aparições; a petrificação avança.",
+   "campos": {
+    "Perigos": [
+     "Fantasmas",
+     "Aparições",
+     "Petrificação"
+    ]
+   },
+   "paginas": [
+    29,
+    32,
+    34
+   ]
+  },
+  {
+   "nome": "Mar de Suz",
+   "tipo": "regiao",
+   "aliases": [
+    "Amaldiçoado Mar de Suz"
+   ],
+   "resumo": "Mar ao sul das Estepes, amaldiçoado pelos deuses, com lendas de navios-fantasma, tritões, sereias, leviatãs e krakens. Inviabiliza viagens marítimas entre o Mundo Conhecido e as estepes.",
+   "campos": {
+    "Perigos": [
+     "Recifes",
+     "Tempestades",
+     "Krakens",
+     "Leviatã",
+     "Navios-fantasma"
+    ]
+   },
+   "paginas": [
+    29,
+    34
+   ]
+  },
+  {
+   "nome": "Ilha de Galpas",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Ponto mais conhecido da região do mar de Suz.",
+   "campos": {},
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Deserto Gélido",
+   "tipo": "regiao",
+   "aliases": [
+    "tundras do oeste"
+   ],
+   "resumo": "Tundra a oeste das Estepes Vítreas, assolada por ursos e lobos das neves, habitada por nômades guardiões de segredos como o local da Torre Cardeal do Oeste.",
+   "campos": {
+    "Clima": "Gélido",
+    "Perigos": [
+     "Urso",
+     "Lobo das neves"
+    ]
+   },
+   "paginas": [
+    29,
+    33
+   ]
+  },
+  {
+   "nome": "Império do Oeste",
+   "tipo": "reino",
+   "aliases": [
+    "reinos do Oeste",
+    "impérios do Oeste"
+   ],
+   "resumo": "Reinos ou impérios do oeste que dominaram as Estepes Centrais e hoje procuram uma rota para as terras do leste, temendo nova maldição dos cristais.",
+   "campos": {
+    "Onde fica": "Oeste das Estepes Vítreas"
+   },
+   "paginas": [
+    29,
+    33
+   ]
+  },
+  {
+   "nome": "Herdeiros de Tindael",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Menos de 150 humanos, últimos descendentes da cultura de Tindael, vivendo na Torre do Leste e nos sopés das montanhas como pastores, agricultores e artesãos. Criam avestruzes, usam tranças como marco da vida adulta e cultuam Edrom.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Torre do Leste e montanhas ao norte e leste das Estepes",
+    "Costumes": [
+     "Cabeças raspadas na infância",
+     "Corridas de avestruz",
+     "Embalsamam e sepultam mortos em catacumbas",
+     "Música e dança só em rituais"
+    ],
+    "Língua": "Rina; também malês do sul, anão e élfico",
+    "Religião": "Edrom, Cambu, Palier, Blator, Parom e Sevides"
+   },
+   "paginas": [
+    32,
+    33
+   ]
+  },
+  {
+   "nome": "Minalis",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Jovem líder dos Herdeiros de Tindael e prefeito da vila da Torre do Leste, guardião da biblioteca e das relíquias. Moreno, de cabelo liso em rabo de cavalo triplo copiado de retratos antigos, culto e carismático; escolhe o que forasteiros podem copiar, em troca de ouro.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Prefeito e líder",
+    "Onde está": "Vila da Torre do Leste",
+    "Segredo": "Protege a sete chaves um possível mapa para Tindael; rumores o ligam a necromantes, talvez como aprendiz"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Rina",
+   "tipo": "conceito",
+   "aliases": [
+    "língua Rina"
+   ],
+   "resumo": "Língua original dos Herdeiros de Tindael, com raízes em várias línguas, usada apenas dentro de casa.",
+   "campos": {},
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Cambu",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus cujo culto chegou aos Herdeiros de Tindael vindo do leste e do norte.",
+   "campos": {},
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus cujo culto chegou aos Herdeiros de Tindael.",
+   "campos": {},
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus cujo culto chegou aos Herdeiros de Tindael.",
+   "campos": {},
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Sevides",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus cujo culto chegou aos Herdeiros de Tindael.",
+   "campos": {},
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Tempestade de Cristais",
+   "tipo": "regra",
+   "aliases": [
+    "tempestades de cristais"
+   ],
+   "resumo": "Fenômeno em que ventos fortes suspendem os minúsculos cristais, causando sensação de navalhas na pele e risco de furar os olhos; um dos perigos mais letais, com morte imediata. Abrigar-se em casas ou atrás de objetos é o conselho.",
+   "campos": {
+    "Como funciona": "O perigo é proporcional à velocidade do vento; os cristais levados para fora da área desaparecem e ressurgem na origem"
+   },
+   "paginas": [
+    30,
+    31
+   ]
+  },
+  {
+   "nome": "Rotas para as Estepes Vítreas",
+   "tipo": "conceito",
+   "aliases": [
+    "Rotas Conhecidas"
+   ],
+   "resumo": "Três rotas conhecidas: (1) a partir de Anfis, em Lar, até as Torres do Norte e Leste, sob vigilância dos elfos, a mais segura; (2) da Torre do Leste a Blur, pelas montanhas; (3) por Uno, Floresta Petrificada e Torre do Leste, a menos usada. Nenhuma rota atravessa o interior das estepes.",
+   "campos": {
+    "Perigos": "Consentimento dos elfos, altitude, mangues e petrificação"
+   },
+   "paginas": [
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Anfis",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade élfica do reino de Lar, ponto de partida da primeira rota para as estepes.",
+   "campos": {
+    "Reino": "Lar"
+   },
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Telas",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade citada como ligação entre Blur e os reinos do norte, junto com o porto de Trisque.",
+   "campos": {},
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Porto Livre",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Porto cujos velhos marinheiros contam lendas do mar de Suz.",
+   "campos": {},
+   "paginas": [
+    29
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Estepes Vítreas",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Tindael",
+   "para": "Estepes Vítreas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Tindael",
+   "para": "Império Central",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Tindael",
+   "para": "Rio Cristalida",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Edrom",
+   "para": "Império Central",
+   "tipo": "governa"
+  },
+  {
+   "de": "Edrom II",
+   "para": "Império Central",
+   "tipo": "governa"
+  },
+  {
+   "de": "Rei Cantrar",
+   "para": "Império Central",
+   "tipo": "governa"
+  },
+  {
+   "de": "Cedrasia",
+   "para": "Império Central",
+   "tipo": "governa"
+  },
+  {
+   "de": "Drinve",
+   "para": "Império Central",
+   "tipo": "governa"
+  },
+  {
+   "de": "Drinve II",
+   "para": "Império Central",
+   "tipo": "governa"
+  },
+  {
+   "de": "Edrom II",
+   "para": "Edrom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Rei Cantrar",
+   "para": "Edrom II",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Cedrasia",
+   "para": "Rei Cantrar",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Drinve",
+   "para": "Cedrasia",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Drinve II",
+   "para": "Drinve",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Rei Cantrar",
+   "para": "Academia Militar dos Guerreiros de Bronze",
+   "tipo": "criou"
+  },
+  {
+   "de": "Academia Militar dos Guerreiros de Bronze",
+   "para": "Cantrar",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Drinve",
+   "para": "Conselho dos Magos",
+   "tipo": "criou"
+  },
+  {
+   "de": "Conselho dos Magos",
+   "para": "Marrigal",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Drinve II",
+   "para": "Batalha de Cantrar",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Batalha de Cantrar",
+   "para": "Cantrar",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Cedrasia",
+   "para": "Quatro Torres Cardeais",
+   "tipo": "criou"
+  },
+  {
+   "de": "Torre Cardeal do Norte",
+   "para": "Quatro Torres Cardeais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Torre Cardeal do Sul",
+   "para": "Quatro Torres Cardeais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Torre Cardeal do Oeste",
+   "para": "Quatro Torres Cardeais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Torre do Leste",
+   "para": "Quatro Torres Cardeais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Torre Cardeal do Sul",
+   "para": "Mar de Suz",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torre Cardeal do Oeste",
+   "para": "Deserto Gélido",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torre Cardeal do Norte",
+   "para": "O Muro",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torre do Leste",
+   "para": "Cadeia Ergoniana",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Herdeiros de Tindael",
+   "para": "Torre do Leste",
+   "tipo": "habita"
+  },
+  {
+   "de": "Minalis",
+   "para": "Herdeiros de Tindael",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Herdeiros de Tindael",
+   "para": "Edrom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Herdeiros de Tindael",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Herdeiros de Tindael",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Herdeiros de Tindael",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Herdeiros de Tindael",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Herdeiros de Tindael",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Herdeiros de Tindael",
+   "para": "Império Central",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Herdeiros de Tindael",
+   "para": "Rina",
+   "tipo": "usa"
+  },
+  {
+   "de": "Larcor",
+   "para": "Ilha de Larcor",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ilha de Larcor",
+   "para": "Mar de Suz",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Larcor",
+   "para": "Império Central",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Larcor",
+   "para": "Cataclismo",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Cataclismo",
+   "para": "Terras Selvagens",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Cristalização das Estepes",
+   "para": "Estepes Vítreas",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Conselho de Reis Feiticeiros",
+   "para": "Cristalização das Estepes",
+   "tipo": "criou"
+  },
+  {
+   "de": "Conselho de Reis Feiticeiros",
+   "para": "Edrom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Rainhas de Edrom",
+   "para": "Edrom",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Audrina",
+   "para": "Rainhas de Edrom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ercí",
+   "para": "Rainhas de Edrom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Marregal",
+   "para": "Rainhas de Edrom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Rebalú",
+   "para": "Rainhas de Edrom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Cedrás",
+   "para": "Rainhas de Edrom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Servo Noturno de Edrom",
+   "para": "Edrom",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Estepes das Vinte Mil Almas",
+   "para": "Estepes Vítreas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Shin'tiar",
+   "para": "Império Central",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Marrigal",
+   "para": "Império Central",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cantrar",
+   "para": "Império Central",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "O Muro",
+   "para": "Estepes Vítreas",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Cadeia Ergoniana",
+   "para": "Estepes Vítreas",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Floresta Petrificada",
+   "para": "Estepes Vítreas",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Floresta Petrificada",
+   "para": "Mangues",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Mar de Suz",
+   "para": "Estepes Vítreas",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Deserto Gélido",
+   "para": "Estepes Vítreas",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ilha de Galpas",
+   "para": "Mar de Suz",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Império do Oeste",
+   "para": "Deserto Gélido",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Anfis",
+   "para": "Lar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Telas",
+   "para": "Blur",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Rotas para as Estepes Vítreas",
+   "para": "Estepes Vítreas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tempestade de Cristais",
+   "para": "Estepes Vítreas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Cantrar",
+   "para": "Rei Cantrar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lar",
+   "para": "Estepes Vítreas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Blur",
+   "para": "Estepes Vítreas",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

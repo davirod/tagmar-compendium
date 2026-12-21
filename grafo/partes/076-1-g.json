@@ -1,0 +1,569 @@
+{
+ "livro": "076",
+ "paginas": [
+  63,
+  67
+ ],
+ "entidades": [
+  {
+   "nome": "Abadom",
+   "tipo": "reino",
+   "aliases": [
+    "abadrim",
+    "abadrins"
+   ],
+   "resumo": "Reino atacado e destruído por dragões há oitenta anos, que já não possui estrutura organizada e segura. Os habitantes, calejados e chamados de abadrins, vivem em pequenas comunidades de organização geralmente tribal.",
+   "campos": {
+    "Governo": "Comunidades de organização tribal",
+    "Caracterizações de Origem": [
+     "Conhecedor de dragões {1}: +2 colunas em tarefas de Sabedoria ou Seguir Trilhas sobre dragões imperiais e de essência.",
+     "Escambista {1}: +2 colunas em transações de troca sem moedas.",
+     "Sobrevivente {1}: +2 colunas em todos os testes de sobrevivência.",
+     "Trauma de dragões {-1}: -2 colunas em ataques diretos ou indiretos contra dragões imperiais e de essência."
+    ],
+    "Nota": "É comum a abadrins fora de Abadom a caracterização Escravo."
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Acordo",
+   "tipo": "reino",
+   "aliases": [
+    "acordiano",
+    "acordianos"
+   ],
+   "resumo": "Reino de apenas 135 anos, formado por um acordo entre humanos e anões que até hoje convivem em harmonia. O povo é trabalhador e desconfiado com estrangeiros e vive de extrativismo, da pesca e principalmente da exploração mineral, na qual são os mais bem-sucedidos do continente; quase todo o minério usado nos reinos vem de Acordo.",
+   "campos": {
+    "Raças": [
+     "Humano",
+     "Anão"
+    ],
+    "Economia": "Extrativista: pesca e mineração",
+    "Caracterizações de Origem": [
+     "Carrancudo {-1}: +1 coluna em todos os testes do grupo profissional; -2 colunas em empatia e etiqueta.",
+     "Duro de negócio {1}: +4 colunas em testes de negociação para comprar ou vender.",
+     "Minerador nato {1}: +2 colunas em Trabalhos em Metais e em tarefas de negociação ou sabedoria sobre joias ou metais.",
+     "Muito desconfiado {-1}: Carisma nunca superior a 2; só confia em estranhos com bom motivo."
+    ]
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Âmien",
+   "tipo": "reino",
+   "aliases": [
+    "Âmiem",
+    "amiense",
+    "amienses"
+   ],
+   "resumo": "Reino de elfos que aceita meio-elfos, sem outras raças nativas conhecidas. É próspero, de recursos abundantes e integrado às florestas, e seu povo é alegre, festivo, orgulhoso e muito desconfiado de não elfos. Entrar e sair sem autorização é quase impossível para não elfos. É governado desde há muito pela rainha Enora.",
+   "campos": {
+    "Governante": "Rainha Enora",
+    "Raças": [
+     "Elfo",
+     "Meio-elfo"
+    ],
+    "Caracterizações de Origem": [
+     "Bênção de Palier {2}: 1 ponto extra de karma a cada estágio ímpar, inclusive o primeiro.",
+     "Mateiro {1}: +2 colunas em navegação e sobrevivência em florestas naturais.",
+     "Pouco adaptável {-1}: incapaz de elogiar com sinceridade cidade ou comunidade não élfica (teste difícil de persuasão para esconder o desdém).",
+     "Prestígio em Âmien {1}: pode entrar no reino com convidados quando quiser, e obter ajuda oficial.",
+     "Tradição élfica {1}: +4 colunas em testes de sabedoria élfica."
+    ]
+   },
+   "paginas": [
+    65,
+    66
+   ]
+  },
+  {
+   "nome": "Azanti",
+   "tipo": "reino",
+   "aliases": [
+    "azantiano",
+    "azantianos"
+   ],
+   "resumo": "Protetorado de Filanti. Os azantianos são fisicamente parecidos com os filantianos (cabelos loiros ou ruivos, olhos claros, estatura acima da média), disciplinados e fiéis especialmente a Crizagom. A maior parte dos cidadãos recebe treinamento militar. Temem os magos e proíbem colégios no reino.",
+   "campos": {
+    "Raças": [
+     "Humano"
+    ],
+    "Religião": "Crizagom",
+    "Caracterizações de Origem": [
+     "Inconformado {-1}: -1 grau em primeira impressão se reconhecido por soldados, autoridades ou nobreza azantiana (Fama); a Mesa de Prata vê esses idealistas como rebeldes.",
+     "Preparado para a guerra {1}: soldado da reserva, +1 ponto em grupos de armas; convocável a qualquer momento (recusar é traição, punida com a morte).",
+     "Simpatias contra magias {2}: rituais não mágicos contra a magia não divina; +1 ponto em RM."
+    ],
+    "Nota": "É comum ao azantiano a caracterização Grande Estatura."
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "reino",
+   "aliases": [
+    "calci",
+    "calcis"
+   ],
+   "resumo": "O reino mais desenvolvido do continente, cuja biblioteca de Saravossa é conhecida até do aldeão sem instrução. Tem origens nos Moldas, que chegaram depois do cataclismo e criaram um império duradouro, afastando ameaças de orcos. Foi o centro de comando do Mais Sábio na guerra contra a Seita, mas suas fronteiras não foram conquistadas e há muito os calcis não enfrentam a guerra.",
+   "campos": {
+    "Caracterizações de Origem": [
+     "Educação refinada {1}: +1 coluna em testes do subgrupo conhecimento.",
+     "Multicultural {1}: +4 colunas em testes de etiqueta.",
+     "Teórico {-1}: -4 colunas em Operações de Cerco e -4 em Liderança sobre atividades militares."
+    ]
+   },
+   "paginas": [
+    66,
+    67
+   ]
+  },
+  {
+   "nome": "Cidades-Estado",
+   "tipo": "reino",
+   "aliases": [
+    "Cidade-Estado"
+   ],
+   "resumo": "Conjunto de cidades (Ender, Quízes, Pino, Novo Porto, Torbel e Estepe) com mais semelhanças entre si do que com os reinos vizinhos. Todas são governadas por oligarcas que controlam desde impostos até condenações por crimes comuns, usam escravos, convivem com a seca em boa parte do território e têm um rígido sistema de castas que o aldeão aceita como natural. O cidadão se refere pelo gentílico da cidade: enderiano, quizano, piense, novoportenho, torbelino ou estepano.",
+   "campos": {
+    "Governo": "Oligarquias",
+    "Caracterizações de Origem": [
+     "Bravo piense {2}: +2 colunas em Operações de Cerco e +1 em ataques com arma em que é treinado.",
+     "Carpintaria torbelina {1}: +2 colunas em Carpintaria e em Arte (Desenhos) de embarcações.",
+     "Enderiano abastado {2}: ¼ a mais de dinheiro inicial e abrigo em Ender.",
+     "Estrangeirismos novoportenhos {1}: +4 colunas em idiomas para compreender uma conversa.",
+     "Mercador quizano {1}: +2 colunas em negociação e Trabalhos Manuais (exceto armaduras).",
+     "Revoltoso estepano {1}: +1 coluna em ações furtivas."
+    ]
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Conti",
+   "tipo": "reino",
+   "aliases": [
+    "contês",
+    "contêses"
+   ],
+   "resumo": "Reino com diferenças marcantes entre norte e sul: em Muli e nas terras do norte o contês é oportunista e inescrupuloso; ao sul das Montanhas de Virena é supersticioso e contemplativo. A fé na deusa Ganis une as duas faces. Dois terços dos habitantes vivem em Muli. A floresta predomina no sul, que inclui Melgundi.",
+   "campos": {
+    "Religião": "Ganis",
+    "Caracterizações de Origem": [
+     "Homem do mar {1}: +2 colunas em Náutica e Sabedoria de Águas.",
+     "Malandragem mulina {1}: +1 coluna em jogatina, enganação e furtar objetos.",
+     "Mateiro {1}: +2 colunas em navegação e sobrevivência em florestas naturais.",
+     "Mesquinho {-1}: -1 grau em primeira impressão (cultura) quando percebem seu temperamento, exceto de outro mesquinho."
+    ]
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Enora",
+   "tipo": "personagem",
+   "aliases": [
+    "rainha Enora"
+   ],
+   "resumo": "Elfa milenar, rainha de Âmien há muito tempo. Detém um dos maiores poderes mágicos de Tagmar e já foi capaz de subjugar um príncipe infernal em pessoa. Os amienses têm orgulho dela.",
+   "campos": {
+    "Raça": "Elfo",
+    "Cargo": "Rainha de Âmien"
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade que criou muitos elfos, propensos a desenvolver magia; sua doutrina predomina em Marana, junto com a de Selimon.",
+   "campos": {},
+   "paginas": [
+    65,
+    70
+   ]
+  },
+  {
+   "nome": "Crizagom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade a quem os azantianos são especialmente fiéis.",
+   "campos": {},
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Mesa de Prata",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Autoridade ligada a Filanti que não se agrada de idealistas azantianos que desejam a liberdade e os considera rebeldes.",
+   "campos": {},
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Saravossa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade cuja biblioteca é referência conhecida por todos em Calco; Marana chegou a ser comparada a ela em cultura e desenvolvimento.",
+   "campos": {
+    "Conhecida por": "Biblioteca"
+   },
+   "paginas": [
+    66,
+    70
+   ]
+  },
+  {
+   "nome": "Ender",
+   "tipo": "cidade",
+   "aliases": [
+    "enderiano"
+   ],
+   "resumo": "Cidade-Estado em momento de muita prosperidade.",
+   "campos": {
+    "Reino": "Cidades-Estado"
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Quízes",
+   "tipo": "cidade",
+   "aliases": [
+    "quizano"
+   ],
+   "resumo": "Cidade-Estado cujos habitantes, mesmo servos, aprendem o trato para o comércio e o talento no artesanato.",
+   "campos": {
+    "Reino": "Cidades-Estado"
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Pino",
+   "tipo": "cidade",
+   "aliases": [
+    "piense"
+   ],
+   "resumo": "A mais belicosa das Cidades-Estado, com o militarismo inserido na cultura.",
+   "campos": {
+    "Reino": "Cidades-Estado"
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Novo Porto",
+   "tipo": "cidade",
+   "aliases": [
+    "novoportenho"
+   ],
+   "resumo": "Cidade-Estado que mais sofre influência das Ilhas Independentes e dos marinheiros que as frequentam, com muitos idiomas exóticos.",
+   "campos": {
+    "Reino": "Cidades-Estado"
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Torbel",
+   "tipo": "cidade",
+   "aliases": [
+    "torbelino"
+   ],
+   "resumo": "Cidade-Estado onde técnicas de construção de navios e de trabalho com madeira são tema de ruas e tavernas.",
+   "campos": {
+    "Reino": "Cidades-Estado"
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Estepe",
+   "tipo": "cidade",
+   "aliases": [
+    "estepano"
+   ],
+   "resumo": "Cidade-Estado cuja oligarquia oprime a população, que aprende a se virar, inclusive com gente suspeita.",
+   "campos": {
+    "Reino": "Cidades-Estado"
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Muli",
+   "tipo": "cidade",
+   "aliases": [
+    "mulino"
+   ],
+   "resumo": "Cidade populosa e repleta de tavernas e homens do mar, onde vivem dois terços dos habitantes de Conti.",
+   "campos": {
+    "Reino": "Conti"
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Montanhas de Virena",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Montanhas de Conti; ao sul delas o contês típico é supersticioso e contemplativo.",
+   "campos": {},
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Melgundi",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Uma das maiores formações florestais do continente, em Conti, com comunidades de elfos florestais estabelecidas há muito tempo e com características próprias.",
+   "campos": {
+    "Habitantes": "Elfos florestais"
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Ganis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa cuja fé une as duas faces do povo de Conti.",
+   "campos": {},
+   "paginas": [
+    67,
+    68
+   ]
+  },
+  {
+   "nome": "Dragão Imperial",
+   "tipo": "criatura",
+   "aliases": [
+    "dragões imperiais"
+   ],
+   "resumo": "Tipo de dragão, junto aos dragões de essência, que atacou e destruiu Abadom.",
+   "campos": {},
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Dragão de Essência",
+   "tipo": "criatura",
+   "aliases": [
+    "dragões de essência"
+   ],
+   "resumo": "Tipo de dragão, junto aos dragões imperiais, que atacou e destruiu Abadom.",
+   "campos": {},
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Elfo Florestal",
+   "tipo": "raca",
+   "aliases": [
+    "elfos florestais"
+   ],
+   "resumo": "Elfos com comunidades estabelecidas há muito tempo na floresta de Melgundi.",
+   "campos": {},
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Anão",
+   "tipo": "raca",
+   "aliases": [
+    "Anões"
+   ],
+   "resumo": "Raça jogável que, com humanos, formou o reino de Acordo e é a principal exploradora de minas na Cordilheira da Navalha.",
+   "campos": {},
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "a Seita",
+    "guerra contra a Seita"
+   ],
+   "resumo": "Seita demonista contra a qual o Mais Sábio comandou uma guerra a partir de Calco.",
+   "campos": {},
+   "paginas": [
+    66
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Caracterizações de Origem",
+   "para": "Abadom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Caracterizações de Origem",
+   "para": "Acordo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Caracterizações de Origem",
+   "para": "Âmien",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Caracterizações de Origem",
+   "para": "Azanti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Caracterizações de Origem",
+   "para": "Calco",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Caracterizações de Origem",
+   "para": "Cidades-Estado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Caracterizações de Origem",
+   "para": "Conti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Dragão Imperial",
+   "para": "Abadom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Dragão de Essência",
+   "para": "Abadom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Anão",
+   "para": "Acordo",
+   "tipo": "habita"
+  },
+  {
+   "de": "Enora",
+   "para": "Âmien",
+   "tipo": "governa"
+  },
+  {
+   "de": "Âmien",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Azanti",
+   "para": "Filanti",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Azanti",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Mesa de Prata",
+   "para": "Filanti",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Calco",
+   "para": "Saravossa",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Calco",
+   "para": "Molda",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Calco",
+   "para": "Seita",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Ender",
+   "para": "Cidades-Estado",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Quízes",
+   "para": "Cidades-Estado",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Pino",
+   "para": "Cidades-Estado",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Novo Porto",
+   "para": "Cidades-Estado",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Torbel",
+   "para": "Cidades-Estado",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Estepe",
+   "para": "Cidades-Estado",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Muli",
+   "para": "Conti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montanhas de Virena",
+   "para": "Conti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Melgundi",
+   "para": "Conti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Elfo Florestal",
+   "para": "Melgundi",
+   "tipo": "habita"
+  },
+  {
+   "de": "Conti",
+   "para": "Ganis",
+   "tipo": "cultua"
+  }
+ ]
+}

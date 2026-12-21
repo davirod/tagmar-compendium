@@ -1,0 +1,310 @@
+{
+  "livro": "033",
+  "paginas": [1, 34],
+  "entidades": [
+    {
+      "nome": "A Ilha dos Corvos",
+      "tipo": "obra",
+      "aliases": ["Tagmar – A Ilha dos Corvos"],
+      "resumo": "Terceira aventura oficial de Tagmar 3, escrita por Moisés Pacheco de Souza e Marcelo Rodrigues (revisão 3, publicada pelo Projeto Tagmar em 2020). Uma viagem de barco pelo Lago Denégrio termina numa ilha assombrada por piratas mortos e pelo fantasma de um vigia que quer provar sua inocência. Exige o Livro de Regras de Tagmar.",
+      "campos": {
+        "Estágio recomendado": "3 a 7 jogadores de Estágio 2 a 3; o Mestre pode aumentar inimigos ou EH dos adversários",
+        "Onde se passa": "Verda, Lago Denégrio, Ilha dos Corvos",
+        "Sinopse": "Em 4 partes. (1) Dois inícios possíveis: Solonius Primus indica o grupo ao Visconde de Litória no dia seguinte a 'O Arado de Ouro', ou 'Coincidência do destino', com todos presos no porto de Verda. (2) Viagem no Gaivota Azul, do capitão Guilfo, com ataque pirata opcional. (3) Uma tempestade leva o barco à Ilha dos Corvos; uma ilusão de serpente marinha ataca na caverna e o fantasma de Damiel possui um personagem, que o Mestre controla em momentos-chave. Na fortaleza o grupo busca as três chaves (olho de vidro do barão, chave do livro de Palier, joia triangular) e descobre, por diário e carta cifrada, que o verdadeiro traidor foi o mago Cardigam, não o vigia. (4) Fim da maldição e retorno; ligação com 'A Fronteira'.",
+        "Ganhos": "Cajado dos Oceanos, Punhal de Cruine, pergaminhos, Poção de Transmutação, Perdão de Selimon, e a espada Aristarco cumpre sua missão contra Cardigam",
+        "Ganchos": ["Carta/indicação de Solonius Primus ao Visconde de Litória", "Herança de um admirador que exige viagem marítima", "Viagem a Tória em Calco partindo de Verda"],
+        "Pontos de Experiência": "1 a 3 por combate (normal/heroico) e +1 para cada pista decifrada sem dicas; 3 por incriminar o zumbi de Cardigam e evitar o combate final",
+        "Nota": "O livro cita o contratante ora como Visconde de Litória, ora como barão (Solonius diz 'o barão é um homem muito rico')."
+      },
+      "paginas": [4, 5, 6, 23]
+    },
+    {
+      "nome": "O Arado de Ouro",
+      "tipo": "obra",
+      "aliases": [],
+      "resumo": "Segunda aventura oficial de Tagmar 3, em Tória; 'A Ilha dos Corvos' pode ser jogada como sua continuação, no dia seguinte à festa.",
+      "campos": {},
+      "paginas": [5]
+    },
+    {
+      "nome": "A Fronteira",
+      "tipo": "obra",
+      "aliases": [],
+      "resumo": "Aventura seguinte na ordem oficial, para a qual 'A Ilha dos Corvos' serve de ligação: o grupo segue para Litória, ao encontro do visconde.",
+      "campos": {},
+      "paginas": [5, 23]
+    },
+    {
+      "nome": "Ilha dos Corvos",
+      "tipo": "regiao",
+      "aliases": ["Ilha dos Corvos (ilha)"],
+      "resumo": "Ilha no Lago Denégrio, antigo refúgio de navios piratas comandado por três irmãos, com uma baía, a Vila dos Corvos e uma fortaleza de vigia. Hoje está abandonada, cheia de corvos e amaldiçoada: as almas dos piratas mortos não descansam. O capitão Guilfo estranha encontrá-la, pois rumores a situam na Costa Verrogariana.",
+      "campos": {
+        "Clima": "Tempestade violenta que traz os viajantes",
+        "Terreno": "Costão rochoso, baía com praia e caverna, fortaleza",
+        "Perigos": ["Maldição dos piratas", "Ilusões do fantasma", "Mortos-vivos", "Tempestade"],
+        "Habitantes": "Corvos, fantasmas e mortos-vivos",
+        "Segredo": "A maldição só se quebra quando o verdadeiro traidor é revelado: Cardigam."
+      },
+      "paginas": [9, 10, 21, 22]
+    },
+    {
+      "nome": "Vila dos Corvos",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Povoado portuário que existiu na baía da Ilha dos Corvos, protegido pela fortificação de vigia e seu grande sino.",
+      "campos": {
+        "Reino": "Ilha dos Corvos (domínio do barão pirata Martingram)"
+      },
+      "paginas": [10]
+    },
+    {
+      "nome": "Fortaleza dos Corvos",
+      "tipo": "local",
+      "aliases": ["fortaleza de vigia", "fortificação de vigia", "a fortaleza"],
+      "resumo": "Fortaleza em ruínas num costão rochoso da Ilha dos Corvos, com três andares, torre do sino, adega, biblioteca, santuário de Ganis e laboratório secreto. Foi a residência do barão pirata Martingram e seus irmãos. Dentro, a maioria das salas é vazia e empoeirada, com sons de fantasmas.",
+      "campos": {
+        "Onde fica": "Ilha dos Corvos",
+        "Função": "Castelo e fortificação de vigia dos piratas",
+        "Perigos": ["Elevador enferrujado (queda de 50 m)", "Elemental da Água Menor no frasco de Maurim", "Gárgula guardiã", "Armadilhas da sala do barão", "Mortos-vivos no terraço", "Anulação Mística na área externa do santuário"],
+        "Áreas principais": "1º andar: adega (1), pátio interno (2), depósitos (3, 4), dormitório (5), salão de entrada (6), biblioteca (7), sala de guerra (8), quarto dos oficiais (9), cozinha (13), pátio externo (14), pilares (15), santuário de Ganis (16). Andares superiores: quartos do sacerdote (18), Emili (19), estudo (22), mago (23), salão de reunião (24), quarto do barão (25), terraço com torre do sino",
+        "Segredo": "O salão de reunião (24) tem um espelho com brasão e 3 encaixes: chave circular (olho de vidro do barão) abre a sala secreta do barão; chave quadrangular (no livro 'Palier' da biblioteca, dita em voz alta) abre a sala do mago; chave triangular (joia deixada por Damiel) abre a sala do sacerdote; as três juntas abrem a Sala do Cetro. Passagem do laboratório do mago atrás da estante de frascos do quarto de estudo."
+      },
+      "paginas": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    },
+    {
+      "nome": "Caverna da Ilha dos Corvos",
+      "tipo": "local",
+      "aliases": ["A Caverna"],
+      "resumo": "Caverna de pequena entrada e um único salão, ao lado da praia da baía, onde Guilfo e a tripulação se abrigam da tempestade. Ali o grupo luta contra uma ilusão de serpente marinha.",
+      "campos": {
+        "Onde fica": "Baía da Ilha dos Corvos",
+        "Segredo": "Puxar uma das tochas no fundo abre passagem para a escadaria que sobe à adega da fortaleza (área 1)."
+      },
+      "paginas": [11, 12]
+    },
+    {
+      "nome": "Santuário de Ganis",
+      "tipo": "local",
+      "aliases": ["Área 16"],
+      "resumo": "Pequeno templo coberto e sustentado por pilares, com uma fonte e uma estátua da deusa Ganis sentada numa concha. Só abre com a chave de símbolo de Ganis; a área externa tem Anulação Mística e guarda os corpos de Ildrim e cinco militares.",
+      "campos": {
+        "Onde fica": "Fortaleza dos Corvos (áreas 15 e 16)",
+        "Segredo": "O badalo do sino está aos pés da estátua; o espírito o toma e cria ilusões (estátua monstruosa, Elemental da Água) para atrasar o grupo."
+      },
+      "paginas": [14, 15]
+    },
+    {
+      "nome": "Gaivota Azul",
+      "tipo": "local",
+      "aliases": ["O Gaivota Azul"],
+      "resumo": "Pequeno barco de comércio, mais lento, com tripulação de dez homens mais o capitão Guilfo. Tem gaivota esculpida na proa e tábuas pintadas de azul. Era o único que ainda aceitava passageiros em Verda.",
+      "campos": {
+        "Função": "Barco de comércio e transporte de passageiros",
+        "Preço": "1 moeda de ouro por passageiro",
+        "Dono": "Capitão Guilfo"
+      },
+      "paginas": [6, 7]
+    },
+    {
+      "nome": "Verda",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade costeira típica, outrora um porto movimentado de navios de várias cidades do Lago Denégrio, hoje dominada pelo caos: docas abandonadas e ruas inseguras por causa da disputa entre dois irmãos gêmeos da baixa nobreza pelo controle da cidade.",
+      "campos": {
+        "Reino": "Não informado",
+        "Conhecida por": "Porto de comércio no Lago Denégrio"
+      },
+      "paginas": [5, 6]
+    },
+    {
+      "nome": "Lago Denégrio",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Lago em cujas costas ficam Verda e outras cidades costeiras; os mercadores eram assolados pelos piratas da Ilha dos Corvos.",
+      "campos": {
+        "Perigos": "Piratas, tempestades"
+      },
+      "paginas": [6, 10]
+    },
+    {
+      "nome": "Pacri",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade para onde o Gaivota Azul segue; de lá o grupo vai a Litória pelo rio Topeu, passando por Pechara.",
+      "campos": {},
+      "paginas": [5, 23]
+    },
+    {
+      "nome": "Litória",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade do Visconde de Litória, destino do grupo na ligação com 'A Fronteira'.",
+      "campos": {
+        "Governante": "Visconde de Litória"
+      },
+      "paginas": [5, 23]
+    },
+    {
+      "nome": "Pechara",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade de onde o grupo pega barco pelo rio Topeu até Litória.",
+      "campos": {},
+      "paginas": [23]
+    },
+    {
+      "nome": "Rio Topeu",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Rio navegável que liga Pechara a Litória.",
+      "campos": {},
+      "paginas": [23]
+    },
+    {
+      "nome": "Tória",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade de Calco, destino de viagem no início 'Coincidência do destino'.",
+      "campos": {
+        "Reino": "Calco"
+      },
+      "paginas": [5]
+    },
+    {
+      "nome": "Calco",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "Reino onde fica Tória.",
+      "campos": {},
+      "paginas": [5]
+    },
+    {
+      "nome": "Saravossa",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "Reino de grandes bibliotecas, citado como destino possível de sacerdotes, e dito um dos reinos mais ricos de Tagmar.",
+      "campos": {},
+      "paginas": [5, 6]
+    },
+    {
+      "nome": "Conti",
+      "tipo": "reino",
+      "aliases": ["território de Conti"],
+      "resumo": "Reino vizinho da Ilha dos Corvos, de cuja rota o Gaivota Azul se desvia. É de lá a armada que atacou a ilha após o fim da 'união'; Conti também tem a catedral de Maerus.",
+      "campos": {
+        "Nota": "O livro diz que Conti atacou a ilha e que o traidor 'contatou o reino vizinho'; não afirma que são o mesmo reino."
+      },
+      "paginas": [11, 17, 22, 27]
+    },
+    {
+      "nome": "Costa Verrogariana",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Costa onde, segundo rumores, ficaria a Ilha dos Corvos.",
+      "campos": {},
+      "paginas": [11]
+    },
+    {
+      "nome": "Porto Livre",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade para onde os Barões convidaram os irmãos piratas a se mudar, por causa dos ataques de Conti.",
+      "campos": {},
+      "paginas": [17, 28]
+    },
+    {
+      "nome": "Catedral de Maerus",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Catedral em Conti, em cuja inauguração uma bênção de Ganis encantou vários cajados que se perderam na invasão dos Bankdis.",
+      "campos": {
+        "Onde fica": "Conti"
+      },
+      "paginas": [27]
+    },
+    {
+      "nome": "Maldição da Ilha dos Corvos",
+      "tipo": "evento",
+      "aliases": ["a maldição da ilha"],
+      "resumo": "Maldição lançada pelo sacerdote Ildrim ao morrer no ataque: nenhuma alma descansa até que os piratas sejam vingados. Faz os mortos perseguirem os culpados e gera ilusões como a serpente marinha. Só se quebra quando o verdadeiro responsável pelo ataque é revelado.",
+      "campos": {
+        "Onde": "Ilha dos Corvos",
+        "Quando": "Após o ataque de 13º dia do outono de 1453 DC (data do último diário)",
+        "Consequências": "Mortos-vivos, fantasmas e ilusões presas à ilha"
+      },
+      "paginas": [10, 21, 25]
+    },
+    {
+      "nome": "Ataque à Ilha dos Corvos",
+      "tipo": "evento",
+      "aliases": ["queda da fortaleza de vigia"],
+      "resumo": "Ataque de uma armada inimiga em noite sem lua, vinda de Conti, que pegou os piratas de surpresa e matou todos. A culpa recaiu sobre o vigia Damiel, acusado de dormir em serviço, mas o sino sem badalo foi sabotado por Cardigam.",
+      "campos": {
+        "Onde": "Ilha dos Corvos",
+        "Quando": "Outono de 1453 DC (último diário do barão)",
+        "Consequências": "Morte de Martingram, Emili, Ildrim, Damiel e Cardigam; maldição da ilha"
+      },
+      "paginas": [10, 17, 18, 21, 22]
+    },
+    {
+      "nome": "Invasão dos Bankdis",
+      "tipo": "evento",
+      "aliases": [],
+      "resumo": "Invasão em que os cajados abençoados por Ganis foram perdidos ou destruídos.",
+      "campos": {},
+      "paginas": [27]
+    }
+  ],
+  "relacoes": [
+    { "de": "A Ilha dos Corvos", "para": "Verda", "tipo": "se_passa_em" },
+    { "de": "A Ilha dos Corvos", "para": "Ilha dos Corvos", "tipo": "se_passa_em" },
+    { "de": "A Ilha dos Corvos", "para": "Gaivota Azul", "tipo": "se_passa_em" },
+    { "de": "A Ilha dos Corvos", "para": "Fortaleza dos Corvos", "tipo": "se_passa_em" },
+    { "de": "A Ilha dos Corvos", "para": "Caverna da Ilha dos Corvos", "tipo": "se_passa_em" },
+    { "de": "A Ilha dos Corvos", "para": "Lago Denégrio", "tipo": "se_passa_em" },
+    { "de": "A Ilha dos Corvos", "para": "O Arado de Ouro", "tipo": "relacionado_a" },
+    { "de": "A Ilha dos Corvos", "para": "A Fronteira", "tipo": "relacionado_a" },
+    { "de": "Ilha dos Corvos", "para": "Lago Denégrio", "tipo": "fica_em" },
+    { "de": "Ilha dos Corvos", "para": "Costa Verrogariana", "tipo": "relacionado_a" },
+    { "de": "Ilha dos Corvos", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Vila dos Corvos", "para": "Ilha dos Corvos", "tipo": "fica_em" },
+    { "de": "Vila dos Corvos", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Fortaleza dos Corvos", "para": "Ilha dos Corvos", "tipo": "fica_em" },
+    { "de": "Fortaleza dos Corvos", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Caverna da Ilha dos Corvos", "para": "Ilha dos Corvos", "tipo": "fica_em" },
+    { "de": "Caverna da Ilha dos Corvos", "para": "Fortaleza dos Corvos", "tipo": "relacionado_a" },
+    { "de": "Caverna da Ilha dos Corvos", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Santuário de Ganis", "para": "Fortaleza dos Corvos", "tipo": "fica_em" },
+    { "de": "Santuário de Ganis", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Gaivota Azul", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Gaivota Azul", "para": "Lago Denégrio", "tipo": "fica_em" },
+    { "de": "Verda", "para": "Lago Denégrio", "tipo": "fica_em" },
+    { "de": "Verda", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Lago Denégrio", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Pacri", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Litória", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Pechara", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Pechara", "para": "Rio Topeu", "tipo": "relacionado_a" },
+    { "de": "Rio Topeu", "para": "Litória", "tipo": "relacionado_a" },
+    { "de": "Rio Topeu", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Pacri", "para": "Pechara", "tipo": "relacionado_a" },
+    { "de": "Tória", "para": "Calco", "tipo": "fica_em" },
+    { "de": "Tória", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Calco", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Saravossa", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Conti", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Conti", "para": "Ilha dos Corvos", "tipo": "inimigo_de" },
+    { "de": "Costa Verrogariana", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Porto Livre", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Catedral de Maerus", "para": "Conti", "tipo": "fica_em" },
+    { "de": "Catedral de Maerus", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Maldição da Ilha dos Corvos", "para": "Ilha dos Corvos", "tipo": "ocorreu_em" },
+    { "de": "Maldição da Ilha dos Corvos", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Ataque à Ilha dos Corvos", "para": "Ilha dos Corvos", "tipo": "ocorreu_em" },
+    { "de": "Ataque à Ilha dos Corvos", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Invasão dos Bankdis", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "O Arado de Ouro", "para": "A Ilha dos Corvos", "tipo": "relacionado_a" },
+    { "de": "A Fronteira", "para": "Litória", "tipo": "se_passa_em" }
+  ]
+}

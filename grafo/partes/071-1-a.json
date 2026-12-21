@@ -1,0 +1,718 @@
+{
+ "livro": "071",
+ "paginas": [
+  12,
+  33
+ ],
+ "entidades": [
+  {
+   "nome": "Anão",
+   "tipo": "raca",
+   "aliases": [
+    "Anões",
+    "Anão das Terras Selvagens"
+   ],
+   "resumo": "Raça resistente, obstinada e reservada, amante da pedra, das gemas e do trabalho artesanal. Os Anões das Terras Selvagens têm Caracterizações específicas, mas seus atributos permanecem iguais aos do Anão do Manual de Regras. Sua sociedade é muito desenvolvida, com tecnologias desconhecidas no Mundo Conhecido, e eles suportam o clima agressivo da região.",
+   "campos": {
+    "Aparência": "Cerca de 1,39 m e 49 kg; parecem humanos de longa barba, mais robustos e de pele mais clara. Cabelos e barba em geral ruivos (também negros ou loiros); olhos castanhos ou verdes, o azul é incomum. As anãs são levemente rechonchudas, delicadas e de rosto redondo.",
+    "Pontos fortes": [
+     "Começam com 1 nível gratuito na habilidade Engenharia",
+     "Suportam sem problemas temperaturas de até 60ºC",
+     "Visão na escuridão parcial de origem não mágica",
+     "Caracterizações positivas de Fé (Deus/Deusa Patrono/Matrona, Fiel, Proteção dos Deuses) custam 1 ponto a menos"
+    ],
+    "Atributos": "Idênticos ao Anão do Manual de Regras",
+    "Deuses principais": "Blator e Parom",
+    "Compatibilidade": "Não podem ser Berserker nem Feiticeiro",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    13,
+    33
+   ]
+  },
+  {
+   "nome": "Elfo Sombrio",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos Sombrios",
+    "Sombrios"
+   ],
+   "resumo": "Raça élfica de pele cinzenta, marcada pelo mana infernal e pela maldição do uso do Karma Infernal. Seus membros se veem como superiores, não como malignos, e vivem sob uma rígida magocracia em Caridrândia. Têm profundo conhecimento de magia, dominam demônios e criaturas sombrias com facilidade e saqueiam povos distantes em busca de escravos e tesouros.",
+   "campos": {
+    "Aparência": "Parecidos com os elfos dos reinos, com traços mais aquilinos e retos. Pele acinzentada cor de chumbo; marcas rúnicas ou tribais se espalham pelo corpo conforme envelhecem ou usam karma infernal, até a pele ficar como piche (leva centenas de anos). A luz do dia incomoda seus olhos.",
+    "Ajustes de atributo": "Agilidade +1, Aura +2, Carisma -2, Físico -1, Força -1; Intelecto +2 e Percepção +1 se descendem dos Elfos Dourados, ou Percepção +2 e Intelecto +1 se descendem dos Elfos Florestais",
+    "Temperamento": "Elfocêntricos, arrogantes, pouco flexíveis, socialmente fechados; em geral sem laços afetivos, mas capazes de enfrentar até os deuses por quem estimam. Existem párias expulsos de Caridrândia.",
+    "Profissões": "Apenas Bardo, Guerreiro, Ladino, Mago e Rastreador (mago só do Colégio Sombrio)",
+    "Expectativa de vida": "Cerca de 800 anos; os Magos Sombrios passam facilmente de 1.200 anos e, ao morrer, retornam como algum morto-vivo",
+    "Pontos fortes": [
+     "Visão na escuridão parcial não mágica",
+     "+2 colunas em qualquer teste para dominar ou interagir com demônios e animais/criaturas sombrias",
+     "Místicos podem aprender encantos ancestrais ou perdidos da especialização, a critério do Mestre",
+     "Acesso à Biblioteca Central de Caridrândia",
+     "Guerreiros têm acesso à habilidade Venefício",
+     "Podem comprar a habilidade Misticismo"
+    ],
+    "Pontos fracos": [
+     "Luz do dia incomoda os olhos",
+     "Não são aceitos em quaisquer Ordens (afastamento dos deuses)",
+     "Os Magos Sombrios não encontram descanso após a morte"
+    ],
+    "Governo": "Magocracia rígida",
+    "Onde vive": "Caridrândia",
+    "Nota": "O livro atribui as marcas à maldição de Seret Analiom ('Acreditasse que seja uma consequência secundária').",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    13,
+    14,
+    33
+   ]
+  },
+  {
+   "nome": "Goura",
+   "tipo": "raca",
+   "aliases": [
+    "Gouras",
+    "homens-rã",
+    "homens-sapo"
+   ],
+   "resumo": "Povo anfíbio dos mangues, também chamado homens-rã ou homens-sapo, que nasce de ovos postos na água. São pacíficos se não provocados, incapazes de sentir ou expressar emoções e de usar magia (exceto seu líder), e têm memória extraordinária. Formam uma teocracia que adora Cupaqui, e seu líder, o Grande Goura, é considerado a encarnação do deus.",
+   "campos": {
+    "Aparência": "Grandes olhos negros de sapo, boca enorme sem lábios com dentes serrilhados, pele esverdeada como membrana fina, pernas longas e fortes, membranas nas mãos e pés, sem pescoço aparente. Pés e mãos têm polegar opositor. Sem diferenças externas entre machos e fêmeas.",
+    "Ajustes de atributo": "Carisma -2, Físico +1, Intelecto +2 (demais 0)",
+    "Velocidade base da raça": "15 (20 nadando)",
+    "Pontos fortes": [
+     "Respiram debaixo d'água, nadam com VB 20 e podem combater submersos (Combate Aquático)",
+     "Memória perfeita: não esquecem nada do que veem e transcrevem livros lidos",
+     "Imunes a medo e a controle de emoções, positivas e negativas",
+     "Armas preferidas: funda, lança e rede"
+    ],
+    "Pontos fracos": [
+     "Pele fina de anfíbio: -1 na defesa",
+     "Incapazes de mentir ou de entender emoções",
+     "Não podem ter níveis nas habilidades Artes, Empatia e Enganação",
+     "Não há magos, bardos ou rastreadores Gouras"
+    ],
+    "Profissões": "Só um sacerdote capaz de milagres, que é o líder; a tabela do livro marca Feiticeiro como 'Sim', mas o texto diz que só o líder usa magia",
+    "Governo": "Teocracia: o Grande Goura é juiz, júri e executor, e governa as tribos",
+    "Idioma": "Língua comum dos mangues (gestual e de aromas) com outros povos; língua Goura (guturais, entonação decisiva) entre si",
+    "Onde vive": "Região dos Mangues",
+    "Costumes": "Ovos fecundados na água são vigiados pouco; só os girinos mais fortes sobrevivem e são levados a berçários nas tribos. Têm estátua de 30 metros de Cupaqui sentado num trono de ossos de criaturas marinhas.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    15,
+    33
+   ]
+  },
+  {
+   "nome": "Meio-Orco",
+   "tipo": "raca",
+   "aliases": [
+    "Meio-orcos",
+    "Meio Orco"
+   ],
+   "resumo": "Raça humanoide alta, fisicamente parecida com os orcos, nascida de ataques orcs a vilarejos ou da prole de outros meio-orcos. Párias entre humanos, orcos e demais raças, tendem à vida de aventureiro. Têm emoções poderosas, temperamento explosivo, faro apurado e visão na escuridão parcial.",
+   "campos": {
+    "Aparência": "Cerca de 1,70 m e 70 kg; pele acinzentada, azulada ou esverdeada com manchas mais escuras, presas protuberantes e constituição avantajada.",
+    "Ajustes de atributo": "Carisma -1, Físico +1, Força +1 (também +1 em Resistência Física, e +1 na Iniciativa)",
+    "Velocidade base da raça": "18",
+    "Expectativa de vida": "Maturidade aos 14 anos; raramente passam dos 50",
+    "Pontos fortes": [
+     "+1 em Iniciativa",
+     "Visão na escuridão parcial não mágica",
+     "Resistência maior a frio, calor e venenos (+1 Resistência Física)",
+     "Caracterizações positivas de combate custam 1 ponto a menos",
+     "Tarefa aperfeiçoada Farejar (Seguir Trilhas) e Detectar Odor de Sangue (Usar Sentidos)",
+     "Podem assumir qualquer profissão"
+    ],
+    "Pontos fracos": [
+     "-1 em Carisma",
+     "Penalidade de um nível em testes de Primeiras Impressões",
+     "Temperamento explosivo, mais inclinados à luta que ao planejamento",
+     "Raríssimo ver um bardo meio-orco"
+    ],
+    "Onde vive": "Todas as regiões das Terras Selvagens, em pequenos números",
+    "Origem": "Raramente, mulheres de vilarejos salvos de ataques orcs engravidam; o mais comum é a prole de dois meio-orcos; também há prole meio-orco com humano, que às vezes é confundida com humano.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    18,
+    19,
+    33
+   ]
+  },
+  {
+   "nome": "Napóis",
+   "tipo": "raca",
+   "aliases": [
+    "Napois",
+    "Napóis (raça)"
+   ],
+   "resumo": "Raça humanoide meio ave de rapina necrófaga, com tronco e braços humanos, cabeça com penas e bico curvo, pernas de ave e asas de grande envergadura. São honrados, fiéis, artísticos e muito leais à sua rainha, e vivem nos mangues. Voam muito mais rápido do que andam, mas não carregam muito peso no ar.",
+   "campos": {
+    "Aparência": "Cerca de 1,65 m e 40 kg; penas e cores variadas (marrom, branco, preto, amarelo, chumbo), bico curvo de águia, olhos de falcão, garras nas patas.",
+    "Ajustes de atributo": "Carisma +2, Força -1, Percepção +1",
+    "Velocidade base da raça": "14 (30 voando)",
+    "Expectativa de vida": "120 anos em condições ideais, no máximo 70 nos mangues; ovíparos, a fêmea choca um ovo a cada 30 anos, em média",
+    "Temperamento": "Honrados e fiéis; inclinação para as artes (música e poesia) e para a falcoaria",
+    "Pontos fortes": [
+     "Voam e combatem em pleno voo (Combate Aéreo); corrida curta em voo até 10 vezes a VB em vez de 6",
+     "Tarefa aperfeiçoada de Usar Sentidos para perceber cheiro de carne em decomposição, sem custo (sentem mortos-vivos como zumbis e caniçais antes de um humano)",
+     "Maior número de alfabetizados dos mangues; alfabeto cuneiforme próprio"
+    ],
+    "Pontos fracos": [
+     "Não aprendem a magia arcana dos magos, mas aprendem a dos rastreadores e, especialmente, dos bardos",
+     "Necrófagos: não digerem vegetais naturalmente, dificuldade de inserção em sociedades humanas",
+     "Para alçar voo: carga máxima de 10 kg, no máximo armadura leve, sem mochila, bolsa ou arco atados aos ombros",
+     "Precisam correr 5 m antes de abrir as asas (mínimo 4 m para abri-las) e deslocar-se ao menos 10 m por rodada no ar; velocidade 0 abrupta causa queda"
+    ],
+    "Religião": "A igreja de Cambu é a mais forte, mas há sacerdotes de todos os cultos",
+    "Governo": "Monarquia (rainha); a última rainha teria arquitetado a morte da mãe, o que abalou a confiança na nobreza e aumentou o número de Napóis aventureiros",
+    "Onde vive": "Mangues",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    19,
+    20,
+    33
+   ]
+  },
+  {
+   "nome": "Sekbete",
+   "tipo": "raca",
+   "aliases": [
+    "Sekbetes"
+   ],
+   "resumo": "Raça híbrida de humanoide e réptil, com cerca de dois metros e dez, coberta de escamas e de crânio semelhante ao de um jacaré. Vivem em tribos belicosas nas bordas dos mangues, no Vale Ranovel e na Cadeia Ergoniana, ocupando templos e cidades abandonadas. Têm armas naturais poderosas, olfato apurado e são nadadores natos.",
+   "campos": {
+    "Aparência": "2,10 m e 170 kg, corpo robusto coberto de grossas escamas, cauda com metade da altura, garras de 3 cm, polegar oponível. Maioria verde-musgo; fêmeas verde-claro; os de tom vermelho são escolhidos para sacerdotes e os raríssimos amarelos para feiticeiros. Olhos amarelados de pupila vertical.",
+    "Ajustes de atributo": "Força +2, Físico +1, Percepção +1, Intelecto -1, Carisma -1",
+    "Velocidade base da raça": "18 (30 nadando)",
+    "Ataques": [
+     "Cauda: L0/M1/P-2, dano 12 (Força)",
+     "Garras: L3/M0/P-3, dano 8 (Agilidade)",
+     "Mordida: L1/M0/P-1, dano 16 (Força)",
+     "Usam o grupo Combate Desarmado, total = CD + Atributo + Coluna"
+    ],
+    "Expectativa de vida": "Mais de 300 anos, mas cerca de 80 pela vida belicosa nos mangues; maturidade física aos 10 anos; ovíparos (a fêmea põe até cinco ovos uma única vez na vida)",
+    "Pontos fortes": [
+     "+1 nível de bônus (ou -1 de dificuldade) em Percepção e Usar Sentidos olfativos; farejam rastros horas depois (1 hora por ponto de Percepção)",
+     "Memória Olfativa",
+     "Nadador Nato: prendem a respiração 1 hora por ponto de Físico, +1 nível em Natação, enxergam perfeitamente debaixo d'água",
+     "Podem combater submersos (Combate Aquático)"
+    ],
+    "Pontos fracos": [
+     "Não existem armaduras de placas completas para eles: máximo cota de malha",
+     "Raça pouco intelectual; sem aptidão para Bardo ou Mago"
+    ],
+    "Profissões": "Berserker, Guerreiro e Rastreador mais comuns; Ladinos incomuns; Sacerdotes (tom vermelho) e Feiticeiros (tom amarelo) decididos ao nascer",
+    "Organização": "Pequenas aldeias com chefe tribal, todos subordinados aos sacerdotes; hierarquia conquistada em combate singular, muitas vezes até a morte; fêmeas mantidas como servas; trabalhos divididos em guerra, inferiores (mulheres e escravos) e religiosos",
+    "Religião": "Cultuam Blator (Arnor, Senhor da Guerra), Crisagom (Urir, o Bravo) e Crezir (Malemom, a Furiosa)",
+    "Armas peculiares": "Garras Retráteis, Lâminas Caudais, Manopla Protetora, Quebra-Crânio e versões gigantes de armas dos Grupos Pesados",
+    "Comportamento": "Brutais mas não ignorantes; valorizam negociação, cumprem a palavra, exibem cicatrizes com orgulho; territorialistas",
+    "Onde vive": "Bordas dos Mangues, Vale Ranovel e Cadeia Ergoniana",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    20,
+    21,
+    22,
+    33
+   ]
+  },
+  {
+   "nome": "Humano",
+   "tipo": "raca",
+   "aliases": [
+    "Humanos"
+   ],
+   "resumo": "Raça humana. Nas Terras Selvagens há diversas etnias de humanos (Bárbaros, Lazúlis, Nômades, Rúbeos, Sangar e Tindaeli), todas com os atributos do Humano do Manual de Regras e Caracterizações próprias.",
+   "campos": {
+    "Compatibilidade": "Podem ser Berserker e Feiticeiro",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    15,
+    33
+   ]
+  },
+  {
+   "nome": "Orco",
+   "tipo": "raca",
+   "aliases": [
+    "Orcos"
+   ],
+   "resumo": "Raça selvagem das Terras Selvagens. Tribos orcs atacam há tempos imemoriáveis vilarejos da região, e a relação com outras raças nunca é pacífica. Mantinham escravos lazúlis em minas ao sul da geleira, e as nações bárbaras Nieru aceitam orcos entre seu povo.",
+   "campos": {
+    "Temperamento": "Emoções intensas, ataques brutais a vilarejos",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16,
+    18
+   ]
+  },
+  {
+   "nome": "Elfo Dourado",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos Dourados"
+   ],
+   "resumo": "Raça élfica do Mundo Conhecido. Na linhagem dos Elfos Sombrios, a descendência de Elfos Dourados dá +2 em Intelecto e +1 em Percepção. Podem ser Feiticeiros, mas não Berserkers.",
+   "campos": {
+    "Expectativa de vida": "Cerca de 800 anos",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    14,
+    33
+   ]
+  },
+  {
+   "nome": "Elfo Florestal",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos Florestais"
+   ],
+   "resumo": "Raça élfica do Mundo Conhecido. Na linhagem dos Elfos Sombrios, a descendência de Elfos Florestais dá +2 em Percepção e +1 em Intelecto. Podem ser Berserkers e Feiticeiros.",
+   "campos": {
+    "Expectativa de vida": "Cerca de 800 anos",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    14,
+    33
+   ]
+  },
+  {
+   "nome": "Pequenino",
+   "tipo": "raca",
+   "aliases": [
+    "Pequeninos"
+   ],
+   "resumo": "Raça do Mundo Conhecido. Pode ser Berserker e Feiticeiro nas Terras Selvagens.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Meio-Elfo",
+   "tipo": "raca",
+   "aliases": [
+    "Meio-Elfos"
+   ],
+   "resumo": "Raça do Mundo Conhecido. Pode ser Berserker e Feiticeiro nas Terras Selvagens.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Caridrândia",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Terra dos Elfos Sombrios, governada por uma rígida magocracia. Abriga a Biblioteca Central de Caridrândia, maior acervo de magias do continente, e sedia o maior colégio de magias sombrias. Dali saem batalhões em missões de ataque e saque a povos distantes.",
+   "campos": {
+    "Governo": "Magocracia",
+    "Raças": "Elfo Sombrio",
+    "Sede de guilda": "Icumus, sede principal da Guilda dos Caçadores de Recompensa em Caridrândia",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    13,
+    14,
+    26
+   ]
+  },
+  {
+   "nome": "Biblioteca Central de Caridrândia",
+   "tipo": "local",
+   "aliases": [
+    "Biblioteca Central"
+   ],
+   "resumo": "Colossal biblioteca de Caridrândia, aberta a todo o povo élfico sombrio, com o maior acervo de magias do continente de Tagmar: 250 mil volumes de magias e de outros temas, muitos seculares. Abriga o Colégio Sombrio, cujas mesas são ocupadas por místicos estudiosos e seus tutores.",
+   "campos": {
+    "Função": "Biblioteca e sede do Colégio Sombrio",
+    "Volumes": "250 mil",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    14,
+    27
+   ]
+  },
+  {
+   "nome": "Mangues",
+   "tipo": "regiao",
+   "aliases": [
+    "região dos mangues",
+    "Terras dos Mangues"
+   ],
+   "resumo": "Região pantanosa das Terras Selvagens, tomada por uma aura maligna que afeta a mente dos habitantes. É lar dos Gouras, Napóis e Sekbetes, e a Guilda dos Caçadores de Recompensa tem sua sede principal em Uno.",
+   "campos": {
+    "Perigos": "Aura maligna que afeta a mente; vegetação e fauna corrompidas",
+    "Habitantes": [
+     "Goura",
+     "Napóis",
+     "Sekbete"
+    ],
+    "Língua": "Língua comum dos mangues",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    15,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "nome": "Vale Ranovel",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Vale das Terras Selvagens onde habitam tribos Sekbetes.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Cadeia Ergoniana",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Cadeia de montanhas habitada por Sekbetes, onde tiveram contato com os Elfos Sombrios, primeiro como conflito e hoje como uma aliança.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Mini-rum",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Um dos maiores e mais conhecidos templos ou cidades abandonadas ocupados pelos Sekbetes como tocas. Sua ocupação iniciou a inimizade com os Napóis.",
+   "campos": {
+    "Função": "Toca Sekbete em templo ou cidade abandonada",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Lui-rem",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Um dos maiores e mais conhecidos templos ou cidades abandonadas ocupados pelos Sekbetes como tocas.",
+   "campos": {
+    "Função": "Toca Sekbete em templo ou cidade abandonada",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Cupaqui",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Único deus dos Gouras, representado como um homem-sapo obeso sentado em um trono de ossos de criaturas marinhas. Os sacerdotes humanos acreditam que seja uma manifestação de Selimom. O líder dos Gouras é considerado sua encarnação.",
+   "campos": {
+    "Seguidores": "Gouras",
+    "Símbolo": "Homem-sapo obeso em trono de ossos marinhos (estátua de 30 m)",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    15,
+    33
+   ]
+  },
+  {
+   "nome": "Grande Goura",
+   "tipo": "personagem",
+   "aliases": [
+    "líder dos Gouras"
+   ],
+   "resumo": "Título do líder dos Gouras, normalmente um Goura obeso considerado encarnação de Cupaqui. É o único sacerdote capaz de milagres e o único Goura que usa magia, além de juiz, júri e executor do povo. Prepara desde cedo quem será a próxima encarnação do deus.",
+   "campos": {
+    "Cargo": "Líder teocrático dos Gouras",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [
+    "Selimon"
+   ],
+   "resumo": "Divindade do Mundo Conhecido. Sacerdotes humanos acreditam que Cupaqui, deus dos Gouras, seja uma manifestação sua.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Seret Analiom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Figura cuja maldição é apontada como possível causa secundária das marcas que cobrem o corpo dos Elfos Sombrios.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [
+    "Arnor",
+    "Arnor, Senhor da Guerra"
+   ],
+   "resumo": "Divindade do Mundo Conhecido. Entre os Sekbetes é chamado Arnor, Senhor da Guerra. Os Anões das Terras Selvagens o cultuam principalmente, e é tolerado entre os Bárbaros e cultuado em início pelos Tindaeli.",
+   "campos": {
+    "Nome nas Terras Selvagens": "Arnor, Senhor da Guerra (Sekbetes)",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    13,
+    21,
+    33
+   ]
+  },
+  {
+   "nome": "Parom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade do Mundo Conhecido, cultuada principalmente pelos Anões das Terras Selvagens. Entre os Rúbeos é chamada O Mestre.",
+   "campos": {
+    "Nome nas Terras Selvagens": "O Mestre (Rúbeos)",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    13,
+    17
+   ]
+  },
+  {
+   "nome": "Cambu",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade do Mundo Conhecido. A igreja de Cambu é a mais forte entre os Napóis; começa a ser cultuada também pelos Tindaeli.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    20,
+    33
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [
+    "Malemom",
+    "Malemom, a Furiosa"
+   ],
+   "resumo": "Divindade do Mundo Conhecido. É a principal deusa adorada entre os Bárbaros e, entre os Sekbetes, é chamada Malemom, a Furiosa.",
+   "campos": {
+    "Nome nas Terras Selvagens": "Malemom, a Furiosa (Sekbetes)",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16,
+    21,
+    33
+   ]
+  },
+  {
+   "nome": "Crisagom",
+   "tipo": "divindade",
+   "aliases": [
+    "Crizagom",
+    "Urir",
+    "Urir, o Bravo"
+   ],
+   "resumo": "Divindade do Mundo Conhecido (o livro grafa também Crizagom). Entre os Sekbetes é Urir, o Bravo; entre os Rúbeos é O Justo, O Valente, O Corajoso, O Voraz. Guardas, por inclinação à lei, podem ter mais afeição por ele.",
+   "campos": {
+    "Nome nas Terras Selvagens": "Urir, o Bravo (Sekbetes)",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17,
+    21,
+    25,
+    33
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Elfo Sombrio",
+   "para": "Caridrândia",
+   "tipo": "habita"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Elfo Dourado",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Elfo Florestal",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Seret Analiom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Biblioteca Central de Caridrândia",
+   "para": "Caridrândia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Goura",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Goura",
+   "para": "Cupaqui",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Grande Goura",
+   "para": "Goura",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Grande Goura",
+   "para": "Cupaqui",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Cupaqui",
+   "para": "Selimom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Napóis",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Napóis",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napóis",
+   "para": "Sekbete",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sekbete",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sekbete",
+   "para": "Vale Ranovel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sekbete",
+   "para": "Cadeia Ergoniana",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sekbete",
+   "para": "Mini-rum",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sekbete",
+   "para": "Lui-rem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sekbete",
+   "para": "Elfo Sombrio",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Sekbete",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sekbete",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sekbete",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Mini-rum",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lui-rem",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Vale Ranovel",
+   "para": "Mangues",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Anão",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Anão",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Meio-Orco",
+   "para": "Orco",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Meio-Orco",
+   "para": "Humano",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Humano",
+   "tipo": "inimigo_de"
+  }
+ ]
+}

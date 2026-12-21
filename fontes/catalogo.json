@@ -1,0 +1,1083 @@
+[
+  {
+    "id": 2,
+    "titulo": "Livro de Introdução à Ambientação",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "Livro com a parte introdutória da ambientação do Tagmar. Este livro contém a ambientação básica do Tagmar, é de uso do Mestre de Jogo, mas também pode ser lido pelos jogadores, pois ele dá uma descrição geral da ambientação sem entrar em algum detalhe que comprometa as aventuras. Revisado!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=2",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Livro de Introdução a Ambientação",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Introducao%20a%20Ambientacao%203.0.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "002 - Livro de Introdução à Ambientação.pdf",
+    "bytes": 5503914,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "002 - Livro de Introdução à Ambientação.txt",
+        "paginas": 41,
+        "palavras": 18766
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "titulo": "Livro dos Reinos (revisado)",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "Livro contendo a descrição detalhada de cada um dos reinos da leste do continente do “Mundo Conhecido”. Este livro é de uso do Mestre de Jogo, e é uma fonte primordial para que este possa criar as mais diversas aventuras ambientadas no fantástico mundo de Tagmar. Revisado!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=8",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Livro dos Reinos",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20dos%20Reinos%203.02.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "008 - Livro dos Reinos (revisado).pdf",
+    "bytes": 42801676,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "008 - Livro dos Reinos (revisado).txt",
+        "paginas": 201,
+        "palavras": 112666
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "titulo": "Terras Selvagens",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "Terras Selvagens aborda a região ao sul do continente conhecido, não detalhada no Livro dos Reinos. Este livro é de uso do Mestre de Jogo, e é uma fonte primordial para que este possa criar as mais diversas aventuras ambientadas no fantástico mundo de Tagmar.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=10",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Terras Selvagens",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Terras%20Selvagens.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "010 - Terras Selvagens.pdf",
+    "bytes": 8203319,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "010 - Terras Selvagens.txt",
+        "paginas": 236,
+        "palavras": 139447
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "titulo": "Livro das Ordens Sacerdotais",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "Este é um livro que detalha cada uma das 13 ordens sacerdoatis de Tagmar e é destinado aos jogadores que desejam aprofundar a interpretação de seus sacerdotes, e para os mestres poderem enriquecer suas aventuras. Revisado!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=11",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Livro das Ordens Sacerdotais",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20das%20Ordens%20%20Sacerdotais.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "011 - Livro das Ordens Sacerdotais.pdf",
+    "bytes": 7683023,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "011 - Livro das Ordens Sacerdotais.txt",
+        "paginas": 113,
+        "palavras": 56992
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "titulo": "Mapa do \"O Mundo Conhecido\"",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "Mapa colorido da região chamada de \"O Mundo Conhecido\" dos os detalhes da Região dos Reinos e das Terras Selvagens. Versão em alta resolução que pode ser impresso em formato grande (A1, A2 ou em até 1 metro de altura). Atualizado!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=15",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Mapa%20dos%20Reinos%20e%20Terras%20Selvagens.zip",
+    "tipo": "application/x-zip-compressed",
+    "arquivo": "015 - Mapa do O Mundo Conhecido.zip",
+    "bytes": 101797640,
+    "status": "baixado",
+    "zip_conteudo": [
+      "Tagmar - Mapa dos Reinos & Terras Selvagens - v12.png"
+    ],
+    "textos": []
+  },
+  {
+    "id": 17,
+    "titulo": "Mapas dos Reinos",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "São 18 mapas coloridos que detalham cada um dos reinos de Tagmar.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=17",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Mapas%20dos%20Reinos%20-%202.0.zip",
+    "tipo": "application/x-zip-compressed",
+    "arquivo": "017 - Mapas dos Reinos.zip",
+    "bytes": 13978082,
+    "status": "baixado",
+    "zip_conteudo": [
+      "tagmar2 - mapa - Abadom.jpg",
+      "tagmar2 - mapa - Acordo.jpg",
+      "tagmar2 - mapa - Amien.jpg",
+      "tagmar2 - mapa - Azanti.jpg",
+      "tagmar2 - mapa - Calco.jpg",
+      "tagmar2 - mapa - Cidades Estado.jpg",
+      "tagmar2 - mapa - Conti.jpg",
+      "tagmar2 - mapa - Dantsen.jpg",
+      "tagmar2 - mapa - Eredra.jpg",
+      "tagmar2 - mapa - Filanti.jpg",
+      "tagmar2 - mapa - Levânia.jpg",
+      "tagmar2 - mapa - Ludgrim.jpg",
+      "tagmar2 - mapa - Luna.jpg",
+      "tagmar2 - mapa - Marana.jpg",
+      "tagmar2 - mapa - Plana.jpg",
+      "tagmar2 - mapa - Portis.jpg",
+      "tagmar2 - mapa - Porto Livre.jpg",
+      "tagmar2 - mapa - Verrogar.jpg"
+    ],
+    "textos": []
+  },
+  {
+    "id": 38,
+    "titulo": "O Império",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "O Império aborda a região oeste do continente conhecido, que não está detalhada no Livro dos Reinos.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=38",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=O império",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20O%20Imp%C3%A9rio.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "038 - O Império.pdf",
+    "bytes": 5380054,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "038 - O Império.txt",
+        "paginas": 261,
+        "palavras": 136448
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "titulo": "Livro de Ambientacão",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "Livro que detalha toda a ambientação do Tagmar, trazendo inúmeras informações sobre a história, os deuses, a cosmologia, a geografia, as raças e o calendário de Tagmar.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=46",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Livro de Ambientação",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Ambienta%C3%A7%C3%A3o.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "046 - Livro de Ambientacão.pdf",
+    "bytes": 6314954,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "046 - Livro de Ambientacão.txt",
+        "paginas": 96,
+        "palavras": 45994
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "titulo": "Livro dos Deuses",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "Neste livro é apresentada toda a vastidão do mundo celestial: a descrição detalhada de cada deus, a história, a doutrina e muitos outros detalhes sobre os cultos de cada um deles. Este livro servirá tanto para jogadores poderem interpretar melhor seus personagens, bem como para mestres enriquecerem suas aventuras com as histórias e preceitos divinos. Revisado!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=51",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Livro dos Deuses",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20dos%20%20Deuses.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "051 - Livro dos Deuses.pdf",
+    "bytes": 11709841,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "051 - Livro dos Deuses.txt",
+        "paginas": 97,
+        "palavras": 39962
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "titulo": "Mapa do \"O Império\"",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "Mapa colorido do \"O Império\" com os detalhes desta região. Versão em alta resolução que pode ser impresso em formato grande (A1, A2 ou em até 1 metro de altura).",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=52",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Mapa%20do%20O%20Imp%C3%A9rio.png",
+    "tipo": "image/png",
+    "arquivo": "052 - Mapa do O Império.png",
+    "bytes": 34802540,
+    "status": "baixado",
+    "textos": []
+  },
+  {
+    "id": 57,
+    "titulo": "O Grande Calendário",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "Este suplemento é composto por um calendário eterno. Com alguns cálculos simples é possível se saber com exatidão o calendário de qualquer data do 3º ciclo. Este é um suplemento que pode ser bem interessante para dar mais realismo as campanhas que os mestres criam.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=57",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20O%20Grande%20Calend%C3%A1rio.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "057 - O Grande Calendário.pdf",
+    "bytes": 12035999,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "057 - O Grande Calendário.txt",
+        "paginas": 18,
+        "palavras": 1038
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "titulo": "Senhores das Profundezas",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "Nas páginas deste novo livro, é apresentado toda a vastidão do mundo infernal, a descrição detalhada de cada príncipe demônio, sua história, doutrina e muitos outros detalhes sobre seus cultos que servirão para os mestres poderem criar melhor seus PDMs (Personagens do Mestre) a fim de enriquecerem suas aventuras com as histórias destas criaturas e da seita que os cultuam.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=69",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Comprar os Livros Impressos do Tagmar ",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Senhores%20das%20Profundezas.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "069 - Senhores das Profundezas.pdf",
+    "bytes": 15058795,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "069 - Senhores das Profundezas.txt",
+        "paginas": 108,
+        "palavras": 44772
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "titulo": "Livro dos Colégios",
+    "categoria": "AB",
+    "categoria_nome": "Ambientação",
+    "descricao": "O “Livro dos Colégios” é um livro de ambientação destinado aos mestres que querem fazer a entrada nos colégios de magias não só uma simples atualização da ficha do personagem, mas sim, uma verdadeira saga da busca pelo conhecimento. Revisado!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=72",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Livro dos Colégios",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20dos%20Colegios.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "072 - Livro dos Colégios.pdf",
+    "bytes": 6572561,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "072 - Livro dos Colégios.txt",
+        "paginas": 53,
+        "palavras": 25728
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "titulo": "O Templo e O Casamento",
+    "categoria": "AV",
+    "categoria_nome": "Aventuras Prontas",
+    "descricao": "Aventura pronta inicial do Tagmar. Excelente para personagens iniciantes.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=31",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Comprar os Livros Impressos do Tagmar ",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20O%20Templo%20e%20O%20Casamento.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "031 - O Templo e O Casamento.pdf",
+    "bytes": 18957582,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "031 - O Templo e O Casamento.txt",
+        "paginas": 56,
+        "palavras": 22318
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "titulo": "O Arado de Ouro",
+    "categoria": "AV",
+    "categoria_nome": "Aventuras Prontas",
+    "descricao": "2ª Aventura pronta do Tagmar. Excelente para personagens iniciantes, podendo ser usada como continuação da aventura O Templo & O Casamento.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=32",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20O%20Arado%20de%20Ouro.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "032 - O Arado de Ouro.pdf",
+    "bytes": 5315648,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "032 - O Arado de Ouro.txt",
+        "paginas": 38,
+        "palavras": 13748
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "titulo": "A Ilha dos Corvos",
+    "categoria": "AV",
+    "categoria_nome": "Aventuras Prontas",
+    "descricao": "3ª Aventura pronta do Tagmar. Excelente para personagens de estágio 2 a 3, podendo ser usada como continuação da aventura O Arado de Ouro.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=33",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20A%20llha%20dos%20Corvos.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "033 - A Ilha dos Corvos.pdf",
+    "bytes": 4574958,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "033 - A Ilha dos Corvos.txt",
+        "paginas": 34,
+        "palavras": 12104
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "titulo": "A Fronteira",
+    "categoria": "AV",
+    "categoria_nome": "Aventuras Prontas",
+    "descricao": "4ª Aventura pronta do Tagmar. Excelente para personagens de estágio 3 a 5, podendo ser usada como continuação da aventura A Ilha dos Corvos.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=34",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20A%20Fronteira%202.1.0.zip",
+    "tipo": "application/x-zip-compressed",
+    "arquivo": "034 - A Fronteira.zip",
+    "bytes": 3370169,
+    "status": "baixado",
+    "zip_conteudo": [
+      "Tagmar - Aventura Pronta - A Fronteira 2.1.0.pdf"
+    ],
+    "textos": [
+      {
+        "txt": "034 - A Fronteira ~ Tagmar - Aventura Pronta - A Fronteira 2.1.0.txt",
+        "paginas": 40,
+        "palavras": 20866,
+        "interno": "Tagmar - Aventura Pronta - A Fronteira 2.1.0.pdf"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "titulo": "A Vingança",
+    "categoria": "AV",
+    "categoria_nome": "Aventuras Prontas",
+    "descricao": "5ª Aventura pronta do Tagmar. Excelente para personagens de estágio 5 a 7, podendo ser usada como continuação da aventura A Fronteira.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=35",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20A%20Vinganca.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "035 - A Vingança.pdf",
+    "bytes": 4732092,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "035 - A Vingança.txt",
+        "paginas": 37,
+        "palavras": 17048
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "titulo": "O Torneio",
+    "categoria": "AV",
+    "categoria_nome": "Aventuras Prontas",
+    "descricao": "6ª Aventura pronta do Tagmar. Excelente para personagens de estágio 6 a 8, podendo ser usada como continuação da aventura A Vingança",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=36",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20%20-%20O%20Torneio.zip",
+    "tipo": "application/x-zip-compressed",
+    "arquivo": "036 - O Torneio.zip",
+    "bytes": 7051659,
+    "status": "baixado",
+    "zip_conteudo": [
+      "Tagmar - Aventura Pronta  - O Torneio.pdf"
+    ],
+    "textos": [
+      {
+        "txt": "036 - O Torneio ~ Tagmar - Aventura Pronta  - O Torneio.txt",
+        "paginas": 66,
+        "palavras": 35937,
+        "interno": "Tagmar - Aventura Pronta  - O Torneio.pdf"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "titulo": "Mapa do Continente",
+    "categoria": "EX",
+    "categoria_nome": "Extraoficial",
+    "descricao": "Criado por Fabio Magalhães, este é um mapa completo do continente, abrangendo, a Região dos Reinos, Império e Terras Selvagens",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=53",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Mapa%20do%20Continente.jpg",
+    "tipo": "image/jpeg",
+    "arquivo": "053 - Mapa do Continente.jpg",
+    "bytes": 47288026,
+    "status": "baixado",
+    "textos": []
+  },
+  {
+    "id": 54,
+    "titulo": "Mapa de Eredra",
+    "categoria": "EX",
+    "categoria_nome": "Extraoficial",
+    "descricao": "Criado por Fabio Magalhães, este Mapa de Eredra feito para uma campanha alem de ser feito em um outro estilo possui alguns detalhes (cidades e locais) que não constam na ambientação oficial.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=54",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Mapa%20de%20Eredra.jpg",
+    "tipo": "image/jpeg",
+    "arquivo": "054 - Mapa de Eredra.jpg",
+    "bytes": 1990093,
+    "status": "baixado",
+    "textos": []
+  },
+  {
+    "id": 55,
+    "titulo": "A Grande Feira",
+    "categoria": "EX",
+    "categoria_nome": "Extraoficial",
+    "descricao": "Os personagens, todos se encontrão numa enorme feira comemorativa da grande safra deste ano e lá encontrarão diversas situações que se desenrolarão conforme suas ações.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=55",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Aventura%20A%20Grande%20Feira",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Aventura%20Pronta%20-%20A%20Grande%20Feira.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "055 - A Grande Feira.pdf",
+    "bytes": 1088373,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "055 - A Grande Feira.txt",
+        "paginas": 12,
+        "palavras": 4721
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "titulo": "A Torre Voadora de Ramat",
+    "categoria": "EX",
+    "categoria_nome": "Extraoficial",
+    "descricao": "Um belo trabalho em 3D feita pelo designer de Vinicius Fernandez que descreve em detalhes a A Torre Voadora de Ramat",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=56",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20A%20Torre%20Voadora%20de%20Ramat.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "056 - A Torre Voadora de Ramat.pdf",
+    "bytes": 37514181,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "056 - A Torre Voadora de Ramat.txt",
+        "paginas": 124,
+        "palavras": 2394
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "titulo": "Aventuras nas Terras Selvagens (prévia 1)",
+    "categoria": "EX",
+    "categoria_nome": "Extraoficial",
+    "descricao": "Este livro é uma prévia do manual de regras destinado a permitir se criar aventuras na ambientação das \"Terras Selvagens\"",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=71",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20ATS.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "071 - Aventuras nas Terras Selvagens (prévia 1).pdf",
+    "bytes": 4995111,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "071 - Aventuras nas Terras Selvagens (prévia 1).txt",
+        "paginas": 278,
+        "palavras": 149734
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "titulo": "RPG News 1",
+    "categoria": "IF",
+    "categoria_nome": "Informativo",
+    "descricao": "Primeira edição do RPG News lançado em 1993 pela antiga editora GSA",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=60",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/RPG%20News%201.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "060 - RPG News 1.pdf",
+    "bytes": 9387997,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "060 - RPG News 1.txt",
+        "paginas": 4,
+        "palavras": 16
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "titulo": "RPG News 2",
+    "categoria": "IF",
+    "categoria_nome": "Informativo",
+    "descricao": "Segunda edição do RPG News lançado em 1994 pela antiga editora GSA",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=61",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/RPG%20News%202.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "061 - RPG News 2.pdf",
+    "bytes": 14071306,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "061 - RPG News 2.txt",
+        "paginas": 8,
+        "palavras": 32
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "titulo": "RPG News 3",
+    "categoria": "IF",
+    "categoria_nome": "Informativo",
+    "descricao": "Terceira edição do RPG News lançado em 1994 pela antiga editora GSA",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=62",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/RPG%20News%203.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "062 - RPG News 3.pdf",
+    "bytes": 39404988,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "062 - RPG News 3.txt",
+        "paginas": 8,
+        "palavras": 32
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "titulo": "RPG News 4",
+    "categoria": "IF",
+    "categoria_nome": "Informativo",
+    "descricao": "Quarta edição do RPG News lançado em 1995 pela antiga editora GSA",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=63",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/RPG%20News%204.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "063 - RPG News 4.pdf",
+    "bytes": 39464913,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "063 - RPG News 4.txt",
+        "paginas": 8,
+        "palavras": 32
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "titulo": "RPG News 5",
+    "categoria": "IF",
+    "categoria_nome": "Informativo",
+    "descricao": "Quinta edição do RPG News lançado agora em 12/2020 pelo Projeto Tagmar",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=64",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/RPG%20News%205.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "064 - RPG News 5.pdf",
+    "bytes": 5700579,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "064 - RPG News 5.txt",
+        "paginas": 18,
+        "palavras": 4274
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "titulo": "Crônica Tagmar - Volume 1",
+    "categoria": "LI",
+    "categoria_nome": "Literatura",
+    "descricao": "Livro que reúne 8 contos ambientados em Tagmar, ideal para jogadores e mestres poderem conhecer mais o mundo de Tagmar.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=12",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Crônicas de Tagmar-volume 1",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Cronicas%20-%20Volume%201.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "012 - Crônica Tagmar - Volume 1.pdf",
+    "bytes": 1685309,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "012 - Crônica Tagmar - Volume 1.txt",
+        "paginas": 55,
+        "palavras": 31613
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "titulo": "Traição & Magia",
+    "categoria": "LI",
+    "categoria_nome": "Literatura",
+    "descricao": "1º romance ambientado em Tagmar. Fruto do primeiro concurso de romance para Tagmar, foi escrito por Antonio Joalison Araujo Moraes e com capa de Sergio Artigas, conta uma intrigante história passada no conturbado reino de Dansem.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=13",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Trai%C3%A7%C3%A3o%20e%20Magia.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "013 - Traição & Magia.pdf",
+    "bytes": 1468982,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "013 - Traição & Magia.txt",
+        "paginas": 57,
+        "palavras": 30980
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "titulo": "Crônicas de Tagmar - Volume 2",
+    "categoria": "LI",
+    "categoria_nome": "Literatura",
+    "descricao": "Livro que reúne 10 contos ambientados em Tagmar, ideal para jogadores e mestres poderem conhecer mais o mundo de Tagmar",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=30",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Cronicas%20-%20Volume%202.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "030 - Crônicas de Tagmar - Volume 2.pdf",
+    "bytes": 1049252,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "030 - Crônicas de Tagmar - Volume 2.txt",
+        "paginas": 55,
+        "palavras": 30492
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "titulo": "Crônicas de Tagmar Volume Único",
+    "categoria": "LI",
+    "categoria_nome": "Literatura",
+    "descricao": "Livro que reúne 18 contos ambientados em Tagmar que foram originalmente publicados em 2 volumes e agora disponível em um só volume. Crônicas de Tagmar é ideal para jogadores e mestres poderem conhecer mais sobre o fantástico o mundo de Tagmar.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=68",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Comprar os Livros Impressos do Tagmar ",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Cronicas%20-%20Volume%20Unico.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "068 - Crônicas de Tagmar Volume Único.pdf",
+    "bytes": 3153582,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "068 - Crônicas de Tagmar Volume Único.txt",
+        "paginas": 106,
+        "palavras": 61810
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "titulo": "Estandarte Sangrento",
+    "categoria": "LI",
+    "categoria_nome": "Literatura",
+    "descricao": "Novo! Você é o herói desta saga! O Estandarte Sangrento é metade livro, metade jogo e emoção por inteiro. Dois dados, e um lápis são tudo de que você precisa para viver esta fantástica aventura ambientada na fantasia medieval de Tagmar.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=78",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Comprar os Livros Impressos do Tagmar ",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20Jogo%20-%20O%20Estandarte%20Sangrento.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "078 - Estandarte Sangrento.pdf",
+    "bytes": 4833875,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "078 - Estandarte Sangrento.txt",
+        "paginas": 143,
+        "palavras": 33909
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "titulo": "Guia de Magias para Principiantes 3.0",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Guia que descreve todas as magias que cada personagem iniciante tem acesso. Não inclui as magias dos Colégios, Trilhas, Confrarias e Ordens as quais o personagem iniciante não tem acesso.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=5",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Guia%20de%20Magias%20para%20Principiantes.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "005 - Guia de Magias para Principiantes 3.0.pdf",
+    "bytes": 2228361,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "005 - Guia de Magias para Principiantes 3.0.txt",
+        "paginas": 40,
+        "palavras": 16086
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "titulo": "Livro de Criaturas 3.0",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Livro com todas as criaturas já publicadas do Tagmar. Livro de uso exclusivo do Mestre de Jogo, contém todas as descrições e estatísticas de combate das criaturas existentes em Tagmar. Atualizado para o Tagmar 3 Edição Revisado!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=21",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Livro de Criaturas",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Criaturas%203.02.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "021 - Livro de Criaturas 3.0.pdf",
+    "bytes": 24486602,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "021 - Livro de Criaturas 3.0.txt",
+        "paginas": 329,
+        "palavras": 135807
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "titulo": "Livro dos Objetos Mágicos",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Este livro é um suplemento para os mestres, e possui 134 itens mágicos únicos. Cada objeto mágico deste livro possui uma história própria, que por si só já é bom argumento para uma aventura. Além das descrições este livro possui uma seção com regras para que Mestres e Personagens possam criar seus próprios itens mágicos.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=23",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Livro dos Objetos Mágicos",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20dos%20Objetos%20Magicos%203.0.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "023 - Livro dos Objetos Mágicos.pdf",
+    "bytes": 3633171,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "023 - Livro dos Objetos Mágicos.txt",
+        "paginas": 144,
+        "palavras": 74678
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "titulo": "Tabuleiro de Aventuras",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Este livro é composto por uma série de tabuleiros que servem para quem gosta de usar miniaturas ou para facilitar criar mapas de masmorras, castelos, e locais de aventura.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=39",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20%20-%20Tabuleiros%20de%20Aventuras.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "039 - Tabuleiro de Aventuras.pdf",
+    "bytes": 56891417,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "039 - Tabuleiro de Aventuras.txt",
+        "paginas": 58,
+        "palavras": 418
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "titulo": "Livro das Magias Perdidas",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Este suplemento de regras traz para os personagens uma nova gama de magias com poderes e efeitos muito alem das magias comuns.",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=40",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20das%20Magias%20Perdidas.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "040 - Livro das Magias Perdidas.pdf",
+    "bytes": 4881069,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "040 - Livro das Magias Perdidas.txt",
+        "paginas": 211,
+        "palavras": 98016
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "titulo": "Livro de Magias 3.0",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Livro atualizado para a versão 3.0 com todas as magias e é de leitura obrigatória para Mestres e jogadores cujos personagens sejam Magos, Bardos, Rastreadores ou Sacerdotes. Atualizado para o Tagmar 3 Edição Revisado!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=49",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Livro de Magias",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Magias%203.02.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "049 - Livro de Magias 3.0.pdf",
+    "bytes": 7985752,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "049 - Livro de Magias 3.0.txt",
+        "paginas": 189,
+        "palavras": 109459
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "titulo": "Ficha do Personagem",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Duas fichas de personagens: uma manual, para quem gosta de fazer a ficha “a moda antiga”, e uma ficha automatizada em Excel que calcula automaticamente todos os valores a partir das escolhas do jogador. Esta versão contempla as mudanças do Tagmar 3 Edição Revisada. Novo!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=50",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Ficha%20do%20Personagem%203.02-R6.zip",
+    "tipo": "application/x-zip-compressed",
+    "arquivo": "050 - Ficha do Personagem.zip",
+    "bytes": 4675343,
+    "status": "baixado",
+    "zip_conteudo": [
+      "Tagmar - Ficha do Personagem 3.01 (ficha antiga).zip",
+      "Tagmar - Ficha Manual 3.02 R5.pdf",
+      "Tagmar - Ficha Automatizada 3.02 R6.xlsx"
+    ],
+    "textos": [
+      {
+        "txt": "050 - Ficha do Personagem ~ Tagmar - Ficha Manual 3.02 R5.txt",
+        "paginas": 1,
+        "palavras": 259,
+        "interno": "Tagmar - Ficha Manual 3.02 R5.pdf"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "titulo": "Tabelas de Resolução",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Atualizado! Este arquivo contem as tabelas de resolução utilizadas durantes as partidas de Tagmar",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=59",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Tabelas%20de%20Resolu%C3%A7%C3%A3o%203.0.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "059 - Tabelas de Resolução.pdf",
+    "bytes": 303652,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "059 - Tabelas de Resolução.txt",
+        "paginas": 4,
+        "palavras": 4259
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "titulo": "Guia de Regras Resumidas",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "O Guia de Regras Resumidas é composto apenas das regras para se jogar Tagmar de forma sucinta e direta. Um livro ideal para o jogador iniciante que ainda não sabe como jogar, mas já fez a sua ficha com a ajuda do Mestre ou está usando uma ficha pronta Atualizado para o Tagmar 3 Edição Revisado!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=66",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Guia%20de%20Regras%20Resumido%203.02.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "066 - Guia de Regras Resumidas.pdf",
+    "bytes": 7985492,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "066 - Guia de Regras Resumidas.txt",
+        "paginas": 50,
+        "palavras": 27898
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "titulo": "Kit do Mestre",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Este kit é formado por diversas planilhas e folhas de apoio para o jogo. Inclui o Envelope de Equipamento, Grid de combate, Planilha para controle de EH e EF, Planilha Resumo para Criaturas e PDMs, Tabela Completa de Danos e a nova Tabelas de Resolução 3.0 . Adicionalmente possui também o novo Escudo do Mestre !",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=67",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Kit%20do%20Mestre%20(completo)%20-%203.0.zip",
+    "tipo": "application/x-zip-compressed",
+    "arquivo": "067 - Kit do Mestre.zip",
+    "bytes": 138398657,
+    "status": "baixado",
+    "zip_conteudo": [
+      "Escudo frente.png",
+      "Escudo verso.png",
+      "Tagmar - Envelope de Equipamento.PDF",
+      "Tagmar - Grid.pdf",
+      "Tagmar - Planilha para controle de EH e EF.pdf",
+      "Tagmar - Planilha Resumo para Criaturas e PDMs.xls",
+      "Tagmar - Tabela Completa de Danos.pdf",
+      "Tagmar - Tabelas de Resoluç╞o 3.0.pdf"
+    ],
+    "textos": [
+      {
+        "txt": "067 - Kit do Mestre ~ Tagmar - Envelope de Equipamento.txt",
+        "paginas": 2,
+        "palavras": 132,
+        "interno": "Tagmar - Envelope de Equipamento.PDF"
+      },
+      {
+        "txt": "067 - Kit do Mestre ~ Tagmar - Grid.txt",
+        "paginas": 2,
+        "palavras": 8,
+        "interno": "Tagmar - Grid.pdf"
+      },
+      {
+        "txt": "067 - Kit do Mestre ~ Tagmar - Planilha para controle de EH e EF.txt",
+        "paginas": 1,
+        "palavras": 64,
+        "interno": "Tagmar - Planilha para controle de EH e EF.pdf"
+      },
+      {
+        "txt": "067 - Kit do Mestre ~ Tagmar - Tabela Completa de Danos.txt",
+        "paginas": 1,
+        "palavras": 236,
+        "interno": "Tagmar - Tabela Completa de Danos.pdf"
+      },
+      {
+        "txt": "067 - Kit do Mestre ~ Tagmar - Tabelas de Resoluç╞o 3.0.txt",
+        "paginas": 4,
+        "palavras": 4259,
+        "interno": "Tagmar - Tabelas de Resoluç╞o 3.0.pdf"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "titulo": "Guia Rápido de Criação de Personagens",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Este é um guia com um resumo de tudo que é necessário para criar e evoluir os personagem do Tagmar 3. Recomendado para jogadores e mestres. Atenção: Este livro está sendo substituído por uma nova versão em fev/2026",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=70",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Guia%20R%C3%A1pido%20de%20Cria%C3%A7%C3%A3o%20de%20Personagem.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "070 - Guia Rápido de Criação de Personagens.pdf",
+    "bytes": 2517502,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "070 - Guia Rápido de Criação de Personagens.txt",
+        "paginas": 37,
+        "palavras": 12851
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "titulo": "Novidades do Tagmar 3 Edição Revisada",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Este livro reúne todas as novidades e mudanças feitas nas regras do Tagmar 3 Edição Revisada. Ele é ideal para quem já joga o Tagmar 3 (2018) e deseja só se atualizar para esta mais nova versão do Tagmar. Novo!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=73",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Novidades%20do%20Tagmar%203%20Edi%C3%A7%C3%A3o%20Revisada.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "073 - Novidades do Tagmar 3 Edição Revisada.pdf",
+    "bytes": 9567628,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "073 - Novidades do Tagmar 3 Edição Revisada.txt",
+        "paginas": 49,
+        "palavras": 18210
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "titulo": "App do Tagmar (Android)",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "APP para Android que ajuda mestres e jogadores durante a partida minimizando o uso de consulta aos livros de regras assim como agilizar o rolamento de dados e consulta as tabelas. Esta é a nova versão do APP com muitas novidades e já atualizado para as regras do Tagmar 3 Edição Revisado. Novo!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=74",
+    "url_wiki": null,
+    "status": "pulado"
+  },
+  {
+    "id": 75,
+    "titulo": "Livro dos Arquétipos",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Livro com 24 fichas de personagens prontos, de várias raças e profissões. Ideal para quem está começando a jogar ou para mestres que precisam de personagens estágio 1. Atualizado para o Tagmar 3 Edição Revisado!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=75",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20dos%20Arquetipos.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "075 - Livro dos Arquétipos.pdf",
+    "bytes": 123996303,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "075 - Livro dos Arquétipos.txt",
+        "paginas": 66,
+        "palavras": 30918
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "titulo": "Livro de Regras Complementares",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "O Livro principal do sistema já traz um conjunto bem extenso de regras, mas é comum jogadores e mestres querem ter mais possibilidades. Este livro foi criado para isto! Ele é uma coletânea de regras adicionais que não são opcionais, mas sim regras que complementam o sistema dando mais opções aos jogadores e mestres! Novo!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=76",
+    "url_wiki": null,
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Regras%20Complementares%20-%203.02.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "076 - Livro de Regras Complementares.pdf",
+    "bytes": 11891947,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "076 - Livro de Regras Complementares.txt",
+        "paginas": 99,
+        "palavras": 52878
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "titulo": "Livro de Regras 3 Edição Revisada",
+    "categoria": "R3",
+    "categoria_nome": "Regras",
+    "descricao": "Este é o Livro de Regras do Tagmar 3 edição revisada, ele é uma revisão da versão 3.0, onde as Técnicas de Combate foram reescritas, o texto revisado, e muitas outras pequenas mudanças foram feitas. Novo!",
+    "url_download": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=77",
+    "url_wiki": "https://tagmar.com.br/wiki/Default.aspx?PageName=Livro%20de%20Regras%20Edição%20Revisada",
+    "url_final": "https://tagmar.com.br/downloads/Tagmar%20-%20Livro%20de%20Regras%203.0%20Edi%C3%A7%C3%A3o%20Revisada.pdf",
+    "tipo": "application/pdf",
+    "arquivo": "077 - Livro de Regras 3 Edição Revisada.pdf",
+    "bytes": 35724574,
+    "status": "baixado",
+    "textos": [
+      {
+        "txt": "077 - Livro de Regras 3 Edição Revisada.txt",
+        "paginas": 220,
+        "palavras": 101667
+      }
+    ]
+  }
+]

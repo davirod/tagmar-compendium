@@ -1,0 +1,40 @@
+{
+ "livro": "069",
+ "paginas": [82, 86],
+ "entidades": [
+  {"nome":"Ricutatis","tipo":"divindade","aliases":["A Pena da Vida Morta","O Anfitrião dos Vazios","Pena da Vida Morta","Anfitrião dos Vazios"],"resumo":"Príncipe Infernal da dor da alma, do tormento e da morte da alma, filho de Morrigalti. Cavalheiresco e cruel, recebe as almas que entram no inferno e decide suas torturas; sua corte em Farzelo seduz os recém-chegados antes de esvaziá-los. Considera os vampiros seu maior orgulho, por terem existência vazia como a sua.","campos":{"Domínios":["Dor","Tormento","Agonia","Morte da alma","Tortura"],"Símbolo":"Silhueta humana com braços e pernas presos","Cores":"Roxo","Aparência":"Humano de pele bem branca, cabelos longos, vestido como aristocrata com capa bordada em ouro, sapatos de couro de dragão, lenço branco perfumado na mão esquerda e sorriso cativante","Temperamento":"Educado, culto, delicado, nunca ergue a voz, mas de crueldade sem limite com os subjugados","Seguidores":"Carcereiros, torturadores, carrascos, psicopatas, sádicos","Descendentes":["Vinega"],"Relação com os demais príncipes":"Esconde o ódio por trás da cortesia; gosta de Ekisis pelos elogios; inveja Mocna pela liberdade de destruir","Relação com os deuses":"Inveja mortal de Cruine, que acredita ter usurpado seu cargo e função","Festas":"A Noite dos Perversos (passagem de cada mês, nunca na noite de Cruine)","Doutrinas":["Oprimir","Tiranizar","Levar o sofrimento aos demais"],"Influência política":"Crueldade com presos de guerra e prisioneiros; apagamento da compaixão","Reino":"Primeiro reino infernal"},"paginas":[82,83,84,85]},
+  {"nome":"Cruine","tipo":"divindade","aliases":["Cruine (deusa)"],"resumo":"Divindade de Tagmar cuja função Ricutatis acredita ter sido usurpada por ela; seu dia (Noite de Cruine) é poupado dos ritos de Ricutatis, e o Retorno à Escuridão de Morrigalti cai no Dia de Cruine.","paginas":[84,78]},
+  {"nome":"Vinega","tipo":"personagem","aliases":["Vinega, a dançarina"],"resumo":"Filha de Ricutatis, súcubo de asas de águia e refinada dançarina, a mais bela e mortal de suas filhas e a segunda criatura mais poderosa do reino. Concede a primeira dança aos condenados que chegam; no prefácio toma o corpo de uma iniciada numa Dama de Cobre.","campos":{"Raça":"Súcubo","Cargo":"Dançarina da corte de Ricutatis","Onde está":"Reino de Ricutatis","Aparência":"Súcubo de asas de águia"},"paginas":[83,84]},
+  {"nome":"Noite dos Perversos","tipo":"evento","aliases":["A noite dos perversos"],"resumo":"Celebrada toda passagem de mês (nunca na noite de Cruine): seguidores de Ricutatis oferecem sacrifícios humanos, normalmente jovens virgens, em orgia de sangue e tortura; quem falha é punido.","campos":{"Quando":"Passagem de cada mês, exceto a noite de Cruine"},"paginas":[84]},
+  {"nome":"Culto de Ricutatis","tipo":"organizacao","aliases":["Casa de Ricutatis","Seguidores de Ricutatis"],"resumo":"Culto secreto de torturadores, carcereiros e sádicos, que tortura uma vítima inocente até a morte em suas cerimônias. Templos luxuosos como salões reais que escondem templos de dor; mantos roxos sobre cintos com ganchos de ferro cujas cicatrizes são presentes ao príncipe. Locais profanos: calabouços, salas de tortura, arenas.","campos":{"Líder":"Ricutatis","Sede":"Templos luxuosos dedicados ao sofrimento","Vestimenta":"Mantos roxos com cintos de ganchos de ferro","Doutrinas":["Oprimir","Tiranizar","Levar o sofrimento aos demais"],"Hierarquia":["Comunus Bankdi","Dux Bankdi"]},"paginas":[84,85]},
+  {"nome":"Dama de Cobre","tipo":"item","aliases":["A dama de Cobre","Dama de bronze"],"resumo":"Sarcófago de ferro com rosto de bela mulher em cobre e 29 pontas perfurantes por dentro, usado para tortura e nos rituais de consagração de Comunus Bankdis, em que a filha de Ricutatis, Vinega, pode tomar o corpo de uma iniciada. As pontas são posicionadas para não atingir órgãos, mas às vezes ocorre.","campos":{"Tipo":"Sarcófago de tortura","Poderes":"Tortura; ritual de consagração e possessão por Vinega"},"paginas":[82,85]},
+  {"nome":"Máscara da Infâmia","tipo":"item","aliases":[],"resumo":"Máscara de ferro semelhante a uma gaiola que castiga olhos, nariz, orelhas e língua; seu usuário fica escravizado e sob controle da casa de Ricutatis.","campos":{"Tipo":"Máscara de ferro","Poderes":"Castiga os sentidos e escraviza quem a usa","Maldições":"Controle pela casa de Ricutatis"},"paginas":[85]},
+  {"nome":"Reino de Ricutatis","tipo":"regiao","aliases":["Primeiro Inferno de Ricutatis","primeiro reino infernal"],"resumo":"Primeiro reino infernal, dos perversos. Sua cidade, Farzelo, tem ruas limpas e prédios novos, e os recém-chegados são recebidos por Simonio e levados a uma festa de boas-vindas no palacete de Ricutatis, mas por trás das fachadas ficam calabouços horrendos. Os seres da corte são corteses e o castelo tem jardins de margaridas-vinho, mas o tempo desaparece e a vontade das almas é drenada.","campos":{"Capital":"Farzelo","Governante":"Ricutatis","Habitantes":"Perversos, íncubus, súcubos, corcéis demoníacos","Perigos":"Calabouços de tortura, esgotamento da vontade"},"paginas":[82,83,85]},
+  {"nome":"Vampiro","tipo":"criatura","aliases":["vampiros"],"resumo":"Morto-vivo citado como o que melhor representa a natureza de Ricutatis: existência vazia pela eternidade; são seu maior orgulho.","campos":{"Categoria":"Mortos-vivos"},"paginas":[83]}
+ ],
+ "relacoes": [
+  {"de":"Ricutatis","para":"Príncipes Infernais","tipo":"membro_de"},
+  {"de":"Ricutatis","para":"Reino de Ricutatis","tipo":"governa"},
+  {"de":"Reino de Ricutatis","para":"Plano Infernal","tipo":"fica_em"},
+  {"de":"Farzelo","para":"Reino de Ricutatis","tipo":"capital_de"},
+  {"de":"Farzelo","para":"Reino de Ricutatis","tipo":"fica_em"},
+  {"de":"Ricutatis","para":"Farzelo","tipo":"governa"},
+  {"de":"Simonio","para":"Ricutatis","tipo":"serve_a"},
+  {"de":"Vinega","para":"Ricutatis","tipo":"serve_a"},
+  {"de":"Ricutatis","para":"Vinega","tipo":"criou"},
+  {"de":"Vinega","para":"Reino de Ricutatis","tipo":"habita"},
+  {"de":"Vinega","para":"Súcubo","tipo":"tipo_de"},
+  {"de":"Ricutatis","para":"Cruine","tipo":"inimigo_de"},
+  {"de":"Ricutatis","para":"Ekisis","tipo":"aliado_de"},
+  {"de":"Ricutatis","para":"Mocna","tipo":"inimigo_de"},
+  {"de":"Ricutatis","para":"Vampiro","tipo":"patrono_de"},
+  {"de":"Culto de Ricutatis","para":"Ricutatis","tipo":"cultua"},
+  {"de":"Culto de Ricutatis","para":"Verrogar","tipo":"habita"},
+  {"de":"Culto de Ricutatis","para":"Filanti","tipo":"habita"},
+  {"de":"Dama de Cobre","para":"Culto de Ricutatis","tipo":"pertence_a"},
+  {"de":"Máscara da Infâmia","para":"Culto de Ricutatis","tipo":"pertence_a"},
+  {"de":"Noite dos Perversos","para":"Ricutatis","tipo":"relacionado_a"},
+  {"de":"Noite dos Perversos","para":"Cruine","tipo":"relacionado_a"},
+  {"de":"Retorno à Escuridão","para":"Cruine","tipo":"relacionado_a"}
+ ]
+}

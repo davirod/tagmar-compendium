@@ -1,0 +1,306 @@
+{
+  "livro": "021",
+  "paginas": [277, 285],
+  "entidades": [
+    {
+      "nome": "Fênix Negra",
+      "tipo": "criatura",
+      "aliases": ["Fênix Negras", "Fênices Negras"],
+      "resumo": "Morto-vivo horrendo levantado do corpo recriado de uma fênix por rituais profanos com penas e cinzas de uma Fênix, cuja essência ressuscitadora é corrompida pela energia infernal e vira essência de morte. Tem corpo pútrido de silhueta de fênix, penugem negra, chama negra de aura de morte e buracos como corroídos por vermes; seu odor afasta animais a centenas de metros. Acredita-se criada por magos demonistas para enfrentar os servos dos deuses, pois ataca quem porta algo sagrado ou demonstra apego a um deus. Pode ressurgir do cadáver em 7 dias.",
+      "campos": {
+        "Categoria": "Mortos-Vivos",
+        "Aparência": "Corpo pútrido na silhueta de uma fênix, penugens negras, chama negra, buracos como de vermes",
+        "Comportamento": "Ataca qualquer ser que porte algo sagrado ou demonstre apego a um deus; vaga onde houve eventos profanos ou muitas mortes; guarda esconderijos de necromantes e magos demonistas; intelecto beira a irracionalidade",
+        "Organização": "Solitário",
+        "Habitat": "Mausoléus de magos, ruínas antigas, Campo Branco, Caridrândia",
+        "Estágio": "8",
+        "Energia física (EF)": "9",
+        "Energia heroica (EH)": "136",
+        "Defesa": "L1",
+        "Ataques": "Bicada, Hálito Infernal (uma vez a cada 5 rodadas)",
+        "Habilidades": "Ações Furtivas(9), Usar os Sentidos(9)",
+        "Magias e poderes especiais": "Aura de Morte (a cada 3 rodadas, efeito de Degeneração Física 3, Doenças 5, Putrefação 5, Toque Gélido 6 ou Medo 6); Hálito Infernal; recupera 1 EF a cada dois dias e 7 EH por dia; imune a fogo e a gelo",
+        "Peso e altura": "14 Kg / 0,8 a 1 m / envergadura 2 a 4 m",
+        "Atributos": "INT(-3), AUR(3), CAR(-2), FOR(0), FIS(0), AGI(1), PER(1)",
+        "Pontos fortes": ["Imune a fogo e a gelo", "Regenera e ressurge do cadáver em 7 dias", "Voa"],
+        "Pontos fracos": ["Esconjuração 2 ou maior, ou Quebra de Encantos 10 ritual sobre o corpo, a destrói em definitivo", "Comunica-se telepaticamente só com criadores ou quem a controla"]
+      },
+      "paginas": [277]
+    },
+    {
+      "nome": "Fogo-Fátuo",
+      "tipo": "criatura",
+      "aliases": ["Fogos-Fátuos", "Sussurros", "Fogos-Corredores", "Espíritos de Fogo"],
+      "resumo": "Pequeno globo intangível com aparência de crânio humano flutuante, envolto em aura luminosa azulada ou esverdeada que não emite calor, com zunido baixo e forte odor pútrido. Estudiosos nos arredores de Dartel comprovaram que surge espontaneamente onde há muitos cadáveres, da dispersão de suas auras fundida ao karma da natureza. Habita pântanos, cemitérios e lugares pútridos, em bandos de até uma dúzia, vive sete dias e se alimenta de auras em dissipação; é irracional e oportunista. Sua aura causa confusão mental e, ao morrer, explode em luz ofuscante.",
+      "campos": {
+        "Categoria": "Mortos-Vivos",
+        "Aparência": "Crânio humano flutuante, intangível, envolto em chama azulada ou esverdeada sem calor",
+        "Comportamento": "Vaga sozinho ou em bando sem liderança; ataca primeiro a criatura de maior aura (empate: menor EF); foge se estiver em desvantagem; ataca vivos se faltarem mortos",
+        "Organização": "Grupo Pequeno ou Médio",
+        "Habitat": "Pântanos, Cemitérios e locais com grande concentração de cadáveres",
+        "Estágio": "1",
+        "Energia física (EF)": "0",
+        "Energia heroica (EH)": "5",
+        "Defesa": "L5",
+        "Ataques": "Toque",
+        "Habilidades": "Sensitividade(13), Usar os Sentidos(5)",
+        "Magias e poderes especiais": "Confusão (aura a 2 m, resistência à magia força 4, -1 em testes); Explosão Ofuscante ao morrer (raio de 6 m, cegueira por 4 rodadas, resistência física força 4); faro para auras em dissipação",
+        "Peso e altura": "0 Kg / 0,3 m",
+        "Atributos": "INT(i), AUR(6), CAR(-1), FOR(-3), FIS(0), AGI(5), PER(2)",
+        "Pontos fortes": ["Só magias ou armas mágicas o atingem", "Aura de confusão"],
+        "Pontos fracos": ["Vive apenas sete dias, a menos que se alimente", "Foge quando em desvantagem"],
+        "Tesouro": "Ao morrer deixa resíduo oleoso usado por místicos em elixires de restauração do karma"
+      },
+      "paginas": [278, 279]
+    },
+    {
+      "nome": "Múmia",
+      "tipo": "criatura",
+      "aliases": ["Múmias", "Múmia Guardiã", "Múmia Monarca", "Múmia Astral", "Múmia Verdadeira"],
+      "resumo": "Morto-vivo ligado por ritual macabro a algo em vida, geralmente seus tesouros, com o espírito preso ao plano material enquanto o objeto existir; dizem existir desde o 2º ciclo. A mais comum é a Guardiã, condenada em vida a guardar um tesouro ou local sagrado, muitas vezes um ladrão torturado e enterrado vivo. A Monarca foi rei ou senhor apegado a riquezas, tem poder e inteligência e dezenas de servos. A Astral preparou o corpo para ressuscitar após conhecer o plano astral, barganhando com espíritos poderosos. Toda múmia está ligada a um templo onde fica seu sarcófago, único lugar em que recupera energias.",
+      "campos": {
+        "Categoria": "Mortos-Vivos",
+        "Comportamento": "Sempre sabe onde está seu tesouro e sente o que ocorre em seus domínios; pune exemplarmente ladrões; descansa em sarcófago por treze luas, em época imprevisível",
+        "Organização": "Solitário",
+        "Habitat": "Tumbas Antigas, Velhos Castelos, Masmorras",
+        "Estágio": "Menor (Guardiã) 8; Média (Verdadeira) 12; Maior (Astral) 20",
+        "Energia física (EF)": "34",
+        "Energia heroica (EH)": "Menor 144; Média 216; Maior 360",
+        "Defesa": "Menor M1; Média M2; Maior M3",
+        "Ataques": "Punhos (Menor e Média), Espada (Maior)",
+        "Habilidades": "Menor: Arte(7), Etiqueta(7), Persuasão(7), Usar os Sentidos(9); Média: Arte(11), Etiqueta(11), Persuasão(11), Usar os Sentidos(14); Maior: Arte(19), Etiqueta(19), Persuasão(19), Usar os Sentidos(23)",
+        "Magias e poderes especiais": "Em seus domínios, Monarcas e Astrais usam 4 vezes ao dia Ilusões 9, Pseudomatéria 6, Pseudoconsciência 7, Projeção 10; com corpo físico: Assombração 10, Degeneração Física 7, Doenças 10, Geoanimação 7, Geomanipulação 6, Geoproteção 10, Maldições 10, Medo 4, Obstinação 9, Pesadelo 8. Astrais têm ainda Contatos Mentais 7, Elemental do Ar ou Terra 7, Explosão Mística 8; Guardiãs têm apenas um dos poderes, à escolha do Mestre",
+        "Peso e altura": "150 Kg / 2 m",
+        "Atributos": "Menor: INT(2), AUR(4), CAR(-1), FOR(5), FIS(4), AGI(1), PER(1); Média: INT(3), AUR(4), CAR(-1), FOR(5), FIS(4), AGI(2), PER(2); Maior: INT(4), AUR(4), CAR(-1), FOR(5), FIS(4), AGI(3), PER(3)",
+        "Pontos fortes": ["Difícil de vencer em seus domínios, onde sente tudo", "Localiza qualquer item do tesouro", "Múmia Monarca refaz-se em um mês no sarcófago se destruída"],
+        "Pontos fracos": ["Fogo causa dano de 100%", "Não pode se afastar do domínio por mais de 1 ano e 1 dia, ou vira pó", "Quebra de Encantos no templo (com Maldições 10) bane o espírito ao plano astral", "Se separada definitivamente do tesouro, definha e é destruída em dois meses"],
+        "Variantes": ["Múmia Menor (Guardiã) 8", "Múmia Média (Verdadeira) 12", "Múmia Maior (Astral) 20", "Múmia Monarca"]
+      },
+      "paginas": [279, 280]
+    },
+    {
+      "nome": "Necroarcano",
+      "tipo": "criatura",
+      "aliases": ["Necroarcanos"],
+      "resumo": "Raríssimo morto-vivo: mago necromante de extremo poder que fugiu da morte prendendo a alma ao próprio corpo morto, cessando a decomposição, mas com aparência deplorável. Ganha corpo resistente, mas não pode mais subir de estágio e sua mente degenera: os primeiros 50 anos são normais, entre 51 e 200 torna-se agressivo e autoconfiante, e depois megalômano e psicopata. Mantém as habilidades e poderes de vida (no mínimo mago necromante de estágio 20) e está sempre acompanhado de dezenas de mortos-vivos e demônios.",
+      "campos": {
+        "Categoria": "Mortos-Vivos",
+        "Comportamento": "Degenera com os anos: normal até 50, agressivo de 51 a 200, depois megalômano e psicopata",
+        "Organização": "Solitário",
+        "Habitat": "Qualquer um",
+        "Estágio": "20",
+        "Energia física (EF)": "43",
+        "Energia heroica (EH)": "380",
+        "Defesa": "M4",
+        "Ataques": "Toque Gélido",
+        "Magias e poderes especiais": "Armadura Elemental 1 (duas vezes por dia), Visão Noturna 2 (constante), toque gélido de energias negativas; magias e habilidades de vida a critério do Mestre",
+        "Peso e altura": "240 Kg / 1,4 a 1,9 m",
+        "Atributos": "INT(5), AUR(3), CAR(-3), FOR(0), FIS(5), AGI(4), PER(5)",
+        "Pontos fortes": ["Corpo muito resistente e imortal", "Mantém todos os poderes de mago necromante", "Acompanhado de dezenas de mortos-vivos e demônios"],
+        "Pontos fracos": ["Não pode aumentar de estágio", "Mente degenera com o tempo", "Luz do sol ou Manipulação de Luz 10: resistência física força 20 a cada rodada ou foge"]
+      },
+      "paginas": [281]
+    },
+    {
+      "nome": "Necrodragão",
+      "tipo": "criatura",
+      "aliases": ["Necrodragões", "Necrodragon"],
+      "resumo": "Forma morto-viva de um Dragão, que se supõe existir só nas narrativas dos bardos; segundo estudiosos da Ordem da Noite Eterna, anotações da época do Mais Sábio falam de um único exemplar, Addrarkal Garras de Ébano. Dragão Negro idoso, ela abraçou a morte-vida com ajuda de um necroarcano demonista nas montanhas de Keiss, mas o ritual acelerou seu envelhecimento e a deixou semi-esquelética, com asas mumificadas e órbitas de luz esverdeada. Furiosa, destruiu parte da fortaleza do aliado e fugiu; seu paradeiro é desconhecido. Evita combate direto, usando servos mortos-vivos.",
+      "campos": {
+        "Categoria": "Mortos-Vivos",
+        "Aparência": "Dragão semi-esquelético, partes ósseas expostas e outras mumificadas, escamas de tom acinzentado, órbitas com luz esverdeada",
+        "Comportamento": "Dificilmente combate diretamente, preferindo servos mortos-vivos ou persuasão; busca sempre novas magias necromânticas, demoníacas ou de outros colégios",
+        "Organização": "Solitário",
+        "Habitat": "Cavernas e áreas de concentração mística",
+        "Estágio": "22",
+        "Energia física (EF)": "213",
+        "Energia heroica (EH)": "396",
+        "Defesa": "P3",
+        "Ataques": "Garras (infectam com doença), Mordida, Cauda, Hálito de Ar Espiral",
+        "Habilidades": "Misticismo(19), Negociação(7), Religião(19), Seguir Trilhas(10), Usar os Sentidos(17) / Ataque Oportuno(24), Carga Aérea(25), Carga de Quadrúpede(26)",
+        "Magias e poderes especiais": "Aura de Terror (resistência física força 20 ou Canção do Tormento 10); infecção por garras (resistência física força 18; perde 10 EH por dia, depois 2 EF por dia; cura com Recuperação Física 9); Hálito de ar aquecido com estilhaços de ossos (a cada 8 rodadas); Dreno Profanador (+5 de dano e recupera Karma); Necroanimação 10, Necroconhecimento 10, Controle 10, Criação 10, Esconjuração 10, Putrefação 5, Toque Gélido 6, mais uma a cinco magias de outros colégios",
+        "Peso e altura": "7000 Kg / 4 m / 22 m de comprimento / 25 m de envergadura",
+        "Atributos": "INT(4), AUR(5), CAR(-3), FOR(13), FIS(4), AGI(3), PER(2)",
+        "Pontos fortes": ["Imune a armas normais e a magias que afetem mente e sentidos", "Voa", "Servos mortos-vivos numerosos", "Sem as restrições dos necroarcanos (luz solar, estagnação, degeneração mental)"],
+        "Pontos fracos": "Só armas mágicas ou magias a ferem"
+      },
+      "paginas": [282, 283]
+    },
+    {
+      "nome": "Reanimado",
+      "tipo": "criatura",
+      "aliases": ["Reanimados", "Reanimado Menor", "Reanimado Maior", "Reanimados Menores"],
+      "resumo": "Seres com aparência de cadáveres bem conservados, pele esverdeada ou azulada, olhos sem pupilas e movimentos lentos e pesados. Supõe-se criados por demonistas da seita, mas o processo é desconhecido; poucos existem, a maioria já destruída. Usam armas e armaduras e nunca recuam. A luz do sol os deixa mais lentos (velocidade base 10) e elimina sua EH. O Reanimado Maior parece mais forte ou orgulhoso, tem olhos de tênue brilho amarelo, usa cota de malha completa e uma entre espada, machado de guerra ou montante.",
+      "campos": {
+        "Categoria": "Mortos-Vivos",
+        "Organização": "Grupo Médio",
+        "Habitat": "Qualquer um",
+        "Estágio": "Menor 1; Maior 5",
+        "Energia física (EF)": "Menor 20; Maior 24",
+        "Energia heroica (EH)": "Menor 9; Maior 45",
+        "Defesa": "Menor M1; Maior P0",
+        "Ataques": "Menor: Lança leve; Maior: Espada, Machado de Guerra (com uma mão) ou Montante",
+        "Habilidades": "Menor: Escalar Superfícies(3), Usar os Sentidos(3); Maior: Escalar Superfícies(7), Liderança(3), Montar Animais(7), Usar os Sentidos(6)",
+        "Magias e poderes especiais": "Reanimado Maior: Covardia 3, uma vez por dia",
+        "Peso e altura": "Menor 56 Kg / 1,5 a 2,08 m; Maior 81 Kg / 1,5 a 2,08 m",
+        "Atributos": "Menor: INT(-1), AUR(0), CAR(-2), FOR(1), FIS(2), AGI(1), PER(1); Maior: INT(0), AUR(0), CAR(-2), FOR(2), FIS(2), AGI(0), PER(1)",
+        "Pontos fortes": "Nunca recuam do combate",
+        "Pontos fracos": "Luz do sol os torna mais lentos (velocidade base 10) e elimina sua EH",
+        "Variantes": ["Reanimado Menor (1)", "Reanimado Maior (5)"]
+      },
+      "paginas": [284]
+    },
+    {
+      "nome": "Sombra Maior",
+      "tipo": "criatura",
+      "aliases": ["Sombras Maiores"],
+      "resumo": "Líder das comunidades de sombras menores. Basicamente igual às menores, mas sua forma material tem asas de morcego que permitem voar, e pode assumir forma sólida à vontade e sem limite de tempo. Controla o tesouro das sombras menores e possui vários tesouros pessoais.",
+      "campos": {
+        "Categoria": "Mortos-Vivos",
+        "Aparência": "Como as sombras menores, com asas semelhantes às de morcego na forma material",
+        "Organização": "Grupo Médio",
+        "Habitat": "Lugares escuros",
+        "Estágio": "7",
+        "Energia física (EF)": "22",
+        "Energia heroica (EH)": "49",
+        "Defesa": "L4",
+        "Ataques": "Toque",
+        "Habilidades": "Ações Furtivas(14), Liderança(3)",
+        "Magias e poderes especiais": "Medo 6, Escuridão 7, Covardia 4",
+        "Peso e altura": "81 Kg",
+        "Atributos": "INT(0), AUR(2), CAR(-3), FOR(0), FIS(0), AGI(4), PER(2)",
+        "Pontos fortes": ["Imune a armas normais", "Voa", "Assume forma sólida à vontade sem limite de tempo", "Não teme a luz mágica"],
+        "Pontos fracos": "Luz solar causa 3 pontos de dano na EF por rodada de exposição",
+        "Tesouro": "Controla o tesouro das sombras menores e possui vários tesouros pessoais"
+      },
+      "paginas": [285]
+    },
+    {
+      "nome": "Fênix",
+      "tipo": "criatura",
+      "aliases": ["Fênix"],
+      "resumo": "Ave cujas penas e cinzas são usadas nos rituais que criam a Fênix Negra; sua essência original é ressuscitadora e, segundo uma tese, uma nova fênix poderia surgir das cinzas purificadas de uma Fênix Negra.",
+      "campos": {},
+      "paginas": [277]
+    },
+    {
+      "nome": "Addrarkal Garras de Ébano",
+      "tipo": "personagem",
+      "aliases": ["Addrarkal"],
+      "resumo": "Dragão Negro fêmea, antes Dragão do Gelo, que se aliou à Seita na guerra e, inconformada com a imortalidade concedida por Cruine aos Dragões Imperiais Dourados, tornou-se o único Necrodragão conhecido. Seu paradeiro é desconhecido; rumores dizem que tenta reproduzir o ritual para converter novos dragões usando uma rede de agentes não mortos.",
+      "campos": {
+        "Raça": "Dragão Negro (antes Dragão do Gelo)",
+        "Objetivos": "Fugir da morte; reproduzir o ritual para converter novos dragões",
+        "Onde está": "Paradeiro desconhecido"
+      },
+      "paginas": [282, 283]
+    },
+    {
+      "nome": "Rikutatis",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Entidade demoníaca de quem Addrarkal recebeu poderes ao se tornar Dragão Negro; o texto fala de um príncipe demônio aliado dos Dragões do Gelo.",
+      "campos": { "Alinhamento": "Demoníaco" },
+      "paginas": [282]
+    },
+    {
+      "nome": "Dragão Negro",
+      "tipo": "criatura",
+      "aliases": ["Dragões Negros"],
+      "resumo": "Versão corrupta e depravada dos Dragões do Gelo, surgida da aliança de alguns deles com um príncipe demônio durante a guerra da Seita, em vingança contra o panteão divino de Tagmar.",
+      "campos": {},
+      "paginas": [282]
+    },
+    {
+      "nome": "Dragão do Gelo",
+      "tipo": "criatura",
+      "aliases": ["Dragões do Gelo", "Dragão de Gelo", "Dragões de Gelo"],
+      "resumo": "Dragão nobre, alguns dos quais se aliaram a um príncipe demônio na guerra da Seita e se tornaram Dragões Negros.",
+      "campos": {},
+      "paginas": [282]
+    },
+    {
+      "nome": "Dragão Imperial Dourado",
+      "tipo": "criatura",
+      "aliases": ["Dragões Imperiais Dourados"],
+      "resumo": "Dragão que recebeu de Cruine a bênção da imortalidade.",
+      "campos": {},
+      "paginas": [282]
+    },
+    {
+      "nome": "Ordem da Noite Eterna",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Ordem de estudiosos que cita anotações da época do Mais Sábio sobre a existência de um único Necrodragão.",
+      "campos": {},
+      "paginas": [282]
+    },
+    {
+      "nome": "Keiss",
+      "tipo": "regiao",
+      "aliases": ["montanhas de Keiss"],
+      "resumo": "Montanhas em Filanti, onde um poderoso necroarcano demonista ajudou Addrarkal a se tornar Necrodragão.",
+      "campos": { "Terreno": "Montanhas" },
+      "paginas": [282]
+    },
+    {
+      "nome": "Filanti",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "Reino onde ficam as montanhas de Keiss.",
+      "campos": {},
+      "paginas": [282]
+    },
+    {
+      "nome": "Caridrândia",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Local citado como habitat da Fênix Negra.",
+      "campos": {},
+      "paginas": [277]
+    },
+    {
+      "nome": "Dartel",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Lugar em cujos arredores estudiosos comprovaram a formação espontânea do Fogo-Fátuo.",
+      "campos": {},
+      "paginas": [278]
+    },
+    {
+      "nome": "Lar",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Lugar cujos eruditos têm uma tese sobre purificar a Fênix Negra pelo fogo e lançar Ressurreição sobre as cinzas.",
+      "campos": {},
+      "paginas": [277]
+    }
+  ],
+  "relacoes": [
+    { "de": "Fênix Negra", "para": "Mortos-Vivos", "tipo": "tipo_de" },
+    { "de": "Fogo-Fátuo", "para": "Mortos-Vivos", "tipo": "tipo_de" },
+    { "de": "Múmia", "para": "Mortos-Vivos", "tipo": "tipo_de" },
+    { "de": "Necroarcano", "para": "Mortos-Vivos", "tipo": "tipo_de" },
+    { "de": "Necrodragão", "para": "Mortos-Vivos", "tipo": "tipo_de" },
+    { "de": "Reanimado", "para": "Mortos-Vivos", "tipo": "tipo_de" },
+    { "de": "Sombra Maior", "para": "Mortos-Vivos", "tipo": "tipo_de" },
+    { "de": "Fênix Negra", "para": "Fênix", "tipo": "originario_de" },
+    { "de": "Fênix Negra", "para": "Campo Branco", "tipo": "habita" },
+    { "de": "Fênix Negra", "para": "Caridrândia", "tipo": "habita" },
+    { "de": "Fênix Negra", "para": "Lar", "tipo": "relacionado_a" },
+    { "de": "Fogo-Fátuo", "para": "Pântanos", "tipo": "habita" },
+    { "de": "Fogo-Fátuo", "para": "Dartel", "tipo": "relacionado_a" },
+    { "de": "Fogo-Fátuo", "para": "Mangues", "tipo": "relacionado_a" },
+    { "de": "Necrodragão", "para": "Addrarkal Garras de Ébano", "tipo": "relacionado_a" },
+    { "de": "Addrarkal Garras de Ébano", "para": "Dragão Negro", "tipo": "membro_de" },
+    { "de": "Addrarkal Garras de Ébano", "para": "Rikutatis", "tipo": "serve_a" },
+    { "de": "Addrarkal Garras de Ébano", "para": "Seita Bankdi", "tipo": "membro_de" },
+    { "de": "Dragão Negro", "para": "Dragão do Gelo", "tipo": "originario_de" },
+    { "de": "Dragão do Gelo", "para": "Rikutatis", "tipo": "aliado_de" },
+    { "de": "Cruine", "para": "Dragão Imperial Dourado", "tipo": "patrono_de" },
+    { "de": "Keiss", "para": "Filanti", "tipo": "fica_em" },
+    { "de": "Ordem da Noite Eterna", "para": "Necrodragão", "tipo": "relacionado_a" },
+    { "de": "Sombra Maior", "para": "Sombra Menor", "tipo": "lidera" },
+    { "de": "Necrodragão", "para": "Cavaleiro Estígeo", "tipo": "relacionado_a" }
+  ]
+}

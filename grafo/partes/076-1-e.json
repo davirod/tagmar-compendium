@@ -1,0 +1,448 @@
+{
+ "livro": "076",
+ "paginas": [
+  53,
+  58
+ ],
+ "entidades": [
+  {
+   "nome": "Clima e Terreno (Combate)",
+   "tipo": "regra",
+   "aliases": [
+    "Clima e Terreno",
+    "Terrenos",
+    "Climas"
+   ],
+   "resumo": "Regra de combate: cada tipo de terreno e clima dá vantagens e desvantagens, e seus modificadores são cumulativos entre si e com quaisquer outros. Afetam principalmente combatentes montados, ataques à distância e, em precipitação, todos os combatentes.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Terrenos: plano com pouca ou sem vegetação: sem modificador; plano com vegetação abundante: montados -2; plano com vegetação densa: montados -4, ataques à distância -2; irregular com pouca ou sem vegetação: montados -2; irregular com vegetação abundante: montados -4, distância -2; irregular com vegetação densa: combate montado impossível, distância -4; pantanoso: impossível ataque de Carga ou montado; desértico: montados -2; navegando: combate montado impossível, à distância -2; dentro da água: combate à distância e montado impossíveis, corpo a corpo só com armas de perfuração, -4 nos ataques. Climas: poucos ventos e sem precipitação: sem modificador; vento forte: -2 em ataques à distância; precipitação leve (chuva ou neve): -2 para todos; precipitação pesada (granizo): -4 para todos; precipitação com ventos fortes (nevascas, tempestades): combate à distância impossível e -4 para todos."
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "EH em Criaturas Incorpóreas",
+   "tipo": "regra",
+   "aliases": [
+    "Energia Heroica de incorpóreos"
+   ],
+   "resumo": "Para seres sem vida e vigor, sem EF (como um fantasma), a EH traduz sua vontade de permanecer e sua consciência. Não é a capacidade de evitar dano profundo, mas a resistência do ser a manter-se coeso no plano. Exemplo: um homem vingativo morto em seu castelo cuja força de vontade e desejo de vingança se tornam a EH do fantasma que o mantém no plano material.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Moral",
+   "tipo": "regra",
+   "aliases": [
+    "Teste de Moral",
+    "Moral – Como e quando fazer o teste"
+   ],
+   "resumo": "A moral mede coragem, experiência, lealdade e orgulho de uma criatura e é um número que indica a coluna básica de resolução para determinar se personagens ou monstros fogem. O teste só se aplica a Personagens do Mestre, não aos personagens dos jogadores. É exigido quando um evento pode provocar deserção (chegada de novo pelotão, medo mágico ou não), quando a criatura está em clara desvantagem ou ferida, e obrigatoriamente no primeiro dano recebido na Energia Física.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "Teste na coluna igual à Moral da criatura; a dificuldade vem da situação e é ajustada por modificadores. Sucesso: mantém a posição; falha: abandona a posição e provavelmente foge ou se rende. Em testes resistidos contra intimidação o mecanismo é outro (técnica Intimidação). Qualquer criatura inteligente em desvantagem foge de combate desnecessário; testa-se moral quando a criatura precisa da vitória (fome, território). Criaturas orgulhosas lutam até o limite: teste normal em qualquer situação não extrema.",
+    "Valores": "Rotineiro: perdas leves (menos de 5% fora de combate), inimigo claramente inferior e/ou EF completa e EH presente. Fácil: perdas médias (5% a 20%) e/ou EF completa. Médio: perdas médias, inimigo superior e/ou EF pouco afetada. Difícil: perdas pesadas (20% a 50%), inimigo igual ou superior e/ou EF pela metade. Muito Difícil: perdas pesadas, inimigo claramente superior e/ou menos de ¼ da EF. Absurdo: sendo esmagado (mais de 50% de perdas), sem chance de vitória e/ou quase caindo. Modificadores: inimigo odiado -2 níveis; defendendo território natal ou covil -1; rendição é morte certa -3; personagem famoso com 5 ou mais estágios acima da moral da tropa -1 nível por 6 estágios de diferença (só o de nível mais alto); desmotivado +1; já derrotado pelo mesmo adversário +1; faminto, doente ou fatigado +1; líder morto +2.",
+    "Exemplo": "Férs (estágio 8, 400 soldados de estágio 2) ataca Línim, defendida por 150 soldados de estágio 1 sob Olam (6º estágio) com o herói Pol (13º): teste fácil para Férs; para Olam, difícil -1 (território) -2 (herói) = rotineiro."
+   },
+   "paginas": [
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "nome": "Alternativas ao Manusear Armas",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Regras de uso alternativo de armas corpo a corpo (as armas de combate à distância não se beneficiam): usar o total na arma como habilidade, empunhar armas de uma mão com as duas e empunhar armas de duas mãos com apenas uma.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Tipos": [
+     "Usando o Total em uma Arma Como Habilidade",
+     "Empunhar Armas de Uma Mão Utilizando as Duas",
+     "Empunhar Armas de Duas Mãos Utilizando Apenas Uma"
+    ]
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Usando o Total em uma Arma Como Habilidade",
+   "tipo": "regra",
+   "aliases": [
+    "total em arma como habilidade",
+    "desarmar adversário"
+   ],
+   "resumo": "As habilidades de combate podem ser usadas em situações não conflituosas: acertar um alvo com flecha, apagar uma chama sem tocar a vela, fazer malabarismo com um montante. Também serve para desarmar um adversário, arrancando a arma de suas mãos. Usa-se a regra normal de habilidades, sendo o total do personagem seu total na arma.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Rotineiro: arremessar um punhal numa porta a 5 m. Fácil: acertar um alvo a 20 m com flecha. Médio: acertar perto do centro do alvo com flecha. Muito difícil: desarmar quem está com EH zero ou sem EH (de peso e tamanho parecido). Absurdo: desarmar um oponente que ainda tem EH."
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Empunhar Armas de Uma Mão Utilizando as Duas",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "A critério do mestre, armas de uma mão da categoria média podem ser empunhadas com as duas mãos. Se a raça permitiria usá-las com uma mão, ao usar duas a força mínima cai 1 ponto e o bônus contra armaduras pesadas (o P dos modificadores LMP) aumenta 1.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Força mínima -1; modificador P +1. Exemplo: Foler, elfo bardo Força 0 com pontos em CmE, usa uma espada com as duas mãos: força mínima 0 e modificadores LMP 3|0|-2."
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Empunhar Armas de Duas Mãos Utilizando Apenas Uma",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Personagens muito fortes podem usar armas de duas mãos com uma só mão, aproveitando escudo ou a mão livre, se a Força for pelo menos 2 pontos acima do mínimo da tabela. O modificador contra defesas da arma sofre -3 e o acréscimo da Força ao dano é reduzido em 1.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Requisito: Força mínima +2. Modificadores LMP -3. Dano: Força -1. Exemplo: Turro, Força 4, com espada montante (L/M/P 2/6/7 → -1/3/4) soma só 3 de força; danos 10/16/22/28 viram 9/15/21/27."
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Manusear Armadilhas",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Habilidade de construir, detectar, desativar e desmontar armadilhas, auxiliada por outras habilidades conforme o tipo de armadilha.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    35
+   ]
+  },
+  {
+   "nome": "Sobrevivência",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Habilidade usada, entre outras coisas, para coletar materiais de armadilhas e reconhecer locais e recursos na natureza.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "nome": "Quebra de Encantos",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Magia usada para anular a magia contida em armadilhas mágicas, contra a força de ataque correspondente ao nível do efeito.",
+   "campos": {},
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Anulação Mística",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Magia que impede magias numa área e que pode desativar temporariamente armadilhas mágicas; é usada também para encantar arapucas de masmorra.",
+   "campos": {},
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Caracterizações",
+   "tipo": "regra",
+   "aliases": [
+    "Caracterização"
+   ],
+   "resumo": "Características que diferenciam um personagem dos demais, concedendo capacidades ou incapacidades únicas. Cada uma deve ter a ver com as condições, circunstâncias e antecedentes da história do personagem. Podem ser positivas (vantagens) ou negativas (desvantagens) e são agrupadas em seis tipos: fé, origem, físicas, personalidade, sociais e histórico. O mestre deve exigir uma história consistente para as escolhidas e negar as que não fizerem sentido.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "☆ marca Caracterizações Iniciais, que só podem ser obtidas na criação. Ⓤ marca Caracterizações Muito Raras: é proibido mais de um personagem do mesmo grupo possuí-las.",
+    "Tipos": [
+     "Caracterizações de Fé",
+     "Caracterizações de Origem",
+     "Caracterizações Físicas",
+     "Caracterizações de Personalidade",
+     "Caracterizações Sociais",
+     "Caracterizações de Histórico"
+    ]
+   },
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Caracterizações de Fé",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Caracterizações que modificam como o karma divino atua sobre o personagem, sacerdote ou não, e que indicam um personagem mais ou menos fiel. A fé nos 13 deuses do panteão tagmariano é difundida em todo o continente, mesmo entre quem não é devoto fiel. Quem duvida dos deuses é visto com desconfiança porque há um século uma horda de demonistas governou a maior parte do continente de modo tirano.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Tabela: Fé: Ateu -4, Fiel 1. Relação com os deuses: Perseguição divina -2, Proteção dos deuses 3, Deus(a) patrono/matrona 4.",
+    "Caracterizações": [
+     "Ateu",
+     "Fiel",
+     "Perseguição Divina",
+     "Deus Patrono",
+     "Proteção dos Deuses"
+    ]
+   },
+   "paginas": [
+    57,
+    58
+   ]
+  },
+  {
+   "nome": "Ateu",
+   "tipo": "regra",
+   "aliases": [
+    "Fé -4"
+   ],
+   "resumo": "Caracterização de fé negativa: o personagem não crê em nenhum deus e se recusa a acreditar mesmo diante de milagres, tratando-os como truque ou acaso. Os deuses impedem que qualquer magia divina o beneficie. É muito malvista: um ateu descoberto pode ser queimado como demonista, especialmente na Levânia e em Verrogar. Impede que qualquer outra caracterização de fé aja sobre ele.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "-4 pontos"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Fiel",
+   "tipo": "regra",
+   "aliases": [
+    "Fé 1"
+   ],
+   "resumo": "Caracterização de fé positiva: indivíduo que eleva sua fé acima dos comuns e ora com mais fé a uma divindade. Recupera 1 ponto a mais de EF quando alvo de magia de cura de sacerdote de seu deus; quando a magia recupera EH, +1 ponto de cura por nível da magia. É preciso seguir as doutrinas com rigor razoável, e pode-se ser fiel a mais de um deus seguindo as doutrinas de todos.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "1 ponto; +1 EF curada; +1 EH por nível da magia"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Perseguição Divina",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Um deus adquiriu antipatia pelo personagem. Eventos ligados às áreas de influência do deus quase sempre o prejudicam, uma vez por sessão e de preferência em momento crítico: falha automática em habilidade ligada ao deus (sedução para Lena, ataque para Blator, persuasão para Cambu) ou prejuízos (plantações destruídas por Sevides, cavalo que o derruba por Maira, soldados que desertam por Selimom). Sacerdotes do deus sentem animosidade instintiva.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "-2 pontos"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Deus Patrono",
+   "tipo": "regra",
+   "aliases": [
+    "Deusa Matrona",
+    "Deus(a) patrono/matrona"
+   ],
+   "resumo": "O personagem é benquisto por um ou mais deuses. Sacerdotes percebem a conexão e ele recebe +4 em Primeira Impressão contra sacerdotes de seu patrono. Uma vez por aventura, a critério do mestre, recebe uma graça simples da divindade (o mestre decide quando e como; orar não adianta). Deve viver as doutrinas como um sacerdote ou perde os benefícios até ser perdoado, talvez por missão sagrada.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "4 pontos; +3 pontos adicionais para cada deus ou deusa; +4 em Primeira Impressão contra sacerdotes do patrono"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Proteção dos Deuses",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Caracterização inicial (☆) e muito rara (Ⓤ). Raros nascem sob a proteção dos deuses, com intervenção salvadora quando a vida está em risco por causa nobre ou ato valoroso: ao sofrer acerto crítico ou ter a EF reduzida abaixo de zero, o personagem pode usar sua EH para evitar o dano (o crítico conta como 100% na EH, sem efeito especial). Exige EH maior que 0 e funciona 1 vez ao dia.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "3 pontos; 1 vez ao dia"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Cataclismo",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Tempo nebuloso em que os deuses surgiram sobre o mundo e demonstraram seu poder diretamente aos seus filhos; hoje só raríssimos elfos o presenciaram.",
+   "campos": {},
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Lena",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade do panteão tagmariano, citada como relacionada à sedução.",
+   "campos": {},
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Cambu",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade do panteão tagmariano, citada como relacionada à persuasão.",
+   "campos": {},
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade do panteão tagmariano, citada como relacionada a montarias (cavalo que derruba o cavaleiro).",
+   "campos": {},
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [
+    "Selimon"
+   ],
+   "resumo": "Divindade do panteão tagmariano, citada como relacionada a soldados e lealdade (soldados que desertam).",
+   "campos": {},
+   "paginas": [
+    58
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Clima e Terreno (Combate)",
+   "para": "Moral",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "EH em Criaturas Incorpóreas",
+   "para": "Moral",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Usando o Total em uma Arma Como Habilidade",
+   "para": "Alternativas ao Manusear Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Empunhar Armas de Uma Mão Utilizando as Duas",
+   "para": "Alternativas ao Manusear Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Empunhar Armas de Duas Mãos Utilizando Apenas Uma",
+   "para": "Alternativas ao Manusear Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Empunhar Armas de Duas Mãos Utilizando Apenas Uma",
+   "para": "Força",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Caracterizações de Fé",
+   "para": "Caracterizações",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ateu",
+   "para": "Caracterizações de Fé",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Fiel",
+   "para": "Caracterizações de Fé",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Perseguição Divina",
+   "para": "Caracterizações de Fé",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Deus Patrono",
+   "para": "Caracterizações de Fé",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Proteção dos Deuses",
+   "para": "Caracterizações de Fé",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Deus Patrono",
+   "para": "Primeira Impressão",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ateu",
+   "para": "Levânia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ateu",
+   "para": "Verrogar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Perseguição Divina",
+   "para": "Lena",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Perseguição Divina",
+   "para": "Blator",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Perseguição Divina",
+   "para": "Cambu",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Perseguição Divina",
+   "para": "Sevides",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Perseguição Divina",
+   "para": "Maira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Perseguição Divina",
+   "para": "Selimom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Caracterizações de Fé",
+   "para": "Cataclismo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Proteção dos Deuses",
+   "para": "Caracterizações de Fé",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

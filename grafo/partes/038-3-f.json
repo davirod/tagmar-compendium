@@ -1,0 +1,747 @@
+{
+ "livro": "038",
+ "paginas": [
+  165,
+  173
+ ],
+ "entidades": [
+  {
+   "nome": "Bestial",
+   "tipo": "raca",
+   "aliases": [
+    "Bestiais",
+    "bestiais",
+    "bestial"
+   ],
+   "resumo": "Antigos humanos transformados pelos Reis Feiticeiros em guerreiros bestiais, criados a partir de escravos e tropas e alimentados com restos de tessaldarianos mortos. Instáveis e selvagens, tornaram-se menos selvagens quando livres e hoje formam uma sociedade tribal igualitária, com olfato apurado e forte laço com a natureza. Ocupam a província de Hermíria, dada pelos tessaldarianos, e odeiam o Império Aktar e os Crinsom, que os escravizam.",
+   "campos": {
+    "Aparência": "Mais feras do que homens",
+    "Temperamento": "Ariscos, desconfiados, leais à família; o olfato é o principal sentido",
+    "Pontos fortes": "Força, olfato que não se deixa enganar por disfarces comuns",
+    "Onde vive": "Província de Hermíria e tribos espalhadas",
+    "Língua": "Falam tessaldariano e a língua do antigo captor; poucos velhos falam a língua original humana",
+    "Religião": "Grande caminho da vida; Culto da Lua",
+    "Rumores": "Doença 'A fúria de Crezir' no extremo norte transforma os mordidos em feras; boatos de Arenas da Morte."
+   },
+   "paginas": [
+    164,
+    165,
+    166,
+    167
+   ]
+  },
+  {
+   "nome": "Província de Hermíria",
+   "tipo": "reino",
+   "aliases": [
+    "Hermiria",
+    "Província Hermiria",
+    "colônia tessaldariana",
+    "reino bestial"
+   ],
+   "resumo": "Ilhas ao norte da península de Tessaldar, na entrada da Baía de Tessaldar, único reino de bestiais no Império, dado pelos tessaldarianos aos bestiais como recompensa pela guerra contra o ciclo arcondi. Tem vegetação tropical, paredões rochosos que a defendem de piratas, e senadores eleitos que representam os bestiais no senado tessaldariano. Tem apenas três cidades; as demais aldeias são simples e quase bárbaras.",
+   "campos": {
+    "Capital": "Chajura",
+    "Governo": "Cada cidade tem um regente eleito pela aristocracia por 10 anos; cada tribo, um chefe escolhido pelos anciões",
+    "Governante": "Argam (Chajura)",
+    "Raças": "Bestiais",
+    "Religião": "Grande caminho da vida; Culto da Lua",
+    "Economia": "Especiarias vendidas aos tessaldarianos (tributo de 20% às famílias aristocráticas), pescado e lesmamarinha, minas de pedra de Toorinia",
+    "Clima": "Ameno, em torno de 25 graus, chuvas bem distribuídas, mais fortes no inverno",
+    "Terreno": "Ilhas rochosas, difíceis para cultivo e armazenar água, com floresta tropical",
+    "Perigos": "Pirataria nos mares próximos"
+   },
+   "paginas": [
+    166,
+    167,
+    171
+   ]
+  },
+  {
+   "nome": "Baía de Tessaldar",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Baía junto à península de Tessaldar, em cuja entrada ficam as ilhas de Hermíria.",
+   "campos": {},
+   "paginas": [
+    166
+   ]
+  },
+  {
+   "nome": "Chajura",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital do reino bestial, na ilha central de Hermíria e sede do poder político. Atrai jovens bestiais por oportunidades, em especial a crescente esquadra de guerra contra a pirataria.",
+   "campos": {
+    "Reino": "Província de Hermíria",
+    "Governante": "Argam",
+    "Conhecida por": "Esquadra de guerra"
+   },
+   "paginas": [
+    166,
+    171
+   ]
+  },
+  {
+   "nome": "Tarruna",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade dos odores e sabores de Hermíria: o cheiro das especiarias sente-se a quilômetros; tem um dos portos mais movimentados e uma das plantações mais vastas.",
+   "campos": {
+    "Reino": "Província de Hermíria",
+    "Governante": "Chaalvam",
+    "Conhecida por": "Especiarias e porto"
+   },
+   "paginas": [
+    171
+   ]
+  },
+  {
+   "nome": "Balmaria",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de Hermíria que mistura as outras duas: uma aristocracia crescente arregimenta tribos para a coleta de especiarias e o trabalho nas minas de pedra de Toorinia. Sede da Casa de Especiarias de Baalbar.",
+   "campos": {
+    "Reino": "Província de Hermíria"
+   },
+   "paginas": [
+    171,
+    172
+   ]
+  },
+  {
+   "nome": "Toorinia",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região de minas de pedra, cujo controle ampliou a influência de Baalbar.",
+   "campos": {
+    "Terreno": "Minas de pedra"
+   },
+   "paginas": [
+    171,
+    172
+   ]
+  },
+  {
+   "nome": "Argam",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder de Chajura, como o pai e o avô; ninguém nega os serviços de sua família ao reino. Sem descendentes e envelhecido, a sucessão é incógnita; aristocratas dizem desejar a vaga.",
+   "campos": {
+    "Raça": "Bestial",
+    "Cargo": "Líder de Chajura",
+    "Onde está": "Chajura"
+   },
+   "paginas": [
+    172
+   ]
+  },
+  {
+   "nome": "Caêm",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Bestial velho, de língua afiada, cicatriz nas costas e sem a mão esquerda; melhor amigo de Argam, comanda uma das maiores esquadras e é responsável pela segurança de Chajura. Comandantes tessaldarianos o respeitam.",
+   "campos": {
+    "Raça": "Bestial",
+    "Cargo": "Capitão, responsável pela segurança de Chajura",
+    "Onde está": "Chajura"
+   },
+   "paginas": [
+    172
+   ]
+  },
+  {
+   "nome": "Chaalvam",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder local de Tarruna, ambicioso e sem escrúpulos, uma das figuras mais perigosas. Dizem que é dono das grandes casas de especiarias que compram ervas das aldeias a preços baixos e as revendem aos tessaldarianos, embora nada seja comprovado.",
+   "campos": {
+    "Raça": "Bestial",
+    "Cargo": "Líder local de Tarruna",
+    "Onde está": "Tarruna",
+    "Objetivos": "Tornar Tarruna a cidade mais poderosa do reino"
+   },
+   "paginas": [
+    171
+   ]
+  },
+  {
+   "nome": "Narrani",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Respeitada líder local na região de Tarruna, assumiu a causa do pai Zhirar, defendendo a liberdade das aldeias e dos preços das especiarias contra o controle de Chaalvam.",
+   "campos": {
+    "Raça": "Bestial",
+    "Cargo": "Líder local",
+    "Onde está": "Região de Tarruna"
+   },
+   "paginas": [
+    171
+   ]
+  },
+  {
+   "nome": "Zhirar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Pai de Narrani, defensor da autonomia das aldeias; muitos afirmam que sua morte foi encomendada pelos donos das Casas de Especiarias.",
+   "campos": {
+    "Raça": "Bestial",
+    "Cargo": "Antigo líder local"
+   },
+   "paginas": [
+    171
+   ]
+  },
+  {
+   "nome": "Gornir",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos mais poderosos donos da Casa de Especiarias, temido por mutilar opositores, mas covarde, vive cercado de guardas e capangas. Teme somente Chaalvam. Incomoda-se com Baalbar, que quebrou sua quase exclusividade de vendas aos tessaldarianos.",
+   "campos": {
+    "Raça": "Bestial",
+    "Cargo": "Dono da Casa de Especiarias de Gornir"
+   },
+   "paginas": [
+    172
+   ]
+  },
+  {
+   "nome": "Baalbar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Nascido entre fazendeiros humildes, ascendeu como atravessador entre fazendeiros e tessaldarianos e fundou em dez anos a mais importante Casa de Especiarias de Balmaria. O controle das minas de Toorinia ampliou sua influência.",
+   "campos": {
+    "Raça": "Bestial",
+    "Cargo": "Dono da Casa de Especiarias de Baalbar",
+    "Onde está": "Balmaria"
+   },
+   "paginas": [
+    172
+   ]
+  },
+  {
+   "nome": "Casa de Especiarias de Gornir",
+   "tipo": "organizacao",
+   "aliases": [
+    "Casa de Gornir"
+   ],
+   "resumo": "Casa de Especiarias de Gornir, que dominava a venda de especiarias aos tessaldarianos e agora disputa as rotas com a de Baalbar.",
+   "campos": {
+    "Líder": "Gornir"
+   },
+   "paginas": [
+    172,
+    173
+   ]
+  },
+  {
+   "nome": "Casa de Especiarias de Baalbar",
+   "tipo": "organizacao",
+   "aliases": [
+    "Casa de Baalbar"
+   ],
+   "resumo": "Casa de Especiarias mais importante de Balmaria; os fazendeiros passaram a lhe vender por preço melhor, fugindo dos capangas de Gornir.",
+   "campos": {
+    "Sede": "Balmaria",
+    "Líder": "Baalbar"
+   },
+   "paginas": [
+    172,
+    173
+   ]
+  },
+  {
+   "nome": "Guerra das Especiarias",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Conflito velado entre as Casas de Gornir e de Baalbar pelo controle das rotas de especiarias, com pequenos confrontos entre mercadores e saques a navios; as casas recrutam guardas e guerreiros.",
+   "campos": {
+    "Onde": "Hermíria",
+    "Quando": "Em curso"
+   },
+   "paginas": [
+    173
+   ]
+  },
+  {
+   "nome": "Fúria de Crezir",
+   "tipo": "conceito",
+   "aliases": [
+    "A fúria de Crezir"
+   ],
+   "resumo": "Doença desconhecida que arrebata comunidades do extremo norte: quem é mordido ou ferido pelas garras de um doente enlouquece, passando por melancolia, inquietação e feridas coçadas, até virar fera violenta e salivante. É considerada incurável.",
+   "campos": {
+    "Onde": "Extremo norte"
+   },
+   "paginas": [
+    172,
+    173
+   ]
+  },
+  {
+   "nome": "Arenas da Morte",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Arenas clandestinas, segundo boatos, onde jovens guerreiros bestiais aliciados por outros bestiais lutam até a morte, com grandes apostas, em especial lutas entre bestiais e Crinsom. São proibidas em todo o reino.",
+   "campos": {
+    "Onde fica": "Hermíria (boatos)"
+   },
+   "paginas": [
+    173
+   ]
+  },
+  {
+   "nome": "Ocar-ur",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da tribo Moçar, que lamenta a presença do homem, dos Crinsom e do Império Aktar sobre a terra.",
+   "campos": {
+    "Raça": "Bestial",
+    "Cargo": "Líder da tribo Moçar"
+   },
+   "paginas": [
+    164
+   ]
+  },
+  {
+   "nome": "Tribo Moçar",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Tribo bestial liderada por Ocar-ur.",
+   "campos": {
+    "Raça": "Bestial",
+    "Líder": "Ocar-ur"
+   },
+   "paginas": [
+    164
+   ]
+  },
+  {
+   "nome": "Treldorcais",
+   "tipo": "povo",
+   "aliases": [
+    "Treldorcai"
+   ],
+   "resumo": "Tessaldarianos traidores banidos e caçados, cujas terras de Hermíria e cidades foram dadas aos bestiais.",
+   "campos": {
+    "Raça": "Tessaldarianos"
+   },
+   "paginas": [
+    165,
+    171
+   ]
+  },
+  {
+   "nome": "Palátinus",
+   "tipo": "organizacao",
+   "aliases": [
+    "paladinos"
+   ],
+   "resumo": "Heróis humanos, mais conhecidos como 'paladinos', que descobriram como libertar os bestiais do domínio mental dos Reis Feiticeiros.",
+   "campos": {
+    "Objetivo": "Libertar os bestiais do domínio mental"
+   },
+   "paginas": [
+    167
+   ]
+  },
+  {
+   "nome": "Império Híctio",
+   "tipo": "reino",
+   "aliases": [
+    "antigo Império híctio"
+   ],
+   "resumo": "Antigo império rapidamente derrubado pelos bestiais quando controlados pelos generais dos Reis Feiticeiros na segunda investida do ciclo arcondi.",
+   "campos": {},
+   "paginas": [
+    167
+   ]
+  },
+  {
+   "nome": "Ciclo Arcondi",
+   "tipo": "evento",
+   "aliases": [
+    "segunda investida do ciclo arcondi"
+   ],
+   "resumo": "Investidas dos Reis Feiticeiros contra o mundo; na segunda, os bestiais foram controlados por seus generais, mas uma coalizão com os Palátinus e os bestiais libertos derrotou os invasores.",
+   "campos": {
+    "Consequências": "Os bestiais ganharam a província de Hermíria"
+   },
+   "paginas": [
+    167
+   ]
+  },
+  {
+   "nome": "Cataclismo",
+   "tipo": "evento",
+   "aliases": [
+    "grande cataclismo"
+   ],
+   "resumo": "Grande evento que mudou o mundo, soterrando planícies e erguendo montanhas; após ele os bestiais se viram livres pela primeira vez. Os Crinsom o viveram dentro da montanha Varnar.",
+   "campos": {
+    "Quando": "Antes dos eventos recentes do ciclo arcondi"
+   },
+   "paginas": [
+    167,
+    177
+   ]
+  },
+  {
+   "nome": "Culto da Lua",
+   "tipo": "organizacao",
+   "aliases": [
+    "Culto à Lua"
+   ],
+   "resumo": "Religião trazida por sacerdotes e comerciantes tessaldarianos que cresce rapidamente nas tribos bestiais, sobretudo entre os jovens; só sacerdotes tessaldarianos podem praticar as liturgias. Templos da Lua são erguidos nas tribos.",
+   "campos": {
+    "Hierarquia": "Só sacerdotes tessaldarianos celebram as liturgias"
+   },
+   "paginas": [
+    170
+   ]
+  },
+  {
+   "nome": "Grande Caminho da Vida",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Filosofia original dos bestiais: todas as criaturas vivas estão interligadas com um papel e destino; ao morrer o espírito retorna como outro animal até completar o ciclo e voltar como bestial.",
+   "campos": {},
+   "paginas": [
+    170
+   ]
+  },
+  {
+   "nome": "Zaar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos primeiros bestiais a se revoltar contra a escravidão; morreu escravo, mas fomentou as primeiras rebeliões e fugas das minas de escravos. A Festa de Zaar o homenageia.",
+   "campos": {
+    "Raça": "Bestial"
+   },
+   "paginas": [
+    170
+   ]
+  },
+  {
+   "nome": "Festa de Zaar",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Festa civil bestial do início do outono que simboliza a liberdade conquistada e a fundação do reino.",
+   "campos": {
+    "Quando": "Início do outono"
+   },
+   "paginas": [
+    170
+   ]
+  },
+  {
+   "nome": "Jogos de Inverno dos Bestiais",
+   "tipo": "conceito",
+   "aliases": [
+    "jogos de Inverno"
+   ],
+   "resumo": "Jogos anuais bestiais em que uma dupla luta contra outras duas na arena de terra batida, cada um com um braço imobilizado e preso à dupla por uma corda; vence quem tirar as outras duplas da arena ou imobilizá-las. Promove trabalho em equipe e estratégia.",
+   "campos": {
+    "Quando": "Inverno, anualmente"
+   },
+   "paginas": [
+    170
+   ]
+  },
+  {
+   "nome": "Zargati",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Arma comum dos bestiais: faca semicircular em forma de meia-lua para curto alcance, em especial golpes durante o pulo; feita de pedra ou osso, é tão cortante quanto uma de ferro. Fabricada em cerimônia entre pai e filho como sinal de aceitação do jovem.",
+   "campos": {
+    "Tipo": "Faca semicircular",
+    "Poderes": "Corta tanto quanto ferro, menos resistente"
+   },
+   "paginas": [
+    169
+   ]
+  },
+  {
+   "nome": "Fogueira Cerimonial",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Rito bestial em que o corpo e os pertences (incluindo o colar de ossos) do morto são queimados para que sua alma siga rumo a outra vida.",
+   "campos": {},
+   "paginas": [
+    169
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Bestial",
+   "para": "Reis Feiticeiros",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Reis Feiticeiros",
+   "para": "Bestial",
+   "tipo": "criou"
+  },
+  {
+   "de": "Bestial",
+   "para": "Província de Hermíria",
+   "tipo": "habita"
+  },
+  {
+   "de": "Bestial",
+   "para": "Tessaldarianos",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Bestial",
+   "para": "Tessaldarianos",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Bestial",
+   "para": "Império Aktar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Bestial",
+   "para": "Crinsom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Bestial",
+   "para": "Dictíneo",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Bestial",
+   "para": "Dictíneo",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Bestial",
+   "para": "Birso",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Bestial",
+   "para": "Culto da Lua",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Bestial",
+   "para": "Grande Caminho da Vida",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Província de Hermíria",
+   "para": "Península de Tessaldar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Província de Hermíria",
+   "para": "Baía de Tessaldar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Província de Hermíria",
+   "para": "Tessaldarianos",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Província de Hermíria",
+   "para": "Império Aktar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Chajura",
+   "para": "Província de Hermíria",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Tarruna",
+   "para": "Província de Hermíria",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Balmaria",
+   "para": "Província de Hermíria",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Toorinia",
+   "para": "Província de Hermíria",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Argam",
+   "para": "Chajura",
+   "tipo": "governa"
+  },
+  {
+   "de": "Caêm",
+   "para": "Chajura",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Caêm",
+   "para": "Argam",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Chaalvam",
+   "para": "Tarruna",
+   "tipo": "governa"
+  },
+  {
+   "de": "Narrani",
+   "para": "Tarruna",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Narrani",
+   "para": "Chaalvam",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Zhirar",
+   "para": "Narrani",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Gornir",
+   "para": "Casa de Especiarias de Gornir",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Gornir",
+   "para": "Chaalvam",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Baalbar",
+   "para": "Casa de Especiarias de Baalbar",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Baalbar",
+   "para": "Gornir",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Casa de Especiarias de Baalbar",
+   "para": "Balmaria",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Casa de Especiarias de Gornir",
+   "para": "Casa de Especiarias de Baalbar",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Guerra das Especiarias",
+   "para": "Província de Hermíria",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Casa de Especiarias de Gornir",
+   "para": "Guerra das Especiarias",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Casa de Especiarias de Baalbar",
+   "para": "Guerra das Especiarias",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Fúria de Crezir",
+   "para": "Crezir",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fúria de Crezir",
+   "para": "Bestial",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Arenas da Morte",
+   "para": "Província de Hermíria",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ocar-ur",
+   "para": "Tribo Moçar",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Tribo Moçar",
+   "para": "Bestial",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Treldorcais",
+   "para": "Tessaldarianos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Treldorcais",
+   "para": "Província de Hermíria",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Bestial",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Ciclo Arcondi",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Bestial",
+   "para": "Ciclo Arcondi",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Bestial",
+   "para": "Império Híctio",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Reis Feiticeiros",
+   "para": "Ciclo Arcondi",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Zaar",
+   "para": "Bestial",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Festa de Zaar",
+   "para": "Zaar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Culto da Lua",
+   "para": "Tessaldarianos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Zargati",
+   "para": "Bestial",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Fogueira Cerimonial",
+   "para": "Bestial",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Jogos de Inverno dos Bestiais",
+   "para": "Bestial",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

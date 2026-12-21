@@ -1,0 +1,784 @@
+{
+ "livro": "046",
+ "paginas": [
+  19,
+  23
+ ],
+ "entidades": [
+  {
+   "nome": "Levânia",
+   "tipo": "reino",
+   "aliases": [
+    "Império da Levânia",
+    "Reino de Levânia"
+   ],
+   "resumo": "Grandioso império humano de cidades-estados nas regiões férteis dos rios Brual e Aurim, nas savanas e oásis próximos ao deserto de Blirga e na costa, estabelecido em 180 D.C. Governado por um ancião-rei escolhido entre os sábios, foi pacífico por quase um milênio até ser dominado pelo clã bankdi em 1135 D.C., e foi a origem da Seita.",
+   "campos": {
+    "Capital": "Sadom",
+    "Governo": "Ancião-rei de toda a Levânia, eleito entre sábios e eruditos",
+    "Raças": "Humanos (levas)",
+    "Terreno": "Deserto de Blirga, rios Brual e Aurim, savanas e oásis"
+   },
+   "paginas": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "nome": "Levas",
+   "tipo": "povo",
+   "aliases": [
+    "Leva"
+   ],
+   "resumo": "Povo humano da Levânia, o maior agrupamento humano do Tempo das Migrações, com quase o dobro da população dos moldas e fortes laços culturais entre suas cidades-estados.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Levânia"
+   },
+   "paginas": [
+    19,
+    20
+   ]
+  },
+  {
+   "nome": "Sadom",
+   "tipo": "cidade",
+   "resumo": "Capital da Levânia, a maior cidade do império, governada pelo clã fundador Moncuria. Resistiu ao cerco bankdi por décadas até cair em 1135 D.C.",
+   "campos": {
+    "Reino": "Levânia",
+    "Governante": "Clã Moncuria"
+   },
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "nome": "Dameste",
+   "tipo": "cidade",
+   "resumo": "Cidade da Levânia que dá nome ao sábio Dameste, primeiro ancião-rei de toda a Levânia.",
+   "campos": {
+    "Reino": "Levânia"
+   },
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "nome": "Azaldim IV",
+   "tipo": "personagem",
+   "resumo": "Ancião-rei da Levânia que, temendo a dominação bankdi, aconselhou o rei de Sadom a casar a filha com o príncipe de Abadom.",
+   "campos": {
+    "Cargo": "Ancião-rei da Levânia"
+   },
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "nome": "Moncuria",
+   "tipo": "organizacao",
+   "aliases": [
+    "Clã Moncuria"
+   ],
+   "resumo": "Clã fundador de Sadom, que governou a cidade com sabedoria e manteve forte influência sobre ela.",
+   "campos": {
+    "Sede": "Sadom"
+   },
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "nome": "Alevos",
+   "tipo": "personagem",
+   "resumo": "Líder dos bankdis que se retirou ao Deserto de Blirga, orou à deusa da guerra e da fúria e foi levado por uma tempestade ao Campo Branco. Voltou convencido de que a conquista de Sadom garantiria a vitória e de que tinha um trunfo secreto. Morreu após trinta anos de guerra, passando o segredo ao filho Ras’Zoul.",
+   "campos": {
+    "Cargo": "Líder dos bankdis",
+    "Objetivos": "Conquistar Sadom e toda a Levânia"
+   },
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "nome": "Ras’Zoul",
+   "tipo": "personagem",
+   "aliases": [
+    "Ras'Zoul"
+   ],
+   "resumo": "Filho de Alevos e poderoso mago que conquistou Sadom em 1135 D.C. com uma tropa de monstros e feras vindos do sul, tornando-se imperador. Convocou vinte mil bankdis para assinarem o Pacto dos Bankdis e criou a Seita.",
+   "campos": {
+    "Profissão": "Mago",
+    "Cargo": "Imperador da Levânia e líder dos bankdis"
+   },
+   "paginas": [
+    20,
+    21
+   ]
+  },
+  {
+   "nome": "Deserto de Blirga",
+   "tipo": "regiao",
+   "aliases": [
+    "Blirga"
+   ],
+   "resumo": "Deserto da Levânia onde Alevos buscou inspiração; no centro fica o Campo Branco. Nele foram encontrados fragmentos de textos antigos de Arquidecira.",
+   "campos": {
+    "Terreno": "Deserto",
+    "Perigos": "Tempestades de areia, Campo Branco"
+   },
+   "paginas": [
+    19,
+    20,
+    31
+   ]
+  },
+  {
+   "nome": "Campo Branco",
+   "tipo": "regiao",
+   "resumo": "Planície árida da Levânia com cerca de 12 km de norte a sul e 7 km de leste a oeste, onde ossos de anões, elfos e humanos permanecem intactos. Há escadarias que levam a labirintos subterrâneos. Está registrado desde a Unificação; correm rumores sobre legiões de esqueletos.",
+   "campos": {
+    "Terreno": "Deserto de ossos",
+    "Perigos": "Voz desconhecida na mente dos visitantes",
+    "Rumores": "Legiões de esqueletos."
+   },
+   "paginas": [
+    20,
+    41
+   ]
+  },
+  {
+   "nome": "Rio Aurim",
+   "tipo": "regiao",
+   "aliases": [
+    "Aurim"
+   ],
+   "resumo": "Rio da Levânia, em cuja região os bankdis controlavam grande parte da produção de alimentos.",
+   "paginas": [
+    19,
+    20
+   ]
+  },
+  {
+   "nome": "Rio Brual",
+   "tipo": "regiao",
+   "aliases": [
+    "Brual"
+   ],
+   "resumo": "Rio da Levânia, junto com o Aurim origem das regiões férteis do império leva.",
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Pacto dos Bankdis",
+   "tipo": "evento",
+   "resumo": "Tratado assinado por cerca de vinte mil levas do clã bankdi, que entregaram suas almas ao poder que os levou à vitória contra Sadom. Receberam poder e riquezas, mas perderam a vitalidade, muitos viraram carcaças sem vontade, controladas por um poder oculto.",
+   "campos": {
+    "Quando": "1140 D.C.",
+    "Onde": "Sadom, Levânia"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Queda de Sadom",
+   "tipo": "evento",
+   "aliases": [
+    "Ditadura Bankdi"
+   ],
+   "resumo": "Conquista de Sadom pelos bankdis em 1135 D.C., após trinta anos de guerra, com a ajuda de monstros do extremo sul. Iniciou a ditadura bankdi, com escravização do povo, espalhando acampamentos orcos e criando o maior exército da Região dos Reinos.",
+   "campos": {
+    "Quando": "1135 D.C.",
+    "Onde": "Sadom"
+   },
+   "paginas": [
+    20,
+    21
+   ]
+  },
+  {
+   "nome": "Fúria do Sul",
+   "tipo": "evento",
+   "aliases": [
+    "A Fúria do Sul"
+   ],
+   "resumo": "Período em que os bankdis, com exércitos de monstros e bárbaros das Terras Selvagens, atacaram as populações das futuras Ludgrim e Eredra, escravizando-as e causando fome. Até 1200 D.C., grande parte dos humanos sulistas estava sob seu comando.",
+   "campos": {
+    "Quando": "Cerca de 1140 a 1200 D.C.",
+    "Onde": "Sul da Região dos Reinos (Ludgrim e Eredra)"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Floresta de Âmiem",
+   "tipo": "regiao",
+   "aliases": [
+    "Âmiem (floresta)"
+   ],
+   "resumo": "Floresta élfica que os bankdis invadiram em expedições para reunir os fragmentos da Pedra Negra. Foi libertada por Enora com o cetro dourado.",
+   "campos": {
+    "Habitantes": "Elfos"
+   },
+   "paginas": [
+    21,
+    23
+   ]
+  },
+  {
+   "nome": "Pedra Negra",
+   "tipo": "item",
+   "resumo": "Poderoso artefato cujos fragmentos os bankdis reuniram para conjurar os 13 Portões Antigos. Foi alvo do resgate na Batalha dos Mil Mártires.",
+   "campos": {
+    "Tipo": "Artefato",
+    "Poderes": "Permite conjurar os 13 Portões Antigos",
+    "Onde está": "Perdida e resgatada em 1403 D.C."
+   },
+   "paginas": [
+    21,
+    23
+   ]
+  },
+  {
+   "nome": "13 Portões Antigos",
+   "tipo": "conceito",
+   "aliases": [
+    "Treze Portões Antigos"
+   ],
+   "resumo": "Grandes portais que ligam Tagmar a dimensões desconhecidas. Foram abertos em 1220 D.C. pelos bankdis com a Pedra Negra, trazendo centenas de milhares de seres demoníacos.",
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Invasão Demoníaca",
+   "tipo": "evento",
+   "aliases": [
+    "Invasão dos 13 Senhores"
+   ],
+   "resumo": "Período mais negro da história recente da Região dos Reinos, iniciado em 1220 D.C. com a abertura dos 13 Portões Antigos. Os demônios, liderados pelos treze príncipes do Inferno, escravizaram as raças e se fortaleceram com o medo e o ódio dos povos; a noite caiu sobre Tagmar.",
+   "campos": {
+    "Quando": "1220 D.C. até 1403 D.C.",
+    "Onde": "Região dos Reinos",
+    "Consequências": "Queda de Filanti, Azanti e Plana; Aliança dos Povos"
+   },
+   "paginas": [
+    21,
+    22
+   ]
+  },
+  {
+   "nome": "Guerra Contra a Levânia",
+   "tipo": "evento",
+   "resumo": "Guerra de 173 anos entre a Moldânia Superior e Filanti contra a Levânia bankdi e seus aliados, que arrasou praticamente todas as nações, inclusive as cidades-estados do norte, cercadas após a queda de Runa e Filanti.",
+   "campos": {
+    "Quando": "Depois de 1220 D.C., por 173 anos",
+    "Onde": "Região dos Reinos"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Leões-Rubros",
+   "tipo": "organizacao",
+   "aliases": [
+    "Leões Rubros"
+   ],
+   "resumo": "Cavaleiros de elite de Verrogar. Desdenharam dos moldas, foram atraídos pelos bankdis para uma doutrina expansionista contra Filanti e Runa, e depois lutaram contra a Fortaleza Negra.",
+   "campos": {
+    "Sede": "Verrogar"
+   },
+   "paginas": [
+    17,
+    22,
+    23
+   ]
+  },
+  {
+   "nome": "Aliança dos Povos",
+   "tipo": "organizacao",
+   "resumo": "Aliança formada em 1224 D.C. por Plana, Moldânia Superior e Azanti para defender as raças e lutar por suas divindades criadoras contra os demônios. Foi último reduto das antigas tradições e resistiu por 170 anos, até a queda de Filanti e a corrupção do rei Alvór XI.",
+   "campos": {
+    "Líder": "Malim",
+    "Membros": [
+     "Plana",
+     "Moldânia Superior",
+     "Azanti"
+    ],
+    "Objetivo": "Resistir ao poder demoníaco e preservar as antigas tradições"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Alvór XI",
+   "tipo": "personagem",
+   "aliases": [
+    "Alvor XI"
+   ],
+   "resumo": "Rei de Saravossa durante a Aliança dos Povos, com o sábio Malim em seu conselho. Foi corrompido pelos bankdis e iniciou uma guerra civil; morreu em batalha contra hordas demoníacas em Filanti.",
+   "campos": {
+    "Cargo": "Rei da Moldânia Superior",
+    "Onde está": "Morreu em Filanti"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Batalha dos Mil Mártires",
+   "tipo": "evento",
+   "resumo": "Batalha de 1403 D.C. em que bravos heróis, incluindo o rei Juliam da Moldânia, morreram em prol do resgate da Pedra Negra. Saravossa conseguiu então repelir a invasão demoníaca.",
+   "campos": {
+    "Quando": "1403 D.C.",
+    "Onde": "Moldânia Superior"
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Juliam",
+   "tipo": "personagem",
+   "resumo": "Rei da Moldânia que perdeu a vida na Batalha dos Mil Mártires.",
+   "campos": {
+    "Cargo": "Rei da Moldânia"
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Enora",
+   "tipo": "personagem",
+   "aliases": [
+    "Rainha Enora"
+   ],
+   "resumo": "Rainha de Âmiem que recebeu do Mais Sábio o cetro dourado de Maira e com ele enfrentou e venceu o demônio Morrigalti, libertando as florestas de Âmiem dos bankdis.",
+   "campos": {
+    "Cargo": "Rainha de Âmiem"
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Morrigalti",
+   "tipo": "divindade",
+   "resumo": "Demônio derrotado pela rainha Enora com o cetro dourado. Em escritos de Arquidecira, quase conquistou os antigos reinos de Luz e Treva.",
+   "campos": {
+    "Domínios": "Demônio"
+   },
+   "paginas": [
+    23,
+    32
+   ]
+  },
+  {
+   "nome": "Cetro Dourado",
+   "tipo": "item",
+   "resumo": "Cetro recebido pelo Mais Sábio da deusa Maira e entregue à rainha Enora de Âmiem, usado para vencer o demônio Morrigalti.",
+   "campos": {
+    "Tipo": "Cetro",
+    "História": "Dado por Maira ao Mais Sábio, e deste a Enora",
+    "Onde está": "Âmiem"
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Marca da Vergonha",
+   "tipo": "conceito",
+   "resumo": "Marca imposta aos bankdis sobreviventes derrotados pelo Mais Sábio, que, embora não fosse a intenção dele, fez com que fossem caçados por onde passassem.",
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Fortaleza Negra",
+   "tipo": "local",
+   "resumo": "Fortaleza dos bankdis contra a qual os Leões-Rubros de Verrogar lutaram, levando à queda dos bankdis na Levânia.",
+   "campos": {
+    "Onde fica": "Levânia"
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Ordem de Cambu",
+   "tipo": "organizacao",
+   "resumo": "Ordem dos seguidores de Cambu, deus pouco destacado na época moldaviana, banida da Moldânia em 678 D.C. por incitar a revolta civil e refugiada no Marco de Plana.",
+   "campos": {
+    "Sede": "Marco de Plana"
+   },
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Ordem de Crisagom",
+   "tipo": "organizacao",
+   "resumo": "Ordem dos seguidores de Crisagom, banida da Moldânia em 678 D.C. e refugiada na Moldânia Inferior, onde Filam de Chats a seguiu. Em Azanti influencia a Mesa de Prata.",
+   "campos": {
+    "Sede": "Moldânia Inferior"
+   },
+   "paginas": [
+    18,
+    19,
+    41
+   ]
+  },
+  {
+   "nome": "Caleonir",
+   "tipo": "cidade",
+   "resumo": "Cidade da Moldânia onde o povo da Moldânia Inferior era escravizado, e que foi incendiada durante a invasão demoníaca.",
+   "campos": {
+    "Reino": "Moldânia"
+   },
+   "paginas": [
+    18,
+    22
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Levas",
+   "para": "Levânia",
+   "tipo": "habita"
+  },
+  {
+   "de": "Levânia",
+   "para": "Sadom",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Sadom",
+   "para": "Levânia",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Dameste",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Azaldim IV",
+   "para": "Levânia",
+   "tipo": "governa"
+  },
+  {
+   "de": "Moncuria",
+   "para": "Sadom",
+   "tipo": "governa"
+  },
+  {
+   "de": "Moncuria",
+   "para": "Sadom",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Levânia",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Alevos",
+   "para": "Bankdi",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ras’Zoul",
+   "para": "Alevos",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Ras’Zoul",
+   "para": "Bankdi",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ras’Zoul",
+   "para": "Levânia",
+   "tipo": "governa"
+  },
+  {
+   "de": "Ras’Zoul",
+   "para": "Pacto dos Bankdis",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ras’Zoul",
+   "para": "Seita",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ras’Zoul",
+   "para": "Queda de Sadom",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Alevos",
+   "para": "Deserto de Blirga",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Campo Branco",
+   "para": "Deserto de Blirga",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Deserto de Blirga",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Aurim",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Brual",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Queda de Sadom",
+   "para": "Sadom",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Pacto dos Bankdis",
+   "para": "Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fúria do Sul",
+   "para": "Ludgrim",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Fúria do Sul",
+   "para": "Eredra",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Verrogar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Leões-Rubros",
+   "para": "Verrogar",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Leões-Rubros",
+   "para": "Bankdi",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Leões-Rubros",
+   "para": "Fortaleza Negra",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Fortaleza Negra",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Floresta de Âmiem",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Pedra Negra",
+   "para": "13 Portões Antigos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Pedra Negra",
+   "para": "Floresta de Âmiem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Invasão Demoníaca",
+   "para": "13 Portões Antigos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Invasão Demoníaca",
+   "para": "Região dos Reinos",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Invasão Demoníaca",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Príncipes Demônios",
+   "para": "Invasão Demoníaca",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Guerra Contra a Levânia",
+   "para": "Região dos Reinos",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Moldânia Superior",
+   "para": "Levânia",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Filanti",
+   "para": "Levânia",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Levânia",
+   "para": "Abadom",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Aliança dos Povos",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Aliança dos Povos",
+   "para": "Plana",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Aliança dos Povos",
+   "para": "Moldânia Superior",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Aliança dos Povos",
+   "para": "Azanti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Malim",
+   "para": "Aliança dos Povos",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Alvór XI",
+   "para": "Moldânia Superior",
+   "tipo": "governa"
+  },
+  {
+   "de": "Alvór XI",
+   "para": "Malim",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Alvór XI",
+   "para": "Bankdi",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Alvór XI",
+   "para": "Aliança dos Povos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Batalha dos Mil Mártires",
+   "para": "Saravossa",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Juliam",
+   "para": "Batalha dos Mil Mártires",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Juliam",
+   "para": "Moldânia",
+   "tipo": "governa"
+  },
+  {
+   "de": "O Mais Sábio",
+   "para": "Batalha dos Mil Mártires",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Enora",
+   "para": "Âmiem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Enora",
+   "para": "Morrigalti",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Enora",
+   "para": "Cetro Dourado",
+   "tipo": "usa"
+  },
+  {
+   "de": "Cetro Dourado",
+   "para": "Maira",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Cetro Dourado",
+   "para": "Enora",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Morrigalti",
+   "para": "Príncipes Demônios",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "O Mais Sábio",
+   "para": "Príncipes Demônios",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "O Mais Sábio",
+   "para": "Marca da Vergonha",
+   "tipo": "criou"
+  },
+  {
+   "de": "Marca da Vergonha",
+   "para": "Bankdi",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Cambu",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Crisagom",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Crisagom",
+   "para": "Mesa de Prata",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Caleonir",
+   "para": "Moldânia",
+   "tipo": "fica_em"
+  }
+ ]
+}

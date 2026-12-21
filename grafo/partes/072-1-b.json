@@ -1,0 +1,766 @@
+{
+ "livro": "072",
+ "paginas": [
+  16,
+  23
+ ],
+ "entidades": [
+  {
+   "nome": "Colégio do Conhecimento",
+   "tipo": "organizacao",
+   "aliases": [
+    "Magos do Conhecimento",
+    "Mestres do Conhecimento",
+    "Senhores do Conhecimento"
+   ],
+   "resumo": "Escola de feiticeiros que há milênios concluiu que o conhecimento não é meio, mas um fim em si, o próprio reino da onisciência e da perenidade. Baseia sua filosofia em O Tratado, atribuído a Atradis, e busca a Consciência Elevada para escapar do oblívio. É respeitado e às vezes temido; muitos o tomam por filósofos e estudiosos mundanos, pois não usa efeitos vulgares ou impressionantes. Seus membros são famosos pela afeição à Simbologia.",
+   "campos": {
+    "Sede": "Magna Opus, em Runa; outros colégios em Saravossa, Muli, Senseras e Telas",
+    "Líder": "Janus Baltazar, o Sábio (Grão-Reitor)",
+    "Hierarquia": [
+     "Sábio (Grão-Reitor, vitalício)",
+     "Conselho de Mestres: Mestre Cientista, Mestre Arcano e Mestre Filósofo",
+     "Reitores de cada instituição, com seu Conselho Acadêmico",
+     "Coordenadores, professores e orientadores"
+    ],
+    "Objetivo": "alcançar a Consciência Elevada e difundir o conhecimento; todo membro deve passar pela experiência do magistério alguma vez na vida",
+    "Doutrina": "O Incognoscível, entidade eterna, ilimitada e imutável, criou Tagmar e o cosmo; a mente inteligente se sintoniza a ele pelo acúmulo e prática do conhecimento, tornando-se Consciência Elevada e escapando do oblívio",
+    "Requisitos de ingresso": "estudo árduo, duradouro e dedicado; desapego pelas coisas materiais, que com os anos tende a virar estoicismo",
+    "Composição": "predominam humanos e meio-elfos; há elfos dourados em menor número; pouquíssimos elfos florestais",
+    "Ética": "viver no mundo e para o mundo sem pertencer a ele; as diferenças entre os seres nascem dos vícios; disciplina e altruísmo são as maiores virtudes; vaidade e sede de poder não têm espaço",
+    "Símbolo": "três círculos flamejantes anelados (amarelo, vermelho, azul), cada um com um punhal, cabos se tocando; espada de dois gumes branco e preto com cabo dourado",
+    "Cores": "vermelho = inércia e mundo físico; azul = dinamismo e magia; amarelo = equilíbrio e Consciência Elevada (halo amarelo nos mestres; só o Sábio veste amarelo nos templos)",
+    "Rumores": [
+     "Irmãos das Sombras contratam ladinos para roubar o Grimorium Grigorii a qualquer custo",
+     "Houve tentativas de assassinato contra Janus; culpa recaiu sobre um ex-aluno expulso, mas se especula sobre Irmãos das Sombras, rivais pelo cargo e até o Colégio Necromântico",
+     "Sacerdotes de Palier acusam de heresia e blasfêmia a filosofia do Incognoscível, e alguns falam em apostasia, prisão, banimento e até pena de morte",
+     "Janus teria transferido sua mente e saber para uma coroa mágica, enviada a um rei amigo e depois roubada",
+     "Os Irmãos das Sombras teriam se infiltrado fundo no Colégio, e alguns reitores seriam Irmãos das Sombras; Estringardi reúne aventureiros para obter provas",
+     "Victriz contrata em segredo grupos de aventureiros para missões pelos Reinos, além das Geleiras e até o Império, aparentemente ligadas ao Grimorium Grigorii"
+    ]
+   },
+   "paginas": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "nome": "Incognoscível",
+   "tipo": "divindade",
+   "aliases": [
+    "Mente Incognoscível"
+   ],
+   "resumo": "Entidade que o Colégio do Conhecimento considera criadora de Tagmar e de todo o cosmo, chamada assim porque nenhuma mente mortal pode compreendê-la. É eterna, ilimitada e imutável, contém tudo o que existe e é identificada com a mente, capaz de criar diversidade sem afetar sua unicidade. A doutrina é considerada heresia por sacerdotes de Palier, pois a coloca acima dos deuses e titãs.",
+   "campos": {
+    "Domínios": [
+     "mente",
+     "criação",
+     "conhecimento"
+    ],
+    "Seguidores": "Colégio do Conhecimento"
+   },
+   "paginas": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "nome": "Consciência Elevada",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Estado de personalidade que, ao se sintonizar com o Incognoscível pelo acúmulo de conhecimento, adquire poderes imensos como os deuses, torna-se onisciente e livre da morte e do oblívio. É a meta do Colégio do Conhecimento.",
+   "campos": {},
+   "paginas": [
+    18,
+    19
+   ]
+  },
+  {
+   "nome": "Oblívio",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Anulação da personalidade decorrente da morte. Escapar dele é a principal razão para buscar a Consciência Elevada, segundo o Colégio do Conhecimento.",
+   "campos": {},
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "O Tratado",
+   "tipo": "item",
+   "aliases": [
+    "Tratado"
+   ],
+   "resumo": "Livro antiquíssimo, escrito num dialeto pré-malês esquecido e obscuro, que fundamenta a filosofia do Colégio do Conhecimento. Segundo ele, Atradis iniciou a Tradição do Conhecimento depois de uma guerra que devastou seu reino. É também o compêndio dos Dogmas do Conhecimento. Sua legitimidade histórica é contestada, e muitos magos insistem em ler a história de Atradis como alegoria.",
+   "campos": {
+    "Tipo": "Livro doutrinário",
+    "Autor": "Atradis (segundo o Colégio)"
+   },
+   "paginas": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "nome": "Atradis",
+   "tipo": "personagem",
+   "aliases": [
+    "Atradis, o príncipe"
+   ],
+   "resumo": "Nobre, último de sua estirpe, que segundo O Tratado iniciou a Tradição do Conhecimento depois de uma guerra devastar seu reino. Na lenda, um infante misterioso reforjou sua espada e encheu seu cálice, concedendo-lhe jamais precisar de nada e ver o bem e o mal desde que nunca embainhasse a espada. Nem o local de seu reino nem sua raça são conhecidos.",
+   "campos": {
+    "Profissão": "Príncipe (lenda)",
+    "Segredo": "A espada de dois gumes é símbolo da mente onisciente; o cálice de hidromel, da imortalidade; a bainha, do oblívio."
+   },
+   "paginas": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "nome": "Janus Baltazar",
+   "tipo": "personagem",
+   "aliases": [
+    "Janus",
+    "Janus Baltazar, o Sábio",
+    "o Sábio"
+   ],
+   "resumo": "Humano, Grão-Reitor do Colégio do Conhecimento há cinquenta anos. De idade ignorada, mas disposto e saudável, tem humor sutil, grande empatia e sabedoria e poder mágico inigualáveis. Raramente sai da Magna Opus, enviando emissários. Sua sucessão preocupa e cobiça muitos magos.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Sábio, Grão-Reitor do Colégio do Conhecimento",
+    "Onde está": "Magna Opus",
+    "Personalidade": "sutil, empático, estimula o melhor nos outros",
+    "Rumores": "alvo de tentativas de assassinato; teria transferido seu saber para uma coroa mágica roubada"
+   },
+   "paginas": [
+    16,
+    21,
+    22
+   ]
+  },
+  {
+   "nome": "Ullius Beltane",
+   "tipo": "personagem",
+   "aliases": [
+    "Ullius"
+   ],
+   "resumo": "Jovem aprendiz do Colégio do Conhecimento, audaz, que procura desembainhar a lâmina da mente. Janus o envia a Calco como professor de História do período pré-Seita, levando o tratado Dartel.",
+   "campos": {
+    "Profissão": "Mago aprendiz, professor",
+    "Onde está": "Calco"
+   },
+   "paginas": [
+    16,
+    17
+   ]
+  },
+  {
+   "nome": "Victriz",
+   "tipo": "personagem",
+   "aliases": [
+    "Victrix",
+    "Victriz, a Mestra Arcana"
+   ],
+   "resumo": "Meio-elfa belíssima, filha de pai humano da nobreza de Calco e de mãe elfa dourada, Mestra Arcana do Magna Opus. Reservada e polida, mas vaidosa, arrogante e ressentida de se curvar a Janus, mais jovem e de origem obscura. Só não foi afastada pela competência fantástica. Estuda obsessivamente o Grimorium Grigorii, apostando que isso a garanta na sucessão da reitoria.",
+   "campos": {
+    "Raça": "Meio-Elfo",
+    "Cargo": "Mestre Arcano do Colégio do Conhecimento",
+    "Onde está": "Magna Opus (seus laboratórios)",
+    "Personalidade": "vaidosa, arrogante, contida",
+    "Objetivos": "suceder Janus",
+    "Rumores": "contrata em segredo aventureiros para missões ligadas ao Grimorium Grigorii; foi amante de Faustus"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Estringardi",
+   "tipo": "personagem",
+   "aliases": [
+    "Estringardi, o Mestre Filósofo"
+   ],
+   "resumo": "Mais jovem dos conselheiros-mestres, orador sedutor de humor mordaz, foi por muitos anos diplomata de Ludgrim a serviço de Donatar, que lhe cedeu um forte transformado em sede do Colégio. Passa a maior parte do tempo viajando em nome do Sábio e do Colégio. Negociou secretamente com Nabu, em Abadom, o envolvimento do Colégio do Conhecimento com os Irmãos das Sombras.",
+   "campos": {
+    "Cargo": "Mestre Filósofo do Colégio do Conhecimento",
+    "Onde está": "viaja pelo mundo conhecido; menos de um semestre por ano na Magna Opus",
+    "Personalidade": "sedutor, mordaz, pacificador",
+    "Objetivos": "evitar atritos com os necromantes; reunir provas da infiltração dos Irmãos das Sombras"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Faustus",
+   "tipo": "personagem",
+   "aliases": [
+    "Faustus, o Mestre Cientista"
+   ],
+   "resumo": "Elfo dourado com séculos de vida, o mais velho do Conselho do Magna Opus. Astrólogo, físico, arquiteto e geólogo apaixonado pelo saber; lacônico, distraído e tímido, só à vontade em sítios de pesquisa e salas de aula. Foi amante de Victriz, mas se afastou de sua ambição. Achou o tomo que viria a ser o Grimorium Grigorii numa cripta sob Levânia.",
+   "campos": {
+    "Raça": "Elfo Dourado",
+    "Profissão": "Astrólogo, físico, arquiteto, geólogo",
+    "Cargo": "Mestre Cientista do Colégio do Conhecimento",
+    "Personalidade": "tímido, distraído, lacônico"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Grimorium Grigorii",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Tomo antiquíssimo, do segundo ciclo, detentor de segredos arcanos inigualáveis, catalogado na biblioteca da Magna Opus em alusão a seu pretenso autor, um mago de existência não confirmada. Faustus o encontrou numa cripta sob Levânia e o entregou a Victriz, que o estuda obsessivamente. Os Irmãos das Sombras oferecem fortuna por seu roubo.",
+   "campos": {
+    "Tipo": "Grimório",
+    "Onde está": "laboratórios de Victriz, Magna Opus",
+    "História": "datado do segundo ciclo"
+   },
+   "paginas": [
+    21,
+    22
+   ]
+  },
+  {
+   "nome": "Grigorii",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago de existência não confirmada, pretenso autor do Grimorium Grigorii.",
+   "campos": {},
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Coroa de Janus",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Coroa mágica para a qual, segundo rumores, Janus teria transferido sua mente, sabedoria e conhecimento; daria ao portador acesso a todo o saber e habilidade do mago. Teria sido enviada a um rei amigo e depois roubada, estando desaparecida. É apenas rumor.",
+   "campos": {
+    "Tipo": "Coroa mágica (rumor)",
+    "Poderes": "dá acesso a todos os conhecimentos e habilidades de Janus",
+    "Onde está": "desaparecida"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Irmãos das Sombras",
+   "tipo": "organizacao",
+   "aliases": [
+    "Irmão das Sombras"
+   ],
+   "resumo": "Magos amorais que abandonaram a escola do Colégio do Conhecimento quando a maioria rejeitou abandonar a ética para alcançar o conhecimento. Pérfidos e imensamente egoístas, só visam manter a própria personalidade, e se envolvem com a Seita, hereges e elfos sombrios. Foram declarados grigori e alvo de guerra de extermínio pelos Necromantes. Não há rivalidade com o Colégio do Conhecimento, que evita contato com eles.",
+   "campos": {
+    "Objetivo": "manutenção da própria personalidade",
+    "Doutrina": "amoral",
+    "Rumores": "infiltrados no Colégio do Conhecimento; contratam ladinos para roubar o Grimorium Grigorii"
+   },
+   "paginas": [
+    18,
+    22
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "a Seita"
+   ],
+   "resumo": "Grupo ao qual os Irmãos das Sombras estão ligados. O texto menciona também o \"período pré-Seita\" da História ensinada em Calco.",
+   "campos": {
+    "Nota": "O livro não detalha a natureza da Seita."
+   },
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Elfo Sombrio",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos sombrios"
+   ],
+   "resumo": "Elfos citados como aliados dos Irmãos das Sombras.",
+   "campos": {},
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Elfo Florestal",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos florestais",
+    "Elfo florestal"
+   ],
+   "resumo": "Subtipo de elfo. Poucos se associam ao Colégio do Conhecimento; são numerosos no Colégio Elemental.",
+   "campos": {},
+   "paginas": [
+    19,
+    20,
+    26
+   ]
+  },
+  {
+   "nome": "Magna Opus",
+   "tipo": "local",
+   "aliases": [
+    "Campus Magna Opus"
+   ],
+   "resumo": "Colossal castelo-campus do Colégio do Conhecimento em Runa, projetado pelos mestres do Colégio e dominando um alto promontório (o Mirante dos Sábios) com vista sobre a cidade. Visto de cima tem forma de pentagrama voltado ao nascente. A ponta da \"cabeça\" abriga a Casa Capitular, com as dependências do Grão-Reitor e dos principais mestres. Todas as instituições do Colégio se submetem a ele.",
+   "campos": {
+    "Função": "sede e principal campus do Colégio do Conhecimento",
+    "Onde fica": "Runa, no Mirante dos Sábios"
+   },
+   "paginas": [
+    18,
+    20
+   ]
+  },
+  {
+   "nome": "Mirante dos Sábios",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Alto promontório com vista para a cidade de Runa, onde fica o Magna Opus.",
+   "campos": {
+    "Onde fica": "Runa"
+   },
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Palácio dos Senhores do Conhecimento",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Palácio sóbrio do Colégio do Conhecimento em Telas, tido como um dos locais que guardam os conhecimentos mais secretos e poderosos.",
+   "campos": {
+    "Função": "instituição do Colégio do Conhecimento",
+    "Onde fica": "Telas"
+   },
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Runa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital onde fica o Magna Opus, do Colégio do Conhecimento, e uma filial do Colégio Elemental, dirigida por Melvim.",
+   "campos": {
+    "Conhecida por": "abrigar o Magna Opus"
+   },
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Muli",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital onde o Colégio do Conhecimento mantém um opulento colégio.",
+   "campos": {},
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Senseras",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital onde o Colégio do Conhecimento mantém um opulento colégio.",
+   "campos": {},
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Levânia",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Lugar sob o qual há um complexo de túneis com uma cripta onde Faustus achou o tomo que virou o Grimorium Grigorii.",
+   "campos": {},
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino cujo rei Donatar é verrogariano e para o qual Estringardi serviu como diplomata. Darniar, o rei meio-humano, também é associado a Ludgrim no prólogo do Colégio das Ilusões.",
+   "campos": {
+    "Governante": "Donatar"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Donatar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Rei verrogariano de Ludgrim, que lamentou a perda de seu servidor e amigo Estringardi para o Colégio e cedeu um antigo forte, transformado em sede do Colégio do Conhecimento.",
+   "campos": {
+    "Cargo": "Rei de Ludgrim"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "povo",
+   "aliases": [
+    "Verrogares",
+    "verrogariano"
+   ],
+   "resumo": "Povo de Ludgrim, de quem Donatar é rei. Anóriam foi perseguido por verrogares. O texto sugere que o rei verrogariano seria hostil a sacerdotes élficos de Palier.",
+   "campos": {
+    "Onde vive": "Ludgrim"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Lugar onde fica Saravossa e que tem nobreza e sábios; para lá Janus envia Ullius para lecionar.",
+   "campos": {},
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus do conhecimento, segundo os sacerdotes que acusam o Colégio do Conhecimento de heresia. Idealizou a prisão de Luz e Treva e é um dos deuses ligados à manipulação dos elementos.",
+   "campos": {
+    "Domínios": [
+     "conhecimento"
+    ],
+    "Seguidores": "sacerdotes de Palier"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade que, na lenda de Atradis, enviaria uma parca para conduzir os mortos aos antepassados.",
+   "campos": {},
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Capítulo",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Reunião de todos os reitores de todas as instituições do Colégio do Conhecimento para eleger o novo Sábio quando o antecessor morre sem indicar sucessor em testamento.",
+   "campos": {},
+   "paginas": [
+    20
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Colégio do Conhecimento",
+   "para": "Colégios de Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Colégio do Conhecimento",
+   "para": "Magna Opus",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio do Conhecimento",
+   "para": "Palácio dos Senhores do Conhecimento",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio do Conhecimento",
+   "para": "Muli",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio do Conhecimento",
+   "para": "Senseras",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio do Conhecimento",
+   "para": "Saravossa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio do Conhecimento",
+   "para": "Telas",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio do Conhecimento",
+   "para": "Runa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Magna Opus",
+   "para": "Runa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Magna Opus",
+   "para": "Mirante dos Sábios",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mirante dos Sábios",
+   "para": "Runa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Palácio dos Senhores do Conhecimento",
+   "para": "Telas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Colégio do Conhecimento",
+   "para": "Incognoscível",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Colégio do Conhecimento",
+   "para": "Atradis",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Atradis",
+   "para": "O Tratado",
+   "tipo": "criou"
+  },
+  {
+   "de": "O Tratado",
+   "para": "Colégio do Conhecimento",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Consciência Elevada",
+   "para": "Incognoscível",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Oblívio",
+   "para": "Consciência Elevada",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Janus Baltazar",
+   "para": "Colégio do Conhecimento",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Janus Baltazar",
+   "para": "Magna Opus",
+   "tipo": "governa"
+  },
+  {
+   "de": "Janus Baltazar",
+   "para": "Ullius Beltane",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Janus Baltazar",
+   "para": "Coroa de Janus",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ullius Beltane",
+   "para": "Colégio do Conhecimento",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ullius Beltane",
+   "para": "Calco",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Victriz",
+   "para": "Colégio do Conhecimento",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Victriz",
+   "para": "Meio-Elfo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Victriz",
+   "para": "Grimorium Grigorii",
+   "tipo": "usa"
+  },
+  {
+   "de": "Victriz",
+   "para": "Faustus",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Victriz",
+   "para": "Janus Baltazar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Estringardi",
+   "para": "Colégio do Conhecimento",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Estringardi",
+   "para": "Ludgrim",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Estringardi",
+   "para": "Nabu",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Estringardi",
+   "para": "Abadom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Faustus",
+   "para": "Colégio do Conhecimento",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Faustus",
+   "para": "Elfo Dourado",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Faustus",
+   "para": "Grimorium Grigorii",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Grimorium Grigorii",
+   "para": "Levânia",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Grimorium Grigorii",
+   "para": "Grigorii",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Grimorium Grigorii",
+   "para": "Segundo Ciclo",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Irmãos das Sombras",
+   "para": "Colégio do Conhecimento",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Irmãos das Sombras",
+   "para": "Seita",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Irmãos das Sombras",
+   "para": "Elfo Sombrio",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Irmãos das Sombras",
+   "para": "Colégio Necromântico",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Irmãos das Sombras",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Irmãos das Sombras",
+   "para": "Grimorium Grigorii",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Donatar",
+   "para": "Ludgrim",
+   "tipo": "governa"
+  },
+  {
+   "de": "Donatar",
+   "para": "Verrogar",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Ludgrim",
+   "tipo": "habita"
+  },
+  {
+   "de": "Donatar",
+   "para": "Estringardi",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Palier",
+   "para": "Colégio do Conhecimento",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Atradis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Capítulo",
+   "para": "Colégio do Conhecimento",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Elfo Florestal",
+   "para": "Elfo",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Humano",
+   "para": "Colégio do Conhecimento",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Meio-Elfo",
+   "para": "Colégio do Conhecimento",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Calco",
+   "para": "Saravossa",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

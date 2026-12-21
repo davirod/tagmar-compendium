@@ -1,0 +1,819 @@
+{
+ "livro": "071",
+ "paginas": [
+  21,
+  31
+ ],
+ "entidades": [
+  {
+   "nome": "Berserker",
+   "tipo": "profissao",
+   "aliases": [
+    "Berserkers",
+    "Berserkeres",
+    "berserker"
+   ],
+   "resumo": "Guerreiros destemidos movidos por uma fúria espiritual que os fortalece física e misticamente. Não conhecem técnicas avançadas de combate: confiam nas lendas e superstições de seu povo e usam os Ritos Bárbaros, poder místico alimentado por karma. Quase todos são encontrados nas Terras Selvagens e podem se especializar numa Tradição.",
+   "campos": {
+    "Atributos principais": "Físico e Aura (principais), depois Força, Agilidade; Percepção e Carisma de importância limitada; Intelecto é o menos privilegiado",
+    "Restrições": "Só ativam os Ritos usando no máximo armaduras leves",
+    "Habilidades": "Ritos Bárbaros (compra de pontos baseada no atributo Físico)",
+    "Especializações": [
+     "Tradição da Fera",
+     "Tradição do Ferro",
+     "Tradição da Herança",
+     "Tradição do Misticismo",
+     "Tradição do Sangue"
+    ],
+    "Raças": "Meio-Orco, Napóis, Sekbete, Humano, Meio-Elfo, Elfo Florestal, Pequenino (não Elfo Sombrio, Goura, Elfo Dourado nem Anão)",
+    "Equipamento inicial": "Roupa comum, botas, mochila de couro, armadura de couro leve, cinto, pederneiras, capa, par de luvas, uma arma de dano máximo 16 e 15 M.P.",
+    "Inspiração": "Berserkeres nórdicos, guerreiros jaguar astecas, infantaria egípcia; Conan",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    22,
+    23,
+    30,
+    31
+   ]
+  },
+  {
+   "nome": "Feiticeiro",
+   "tipo": "profissao",
+   "aliases": [
+    "Feiticeiros",
+    "feiticeiro"
+   ],
+   "resumo": "Evocador cujo dom se manifesta na puberdade e que aprende a manusear o mana diretamente de entidades de grande poder, por observação e experimentação, sem estudo técnico, sem pedir poder a um deus e sem depender de um ambiente. Suas magias fortalecem corpo e mente, restauram pequenas quantidades de energia física e causam dano direto (nunca em área). Também criam poderosas poções e lutam melhor com armas que os magos.",
+   "campos": {
+    "Atributos principais": "Aura e Percepção, depois Agilidade e Físico; Sensitividade é mais importante que Misticismo",
+    "Restrições": "Não usam armadura, nem leve, pois interfere com o mana",
+    "Especializações": [
+     "Caminho da Bruxaria",
+     "Caminho do Destino",
+     "Caminho do Druidismo",
+     "Caminho dos Sonhos",
+     "Caminho do Xamanismo",
+     "Caminho Dracônico"
+    ],
+    "Raças": "Goura (segundo tabela), Meio-Orco, Napóis, Sekbete, Humano, Meio-Elfo, Elfo Florestal, Elfo Dourado, Pequenino (não Elfo Sombrio nem Anão)",
+    "Equipamento inicial": "Roupa comum, botas, mochila de couro, manto com capuz, cinto, pederneiras, capa, par de luvas, uma arma de dano máximo 12 e 15 M.P.",
+    "Relações": "Podem ter dificuldade com sacerdotes, sobretudo nos Reinos; nas Terras Selvagens muitas tribos lhes dão papel de destaque.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    22,
+    23,
+    33
+   ]
+  },
+  {
+   "nome": "Ritos Bárbaros",
+   "tipo": "regra",
+   "aliases": [
+    "Ritos",
+    "ritos"
+   ],
+   "resumo": "Poder místico dos Berserkers, que funciona basicamente como magia: manifesta poderes sobrenaturais que fortalecem corpo e espírito. Os ritos são ativados com karma e ensinados pelos grandes berserkeres das tribos, tidos como dons espirituais. Cada Tradição os especializa.",
+   "campos": {
+    "Como funciona": "Karma é a fonte de energia; o atributo base para o número de pontos para comprar ritos é o Físico; o karma espiritual usado extrai também energia do corpo do berserker; só podem ser ativados com no máximo armadura leve.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Tradição da Fera",
+   "tipo": "profissao",
+   "aliases": [
+    "Tradição das Feras",
+    "Feral"
+   ],
+   "resumo": "Tradição de Berserkers, também chamados Ferais, muito próximos da natureza, capazes de replicar os poderes dos animais. Usam totens para dar a aliados um benefício menor.",
+   "campos": {
+    "Vestimenta": "Capuz ou capa de pele de lobos, ursos etc.; às vezes crânio como elmo",
+    "Foco": "Capuz, capa ou colar de ossos, dentes ou garras de animais que derrotaram",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    23,
+    30
+   ]
+  },
+  {
+   "nome": "Tradição do Ferro",
+   "tipo": "profissao",
+   "aliases": [
+    "Berserkeres ferreiros"
+   ],
+   "resumo": "Tradição de Berserkers ferreiros, heróis dos povos bárbaros, cuja linhagem protege os ritos fortalecedores de equipamentos mais poderosos. Seus poderes os mantêm preparados com qualquer ferramenta de ataque.",
+   "campos": {
+    "Foco": "Martelos, em geral também a arma preferida",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    23,
+    30
+   ]
+  },
+  {
+   "nome": "Tradição da Herança",
+   "tipo": "profissao",
+   "aliases": [
+    "herdeiros"
+   ],
+   "resumo": "Tradição de Berserkers que absorvem e transmitem os ensinamentos dos antepassados. São aguerridos e perseverantes, desapegados da vida terrena, e seus ritos permitem fazer bem coisas que normalmente não sabem, resgatando o conhecimento de outros.",
+   "campos": {
+    "Foco": "Medalhões, ossos ou armas de antepassados",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    23,
+    30
+   ]
+  },
+  {
+   "nome": "Tradição do Misticismo",
+   "tipo": "profissao",
+   "aliases": [
+    "místicos berserkeres"
+   ],
+   "resumo": "Tradição de Berserkers que confiam na espiritualidade e no poder das ervas. Seus ritos os tornam mais fortes, atentos ou rápidos.",
+   "campos": {
+    "Foco": "Colares de ossos, facas ou coroas reforçadas (às vezes usadas como elmos)",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    23,
+    31
+   ]
+  },
+  {
+   "nome": "Tradição do Sangue",
+   "tipo": "profissao",
+   "aliases": [
+    "sanguinários"
+   ],
+   "resumo": "Tradição de Berserkers que só se sentem completos em combate, de preferência matando. Seus ritos usam o próprio sangue para marcar corpo e armas, melhorando resistência, tolerância a ferimentos e furtividade, e podem provocar sensações diversas em aliados e inimigos.",
+   "campos": {
+    "Foco": "O próprio sangue",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    23,
+    31
+   ]
+  },
+  {
+   "nome": "Caminho da Bruxaria",
+   "tipo": "profissao",
+   "aliases": [
+    "bruxos"
+   ],
+   "resumo": "Caminho de Feiticeiros chamados bruxos. Suas magias drenam poder e energia ao redor e causam malefícios ou benefícios, e fazem poções para mudar de aparência ou rejuvenescer e prolongar a vida.",
+   "campos": {
+    "Foco": "Varinha, vassoura ou caldeirão",
+    "Mestres": "Espíritos malignos ou benignos (anjos, demônios) e às vezes fadas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Caminho do Destino",
+   "tipo": "profissao",
+   "aliases": [
+    "caminho do terceiro olho"
+   ],
+   "resumo": "Caminho dos adivinhos, videntes e cartomantes. Manifestam premonições e profecias, identificam agouros e veem passado, presente e futuro. Entre suas poções conhecidas estão a do amor e a da sorte.",
+   "campos": {
+    "Foco": "Bola de cristal, baralho de tarô ou dados de ossos ou conchas com runas",
+    "Mestres": "Criaturas místicas poderosas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Caminho do Druidismo",
+   "tipo": "profissao",
+   "aliases": [
+    "druidas"
+   ],
+   "resumo": "Caminho dos feiticeiros que aprendem com espíritos da natureza (ninfas, dríades, gnomos, sihdes). Os druidas preservam a natureza em retribuição, fazem poções contra venenos e doenças, e sua poção mais poderosa engrossa a pele como casca de árvore ou rocha. Comungam com a natureza e se teletransportam por plantas.",
+   "campos": {
+    "Foco": "Cajados ou medalhões",
+    "Mestres": "Ninfas, dríades, gnomos e sihdes",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Caminho dos Sonhos",
+   "tipo": "profissao",
+   "aliases": [
+    "sonhadores"
+   ],
+   "resumo": "Caminho dos feiticeiros que aprenderam com criaturas de Dartel; seus poderes ligam-se às brumas. Comunicam-se e manipulam mentes por sonhos, projetam e materializam coisas imaginadas, usam projeção astral e levam outros a viver aventuras em sonhos. Mestres das poções do sono, de comunicação e de projeção astral.",
+   "campos": {
+    "Foco": "Tiara ou talismã em forma de animal ou com parte de criatura mística entalhada",
+    "Mestres": "Criaturas de Dartel",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Caminho do Xamanismo",
+   "tipo": "profissao",
+   "aliases": [
+    "xamãs"
+   ],
+   "resumo": "Caminho dos xamãs, que se consideram ponte entre vivos e espíritos. Cada xamã tem espíritos guardiões (de mortos ou da natureza) que ensinam seus poderes; faz poções alucinógenas e de cura, acessa poderes dos espíritos guias e realiza ataques espirituais. Muitas vezes é líder espiritual e curandeiro de uma tribo selvagem.",
+   "campos": {
+    "Foco": "Objeto ligado a um dos espíritos guardiões",
+    "Mestres": "Espíritos de mortos ou da natureza",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Caminho Dracônico",
+   "tipo": "profissao",
+   "aliases": [
+    "arquifeiticeiros"
+   ],
+   "resumo": "O caminho mais árduo e mais poderoso dos Feiticeiros: exige acordo com um ser tão poderoso quanto um dragão ancestral. Os arquifeiticeiros manipulam mana e energia do elemento do dragão patrono, dominam poções de transmutação (crescimento, encolhimento, voo, hálito de dragão) e têm poderes elementais, escamas, garras, presas e asas.",
+   "campos": {
+    "Mestres": "Dragão ancestral patrono",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Academia dos Duelistas",
+   "tipo": "profissao",
+   "aliases": [
+    "Duelista",
+    "Duelistas"
+   ],
+   "resumo": "Academia de Guerreiros focada em duelos corpo a corpo, semelhante aos gladiadores mas menos brutal; não tem a aptidão dos arqueiros à distância, dos cavaleiros montados, dos guardas na defesa de outros nem dos infantes no golpe em área. Encontra-se em cidades muito militarizadas; o mais hábil pode representar seu exército num duelo que decide uma disputa entre exércitos.",
+   "campos": {
+    "Estilo": "Transformar combate múltiplo em duelo particular, atacar pontos desprotegidos ou vitais; alguns preferem armas rápidas e armaduras leves nas apresentações, outros estratégia cautelosa e defensiva",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Academia dos Guardas",
+   "tipo": "profissao",
+   "aliases": [
+    "Guarda",
+    "Guardas"
+   ],
+   "resumo": "Academia de Guerreiros treinados para proteger um local e suas pessoas: guarda-costas, vigias de tesouros, patrulheiros de ruas e fronteiras. Milícias seguem seu treinamento. Trabalham melhor em equipe, são menos ofensivos que infantes e gladiadores e suas técnicas priorizam combate corpo a corpo com escudo e uma arma, oferecendo suporte ofensivo ou defensivo a um grupo. São os principais inimigos dos ladinos.",
+   "campos": {
+    "Requisitos de ingresso": "Em geral passado sem crimes, obedecer a hierarquia e forte senso de dever",
+    "Hierarquia": "Cadete (recruta, em treinamento); Guarda (subalterno, a maioria); Intendente (guarda experiente que gerencia recursos); Comandante (líder de um regimento, boa estratégia); Capitão (líder de uma guarda). Lar e Blur têm hierarquias e títulos próprios.",
+    "Equipamento": "Armadura do padrão do regimento; escudo com machado, espada ou lança; montarias para patrulha, não para luta",
+    "Divindade": "Por inclinação à lei, podem ter mais afeição a Crizagom",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    24,
+    25
+   ]
+  },
+  {
+   "nome": "Colégio Cronomântico",
+   "tipo": "organizacao",
+   "aliases": [
+    "Colégio dos Cronomântico",
+    "Colégio Cronomântico",
+    "cronomantes"
+   ],
+   "resumo": "Colégio de magos que manipulam o espaço-tempo, mantido em absoluto segredo: muitos acham que fica em Lar, mas só a guarda real, a Elite do Losango e o Arquimago Lüi sabem a verdade. Foi criado numa dimensão paralela pelo encanto ancestral Outra Dimensão, versão da magia Redimensionar, e seus usuários o acessam de qualquer lugar por um pequeno ritual. Guarda seus segredos dos não-elfos.",
+   "campos": {
+    "Sede": "Dimensão paralela, supostamente 'em Lar'",
+    "Líder": "Arquimago Lüi (um dos poucos a saber a verdade)",
+    "Requisitos de ingresso": "Captação cuidadosa de quem possa oferecer algo; rigorosos testes com as magias Quebra de Encantos e Transporte Dimensional e depois o Ritual de Conformidade, que liga ao espaço-tempo",
+    "Doutrina": "Conhecimento místico é segredo valioso, não partilhado com não-elfos",
+    "Magias": "Conjuração de criaturas extraplanares, fortalecimento e prolongamento de encantos, magias defensivas e ofensivas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Colégio Sombrio",
+   "tipo": "organizacao",
+   "aliases": [
+    "Sombrios (colégio)"
+   ],
+   "resumo": "Colégio de magos que retiram poder das profundezas infernais, ligado aos domínios dos príncipes infernais, capaz de causar caos e destruição. Seus membros são em geral elfos sob influência de Caridrândia, doutrinados nos preceitos dos Elfos Sombrios. Ao entrar, o místico escolhe entre o caminho da escuridão (dominar demônios e sombras, fortes magias infernais de ataque) e o caminho criacionista (criar criaturas animadas, objetos e alquimias proibidas). Único colégio permitido aos Elfos Sombrios.",
+   "campos": {
+    "Sede": "Biblioteca Central de Caridrândia",
+    "Doutrina": "Magias tratadas abertamente entre seu povo, mas segredo valioso para os outros povos",
+    "Caminhos": [
+     "Caminho da escuridão",
+     "Caminho criacionista"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    26,
+    27
+   ]
+  },
+  {
+   "nome": "Confraria dos Encantadores",
+   "tipo": "organizacao",
+   "aliases": [
+    "Encantadores"
+   ],
+   "resumo": "Confraria de bardos que manipula a energia da vibração da própria aura para dominar a psique e o corpo de outros seres. Seus encantos não causam dano, mas controlam vítimas, mesmerizam alvos num transe curativo, tornam-nos vulneráveis, revivem lendas e criam marionetes, e são mais discretos que os de qualquer confraria, só detectáveis por magia. Instrumentos preferidos: chocalhos, guizos, sinos e a voz em sons como assobios e gritos; usam joias que soam durante a dança.",
+   "campos": {
+    "Sede": "Dispersa pelas Terras Selvagens",
+    "Hierarquia": "Aspirante, Aprendiz de encantador, Encantador (provou-se a três mestres), Mestre Encantador (estende influência por ao menos cinco encantadores); organização descentralizada e desorganizada",
+    "Requisitos de ingresso": "Prova de sugestão complexa (fazer amigos se voltarem contra si, inimigos virarem amigos, ou fazer a plateia cumprir um desafio)",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Confraria dos Iluminados",
+   "tipo": "organizacao",
+   "aliases": [
+    "Iluminados",
+    "Os Iluminados"
+   ],
+   "resumo": "Confraria secreta de bardos de alta estirpe nobre e grandes comerciantes que ocupam cargos estratégicos em Lar e talvez em outros reinos para elevar a posição política e econômica dos membros. Usa a arte como comunicação secreta e disfarce de ritos e estudos. Suas magias manipulam mente e emoções pela oratória, mudam aparência, escondem ou revelam informação em objetos e imitam ou assimilam magias, inclusive de magos.",
+   "campos": {
+    "Sede": "Em algum lugar de Lar",
+    "Objetivo": "Elevar a posição econômica e política dos membros e da confraria",
+    "Requisitos de ingresso": "Jovens bardos ambiciosos são observados discretamente; pré-aprovados ou indicados pelo conselho são convocados para uma cerimônia de iniciação, às vezes brusca como um rapto",
+    "Doutrina": "Membros não conhecem todos os demais, mas usam gestuais secretos; ajudam-se mutuamente; novo aprendiz só com aprovação do conselho; quem revela a existência da confraria é punido, até com a morte",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    27,
+    28
+   ]
+  },
+  {
+   "nome": "Guilda dos Caçadores de Recompensa",
+   "tipo": "organizacao",
+   "aliases": [
+    "Guilda dos Caçadores de Tesouros",
+    "Caçadores de Recompensa"
+   ],
+   "resumo": "Guilda aberta de ladinos que busca tesouros perdidos e caça procurados pela lei, como guias, seguranças ou especialistas de expedições ou perseguindo pessoas por contrato. Não é secreta nem fora da lei, e muitas vezes seus membros trabalham como mercenários. Cada reino ou região das Terras Selvagens tem uma sede principal e sedes menores, ou representantes hospedados em tabernas.",
+   "campos": {
+    "Sede": "Telas (Domo de Arminus), Uno (mangues), Ala Sul (Blur), Icumus (Caridrândia), Arena dos Montes (Terras Nômades e Bárbaras), Aarom (Lar); descentralizada em núcleos de dois ou três membros nas Estepes Vítreas e nas Geleiras",
+    "Objetivo": "Procurar tesouros e caçar procurados",
+    "Requisitos de ingresso": "Recrutas hábeis em achar pessoas ou informações sobre tesouros em mapas e textos antigos; treinados em navegação, idiomas antigos e habilidades sociais",
+    "Benefícios e restrições em jogo": "Informa membros de novos serviços em troca de taxa administrativa por contrato; membros antigos têm melhores contratos. Úteis: sabedoria de região, línguas, etiqueta, persuasão, negociação, empatia, extrair informação, sobrevivência, rastreamento, navegação.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    28,
+    29
+   ]
+  },
+  {
+   "nome": "Guilda dos Trapaceiros",
+   "tipo": "organizacao",
+   "aliases": [
+    "Trapaceiros"
+   ],
+   "resumo": "Guilda descentralizada de ladinos que exploram as lacunas da lei em vez de violá-la, sob a filosofia 'os fins justificam os meios'. Consideram a honra um conceito infantil. Mantêm máscara de benfeitores ou ingênuos, aplicam golpes de enganação, persuasão e negociação e lutam com golpes sujos e subterfúgios. Existem núcleos secretos entre comerciantes e nobres.",
+   "campos": {
+    "Líder": "Em cada núcleo, a pessoa de maior poder político ou econômico da guilda",
+    "Doutrina": "Os fins justificam os meios; honra é fachada",
+    "Requisitos de ingresso": "Aprendizes costumam ser parentes do mentor ou subordinados promissores cujos segredos o mentor investiga para garantir lealdade",
+    "Benefícios e restrições em jogo": "Peritos em enganação, persuasão, negociação, etiqueta e empatia; combatem com golpes sujos; podem lutar sem armadura ou com armaduras pomposas por ostentação",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Trilha da Noite",
+   "tipo": "profissao",
+   "aliases": [
+    "Vagantes Noturnos"
+   ],
+   "resumo": "Trilha de Rastreadores soturnos, os Vagantes Noturnos, que extraem poder das luas tagmarianas e das sombras que elas geram. Nasceu no Segundo Ciclo de uma antiga linhagem de caçadores da noite, mas ficaram tão brutais quanto o que caçavam e são malvistos pelos outros rastreadores. É a trilha mais comum entre os Elfos Sombrios, e cresce entre os Sekbetes. Combatem por furtividade e emboscada, com magias de venenos e de ampliar efeitos nocivos de animais e plantas.",
+   "campos": {
+    "Restrições": "Visão deturpada da natureza: veem locais corrompidos como a Floresta Sombria e os Mangues como mais belos",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    31
+   ]
+  },
+  {
+   "nome": "Trilha dos Mestres das Feras",
+   "tipo": "profissao",
+   "aliases": [
+    "Mestres das Feras (trilha)"
+   ],
+   "resumo": "Trilha dos Rastreadores mais selvagens, dominadores e com vínculo estreito com animais e criaturas místicas irracionais, que desdenham criaturas dóceis. Vivem soltos com suas criaturas, viajam em busca de criaturas raras para dominar e se juntam a aventureiros para subjugar as que não conseguiriam sozinhos. Suas magias adaptam, aguçam, aceleram, intensificam e fortalecem capacidades instintivas e físicas, suas e dos companheiros.",
+   "campos": {
+    "Magias e poderes especiais": "Aguçar a intuição para o perigo, criar relação de dominância com animais e criaturas místicas, mimetizar capacidades de um animal em outro ou no místico",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    31,
+    32
+   ]
+  },
+  {
+   "nome": "Guerreiro",
+   "tipo": "profissao",
+   "aliases": [
+    "Guerreiros"
+   ],
+   "resumo": "Profissão do Manual de Regras. Nas Terras Selvagens ganha as Academias dos Duelistas e dos Guardas, além das quatro existentes.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Ladino",
+   "tipo": "profissao",
+   "aliases": [
+    "Ladinos"
+   ],
+   "resumo": "Profissão do Manual de Regras. Nas Terras Selvagens ganha as guildas dos Caçadores de Recompensa e dos Trapaceiros.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Bardo",
+   "tipo": "profissao",
+   "aliases": [
+    "Bardos"
+   ],
+   "resumo": "Profissão do Manual de Regras. Nas Terras Selvagens ganha as confrarias dos Encantadores e dos Iluminados.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Mago",
+   "tipo": "profissao",
+   "aliases": [
+    "Magos"
+   ],
+   "resumo": "Profissão do Manual de Regras. Nas Terras Selvagens ganha os colégios Cronomântico e Sombrio.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Rastreador",
+   "tipo": "profissao",
+   "aliases": [
+    "Rastreadores"
+   ],
+   "resumo": "Profissão do Manual de Regras. Nas Terras Selvagens ganha a Trilha da Noite e a Trilha dos Mestres das Feras.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    31
+   ]
+  },
+  {
+   "nome": "Sacerdote",
+   "tipo": "profissao",
+   "aliases": [
+    "Sacerdotes"
+   ],
+   "resumo": "Profissão do Manual de Regras. Entre os Sekbetes, os de tom vermelho são destinados ao sacerdócio ao nascer; entre os Gouras há só um sacerdote capaz de milagres, o líder.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Lar",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino com hierarquia militar própria e diferentes corpos de guarda (Guarda Real, Guarda de Elite). Sede principal da Guilda dos Caçadores de Recompensa em Aarom; abriga a sede secreta da Confraria dos Iluminados e, supostamente, o Colégio Cronomântico.",
+   "campos": {
+    "Raças": "Elfos",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    24,
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "nome": "Blur",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino com hierarquia militar e títulos próprios na Academia dos Guardas e diferentes corpos de guarda. Sede principal da Guilda dos Caçadores de Recompensa em Ala Sul.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    24,
+    25,
+    29
+   ]
+  },
+  {
+   "nome": "Arquimago Lüi",
+   "tipo": "personagem",
+   "aliases": [
+    "Lüi"
+   ],
+   "resumo": "Arquimago que, com a guarda real e a Elite do Losango, conhece o verdadeiro paradeiro do Colégio Cronomântico.",
+   "campos": {
+    "Cargo": "Arquimago",
+    "Onde está": "Lar",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Elite do Losango",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Corpo de elite de Lar, um dos poucos a saber a verdade sobre a localização do Colégio Cronomântico.",
+   "campos": {
+    "Sede": "Lar",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    26
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Berserker",
+   "para": "Ritos Bárbaros",
+   "tipo": "usa"
+  },
+  {
+   "de": "Ritos Bárbaros",
+   "para": "Berserker",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tradição da Fera",
+   "para": "Berserker",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Tradição do Ferro",
+   "para": "Berserker",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Tradição da Herança",
+   "para": "Berserker",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Tradição do Misticismo",
+   "para": "Berserker",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Tradição do Sangue",
+   "para": "Berserker",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Caminho da Bruxaria",
+   "para": "Feiticeiro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Caminho do Destino",
+   "para": "Feiticeiro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Caminho do Druidismo",
+   "para": "Feiticeiro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Caminho dos Sonhos",
+   "para": "Feiticeiro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Caminho do Xamanismo",
+   "para": "Feiticeiro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Caminho Dracônico",
+   "para": "Feiticeiro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Academia dos Duelistas",
+   "para": "Guerreiro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Academia dos Guardas",
+   "para": "Guerreiro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Academia dos Guardas",
+   "para": "Crisagom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Academia dos Guardas",
+   "para": "Ladino",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Colégio Cronomântico",
+   "para": "Mago",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Colégio Sombrio",
+   "para": "Mago",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Confraria dos Encantadores",
+   "para": "Bardo",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Confraria dos Iluminados",
+   "para": "Bardo",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Guilda dos Caçadores de Recompensa",
+   "para": "Ladino",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Guilda dos Trapaceiros",
+   "para": "Ladino",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Trilha da Noite",
+   "para": "Rastreador",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Trilha dos Mestres das Feras",
+   "para": "Rastreador",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Colégio Cronomântico",
+   "para": "Lar",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Arquimago Lüi",
+   "para": "Colégio Cronomântico",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Arquimago Lüi",
+   "para": "Lar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Elite do Losango",
+   "para": "Lar",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Sombrio",
+   "para": "Biblioteca Central de Caridrândia",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Sombrio",
+   "para": "Elfo Sombrio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Confraria dos Iluminados",
+   "para": "Lar",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda dos Caçadores de Recompensa",
+   "para": "Telas",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda dos Caçadores de Recompensa",
+   "para": "Lar",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda dos Caçadores de Recompensa",
+   "para": "Blur",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda dos Caçadores de Recompensa",
+   "para": "Caridrândia",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda dos Caçadores de Recompensa",
+   "para": "Estepes Vítreas",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda dos Caçadores de Recompensa",
+   "para": "Geleiras",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Trilha da Noite",
+   "para": "Elfo Sombrio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Trilha da Noite",
+   "para": "Sekbete",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Berserker",
+   "para": "Sekbete",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Berserker",
+   "para": "Meio-Orco",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Berserker",
+   "para": "Napóis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Feiticeiro",
+   "para": "Sekbete",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Mago",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

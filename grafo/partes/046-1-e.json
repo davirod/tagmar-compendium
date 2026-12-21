@@ -1,0 +1,1084 @@
+{
+ "livro": "046",
+ "paginas": [
+  25,
+  29
+ ],
+ "entidades": [
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [
+    "Aktur",
+    "Arnor"
+   ],
+   "resumo": "Deus da guerra e criador dos anões. Gerou, de dois de seus dedos, o filho Crisagom e a filha Crezir. É aguerrido, mas justo; enérgico, tenta exaltar a força de seus seguidores, mas passa a maior parte do tempo solitário, planejando estratégias militares.",
+   "campos": {
+    "Domínios": [
+     "Guerra"
+    ],
+    "Símbolo": "Duas lanças se chocando (entre os anões de Blur, dois machados de guerra cruzados)",
+    "Aparência": "Entre os sekbets, poderoso lagarto de quatro braços, cada um armado com pesada arma de guerra",
+    "Personalidade": "Justo, enérgico e solitário",
+    "Seguidores": [
+     "Anões",
+     "Moldas (Ordem de Blator)",
+     "Verrogar",
+     "Aktar"
+    ],
+    "Nomes regionais": {
+     "Império": "Aktur",
+     "Sekbets": "Arnor, O Senhor da Guerra"
+    },
+    "Animais sagrados nas Terras Selvagens": [
+     "hipopótamo",
+     "lobo",
+     "rinoceronte",
+     "falcão",
+     "pantera",
+     "lince"
+    ]
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Cambu",
+   "tipo": "divindade",
+   "aliases": [
+    "Bursi",
+    "Pi-Toutucam"
+   ],
+   "resumo": "Deus do comércio, da diplomacia e das relações entre povos diferentes, especialmente popular em Plana e Levânia. Formidável arqueiro na guerra contra os titãs, é alegre, comunicativo e inquieto, sempre em movimento para admirar paisagens ou entregar mensagens.",
+   "campos": {
+    "Domínios": [
+     "Comércio",
+     "Diplomacia",
+     "Relações entre povos"
+    ],
+    "Símbolo": "Círculo sobreposto a setas em todas as direções (círculo para o dinheiro, setas para os pontos cardeais)",
+    "Personalidade": "Alegre, comunicativo e inquieto",
+    "Seguidores": [
+     "Plana",
+     "Levânia",
+     "Birsos",
+     "Napóis"
+    ],
+    "Nomes regionais": {
+     "Império": "Bursi",
+     "Napóis": "Pi-Toutucam, deus pássaro dourado"
+    }
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [
+    "Malemom"
+   ],
+   "resumo": "Deusa da fúria e do prazer na luta, nascida do indicador esquerdo de Blator. De temperamento instável e irascível, tem como doutrina a ordem a todo custo e ódio mortal dos covardes; pune sem piedade os falsos seguidores que abusam do sangue. É mãe de Lena e Plandis com Selimom.",
+   "campos": {
+    "Domínios": [
+     "Fúria",
+     "Prazer na luta"
+    ],
+    "Símbolo": "Relâmpago",
+    "Personalidade": "Instável e irascível",
+    "Dogmas": "Ordem a todo custo",
+    "Seguidores": [
+     "Verrogar"
+    ],
+    "Nomes regionais": {
+     "Sekbets": "Malemom, a Furiosa (lagarto que protege ninhadas, devora covardes e abençoa quem combate)"
+    },
+    "Animais sagrados nas Terras Selvagens": [
+     "tigre",
+     "hiena",
+     "babuíno",
+     "texugo",
+     "gato selvagem"
+    ]
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Crisagom",
+   "tipo": "divindade",
+   "aliases": [
+    "Tauram",
+    "Urir",
+    "O Justo"
+   ],
+   "resumo": "Deus da honra, da estratégia e da bravura relacionadas ao combate, nascido do indicador direito de Blator. Determinado e de vontade férrea, implacável com o mal e a injustiça, atua em tribunais de assuntos seculares como guerra, comércio e aplicação da lei.",
+   "campos": {
+    "Domínios": [
+     "Honra",
+     "Estratégia",
+     "Bravura",
+     "Justiça"
+    ],
+    "Símbolo": "Balança (entre os guerreiros, espada com a ponta no chão, equilibrando Bravura, Nobreza Espiritual, Honra e Justiça)",
+    "Personalidade": "Determinado, forte e justo",
+    "Seguidores": [
+     "Azanti",
+     "Guerreiros",
+     "Napóis"
+    ],
+    "Nomes regionais": {
+     "Império": "Tauram, o deus touro (virilidade)",
+     "Geleira": "O Justo, O Valente, O Corajoso, O Voraz",
+     "Sekbets": "Urir, O Bravo (lagarto alto com lança de duas pontas)",
+     "Napóis": "deus pássaro branco"
+    },
+    "Animais sagrados nas Terras Selvagens": [
+     "urso marrom",
+     "águia real",
+     "gorila",
+     "alce",
+     "crocodilo",
+     "coruja"
+    ]
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [
+    "O Velho",
+    "O Ancião",
+    "deus da Morte"
+   ],
+   "resumo": "Deus do ciclo de vida e morte, que zela pela existência pós-morte, autoriza a reencarnação e julga as almas. É visto como frio e imparcial, discreto e silencioso, e se comunica com os mortais por enviados, sonhos e visões. Seus seguidores odeiam mortos-vivos e demônios, que comprometem o ciclo.",
+   "campos": {
+    "Domínios": [
+     "Vida e morte",
+     "Reencarnação",
+     "Julgamento das almas"
+    ],
+    "Símbolo": "Círculo preto quase totalmente coberto por círculo branco (eclipse); outros: número 8 deitado, círculo meio preto meio branco",
+    "Personalidade": "Frio, imparcial, silencioso",
+    "Dogmas": "Ódio a mortos-vivos e demônios",
+    "Nomes regionais": {
+     "Geleira": "O Velho, O Ancião"
+    },
+    "Animais sagrados nas Terras Selvagens": [
+     "cobra",
+     "rato",
+     "corvo",
+     "abutre"
+    ]
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Ganis",
+   "tipo": "divindade",
+   "aliases": [
+    "Trina"
+   ],
+   "resumo": "Deusa do mar e das águas em geral, caprichosa e de personalidade instável. É mãe de Quiris e Liris e gerou as ninfas de Tagmar a partir de fios dourados de seus cabelos. É temida por marinheiros e piratas, que fazem rituais antes de viajar, e adorada por populações costeiras, ribeirinhas e lacustres.",
+   "campos": {
+    "Domínios": [
+     "Mar",
+     "Águas"
+    ],
+    "Símbolo": "Náutilo (caracol marinho)",
+    "Personalidade": "Caprichosa e instável",
+    "Seguidores": [
+     "Conti",
+     "Porto Livre",
+     "Marinheiros",
+     "Piratas"
+    ],
+    "Nomes regionais": {
+     "Império": "Trina"
+    },
+    "Rumores": "Nas Terras Selvagens, alguns dizem que o Leviatã é o avatar da deusa."
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Lena",
+   "tipo": "divindade",
+   "resumo": "Filha de Selimom e Crezir, deusa do prazer erótico, do prazer no trabalho, das coisas bem feitas e do perfeccionismo como doutrina. Busca trazer felicidade pela perfeição e beleza; é paciente, mas capaz de ir do pacífico ao furioso quando se indigna.",
+   "campos": {
+    "Domínios": [
+     "Prazer erótico",
+     "Trabalho bem feito",
+     "Perfeccionismo"
+    ],
+    "Símbolo": "Rosa dentro de um círculo",
+    "Personalidade": "Paciente, de temperamento forte",
+    "Seguidores": [
+     "Napóis (deusa ave de plumagem exuberante)"
+    ],
+    "Relações com outros deuses": "Amor milenar com Parom; irmã de Plandis"
+   },
+   "paginas": [
+    26,
+    27
+   ]
+  },
+  {
+   "nome": "Liris",
+   "tipo": "divindade",
+   "aliases": [
+    "Líris"
+   ],
+   "resumo": "Deusa da colheita, filha de Sevides e Ganis, amada e temida por agricultores e pastores por ser imprevisível. Efusiva e alegre, tem humor variável como o de sua mãe.",
+   "campos": {
+    "Domínios": [
+     "Colheita"
+    ],
+    "Símbolo": "Foice dourada",
+    "Seguidores": [
+     "Agricultores",
+     "Pastores",
+     "Eredra",
+     "Acordo"
+    ],
+    "Relações com outros deuses": "Irmã de Quiris"
+   },
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [
+    "Maira Mon",
+    "Maira Vet",
+    "Maira Nil",
+    "Sarina"
+   ],
+   "resumo": "Grande mediadora das forças da natureza, que transformou a energia dos titãs mortos em todos os elementos do universo e, com Sevides, Líris e Quiris, encheu o mundo de vida. Governa criaturas vivas, vegetais, rochas e montanhas. É pacífica e se apresenta sob três aspectos: Mon (minérios, louvada pelos anões), Vet (plantas, adorada pelos elfos) e Nil (animais, amada pelos rastreadores).",
+   "campos": {
+    "Domínios": [
+     "Natureza",
+     "Criaturas vivas",
+     "Rochas e montanhas",
+     "Harmonia"
+    ],
+    "Símbolo": "Tríade de dois círculos entrelaçados",
+    "Personalidade": "Calma e benevolente",
+    "Seguidores": [
+     "Anões (Mon)",
+     "Elfos (Vet)",
+     "Rastreadores (Nil)",
+     "Acordo"
+    ],
+    "Nomes regionais": {
+     "Império": "Sarina (dictíneos)",
+     "Geleira": "Maira Nil: O Grande Urso Glacial; Maira Vet: A Velha Árvore; Maira Mon: O Pai da Terra",
+     "Napóis": "deusa ave esverdeada de cauda multicolorida"
+    },
+    "Relações com outros deuses": "Casada com Palier; mãe de Parom; irmã de Selimom e Sevides"
+   },
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "resumo": "Deus do conhecimento e da magia, criador dos elfos e patrono da alquimia, fonte de todo conhecimento de Tagmar e Sábio e Conselheiro dos deuses. Adorado como pai nas florestas élficas e nos centros de saber, é por vezes visto como arrogante pelo orgulho de suas criações. Tem uma rixa com o filho Parom por suas personalidades divergentes.",
+   "campos": {
+    "Domínios": [
+     "Conhecimento",
+     "Magia",
+     "Alquimia"
+    ],
+    "Símbolo": "Livro aberto",
+    "Personalidade": "Sábio, às vezes arrogante",
+    "Seguidores": [
+     "Elfos",
+     "Calco",
+     "Colégios de magia"
+    ],
+    "Dias sagrados": "Acende-se uma vela a ele antes de exames em colégios de magia",
+    "Relações com outros deuses": "Casado com Maira; pai de Parom"
+   },
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Parom",
+   "tipo": "divindade",
+   "resumo": "Filho de Maira e Palier, deus dos artífices, do poder das mãos e do trabalho artesanal sobre a matéria. Ensinou aos anões o trabalho em rocha e metal, e alguns o reverenciam mais que a Blator. É perfeccionista e ocupado, e ama a deusa Lena.",
+   "campos": {
+    "Domínios": [
+     "Artífices",
+     "Trabalho manual",
+     "Forja"
+    ],
+    "Símbolo": "Bigorna (trapézio com a menor face como base); versões elaboradas têm uma mão suja de barro; ou uma mão tecendo ou moldando",
+    "Seguidores": [
+     "Anões",
+     "Artesãos"
+    ],
+    "Nomes regionais": {
+     "Geleira": "O Mestre"
+    },
+    "Relações com outros deuses": "Rixa com Palier; amante de Lena"
+   },
+   "paginas": [
+    27,
+    28
+   ]
+  },
+  {
+   "nome": "Plandis",
+   "tipo": "divindade",
+   "resumo": "Filho de Selimom e Crezir, irmão de Lena, deus da paixão cega, da inconsequência e dos loucos, e inspiração dos artistas. Simboliza o caos criador e a liberdade; inconstante, passa da tristeza à alegria num instante. Sua imprevisibilidade foi essencial para derrotar o titã Crônus.",
+   "campos": {
+    "Domínios": [
+     "Paixão cega",
+     "Loucura",
+     "Arte",
+     "Caos criador",
+     "Tempestades"
+    ],
+    "Símbolo": "Espiral preta e branca; sua ordem usa duas cobras, uma preta e outra branca, devorando-se pelas caudas num círculo",
+    "Personalidade": "Inconstante",
+    "Seguidores": [
+     "Artistas",
+     "Napóis (deus ave preto e branco)"
+    ]
+   },
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Quiris",
+   "tipo": "divindade",
+   "aliases": [
+    "Quíris"
+   ],
+   "resumo": "Deus do plantio, cultuado pelas populações ribeirinhas do rio Quiris e por pastores e agricultores da Região dos Reinos. Calmo, paciente, perfeccionista e reservado, prefere acompanhar as coisas de longe. É representado à direita do pai, Sevides.",
+   "campos": {
+    "Domínios": [
+     "Plantio"
+    ],
+    "Símbolo": "Cesto com sementes (às vezes um arado)",
+    "Personalidade": "Calmo e reservado",
+    "Seguidores": [
+     "Agricultores",
+     "Eredra",
+     "Acordo",
+     "Conti"
+    ],
+    "Relações com outros deuses": "Filho de Sevides e Ganis; irmão de Líris"
+   },
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [
+    "Cupaqui"
+   ],
+   "resumo": "Irmão de Maira e deus do amor, da paz, da certeza e da firmeza de espírito, com muitos seguidores entre os que buscam paz em meio às guerras. Calmo e compreensivo, procura lições nos erros de seus fiéis. Teve com Crezir os deuses Lena e Plandis.",
+   "campos": {
+    "Domínios": [
+     "Amor",
+     "Paz",
+     "Certeza",
+     "Firmeza de espírito"
+    ],
+    "Símbolo": "Escudo branco adornado com detalhes dourados",
+    "Personalidade": "Calmo e compreensivo",
+    "Seguidores": [
+     "Calco",
+     "Filanti",
+     "Moldas"
+    ],
+    "Nomes regionais": {
+     "Gouras": "Cupaqui, homem-sapo gigante e obeso"
+    },
+    "Relações com outros deuses": "Irmão de Maira; pai de Lena e Plandis com Crezir"
+   },
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Sevides",
+   "tipo": "divindade",
+   "aliases": [
+    "Bismaral"
+   ],
+   "resumo": "Deus da agricultura e da criação de animais domésticos e de rebanho, da fertilidade e do amadurecimento dos frutos. Pacífico, justo, não vingativo e atarefado, foi chamado por Maira para povoar o mundo com vida. Com Ganis teve Quiris e Líris.",
+   "campos": {
+    "Domínios": [
+     "Agricultura",
+     "Rebanhos",
+     "Fertilidade"
+    ],
+    "Símbolo": "Sol",
+    "Personalidade": "Pacífico, justo e atarefado",
+    "Seguidores": [
+     "Agricultores",
+     "Eredra",
+     "Dictíneos"
+    ],
+    "Nomes regionais": {
+     "Império": "Bismaral, esperado após a seca graças ao casamento sagrado de Sarina e Tauram"
+    },
+    "Relações com outros deuses": "Irmão de Maira e Selimom; pai de Quiris e Líris"
+   },
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Tanis",
+   "tipo": "divindade",
+   "resumo": "Titã segunda, e não deusa propriamente, supostamente filha de Blator com Ekisis. Despertada pelos anões do clã Crinsom, intercedeu por eles na guerra dos clãs de Blur, o que provocou a ira dos deuses; foi persuadida a agir com discrição. Guiou os Crinsom exilados ao Império, onde seu culto se popularizou. Domina o fogo, o magma e a transmutação, e ainda é infantil e voluntariosa.",
+   "campos": {
+    "Domínios": [
+     "Fogo",
+     "Magma",
+     "Transmutação"
+    ],
+    "Símbolo": "Chama",
+    "Seguidores": [
+     "Anões Crinsom",
+     "Região do Império",
+     "Cidades-Estados"
+    ],
+    "Relações com outros deuses": "Filha provável de Blator e Ekisis; a rocha que ferve"
+   },
+   "paginas": [
+    29,
+    32
+   ]
+  },
+  {
+   "nome": "Ekisis",
+   "tipo": "divindade",
+   "resumo": "Divindade citada como mãe de Tanis, com Blator, segundo os cosmologistas de Tagmar.",
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Panteão de Tagmar",
+   "tipo": "conceito",
+   "aliases": [
+    "Deuses de Tagmar",
+    "Os deuses"
+   ],
+   "resumo": "Conjunto das dezesseis divindades listadas no livro (Blator, Cambu, Crezir, Crisagom, Cruine, Ganis, Lena, Liris, Maira, Palier, Parom, Plandis, Quiris, Selimom, Sevides, Tanis), descendentes dos titãs e criadores do reino material. Cada um tem religiões espalhadas por todas as regiões.",
+   "campos": {
+    "Número": "16 listados (Tanis é titã segunda)"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Blur",
+   "tipo": "reino",
+   "resumo": "Terra dos anões, onde houve a guerra entre os clãs anões; os Crinsom foram exilados de lá.",
+   "campos": {
+    "Função": "Terra e clãs dos anões"
+   },
+   "paginas": [
+    25,
+    29
+   ]
+  },
+  {
+   "nome": "Crinsom",
+   "tipo": "povo",
+   "aliases": [
+    "Anões Crinsom",
+    "Clã Crinsom"
+   ],
+   "resumo": "Clã de anões de Blur que despertou Tanis e passou a adorá-la. Foram exilados de Blur após a guerra entre clãs, guiados por ela até a Região do Império.",
+   "campos": {
+    "Raça": "Anão",
+    "Onde vive": "Região do Império",
+    "Costumes": "Culto a Tanis"
+   },
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Aktar",
+   "tipo": "reino",
+   "resumo": "Nação da Região do Império onde o deus mais venerado é Blator, ali chamado Aktur.",
+   "campos": {
+    "Religião": "Aktur (Blator)"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Sekbets",
+   "tipo": "povo",
+   "aliases": [
+    "Sekbet"
+   ],
+   "resumo": "Povo das Terras Selvagens que representa os deuses como lagartos: Blator como Arnor, Crezir como Malemom e Crisagom como Urir.",
+   "campos": {
+    "Onde vive": "Terras Selvagens",
+    "Costumes": "Deuses lagartos"
+   },
+   "paginas": [
+    25,
+    26
+   ]
+  },
+  {
+   "nome": "Napóis",
+   "tipo": "povo",
+   "aliases": [
+    "Napói"
+   ],
+   "resumo": "Povo que adora os deuses em forma de aves coloridas; mais adora Cambu, como Pi-Toutucam, e também Crisagom, Lena, Maira e Plandis.",
+   "campos": {
+    "Costumes": "Deuses aves"
+   },
+   "paginas": [
+    25,
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "nome": "Birsos",
+   "tipo": "povo",
+   "resumo": "Povo da Região do Império que reverencia muito Cambu, ali chamado Bursi.",
+   "campos": {
+    "Onde vive": "Região do Império"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Dictíneos",
+   "tipo": "povo",
+   "resumo": "Povo da Região do Império que conhece Maira como Sarina e Sevides como Bismaral, e acredita que o casamento sagrado de Sarina e Tauram assegura a vinda de Bismaral após a seca.",
+   "campos": {
+    "Onde vive": "Região do Império",
+    "Costumes": "Casamento sagrado de Sarina e Tauram"
+   },
+   "paginas": [
+    27,
+    28
+   ]
+  },
+  {
+   "nome": "Gouras",
+   "tipo": "povo",
+   "resumo": "Povo mais pacífico dos mangues, para quem Selimom se manifesta como um homem-sapo gigante e obeso, Cupaqui.",
+   "campos": {
+    "Onde vive": "Mangues"
+   },
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Leviatã",
+   "tipo": "criatura",
+   "resumo": "Criatura temida nas Terras Selvagens que alguns dizem ser o avatar de Ganis em Tagmar.",
+   "campos": {
+    "Habitat": "Mares das Terras Selvagens"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Ninfa",
+   "tipo": "criatura",
+   "aliases": [
+    "Ninfas"
+   ],
+   "resumo": "Criaturas geradas por Ganis a partir de fios dourados de seus cabelos, muito comuns antes do Cataclismo, só encontradas atualmente em Dartel.",
+   "campos": {
+    "Categoria": "Fadas",
+    "Habitat": "Dartel"
+   },
+   "paginas": [
+    26
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Blator",
+   "para": "Anão",
+   "tipo": "criou"
+  },
+  {
+   "de": "Blator",
+   "para": "Crisagom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Crezir",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Tanis",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Ekisis",
+   "para": "Tanis",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Selimom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Lena",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Plandis",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Selimom",
+   "para": "Lena",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Selimom",
+   "para": "Plandis",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Lena",
+   "para": "Plandis",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Lena",
+   "para": "Parom",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Ganis",
+   "para": "Quiris",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Ganis",
+   "para": "Liris",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Sevides",
+   "para": "Quiris",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Sevides",
+   "para": "Liris",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Sevides",
+   "para": "Ganis",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Liris",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Maira",
+   "para": "Selimom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Maira",
+   "para": "Sevides",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Maira",
+   "para": "Palier",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Maira",
+   "para": "Parom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Palier",
+   "para": "Parom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Palier",
+   "para": "Parom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Palier",
+   "para": "Elfo",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ganis",
+   "para": "Ninfa",
+   "tipo": "criou"
+  },
+  {
+   "de": "Parom",
+   "para": "Anão",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Maira",
+   "para": "Anão",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Maira",
+   "para": "Elfo",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Plandis",
+   "para": "Crônus",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Titã Treva",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cruine",
+   "para": "Titã Luz",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cruine",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Tanis",
+   "para": "Crinsom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Crinsom",
+   "para": "Blur",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Crinsom",
+   "para": "Tanis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Crinsom",
+   "para": "Região do Império",
+   "tipo": "habita"
+  },
+  {
+   "de": "Crinsom",
+   "para": "Anão",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Tanis",
+   "para": "Titãs-Segundos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Aktar",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Aktar",
+   "para": "Região do Império",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Blur",
+   "para": "Anão",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cambu",
+   "para": "Plana",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Cambu",
+   "para": "Levânia",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Cambu",
+   "para": "Birsos",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Birsos",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napóis",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napóis",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napóis",
+   "para": "Lena",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napóis",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napóis",
+   "para": "Plandis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sekbets",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sekbets",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sekbets",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sekbets",
+   "para": "Região das Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dictíneos",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dictíneos",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dictíneos",
+   "para": "Região do Império",
+   "tipo": "habita"
+  },
+  {
+   "de": "Gouras",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Leviatã",
+   "para": "Ganis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Leviatã",
+   "para": "Região das Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Ninfa",
+   "para": "Dartel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Blator",
+   "para": "Verrogar",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Verrogar",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Crisagom",
+   "para": "Azanti",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ganis",
+   "para": "Conti",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ganis",
+   "para": "Porto Livre",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Selimom",
+   "para": "Calco",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Palier",
+   "para": "Calco",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Eredra",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Liris",
+   "para": "Eredra",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Sevides",
+   "para": "Eredra",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ganis",
+   "para": "Eredra",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Panteão de Tagmar",
+   "para": "Titãs Primordiais",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Cambu",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Crisagom",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ganis",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Lena",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Liris",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Maira",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Palier",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Parom",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Plandis",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Selimom",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Sevides",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tanis",
+   "para": "Panteão de Tagmar",
+   "tipo": "parte_de"
+  }
+ ]
+}

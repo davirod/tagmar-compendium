@@ -1,0 +1,646 @@
+{
+ "livro": "077",
+ "paginas": [
+  141,
+  146
+ ],
+ "entidades": [
+  {
+   "nome": "Adquirindo Habilidades de Combate",
+   "tipo": "regra",
+   "aliases": [
+    "Criação 3ª Parte"
+   ],
+   "resumo": "Terceira parte da criação de personagem: definir posses iniciais, Defesa e Absorção, Energia Física, Energia Heroica, Grupos de Armas e Tabela de Armas. Quem usa as fichas prontas do Livro dos Arquétipos pula esta parte e vai ao capítulo de Magia. O livro recomenda a ficha automatizada em Excel.",
+   "campos": {
+    "Como funciona": "Ordem: 1) Posses Iniciais; 2) Defesa e Absorção; 3) Energia Física; 4) Energia Heroica; 5) Grupos de Armas; 6) Tabela de Armas.",
+    "Nota": "Também aparece como «Criação 3ª Parte»."
+   },
+   "paginas": [
+    141
+   ]
+  },
+  {
+   "nome": "Posses Iniciais",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Cada personagem começa com equipamentos e dinheiro conforme a profissão, anotados em «Pertences & Afins». A arma citada é escolhida na tabela de armas com o dano máximo indicado e vale como herança de família, que o jogador nunca vende. O jogador pode abrir mão do equipamento (não da arma) e receber 20 M.P. para comprar o seu próprio; o livro recomenda fortemente pegar a lista pronta.",
+   "campos": {
+    "Valores": [
+     "Bardo: armadura de couro rígido, roupa comum, calçado comum, cinto, mochila de couro, cantil, lamparina a óleo, capa, chapéu, instrumento musical, uma arma de dano máximo 16 e 5 M.P.; Defesa Base L2, Absorção +12.",
+     "Guerreiro: armadura de couro rígido, escudo pequeno, elmo aberto, roupa comum, botas, mochila de couro, cantil, cinto, uma arma de dano máximo 16 e 1 M.P.; Defesa Base L3, Absorção +18.",
+     "Ladino: armadura de couro rígido, escudo pequeno, roupa comum, calçado comum, mochila de couro, navalha, 10 pítons para alpinismo, manto com capuz, 20 metros de corda, uma arma de dano máximo 12 e 3 M.P.; Defesa Base L3, Absorção +16.",
+     "Mago: roupa comum, calçado comum, mochila de couro, manto com capuz, cinto, pederneiras, pena e tinta, pergaminho, uma arma de dano máximo 8 e 15 M.P.; Defesa Base L0, Absorção 0.",
+     "Rastreador: armadura de couro rígido, roupa comum, botas, mochila de couro, cinto, pederneiras, capa, par de luvas, uma arma de dano máximo 16 e 5 M.P.; Defesa Base L2, Absorção +12.",
+     "Sacerdote: armadura de couro rígido, escudo pequeno, elmo aberto, roupa comum, calçado comum ou botas, mochila de couro, símbolo sagrado de ferro, água abençoada, manto com capuz, cinto, pederneiras, uma arma de dano máximo 16 e 1 M.P.; Defesa Base L3, Absorção +18."
+    ],
+    "Nota": "A tabela saiu embaralhada na conversão do PDF; os números foram associados a cada profissão pela soma de armadura, escudo e elmo (por exemplo couro rígido +12, escudo pequeno +4, elmo aberto +2 dão os +16 e +18 conferidos). A sigla «M.P.» não é expandida no trecho."
+   },
+   "paginas": [
+    141
+   ]
+  },
+  {
+   "nome": "Determinando a Defesa e Absorção",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Calcula a Defesa Ativa somando a parte numérica da Defesa Base da armadura (tabela de Equipamentos de Defesa) ao Atributo Agilidade (negativo conta como 0), mais +1 se usar escudo pequeno ou grande e +2 se escudo torre, mais bônus de itens mágicos. A Defesa Passiva ignora Agilidade e escudo. A Absorção é a soma da absorção de armadura, elmo e escudo e entra no cálculo da EF.",
+   "campos": {
+    "Como funciona": "O tipo é anotado como L, M ou P com o valor ao lado. Exemplo: guerreiro com Agilidade 2, couro rígido (L2), elmo e escudo pequeno: Defesa Ativa L5 (2 + 2 de Agilidade + 1 do escudo). Um personagem só pode vestir uma armadura, um escudo e um elmo por vez. As colunas Físico Mínimo e Força Mínima são requisitos para usar o equipamento: sem o mínimo, pode possuí-lo mas não usá-lo."
+   },
+   "paginas": [
+    142
+   ]
+  },
+  {
+   "nome": "Equipamentos de Defesa",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Tabela de armaduras, escudos e elmos com Defesa Base, Absorção e requisitos mínimos de Físico e Força.",
+   "campos": {
+    "Itens": [
+     "Nada: Defesa Base L0, Absorção 0.",
+     "Couro Leve: L1, Absorção +8, Físico mínimo -2.",
+     "Couro Rígido: L2, Absorção +12, Físico mínimo -1.",
+     "Cota de Malha Parcial: M1, Absorção +18, Físico mínimo 0.",
+     "Cota de Malha Completa: M2, Absorção +22, Físico mínimo 0.",
+     "Couraça Parcial: P1, Absorção +28, Físico mínimo 1.",
+     "Couraça Completa: P2, Absorção +32, Físico mínimo 1.",
+     "Escudo Pequeno: Defesa +1, Absorção +4, Força mínima -1; usado com uma mão por todas as raças.",
+     "Escudo Grande: Defesa +1, Absorção +8, Força mínima 0; pequeninos o usam com duas mãos.",
+     "Escudo Torre: Defesa +2, Absorção +12, Força mínima 1; pequeninos não podem usar.",
+     "Elmo Aberto: Absorção +2. Elmo Fechado: Absorção +4."
+    ],
+    "Nota": "Tabela embaralhada na conversão; associação feita pela ordem das linhas e conferida com as Posses Iniciais (couro rígido +12, escudo pequeno +4, elmo aberto +2)."
+   },
+   "paginas": [
+    142
+   ]
+  },
+  {
+   "nome": "Armaduras, Elmos e Escudos Mágicos",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Objetos mágicos com bênção dupla: além de magias e poderes especiais, unem-se ao possuidor e sua Absorção, sempre maior que a normal, vale mesmo contra Crítico. Cada um tem bônus numérico (+1 a +5) e indicação se soma na Absorção e, para armadura e escudo, também na Defesa.",
+   "campos": {},
+   "paginas": [
+    143
+   ]
+  },
+  {
+   "nome": "Cálculo da Energia Física",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "A EF do personagem é a EF Básica da raça mais os Atributos Força e Físico, mais a Absorção dos equipamentos de defesa e de itens mágicos que deem bônus de Absorção. A «EF sem contar a Absorção» anota a EF sem os equipamentos.",
+   "campos": {
+    "Como funciona": "Humano com Força 3 e Físico 2: 17+3+2 = 22. Humano com Força 0 e Físico -1: 16. Depois soma-se a Absorção de armadura, elmo, escudo e itens mágicos.",
+    "Valores": "EF Básica: anão 15, elfo dourado 13, elfo florestal 14, humano 17, meio-elfo 15, pequenino 11."
+   },
+   "paginas": [
+    143
+   ]
+  },
+  {
+   "nome": "Cálculo da Energia Heroica",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "No primeiro Estágio, a EH é o Atributo Físico somado à EH Básica da profissão. Para os demais Estágios consulta-se o capítulo de Evolução.",
+   "campos": {
+    "Valores": "EH Básica: Bardo 9, Guerreiro 18, Ladino 12, Mago 6, Rastreador 15, Sacerdote 12."
+   },
+   "paginas": [
+    143
+   ]
+  },
+  {
+   "nome": "Grupos de Armas",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Armas são divididas em pequenos grupos de uso semelhante; cada profissão ganha pontos para Grupos de Armas na criação e a cada mudança de Estágio. Quanto maior o nível num Grupo, mais hábil o personagem; quanto mais Grupos, mais versátil. Cada Grupo é considerado em separado e custa mais quanto mais difícil o manuseio, e pontos podem ser acumulados entre Estágios.",
+   "campos": {
+    "Como funciona": "Pode-se comprar mais de um nível de uma vez no mesmo Grupo, desde que o nível não passe do Estágio atual. Personagem com Força menor que a Força Mínima não usa a arma (não compre Grupo que não pode usar). As colunas Pq, An, El, ME e Hu (pequenino, anão, elfo, meio-elfo, humano) dizem como a raça usa a arma: X não pode usar, 2m duas mãos, 1m uma mão; a espada de mão e meia pode ser usada das duas formas, com estatísticas diferentes. Saber usar uma arma não é possuí-la, e possuir não é saber usar (sem nível, aplica-se Combate com Armas Sem Nível). Anota-se na ficha o total dos Grupos e os pontos não gastos.",
+    "Valores": "Pontos para Grupos de Armas por profissão: Bardo 3, Guerreiro 10, Ladino 7, Mago 1, Rastreador 5, Sacerdote 5."
+   },
+   "paginas": [
+    144
+   ]
+  },
+  {
+   "nome": "Tabela de Armas",
+   "tipo": "regra",
+   "aliases": [
+    "Fazendo sua Tabela de Armas"
+   ],
+   "resumo": "Depois de comprar Grupos de Armas, determina-se a Coluna de Ataque de cada arma que o personagem possui. Para cada arma soma-se o Atributo da coluna «Bônus» ao nível no Grupo, obtendo o Total na Arma; esse Total soma-se a cada valor L, M e P da arma. Nas armas principais preenchem-se as linhas de 1 a 7, repetindo a linha de cima menos 1. O dano de cada arma (25%, 50%, 75%, 100%) soma-se à Força.",
+   "campos": {
+    "Como funciona": "Exemplo: Guerreiro com nível 2 em CmE (espada) e PmA (arco simples), Força 4, Agilidade 3, Percepção 1: Total CmE = 2+3 = 5; a espada tem bônus L, M, P de +3, 0 e -3 e dá 8, 5 e 2. Total PmA = 2+1 = 3; o arco simples tem 3, 1 e -4 e dá 6, 4 e -1. Danos da espada: 4, 8, 12, 16 (25/50/75/100%) mais Força 4 = 8, 12, 16, 20. Arco simples: 3, 6, 9, 12 mais Força = 7, 10, 13, 16. Armas de arremesso e disparo têm alcance (visto adiante)."
+   },
+   "paginas": [
+    145
+   ]
+  },
+  {
+   "nome": "Total na Arma",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Valor que soma o Atributo da coluna «Bônus» da Tabela Geral de Armas ao nível do personagem no Grupo de Armas correspondente. Somado aos valores L, M e P da arma, dá a Coluna de Ataque.",
+   "campos": {},
+   "paginas": [
+    145
+   ]
+  },
+  {
+   "nome": "Tabela Geral de Armas",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Tabela com todas as armas, agrupadas em Grupos de Armas: tipo do grupo, custo, alcance, Força mínima, atributo de bônus, bônus L/M/P para a Coluna de Ataque, dano a 25%, 50%, 75% e 100%, e como cada raça usa a arma (uma mão, duas mãos ou não usa).",
+   "campos": {
+    "Como funciona": "Cada linha: [Alcance] Força Mín. | Bônus (atributo) | L M P | dano 25/50/75/100 | Pq An El ME Hu.",
+    "Nota": "A tabela continua após o fim da fatia (página 146 é o fim do trecho): faltam os demais grupos de armas. Na conversão, nomes de armas e linhas de dados saíram intercalados; a associação é provável pela ordem."
+   },
+   "paginas": [
+    146
+   ]
+  },
+  {
+   "nome": "Grupo de Armas CD",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grupo de Armas CD da Tabela Geral de Armas: Manopla (e golpe desarmado).",
+   "campos": {
+    "Código": "CD",
+    "Custo": 1,
+    "Itens": [
+     "Manopla (e golpe desarmado): linhas L -1 M -4, bônus Agilidade, Força mín. -2 e -1; danos 1/2/3/4 e 2/4/6/8; uma mão para todas as raças."
+    ],
+    "Nota": "Combate Desarmado; o nome da primeira linha de dados (golpes sem arma) se perdeu e ficou só «Manopla»; as duas linhas não são associadas com segurança."
+   },
+   "paginas": [
+    146
+   ]
+  },
+  {
+   "nome": "Grupo de Armas CI",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grupo de Armas CI da Tabela Geral de Armas: Boleadeira, Rede.",
+   "campos": {
+    "Código": "CI",
+    "Custo": 1,
+    "Itens": [
+     "Boleadeira: alcance 20 m, Força mín. -1, bônus Agilidade, L -1 M 1 P 3, sem dano (X), duas mãos para todas as raças.",
+     "Rede: alcance 5 m, Força mín. -1, bônus Agilidade, L 0 M 2 P 3, sem dano (X), uma mão."
+    ]
+   },
+   "paginas": [
+    146
+   ]
+  },
+  {
+   "nome": "Grupo de Armas CL",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grupo de Armas CL da Tabela Geral de Armas: Faca, Punhal, Bumerangue, Bumerangue de corte.",
+   "campos": {
+    "Código": "CL",
+    "Custo": 1,
+    "Itens": [
+     "Faca: Força mín. -2, bônus Agilidade, L 3 M -2 P -3, dano 1/2/3/4, uma mão.",
+     "Punhal: alcance 20 m, Força mín. -2, bônus Agilidade, L 3 M -2 P -3, dano 2/4/6/8, uma mão.",
+     "Bumerangue: alcance 40 m, Força mín. -1, bônus Percepção, L 2 M 0 P -4, dano 1/2/3/4, uma mão.",
+     "Bumerangue de corte: Força mín. -1, bônus Percepção, L 2 M 0 P -4, dano 2/4/6/8, uma mão."
+    ],
+    "Nota": "Os nomes e linhas desse grupo saíram intercalados; a associação Faca/Punhal e do alcance de 40 m é a mais provável."
+   },
+   "paginas": [
+    146
+   ]
+  },
+  {
+   "nome": "Grupo de Armas CLD",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grupo de Armas CLD da Tabela Geral de Armas: Funda (projétil de pedra), Funda (projétil de metal).",
+   "campos": {
+    "Código": "CLD",
+    "Custo": 1,
+    "Itens": [
+     "Funda (projétil de pedra): alcance 60 m, Força mín. -1, bônus Percepção, L 2 M -1 P -3, dano 1/2/3/4, uma mão.",
+     "Funda (projétil de metal): alcance 60 m, mesmos bônus, dano 2/4/6/8."
+    ]
+   },
+   "paginas": [
+    146
+   ]
+  },
+  {
+   "nome": "Grupo de Armas EL",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grupo de Armas EL da Tabela Geral de Armas: Malho, Cajado, Porrete.",
+   "campos": {
+    "Código": "EL",
+    "Custo": 1,
+    "Itens": [
+     "Malho: Força mín. -1, bônus Agilidade, L 1 M 0 P -3, dano 1/2/3/4, uma mão.",
+     "Cajado: Força mín. -1, bônus Agilidade, L 2 M -1 P -3, dano 2/4/6/8, duas mãos.",
+     "Porrete: Força mín. -1, bônus Agilidade, L 1 M 0 P -3, dano 2/4/6/8, uma mão."
+    ],
+    "Nota": "Associação do Malho a este grupo é provável pela ordem do texto (o código EL aparece depois do nome)."
+   },
+   "paginas": [
+    146
+   ]
+  },
+  {
+   "nome": "Grupo de Armas CmE",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grupo de Armas CmE da Tabela Geral de Armas: Gládio, Rapieira, Cimitarra, Espada, Sabre élfico.",
+   "campos": {
+    "Código": "CmE",
+    "Custo": 2,
+    "Itens": [
+     "Gládio: Força mín. 0, Agilidade, L 2 M 1 P -3, dano 3/6/9/12, uma mão.",
+     "Rapieira: Força mín. 0, Agilidade, L 4 M 0 P -4, dano 3/6/9/12, uma mão.",
+     "Cimitarra: Força mín. 1, Agilidade, L 2 M 1 P -3, dano 4/8/12/16; duas mãos para pequenino, uma para os demais.",
+     "Espada: Força mín. 1, Agilidade, L 3 M 0 P -3, dano 4/8/12/16; duas mãos para pequenino.",
+     "Sabre élfico: Força mín. 1, Agilidade, L 3 M 0 P -3, dano 4/8/12/16; duas mãos para pequenino."
+    ],
+    "Nota": "A Força mínima e L/M/P foram lidos das linhas na ordem das armas; a espada confere com o exemplo do texto (L3 M0 P-3)."
+   },
+   "paginas": [
+    146
+   ]
+  },
+  {
+   "nome": "Grupo de Armas CmM",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grupo de Armas CmM da Tabela Geral de Armas: Machado, Machadinha, Machado crescente, Machado de batalha.",
+   "campos": {
+    "Código": "CmM",
+    "Custo": 2,
+    "Itens": [
+     "Machado: Força mín. 0, Agilidade, L 0 M 3 P -3, dano 3/6/9/12, uma mão.",
+     "Machadinha: alcance 25 m, Força mín. 0, Agilidade, L 1 M 2 P -3, dano 3/6/9/12, uma mão.",
+     "Machado crescente: Força mín. 1, Agilidade, L 0 M 3 P -3, dano 4/8/12/16; duas mãos para pequenino.",
+     "Machado de batalha: Força mín. 1, Agilidade, L 1 M 2 P -3, dano 4/8/12/16; duas mãos para pequenino."
+    ]
+   },
+   "paginas": [
+    146
+   ]
+  },
+  {
+   "nome": "Grupo de Armas EM",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grupo de Armas EM da Tabela Geral de Armas: Clava, Maça, Martelo de guerra, Maça de armas, Mangual leve.",
+   "campos": {
+    "Código": "EM",
+    "Custo": 2,
+    "Itens": [
+     "Clava: Força mín. 0, Agilidade, L 1 M 1 P -2, dano 3/6/9/12; duas mãos para pequenino.",
+     "Maça: Força mín. 0, Agilidade, L -1 M 1 P 0, dano 3/6/9/12; duas mãos para pequenino.",
+     "Martelo de guerra: alcance 25 m, Força mín. 0, Agilidade, L 0 M 1 P -1, dano 3/6/9/12, uma mão.",
+     "Maça de armas: Força mín. 1, Agilidade, L -2 M 1 P 1, dano 4/8/12/16; duas mãos para pequenino.",
+     "Mangual leve: Força mín. 1, Agilidade, L -1 M 1 P 0, dano 4/8/12/16; duas mãos para pequenino."
+    ]
+   },
+   "paginas": [
+    146
+   ]
+  },
+  {
+   "nome": "Grupo de Armas PmA",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grupo de Armas PmA da Tabela Geral de Armas: Arco simples, Arco composto.",
+   "campos": {
+    "Código": "PmA",
+    "Custo": 2,
+    "Itens": [
+     "Arco simples: alcance 120 m, Força mín. 0, Percepção, L 3 M 1 P -4, dano 3/6/9/12, duas mãos para todas as raças.",
+     "Arco composto: alcance 200 m, Força mín. 0, Percepção, L 3 M 1 P -4, dano 4/8/12/16; pequeninos não podem usar, duas mãos para as demais."
+    ]
+   },
+   "paginas": [
+    146
+   ]
+  },
+  {
+   "nome": "Grupo de Armas PmL",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grupo de Armas PmL da Tabela Geral de Armas: Lança leve, Arpão, Lança de guarda, Lança pesada, Tridente.",
+   "campos": {
+    "Código": "PmL",
+    "Custo": 2,
+    "Itens": [
+     "Lança leve: alcance 40 m, Força mín. 0, Agilidade, L 3 M -1 P -2, dano 3/6/9/12; duas mãos para pequenino.",
+     "Arpão: alcance 30 m, Força mín. 0, Agilidade, L 2 M 1 P -3, dano 3/6/9/12, uma mão.",
+     "Lança de guarda: Força mín. 1, Agilidade, L 2 M 0 P -2, dano 4/8/12/16; duas mãos para pequenino.",
+     "Lança pesada: Força mín. 1, Agilidade, L -1 M 2 P -1, dano 4/8/12/16; duas mãos para pequenino.",
+     "Tridente: alcance 30 m, Força mín. 1, Agilidade, L 2 M -1 P -1, dano 4/8/12/16; duas mãos para pequenino."
+    ],
+    "Nota": "O código PmL aparece colado ao nome «Lança de guarda»; o grupo provavelmente começa na Lança leve (alcance 40 m)."
+   },
+   "paginas": [
+    146
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Grupo de Armas CD",
+   "para": "Tabela Geral de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grupo de Armas CI",
+   "para": "Tabela Geral de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grupo de Armas CL",
+   "para": "Tabela Geral de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grupo de Armas CLD",
+   "para": "Tabela Geral de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grupo de Armas EL",
+   "para": "Tabela Geral de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grupo de Armas CmE",
+   "para": "Tabela Geral de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grupo de Armas CmM",
+   "para": "Tabela Geral de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grupo de Armas EM",
+   "para": "Tabela Geral de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grupo de Armas PmA",
+   "para": "Tabela Geral de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grupo de Armas PmL",
+   "para": "Tabela Geral de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Adquirindo Habilidades de Combate",
+   "para": "Habilidades",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Posses Iniciais",
+   "para": "Adquirindo Habilidades de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Determinando a Defesa e Absorção",
+   "para": "Adquirindo Habilidades de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Determinando a Defesa e Absorção",
+   "para": "Defesa",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Determinando a Defesa e Absorção",
+   "para": "Absorção",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Determinando a Defesa e Absorção",
+   "para": "Equipamentos de Defesa",
+   "tipo": "usa"
+  },
+  {
+   "de": "Equipamentos de Defesa",
+   "para": "Defesa",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Armaduras, Elmos e Escudos Mágicos",
+   "para": "Absorção",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Armaduras, Elmos e Escudos Mágicos",
+   "para": "Equipamentos de Defesa",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Física",
+   "para": "Adquirindo Habilidades de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Cálculo da Energia Física",
+   "para": "Energia Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Física",
+   "para": "Força",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Física",
+   "para": "Físico",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Heroica",
+   "para": "Adquirindo Habilidades de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Cálculo da Energia Heroica",
+   "para": "Energia Heroica",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Heroica",
+   "para": "Físico",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Grupos de Armas",
+   "para": "Adquirindo Habilidades de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grupos de Armas",
+   "para": "Combate com Armas Sem Nível",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Armas",
+   "para": "Adquirindo Habilidades de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tabela de Armas",
+   "para": "Grupos de Armas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tabela de Armas",
+   "para": "Tabela Geral de Armas",
+   "tipo": "usa"
+  },
+  {
+   "de": "Tabela de Armas",
+   "para": "Coluna de Resolução",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Total na Arma",
+   "para": "Tabela de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tabela Geral de Armas",
+   "para": "Grupos de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Guerreiro",
+   "para": "Grupos de Armas",
+   "tipo": "usa"
+  },
+  {
+   "de": "Bardo",
+   "para": "Grupos de Armas",
+   "tipo": "usa"
+  },
+  {
+   "de": "Ladino",
+   "para": "Grupos de Armas",
+   "tipo": "usa"
+  },
+  {
+   "de": "Mago",
+   "para": "Grupos de Armas",
+   "tipo": "usa"
+  },
+  {
+   "de": "Rastreador",
+   "para": "Grupos de Armas",
+   "tipo": "usa"
+  },
+  {
+   "de": "Sacerdote",
+   "para": "Grupos de Armas",
+   "tipo": "usa"
+  },
+  {
+   "de": "Cálculo da Energia Física",
+   "para": "Anão",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Física",
+   "para": "Elfo Dourado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Física",
+   "para": "Elfo Florestal",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Física",
+   "para": "Humano",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Física",
+   "para": "Meio-Elfo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Física",
+   "para": "Pequenino",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Heroica",
+   "para": "Bardo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Posses Iniciais",
+   "para": "Bardo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Heroica",
+   "para": "Guerreiro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Posses Iniciais",
+   "para": "Guerreiro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Heroica",
+   "para": "Ladino",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Posses Iniciais",
+   "para": "Ladino",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Heroica",
+   "para": "Mago",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Posses Iniciais",
+   "para": "Mago",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Heroica",
+   "para": "Rastreador",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Posses Iniciais",
+   "para": "Rastreador",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cálculo da Energia Heroica",
+   "para": "Sacerdote",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Posses Iniciais",
+   "para": "Sacerdote",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

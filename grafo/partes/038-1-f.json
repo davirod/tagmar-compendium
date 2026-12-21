@@ -1,0 +1,448 @@
+{
+  "livro": "038",
+  "paginas": [44, 54],
+  "entidades": [
+    {
+      "nome": "Províncias Centrais",
+      "tipo": "regiao",
+      "aliases": ["Região central do Império"],
+      "resumo": "Celeiro e coração do Império, de clima ameno e muitos rios e lagos, concentra a agricultura e pecuária e exporta aos demais e aos birsos. Tem poucas ameaças de invasão e abriga a capital Korsam. As únicas ameaças são os sorpions dos Montes Sorpiom e os rebeldes dos Montes Kavadiz, que fazem guerrilha contra mineradores, lenhadores e caravanas.",
+      "campos": {
+        "Clima": "Ameno",
+        "Economia": "Agricultura e pecuária",
+        "Perigos": "Sorpions e rebeldes de Kavadiz",
+        "Cidades": ["Korsam", "Isim", "Susa", "Sipar", "Arbetes", "Kichi", "Miv", "Nipor", "Gurum", "Sialk"]
+      },
+      "paginas": [44]
+    },
+    {
+      "nome": "Províncias do Oeste",
+      "tipo": "regiao",
+      "aliases": ["Oeste do Império"],
+      "resumo": "Três províncias de áreas férteis perto de rios cercadas por regiões áridas, com agricultura e pecuária e uso da energia magmática só para defesa ou ataque.",
+      "campos": {
+        "Cidades": ["Upak", "Erla", "Alalch"]
+      },
+      "paginas": [42]
+    },
+    {
+      "nome": "Províncias do Nordeste",
+      "tipo": "regiao",
+      "aliases": ["Nordeste do Império"],
+      "resumo": "Região semi-árida e mais quente, com Tepes e Arafa junto a rios e Hisar perto de um lago. Hisar é atacada por rebeldes de Kavadiz, que sabotam os dutos de irrigação, e por tribos do Povo do Deserto; já foi saqueada duas vezes.",
+      "campos": {
+        "Clima": "Semi-árido, quente",
+        "Perigos": "Rebeldes de Kavadiz e tribos do deserto",
+        "Cidades": ["Hisar", "Tepes", "Arafa"]
+      },
+      "paginas": [49]
+    },
+    {
+      "nome": "Províncias do Noroeste",
+      "tipo": "regiao",
+      "aliases": ["Noroeste do Império"],
+      "resumo": "Região de cidades vassalas, inclusive birsas, onde raramente passa um ano sem sublevação, infestada de bandidos, rebeldes e criaturas. Clima semi-árido a desértico, irrigação essencial e magia magmática só para fins militares. Produz os melhores guerreiros do Império, que só rivalizam com os do Sudeste. Os Montes do Destino, ricos em madeira, ferro e (dizem) ouro, são dominados por bestiais auxiliados por rebeldes, e a guerrilha impede o uso de carros e máquinas de guerra.",
+      "campos": {
+        "Clima": "Semi-árido a desértico",
+        "Perigos": "Bandidos, rebeldes, bestiais, guerrilha",
+        "Cidades": ["Isintir", "Oscamad", "Nodis", "Olb", "Ugarit", "Gercham", "Hancham", "Fem", "Arad", "Forte Ur"]
+      },
+      "paginas": [50]
+    },
+    {
+      "nome": "Gurum",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade agrícola a oeste de Kichi e norte de Isintir, sem importância estratégica, fundada por Senaquerib. Os impostos do comércio de chumbo e prata financiam as extravagâncias do governador Ojam, que busca ideias para atrair importância.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Ojam",
+        "Economia": "Agricultura; chumbo e prata",
+        "Segredo": "Pesquisadores acharam perto da cidade ruínas de uma antiga fortaleza dos Reis Feiticeiros."
+      },
+      "paginas": [48, 49]
+    },
+    {
+      "nome": "Sialk",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade a oeste de Gurum, na fronteira com as cidades birsas vassalas; de lá partiram as expedições que derrotaram os birsos sob Arsupnípal, natural da cidade, que tem estátua de bronze na praça. Vive de vinho de palma, rebanhos e carne defumada; começou a produzir artigos de couro e selas.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Hilber",
+        "Conhecida por": "Rebanhos, vinho de palma, berço de Arsupnípal",
+        "Perigos": "Doença matou cerca de 1/3 do rebanho no passado"
+      },
+      "paginas": [49]
+    },
+    {
+      "nome": "Hisar",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade fundada no fim do reinado de Senaquerib para explorar a baía de Tessaldar, obstruir o comércio dos povos do deserto com os Tessaldarianos e permitir incursões de caçadores de escravos Crinsom. Isolada, depende de Tepes; é atacada por povos do deserto e rebeldes que sabotam os dutos dos Crinsom. Considera-se questão de tempo sua queda; os Crinsom são sua última esperança.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Faraj",
+        "Perigos": "Ataques de povos do deserto e rebeldes de Kavadiz; saqueada duas vezes",
+        "Economia": "Agricultura de subsistência"
+      },
+      "paginas": [49]
+    },
+    {
+      "nome": "Tepes",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade de importância estratégica, fundada para obstruir as rotas dos bestiais com a Península de Tessaldar. Constrói estaleiros e porto para uma grande esquadra na baía de Tessaldar em dois anos. Cresce rápido (minas de pedra, madeireiras) com aumento de crime e luta com rebeldes e bestiais no monte Kavadiz.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Selcora",
+        "Conhecida por": "Estaleiros e porto na baía de Tessaldar"
+      },
+      "paginas": [49, 50]
+    },
+    {
+      "nome": "Arafa",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade a leste de Korsam, no sul da baía de Tessaldar, com grande fortaleza e torres de observação ligadas por pombos-correio. Vive modestamente de irrigação magmática e cabras. A descoberta de ruínas soterradas trouxe curiosos e pesquisadores do imperador; animais enlouquecem e plantas próximas se tornam carnívoras.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Bazeer",
+        "Perigos": "Animais enlouquecidos; plantas carnívoras perto das ruínas"
+      },
+      "paginas": [50]
+    },
+    {
+      "nome": "Baía de Tessaldar",
+      "tipo": "regiao",
+      "aliases": ["Mar de Tessaldar"],
+      "resumo": "Baía ao leste do Império onde ficam Hisar, Tepes e Arafa; o Império planeja uma grande esquadra ali.",
+      "campos": {},
+      "paginas": [49, 50]
+    },
+    {
+      "nome": "Isintir",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade na planície de Tânis, junto aos gêiseres, com Erla ao sul e Gurum ao norte. Tem a maior quantidade de Crinsom da província, com magia magmática usada só para combate. Mais próspera do noroeste (minas de ferro, agricultura, tabaco), mas a expansão trouxe violência contra os pobres e lutas clandestinas em arenas particulares. Mulheres desaparecem para manter o Pacto Sagrado.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Enric",
+        "Economia": "Ferro, agricultura, tabaco",
+        "Rumores": "Lutas clandestinas patrocinadas por um Crinsom importante, incluindo o gladiador Gronder na arena secreta A Jaula; sorpions capturados são exibidos em arenas especiais."
+      },
+      "paginas": [49, 50, 51, 54]
+    },
+    {
+      "nome": "Gronder",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Humano de 2 metros com duas lâminas de machado no lugar das mãos, atração do circo de horrores ilegal de Isintir.",
+      "campos": {
+        "Raça": "Humano",
+        "Onde está": "A Jaula, Isintir"
+      },
+      "paginas": [51]
+    },
+    {
+      "nome": "A Jaula",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Arena secreta de lutas ilegais dentro de Isintir, onde Gronder despedaça homens, mulheres e animais, vista por um seleto grupo de pagantes.",
+      "campos": {
+        "Onde fica": "Isintir"
+      },
+      "paginas": [51]
+    },
+    {
+      "nome": "Oscamad",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado birsa nas margens do Mar Menor, com Nodis ao norte e Alalch a oeste, fundada para comerciar com as tribos do Deserto do Sul. Cria cavalos e camelos, faz vinhos. Caiu para Arsupnípal por disputa entre sacerdotes e a guilda birsa de magia; a família real é submissa, mas a guilda incita revoltas. Lá o imperador Sarktom foi derrotado, o que os moradores comemoram em segredo.",
+      "campos": {
+        "Reino": "Cidades-Estado Birsas",
+        "Governante": "Governador Bahij (família real local submissa)",
+        "Conhecida por": "Batalha de Oscamad"
+      },
+      "paginas": [51]
+    },
+    {
+      "nome": "Mar Menor",
+      "tipo": "regiao",
+      "aliases": ["mar menor"],
+      "resumo": "Mar onde nasce o rio Esperança e às margens do qual fica Oscamad; na ilha de Itlam fica Ugarit.",
+      "campos": {},
+      "paginas": [43, 51, 52]
+    },
+    {
+      "nome": "Nodis",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado birsa entre Olb e Oscamad, de indústria têxtil e tingimento, com fontes termais de Tanis Oeste e a Escola de Tecelagem de Nodis. Parte dos lucros financia os rebeldes pela libertação; Assur precisou intervir pessoalmente na última tentativa.",
+      "campos": {
+        "Reino": "Cidades-Estado Birsas",
+        "Governante": "Governador Djibril",
+        "Conhecida por": "Tecidos finos e tingimento",
+        "Segredo": "Governador Djibril foi substituído por um espião Dzarem."
+      },
+      "paginas": [51]
+    },
+    {
+      "nome": "Escola de Tecelagem de Nodis",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Escola de onde saem os mais hábeis tecelões, disputados por cidades do Império e dictíneas.",
+      "campos": {
+        "Sede": "Nodis"
+      },
+      "paginas": [51]
+    },
+    {
+      "nome": "Olb",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado birsa costeira ao norte de Nodis, com frota pesqueira, ostras e mercado de pérolas (pó de pérolas vendido como beleza). Templo dos deuses de pedra e prata é lugar de peregrinação. Centro de rebeldes, com patrulhamento imperial crescente.",
+      "campos": {
+        "Reino": "Cidades-Estado Birsas",
+        "Governante": "Governador Elvir (família real local)",
+        "Conhecida por": "Pérolas"
+      },
+      "paginas": [52]
+    },
+    {
+      "nome": "Ugarit",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado birsa na ilha de Itlam, no Mar Menor, antigo centro administrativo da costa leste e hoje com estaleiros do Império para uma frota. A chegada do Império a reanimou, dividindo a população.",
+      "campos": {
+        "Reino": "Cidades-Estado Birsas",
+        "Governante": "Governador Ejaz",
+        "Conhecida por": "Estaleiros imperiais"
+      },
+      "paginas": [52]
+    },
+    {
+      "nome": "Ilha de Itlam",
+      "tipo": "regiao",
+      "aliases": ["Itlam"],
+      "resumo": "Ilha no Mar Menor onde fica Ugarit.",
+      "campos": {},
+      "paginas": [52]
+    },
+    {
+      "nome": "Hancham",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade militar de onde saíram as tropas que conquistaram Gercham, Fem e Arad. Vive de armas, escudos e armaduras de qualidade, com população de soldados em trânsito para o forte Ur ou para conter rebeliões birsas, e bairro de prostituição. A oligarquia tentou rebelião com Miv e Nipor há dois anos; Assur empalou os líderes.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Conhecida por": "Armas e armaduras",
+        "Perigos": "Arruaças de soldados"
+      },
+      "paginas": [53]
+    },
+    {
+      "nome": "Fem",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado birsa fundada para defender Arad, que achou uma grande mina de prata. Sua Escola Herbária descobriu mais de 20 plantas medicinais. As rebeliões se multiplicam e há líderes na própria escola.",
+      "campos": {
+        "Reino": "Cidades-Estado Birsas",
+        "Conhecida por": "Mina de prata e Escola Herbária",
+        "Segredo": "Alguns líderes da rebelião fazem parte dos professores da Escola Herbária."
+      },
+      "paginas": [53]
+    },
+    {
+      "nome": "Escola Herbária de Fem",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Escola que forma cerca de 20 herbários por ano e descobriu mais de 20 plantas para poções, emplastros e unguentos; reconhecida em toda a costa birsa e no Império.",
+      "campos": {
+        "Sede": "Fem"
+      },
+      "paginas": [53]
+    },
+    {
+      "nome": "Arad",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado birsa entre rios, próxima a Hazor, grande produtora de cereais; hoje famosa pela cerveja, que causa bebedeiras e distúrbios. Nasceu a cerveja com água das nascentes da Montanha do Destino. Fornece tinturas para Nodis.",
+      "campos": {
+        "Reino": "Cidades-Estado Birsas",
+        "Conhecida por": "Cerveja",
+        "Perigos": "Distúrbios por embriaguez"
+      },
+      "paginas": [53, 54]
+    },
+    {
+      "nome": "Hazor",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado próxima de Arad.",
+      "campos": {
+        "Reino": "Cidades-Estado Birsas"
+      },
+      "paginas": [53]
+    },
+    {
+      "nome": "Trial",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado birsa que, com Arad, fornece produtos de tingimento a Nodis.",
+      "campos": {
+        "Reino": "Cidades-Estado Birsas"
+      },
+      "paginas": [51]
+    },
+    {
+      "nome": "Forte Ur",
+      "tipo": "local",
+      "aliases": ["forte Ur"],
+      "resumo": "Forte entre os Montes do Destino e Kavadiz, perto da passagem dos rios, para combater sorpions dos dois montes e de onde partem expedições militares contra os dictíneos. Guarnições trocadas a cada 5 meses. As vilas têm mercado de escravos de bestiais trazidos por grupos Crinsom. Sorpions capturados vivos são exibidos em arenas de Isintir.",
+      "campos": {
+        "Função": "Fortaleza contra sorpions; base contra os dictíneos",
+        "Líder": "Comandante Noore",
+        "Perigos": "Sorpions e espiões dictíneos"
+      },
+      "paginas": [54]
+    },
+    {
+      "nome": "Noore",
+      "tipo": "personagem",
+      "aliases": ["Comandante Noore"],
+      "resumo": "Corrupto comandante do forte Ur que permite atrocidades para manter o dinheiro e a diversão aos aristocratas de Isintir.",
+      "campos": {
+        "Cargo": "Comandante do forte Ur",
+        "Onde está": "Forte Ur"
+      },
+      "paginas": [54]
+    },
+    {
+      "nome": "Rebeldes de Kavadiz",
+      "tipo": "organizacao",
+      "aliases": ["Rebeldes dos montes Kavadiz"],
+      "resumo": "Rebeldes originários das cidades conquistadas que fazem guerrilha nos Montes Kavadiz contra mineradores, lenhadores e caravanas, e sabotam dutos de irrigação.",
+      "campos": {
+        "Objetivo": "Libertação das cidades conquistadas"
+      },
+      "paginas": [44, 49]
+    },
+    {
+      "nome": "Arak",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado birsa conquistada por Arsupnípal em 1300 D.C.",
+      "campos": {
+        "Reino": "Cidades-Estado Birsas"
+      },
+      "paginas": [18]
+    },
+    {
+      "nome": "Pem",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado birsa conquistada por Arsupnípal em 1300 D.C.",
+      "campos": {
+        "Reino": "Cidades-Estado Birsas"
+      },
+      "paginas": [18]
+    }
+  ],
+  "relacoes": [
+    { "de": "Províncias Centrais", "para": "Império Aktar", "tipo": "parte_de" },
+    { "de": "Províncias do Oeste", "para": "Império Aktar", "tipo": "parte_de" },
+    { "de": "Províncias do Nordeste", "para": "Império Aktar", "tipo": "parte_de" },
+    { "de": "Províncias do Noroeste", "para": "Império Aktar", "tipo": "parte_de" },
+    { "de": "Korsam", "para": "Províncias Centrais", "tipo": "fica_em" },
+    { "de": "Isim", "para": "Províncias Centrais", "tipo": "fica_em" },
+    { "de": "Susa", "para": "Províncias Centrais", "tipo": "fica_em" },
+    { "de": "Sipar", "para": "Províncias Centrais", "tipo": "fica_em" },
+    { "de": "Arbetes", "para": "Províncias Centrais", "tipo": "fica_em" },
+    { "de": "Kichi", "para": "Províncias Centrais", "tipo": "fica_em" },
+    { "de": "Miv", "para": "Províncias Centrais", "tipo": "fica_em" },
+    { "de": "Nipor", "para": "Províncias Centrais", "tipo": "fica_em" },
+    { "de": "Gurum", "para": "Províncias Centrais", "tipo": "fica_em" },
+    { "de": "Sialk", "para": "Províncias Centrais", "tipo": "fica_em" },
+    { "de": "Larsa", "para": "Províncias Centrais", "tipo": "fica_em" },
+    { "de": "Ramas", "para": "Províncias Centrais", "tipo": "fica_em" },
+    { "de": "Upak", "para": "Províncias do Oeste", "tipo": "fica_em" },
+    { "de": "Erla", "para": "Províncias do Oeste", "tipo": "fica_em" },
+    { "de": "Alalch", "para": "Províncias do Oeste", "tipo": "fica_em" },
+    { "de": "Hisar", "para": "Províncias do Nordeste", "tipo": "fica_em" },
+    { "de": "Tepes", "para": "Províncias do Nordeste", "tipo": "fica_em" },
+    { "de": "Arafa", "para": "Províncias do Nordeste", "tipo": "fica_em" },
+    { "de": "Isintir", "para": "Províncias do Noroeste", "tipo": "fica_em" },
+    { "de": "Oscamad", "para": "Províncias do Noroeste", "tipo": "fica_em" },
+    { "de": "Nodis", "para": "Províncias do Noroeste", "tipo": "fica_em" },
+    { "de": "Olb", "para": "Províncias do Noroeste", "tipo": "fica_em" },
+    { "de": "Ugarit", "para": "Províncias do Noroeste", "tipo": "fica_em" },
+    { "de": "Gercham", "para": "Províncias do Noroeste", "tipo": "fica_em" },
+    { "de": "Hancham", "para": "Províncias do Noroeste", "tipo": "fica_em" },
+    { "de": "Fem", "para": "Províncias do Noroeste", "tipo": "fica_em" },
+    { "de": "Arad", "para": "Províncias do Noroeste", "tipo": "fica_em" },
+    { "de": "Forte Ur", "para": "Províncias do Noroeste", "tipo": "fica_em" },
+    { "de": "Gurum", "para": "Kichi", "tipo": "faz_fronteira_com" },
+    { "de": "Gurum", "para": "Isintir", "tipo": "faz_fronteira_com" },
+    { "de": "Sialk", "para": "Gurum", "tipo": "faz_fronteira_com" },
+    { "de": "Sialk", "para": "Cidades-Estado Birsas", "tipo": "faz_fronteira_com" },
+    { "de": "Hisar", "para": "Tepes", "tipo": "aliado_de" },
+    { "de": "Hisar", "para": "Baía de Tessaldar", "tipo": "fica_em" },
+    { "de": "Tepes", "para": "Baía de Tessaldar", "tipo": "fica_em" },
+    { "de": "Arafa", "para": "Baía de Tessaldar", "tipo": "fica_em" },
+    { "de": "Arafa", "para": "Korsam", "tipo": "faz_fronteira_com" },
+    { "de": "Tepes", "para": "Montes Kavadiz", "tipo": "faz_fronteira_com" },
+    { "de": "Hisar", "para": "Povo do Deserto", "tipo": "inimigo_de" },
+    { "de": "Hisar", "para": "Rebeldes de Kavadiz", "tipo": "inimigo_de" },
+    { "de": "Tepes", "para": "Rebeldes de Kavadiz", "tipo": "inimigo_de" },
+    { "de": "Rebeldes de Kavadiz", "para": "Montes Kavadiz", "tipo": "habita" },
+    { "de": "Rebeldes de Kavadiz", "para": "Império Aktar", "tipo": "inimigo_de" },
+    { "de": "Crinsom", "para": "Hisar", "tipo": "habita" },
+    { "de": "Crinsom", "para": "Isintir", "tipo": "habita" },
+    { "de": "Isintir", "para": "Erla", "tipo": "faz_fronteira_com" },
+    { "de": "Isintir", "para": "Planícies de Tanis e Islandi", "tipo": "fica_em" },
+    { "de": "Gronder", "para": "A Jaula", "tipo": "relacionado_a" },
+    { "de": "A Jaula", "para": "Isintir", "tipo": "fica_em" },
+    { "de": "Oscamad", "para": "Mar Menor", "tipo": "fica_em" },
+    { "de": "Oscamad", "para": "Nodis", "tipo": "faz_fronteira_com" },
+    { "de": "Oscamad", "para": "Alalch", "tipo": "faz_fronteira_com" },
+    { "de": "Oscamad", "para": "Cidades-Estado Birsas", "tipo": "fica_em" },
+    { "de": "Nodis", "para": "Olb", "tipo": "faz_fronteira_com" },
+    { "de": "Nodis", "para": "Cidades-Estado Birsas", "tipo": "fica_em" },
+    { "de": "Olb", "para": "Cidades-Estado Birsas", "tipo": "fica_em" },
+    { "de": "Ugarit", "para": "Ilha de Itlam", "tipo": "fica_em" },
+    { "de": "Ilha de Itlam", "para": "Mar Menor", "tipo": "fica_em" },
+    { "de": "Ugarit", "para": "Cidades-Estado Birsas", "tipo": "fica_em" },
+    { "de": "Escola de Tecelagem de Nodis", "para": "Nodis", "tipo": "sede_em" },
+    { "de": "Nodis", "para": "Arad", "tipo": "comercia_com" },
+    { "de": "Nodis", "para": "Trial", "tipo": "comercia_com" },
+    { "de": "Nodis", "para": "Cidades-Estado Dictíneas", "tipo": "comercia_com" },
+    { "de": "Hancham", "para": "Gercham", "tipo": "em_guerra_com" },
+    { "de": "Hancham", "para": "Fem", "tipo": "em_guerra_com" },
+    { "de": "Hancham", "para": "Arad", "tipo": "em_guerra_com" },
+    { "de": "Hancham", "para": "Forte Ur", "tipo": "aliado_de" },
+    { "de": "Fem", "para": "Arad", "tipo": "faz_fronteira_com" },
+    { "de": "Fem", "para": "Cidades-Estado Birsas", "tipo": "fica_em" },
+    { "de": "Escola Herbária de Fem", "para": "Fem", "tipo": "sede_em" },
+    { "de": "Arad", "para": "Hazor", "tipo": "faz_fronteira_com" },
+    { "de": "Arad", "para": "Cidades-Estado Birsas", "tipo": "fica_em" },
+    { "de": "Hazor", "para": "Cidades-Estado Birsas", "tipo": "fica_em" },
+    { "de": "Trial", "para": "Cidades-Estado Birsas", "tipo": "fica_em" },
+    { "de": "Arak", "para": "Cidades-Estado Birsas", "tipo": "fica_em" },
+    { "de": "Pem", "para": "Cidades-Estado Birsas", "tipo": "fica_em" },
+    { "de": "Gercham", "para": "Cidades-Estado Birsas", "tipo": "fica_em" },
+    { "de": "Forte Ur", "para": "Montes Kavadiz", "tipo": "fica_em" },
+    { "de": "Forte Ur", "para": "Montes do Destino", "tipo": "fica_em" },
+    { "de": "Forte Ur", "para": "Cidades-Estado Dictíneas", "tipo": "inimigo_de" },
+    { "de": "Noore", "para": "Forte Ur", "tipo": "governa" },
+    { "de": "Noore", "para": "Isintir", "tipo": "aliado_de" },
+    { "de": "Sorpion", "para": "Forte Ur", "tipo": "inimigo_de" },
+    { "de": "Bestiais", "para": "Montes do Destino", "tipo": "habita" },
+    { "de": "Hancham", "para": "Miv", "tipo": "aliado_de" },
+    { "de": "Hancham", "para": "Nipor", "tipo": "aliado_de" },
+    { "de": "Arsupnípal", "para": "Sialk", "tipo": "originario_de" },
+    { "de": "Arsupnípal", "para": "Arak", "tipo": "participou_de" },
+    { "de": "Gurum", "para": "Reis Feiticeiros", "tipo": "relacionado_a" },
+    { "de": "Arafa", "para": "Senaquerib", "tipo": "originario_de" }
+  ]
+}

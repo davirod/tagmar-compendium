@@ -1,0 +1,802 @@
+{
+ "livro": "034",
+ "paginas": [
+  15,
+  38
+ ],
+ "entidades": [
+  {
+   "nome": "Mutina",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade famosa pela grande Catedral de Maira e pelo lago termal com bosque, onde o Visconde de Litória tem muitos interesses comerciais. Está à beira da paranoia: a população foge das ruas à noite com medo de assassinatos, fantasmas e espectros, e os comerciantes honestos partem. Fica a cerca de duas semanas a cavalo de Litória, evitando Gironde.",
+   "campos": {
+    "Reino": "Fronteira",
+    "Governante": "Patriarca Gliferom (religioso) e um burgomestre amedrontado",
+    "Conhecida por": "Catedral de Maira e lago termal",
+    "Perigos": [
+     "Assassinos de capa preta",
+     "Bandidos impunes",
+     "Fantasmas e espectros vistos à noite"
+    ],
+    "Segredo": "A cidade está sob influência do patriarca demonista Gliferom e do banqueiro Olaf Galbrat; todas as cidades vizinhas também sofrem sua influência, exceto Capela."
+   },
+   "paginas": [
+    16,
+    17
+   ]
+  },
+  {
+   "nome": "Catedral de Maira",
+   "tipo": "local",
+   "aliases": [
+    "Catedral"
+   ],
+   "resumo": "Grandiosa catedral de Mutina, de vitrais belos e torres altas, envolta pela névoa do lago termal. Poucas pessoas ainda a frequentam e o patriarca vem promovendo obras que a destroem.",
+   "campos": {
+    "Onde fica": "Mutina, perto do lago termal",
+    "Função": "Sede da Igreja de Maira na cidade",
+    "Segredo": "Esconde um salão secreto com uma relíquia do passado, protegido por um encanto de Solo Sagrado arcano que protege toda a catedral enquanto o material do ritual não for violado; o patriarca o procura. Haverá uma festa fechada no local para um grupo seleto, incluindo Olaf."
+   },
+   "paginas": [
+    16,
+    17,
+    37
+   ]
+  },
+  {
+   "nome": "Lago Termal de Mutina",
+   "tipo": "regiao",
+   "aliases": [
+    "lago termal"
+   ],
+   "resumo": "Lago de águas quentes junto à Catedral de Maira, cujo vapor constante atrapalha a visão e pode encobrir a entrada na casa de Olaf Galbrat à noite. Na outra margem fica o bosque de Mutina.",
+   "campos": {
+    "Clima": "Névoa quente constante"
+   },
+   "paginas": [
+    16,
+    17
+   ]
+  },
+  {
+   "nome": "Bosque de Mutina",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Bosque antigo na margem oposta do lago termal, de árvores seculares tão altas quanto as torres da Catedral. De lá é possível disparar uma flecha com corda contra o portão dos fundos do casarão de Olaf.",
+   "campos": {
+    "Terreno": "Mata antiga"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Caneca de Mutina",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Taverna de Mutina, centro de boatos e informações sobre a cidade e a casa de Olaf Galbrat.",
+   "campos": {
+    "Onde fica": "Mutina",
+    "Função": "Taverna",
+    "Rumores": [
+     "A casa de Olaf tem 20 guardas e dois capitães",
+     "Olaf tem um caso com a cortesã Merriene",
+     "Olaf teria um harém em casa, de onde jovens não saem"
+    ]
+   },
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Casarão de Olaf Galbrat",
+   "tipo": "local",
+   "aliases": [
+    "casa de Olaf"
+   ],
+   "resumo": "Mansão de três andares do banqueiro Olaf Galbrat em Mutina, com pátio, estábulo, escritório, laboratório, terraço com piscina térmica, subsolo, adega e quartos de serviçais e guardas. É bem guardada e foi construída junto ao lago termal.",
+   "campos": {
+    "Onde fica": "Mutina, junto ao lago termal",
+    "Função": "Residência e fortaleza do banqueiro",
+    "Perigos": [
+     "20 guardas e dois capitães (metade no dia da festa)",
+     "Demônio guardião na forma de gato",
+     "Maldição Arcana no baú do escritório"
+    ],
+    "Segredo": "Na área 19 há um baú de runas com o nome de Rikutatis que guarda o pacto de Olaf com o demônio, um contrato de servidão do patriarca, o recibo das duas virgens do porão, papéis de negociatas, 25 moedas de ouro e joias de 12 moedas de ouro. Abrir o baú sem ser adorador de Rikutatis causa uma maldição que anula a Energia Heróica por uma semana (Resistência a Magia contra FA 20), curável só pelo beijo sincero de uma virgem. No subsolo, Área 35, duas virgens amordaçadas esperam o sacrifício; resgatá-las pode matar Olaf. No dia da festa na catedral só há 10 guardas e um capitão. O Elixir da Força está no laboratório (Área 17).",
+    "Nota": "O texto às vezes remete a itens com numeração errada (por exemplo 'item 2.2.5' e 'item 2.3.2')."
+   },
+   "paginas": [
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "nome": "Casa da Dama Nadine",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Palacete elegante na parte rica de Mutina onde vive a cortesã Nadine e suas sobrinhas, entre elas Merriene, de janelas com sacadas e cortinas femininas.",
+   "campos": {
+    "Onde fica": "Parte rica de Mutina",
+    "Função": "Casa de cortesãs",
+    "Segredo": "Nobres, elfos dourados bem vestidos e amigos de Vladimir Rudim são recebidos; Merriene pode ajudar a invadir o casarão."
+   },
+   "paginas": [
+    18,
+    19
+   ]
+  },
+  {
+   "nome": "Vladimir Rudim",
+   "tipo": "personagem",
+   "aliases": [
+    "Rudim",
+    "Vladimir"
+   ],
+   "resumo": "Comerciante honesto de 42 anos, filho de mercadores viajantes, estabelecido em Mutina há 12 anos, obeso e já idoso, mestre da barganha e hábil com punhais. É servidor fiel do Visconde de Litória e aliado dos heróis; viúvo, pai de Sacha e pai adotivo de Araldar.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Comerciante",
+    "Cargo": "Agente comercial do Visconde de Litória",
+    "Onde está": "Mutina, depois foge para Capela",
+    "Personalidade": "Simpático, nervoso, ligeiro com a negociação",
+    "Segredo": "Já foi amante da dama Nadine, o que não admite."
+   },
+   "paginas": [
+    15,
+    16,
+    25,
+    26,
+    37
+   ]
+  },
+  {
+   "nome": "Sacha",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filha de 16 anos de Vladimir Rudim, de beleza e inteligência marcantes.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde está": "Casa de Vladimir Rudim, Mutina"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Araldar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filho de criação de Vladimir Rudim, de 23 anos, seu braço direito e protetor; alto, forte, usa machado de guerra.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Guerreiro",
+    "Onde está": "Casa de Vladimir Rudim, Mutina"
+   },
+   "paginas": [
+    16,
+    37
+   ]
+  },
+  {
+   "nome": "Gliferom",
+   "tipo": "personagem",
+   "aliases": [
+    "Patriarca Gliferom de Mutina",
+    "patriarca de Mutina",
+    "arcebispo"
+   ],
+   "resumo": "Patriarca da Igreja de Maira em Mutina, alto e corpulento, de 50 anos, cabelos brancos e olhos azuis, com queixo desproporcional. Poderoso física e magicamente, tem guarda de 10 homens. Hoje destrói a Catedral e é incapaz (ou não quer) exorcizar os fantasmas que a população vê.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Sacerdote",
+    "Cargo": "Patriarca de Mutina",
+    "Onde está": "Mutina",
+    "Personalidade": "Libertino, corrompido pela ganância",
+    "Segredo": "Converteu-se ao Demonismo servindo a Rikutatis, iniciado por Olaf Galbrat a quem obedece como subordinado, esperando recuperar a juventude; procura um salão secreto na catedral onde há uma relíquia protegida por um Solo Sagrado arcano. Seu poder detectou o grupo e ele mandou avisos a cidades vizinhas para prendê-los."
+   },
+   "paginas": [
+    16,
+    26,
+    37
+   ]
+  },
+  {
+   "nome": "Olaf Galbrat",
+   "tipo": "personagem",
+   "aliases": [
+    "Olaf"
+   ],
+   "resumo": "Banqueiro que prospera em Mutina enquanto a cidade definha. Chegou meses depois de o patriarca assumir; aparenta 30 anos, cabelos negros, olhos azuis, nariz fino, sempre armado com uma espada.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Banqueiro",
+    "Cargo": "Banqueiro de Mutina",
+    "Onde está": "Casarão de Olaf Galbrat",
+    "Personalidade": "Pervertido e sádico",
+    "Segredo": "Ex-pirata de cerca de 80 anos que há mais de 50 é demonista adorador de Rikutatis; ganhou juventude eterna limitada e os poderes Armadura Elemental 8 (1×/dia), Raio Elétrico 8 (2×/dia), Maldições 8 (2×/dia) e conjurar permanentemente um Demônio Tipo II. Prorroga a vida com sacrifícios semanais de virgens (contrato de 7 anos prorrogável); sem o ritual semanal sua alma é levada ao inferno. Apaixonado por Merriene, seu ponto fraco. Se os heróis libertarem as virgens, provavelmente morre."
+   },
+   "paginas": [
+    16,
+    22,
+    23,
+    38
+   ]
+  },
+  {
+   "nome": "Merriene",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Cortesã de 19 anos, a mais bela jovem de Mutina, sobrinha da dama Nadine e amante de Olaf Galbrat; triste e de pouca astúcia, mas observadora.",
+   "campos": {
+    "Raça": "Humana",
+    "Profissão": "Cortesã",
+    "Onde está": "Casa da Dama Nadine",
+    "Personalidade": "Entediada, ingênua e atenta",
+    "Segredo": "Detesta Olaf e as orgias de sangue em que ele a envolve; sabe que ele se diz imortal, que há festa na catedral em 5 dias e que o escritório fica no 3º andar. Ajuda os heróis a invadir o casarão."
+   },
+   "paginas": [
+    18,
+    19,
+    38
+   ]
+  },
+  {
+   "nome": "Nadine",
+   "tipo": "personagem",
+   "aliases": [
+    "Dama Nadine",
+    "madame Nadine"
+   ],
+   "resumo": "Cortesã conhecida que vive dos presentes dos amantes de suas sobrinhas num palacete de Mutina; ainda tem alta estima por Vladimir Rudim.",
+   "campos": {
+    "Raça": "Humana",
+    "Profissão": "Cortesã",
+    "Onde está": "Casa da Dama Nadine"
+   },
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Teófilo",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Jovem sacerdote de Maira em Mutina, o maior adversário do patriarca Gliferom, que reclama da festa fechada na catedral.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Sacerdote de Maira",
+    "Onde está": "Catedral de Maira",
+    "Segredo": "Se os heróis forem capturados pela tropa do patriarca, ele os liberta, falsifica um selo na carta e roubará cavalos para voltar a Mutina e começar uma rebelião; depois ajuda a Sagrada Ordem Guerreira de Maira de Filanti a derrubar o poder do patriarca."
+   },
+   "paginas": [
+    17,
+    27,
+    36
+   ]
+  },
+  {
+   "nome": "Mata-Trol",
+   "tipo": "personagem",
+   "aliases": [
+    "O Mata-Trol",
+    "matador de Trols"
+   ],
+   "resumo": "Guerreiro de fama da guarda pessoal do patriarca Gliferom, que sozinho derrotou duas criaturas trols em combate singular.",
+   "campos": {
+    "Profissão": "Guerreiro",
+    "Onde está": "Guarda do Patriarca de Mutina"
+   },
+   "paginas": [
+    16,
+    37
+   ]
+  },
+  {
+   "nome": "Rikutatis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Demônio venerado por Olaf Galbrat e pelo patriarca Gliferom, cujo símbolo é uma espada totalmente negra com uma runa por trás.",
+   "campos": {
+    "Símbolo": "Espada totalmente negra com uma runa por trás",
+    "Domínios": "Pactos de demonismo",
+    "Seguidores": [
+     "Olaf Galbrat",
+     "Gliferom",
+     "Assassinos de Mutina"
+    ]
+   },
+   "paginas": [
+    22,
+    37,
+    38
+   ]
+  },
+  {
+   "nome": "Assassinos de Mutina",
+   "tipo": "organizacao",
+   "aliases": [
+    "Seita de Rikutatis"
+   ],
+   "resumo": "Assassinos de capa preta e armadura de couro rígido, armados com gládios, que atacam à noite em Mutina e trazem tatuada no rosto uma espada negra com uma runa, símbolo de Rikutatis.",
+   "campos": {
+    "Sede": "Perto de Mutina",
+    "Líder": "Gliferom e Olaf Galbrat",
+    "Objetivo": "Eliminar inimigos do patriarca, inclusive Vladimir Rudim e os heróis",
+    "Membros": "Assassinos de capa preta"
+   },
+   "paginas": [
+    16,
+    22,
+    26
+   ]
+  },
+  {
+   "nome": "Guarda do Patriarca de Mutina",
+   "tipo": "organizacao",
+   "aliases": [
+    "guarda pessoal do patriarca"
+   ],
+   "resumo": "Guarda de 10 homens do patriarca Gliferom, entre eles o Mata-Trol e dois sacerdotes convertidos à sua causa; os demais são guerreiros competentes sem fama. Um exército maior com seu símbolo patrulha os Montes Palomares na caça ao grupo.",
+   "campos": {
+    "Líder": "Gliferom",
+    "Sede": "Mutina",
+    "Membros": [
+     "Mata-Trol",
+     "Dois sacerdotes convertidos",
+     "Guerreiros competentes"
+    ]
+   },
+   "paginas": [
+    16,
+    27,
+    37
+   ]
+  },
+  {
+   "nome": "Sagrada Ordem Guerreira de Maira de Filanti",
+   "tipo": "organizacao",
+   "aliases": [
+    "Sagrada Ordem Guerreira de Maira"
+   ],
+   "resumo": "Ordem guerreira de Maira de Filanti que derruba o poder do patriarca de Mutina com ajuda do sacerdote Teófilo.",
+   "campos": {
+    "Sede": "Filanti"
+   },
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "nome": "Demonismo",
+   "tipo": "conceito",
+   "aliases": [
+    "demonista",
+    "demonistas"
+   ],
+   "resumo": "Culto a demônios por meio de pactos, que dá poderes e juventude a quem o pratica e é punido na estaca e com fogueira em Tagmar; Olaf, o patriarca e a seita de Rikutatis o praticam.",
+   "campos": {},
+   "paginas": [
+    15,
+    38
+   ]
+  },
+  {
+   "nome": "Demônio Tipo I",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Demônio menor encontrado aprisionado em uma garrafa de fumaça no Castelo de Ponte Alta; sai enlouquecido de dor e ataca quem estiver perto. Possui Garras e Hálito Flamejante.",
+   "campos": {
+    "Categoria": "Demônios",
+    "Ataques": [
+     "Garras",
+     "Hálito Flamejante"
+    ],
+    "Estágio": "Tipo I"
+   },
+   "paginas": [
+    30,
+    40
+   ]
+  },
+  {
+   "nome": "Demônio Tipo II",
+   "tipo": "criatura",
+   "aliases": [
+    "Demônio Guardião",
+    "Demônio Tipo II (Guardião)"
+   ],
+   "resumo": "Demônio servo permanente de Olaf Galbrat, que normalmente vigia o casarão em forma de gato. Pode ficar invisível, virar corvo e, em forma verdadeira, usa garras, chamas infernais e Hálito Flamejante.",
+   "campos": {
+    "Categoria": "Demônios",
+    "Estágio": "Tipo II",
+    "Comportamento": "Em forma de gato rondando a casa; avisa Olaf por Contatos Mentais ou segue o grupo invisível e ataca só nas Áreas 19 ou 35",
+    "Ataques": [
+     "Garras",
+     "Hálito Flamejante",
+     "Chamas Infernais"
+    ],
+    "Magias e poderes especiais": [
+     "Bola de Fogo (dá em si mesmo, imune a fogo)",
+     "Piromanipulação",
+     "Medo 6",
+     "Contatos Mentais",
+     "Invisibilidade",
+     "Transformação em gato e corvo"
+    ],
+    "Pontos fortes": "Imune a fogo",
+    "Habitat": "Casarão de Olaf Galbrat"
+   },
+   "paginas": [
+    19,
+    20,
+    22,
+    40
+   ]
+  },
+  {
+   "nome": "Elixir da Força",
+   "tipo": "item",
+   "aliases": [
+    "Elixir da Força das Montanhas"
+   ],
+   "resumo": "Poção criada por antigos magos elementais nas guerras contra a seita, com três doses. Aumenta a Força em +3 por 10 rodadas, podendo passar do máximo permitido.",
+   "campos": {
+    "Tipo": "Poção",
+    "Poderes": "+3 na Força (e modificadores derivados) por 10 rodadas, além da Força máxima",
+    "Onde está": "Laboratório de Olaf Galbrat (Área 17); no frasco há uma única dose",
+    "Nota": "A descrição diz que o frasco tem três doses, mas a cena do laboratório diz que há só uma dose."
+   },
+   "paginas": [
+    22,
+    39
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Mutina",
+   "para": "Fronteira",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Catedral de Maira",
+   "para": "Mutina",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lago Termal de Mutina",
+   "para": "Mutina",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Bosque de Mutina",
+   "para": "Mutina",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Caneca de Mutina",
+   "para": "Mutina",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Casarão de Olaf Galbrat",
+   "para": "Mutina",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Casa da Dama Nadine",
+   "para": "Mutina",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Perigo em Mutina",
+   "para": "Mutina",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Perigo em Mutina",
+   "para": "Casarão de Olaf Galbrat",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Perigo em Mutina",
+   "para": "Catedral de Maira",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Mutina",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Catedral de Maira",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Caneca de Mutina",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Casarão de Olaf Galbrat",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Casa da Dama Nadine",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Lago Termal de Mutina",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Bosque de Mutina",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Vladimir Rudim",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Araldar",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Sacha",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Gliferom",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Olaf Galbrat",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Merriene",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Nadine",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Teófilo",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Mata-Trol",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Assassinos de Mutina",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Demônio Tipo II",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Elixir da Força",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Rikutatis",
+   "para": "Perigo em Mutina",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Vladimir Rudim",
+   "para": "Mutina",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Vladimir Rudim",
+   "para": "Durandaus de Litória",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Vladimir Rudim",
+   "para": "Sacha",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Vladimir Rudim",
+   "para": "Araldar",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Vladimir Rudim",
+   "para": "Nadine",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Vladimir Rudim",
+   "para": "Gliferom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Gliferom",
+   "para": "Mutina",
+   "tipo": "governa"
+  },
+  {
+   "de": "Gliferom",
+   "para": "Rikutatis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Gliferom",
+   "para": "Olaf Galbrat",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Gliferom",
+   "para": "Guarda do Patriarca de Mutina",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Gliferom",
+   "para": "Catedral de Maira",
+   "tipo": "governa"
+  },
+  {
+   "de": "Mata-Trol",
+   "para": "Guarda do Patriarca de Mutina",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Olaf Galbrat",
+   "para": "Rikutatis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Olaf Galbrat",
+   "para": "Casarão de Olaf Galbrat",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Olaf Galbrat",
+   "para": "Demônio Tipo II",
+   "tipo": "criou"
+  },
+  {
+   "de": "Olaf Galbrat",
+   "para": "Merriene",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Olaf Galbrat",
+   "para": "Gliferom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Demônio Tipo II",
+   "para": "Olaf Galbrat",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Demônio Tipo II",
+   "para": "Casarão de Olaf Galbrat",
+   "tipo": "habita"
+  },
+  {
+   "de": "Merriene",
+   "para": "Nadine",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Merriene",
+   "para": "Casa da Dama Nadine",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Merriene",
+   "para": "Olaf Galbrat",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Teófilo",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Teófilo",
+   "para": "Catedral de Maira",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Teófilo",
+   "para": "Gliferom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Teófilo",
+   "para": "Sagrada Ordem Guerreira de Maira de Filanti",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Sagrada Ordem Guerreira de Maira de Filanti",
+   "para": "Filanti",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Sagrada Ordem Guerreira de Maira de Filanti",
+   "para": "Gliferom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sagrada Ordem Guerreira de Maira de Filanti",
+   "para": "Maira",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Catedral de Maira",
+   "para": "Maira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Rikutatis",
+   "para": "Demonismo",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Assassinos de Mutina",
+   "para": "Rikutatis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Assassinos de Mutina",
+   "para": "Gliferom",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Assassinos de Mutina",
+   "para": "Mutina",
+   "tipo": "habita"
+  },
+  {
+   "de": "Guarda do Patriarca de Mutina",
+   "para": "Mutina",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Elixir da Força",
+   "para": "Casarão de Olaf Galbrat",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Casarão de Olaf Galbrat",
+   "para": "Olaf Galbrat",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Litória",
+   "para": "Mutina",
+   "tipo": "comercia_com"
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "livro": "077",
+ "paginas": [
+  186,
+  194
+ ],
+ "entidades": [
+  {
+   "nome": "Especialização da Profissão",
+   "tipo": "regra",
+   "resumo": "Academia, Colégio, Confraria, Guilda, Ordem ou Trilha: a especialização é um dos grandes momentos do personagem e concede exclusividades (Técnicas de Combate, listas de magias). A permissão é dada pelo Mestre durante as aventuras, recomendada por volta do estágio 5; o jogador deve planejar desde o estágio 1.",
+   "campos": {
+    "Como funciona": [
+     "Cada especialização tem foco que exige dedicação a certos Atributos ou Habilidades.",
+     "O jogador escolhe uma só das disponíveis para a profissão; depois de entrar, não pode sair nem entrar em outra.",
+     "Sacerdotes não escolhem livremente: entram sempre na Ordem do seu deus, exceto os de Liris e Quiris, que entram na Ordem de Sevides."
+    ],
+    "Valores": {
+     "Guerreiro": "Academias dos Arqueiros, dos Cavaleiros, dos Gladiadores e de Infantaria: Técnicas de Combate exclusivas",
+     "Mago": "Colégios Alquímico, do Conhecimento, Elemental, das Ilusões, Naturalista e Necromântico: lista de magias exclusiva",
+     "Bardo": "Confrarias dos Arautos, dos Artistas e dos Eruditos: lista de magias exclusiva",
+     "Ladino": "Guildas dos Assassinos, dos Ladrões e dos Piratas: Técnicas de Combate exclusivas e aperfeiçoamento de algumas Habilidades",
+     "Sacerdote": "13 Ordens, uma para cada deus (exceto Liris e Quiris): lista de magias exclusiva",
+     "Rastreador": "Trilhas dos Caçadores, dos Exploradores e dos Guardiões: lista de magias exclusiva"
+    },
+    "Nota": "O texto fala em 13 Ordens, uma por deus exceto Liris e Quiris; como há 17 divindades, com Maira mon, Maira nil e Maira vet, a conta só fecha se as três Mairas compartilharem uma Ordem, o que o livro não diz."
+   },
+   "paginas": [
+    186
+   ]
+  },
+  {
+   "nome": "Academia dos Arqueiros",
+   "tipo": "profissao",
+   "resumo": "Treina o Guerreiro para o combate à distância, com Técnicas de Combate com arco. Os Arqueiros são um grupo seleto de Guerreiros essenciais a um exército; os mais capazes de uma divisão de arqueiros são convocados.",
+   "campos": {
+    "Entrada": "feito notável ou indicação de um nobre ou Guerreiro famoso; no exército, convocação dos melhores arqueiros",
+    "Estilo": "procuram manter distância dos adversários",
+    "Título": "Guerreiro Arqueiro",
+    "Sedes": "cercanias de grandes florestas ou centros de treinamento das capitais dos reinos",
+    "Especialização de": "Guerreiro"
+   },
+   "paginas": [
+    187
+   ]
+  },
+  {
+   "nome": "Academia dos Cavaleiros",
+   "tipo": "profissao",
+   "resumo": "Treina o Guerreiro para combater montado. A divisão dos Cavaleiros é a mais nobre de um exército: age com estratégia, flanqueia, surpreende, combate e escapa depressa. O Cavaleiro jura fidelidade aos companheiros e lealdade ao rei.",
+   "campos": {
+    "Entrada": "feito notável ou indicação de um nobre ou Guerreiro famoso",
+    "Armas preferidas": "lanças, espadas e armas de uma mão",
+    "Título": "Guerreiro Cavaleiro",
+    "Sedes": "capitais dos reinos",
+    "Especialização de": "Guerreiro"
+   },
+   "paginas": [
+    187
+   ]
+  },
+  {
+   "nome": "Academia dos Gladiadores",
+   "tipo": "profissao",
+   "resumo": "Especializa em combates brutais de arena; muitos viram caçadores de criminosos ou mercenários. Houve época em que caçadores da Levânia escravizavam guerreiros de tribos bárbaras para lutar em arenas; suas Técnicas foram aprendidas e incorporadas à Academia.",
+   "campos": {
+    "Entrada": "feito notável ou indicação de um nobre ou Guerreiro famoso",
+    "Estilo": "deve saber manejar o maior número de armas, pois as Técnicas são variadas",
+    "Título": "Guerreiro Gladiador",
+    "Sedes": "estádios de luta ou acampamentos em áreas selvagens, mais comuns nos reinos do sul",
+    "Especialização de": "Guerreiro"
+   },
+   "paginas": [
+    187
+   ]
+  },
+  {
+   "nome": "Academia de Infantaria",
+   "tipo": "profissao",
+   "resumo": "Treina o combate pessoal corpo a corpo. A infantaria é a parte mais numerosa de um exército, então só os mais capazes dos pelotões são convocados; os graduados costumam liderar pelotões e manter a disciplina.",
+   "campos": {
+    "Entrada": "feito notável ou indicação de um nobre ou Guerreiro famoso",
+    "Armas preferidas": "armas pesadas de corpo a corpo, de maior dano",
+    "Título": "Guerreiro de Infantaria",
+    "Sedes": "países mais belicosos",
+    "Especialização de": "Guerreiro"
+   },
+   "paginas": [
+    187,
+    188
+   ]
+  },
+  {
+   "nome": "Guilda dos Assassinos",
+   "tipo": "profissao",
+   "resumo": "O grupo mais soturno e violento dos Ladinos, que usam chantagem, sequestro e envenenamento. Preferem ataques mortais de surpresa e venenos incapacitantes, evitam combate direto, usam armaduras de couro e espadas e flechas (fáceis de envenenar).",
+   "campos": {
+    "Entrada": "o candidato é contatado por um membro, recebe a missão de matar uma pessoa (em geral inimigo da Guilda) e é aceito ao cumprir; quem recusa ou desobedece é morto na hora",
+    "Costumes": "especialistas no uso e manufatura de venenos e em disfarces; os que não são criminosos viram caçadores de recompensas; viajam muito",
+    "Benefício": "Técnicas de Combate avançadas e aperfeiçoamento de Habilidades",
+    "Especialização de": "Ladino"
+   },
+   "paginas": [
+    191,
+    192
+   ]
+  },
+  {
+   "nome": "Guilda dos Ladrões",
+   "tipo": "profissao",
+   "resumo": "Foras da lei que debocham das regras da sociedade e vivem de roubar, saquear e enganar; peritos em furtos, invasões e golpes. Cautelosos, evitam lutas, usam armaduras leves de couro e preferem punhais, adagas e espadas. Alguns são caçadores de tesouros e precisam achar e desarmar armadilhas.",
+   "campos": {
+    "Entrada": "chamar a atenção da lei ou do submundo; o novato é convidado e recebe uma missão de golpe arriscado; se vencer, entra",
+    "Costumes": "seguem seu código de honra e o aplicam ao grupo de aventureiros como se fosse a Guilda",
+    "Benefício": "Técnicas de Combate avançadas e aperfeiçoamento de Habilidades",
+    "Especialização de": "Ladino"
+   },
+   "paginas": [
+    192
+   ]
+  },
+  {
+   "nome": "Guilda dos Piratas",
+   "tipo": "profissao",
+   "resumo": "Guilda que na verdade é um navio ou grupo de navios: o Ladino jura lealdade ao capitão do bando e vira tripulante. Filosofia próxima à dos Ladrões, mas métodos opostos: escondem-se na imensidão dos mares e anseiam por grandes lutas. Podem virar corsários a serviço de um reino em guerra.",
+   "campos": {
+    "Entrada": "jurar lealdade ao capitão de um bando pirata",
+    "Equipamento": "armaduras leves de couro (as de metal enferrujam), sem elmo ou escudo; cimitarras, arcos e lanças",
+    "Habilidades": "profundos conhecedores de Navegação e Náutica, com grande conhecimento comercial",
+    "Benefício": "Técnicas de Combate avançadas e aperfeiçoamento de Habilidades",
+    "Especialização de": "Ladino"
+   },
+   "paginas": [
+    192
+   ]
+  },
+  {
+   "nome": "Colégio Alquímico",
+   "tipo": "organizacao",
+   "resumo": "Os Magos Alquímicos dominam a alquimia, manipulando as forças de constituição da matéria e a energia corpórea dos seres, com risco de danos graves, às vezes irreparáveis por meios normais. Podem reter magias em objetos para uso posterior e manipular encantos de outras origens (outros Colégios, Bardos, Rastreadores). Reúnem-se em segredo em grandes cidades porque suas magias exóticas são vistas como bruxaria e atraem a cobiça dos nobres.",
+   "campos": {
+    "Fonte de poder": "alquimia",
+    "Membros": "Magos"
+   },
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Colégio do Conhecimento",
+   "tipo": "organizacao",
+   "resumo": "Seus Magos tiram poder da própria força de vontade, juntando a energia espiritual remanescente no universo e transformando-a em mística. Muito eficaz para afetar a mente e o raciocínio e para conhecer a essência de todas as coisas. Raro, mas dos mais aceitos: atuam como tutores e professores da nobreza e raramente fazem feitos espalhafatosos.",
+   "campos": {
+    "Fonte de poder": "força de vontade e energia espiritual",
+    "Membros": "Magos"
+   },
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Colégio Elemental",
+   "tipo": "organizacao",
+   "resumo": "Seus Magos extraem poder das forças elementais (fogo, água, ar e terra) deixadas pelos titãs. A ligação com forças titânicas causa temor, repressão e ódio contra os Elementalistas em boa parte do mundo, levando-os ao segredo e à reclusão em lugares remotos; percorrem o mundo sem se revelar, salvo a amigos próximos.",
+   "campos": {
+    "Fonte de poder": "forças elementais dos titãs",
+    "Título": "Elementalista",
+    "Membros": "Magos"
+   },
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Colégio das Ilusões",
+   "tipo": "organizacao",
+   "resumo": "Os Ilusionistas aproveitam o mana e as energias que sobraram da criação pelos deuses (restos de energia divina); como não cria matéria verdadeira, o que criam é ilusão. Dizem que os mestres criam objetos verdadeiros com os efeitos mais poderosos, mas os Ilusionistas riem disso. Bem aceitos na maioria dos povos, que os tomam por charlatães (eles nem confirmam nem negam).",
+   "campos": {
+    "Fonte de poder": "restos da energia divina da criação",
+    "Título": "Ilusionista",
+    "Membros": "Magos"
+   },
+   "paginas": [
+    189
+   ]
+  },
+  {
+   "nome": "Colégio Naturalista",
+   "tipo": "organizacao",
+   "resumo": "Seus Magos manipulam a energia dos fenômenos naturais e a natureza conforme sua vontade, com feitos temíveis, mas costumam usar os encantos mais catastróficos com responsabilidade. Sedes normalmente em florestas fechadas e inabitadas, relativamente comuns em comunidades élficas, raras entre outras raças. Pouco temidos devido à filosofia pacífica e prestativa.",
+   "campos": {
+    "Fonte de poder": "fenômenos naturais",
+    "Membros": "Magos"
+   },
+   "paginas": [
+    189
+   ]
+  },
+  {
+   "nome": "Colégio Necromântico",
+   "tipo": "organizacao",
+   "resumo": "Fundado por Magos que captaram a energia negativa vinda dos reinos infernais, cujos usos descobertos eram quase todos destrutivos. Desaprovado por todas as religiões e perseguido na maioria dos reinos; mantido em segredo absoluto, com bases secretas. Algumas magias exigem profanar cadáveres, daí a fama de perversos; com elas também se pode perseguir demônios e mortos-vivos.",
+   "campos": {
+    "Fonte de poder": "energia negativa dos reinos infernais",
+    "Título": "Necromante",
+    "Membros": "Magos"
+   },
+   "paginas": [
+    189
+   ]
+  },
+  {
+   "nome": "Confraria dos Arautos",
+   "tipo": "organizacao",
+   "resumo": "Os Arautos estudam a Arte para influenciar pessoas (discursos que motivam soldados, música que fragiliza para seduzir, fala persuasiva). Precisam entender bem o modo de viver e pensar das pessoas, em especial da nobreza; são incomuns e a maioria vem da nobreza. Funcionam como mensageiros, diplomatas, agentes jurídicos, relações-públicas ou espiões; vaidosos e por vezes inescrupulosos, são ao mesmo tempo bem e mal vistos pela nobreza. Entre o povo, apresentam-se como artistas viajantes.",
+   "campos": {
+    "Foco": "a Arte como meio de influenciar pessoas",
+    "Entrada": "feito notável, contribuição à Arte, algo importante para a sociedade ou vitória diplomática",
+    "Membros": "Bardos"
+   },
+   "paginas": [
+    189,
+    190
+   ]
+  },
+  {
+   "nome": "Confraria dos Artistas",
+   "tipo": "organizacao",
+   "resumo": "Os Artistas (pintores, instrumentistas, cantores, circenses, dançarinos, escultores) buscam o belo e o desenvolvimento da própria Arte, viajando em busca de inspiração. São os únicos Bardos com preocupação puramente artística e compõem o patrimônio artístico de um reino (obras monumentais, canções, hinos). Bem recebidos em todo lugar, são ótimos companheiros de aventuras.",
+   "campos": {
+    "Foco": "a Arte pela Arte",
+    "Entrada": "feito notável, contribuição à Arte, algo importante para a sociedade ou vitória diplomática",
+    "Membros": "Bardos"
+   },
+   "paginas": [
+    190
+   ]
+  },
+  {
+   "nome": "Confraria dos Eruditos",
+   "tipo": "organizacao",
+   "resumo": "Os Eruditos, os mais raros dos Bardos, estudam a Arte para compreender a sociedade; chamados de sábios, têm conhecimento de muitas áreas e viajam em busca de lugares, línguas e culturas. São a elite intelectual de Tagmar e produzem mais de 80% dos livros de temas cotidianos (lendas, história, genealogias, línguas, mapas, guerras), enquanto Magos e Sacerdotes escrevem para seus Colégios e Ordens.",
+   "campos": {
+    "Foco": "a Arte como forma de compreender a sociedade",
+    "Entrada": "feito notável, contribuição à Arte, algo importante para a sociedade ou vitória diplomática",
+    "Membros": "Bardos"
+   },
+   "paginas": [
+    190,
+    191
+   ]
+  },
+  {
+   "nome": "Trilha dos Caçadores",
+   "tipo": "conceito",
+   "resumo": "Também chamados de guias ou batedores, é o tipo padrão de Rastreador nas cidades mais civilizadas, em maioria humanos. Conhecem os segredos das florestas e trabalham para grandes nobres como guias de caça, batedores em exércitos ou líderes de caravanas. São os mais belicosos e usam todo tipo de arma, mas sempre têm um arco e uma aljava à mão. Seus poderes são os mais discretos: parece que apenas aumentam as capacidades físicas ao usar as Habilidades.",
+   "campos": {
+    "Membros": "Rastreadores"
+   },
+   "paginas": [
+    193
+   ]
+  },
+  {
+   "nome": "Trilha dos Guardiões",
+   "tipo": "conceito",
+   "resumo": "Rastreadores com grande vínculo com a floresta, que vivem só do que ela dá e adquirem certas magias únicas. Grandes defensores da vida animal e vegetal, entram em choque com quem caça ou desmata sem controle ou desrespeita a floresta.",
+   "campos": {
+    "Membros": "Rastreadores"
+   },
+   "paginas": [
+    194
+   ]
+  },
+  {
+   "nome": "Trilha dos Exploradores",
+   "tipo": "conceito",
+   "resumo": "Têm impulso natural de ir atrás do desconhecido, do que nunca foi visto, sendo por vezes confundidos com caçadores de tesouro. Aprimoram os sentidos de Percepção, são atentos e curiosos e preservam o ambiente como acharam; entram em conflito com caçadores de tesouro que destroem locais naturais.",
+   "campos": {
+    "Membros": "Rastreadores"
+   },
+   "paginas": [
+    194
+   ]
+  },
+  {
+   "nome": "Ordem de Sevides",
+   "tipo": "organizacao",
+   "resumo": "Ordem sacerdotal do deus Sevides, que aceita também os Sacerdotes de Liris e Quiris, deuses sem Ordem própria.",
+   "campos": {
+    "Membros": "Sacerdotes de Sevides, Liris e Quiris"
+   },
+   "paginas": [
+    186,
+    193
+   ]
+  },
+  {
+   "nome": "Congregações das Ordens",
+   "tipo": "regra",
+   "resumo": "Cada Ordem tem um templo sede e mantém congregações em outros lugares, que respondem à sede mas têm relativa independência, inclusive para ordenar novos membros.",
+   "campos": {
+    "Como funciona": "As congregações são poucas, normalmente só nas capitais dos reinos e, excepcionalmente, em Saravossa, onde todas as Ordens têm uma. Não é preciso ir à sede para ser admitido, mas é difícil achar uma congregação e é bem mais comum a Ordem contatar o Sacerdote. Exigências: fama, fidelidade e poder."
+   },
+   "paginas": [
+    193
+   ]
+  },
+  {
+   "nome": "Saravossa",
+   "tipo": "local",
+   "resumo": "Lugar onde todas as Ordens sacerdotais mantêm uma congregação.",
+   "paginas": [
+    193
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Guilda dos Piratas",
+   "para": "Navegação",
+   "tipo": "usa"
+  },
+  {
+   "de": "Guilda dos Piratas",
+   "para": "Náutica",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Gladiadores",
+   "para": "Levânia",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Academia dos Cavaleiros",
+   "para": "Combate Montado",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Arqueiros",
+   "para": "Combate com Arco",
+   "tipo": "usa"
+  },
+  {
+   "de": "Colégio Alquímico",
+   "para": "Colégio de Magia",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Mago",
+   "para": "Colégio Alquímico",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Colégio do Conhecimento",
+   "para": "Colégio de Magia",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Mago",
+   "para": "Colégio do Conhecimento",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Colégio Elemental",
+   "para": "Colégio de Magia",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Mago",
+   "para": "Colégio Elemental",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Colégio das Ilusões",
+   "para": "Colégio de Magia",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Mago",
+   "para": "Colégio das Ilusões",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Colégio Naturalista",
+   "para": "Colégio de Magia",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Mago",
+   "para": "Colégio Naturalista",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Colégio de Magia",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Mago",
+   "para": "Colégio Necromântico",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Confraria dos Arautos",
+   "para": "Confraria de Bardos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Bardo",
+   "para": "Confraria dos Arautos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Confraria dos Arautos",
+   "para": "Arte",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Confraria dos Artistas",
+   "para": "Confraria de Bardos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Bardo",
+   "para": "Confraria dos Artistas",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Confraria dos Artistas",
+   "para": "Arte",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Confraria dos Eruditos",
+   "para": "Confraria de Bardos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Bardo",
+   "para": "Confraria dos Eruditos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Confraria dos Eruditos",
+   "para": "Arte",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Trilha dos Caçadores",
+   "para": "Trilha de Rastreadores",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Rastreador",
+   "para": "Trilha dos Caçadores",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Trilha dos Guardiões",
+   "para": "Trilha de Rastreadores",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Rastreador",
+   "para": "Trilha dos Guardiões",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Trilha dos Exploradores",
+   "para": "Trilha de Rastreadores",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Rastreador",
+   "para": "Trilha dos Exploradores",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ordem de Sevides",
+   "para": "Ordem Sacerdotal",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Sevides",
+   "para": "Ordem de Sevides",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Liris",
+   "para": "Ordem de Sevides",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Ordem de Sevides",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Sacerdote",
+   "para": "Ordem de Sevides",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Congregações das Ordens",
+   "para": "Ordem Sacerdotal",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Congregações das Ordens",
+   "para": "Saravossa",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

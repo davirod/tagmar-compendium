@@ -1,0 +1,1006 @@
+{
+ "livro": "077",
+ "paginas": [
+  153,
+  156
+ ],
+ "entidades": [
+  {
+   "nome": "Ambidestria",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "2 ponto(s) de aquisição por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Aparar",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "2 ponto(s) de aquisição por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Ataque Oportuno",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "1 ponto(s) de aquisição por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Carga",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "1 ponto(s) de aquisição por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Combate com Arco",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "2 ponto(s) de aquisição por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Combate Montado",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "2 ponto(s) de aquisição por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Combate Não Letal",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "1 ponto(s) de aquisição por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Concentração",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "1 ponto(s) de aquisição por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Desviar",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "2 ponto(s) de aquisição por nível",
+    "Ajuste": "Agilidade",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Esquiva",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "1 ponto(s) de aquisição por nível",
+    "Ajuste": "Agilidade",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Imprevisibilidade",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "2 ponto(s) de aquisição por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Luta às Cegas",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "1 ponto(s) de aquisição por nível",
+    "Ajuste": "Percepção",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Provocar",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "2 ponto(s) de aquisição por nível",
+    "Ajuste": "Carisma",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Resistência à Dor",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista básica, acessível a todas as profissões desde o primeiro Estágio. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo": "2 ponto(s) de aquisição por nível",
+    "Ajuste": "Físico",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Atirar em Movimento",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Ladinos e Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Ladino)": "2 por nível",
+    "Custo (Guerreiro)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Conduzir o Oponente",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Ladinos e Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Ladino)": "2 por nível",
+    "Custo (Guerreiro)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Disparo Rápido",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Ladinos e Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Ladino)": "2 por nível",
+    "Custo (Guerreiro)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Golpe Duplo",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Ladinos e Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Ladino)": "2 por nível",
+    "Custo (Guerreiro)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Pugilato",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Ladinos e Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Ladino)": "2 por nível",
+    "Custo (Guerreiro)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Remover Debilitações",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Ladinos e Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Ladino)": "1 por nível",
+    "Custo (Guerreiro)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Resistência Extrema",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Ladinos e Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Ladino)": "2 por nível",
+    "Custo (Guerreiro)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Atravessar o Oponente",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Guerreiro)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Carga de Arremesso",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Guerreiro)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Combate com Escudo",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Guerreiro)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Contra-ataque",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Ladinos e Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Ladino)": "1 por nível",
+    "Custo (Guerreiro)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Dano Agravado",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Ladinos e Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Ladino)": "2 por nível",
+    "Custo (Guerreiro)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Escolta",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Guerreiro)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Heroísmo",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Guerreiro)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Leitura da Batalha",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Guerreiro)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Segundo Fôlego",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Guerreiro)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Voz de Comando",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate da lista restrita, acessível desde o primeiro Estágio apenas a Guerreiros. Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Guerreiro)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Defletir Ataque",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Cavaleiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Cavaleiros)": "2 por nível",
+    "Custo (Ladino, lista das Guildas)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Disparo Certeiro",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Arqueiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Arqueiros)": "1 por nível",
+    "Custo (Ladino, lista das Guildas)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Explorar Fraqueza",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Cavaleiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Cavaleiros)": "1 por nível",
+    "Custo (Ladino, lista das Guildas)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Golpe Letal",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia de Infantaria). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia de Infantaria)": "2 por nível",
+    "Custo (Ladino, lista das Guildas)": "2 por nível",
+    "Custo (Guerreiro)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Intimidar",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Gladiadores). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Gladiadores)": "1 por nível",
+    "Custo (Ladino, lista das Guildas)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Mira",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Arqueiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Arqueiros)": "2 por nível",
+    "Custo (Ladino, lista das Guildas)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Posicionamento",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia de Infantaria). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia de Infantaria)": "1 por nível",
+    "Custo (Ladino, lista das Guildas)": "1 por nível",
+    "Custo (Guerreiro)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Postura Defensiva",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Cavaleiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Cavaleiros)": "2 por nível",
+    "Custo (Ladino, lista das Guildas)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Postura Ofensiva",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Gladiadores). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Gladiadores)": "2 por nível",
+    "Custo (Ladino, lista das Guildas)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Estilhaçar",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia de Infantaria). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia de Infantaria)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Força Interior",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia de Infantaria). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia de Infantaria)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Golpe Giratório",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia de Infantaria). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia de Infantaria)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Inibir Ataques",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia de Infantaria). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia de Infantaria)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Pressionar o Oponente",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia de Infantaria). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia de Infantaria)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Ambidestria",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Aparar",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ataque Oportuno",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Carga",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Combate com Arco",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Combate Montado",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Combate Não Letal",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Concentração",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Desviar",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Esquiva",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Imprevisibilidade",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Luta às Cegas",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Provocar",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Resistência à Dor",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Atirar em Movimento",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Conduzir o Oponente",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Disparo Rápido",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Golpe Duplo",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Pugilato",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Remover Debilitações",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Resistência Extrema",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Atravessar o Oponente",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Carga de Arremesso",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Combate com Escudo",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Contra-ataque",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Dano Agravado",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Escolta",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Heroísmo",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Leitura da Batalha",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Segundo Fôlego",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Voz de Comando",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Defletir Ataque",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Cavaleiros",
+   "para": "Defletir Ataque",
+   "tipo": "usa"
+  },
+  {
+   "de": "Disparo Certeiro",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Arqueiros",
+   "para": "Disparo Certeiro",
+   "tipo": "usa"
+  },
+  {
+   "de": "Explorar Fraqueza",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Cavaleiros",
+   "para": "Explorar Fraqueza",
+   "tipo": "usa"
+  },
+  {
+   "de": "Golpe Letal",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia de Infantaria",
+   "para": "Golpe Letal",
+   "tipo": "usa"
+  },
+  {
+   "de": "Intimidar",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Gladiadores",
+   "para": "Intimidar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Mira",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Arqueiros",
+   "para": "Mira",
+   "tipo": "usa"
+  },
+  {
+   "de": "Posicionamento",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia de Infantaria",
+   "para": "Posicionamento",
+   "tipo": "usa"
+  },
+  {
+   "de": "Postura Defensiva",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Cavaleiros",
+   "para": "Postura Defensiva",
+   "tipo": "usa"
+  },
+  {
+   "de": "Postura Ofensiva",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Gladiadores",
+   "para": "Postura Ofensiva",
+   "tipo": "usa"
+  },
+  {
+   "de": "Estilhaçar",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia de Infantaria",
+   "para": "Estilhaçar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Força Interior",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia de Infantaria",
+   "para": "Força Interior",
+   "tipo": "usa"
+  },
+  {
+   "de": "Golpe Giratório",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia de Infantaria",
+   "para": "Golpe Giratório",
+   "tipo": "usa"
+  },
+  {
+   "de": "Inibir Ataques",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia de Infantaria",
+   "para": "Inibir Ataques",
+   "tipo": "usa"
+  },
+  {
+   "de": "Pressionar o Oponente",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia de Infantaria",
+   "para": "Pressionar o Oponente",
+   "tipo": "usa"
+  }
+ ]
+}

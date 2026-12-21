@@ -1,0 +1,634 @@
+{
+ "livro": "023",
+ "paginas": [
+  131,
+  138
+ ],
+ "entidades": [
+  {
+   "nome": "Máscaras Goblin",
+   "tipo": "item",
+   "resumo": "Conjunto de três grandes máscaras de ouro e pedras preciosas (Lobo Ameaçador, Grande Goblin Bondoso e Serpente Córnea Astuta), feitas para o rei goblin Gleber e que, unidas, formam um elmo com todos os poderes.",
+   "campos": {
+    "Tipo": "Conjunto de três máscaras",
+    "Origem": "Arcana, Sagrada e Profana",
+    "Raridade": "Única",
+    "Descrição": "Três máscaras grandes de ouro e pedras preciosas: Lobo com grandes dentes, rosto bondoso e gigante lembrando um goblin, e cabeça de serpente colorida com dois chifres de carneiro e expressão astuta; runas na testa e no maxilar",
+    "Poderes": [
+     "Lobo Ameaçador: Covardia 2 (3x por semana), Toque Gélido 2 (3x por semana), Licantropia Lupina 3 passiva enquanto usada",
+     "Grande Goblin Bondoso: Curas Físicas 5 (2x por semana), Mutação 7 (3x por semana), Resistência 2 passiva",
+     "Serpente Córnea Astuta: Maldições 6 (3x por semana), Transformação 10 (1x por semana), Habilidade Animal 1 passiva",
+     "Colocadas na ordem correta, as três se fundem num elmo que protege rosto, nuca e topo da cabeça e combina todos os poderes"
+    ],
+    "História": "Feitas pelo feiticeiro Gobilam e pelo xamã Boglanar para o Grande Gleber, rei de todos os clãs goblins. O sacerdote demonista Juba da Fera combinou o poder das três, matou o rei e foi morto ao fugir; as máscaras foram repartidas entre os filhos de Gleber, que dividiram o reino.",
+    "Onde está": "Numa parede da sala de tesouros reais dos goblins, com o pai do jovem Gleber"
+   },
+   "paginas": [
+    131,
+    132
+   ]
+  },
+  {
+   "nome": "Grande Gleber",
+   "tipo": "personagem",
+   "resumo": "Rei de todos os clãs de goblins, de quem herdou o nome o jovem Gleber, morto por Juba da Fera com as máscaras.",
+   "campos": {
+    "Raça": "Goblin",
+    "Cargo": "Rei de todos os clãs goblins"
+   },
+   "paginas": [
+    131,
+    132
+   ]
+  },
+  {
+   "nome": "Gleber",
+   "tipo": "personagem",
+   "resumo": "Jovem goblin, herdeiro, que tenta experimentar uma máscara do tesouro real e é castigado pelo pai.",
+   "campos": {
+    "Raça": "Goblin"
+   },
+   "paginas": [
+    131,
+    132
+   ]
+  },
+  {
+   "nome": "Gobilam",
+   "tipo": "personagem",
+   "resumo": "Grande feiticeiro goblin que ajudou a criar as máscaras, depois acusado de traição por Juba e envenenado.",
+   "campos": {
+    "Raça": "Goblin",
+    "Profissão": "Feiticeiro"
+   },
+   "paginas": [
+    131,
+    132
+   ]
+  },
+  {
+   "nome": "Boglanar",
+   "tipo": "personagem",
+   "resumo": "Supremo xamã goblin que ajudou a criar as máscaras e foi jogado aos lobos por alertar sobre Juba.",
+   "campos": {
+    "Raça": "Goblin",
+    "Profissão": "Xamã"
+   },
+   "paginas": [
+    131,
+    132
+   ]
+  },
+  {
+   "nome": "Juba da Fera",
+   "tipo": "personagem",
+   "resumo": "Sacerdote humano demonista, que se passou por sacerdote do deus das feras para enganar os goblins e matou o rei Gleber com as máscaras unidas.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Sacerdote demonista",
+    "Segredo": "Adorador de demônios, infiltrado para matar o rei"
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Goblin",
+   "tipo": "raca",
+   "resumo": "Raça com reino de clãs governados por um rei, que usa xamãs e feiticeiros.",
+   "aliases": [
+    "Goblins"
+   ],
+   "paginas": [
+    131,
+    132
+   ]
+  },
+  {
+   "nome": "Os Sagrados Pergaminhos de Q'Mera",
+   "tipo": "item",
+   "resumo": "Pergaminhos selados com brasão de animal tricéfalo, com pesquisa da sacerdotisa élfica Q'Mera sobre fusão mágica de seres vivos.",
+   "aliases": [
+    "Pergaminhos de Q'Mera"
+   ],
+   "campos": {
+    "Tipo": "Pergaminhos",
+    "Origem": "Sagrada",
+    "Raridade": "Raro",
+    "Descrição": "Pergaminhos enrolados e selados com cera; brasão de animal tricéfalo, um terço humano, um terço réptil e um terço ave",
+    "Poderes": "Magia que funde duas criaturas numa quimera por 2 dias; ritual de cerca de 3 horas que consome 3 pontos de Físico e 4 de Força; a nova criatura conserva o maior valor de cada atributo +1",
+    "História": "Estudos de Q'Mera, grande sacerdotisa élfica pré-cataclisma, membro do conselho de Arquimagos e devota de Maira; os pergaminhos não mágicos de pesquisa estão com a Ordem da Luz, mas os que ensinam a magia não foram encontrados."
+   },
+   "paginas": [
+    132,
+    133
+   ]
+  },
+  {
+   "nome": "Q'Mera",
+   "tipo": "personagem",
+   "resumo": "Grande sacerdotisa élfica pré-cataclisma, do conselho de Arquimagos e adoradora de Maira, que controlava animais e vegetais.",
+   "campos": {
+    "Raça": "Elfa",
+    "Profissão": "Sacerdotisa"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Ovo de Planindea",
+   "tipo": "item",
+   "resumo": "Ovo dourado alado que voa à noite e, ao ser tocado, oferece um desejo gerando uma cópia negativa do tocador, com a casca como elmo +2.",
+   "campos": {
+    "Tipo": "Ovo",
+    "Origem": "Divina",
+    "Raridade": "Muito Rara",
+    "Descrição": "Grande ovo dourado do tamanho de uma cabeça, com entalhes sem sentido e duas asas rosadas que o envolvem",
+    "Poderes": [
+     "Quem o toca ouve 'Qual é o anseio de seu coração?'; se fizer o desejo, o ovo choca uma cópia exata da pessoa, que usa a casca como elmo +2 (+2 em esquiva e nas habilidades de manobra, exceto natação e montar animais)",
+     "A cópia tem todas as habilidades e objetos do original, mas personalidade negativa (ama o que ele odeia)",
+     "Se o desejo for grande (ressuscitar um grupo), a cópia pode ser tão poderosa quanto todos juntos, ou criar o negativo deles",
+     "Pessoa e cópia lutam: vencer garante o desejo; a derrota é a morte e a cópia ocupa seu lugar",
+     "Se ninguém o achar em um mês, choca uma criatura comum da região"
+    ],
+    "História": "Planindea põe de tempos em tempos esses ovos que voam à noite; a ladina Sonnia o achou numa árvore após orcos emboscarem seu grupo."
+   },
+   "paginas": [
+    133,
+    134
+   ]
+  },
+  {
+   "nome": "Planindea",
+   "tipo": "criatura",
+   "resumo": "Ser que põe de tempos em tempos ovos dourados alados que voam pelas noites de Tagmar.",
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Sonnia",
+   "tipo": "personagem",
+   "resumo": "Ladina que achou o Ovo de Planindea após perder seu grupo numa emboscada de orcos.",
+   "campos": {
+    "Profissão": "Ladina"
+   },
+   "paginas": [
+    133,
+    134
+   ]
+  },
+  {
+   "nome": "Ponte de Luz",
+   "tipo": "item",
+   "resumo": "Duas plaquetas de metal cinza que, pisadas, criam uma ponte de luz de 15 metros até o primeiro obstáculo.",
+   "campos": {
+    "Tipo": "Plaquetas (2)",
+    "Origem": "Arcana",
+    "Raridade": "Muito Rara",
+    "Descrição": "Duas plaquetas quadradas de metal cinza, 30 cm de lado, até 25 kg",
+    "Poderes": "Ao ser pisada, forma uma ponte de luz de 15 m ligando ao primeiro obstáculo (inclusive uma pessoa ou objeto), pisável logo após parar",
+    "História": "Roubada de um templo de Palier perto de Cipa por orcos, segundo um sacerdote que era na verdade uma armadilha demoníaca; guardada numa caverna por barreira de energia branca e uma criatura que fedia a enxofre."
+   },
+   "paginas": [
+    134,
+    135
+   ]
+  },
+  {
+   "nome": "Cipa",
+   "tipo": "cidade",
+   "resumo": "Sagrada Cidade da Cerveja, perto de um pequeno templo de Palier.",
+   "campos": {
+    "Conhecida por": "Cerveja"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Prismas da Revelação",
+   "tipo": "item",
+   "resumo": "Cristais prismáticos transparentes, de um povo antigo, que projetam raios coloridos revelando a natureza de qualquer aura mágica.",
+   "campos": {
+    "Tipo": "Prismas",
+    "Origem": "Arcana",
+    "Raridade": "Muito Rara",
+    "Descrição": "Cristais transparentes em forma de pirâmide, milimetricamente esculpidos",
+    "Poderes": [
+     "Vermelho: magia demoníaca",
+     "Laranja: magia profana",
+     "Amarelo: magia divina",
+     "Verde: magia sagrada",
+     "Azul: magia arcana",
+     "Anil: magias perdidas ou esquecidas",
+     "Violeta: magia proibida pelos deuses",
+     "Exige local iluminado e linha reta livre até o alvo; sem limite de distância"
+    ],
+    "História": "Achados por aventureiros numa caverna oculta perto do Muro, usada como tribunal de bruxos por um povo avançado; levados por Kersham e companheiros, alguns estariam nas casas das famílias mais antigas de Amiêm.",
+    "Onde está": "Possivelmente com famílias antigas de Amiêm"
+   },
+   "paginas": [
+    135,
+    136
+   ]
+  },
+  {
+   "nome": "Kersham",
+   "tipo": "personagem",
+   "resumo": "Mago do grupo de aventureiros que achou os Prismas da Revelação.",
+   "campos": {
+    "Profissão": "Mago"
+   },
+   "paginas": [
+    135
+   ]
+  },
+  {
+   "nome": "Muro",
+   "tipo": "regiao",
+   "resumo": "Barreira cujas bordas foram exploradas pelos aventureiros que trouxeram os Prismas da Revelação.",
+   "paginas": [
+    135
+   ]
+  },
+  {
+   "nome": "Tambores do Terror",
+   "tipo": "item",
+   "resumo": "Tambores de madeira de Enida e pele élfica, criados pela Seita durante o cerco a Amiêm, que lançam Canção do Medo (10).",
+   "campos": {
+    "Tipo": "Tambor",
+    "Origem": "Profana",
+    "Raridade": "Muito Rara",
+    "Descrição": "Tambores de madeira de Enida e pele élfica com símbolo profano feito com sangue",
+    "Poderes": "Ao tocar, liberam Canção do Medo (10); o efeito cessa imediatamente se o tambor for silenciado",
+    "História": "Criados por um arcano convertido pela Seita como versão do Violino de Virnual, cujo paradeiro os demonistas não acharam."
+   },
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "nome": "Torre da Falsa Esperança",
+   "tipo": "item",
+   "resumo": "Torre demoníaca que aparece aleatoriamente em Tagmar atraindo aventureiros com histórias falsas, e os leva aos Planos Infernais.",
+   "aliases": [
+    "Torre das Falsas Esperanças"
+   ],
+   "campos": {
+    "Tipo": "Torre",
+    "Origem": "Demoníaco",
+    "Raridade": "Única",
+    "Descrição": "Torre de tijolos de pedra de quase 1 m³, de aparência antiga e maligna",
+    "Poderes": [
+     "Aparece em Tagmar tentando atrair aventureiros, usando um humano controlado que conta a história que o grupo quer ouvir",
+     "Desaparece após o último aventureiro entrar e reaparece nos Planos Infernais",
+     "Qualquer criatura pode aparecer, com táticas eficientes",
+     "O Mestre define os andares; no último, uma porta pede a coisa mais importante do grupo (vida ou item) e invoca um Demônio tipo III ou IV"
+    ],
+    "Nota": "Também citada como 'Torre das Falsas Esperanças' no texto."
+   },
+   "paginas": [
+    136,
+    137
+   ]
+  },
+  {
+   "nome": "Unhard",
+   "tipo": "item",
+   "resumo": "Pedra esférica azul e cinza criada por alquimistas do Segundo Ciclo, que transmuta a matéria sem controle de alvo; talvez perdida nas Estepes Vítreas.",
+   "campos": {
+    "Tipo": "Pedra",
+    "Origem": "Arcana",
+    "Raridade": "Única",
+    "Descrição": "Pedra perfeitamente esférica, azul e cinza, de tamanho ao gosto do Mestre",
+    "Poderes": "Transmutação instantânea da matéria, com ritual de cerca de 2 horas; o efeito é contínuo e só cessa se a pedra ficar numa caixa selada com magia; o controle do alvo é baixo",
+    "História": "O objeto mais cobiçado do oeste; a maioria dos que creem nela a situa nas ruínas das Estepes Vítreas."
+   },
+   "paginas": [
+    137
+   ]
+  },
+  {
+   "nome": "Vício da Trapaça",
+   "tipo": "item",
+   "resumo": "Conjunto de dados demoníacos de ossos, couro, garras e sangue que sempre dão o resultado desejado, mas atraem cobiça e vício; custaram a alma aos irmãos Leonam e Leonar.",
+   "campos": {
+    "Tipo": "Dados",
+    "Origem": "Demoníaca",
+    "Raridade": "Única",
+    "Descrição": "Aparência varia conforme a mesa; a real é de dados de ossos, couro, garras e sangue",
+    "Poderes": "Dão sempre o resultado que o dono quer; quem aposta contra sente-se compelido a continuar (resistência contra força 8); a cada erro ou acerto crítico, um apostador fica possuído pela cobiça de tomar os dados (força 12); o portador resiste ao vício de esbanjar com resistência contra força 10 após cada sessão",
+    "História": "Uma mulher misteriosa venceu os irmãos ladinos Leonam e Leonar em Saravossa e os fez apostar a alma pelos dados; depois de um ano nunca mais foram vistos."
+   },
+   "paginas": [
+    137,
+    138
+   ]
+  },
+  {
+   "nome": "Leonam",
+   "tipo": "personagem",
+   "resumo": "Ladino jogador, irmão de Leonar, que apostou a alma e perdeu para os Dados do Vício da Trapaça.",
+   "campos": {
+    "Profissão": "Ladino"
+   },
+   "paginas": [
+    137,
+    138
+   ]
+  },
+  {
+   "nome": "Leonar",
+   "tipo": "personagem",
+   "resumo": "Ladino jogador, irmão de Leonam.",
+   "campos": {
+    "Profissão": "Ladino"
+   },
+   "paginas": [
+    137,
+    138
+   ]
+  },
+  {
+   "nome": "Violinos de Virnual",
+   "tipo": "item",
+   "resumo": "Violino de madeira quase vermelha, com cordas douradas, criado por ordem do Alto Conselho de Amiêm; tocado, anima todos os aliados.",
+   "aliases": [
+    "Violino de Virnual"
+   ],
+   "campos": {
+    "Tipo": "Violino",
+    "Origem": "Arcano",
+    "Raridade": "Único",
+    "Descrição": "Violino de madeira quase vermelha com detalhes verdes e púrpuras e cordas finas douradas",
+    "Poderes": "Se bem tocado, efeito similar a Canção de Ânimo (6), mas para todos os aliados; se silenciado, o efeito desaparece 10 minutos depois",
+    "História": "Em 1395 DC, o bardo Virnual pediu ao Alto Conselho instrumentos para motivar companheiros; todos os violinos foram destruídos, salvo o de Virnual, morto em batalha, que está com um pupilo a serviço da Casa Real de Amiêm.",
+    "Onde está": "Com um pupilo de Virnual, a serviço da Casa Real de Amiêm",
+    "Nota": "Autoria do verbete: Caio Manhanelli."
+   },
+   "paginas": [
+    137,
+    138
+   ]
+  },
+  {
+   "nome": "Virnual",
+   "tipo": "personagem",
+   "resumo": "Bardo de Amiêm que pediu ao Alto Conselho a criação dos violinos encantados e morreu em batalha.",
+   "campos": {
+    "Profissão": "Bardo"
+   },
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Alto Conselho",
+   "tipo": "organizacao",
+   "resumo": "Conselho de Amiêm que aprovou a criação dos Violinos de Virnual.",
+   "campos": {
+    "Sede": "Amiêm"
+   },
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Casa Real de Amiêm",
+   "tipo": "organizacao",
+   "resumo": "Casa real de Âmiem, a que serve o pupilo de Virnual.",
+   "paginas": [
+    138
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Máscaras Goblin",
+   "para": "Grande Gleber",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Gobilam",
+   "para": "Máscaras Goblin",
+   "tipo": "criou"
+  },
+  {
+   "de": "Boglanar",
+   "para": "Máscaras Goblin",
+   "tipo": "criou"
+  },
+  {
+   "de": "Gobilam",
+   "para": "Grande Gleber",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Boglanar",
+   "para": "Grande Gleber",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Juba da Fera",
+   "para": "Grande Gleber",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Juba da Fera",
+   "para": "Boglanar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Juba da Fera",
+   "para": "Gobilam",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Grande Gleber",
+   "para": "Goblin",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Gleber",
+   "para": "Grande Gleber",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Gobilam",
+   "para": "Goblin",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Boglanar",
+   "para": "Goblin",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Grande Gleber",
+   "para": "Goblin",
+   "tipo": "governa"
+  },
+  {
+   "de": "Juba da Fera",
+   "para": "Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Os Sagrados Pergaminhos de Q'Mera",
+   "para": "Q'Mera",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Q'Mera",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Q'Mera",
+   "para": "Elfo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Os Sagrados Pergaminhos de Q'Mera",
+   "para": "Ordem da Luz",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Planindea",
+   "para": "Ovo de Planindea",
+   "tipo": "criou"
+  },
+  {
+   "de": "Sonnia",
+   "para": "Ovo de Planindea",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Sonnia",
+   "para": "Orco",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ponte de Luz",
+   "para": "Cipa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ponte de Luz",
+   "para": "Palier",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Orco",
+   "para": "Ponte de Luz",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Prismas da Revelação",
+   "para": "Kersham",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Prismas da Revelação",
+   "para": "Muro",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Prismas da Revelação",
+   "para": "Âmiem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Kersham",
+   "para": "Prismas da Revelação",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tambores do Terror",
+   "para": "Seita",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Seita",
+   "para": "Âmiem",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Tambores do Terror",
+   "para": "Violinos de Virnual",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tambores do Terror",
+   "para": "Enida",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Torre da Falsa Esperança",
+   "para": "Inferno",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Unhard",
+   "para": "Estepes Vítreas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Unhard",
+   "para": "Segundo Ciclo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Vício da Trapaça",
+   "para": "Leonam",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Leonam",
+   "para": "Leonar",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Leonam",
+   "para": "Savarossa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Vício da Trapaça",
+   "para": "Leonar",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Violinos de Virnual",
+   "para": "Virnual",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Alto Conselho",
+   "para": "Âmiem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Virnual",
+   "para": "Alto Conselho",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Violinos de Virnual",
+   "para": "Casa Real de Amiêm",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Casa Real de Amiêm",
+   "para": "Âmiem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Virnual",
+   "para": "Âmiem",
+   "tipo": "fica_em"
+  }
+ ]
+}

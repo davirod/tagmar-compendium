@@ -1,0 +1,51 @@
+===== página 1 =====
+Envelope de Equipamento
+Nome: Peso: Preco: Obs.:
+www.tagmar2.com.br
+
+Dobre na linha pontilhada
+
+===== página 2 =====
+Nome: Peso: Preco: Tipo:
+
+Ficha de Equipamento
+Arma Armadura Equipamento
+
+Outro
+
+Quadro de Arma Alcance P A E H FM L M P 100 75 50 25
+
+Nome: Peso: Preco: Tipo:
+
+Ficha de Equipamento
+Arma Armadura Equipamento
+
+Outro
+
+Quadro de Arma Alcance P A E H FM L M P 100 75 50 25
+
+www.tagmar2.com.br
+
+Nome: Peso: Preco: Tipo:
+
+Ficha de Equipamento
+Arma Armadura Equipamento
+
+Outro
+
+Quadro de Arma Alcance P A E H FM L M P 100 75 50 25
+
+www.tagmar2.com.br
+
+Nome: Peso: Preco: Tipo:
+
+Ficha de Equipamento
+Arma Armadura Equipamento
+
+Outro
+
+Quadro de Arma Alcance P A E H FM L M P 100 75 50 25
+
+www.tagmar2.com.br
+
+www.tagmar2.com.br

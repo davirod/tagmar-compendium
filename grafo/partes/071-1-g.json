@@ -1,0 +1,927 @@
+{
+ "livro": "071",
+ "paginas": [
+  69,
+  77
+ ],
+ "entidades": [
+  {
+   "nome": "Ritos de Marca",
+   "tipo": "regra",
+   "aliases": [
+    "ritos de marcas"
+   ],
+   "resumo": "Magias de encantamento dos Berserkers atribuídas a tatuagens, cicatrizes, símbolos e marcas no corpo ou nos objetos do evocador. Em geral melhoram habilidades do usuário, às vezes causam efeitos externos, mas nunca dano direto.",
+   "campos": {
+    "Como funciona": [
+     "Evocação medida em minutos e duração de pelo menos algumas horas",
+     "A marca não pode ser removida durante a duração, exceto pelo evocador em metade do tempo da evocação",
+     "Expirada a duração com a marca intacta, o Berserker refaz o rito sem consumir materiais",
+     "Depois da duração a marca pode ser removida por qualquer ação que a danifique (ataque com 100% na EH ou dano na EF que a atinja, líquido que a lave, magia de área)",
+     "Sempre pessoal ou sobre um objeto, nunca em outras pessoas; outra pessoa que tenha a magia pode ajudar a fazer as marcas",
+     "A aura fica presa na marca: dois ritos de marca ativos ao mesmo tempo são impossíveis; ativar a segunda anula a primeira"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    69
+   ]
+  },
+  {
+   "nome": "Feitiços e Criação de Poções",
+   "tipo": "regra",
+   "aliases": [
+    "Criação de Poções"
+   ],
+   "resumo": "Os feiticeiros acreditam seguir os costumes dos primeiros usuários de magia; por isso a Sensitividade é mais importante que o Misticismo. Os feitiços de criação de poções pertencem à categoria de criação e à categoria dos efeitos da poção, e todos são rituais.",
+   "campos": {
+    "Como funciona": [
+     "O ritual envolve preparo das misturas, uso de equipamentos (como um caldeirão) e espera pela maturação",
+     "Os recipientes são comprados uma só vez e servem para quaisquer poções, a menos que a descrição diga que se consomem",
+     "A duração do feitiço imbuído refere-se ao tempo ativo depois que a poção é ingerida",
+     "Antes de ingerida, a poção vale 1 ano ou até a aura do feiticeiro se desvincular dela"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    69
+   ]
+  },
+  {
+   "nome": "Limite de Poções",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "O feiticeiro pode manter ativas um número limitado de poções ao mesmo tempo, pois sua aura fica impregnada nelas. Criar uma poção além do limite faz a primeira perder o efeito e virar inócua como água.",
+   "campos": {
+    "Valores": [
+     "Limite de Poções = Aura + (Estágio ÷ 2, arredondado para baixo)"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    69,
+    70
+   ]
+  },
+  {
+   "nome": "Uso de Armaduras ao Evocar Magias",
+   "tipo": "regra",
+   "aliases": [
+    "Uso de Armaduras, Elmos e Escudos ao evocar uma magia"
+   ],
+   "resumo": "Armaduras, elmos e escudos podem impedir a evocação de magias, conforme a profissão.",
+   "campos": {
+    "Valores": [
+     "Berserker: só armaduras leves para ativar os Ritos",
+     "Feiticeiro: nenhuma armadura, pois até a leve interfere com a manipulação do mana"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    70
+   ]
+  },
+  {
+   "nome": "Pontos para Aquisição de Magias",
+   "tipo": "regra",
+   "aliases": [
+    "Adquirindo as Habilidades Mágicas"
+   ],
+   "resumo": "A cada estágio, o místico ganha pontos para comprar níveis de magias, de modo semelhante às habilidades, mas com regra própria.",
+   "campos": {
+    "Como funciona": "Pontos por estágio = 2 × valor do atributo responsável pela compra de magias + 7, mais os pontos acumulados de estágios anteriores.",
+    "Valores": [
+     "Berserker: Físico",
+     "Bardo: Carisma",
+     "Feiticeiro: Percepção",
+     "Mago: Intelecto",
+     "Rastreador: Percepção"
+    ],
+    "Nota": "Cada uma das 6 profissões místicas (inclusive Sacerdote) tem sua lista básica, independente das demais; uma profissão não usa a lista de outra. Os níveis funcionam como os de habilidades, e a cada estágio sobe-se o nível de magias conhecidas ou compram-se novas.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    70
+   ]
+  },
+  {
+   "nome": "Admissão em Especialização Mística",
+   "tipo": "regra",
+   "aliases": [
+    "Entrando para um Colégio, Caminho, Confraria, Tradição ou Trilha"
+   ],
+   "resumo": "A admissão em uma Confraria, Colégio, Trilha, Tradição ou Caminho é um grande momento na crônica e deve ser jogada, com aventuras e talvez sessões individuais. Todo personagem adquire o direito de entrar numa especialização ao alcançar o 5º estágio, mas o Mestre pode admiti-lo antes, até como prêmio por boa interpretação.",
+   "campos": {
+    "Como funciona": [
+     "Uma Tradição ou Caminho só busca quem se afina com sua filosofia e mostra potencial para agregar algo",
+     "Admissão antes do 5º estágio, e seus pré-requisitos, dependem só da vontade do Mestre, que tem 4 estágios para fazer o personagem interagir com a futura Ordem ou Colégio"
+    ],
+    "Nota": "O texto lista as Tradições como Ferro, Misticismo, Narração, Fera e Sangue, enquanto as demais seções citam Herança no lugar de Narração.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    71
+   ]
+  },
+  {
+   "nome": "Ritual de Conformidade",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Ritual em que o místico envergar e sela a aura para poder usar os encantos de sua profissão; quanto mais profundo o elo energético, mais difícil desfazê-lo. É o que separa quem tem aptidão mística de quem pode usá-la. Não pode ser imposto, nem por meios mágicos.",
+   "campos": {
+    "Como funciona": [
+     "A decisão é pessoal e intransferível; cada tipo de energia tem sintonia diferente com o ambiente",
+     "Por isso um Berserker não pode ser também Bardo, Feiticeiro, Sacerdote ou Rastreador, e o mesmo vale para especializações (um Mago Elemental não pode ser Ilusionista)",
+     "A forma como a aura interage com o ambiente é única, intransferível e inadaptável"
+    ],
+    "Citação de abertura": "Epígrafe atribuída ao Arquimago Elementalista Azurius Lefar",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    71
+   ]
+  },
+  {
+   "nome": "Ritos Básicos dos Berserkeres",
+   "tipo": "magia",
+   "aliases": [
+    "Lista básica de Berserker"
+   ],
+   "resumo": "Lista básica de ritos do Berserker, com custos em pontos.",
+   "campos": {
+    "Profissões": "Berserker",
+    "Níveis": [
+     "Ataque Impetuoso 2",
+     "Enfraquecer Espírito 1",
+     "Estremecer 1",
+     "Fúria de Sangue 2",
+     "Imbuir Espírito 2",
+     "Marcas de Batalha 2",
+     "Olhar Assustador 1",
+     "Passo Largo 2",
+     "Proteção de Sangue 2",
+     "Recuperação Acelerada 2",
+     "Resistência 2",
+     "Velocidade 1"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    72
+   ]
+  },
+  {
+   "nome": "Lista da Tradição da Fera",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de ritos da Tradição da Fera, com custos.",
+   "campos": {
+    "Profissões": "Berserker (Tradição da Fera)",
+    "Níveis": [
+     "Agilidade Felina 2",
+     "Animalidade 1",
+     "Besta Interior 2",
+     "Couraça Animal 2",
+     "Destreza Animal 2",
+     "Espírito das Feras 1",
+     "Força do Urso 2",
+     "Movimento Ardiloso 1",
+     "Olho Animal 1",
+     "Passo Largo 1",
+     "Recuperação Acelerada 1",
+     "Rugido Aterrorizante 2"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    72
+   ]
+  },
+  {
+   "nome": "Lista da Tradição do Ferro",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de ritos da Tradição do Ferro, com custos.",
+   "campos": {
+    "Profissões": "Berserker (Tradição do Ferro)",
+    "Níveis": [
+     "Analisar 1",
+     "Armamento Vital 2",
+     "Artifício 1",
+     "Corpo Indomável 2",
+     "Correntes de Gleipnir 2",
+     "Égide 1",
+     "Imbuir Espírito 1",
+     "Manipular Materiais 2",
+     "Marca de Aço 2",
+     "Mestre de Armas 1",
+     "Onda Destrutiva 2",
+     "Resistência 1"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    72
+   ]
+  },
+  {
+   "nome": "Lista da Tradição da Herança",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de ritos da Tradição da Herança, com custos.",
+   "campos": {
+    "Profissões": "Berserker (Tradição da Herança)",
+    "Níveis": [
+     "Ancestralidade 1",
+     "Evocar Habilidade 2",
+     "Glória Heroica 1",
+     "Imbuir Espírito 1",
+     "Lendas 1",
+     "Lugar de Honra 2",
+     "Marca de Guerra 2",
+     "Proeza Lendária 2",
+     "Recuperação Acelerada 1",
+     "Segredos da Fogueira 1",
+     "Totem Ancestral 2",
+     "Tradição da Tatuagem 2"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    72
+   ]
+  },
+  {
+   "nome": "Lista da Tradição do Misticismo",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de ritos da Tradição do Misticismo, com custos.",
+   "campos": {
+    "Profissões": "Berserker (Tradição do Misticismo)",
+    "Níveis": [
+     "Aprimoramento Corporal 2",
+     "Armadura Espectral 2",
+     "Correntes de Gleipnir 2",
+     "Detecção de Magia 1",
+     "Golpes Devastadores 1",
+     "Lâmina de Mana 1",
+     "Marca Antimagia 2",
+     "Proteção de Sangue 1",
+     "Quebra de Encantos 2",
+     "Resistência 1",
+     "Rugido Supressor 1",
+     "Totem Anulador 2"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    72
+   ]
+  },
+  {
+   "nome": "Lista da Tradição do Sangue",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de ritos da Tradição do Sangue, com custos.",
+   "campos": {
+    "Profissões": "Berserker (Tradição do Sangue)",
+    "Níveis": [
+     "Aprimoramento Corporal 2",
+     "Ataque Impetuoso 1",
+     "Brado de Batalha 2",
+     "Controle Sanguíneo 1",
+     "Corpo Indomável 2",
+     "Fúria de Sangue 1",
+     "Furor Vigoroso 2",
+     "Maldição de Sangue 1",
+     "Marca da Vitalidade 2",
+     "Movimento Ardiloso 1",
+     "Sangue Fervente 1",
+     "Sangue Heroico 2"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    72
+   ]
+  },
+  {
+   "nome": "Feitiços Básicos dos Feiticeiros",
+   "tipo": "magia",
+   "aliases": [
+    "Lista básica de Feiticeiro"
+   ],
+   "resumo": "Lista básica de feitiços do Feiticeiro. Os custos vieram embaralhados e não foram associados.",
+   "campos": {
+    "Profissões": "Feiticeiro",
+    "Níveis": [
+     "Atormentar",
+     "Atravessar Objetos",
+     "Cegar",
+     "Conjurar Objetos",
+     "Detecção de Magia",
+     "Disparo de Vácuo",
+     "Enlaçar",
+     "Intuição",
+     "Manipulação de Luz",
+     "Poção das Emoções",
+     "Poção do Hálito de Dragão",
+     "Poção da Metamorfose",
+     "Poção da Restauração",
+     "Quebra de Encantos",
+     "Respiração Arcana",
+     "Sufocar"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    73
+   ]
+  },
+  {
+   "nome": "Lista do Caminho da Bruxaria",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de feitiços do Caminho da Bruxaria.",
+   "campos": {
+    "Profissões": "Feiticeiro (Caminho da Bruxaria)",
+    "Níveis": [
+     "Atormentar",
+     "Aura ameaçadora",
+     "Criado-guia",
+     "Enxame de Pragas",
+     "Erva daninha",
+     "Invisibilidade",
+     "Movimento estragado",
+     "Olhos das Sombras",
+     "Pactos",
+     "Poção da Juventude",
+     "Poção da maldição",
+     "Poção do Duplo",
+     "Poção do Tamanho",
+     "Roubar Energia",
+     "Servo voador",
+     "Sufocar",
+     "Títere sinistro",
+     "Transformação"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    73
+   ]
+  },
+  {
+   "nome": "Lista do Caminho do Destino",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de feitiços do Caminho do Destino.",
+   "campos": {
+    "Profissões": "Feiticeiro (Caminho do Destino)",
+    "Níveis": [
+     "Amizade",
+     "Amuleto Protetor",
+     "Azar",
+     "Clarividência",
+     "Conhecimento Linguístico",
+     "Contatos Mentais",
+     "Intuição",
+     "Maldições",
+     "Mão do Destino",
+     "Poção das Emoções",
+     "Poção de Projeção Astral",
+     "Presságio",
+     "Sorte",
+     "Sugestão",
+     "Terceiro olho",
+     "Vínculo",
+     "Visão da Alma",
+     "Visão do Passado"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    73
+   ]
+  },
+  {
+   "nome": "Lista do Caminho do Druidismo",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de feitiços do Caminho do Druidismo.",
+   "campos": {
+    "Profissões": "Feiticeiro (Caminho do Druidismo)",
+    "Níveis": [
+     "Avivar",
+     "Camuflagem",
+     "Controle Climático",
+     "Curas Espirituais",
+     "Dádiva da natureza",
+     "Despistamento",
+     "Elo Animal",
+     "Harmonia com a natureza",
+     "Intuição",
+     "Metamorfose",
+     "Poção da Restauração",
+     "Poção do Vigor",
+     "Poção Pele Casca-rocha",
+     "Relâmpagos",
+     "Resistência",
+     "Revitalizar",
+     "Submissão à natureza",
+     "Tatuagem animal"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Lista do Caminho dos Sonhos",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de feitiços do Caminho dos Sonhos.",
+   "campos": {
+    "Profissões": "Feiticeiro (Caminho dos Sonhos)",
+    "Níveis": [
+     "Amigo Imaginário",
+     "Atormentar",
+     "Bruma Nociva",
+     "Bruma Protetora",
+     "Casa dos Sonhos",
+     "Mensagem dos Sonhos",
+     "Nuvem Voadora",
+     "Pesadelo",
+     "Poção da comunicação",
+     "Poção das emoções",
+     "Poção de Projeção Astral",
+     "Poção do Sono",
+     "Santuário do Sono",
+     "Segredo das Fadas",
+     "Sonambulismo",
+     "Sonho Providencial",
+     "Sono Restaurador",
+     "Transporte das brumas"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Lista do Caminho do Xamanismo",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de feitiços do Caminho do Xamanismo.",
+   "campos": {
+    "Profissões": "Feiticeiro (Caminho do Xamanismo)",
+    "Níveis": [
+     "Bálsamo restaurador",
+     "Compartilhar Carne",
+     "Conhecimento Natural",
+     "Contatar espírito",
+     "Contatos Mentais",
+     "Dádiva da natureza",
+     "Esconjuração",
+     "Escudo Espiritual",
+     "Grilhão espiritual",
+     "Intuição",
+     "Invocar Espíritos",
+     "Legião de almas",
+     "Maldições",
+     "Poção da Restauração",
+     "Poção da viagem",
+     "Possessão",
+     "Projeção Sensorial",
+     "Visão da Alma"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Lista do Caminho Dracônico",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de feitiços do Caminho Dracônico.",
+   "campos": {
+    "Profissões": "Feiticeiro (Caminho Dracônico)",
+    "Níveis": [
+     "Arma Flamejante",
+     "Armadura Elemental",
+     "Conhecimento Linguístico",
+     "Covardia",
+     "Desintegração",
+     "Detecção de Magia",
+     "Draconificar",
+     "Garra de Dragão",
+     "Imbuir Elemento",
+     "Intensificar",
+     "Lança Elemental",
+     "Olhos da Cobiça",
+     "Poção de voo",
+     "Poção do hálito de dragão",
+     "Poção do Tamanho",
+     "Quebra de Encantos",
+     "Resistência Climática",
+     "Transformação"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    74,
+    75
+   ]
+  },
+  {
+   "nome": "Lista da Confraria dos Encantadores",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de magias da Confraria dos Encantadores.",
+   "campos": {
+    "Profissões": "Bardo (Confraria dos Encantadores)",
+    "Níveis": [
+     "Alucinação 1",
+     "Armadilha Sonora 1",
+     "Canção do Controle 1",
+     "Dueto Místico 2",
+     "Encantar Focus 1",
+     "Esquecimento 2",
+     "Lenda Vívida 1",
+     "Marionetes Místicas 1",
+     "Mesmerizar 2",
+     "Notas Encantadas 2",
+     "Quebra de Encantos 1",
+     "Remodelar 1",
+     "Reproduzir 1",
+     "Simplificar 2",
+     "Sincronia Musical 1",
+     "Sugestão 1"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    75
+   ]
+  },
+  {
+   "nome": "Lista da Confraria dos Iluminados",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de magias da Confraria dos Iluminados.",
+   "campos": {
+    "Profissões": "Bardo (Confraria dos Iluminados)",
+    "Níveis": [
+     "Assimilação Verdadeira 2",
+     "Atuação 1",
+     "Escrituras Místicas 1",
+     "Iludir 1",
+     "Canção do Controle 2",
+     "Linguagem 1",
+     "Clarividência 2",
+     "Manipular Códigos 1",
+     "Desestabilização Mística 1",
+     "Memória assimilada 1",
+     "Detecção de Magia 1",
+     "Perfeccionismo 1",
+     "Encantamento Musical 2",
+     "Prestidigitação 1",
+     "Encantar Arte 2",
+     "Quebra de Encantos 1"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    75
+   ]
+  },
+  {
+   "nome": "Lista do Colégio Cronomântico",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de magias do Colégio Cronomântico. Os custos vieram embaralhados; a maioria custa 1.",
+   "campos": {
+    "Profissões": "Mago (Colégio Cronomântico)",
+    "Níveis": [
+     "Amplificar",
+     "Aprisionar",
+     "Capturar no Tempo",
+     "Chuva Estelar",
+     "Cronogênesis",
+     "Distorção",
+     "Personificação",
+     "Prevenção",
+     "Projeção Temporal",
+     "Quebra de Encantos",
+     "Receptáculo",
+     "Redimensionar",
+     "Espiral temporal",
+     "Forma Etérea",
+     "Heptagrama",
+     "Imperecer",
+     "Materializar",
+     "Retorno à Distorção",
+     "Retroceder",
+     "Teletransporte",
+     "Transporte Dimensional",
+     "Transposição Temporal"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    75,
+    76
+   ]
+  },
+  {
+   "nome": "Lista do Colégio Sombrio Aaroim",
+   "tipo": "magia",
+   "aliases": [
+    "Colégio Sombrio Aaroim",
+    "Aaroim"
+   ],
+   "resumo": "Lista de magias de uma das duas linhas do Colégio Sombrio, com magias de criação, necromancia e transformação, provavelmente o caminho criacionista. Os custos vieram embaralhados; a maioria custa 1.",
+   "campos": {
+    "Profissões": "Mago (Colégio Sombrio)",
+    "Níveis": [
+     "Aprisionar",
+     "Assimilação",
+     "Conjuração demoníaca",
+     "Criação",
+     "Criatura Disforme",
+     "Detecção de Magia",
+     "Domínio demoníaco",
+     "Domo protetor",
+     "Encantamento",
+     "Encantar Focus",
+     "Encarcerar",
+     "Geoanimação",
+     "Incorporar",
+     "Leitura",
+     "Lendas",
+     "Libertação",
+     "Linguagem",
+     "Necrocontrole",
+     "Reanimar os Mortos",
+     "Receptáculo",
+     "Transformação",
+     "Visão Noturna"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Lista do Colégio Sombrio Naari",
+   "tipo": "magia",
+   "aliases": [
+    "Colégio Sombrio Naari",
+    "Naari"
+   ],
+   "resumo": "Lista de magias da outra linha do Colégio Sombrio, com demônios, trevas e magias infernais, provavelmente o caminho da escuridão. Os custos vieram embaralhados.",
+   "campos": {
+    "Profissões": "Mago (Colégio Sombrio)",
+    "Níveis": [
+     "Aprisionar",
+     "Campo de Trevas",
+     "Conjuração Demoníaca",
+     "Domínio demoníaco",
+     "Domo protetor",
+     "Encantamento",
+     "Energia infernal",
+     "Esfera Infernal",
+     "Fera de Trevas",
+     "Invisibilidade",
+     "Manipulação de Luz",
+     "Medo",
+     "Obscurecer",
+     "Pentagrama",
+     "Pentagrama místico",
+     "Piromanipulação",
+     "Prisão Demoníaca",
+     "Proteção Infernal",
+     "Sombras",
+     "Transformação",
+     "Vínculo Sombrio",
+     "Visão Noturna"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Lista da Trilha da Noite",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de magias da Trilha da Noite, com custos.",
+   "campos": {
+    "Profissões": "Rastreador (Trilha da Noite)",
+    "Níveis": [
+     "Aprimorar Habilidades 1",
+     "Aura Venenosa 1",
+     "Besta Interior 2",
+     "Brumas da noite 2",
+     "Elo Sombrio 2",
+     "Intuição 1",
+     "Mitridatismo 2",
+     "Olhos das Sombras 1",
+     "Parede de Espinhos 1",
+     "Passo Umbral 2",
+     "Planta Venenosa 1",
+     "Prisão das Sombras 2",
+     "Sangue Fervente 1",
+     "Visão Animal 1"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Lista da Trilha dos Mestres das Feras",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Lista de magias da Trilha dos Mestres das Feras. Custos embaralhados.",
+   "campos": {
+    "Profissões": "Rastreador (Trilha dos Mestres das Feras)",
+    "Níveis": [
+     "Bestializar",
+     "Conhecimento Natural",
+     "Desenvolvimento Sobrenatural",
+     "Naturalizar",
+     "Olhar do Predador",
+     "Recuperação natural",
+     "Familiar",
+     "Intuição (Revisão)",
+     "Mestre das Feras",
+     "Mimetismo Animal",
+     "Rugido selvagem",
+     "Selvageria",
+     "Vigília",
+     "Vínculo Vital"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    76,
+    77
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Ritos de Marca",
+   "para": "Ritos Bárbaros",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Feitiços e Criação de Poções",
+   "para": "Feiticeiro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Limite de Poções",
+   "para": "Feitiços e Criação de Poções",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Uso de Armaduras ao Evocar Magias",
+   "para": "Berserker",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Uso de Armaduras ao Evocar Magias",
+   "para": "Feiticeiro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Pontos para Aquisição de Magias",
+   "para": "Berserker",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Pontos para Aquisição de Magias",
+   "para": "Feiticeiro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Admissão em Especialização Mística",
+   "para": "Ritual de Conformidade",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ritual de Conformidade",
+   "para": "Colégio Cronomântico",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Berserker",
+   "para": "Ritos Básicos dos Berserkeres",
+   "tipo": "usa"
+  },
+  {
+   "de": "Tradição da Fera",
+   "para": "Lista da Tradição da Fera",
+   "tipo": "usa"
+  },
+  {
+   "de": "Tradição do Ferro",
+   "para": "Lista da Tradição do Ferro",
+   "tipo": "usa"
+  },
+  {
+   "de": "Tradição da Herança",
+   "para": "Lista da Tradição da Herança",
+   "tipo": "usa"
+  },
+  {
+   "de": "Tradição do Misticismo",
+   "para": "Lista da Tradição do Misticismo",
+   "tipo": "usa"
+  },
+  {
+   "de": "Tradição do Sangue",
+   "para": "Lista da Tradição do Sangue",
+   "tipo": "usa"
+  },
+  {
+   "de": "Feiticeiro",
+   "para": "Feitiços Básicos dos Feiticeiros",
+   "tipo": "usa"
+  },
+  {
+   "de": "Caminho da Bruxaria",
+   "para": "Lista do Caminho da Bruxaria",
+   "tipo": "usa"
+  },
+  {
+   "de": "Caminho do Destino",
+   "para": "Lista do Caminho do Destino",
+   "tipo": "usa"
+  },
+  {
+   "de": "Caminho do Druidismo",
+   "para": "Lista do Caminho do Druidismo",
+   "tipo": "usa"
+  },
+  {
+   "de": "Caminho dos Sonhos",
+   "para": "Lista do Caminho dos Sonhos",
+   "tipo": "usa"
+  },
+  {
+   "de": "Caminho do Xamanismo",
+   "para": "Lista do Caminho do Xamanismo",
+   "tipo": "usa"
+  },
+  {
+   "de": "Caminho Dracônico",
+   "para": "Lista do Caminho Dracônico",
+   "tipo": "usa"
+  },
+  {
+   "de": "Confraria dos Encantadores",
+   "para": "Lista da Confraria dos Encantadores",
+   "tipo": "usa"
+  },
+  {
+   "de": "Confraria dos Iluminados",
+   "para": "Lista da Confraria dos Iluminados",
+   "tipo": "usa"
+  },
+  {
+   "de": "Colégio Cronomântico",
+   "para": "Lista do Colégio Cronomântico",
+   "tipo": "usa"
+  },
+  {
+   "de": "Colégio Sombrio",
+   "para": "Lista do Colégio Sombrio Aaroim",
+   "tipo": "usa"
+  },
+  {
+   "de": "Colégio Sombrio",
+   "para": "Lista do Colégio Sombrio Naari",
+   "tipo": "usa"
+  },
+  {
+   "de": "Trilha da Noite",
+   "para": "Lista da Trilha da Noite",
+   "tipo": "usa"
+  },
+  {
+   "de": "Trilha dos Mestres das Feras",
+   "para": "Lista da Trilha dos Mestres das Feras",
+   "tipo": "usa"
+  }
+ ]
+}

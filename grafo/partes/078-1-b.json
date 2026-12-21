@@ -1,0 +1,711 @@
+{
+  "livro": "078",
+  "paginas": [
+    1,
+    143
+  ],
+  "entidades": [
+    {
+      "nome": "Marana",
+      "tipo": "reino",
+      "aliases": [
+        "Reino de Marana"
+      ],
+      "resumo": "Reino cuja capital é Sensera, governado pelo Rei Augustu depois da morte do Rei Elberto. Integrou a região da Floresta de Fiorna por meio do Conselho dos Sábios. Na época do romance vive uma guerra contra camponeses insurgentes e opositores do rei, e mais tarde será assolado por uma rebelião popular.",
+      "campos": {
+        "Capital": "Sensera",
+        "Governante": "Augustu",
+        "Raças": [
+          "Humano",
+          "Elfo dos Bosques",
+          "Orco (a serviço do exército)"
+        ],
+        "Economia": "Rota comercial entre a capital e as cidades portuárias do Rio Lara; guildas e corporações crescentes",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        12,
+        142
+      ]
+    },
+    {
+      "nome": "Floresta de Fiorna",
+      "tipo": "regiao",
+      "aliases": [
+        "Fiorna"
+      ],
+      "resumo": "Floresta a leste da estrada que leva à capital, onde fica a aldeia de Artigue e onde habitam, em seu coração, os elfos dos bosques. Tem sarças espinhosas, javalis e um rio de correnteza forte que a atravessa de ponta a ponta. Termina numa pradaria florida.",
+      "campos": {
+        "Terreno": "Floresta densa com rio e pradaria nos confins",
+        "Perigos": "Javalis, sarças, correnteza do rio",
+        "Habitantes": [
+          "Elfo dos Bosques",
+          "humanos da aldeia de Artigue"
+        ],
+        "Fonte": "conto"
+      },
+      "paginas": [
+        12,
+        16,
+        57
+      ]
+    },
+    {
+      "nome": "Aldeia de Artigue",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Aldeia de cerca de cem habitantes que vive da caça e da pesca nas cercanias da Floresta de Fiorna, fundada por famílias que fugiram de Torca. É súdita do Reino de Marana. Depois do ataque das tropas reais é abrigada pelas tribos élficas.",
+      "campos": {
+        "Reino": "Marana",
+        "População": "Cerca de cem habitantes",
+        "Governante": "Ancião Saldam",
+        "Conhecida por": "Caça e pesca",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        12,
+        61
+      ]
+    },
+    {
+      "nome": "Torca",
+      "tipo": "cidade",
+      "aliases": [
+        "Torça"
+      ],
+      "resumo": "Aglomeração rural de casas de pedra com telhado de palha, que cresceu depois que o rei Elberto permitiu que os camponeses vendessem a colheita. Com Augustu devolvendo a posse da terra aos nobres, insurge-se contra o exército e é atacada pela Legião e pela Cavalaria. É a cidade natal de Branor.",
+      "campos": {
+        "Reino": "Marana",
+        "Conhecida por": "Insurreição camponesa",
+        "Perigos": "Cercada por tropas reais; informante do exército",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        32,
+        70,
+        173
+      ]
+    },
+    {
+      "nome": "Solmeram",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade murada na rota comercial entre Sensera e as cidades portuárias do Rio Lara, ponto de escala de viajantes e mercadores, de grande atividade artística e comercial. Está sob lei marcial e é muito bem patrulhada; guildas e corporações controlam cada vez mais a economia.",
+      "campos": {
+        "Reino": "Marana",
+        "Governante": "Milícia local sob a política de Augustu",
+        "Conhecida por": "Comércio, artesãos, artistas; praça redonda com jardim e templo de Cruine",
+        "Perigos": "Lei marcial; bandidos nos arredores",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        32,
+        37,
+        168
+      ]
+    },
+    {
+      "nome": "Sensera",
+      "tipo": "cidade",
+      "aliases": [
+        "Capital"
+      ],
+      "resumo": "Capital do Reino de Marana, grandiosa, edificada sobre uma colina com muralhas e uma fortaleza de torres altíssimas. Tem a Rua Gloriosa, a Rua do Aríete, a Rua da Bagatela e a Rua da Vitória, uma praça com a estátua de Augustu e um antigo teatro em ruínas.",
+      "campos": {
+        "Reino": "Marana",
+        "Governante": "Augustu",
+        "Conhecida por": "Fortaleza real, Palácio do Conhecimento",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        119,
+        120,
+        138
+      ]
+    },
+    {
+      "nome": "Palácio do Conhecimento",
+      "tipo": "local",
+      "aliases": [
+        "quartel da polícia secreta"
+      ],
+      "resumo": "Antigo palácio com biblioteca em Sensera que Rofir pretendia transformar em universidade. Augustu o fez quartel da polícia secreta, com masmorras e salas de tortura; há suspeitas de que os livros da biblioteca tenham sido queimados. Um túnel secreto liga as catacumbas de um antigo teatro às suas masmorras.",
+      "campos": {
+        "Onde fica": "Sensera",
+        "Função": "Quartel e masmorra da polícia secreta",
+        "Perigos": "Guardas, armadilha de dardos envenenados numa porta, câmara de tortura",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        20,
+        104,
+        160
+      ]
+    },
+    {
+      "nome": "Estalagem da Ferradura",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Estalagem luxuosa de dois andares na estrada para a capital, com taberna animada, estábulos amplos e um bardo tocando. Cobra quatro moedas por noite com vinho incluído.",
+      "campos": {
+        "Onde fica": "Estrada para Sensera, a 2 km de uma placa indicativa",
+        "Função": "Estalagem e taberna",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        88,
+        89
+      ]
+    },
+    {
+      "nome": "Espelunca da Ratazana",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Taberna suja em um bairro miserável de Sensera, frequentada por malfeitores. É lá que um bandido vende informação sobre o túnel secreto.",
+      "campos": {
+        "Onde fica": "Sensera, bairro pobre",
+        "Função": "Taberna de ladrões",
+        "Perigos": "Assassinos de dedos ligeiros",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        97,
+        132
+      ]
+    },
+    {
+      "nome": "Alquimia das Fantasias Azuis",
+      "tipo": "local",
+      "aliases": [
+        "Azipur, a Alquimia das Fantasias Azuis"
+      ],
+      "resumo": "Casa e laboratório do alquimista Azipur em Solmeram, com laboratório no sótão e biblioteca.",
+      "campos": {
+        "Onde fica": "Solmeram, perto do portão de entrada",
+        "Função": "Laboratório de alquimia e residência",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        54,
+        80
+      ]
+    },
+    {
+      "nome": "Templo de Cruine",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Pequeno templo coberto de plantas num jardim circular de Solmeram, onde acólitas celebram o Ciclo de Cruine oferecendo bebidas.",
+      "campos": {
+        "Onde fica": "Solmeram, praça do jardim",
+        "Função": "Templo de Cruine",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        128,
+        73
+      ]
+    },
+    {
+      "nome": "Estátua de Augustu",
+      "tipo": "local",
+      "aliases": [
+        "Augustu o Magnânime"
+      ],
+      "resumo": "Enorme estátua de bronze de Augustu coroado e empunhando um cetro, no centro de uma praça patrulhada de Sensera, com a inscrição \"Augustu o Magnânime\". Perante ela ocorrem as execuções.",
+      "campos": {
+        "Onde fica": "Praça de Sensera",
+        "Função": "Monumento ao rei",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        138,
+        140,
+        142
+      ]
+    },
+    {
+      "nome": "Mundo Conhecido",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Nome do mundo em que o romance se passa, citado como a região onde são conhecidos os poderes de Rofir e a fama de Vitirraque.",
+      "campos": {
+        "Fonte": "conto"
+      },
+      "paginas": [
+        12
+      ]
+    },
+    {
+      "nome": "Rio Lara",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Rio com cidades portuárias ao norte, ligado a Sensera por rota comercial que enriqueceu Solmeram.",
+      "campos": {
+        "Fonte": "conto"
+      },
+      "paginas": [
+        16
+      ]
+    },
+    {
+      "nome": "Portis",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade dos magos que enviam Jossomar a Marana; seu licor é citado por Azipur.",
+      "campos": {
+        "Fonte": "conto"
+      },
+      "paginas": [
+        133
+      ]
+    },
+    {
+      "nome": "Runa",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "Terra cujo governo lamenta a transformação do Palácio do Conhecimento em quartel; Jossomar já ouviu falar lá do bardo Volparra Rudim.",
+      "campos": {
+        "Fonte": "conto"
+      },
+      "paginas": [
+        133
+      ]
+    },
+    {
+      "nome": "Lubliana",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Local da batalha em que Vitirraque enfrentou o exército de Verrogar.",
+      "campos": {
+        "Fonte": "conto"
+      },
+      "paginas": [
+        36
+      ]
+    },
+    {
+      "nome": "Cruine",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus da vida e da morte, cujo eterno renascimento é celebrado no Ciclo de Cruine. Suas acólitas dão e recebem sangue em um ritual.",
+      "campos": {
+        "Domínios": [
+          "Vida",
+          "Morte"
+        ],
+        "Seguidores": "Acólitas e sacerdotes em Solmeram",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        128
+      ]
+    },
+    {
+      "nome": "Lena",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deusa do perfeccionismo e do prazer erótico, irmã de Plandis.",
+      "campos": {
+        "Domínios": [
+          "Perfeccionismo",
+          "Prazer erótico"
+        ],
+        "Fonte": "conto"
+      },
+      "paginas": [
+        105
+      ]
+    },
+    {
+      "nome": "Plandis",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus da paixão cega e dos loucos, irmão da deusa Lena.",
+      "campos": {
+        "Domínios": [
+          "Paixão cega",
+          "Loucos"
+        ],
+        "Fonte": "conto"
+      },
+      "paginas": [
+        105
+      ]
+    },
+    {
+      "nome": "Orco",
+      "tipo": "raca",
+      "aliases": [
+        "Orcos"
+      ],
+      "resumo": "Humanoides de vozes roucas que, no romance, acompanham a Legião Real e atacam em massa, babando de excitação.",
+      "campos": {
+        "Temperamento": "Sedentos de sangue, atacam sem ordem",
+        "Ataque/Defesa (no livro)": "At8-9 Df4-6, Resistência 13-17",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        13,
+        73,
+        153
+      ]
+    },
+    {
+      "nome": "Elfo dos Bosques",
+      "tipo": "raca",
+      "aliases": [
+        "elfos dos bosques",
+        "Elfo"
+      ],
+      "resumo": "Elfos de delicada e majestosa beleza que habitam o coração da Floresta de Fiorna e não tomam parte nos assuntos humanos. Falam um dialeto élfico e têm amizade com a aldeia de Artigue.",
+      "campos": {
+        "Onde vive": "Coração da Floresta de Fiorna",
+        "Aparência": "Delicada e majestosa, orelhas pontudas",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        12,
+        13
+      ]
+    },
+    {
+      "nome": "Duende",
+      "tipo": "criatura",
+      "aliases": [
+        "Duendes"
+      ],
+      "resumo": "Criaturinhas de cerca de quarenta centímetros, de feições caricatas, que pregam peças em viajantes, amarrando-os e roubando seus bens, sem pretender feri-los. Falam numa língua sibilante.",
+      "campos": {
+        "Categoria": "Fadas e seres da floresta",
+        "Comportamento": "Brincalhões, ladrões",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        40,
+        134
+      ]
+    },
+    {
+      "nome": "Escorpião Vermelho",
+      "tipo": "criatura",
+      "aliases": [
+        "escorpiões vermelhos"
+      ],
+      "resumo": "Escorpiões escarlates altamente venenosos que vivem à beira da estrada; podem picar viajantes que descansam.",
+      "campos": {
+        "Categoria": "Aracnídeos",
+        "Habitat": "Beira da estrada",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        37,
+        64
+      ]
+    },
+    {
+      "nome": "Pó de Lótus Vermelha",
+      "tipo": "item",
+      "aliases": [
+        "tubinho de madeira com pó de lótus vermelha"
+      ],
+      "resumo": "Tubo de madeira fechado com rolhas, que contém pó de lótus vermelha; ao ser assoprado no rosto do inimigo, faz com que largue a arma. Volparra Rudim pede que o oponente não seja morto depois.",
+      "campos": {
+        "Tipo": "Pó",
+        "Poderes": "Incapacita o inimigo por instantes (3 pontos de Resistência)",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        122,
+        121
+      ]
+    },
+    {
+      "nome": "Espada de Sinegal",
+      "tipo": "item",
+      "aliases": [],
+      "resumo": "Espada antiga, pesada e arcaica, de lâmina que irradia um brilho azul e zumbe discretamente. Sinegal a dá a Artigue; em batalha parte o montante de Vitirraque.",
+      "campos": {
+        "Tipo": "Espada",
+        "Onde está": "Com Sinegal; dada a Artigue",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        24,
+        129,
+        136
+      ]
+    },
+    {
+      "nome": "Insurreição de Torca",
+      "tipo": "evento",
+      "aliases": [
+        "Batalha de Torca"
+      ],
+      "resumo": "Levante dos camponeses de Torca contra o restabelecimento do direito de propriedade apenas aos nobres por Augustu. As tropas da Legião, da Cavalaria e de orcos cercam a cidade.",
+      "campos": {
+        "Onde": "Torca",
+        "Quando": "Primavera, durante o romance",
+        "Consequências": "Combates e incêndios; Branor luta ao lado dos camponeses",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        70,
+        173
+      ]
+    },
+    {
+      "nome": "Execução de Rofir",
+      "tipo": "evento",
+      "aliases": [],
+      "resumo": "Execução pública de Rofir no palanque erguido diante da estátua de Augustu, em Sensera, por conspiração contra a Coroa.",
+      "campos": {
+        "Onde": "Sensera",
+        "Quando": "Dia seguinte à chegada de Artigue",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        140,
+        142
+      ]
+    },
+    {
+      "nome": "Batalha de Lubliana",
+      "tipo": "evento",
+      "aliases": [],
+      "resumo": "Batalha em que Vitirraque teria dizimado vinte e seis oponentes do exército de Verrogar.",
+      "campos": {
+        "Onde": "Lubliana",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        36
+      ]
+    },
+    {
+      "nome": "Ciclo de Cruine",
+      "tipo": "conceito",
+      "aliases": [],
+      "resumo": "Cerimônia festiva de Cruine em que acólitas pedem sangue de viajantes e oferecem o de outros em troca, concedendo pequenos benefícios.",
+      "campos": {
+        "Fonte": "conto"
+      },
+      "paginas": [
+        61,
+        128,
+        129
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "Sensera",
+      "para": "Marana",
+      "tipo": "capital_de"
+    },
+    {
+      "de": "Floresta de Fiorna",
+      "para": "Marana",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Aldeia de Artigue",
+      "para": "Floresta de Fiorna",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Torca",
+      "para": "Marana",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Solmeram",
+      "para": "Marana",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Sensera",
+      "para": "Marana",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Solmeram",
+      "para": "Rio Lara",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Palácio do Conhecimento",
+      "para": "Sensera",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Estalagem da Ferradura",
+      "para": "Marana",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Espelunca da Ratazana",
+      "para": "Sensera",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Alquimia das Fantasias Azuis",
+      "para": "Solmeram",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Templo de Cruine",
+      "para": "Solmeram",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Templo de Cruine",
+      "para": "Cruine",
+      "tipo": "patrono_de"
+    },
+    {
+      "de": "Estátua de Augustu",
+      "para": "Sensera",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Marana",
+      "para": "Mundo Conhecido",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Sensera",
+      "para": "Solmeram",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Batalha de Lubliana",
+      "para": "Lubliana",
+      "tipo": "ocorreu_em"
+    },
+    {
+      "de": "Insurreição de Torca",
+      "para": "Torca",
+      "tipo": "ocorreu_em"
+    },
+    {
+      "de": "Execução de Rofir",
+      "para": "Estátua de Augustu",
+      "tipo": "ocorreu_em"
+    },
+    {
+      "de": "Execução de Rofir",
+      "para": "Sensera",
+      "tipo": "ocorreu_em"
+    },
+    {
+      "de": "Orco",
+      "para": "Marana",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Elfo dos Bosques",
+      "para": "Floresta de Fiorna",
+      "tipo": "habita"
+    },
+    {
+      "de": "Duende",
+      "para": "Marana",
+      "tipo": "habita"
+    },
+    {
+      "de": "Escorpião Vermelho",
+      "para": "Marana",
+      "tipo": "habita"
+    },
+    {
+      "de": "Lena",
+      "para": "Plandis",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Cruine",
+      "para": "Ciclo de Cruine",
+      "tipo": "patrono_de"
+    },
+    {
+      "de": "Espada de Sinegal",
+      "para": "Sinegal",
+      "tipo": "pertence_a"
+    },
+    {
+      "de": "Pó de Lótus Vermelha",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Espada de Sinegal",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Insurreição de Torca",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Execução de Rofir",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Batalha de Lubliana",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Cruine",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Lena",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Plandis",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Orco",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Elfo dos Bosques",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Duende",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Escorpião Vermelho",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Ciclo de Cruine",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Estalagem da Ferradura",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Palácio do Conhecimento",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+ "livro": "021",
+ "paginas": [
+  125,
+  134
+ ],
+ "entidades": [
+  {
+   "nome": "Criaturas Divinas",
+   "tipo": "criatura",
+   "resumo": "Categoria do bestiário (capítulo 6.5) com seres criados ou enviados pelos deuses: enviados celestiais, falcões divinos e planindeas.",
+   "campos": {
+    "Capítulo": "6.5"
+   },
+   "paginas": [
+    126
+   ]
+  },
+  {
+   "nome": "Enviado",
+   "tipo": "criatura",
+   "aliases": [
+    "Enviados",
+    "Enviado Menor",
+    "Enviado Tipo I",
+    "Enviado Tipo II",
+    "Enviado Tipo III",
+    "Enviado Tipo IV",
+    "Enviado Tipo V"
+   ],
+   "resumo": "Ser primordial, uma das primeiras criações dos deuses, escolhido para viver ao lado deles e zelar por seus dogmas. É enviado aos servos mais fervorosos em seus momentos de apelo. Costuma aparecer com a aparência da raça do evocador, mas com asas; entende todas as línguas e tem vasto conhecimento místico e religioso. Cada tipo tem função nas tropas celestiais, de mensageiro a elite celestial.",
+   "campos": {
+    "Categoria": "Criaturas Divinas",
+    "Aparência": "Forma original desconhecida; costuma parecer a raça do evocador com asas, mas pode assumir qualquer forma; sem necessidades fisiológicas",
+    "Comportamento": "Segue com força o que seu Deus de origem prega e dá exemplo pelos dogmas; Tipo IV carismáticos mas superconfiantes e arrogantes; Tipo V extremamente orgulhosos, seguros e presunçosos",
+    "Organização": "Grupo Grande",
+    "Habitat": "Qualquer um",
+    "Pontos fortes": "Entendem e falam todas as línguas; Tipos IV e V: Imunidade a armas não mágicas, invisibilidade e ilusões; Rajada Divina (2x/dia) atinge todos os Demônios e Mortos-vivos a até 20 m; Proteção Luminosa (quem os ataca recebe -7 colunas); Visão Holística (veem em todas as direções)",
+    "Pontos fracos": "Não usam armaduras nem armas reais: só as concedidas por seu Deus; a arma de luz sólida tem total igual ao estágio do ser mais a aura",
+    "Ataques": [
+     "Bastão de Luz (arma divina)",
+     "Rajada Divina (Tipos IV e V)"
+    ],
+    "Variantes": [
+     "Menor, Mensageiro: estágio 1, EF 21(37), EH 8, defesa L3, 100 kg / 1 m; magias Bênção 1, Curas Físicas 1, Curas Heroicas 1, Detecção de Magia 1, Ressurreição 1",
+     "Tipo I, Soldado: estágio 3, EF 22(43), EH 21, defesa L4, 132 kg / 1,4 a 2,5 m; Bênção 3, Curas Físicas 3, Curas Heroicas 2, Detecção de Magia 4, Ressurreição 2, Vigor 3, Visão Noturna 2",
+     "Tipo II, Guardião do clero: estágio 7, EF 31(57), EH 70, defesa M5, 200 kg / 1,5 m; Análise 7, Bênção 7, Curas Físicas 7, Curas Heroicas 6, Detecção de Magia 6, Regeneração 6, Ressurreição 6, Vigor 7, Visão Noturna 4",
+     "Tipo III, Vanguarda: estágio 12, EF 35(71), EH 132, defesa P6, 250 kg / 1,75 m; Análise 10, Bênção 10, Curas Físicas 9, Curas Heroicas 10, Detecção de Magia 10, Quebra de Encantos 10, Raio Elétrico 10, Ressurreição 10, Vigor 10, Visão Noturna 4",
+     "Tipo IV, Comandante: estágio 25, EF 39(75), EH 300, defesa P7, 300 kg / 2 m; Apelo 9, Bênção 10, Controle Climático 9, Curas Físicas 9, Curas Heroicas 10, Expulsão 20, Proteção Elemental 20, Quebra de Encantos 25, Relâmpagos 10, Ressurreição 10, Solo Divino 20, Vigor 10",
+     "Tipo V, Elite Celestial: estágio 30, EF 50(86), EH 390, defesa P8, 500 kg / 2,5 m; as do Tipo IV mais Armadura de Sangue 10 e Redenção dos Oprimidos 10"
+    ],
+    "Atributos": "Menor: INT(2), AUR(2), CAR(2), FOR(0), FIS(1), AGI(1), PER(0). Tipo V: INT(8), AUR(7), CAR(8), FOR(6), FIS(6), AGI(6), PER(5)",
+    "Habilidades": "Extensa lista por tipo (Acrobacias, Ações Furtivas, Agricultura, Códigos, Empatia, Engenharia, Etiqueta, Medicina, Misticismo, Negociação, Náutica, Persuasão, Sabedoria, Sensitividade e outras), de valor 1 a 3 no Menor até 35 a 38 no Tipo V",
+    "Técnicas de combate": "Lista por tipo (Animosidade, Ataque Oportuno, Carga, Contra-Ataque, Concentração, Esquiva, Heroísmo, Pugilato, Resistência à Dor, Resistência Extrema, Voz de Comando e outras), de valor 1 a 3 no Menor até 35 a 38 no Tipo V; Tipo IV tem também Intimidar(31)",
+    "Nota": "A tabela de dano e velocidade saiu embaralhada; só estágio, EF, EH e defesa foram associados com segurança. O texto traz um detalhe confuso: Golpe Giratório do Tipo V aparece como '(Agi)'."
+   },
+   "paginas": [
+    126,
+    127,
+    128,
+    129
+   ]
+  },
+  {
+   "nome": "Falcão Celestial",
+   "tipo": "criatura",
+   "aliases": [
+    "Falcões Celestiais"
+   ],
+   "resumo": "Falcão gigante divino de penas brancas, com o redor da cabeça e partes das asas em azul claro, de 1300 kg e envergadura de 7 a 9 m. Sua origem é incerta (uma lenda diz que Maira e Palier o criaram na guerra dos Bankdis; outra, que Maira o enviou à rastreadora Helen). É uma força implacável em favor dos deuses e de todos de nobres intenções, e pode criar um Elo Ancestral com uma pessoa, tornando-a imortal.",
+   "campos": {
+    "Categoria": "Criaturas Divinas",
+    "Estágio": "18",
+    "EF": "76",
+    "EH": "432",
+    "Defesa": "M3",
+    "Ataques": [
+     "Bicada",
+     "Garras",
+     "Rajada Divina"
+    ],
+    "Organização": "Solitário",
+    "Habitat": "Plano Divino ou Montanhas",
+    "Pontos fortes": "Comunica-se mentalmente em qualquer língua; Proteção Mental 7 constante; Rajada Divina pela boca a cada minuto (4 rodadas), que afeta só criaturas demoníacas e profanas",
+    "Magias e poderes especiais": "Elo Ancestral (um uso); Controle Climático 6, Relâmpagos 10, Esconjuração 7, Quebra de Encantos 8; Empatia Animal 9 constante (só falcões e águias); Proteção Mental 7 constante; Auxílio Natural 6 três vezes ao dia",
+    "Elo Ancestral": "Imortalidade e bônus à pessoa unida: +35 de EH, +3 em Resistência Física e Mágica, +3 nas tabelas de ataque, +1 no dano e nas habilidades, e Proteção Mental 7. Comunicam-se pelo pensamento e sentem um ao outro à distância; podem se curar com a EF e EH um do outro. Se o Falcão morre em combate, a pessoa fica 4 rodadas estática (surpresa total), tenta se vingar com o dobro do bônus e, se sobreviver, fica um ano com penalidade igual ao bônus. O Mestre deve pensar muito antes de conceder o Elo.",
+    "Habilidades": "Misticismo(16), Religião(22), Usar os Sentidos(25)",
+    "Peso e altura": "1300 kg / 3 a 4 m de altura / 2 a 2,5 m de largura / 2 a 3 m de comprimento / 7 a 9 m de envergadura",
+    "Atributos": "INT(2), AUR(4), CAR(2), FOR(3), FIS(4), AGI(2), PER(3)",
+    "Velocidade": "80 (voando)"
+   },
+   "paginas": [
+    130,
+    131
+   ]
+  },
+  {
+   "nome": "Falcão Negro",
+   "tipo": "criatura",
+   "aliases": [
+    "Falcões Negros"
+   ],
+   "resumo": "Falcão gigante negro de olhos de ouro derretido, terror das criaturas do mundo inferior e de quem desobedece às leis de Cruine; é um dos poucos seres capazes de amedrontar as Quimeras. Segundo a lenda, nasceu quando Cruine tomou a alma do mais antigo sacerdote de seu templo em Filanti, morto por Quimeras controladas por demonistas, e a colocou em um Falcão Celestial modificado. Os sacerdotes de Cruine podem ouvir seu bater de asas nos casos mais desesperadores.",
+   "campos": {
+    "Categoria": "Criaturas Divinas",
+    "Estágio": "19",
+    "EF": "80",
+    "EH": "494",
+    "Defesa": "M4",
+    "Ataques": [
+     "Bicada",
+     "Garras",
+     "Rajada Divina"
+    ],
+    "Organização": "Solitário",
+    "Habitat": "Plano Divino ou Montanhas",
+    "Pontos fortes": "Imune aos efeitos da Carselia da Quimera; Proteção Mental 8 e Aura Divina 8 constantes",
+    "Magias e poderes especiais": "Recuperação Física 6, Benção 7, Quebra de Encantos 7, Esconjuração 10 (afeta o dobro do descrito na magia), Proteção Mental 8 constante, Aura Divina 8 constante, Piroproteção 6 (3x/dia), Detecções 6 (4x/dia), Rajada Divina",
+    "Habilidades": "Misticismo(14), Religião(22), Usar os Sentidos(21)",
+    "Peso e altura": "1400 kg / 3 a 4,5 m / 2 a 2,5 m / 2 a 3 m / envergadura 8 a 10 m",
+    "Atributos": "INT(2), AUR(2), CAR(1), FOR(4), FIS(6), AGI(3), PER(2)",
+    "Velocidade": "85 (voando)",
+    "Nota": "Não se sabe se existe só um ou se Cruine fez outros."
+   },
+   "paginas": [
+    131,
+    132
+   ]
+  },
+  {
+   "nome": "Planindea",
+   "tipo": "criatura",
+   "aliases": [
+    "Planindeas"
+   ],
+   "resumo": "Fragmentos da personalidade de Plandis, geradas pelo Espelho de Cronus quando esse deus louco olhou o futuro; filhas e servas de Plandis que levam suas vontades ao mundo. Sem sexo definido, têm aparência feminina, pálida e franzina, de beleza etérea. São andarilhas que ofertam o 'vislumbre do inimaginável': mostrar o futuro, que os mortais não suportam e que lhes causa distúrbios mentais gradativos até a morte. Existem seis: Aquésia, Egera, Enesis, Eunenia, Isífone e Lecta.",
+   "campos": {
+    "Categoria": "Criaturas Divinas",
+    "Estágio": "17",
+    "EF": "16",
+    "EH": "119",
+    "Defesa": "L0",
+    "Ataques": "Toque",
+    "Organização": "Grupo Grande",
+    "Habitat": "Qualquer um",
+    "Comportamento": "Caminham sem rumo por Tagmar, atenciosas, dispostas a conversar e a conceder o vislumbre do futuro; têm a vida como o bem mais precioso; índole oposta à maldição que concedem",
+    "Pontos fortes": "Imunidade a armas mágicas e magias; Clarividência; conhecem qualquer milagre de Plandis (básico, especialização e ancestrais) e o usam para o bem",
+    "Magias e poderes especiais": [
+     "Conhecimento de todos os milagres de Plandis",
+     "Clarividência: prever o futuro de quem desejarem",
+     "Maldição: cada uma mostra o futuro a um ser, que desenvolve distúrbios mentais gradativos",
+     "Ovo: uma vez por ano materializam um ovo e o põem em lugar aleatório de Tagmar (o 'Ovo de Planindea', descrito no Livro de Objetos Mágicos)"
+    ],
+    "Variantes": [
+     "Aquésia (vestido laranja): símbolo da felicidade; maldição leva a apatia e suicídio",
+     "Egera (azul escuro): símbolo da confiança e da misericórdia; maldição leva a medos e repulsas até o suicídio",
+     "Enesis (verde): símbolo do equilíbrio; maldição causa transtorno maníaco-depressivo e impulsos de risco de morte",
+     "Eunenia (branco): símbolo da paz; maldição faz da vítima assassino sem sentimentos até ser morto",
+     "Isífone (prata): símbolo da perfeição; maldição causa compulsão por perfeição e morte por exaustão",
+     "Lecta (preto): símbolo de Personalidade; maldição faz a vítima formar personalidade oposta e morrer por trocas em momentos críticos"
+    ],
+    "Habilidades": "Ações Furtivas(17), Acrobacias(17), Arte(25), Códigos(25), Empatia(25), Escalar Superfícies(17), Escapar(17), Escrita(25), Etiqueta(25), Lidar com Animais(25), Línguas(25), Medicina(25), Misticismo(25), Montar Animais(17), Natação(17), Navegação(23), Persuasão(25), Religião(25), Sabedoria(25), Sensitividade(27), Trabalhos Manuais(17), Usar os Sentidos(23)",
+    "Peso e altura": "70 kg / 1,7 m",
+    "Atributos": "INT(8), AUR(10), CAR(8), FOR(0), FIS(0), AGI(0), PER(6)",
+    "Karma": "198"
+   },
+   "paginas": [
+    133,
+    134
+   ]
+  },
+  {
+   "nome": "Aquésia",
+   "tipo": "personagem",
+   "resumo": "Planindea de vestido laranja, símbolo da felicidade, comunicativa e interessada em boas histórias; sua maldição leva a apatia e ao suicídio.",
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Egera",
+   "tipo": "personagem",
+   "resumo": "Planindea de vestido azul escuro, símbolo da confiança e da misericórdia; sua maldição leva a medos que acabam em suicídio.",
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Enesis",
+   "tipo": "personagem",
+   "resumo": "Planindea de vestido verde, símbolo do equilíbrio entre bem e mal; sua maldição causa transtorno maníaco-depressivo.",
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Eunenia",
+   "tipo": "personagem",
+   "resumo": "Planindea de vestido branco, símbolo da paz; sua maldição transforma a vítima em assassino sem sentimentos.",
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Isífone",
+   "tipo": "personagem",
+   "resumo": "Planindea de vestido prata, símbolo da perfeição; sua maldição causa compulsão por perfeição e morte por exaustão.",
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Lecta",
+   "tipo": "personagem",
+   "resumo": "Planindea de vestido preto, símbolo de Personalidade; sua maldição faz a vítima formar uma personalidade oposta e morrer em trocas críticas.",
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Plandis",
+   "tipo": "divindade",
+   "resumo": "Divindade cujos fragmentos de personalidade deram origem às Planindeas, geradas pelo Espelho de Cronus; seus milagres são conhecidos pelas Planindeas.",
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Cronus",
+   "tipo": "divindade",
+   "aliases": [
+    "Espelho de Cronus"
+   ],
+   "resumo": "Deus louco que, segundo a citação do bardo Alexander Pierre, olhou para o interior do Espelho de Cronus em busca do futuro, gerando as Planindeas.",
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "resumo": "Divindade cujo templo em Filanti foi atacado por demonistas; abençoou o Falcão Celestial com a imortalidade e criou o Falcão Negro com a alma de um sacerdote; seus campos recebem os mortos.",
+   "paginas": [
+    130,
+    131
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "resumo": "Divindade que, junto com Maira, criou o Falcão Celestial segundo a lenda da guerra dos Bankdis.",
+   "paginas": [
+    130
+   ]
+  },
+  {
+   "nome": "Helen",
+   "tipo": "personagem",
+   "resumo": "Rastreadora elfa devota de Maira; segundo a lenda, ligada ao Falcão Celestial por um Elo Ancestral e imortal, voa até hoje com ele.",
+   "campos": {
+    "Raça": "Elfo",
+    "Profissão": "Rastreador"
+   },
+   "paginas": [
+    130
+   ]
+  },
+  {
+   "nome": "Guerra dos Bankdis",
+   "tipo": "evento",
+   "resumo": "Guerra durante a qual Maira, vendo suas florestas destruídas, recorreu a Palier e criaram o Falcão Celestial, segundo uma lenda.",
+   "paginas": [
+    130
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "resumo": "Terra onde ficava um esplêndido templo de Cruine, atacado por demonistas com Quimeras.",
+   "paginas": [
+    131
+   ]
+  },
+  {
+   "nome": "Templo de Cruine em Filanti",
+   "tipo": "local",
+   "resumo": "Esplêndido templo de Cruine em Filanti, cujos poderosos sacerdotes combatiam demonistas; foi quase destruído por duas Quimeras.",
+   "campos": {
+    "Onde fica": "Filanti"
+   },
+   "paginas": [
+    131
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Enviado",
+   "para": "Criaturas Divinas",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Falcão Celestial",
+   "para": "Criaturas Divinas",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Falcão Negro",
+   "para": "Criaturas Divinas",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Planindea",
+   "para": "Criaturas Divinas",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Planindea",
+   "para": "Plandis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Cronus",
+   "para": "Planindea",
+   "tipo": "criou"
+  },
+  {
+   "de": "Plandis",
+   "para": "Planindea",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Aquésia",
+   "para": "Planindea",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Egera",
+   "para": "Planindea",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Enesis",
+   "para": "Planindea",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Eunenia",
+   "para": "Planindea",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Isífone",
+   "para": "Planindea",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Lecta",
+   "para": "Planindea",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Maira",
+   "para": "Falcão Celestial",
+   "tipo": "criou"
+  },
+  {
+   "de": "Palier",
+   "para": "Falcão Celestial",
+   "tipo": "criou"
+  },
+  {
+   "de": "Cruine",
+   "para": "Falcão Negro",
+   "tipo": "criou"
+  },
+  {
+   "de": "Falcão Negro",
+   "para": "Cruine",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Falcão Celestial",
+   "para": "Maira",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Falcão Celestial",
+   "para": "Palier",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Helen",
+   "para": "Falcão Celestial",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Helen",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Falcão Celestial",
+   "para": "Guerra dos Bankdis",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Falcão Negro",
+   "para": "Quimera",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Templo de Cruine em Filanti",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo de Cruine em Filanti",
+   "para": "Cruine",
+   "tipo": "sede_em"
+  }
+ ]
+}

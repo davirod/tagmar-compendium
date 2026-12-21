@@ -1,0 +1,787 @@
+{
+ "livro": "051",
+ "paginas": [
+  70,
+  83
+ ],
+ "entidades": [
+  {
+   "nome": "Parom",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus dos Artífices",
+    "deus dos artesãos"
+   ],
+   "resumo": "Deus dos artífices e artesãos, filho de Maira e Palier. Transforma matéria bruta em objetos finos e mágicos e ensinou aos filhos dos deuses a arte de moldar a matéria, em especial aos anões. Trabalhador e perfeccionista, é amado de Lena há milênios e cultuado em todas as vilas e cidades.",
+   "campos": {
+    "Domínios": [
+     "Artesanato",
+     "Forja",
+     "Trabalho"
+    ],
+    "Símbolo": "Bigorna (trapézio), por vezes com mão suja de barro; também mão em atividade manual",
+    "Cor": "Cinza",
+    "Aparência": "Homem jovial de dorso nu, cabelos compridos e barba rente, vestes de forja, sempre sujo do trabalho, mas bem educado",
+    "Temperamento": "Trabalhador, perfeccionista, filho carinhoso, paciente ao estudar o material",
+    "Descendentes": "Não possui",
+    "Relações com outros deuses": "Ama e respeita Palier e Maira; tensão com Blator pelo amor por Lena e pelo respeito entre os anões; relacionamento amoroso de milênios com Lena, para quem fez um manto que a torna invisível aos deuses; amizade singular com Crizagom; amizade quase fraterna com Cambu",
+    "Reinos onde mais atua": [
+     "Abadom",
+     "Acordo",
+     "Plana"
+    ],
+    "Popularidade": "Popular e amado em todo o continente",
+    "Festas": [
+     "Festival da Purificação de Parom (13º dia do mês da Semente)",
+     "Festa dos Artífices (24º dia do mês do Talento)"
+    ],
+    "Doutrinas do culto": [
+     "Paciência para com o próximo",
+     "Cuidado e perfeccionismo no trabalho",
+     "Atenção à beleza do mundo",
+     "Paz entre os povos irmãos",
+     "Transformação em favor do bem"
+    ]
+   },
+   "paginas": [
+    70,
+    71,
+    72,
+    73
+   ]
+  },
+  {
+   "nome": "Ordem de Parom",
+   "tipo": "organizacao",
+   "aliases": [
+    "sacerdotes de Parom"
+   ],
+   "resumo": "Ordem sacerdotal de Parom, com grande prestígio entre as elites de Abadom, Acordo e Plana. Abençoa produtos e oficinas, e recebe parte do que se vende nas festas dos artífices (de 50% a 80% no Festival da Purificação).",
+   "campos": {
+    "Templo": "Laranja forte, paredes com relevos de objetos e ferramentas, torre central com sino de prata, altar voltado de costas para o norte e urna de oferendas",
+    "Vestimenta": "Linho branco com detalhes prateados, fita cinza na cintura marca a posição, sandálias ou botas de couro e pequena lanterna",
+    "Locais sagrados": "Reino de Blur (Parom o visita em forma de anão)",
+    "Itens sagrados": "Instrumentos de ferro antigos usados por Parom na terra, sem poder mágico"
+   },
+   "paginas": [
+    72,
+    73
+   ]
+  },
+  {
+   "nome": "Abadom",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino onde a Ordem de Parom é influente; faz fronteira com Levânia, onde há o maior culto a Plandis, e fica ao norte da cordilheira de Sotopor onde está o Templo dos Delírios.",
+   "campos": {
+    "Religião": [
+     "Parom",
+     "Plandis"
+    ]
+   },
+   "paginas": [
+    72,
+    77,
+    78
+   ]
+  },
+  {
+   "nome": "Acordo",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino onde os sacerdotes de Parom têm grande prestígio e poder.",
+   "campos": {
+    "Religião": "Parom"
+   },
+   "paginas": [
+    72
+   ]
+  },
+  {
+   "nome": "Plandis",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus da Loucura e Paixão Cega",
+    "deus dos inconsequentes"
+   ],
+   "resumo": "Deus da loucura, da liberdade e do caos criador, filho de Selimom e Crezir. Vê os milhares de futuros possíveis, o que o leva a viver entre a realidade e a insanidade. Inspira artistas e guerreiros, mantém relação instável com os deuses e tem as Planindeas, fragmentos de sua personalidade, como descendentes. Venceu o titã Cronus com um punhal feito por Parom.",
+   "campos": {
+    "Domínios": [
+     "Loucura",
+     "Liberdade",
+     "Caos criador",
+     "Inspiração artística",
+     "Visão do futuro"
+    ],
+    "Símbolo": "Espiral em preto e branco",
+    "Cor": "Preto e branco em contrapontos quadriculados",
+    "Aparência": "Jovem de veste preta e branca, pintor ou escultor, andar despreocupado e olhar distante",
+    "Temperamento": "Inconstante, vai da tristeza à alegria; fanfarrão aparente, com objetivos próprios",
+    "Descendentes": "Planindeas (Isífone, Egera, Lecta, Enesis, Aquésia, Eunenia)",
+    "Relações com outros deuses": "Instável: ajuda ou prejudica; respeito e amor com a mãe Crezir, que é protetora mas impaciente; amizade com Selimom; companheiro de travessuras de Lena; Blator o vê como inútil; ciúme de Parom por Lena",
+    "Reinos onde mais atua": [
+     "Fronteira entre Levânia e Abadom"
+    ],
+    "Popularidade": "Crescendo dia a dia; visto também como deus que amaldiçoa",
+    "Festas": [
+     "Representação de Plandis (19º dia do mês da Paixão)",
+     "Dia das Ilusões (9º dia do mês do Ouro)",
+     "Festa da Iluminação (9º dia do mês do Sangue)"
+    ],
+    "Doutrinas do culto": [
+     "Viver a liberdade",
+     "Ajudar a libertar da loucura e alienação",
+     "Buscar novos caminhos pelos impulsos",
+     "O caos pode criar uma nova ordem",
+     "Punir o mal"
+    ]
+   },
+   "paginas": [
+    75,
+    76,
+    77,
+    78
+   ]
+  },
+  {
+   "nome": "Ordem de Plandis",
+   "tipo": "organizacao",
+   "aliases": [
+    "sacerdotes de Plandis"
+   ],
+   "resumo": "Ordem de poucos templos, cujos sacerdotes vagam em grupos de três ou quatro ajudando pessoas. Sofrem a influência das Planindeas à medida que ganham o poder de prever o futuro. Têm muitos bardos entre seguidores e são consultados por nobres, embora visões nem sempre claras.",
+   "campos": {
+    "Templo": "Circulares, de rocha ou madeira, teto abobadado, sem altar nem cadeiras (ora-se sentado no chão); caixa dourada com pó dourado aspirado para comunhão",
+    "Vestimenta": "Mantos pretos e brancos com símbolo; bolsa com pólens da Floresta de Laudis",
+    "Locais sagrados": [
+     "Templo dos Delírios",
+     "Floresta de Laudis"
+    ],
+    "Itens sagrados": [
+     "Capa de Plandis",
+     "Anel das Habilidades"
+    ]
+   },
+   "paginas": [
+    77,
+    78
+   ]
+  },
+  {
+   "nome": "Cronus",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Titã, senhor do tempo, guerreiro de seis braços com um espelho místico que vê o futuro. Nem Blator conseguiu vencê-lo; foi morto por Plandis com um punhal feito por Parom.",
+   "campos": {
+    "Raça": "Titã",
+    "Cargo": "Senhor do tempo"
+   },
+   "paginas": [
+    75
+   ]
+  },
+  {
+   "nome": "Espelho de Cronus",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Espelho místico do titã Cronus que mostra o futuro. Ao olhar nele, Plandis o despedaçou em sete partes: das seis menores nasceram as Planindeas; a sétima Maira colocou em sua fonte, de onde vê parte do futuro dos mortais.",
+   "campos": {
+    "Tipo": "Espelho",
+    "Poderes": "Prevê o futuro",
+    "Onde está": "A maior parte está na fonte de Maira"
+   },
+   "paginas": [
+    75,
+    77
+   ]
+  },
+  {
+   "nome": "Planindeas",
+   "tipo": "conceito",
+   "aliases": [
+    "Planideas"
+   ],
+   "resumo": "Seis filhas e servas de Plandis, fragmentos de sua personalidade nascidos do Espelho de Cronus. Podem conceder a devotos a visão do futuro, ao custo de distúrbios mentais permanentes ou temporários, cada qual com seu poder e maldição.",
+   "campos": {
+    "Membros": [
+     "Isífone",
+     "Egera",
+     "Lecta",
+     "Enesis",
+     "Aquésia",
+     "Eunenia"
+    ]
+   },
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "nome": "Isífone",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Planindea que causa grande aflição em uma situação, levando à repetição incontrolável de um ato várias vezes ao dia.",
+   "campos": {
+    "Domínios": "Compulsão"
+   },
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "nome": "Egera",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Planindea que causa medo em uma determinada situação, como água ou lugares fechados.",
+   "campos": {
+    "Domínios": "Medo"
+   },
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "nome": "Lecta",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Planindea que forma múltiplas personalidades em um mesmo indivíduo.",
+   "campos": {
+    "Domínios": "Múltiplas personalidades"
+   },
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "nome": "Enesis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Planindea que causa alteração súbita de humor.",
+   "campos": {
+    "Domínios": "Humor"
+   },
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "nome": "Aquésia",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Planindea que causa depressão, retraimento e apatia.",
+   "campos": {
+    "Domínios": "Depressão"
+   },
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "nome": "Eunenia",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Planindea que causa grande estímulo, tornando o indivíduo inesperadamente agressivo.",
+   "campos": {
+    "Domínios": "Agressividade"
+   },
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "nome": "Floresta de Laudis",
+   "tipo": "regiao",
+   "aliases": [
+    "Floresta Laudis"
+   ],
+   "resumo": "Floresta no reino de Âmiem para onde os sacerdotes de Plandis fazem peregrinações em busca de iluminação e coletam pólens.",
+   "campos": {
+    "Terreno": "Floresta",
+    "Reino": "Âmiem"
+   },
+   "paginas": [
+    76,
+    78
+   ]
+  },
+  {
+   "nome": "Templo dos Delírios",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Principal local sagrado de Plandis, em lugar incerto da cordilheira de Sotopor, ao sul de Abadom.",
+   "campos": {
+    "Onde fica": "Cordilheira de Sotopor, ao sul de Abadom",
+    "Função": "Templo principal de Plandis"
+   },
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Capa de Plandis",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Capa que causa alucinações e ilusões a quem a usa; seu uso é limitado, mas causa alucinações insuportáveis a espíritos malignos e demônios, servindo para livrar pessoas deles.",
+   "campos": {
+    "Tipo": "Capa",
+    "Poderes": "Alucinações ao portador; expulsa demônios"
+   },
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Anel das Habilidades",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Anel de ouro que dá ao portador amplas capacidades em um atributo físico ou mental.",
+   "campos": {
+    "Tipo": "Anel",
+    "Poderes": "Amplia um atributo físico ou mental"
+   },
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Quiris",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus do Plantio"
+   ],
+   "resumo": "Deus do início do ciclo da vida, da semeadura e da fertilidade dos campos, filho de Sevides e Ganis e irmão de Liris. Calmo, paciente e introspectivo, fica sempre ao lado direito do pai. Nutre amor secreto e correspondido pela irmã Liris. Segundo o mito, é um dos três antigos deuses que ajudaram a criar o mundo, com luz e fogo que dão vida aos grãos.",
+   "campos": {
+    "Domínios": [
+     "Plantio",
+     "Início da vida",
+     "Fertilidade das lavouras"
+    ],
+    "Símbolo": "Círculo dividido em quatro partes por linhas sinuosas, uma preenchida (cesto de sementes); arado estilizado",
+    "Cor": "Bege",
+    "Aparência": "Homem semeando alimentos, lançando raios de vida sobre as sementes",
+    "Temperamento": "Calmo, paciente, perfeccionista, introspectivo e retraído",
+    "Descendentes": "Não possui",
+    "Relações com outros deuses": "Passa o tempo com a família e com Maira; indisposição com Cambu, que cortejou Liris; devoto e amoroso com Sevides; tenso com Ganis",
+    "Reinos onde mais atua": [
+     "Eredra",
+     "Sul de Calco"
+    ],
+    "Popularidade": "Alta entre pobres, agricultores e pastores",
+    "Festas": "Festa do Plantio (1º dia do mês da Rosa)",
+    "Doutrinas do culto": [
+     "A liberdade da vida",
+     "O amor entre as pessoas",
+     "A busca da felicidade",
+     "A paz entre os povos"
+    ]
+   },
+   "paginas": [
+    80,
+    81,
+    82
+   ]
+  },
+  {
+   "nome": "Ordem de Quiris",
+   "tipo": "organizacao",
+   "aliases": [
+    "sacerdotes de Quiris"
+   ],
+   "resumo": "Ordem de Quiris que garante a fertilidade das plantações com suas bênçãos e prega a vida, a paz e o equilíbrio entre os seres vivos. Seu templo fica à direita do de Sevides.",
+   "campos": {
+    "Templo": "À direita do templo de Sevides; pedra, tijolo ou madeira; jardim de mudas na entrada e urnas de barro com sementes no altar",
+    "Vestimenta": "Algodão cru, faixa no ombro direito com cordão de linho bege; posição marcada pelo número de orações (máximo sete); cordão da cintura com um nó; chinelos e sacola de sementes",
+    "Locais sagrados": "Rio Sevides (platô de meia-lua na margem direita)",
+    "Itens sagrados": "Hudrar"
+   },
+   "paginas": [
+    82,
+    83
+   ]
+  },
+  {
+   "nome": "Hudrar",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Amuleto de poderes além da compreensão, capaz de gerar vida espontaneamente e, mal usado, de tirar a vida do mundo. Foi lacrado em um baú de ferro numa gruta possivelmente perto de Eredra. Unido ao Aksas, diz-se que abriria os portões celestiais e expurgaria os demônios.",
+   "campos": {
+    "Tipo": "Amuleto",
+    "Poderes": "Gera vida espontânea",
+    "Onde está": "Gruta secreta, talvez perto de Eredra",
+    "Maldições": "Pode tirar a vida do mundo se mal manipulado"
+   },
+   "paginas": [
+    83
+   ]
+  },
+  {
+   "nome": "Eredra",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino agrícola, polo irradiador do culto de Quiris; talvez perto da gruta do Hudrar.",
+   "campos": {
+    "Religião": "Quiris",
+    "Economia": "Agricultura"
+   },
+   "paginas": [
+    82,
+    83
+   ]
+  },
+  {
+   "nome": "Franis",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade com templo de Quiris, cercada por Gamilda em disputa de rotas comerciais de tecidos do norte; reconstruiu campos e templo após o cerco.",
+   "campos": {
+    "Religião": "Quiris",
+    "Perigos": "Rivalidade com Gamilda"
+   },
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Gamilda",
+   "tipo": "cidade",
+   "aliases": [
+    "Galmida"
+   ],
+   "resumo": "Cidade rival de Franis, que massacrou sacerdotes e camponeses de Quiris em seu cerco e foi amaldiçoada: nada crescia, animais e humanos não geravam filhos. Foi abandonada e virou deserto, até que uma planta nasceu em suas ruínas, encerrando a maldição.",
+   "campos": {
+    "Perigos": "Maldição de Quiris",
+    "Situação": "Ruínas"
+   },
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Cerco de Franis",
+   "tipo": "evento",
+   "aliases": [
+    "Maldição de Gamilda"
+   ],
+   "resumo": "Cerco de Gamilda a Franis, no mês antes da colheita, que massacrou os sacerdotes de Quiris e saqueou o templo. Quiris amaldiçoou Gamilda; a fome levou a uma revolta civil que obrigou as tropas a voltar após quatro meses.",
+   "campos": {
+    "Onde": "Franis",
+    "Consequências": "Maldição de Quiris sobre Gamilda; revolta; abandono da cidade"
+   },
+   "paginas": [
+    80
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Parom",
+   "para": "Maira",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Parom",
+   "para": "Palier",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Parom",
+   "para": "Lena",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Parom",
+   "para": "Crizagom",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Parom",
+   "para": "Blator",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Parom",
+   "para": "Anão",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Parom",
+   "para": "Cronus",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Parom",
+   "para": "Ordem de Parom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Parom",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Parom",
+   "para": "Blur",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Abadom",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Acordo",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Plana",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Abadom",
+   "para": "Levânia",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Plandis",
+   "para": "Selimom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Plandis",
+   "para": "Crezir",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Plandis",
+   "para": "Lena",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Plandis",
+   "para": "Cronus",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Plandis",
+   "para": "Planindeas",
+   "tipo": "criou"
+  },
+  {
+   "de": "Planindeas",
+   "para": "Espelho de Cronus",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Plandis",
+   "para": "Ordem de Plandis",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Plandis",
+   "para": "Plandis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Cronus",
+   "para": "Espelho de Cronus",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Espelho de Cronus",
+   "para": "Maira",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Isífone",
+   "para": "Planindeas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Egera",
+   "para": "Planindeas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Lecta",
+   "para": "Planindeas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Enesis",
+   "para": "Planindeas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Aquésia",
+   "para": "Planindeas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Eunenia",
+   "para": "Planindeas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Isífone",
+   "para": "Plandis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Egera",
+   "para": "Plandis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Lecta",
+   "para": "Plandis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Enesis",
+   "para": "Plandis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Aquésia",
+   "para": "Plandis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Eunenia",
+   "para": "Plandis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Floresta de Laudis",
+   "para": "Âmiem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ordem de Plandis",
+   "para": "Floresta de Laudis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Plandis",
+   "para": "Templo dos Delírios",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Templo dos Delírios",
+   "para": "Cordilheira de Sotopor",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Capa de Plandis",
+   "para": "Ordem de Plandis",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Anel das Habilidades",
+   "para": "Ordem de Plandis",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Levânia",
+   "para": "Plandis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Abadom",
+   "para": "Plandis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Quiris",
+   "para": "Sevides",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Ganis",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Liris",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Maira",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Cambu",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Criação do Mundo",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Gamilda",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Ordem de Quiris",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Quiris",
+   "para": "Quiris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Hudrar",
+   "para": "Ordem de Quiris",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Hudrar",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ordem de Quiris",
+   "para": "Rio Sevides",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Eredra",
+   "para": "Quiris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Calco",
+   "para": "Quiris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Franis",
+   "para": "Quiris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Gamilda",
+   "para": "Franis",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Gamilda",
+   "para": "Cerco de Franis",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Cerco de Franis",
+   "para": "Franis",
+   "tipo": "ocorreu_em"
+  }
+ ]
+}

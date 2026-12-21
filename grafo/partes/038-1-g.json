@@ -1,0 +1,817 @@
+{
+  "livro": "038",
+  "paginas": [
+    53,
+    63
+  ],
+  "entidades": [
+    {
+      "nome": "Assur",
+      "tipo": "personagem",
+      "aliases": [
+        "Imperador Assur"
+      ],
+      "resumo": "Imperador do Império Aktar. Homem de personalidade forte e carisma, grande estrategista militar, mas fraco politicamente: sua política de terror e dispersão gera novas revoltas. Incentiva arte, arquitetura, matemática e ciências militares, constrói canais termais e de irrigação e combate criaturas malignas. Acredita na doutrina militar ditada por Aktur a Senaquerib.",
+      "campos": {
+        "Cargo": "Imperador de Aktar",
+        "Personalidade": "Forte, carismático, orgulhoso, cruel sem se achar cruel",
+        "Objetivos": "Conquistar as Cidades-Estado Dictíneas"
+      },
+      "paginas": [
+        53
+      ]
+    },
+    {
+      "nome": "Tiuz",
+      "tipo": "personagem",
+      "aliases": [
+        "General Tiuz"
+      ],
+      "resumo": "Filho de Assur e comandante de uma legião; foi o herdeiro direto até a derrota para a rainha de Cânia, em combate singular, abalar seu prestígio. Violento mas honrado, quer grandes vitórias para se redimir e prepara uma expedição contra os rebeldes de Kavadiz.",
+      "campos": {
+        "Cargo": "Comandante de legião; segundo da Força Imperial",
+        "Personalidade": "Violento, honrado, orgulho ferido",
+        "Objetivos": "Expedição contra os rebeldes de Kavadiz e a favor de Hisar"
+      },
+      "paginas": [
+        53,
+        54,
+        62
+      ]
+    },
+    {
+      "nome": "Jéu",
+      "tipo": "personagem",
+      "aliases": [
+        "Jeú",
+        "Sumo-sacerdote Jéu"
+      ],
+      "resumo": "Atual sumo-sacerdote do Império, sacerdote de Aktur, idoso e de mente arguta. Chegou ao cargo cortejando poderosos e eliminando rivais com conspirações. Sabe que Aktur é um deus de guerra que detesta a paz, por isso o Império nunca deve conquistar totalmente seus inimigos.",
+      "campos": {
+        "Cargo": "Sumo-sacerdote",
+        "Segredo": "Sabe a verdadeira natureza de Aktur: deus da guerra que quer que o Império nunca conquiste totalmente os inimigos e sempre sofra sublevações."
+      },
+      "paginas": [
+        54
+      ]
+    },
+    {
+      "nome": "Muhanad",
+      "tipo": "personagem",
+      "aliases": [
+        "Governador Muhanad"
+      ],
+      "resumo": "Governador de Eridu, de família oligarca fundadora das cidades originais. Baixo mas temido, ótimo soldado e estrategista, disciplinado, cuida do treinamento dos recrutas. Administrador fraco: não resolve os desmandos dos Crinsom; levantes são rechaçados rapidamente.",
+      "campos": {
+        "Cargo": "Governador de Eridu",
+        "Onde está": "Eridu"
+      },
+      "paginas": [
+        54
+      ]
+    },
+    {
+      "nome": "Murchid",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Haram, burocrata oligarca que ignora os problemas com os Crinsom e nunca vai ao lado norte da cidade. Seus conselheiros são suspeitos de comandar um lucrativo comércio de escravos humanos e bestiais.",
+      "campos": {
+        "Cargo": "Governador de Haram",
+        "Onde está": "Haram",
+        "Rumores": "Os conselheiros comandariam o tráfico de escravos."
+      },
+      "paginas": [
+        54
+      ]
+    },
+    {
+      "nome": "Arxiad",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Lagas, ocupado com ladrões, sorpions, exército indisciplinado e a concorrência das guildas birsas. Ouve boatos de espiões dictíneos e oferece recompensa por informações.",
+      "campos": {
+        "Cargo": "Governador de Lagas",
+        "Onde está": "Lagas"
+      },
+      "paginas": [
+        54
+      ]
+    },
+    {
+      "nome": "Ferozkham",
+      "tipo": "personagem",
+      "aliases": [
+        "Capitão Ferozkham"
+      ],
+      "resumo": "General governador do forte Aktar, disciplinador e rígido, ex-soldado promovido por esforço. Planeja nova expedição ao Muro para caçar bestiais ou achar passagem para o leste.",
+      "campos": {
+        "Cargo": "General governador do forte Aktar",
+        "Onde está": "Forte Aktar",
+        "Objetivos": "Expedição ao Muro"
+      },
+      "paginas": [
+        54,
+        55
+      ]
+    },
+    {
+      "nome": "Ebrahim",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "General governador do forte Tânis, com cerca de 80 anos e mais de 30 no cargo; quem mais conhece a Tundra. Diz ter chegado nas Estepes Vítreas a um salão com ouro e prata que não conseguiu carregar por causa da magia do lugar. Recusa-se a fazer mais mapas porque ninguém voltou.",
+      "campos": {
+        "Cargo": "General governador do forte Tânis",
+        "Onde está": "Forte Tânis",
+        "Segredo": "Afirma ter visto um salão magnífico com ouro e prata nas Estepes Vítreas."
+      },
+      "paginas": [
+        55
+      ]
+    },
+    {
+      "nome": "Faruqui",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Druk, de 42 anos, detesta os Crinsom mas não pode contê-los por causa da magia magmática. Seu principal conselheiro, Ter-Adur, é um Crinsom imposto pelos anões.",
+      "campos": {
+        "Cargo": "Governador de Druk",
+        "Onde está": "Druk"
+      },
+      "paginas": [
+        55
+      ]
+    },
+    {
+      "nome": "Ter-Adur",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Anão Crinsom, principal conselheiro do governador de Druk, imposto pelos Crinsom.",
+      "campos": {
+        "Raça": "Anão Crinsom",
+        "Cargo": "Conselheiro do governador de Druk"
+      },
+      "paginas": [
+        55
+      ]
+    },
+    {
+      "nome": "Imad",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Sarnal, joguete dos comerciantes, que o mantêm no luxo. Imperador enviou a Força Imperial; a cidade vive em anarquia.",
+      "campos": {
+        "Cargo": "Governador de Sarnal",
+        "Onde está": "Sarnal"
+      },
+      "paginas": [
+        55
+      ]
+    },
+    {
+      "nome": "Mansur",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Katna. Descobriu uma aldeia de sorpions perto da cidade e planeja expedição para liquidá-los, mas os ricos evitam riscos.",
+      "campos": {
+        "Cargo": "Governador de Katna",
+        "Onde está": "Katna"
+      },
+      "paginas": [
+        55
+      ]
+    },
+    {
+      "nome": "Jinad",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Aktar, de 72 anos, de família fundadora, diz descender de Amim Nadab. Ultra-tradicionalista, rejeita a aproximação com os birsos, a aliança com os Crinsom e os escravos bestiais; ressente em segredo a transferência da capital. Sonhou ser Imperador e agora põe esperança no filho Jafar.",
+      "campos": {
+        "Cargo": "Governador de Aktar",
+        "Onde está": "Aktar",
+        "Objetivos": "Fazer do filho Jafar imperador via vitória militar"
+      },
+      "paginas": [
+        55,
+        56
+      ]
+    },
+    {
+      "nome": "Jafar",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Filho mais velho de Jinad, envolvido em encrencas, apostas, arruaças e estupros, malquisto pelo povo e pelos sacerdotes.",
+      "campos": {
+        "Cargo": "Filho de Jinad"
+      },
+      "paginas": [
+        56
+      ]
+    },
+    {
+      "nome": "Iuzuf",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Kaiseri, muito gordo, semi-alfabetizado e casado com uma cortesã, mas astuto: controla o mercado negro e a prostituição e comanda o submundo da cidade. Paga o maior imposto do Império, por isso o Imperador ignora suas irregularidades.",
+      "campos": {
+        "Cargo": "Governador de Kaiseri",
+        "Onde está": "Kaiseri"
+      },
+      "paginas": [
+        56
+      ]
+    },
+    {
+      "nome": "Noah",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Astam, pacífico, devoto de Bismaral e respeitado pelos Crinsom. Contornou os abusos dos Crinsom e acabou com a corrupção. Sacerdotes e oligarcas o veem como favorito à sucessão imperial, mas ele parece não ter interesse.",
+      "campos": {
+        "Cargo": "Governador de Astam",
+        "Onde está": "Astam"
+      },
+      "paginas": [
+        56
+      ]
+    },
+    {
+      "nome": "Xarik",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Ravandiz, oligarca de mãe birsa, apaixonado por navegação; seu sonho é ser conhecido como navegador e desbravador. Os piratas do lago Cristol atrasam seus planos.",
+      "campos": {
+        "Cargo": "Governador de Ravandiz",
+        "Onde está": "Ravandiz"
+      },
+      "paginas": [
+        56
+      ]
+    },
+    {
+      "nome": "Nazir",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "General governador do forte Malaz, respeitado por ter sobrevivido a combates contra os Tessaldarianos. Preocupa-se com o silêncio dos Tessaldarianos e com espiões; só aventureiros poderiam espionar Tessaldar.",
+      "campos": {
+        "Cargo": "General governador do forte Malaz",
+        "Onde está": "Forte Malaz"
+      },
+      "paginas": [
+        56
+      ]
+    },
+    {
+      "nome": "Munsif",
+      "tipo": "personagem",
+      "aliases": [
+        "Mansuf"
+      ],
+      "resumo": "Quinto governador de Larsa em menos de três anos, acumulando o governo de Ramas, por causa dos sorpions. Dizem que mandou assassinar o antigo governador de Ramas. Precisa de sucesso contra sorpions na próxima festa de Bismaral.",
+      "campos": {
+        "Cargo": "Governador de Larsa e Ramas",
+        "Onde está": "Larsa e Ramas"
+      },
+      "paginas": [
+        57
+      ]
+    },
+    {
+      "nome": "Zelmir",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Hábil governador de Upak, aliado dos comerciantes e malvisto pela oligarquia tradicional. Sobreviveu a duas tentativas de assassinato.",
+      "campos": {
+        "Cargo": "Governador de Upak",
+        "Onde está": "Upak",
+        "Segredo": "É na verdade um Dzaren disfarçado."
+      },
+      "paginas": [
+        57
+      ]
+    },
+    {
+      "nome": "Arclos",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Erla, oligarca tradicional que se omite sobre o filho Asad, que quer mudar a cidade.",
+      "campos": {
+        "Cargo": "Governador de Erla",
+        "Onde está": "Erla"
+      },
+      "paginas": [
+        57
+      ]
+    },
+    {
+      "nome": "Asad",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Filho jovem de Arclos, que quer mudanças em Erla e atrai adeptos que querem vê-lo suceder o pai.",
+      "campos": {
+        "Cargo": "Filho do governador de Erla"
+      },
+      "paginas": [
+        57
+      ]
+    },
+    {
+      "nome": "Gioser",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Alalch, que investe em exército e cavalaria (a melhor do Império), sabendo que em guerra contra os birsos Alalch será a primeira a atacar ou ser atacada. Favorece o negócio de cerâmica da família.",
+      "campos": {
+        "Cargo": "Governador de Alalch",
+        "Onde está": "Alalch"
+      },
+      "paginas": [
+        57
+      ]
+    },
+    {
+      "nome": "Zilu",
+      "tipo": "personagem",
+      "aliases": [
+        "General Zilu"
+      ],
+      "resumo": "General governador do forte Elbist, com a cabeça a prêmio; usa gladiadores de Elbist como soldados. Espiões avisam de nova investida do povo do deserto, e ele recruta aventureiros para pedir reforço em Alalch.",
+      "campos": {
+        "Cargo": "General governador do forte Elbist",
+        "Onde está": "Forte Elbist"
+      },
+      "paginas": [
+        57,
+        58
+      ]
+    },
+    {
+      "nome": "Sirpal",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Isim e irmão caçula de Assur, poupado dos expurgos por ser simplório. Quem governa de fato é a esposa Hani.",
+      "campos": {
+        "Cargo": "Governador de Isim",
+        "Onde está": "Isim"
+      },
+      "paginas": [
+        58,
+        62
+      ]
+    },
+    {
+      "nome": "Hani",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Esposa ambiciosa de Sirpal, que governa Isim de fato e planeja levá-lo ao trono ou trocá-lo por marido à altura. Paga bem por informações ou artefatos e é apoiada discretamente por Tanis.",
+      "campos": {
+        "Cargo": "Esposa de Sirpal; poder de fato em Isim",
+        "Onde está": "Isim",
+        "Objetivos": "Levar Sirpal ao trono; aliança com os Crinsom",
+        "Segredo": "Casou por interesse e odeia Sirpal; planeja livrar-se dele."
+      },
+      "paginas": [
+        58,
+        62
+      ]
+    },
+    {
+      "nome": "Ludiel",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Susa, endividado pelo hipódromo; os sorpions afastam turistas. Uma mina de ouro e prata nos Montes Sorpiom poderia salvá-lo.",
+      "campos": {
+        "Cargo": "Governador de Susa",
+        "Onde está": "Susa"
+      },
+      "paginas": [
+        58
+      ]
+    },
+    {
+      "nome": "Majid",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Sipar, pacato, o mais popular por viver próximo ao povo. Quer construir templo ou estátua a Bismaral. Já foi alvo de espiões Dzaren.",
+      "campos": {
+        "Cargo": "Governador de Sipar",
+        "Onde está": "Sipar"
+      },
+      "paginas": [
+        58
+      ]
+    },
+    {
+      "nome": "Emat",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Arbetes, preocupado com boatos de conspiração contra o Imperador; assassinos do Imperador eliminam focos de rebelião sem lhe dar satisfação, e dizem que ele é o cabeça. Segundo os rumores, é filho de Assur e quer tomar o lugar de Tiuz.",
+      "campos": {
+        "Cargo": "Governador de Arbetes",
+        "Onde está": "Arbetes",
+        "Rumores": "Seria filho de Assur, meio-irmão de Tiuz, e ambicionaria ser herdeiro; faria o possível para a expedição de Tiuz fracassar."
+      },
+      "paginas": [
+        58,
+        62
+      ]
+    },
+    {
+      "nome": "Irnicius",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Kichi, leitor que quer montar uma grande biblioteca na cidade.",
+      "campos": {
+        "Cargo": "Governador de Kichi",
+        "Onde está": "Kichi",
+        "Segredo": "Descobriu indícios da divindade Palier; divulgar isso pode custar seu cargo ou vida."
+      },
+      "paginas": [
+        58
+      ]
+    },
+    {
+      "nome": "Palier",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus de Tagmar, cujo culto está esquecido no Império; Irnicius descobriu indícios dele.",
+      "campos": {},
+      "paginas": [
+        9,
+        58
+      ]
+    },
+    {
+      "nome": "Aduh",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Miv, posto por Assur para vigiar a oligarquia local. Ressente-se do Imperador por não enviar auxílio contra os sorpions.",
+      "campos": {
+        "Cargo": "Governador de Miv",
+        "Onde está": "Miv"
+      },
+      "paginas": [
+        59
+      ]
+    },
+    {
+      "nome": "Akbar",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Nipor nomeado por Assur para governar com braço de ferro. Impostos altos, milícia ostensiva e toque de recolher com pena de morte para quem não se explica.",
+      "campos": {
+        "Cargo": "Governador de Nipor",
+        "Onde está": "Nipor"
+      },
+      "paginas": [
+        59
+      ]
+    },
+    {
+      "nome": "Ojam",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Gurum, de má fama. Quer montar um grupo de aventureiros para explorar ruínas de uma fortaleza dos Reis Feiticeiros achadas perto da cidade e provar ao Imperador.",
+      "campos": {
+        "Cargo": "Governador de Gurum",
+        "Onde está": "Gurum"
+      },
+      "paginas": [
+        59
+      ]
+    },
+    {
+      "nome": "Hilber",
+      "tipo": "personagem",
+      "aliases": [
+        "Hilbert"
+      ],
+      "resumo": "Governador de Sialk, descendente de Arsupnípal, ex-cavaleiro com uma perna amputada. Incentiva o comércio de cavalaria e carros de guerra.",
+      "campos": {
+        "Cargo": "Governador de Sialk",
+        "Onde está": "Sialk"
+      },
+      "paginas": [
+        59
+      ]
+    },
+    {
+      "nome": "Faraj",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Hisar, bom estrategista, traz cada vez mais caçadores de escravos Crinsom. Resistiu aos ataques do povo do deserto, que agora sufoca rotas e queima campos.",
+      "campos": {
+        "Cargo": "Governador de Hisar",
+        "Onde está": "Hisar"
+      },
+      "paginas": [
+        59
+      ]
+    },
+    {
+      "nome": "Selcora",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Tepes, escolhido por palavra e determinação, que investe no crescimento e no regimento militar para evitar a queda como Hisar. Conta com a expedição de Tiuz.",
+      "campos": {
+        "Cargo": "Governador de Tepes",
+        "Onde está": "Tepes"
+      },
+      "paginas": [
+        50,
+        59,
+        60
+      ]
+    },
+    {
+      "nome": "Bazeer",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Arafa, na casa dos sessenta anos, abalado pelas ruínas próximas.",
+      "campos": {
+        "Cargo": "Governador de Arafa",
+        "Onde está": "Arafa"
+      },
+      "paginas": [
+        60
+      ]
+    },
+    {
+      "nome": "Enric",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador mais jovem do Império (35 anos), de Isintir. Quer acabar com as arenas clandestinas e lida com os Crinsom, que levam mulheres para o Pacto Sagrado.",
+      "campos": {
+        "Cargo": "Governador de Isintir",
+        "Onde está": "Isintir"
+      },
+      "paginas": [
+        60
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "Muhanad",
+      "para": "Eridu",
+      "tipo": "governa"
+    },
+    {
+      "de": "Murchid",
+      "para": "Haram",
+      "tipo": "governa"
+    },
+    {
+      "de": "Arxiad",
+      "para": "Lagas",
+      "tipo": "governa"
+    },
+    {
+      "de": "Ferozkham",
+      "para": "Forte Aktar",
+      "tipo": "governa"
+    },
+    {
+      "de": "Ebrahim",
+      "para": "Forte Tânis",
+      "tipo": "governa"
+    },
+    {
+      "de": "Faruqui",
+      "para": "Druk",
+      "tipo": "governa"
+    },
+    {
+      "de": "Ter-Adur",
+      "para": "Faruqui",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Ter-Adur",
+      "para": "Crinsom",
+      "tipo": "membro_de"
+    },
+    {
+      "de": "Imad",
+      "para": "Sarnal",
+      "tipo": "governa"
+    },
+    {
+      "de": "Mansur",
+      "para": "Katna",
+      "tipo": "governa"
+    },
+    {
+      "de": "Jinad",
+      "para": "Aktar",
+      "tipo": "governa"
+    },
+    {
+      "de": "Jafar",
+      "para": "Jinad",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Iuzuf",
+      "para": "Kaiseri",
+      "tipo": "governa"
+    },
+    {
+      "de": "Noah",
+      "para": "Astam",
+      "tipo": "governa"
+    },
+    {
+      "de": "Xarik",
+      "para": "Ravandiz",
+      "tipo": "governa"
+    },
+    {
+      "de": "Nazir",
+      "para": "Forte Malaz",
+      "tipo": "governa"
+    },
+    {
+      "de": "Munsif",
+      "para": "Larsa",
+      "tipo": "governa"
+    },
+    {
+      "de": "Munsif",
+      "para": "Ramas",
+      "tipo": "governa"
+    },
+    {
+      "de": "Zelmir",
+      "para": "Dzaren",
+      "tipo": "membro_de"
+    },
+    {
+      "de": "Arclos",
+      "para": "Erla",
+      "tipo": "governa"
+    },
+    {
+      "de": "Asad",
+      "para": "Arclos",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Gioser",
+      "para": "Alalch",
+      "tipo": "governa"
+    },
+    {
+      "de": "Zilu",
+      "para": "Forte Elbist",
+      "tipo": "governa"
+    },
+    {
+      "de": "Hani",
+      "para": "Sirpal",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Hani",
+      "para": "Isim",
+      "tipo": "governa"
+    },
+    {
+      "de": "Hani",
+      "para": "Tanis",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Tanis",
+      "para": "Hani",
+      "tipo": "patrono_de"
+    },
+    {
+      "de": "Hani",
+      "para": "Crinsom",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Ludiel",
+      "para": "Susa",
+      "tipo": "governa"
+    },
+    {
+      "de": "Majid",
+      "para": "Sipar",
+      "tipo": "governa"
+    },
+    {
+      "de": "Majid",
+      "para": "Bismaral",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Majid",
+      "para": "Dzaren",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Emat",
+      "para": "Arbetes",
+      "tipo": "governa"
+    },
+    {
+      "de": "Emat",
+      "para": "Tiuz",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Emat",
+      "para": "Assur",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Irnicius",
+      "para": "Kichi",
+      "tipo": "governa"
+    },
+    {
+      "de": "Irnicius",
+      "para": "Palier",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Aduh",
+      "para": "Miv",
+      "tipo": "governa"
+    },
+    {
+      "de": "Akbar",
+      "para": "Nipor",
+      "tipo": "governa"
+    },
+    {
+      "de": "Ojam",
+      "para": "Gurum",
+      "tipo": "governa"
+    },
+    {
+      "de": "Hilber",
+      "para": "Sialk",
+      "tipo": "governa"
+    },
+    {
+      "de": "Hilber",
+      "para": "Arsupnípal",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Faraj",
+      "para": "Hisar",
+      "tipo": "governa"
+    },
+    {
+      "de": "Faraj",
+      "para": "Crinsom",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Selcora",
+      "para": "Tepes",
+      "tipo": "governa"
+    },
+    {
+      "de": "Selcora",
+      "para": "Faraj",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Selcora",
+      "para": "Tiuz",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Bazeer",
+      "para": "Arafa",
+      "tipo": "governa"
+    },
+    {
+      "de": "Enric",
+      "para": "Isintir",
+      "tipo": "governa"
+    },
+    {
+      "de": "Jéu",
+      "para": "Aktur",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Jéu",
+      "para": "Império Aktar",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Tiuz",
+      "para": "Rebeldes de Kavadiz",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Palier",
+      "para": "Irnicius",
+      "tipo": "patrono_de"
+    }
+  ]
+}

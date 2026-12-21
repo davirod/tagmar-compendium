@@ -1,0 +1,452 @@
+{
+ "livro": "023",
+ "paginas": [
+  25,
+  31
+ ],
+ "entidades": [
+  {
+   "nome": "Prólogo do Livro dos Objetos Mágicos",
+   "tipo": "obra",
+   "aliases": [
+    "Prólogo - Kerdal e o baú"
+   ],
+   "resumo": "Conto em primeira pessoa do paladino Kerdal, que no outono de 1380 DC escolta, com 100 homens, um misterioso baú pela Cordilheira de Keiss até Chats, capital de Filanti, em meio à invasão bankdi de Tagmar. A jornada termina em emboscada de orcos e demonistas.",
+   "campos": {
+    "Fonte": "conto",
+    "Onde se passa": [
+     "Filanti",
+     "Cordilheira de Keiss"
+    ],
+    "Sinopse": "Kerdal e seus soldados deveriam entregar o baú ao rei em Chats. O guia Morfans propõe uma trilha pelo sul; após duas semanas, o grupo acampa junto a um riacho e é emboscado por orcos comandados por dois demonistas de manto vermelho. Morfans salva Kerdal de uma esfera de fogo e fica ferido. Kerdal reza a Crizagom, que envia um meio-elfo luminoso, o enviado, que extermina os orcos enquanto um raio mata os demonistas. Dentro do baú há um amuleto redondo com um nariz torto sobre um olho aguçado. A história continua no Epílogo."
+   },
+   "paginas": [
+    25,
+    31
+   ]
+  },
+  {
+   "nome": "Kerdal",
+   "tipo": "personagem",
+   "aliases": [
+    "Mestre Kerdal"
+   ],
+   "resumo": "Narrador do Prólogo: filho de fazendeiro de uma vila de Ludgrim, que foi guerreiro, sacerdote e depois paladino de Crizagom. Em 1380 DC comanda 100 homens na escolta de um baú a Chats. Ele se diz sulista, o sul de Tagmar está tomado pelos bankdis e ele não tem notícias do pai há mais de um século.",
+   "campos": {
+    "Raça": "não informada (vive mais de um século)",
+    "Profissão": "Paladino de Crizagom (antes guerreiro e sacerdote)",
+    "Cargo": "comandante de uma tropa de 100 homens",
+    "Onde está": "Cordilheira de Keiss, rumo a Chats",
+    "Personalidade": "calmo e muitas vezes inseguro quanto à liderança; em combate sente-se em casa",
+    "Objetivos": "levar o baú a Chats e entregá-lo ao rei de Filanti; depois seguir para o norte, rumo a Azanti"
+   },
+   "paginas": [
+    25,
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Dalmo",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Imediato de Kerdal, encarregado de manter a ordem nas fileiras e seu braço-direito. Vem do sul e lembra a Kerdal a força e a sobriedade do velho amigo Altiom.",
+   "campos": {
+    "Cargo": "imediato de Kerdal",
+    "Onde está": "escolta do baú, Cordilheira de Keiss"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Morfans",
+   "tipo": "personagem",
+   "aliases": [
+    "Marfans"
+   ],
+   "resumo": "Guia famoso no norte de Filanti, alto, forte, de cicatrizes no rosto e barba espessa, indicado pelo governante de Fétor. Contratado por Kerdal, sugere uma trilha ao sul e desconfia de que o baú leve ouro. Usa um amuleto redondo com insígnias de Selimom. Salva Kerdal da esfera de fogo e fica gravemente ferido.",
+   "campos": {
+    "Profissão": "guia",
+    "Onde está": "Cordilheira de Keiss",
+    "Segredo": "Carrega um amuleto redondo adornado com insígnias de Selimom."
+   },
+   "paginas": [
+    26,
+    29
+   ]
+  },
+  {
+   "nome": "Altiom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Velho amigo de Kerdal, morto há muito tempo, lembrado por sua força e sobriedade.",
+   "campos": {},
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Enviado de Crizagom",
+   "tipo": "personagem",
+   "aliases": [
+    "o enviado"
+   ],
+   "resumo": "Meio-elfo alto e muito forte, envolto em algo que parece fogo e portador de um bastão de luz ofuscante, que aparece quando Kerdal reza a Crizagom. Extermina os orcos e, cumprida a tarefa, se desmancha em luz.",
+   "campos": {
+    "Raça": "meio-elfo",
+    "Onde está": "apareceu na emboscada na Cordilheira de Keiss"
+   },
+   "paginas": [
+    30,
+    31
+   ]
+  },
+  {
+   "nome": "Demonistas da Emboscada",
+   "tipo": "personagem",
+   "aliases": [
+    "Demonistas"
+   ],
+   "resumo": "Dois homens baixos, de mantos vermelhos e cabeças raspadas, que comandam a emboscada dos orcos e lançam esferas flamejantes. Abrem o baú, são cegados por um clarão do enviado e mortos por um relâmpago.",
+   "campos": {
+    "Profissão": "demonistas"
+   },
+   "paginas": [
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "nome": "Baú de Kerdal",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Pequeno baú de madeira e ferro, de grossa fechadura com cadeado e símbolos entalhados, leve demais para conter ouro. Guardado por soldados numa carroça, contém um amuleto redondo com inscrições e entalhes estranhos e, como única imagem identificável, um nariz torto sobre um olho aguçado.",
+   "campos": {
+    "Tipo": "baú com amuleto",
+    "História": "Escoltado por ordem do governante de Fétor até o rei em Chats; chamado de o artefato mágico mais importante daqueles tempos.",
+    "Onde está": "com Kerdal, Cordilheira de Keiss",
+    "Nota": "O livro não dá nome ao amuleto; a marca (nariz torto sobre olho aguçado) é a de Menard Biler, descrita em A Herança de Menard."
+   },
+   "paginas": [
+    27,
+    31
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Em 1380 DC, único reino de Tagmar ainda de pé frente aos bankdis. Tem boas estradas, que tornam o comércio próspero; sua capital é Chats.",
+   "campos": {
+    "Capital": "Chats",
+    "Economia": "comércio próspero graças às boas estradas",
+    "Perigos": "invasão bankdi"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Chats",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital de Filanti, destino da escolta do baú.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Leand",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Pequena vila em Filanti onde Kerdal e seus homens presenciaram coisas horríveis.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Cordilheira de Keiss",
+   "tipo": "regiao",
+   "aliases": [
+    "Keiss"
+   ],
+   "resumo": "Cordilheira famosa por seus ventos uivantes, que varrem os corredores de rocha assobiando como lobos e que muitos associam a espíritos malignos. A passagem pela região é estreita e fria.",
+   "campos": {
+    "Terreno": "montanhas com corredores estreitos e paredões altos",
+    "Clima": "frio, com ventos uivantes"
+   },
+   "paginas": [
+    25,
+    27
+   ]
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Terra natal de Kerdal, de frio rigoroso em certas épocas do ano.",
+   "campos": {},
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Azanti",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Destino original de Kerdal, no norte, antes de ser designado para escoltar o baú até Chats.",
+   "campos": {},
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Fétor",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de cujo governante Kerdal recebeu a ordem de escolta e a indicação do guia Morfans.",
+   "campos": {},
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Povariana",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade para a qual Kerdal calcula cerca de uma semana de marcha; seria chance de comer e dormir bem.",
+   "campos": {},
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Rio Topeu",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio de que Kerdal supõe ser afluente o riacho junto ao qual o grupo acampa.",
+   "campos": {},
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Bankdi",
+   "tipo": "povo",
+   "aliases": [
+    "Bankdis"
+   ],
+   "resumo": "Seres infernais que em 1380 DC dominam o sul de Tagmar, infiltrando-se nas castas altas de alguns reinos e tomando outros à força.",
+   "campos": {
+    "Costumes": "infiltração e conquista; invasão de reinos"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Orco",
+   "tipo": "raca",
+   "aliases": [
+    "Orcos"
+   ],
+   "resumo": "Raça de guerreiros gigantescos que, no Prólogo, compõe o exército da emboscada contra Kerdal, armada de machados de guerra, espadas e escudos.",
+   "campos": {},
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Demonista",
+   "tipo": "profissao",
+   "aliases": [
+    "Demonistas"
+   ],
+   "resumo": "Usuário de poderes infernais, capaz de lançar esferas flamejantes.",
+   "campos": {},
+   "paginas": [
+    28,
+    29
+   ]
+  },
+  {
+   "nome": "Crizagom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus da justiça, da honra e da verdade, cultuado por Kerdal, que é seu paladino.",
+   "campos": {
+    "Domínios": [
+     "justiça",
+     "honra",
+     "verdade"
+    ]
+   },
+   "paginas": [
+    30
+   ]
+  },
+  {
+   "nome": "Plandis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus de desígnios loucos e imprevisíveis, que auxilia seus fiéis de modos inesperados.",
+   "campos": {
+    "Personalidade": "louco, divertido, imprevisível"
+   },
+   "paginas": [
+    30,
+    35
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus que recebe a história de cada pessoa, escrita por seu deus criador no nascimento, para decidir a hora da partida; o reino de Cruine é o destino dos mortos.",
+   "campos": {},
+   "paginas": [
+    30
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cujas insígnias adornam o amuleto de Morfans.",
+   "campos": {},
+   "paginas": [
+    29
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Kerdal",
+   "para": "Prólogo do Livro dos Objetos Mágicos",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Dalmo",
+   "para": "Prólogo do Livro dos Objetos Mágicos",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Morfans",
+   "para": "Prólogo do Livro dos Objetos Mágicos",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Altiom",
+   "para": "Prólogo do Livro dos Objetos Mágicos",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Enviado de Crizagom",
+   "para": "Prólogo do Livro dos Objetos Mágicos",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Demonistas da Emboscada",
+   "para": "Prólogo do Livro dos Objetos Mágicos",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Baú de Kerdal",
+   "para": "Prólogo do Livro dos Objetos Mágicos",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Prólogo do Livro dos Objetos Mágicos",
+   "para": "Filanti",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Prólogo do Livro dos Objetos Mágicos",
+   "para": "Cordilheira de Keiss",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Ludgrim",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Dalmo",
+   "para": "Kerdal",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Morfans",
+   "para": "Kerdal",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Morfans",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Enviado de Crizagom",
+   "para": "Crizagom",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Altiom",
+   "para": "Kerdal",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Demonistas da Emboscada",
+   "para": "Demonista",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Demonistas da Emboscada",
+   "para": "Kerdal",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Kerdal",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Filanti",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Baú de Kerdal",
+   "para": "Kerdal",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Chats",
+   "para": "Filanti",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Leand",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cordilheira de Keiss",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+  "livro": "031",
+  "paginas": [4, 16],
+  "entidades": [
+    {
+      "nome": "O Casamento",
+      "tipo": "obra",
+      "aliases": ["Aventura O Casamento"],
+      "resumo": "Primeira das duas aventuras introdutórias do livro O Templo e o Casamento, indicada para personagens de primeiro estágio e jogadores iniciantes. O grupo escolta uma noiva pequenina de Abrasil até o Forte Águas Profundas, onde ela deve se casar. Termina com a celebração do casamento e as notícias que levam à aventura seguinte.",
+      "campos": {
+        "Estágio recomendado": "Primeiro estágio (como os arquétipos); 4 a 6 jogadores, de preferência com combatentes e místicos equilibrados",
+        "Onde se passa": "Abrasil, estrada pelas montanhas e Forte Águas Profundas, no sul de Calco",
+        "Sinopse": "Em quatro cenas: (1) festa na taberna O Barril de Cedro, em Abrasil, onde o grupo recebe a missão de escoltar a noiva Rosiem; incidente com 10 arruaceiros liderados por Raste às 22 horas; (2) viagem de 10 dias; no 9º dia uma tempestade faz o grupo se perder e abrigar numa caverna, ouvindo ao longe tambores e um exército de orcos em marcha; (3) o Forte Águas Profundas foi tomado por orcos que prendem o Barão Rimbard, sua família, soldados e o noivo Tarislar; o grupo luta, liberta os prisioneiros e pode mergulhar no rio subterrâneo para recuperar o tesouro do Barão e enfrentar o filho dele, transformado em zumbi consciente; (4) chegada de Arnolfo, casamento e conversa particular sobre o ocorrido, com o gancho para a próxima aventura.",
+        "Ganchos": ["PdMs de Estágio 5 (Cássius, Léon, sacerdote vindo de Tória) servem de futuros mentores para Academias, Ordens, Confrarias e Trilhas", "Jarede e Léon levam à aventura O Templo de Todos os Deuses", "Orcos de Verrogar migrando para o sul"]
+      },
+      "paginas": [5, 16]
+    },
+    {
+      "nome": "Abrasil",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade dos pequeninos de Calco, fundada por eles, no sul do reino. É conhecida por suas festas e pelos excelentes vinhos. Ali fica a taberna O Barril de Cedro, onde começa a aventura O Casamento.",
+      "campos": {"Reino": "Calco", "Conhecida por": ["festas", "vinhos"], "Habitantes": "Pequeninos"},
+      "paginas": [6]
+    },
+    {
+      "nome": "Calco",
+      "tipo": "reino",
+      "aliases": ["Reino de Calco"],
+      "resumo": "Reino que tem Saravossa como capital e abriga Abrasil e Tória, cidades no seu sul. Possui Príncipe, Guarda Real, Exército Real e um Conselho do Rei; assuntos de assaltos em estradas, grandes dívidas da baixa nobreza e delitos entre cidades vão a Altos Magistrados e conselheiros.",
+      "campos": {"Capital": "Saravossa", "Governo": "Monarquia, com Altos Magistrados e conselheiros regionais"},
+      "paginas": [6, 19]
+    },
+    {
+      "nome": "Tória",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade ao sul de Calco, nas montanhas, a um dia de viagem do Forte Águas Profundas. Foi construída por agricultores com a ajuda do deus Sevides e celebra a festa da Colheita.",
+      "campos": {"Reino": "Calco", "Conhecida por": "Festa da Colheita; construída por agricultores com ajuda de Sevides"},
+      "paginas": [6, 17]
+    },
+    {
+      "nome": "Saravossa",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Capital do reino de Calco e um dos maiores centros de estudo e magia. Envia representantes e magos para as aventuras.",
+      "campos": {"Reino": "Calco", "Conhecida por": "Centros de estudo e magia"},
+      "paginas": [6, 22]
+    },
+    {
+      "nome": "O Barril de Cedro",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Taberna de Abrasil que se destaca pela boa comida, pelo vinho farto e pelo dono, Arnolfo Mão Forte. É onde acontece a festa de despedida da noiva Rosiem.",
+      "campos": {"Onde fica": "Abrasil", "Função": "Taberna", "Segredo": "Às 22 horas dez jovens desconhecidos liderados por Raste invadem a festa; os oficiais e anões estão em sala reservada e nada sabem"},
+      "paginas": [6, 7, 8]
+    },
+    {
+      "nome": "Arnolfo Mão Forte",
+      "tipo": "personagem",
+      "aliases": ["Arnolfo"],
+      "resumo": "Dono da taberna O Barril de Cedro, em Abrasil, e antigo capitão da Guarda Real que perdeu uma perna em combate ao salvar o Príncipe. Tem quase dois metros de altura e corpo de touro. É muito respeitado pelos anões por seu heroísmo nas guerras que expulsaram os orcos de Filanti para as cordilheiras de Keiss. É pai de Rosiem, Alina e Haroldo.",
+      "campos": {"Raça": "Pequenino", "Profissão": "Antigo capitão da Guarda Real", "Cargo": "Dono de O Barril de Cedro", "Onde está": "Abrasil; parte cinco dias depois da escolta rumo ao casamento"},
+      "paginas": [6, 7, 15]
+    },
+    {
+      "nome": "Rosiem",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Filha de Arnolfo Mão Forte e noiva de Tarislar. Está apaixonada e teme pelo noivo, pois o pai ficou aleijado por causa da profissão de guarda. É escoltada pelo grupo até o casamento.",
+      "campos": {"Raça": "Pequenina", "Onde está": "Abrasil, depois Forte Águas Profundas", "Objetivos": "Casar-se com Tarislar"},
+      "paginas": [6, 7]
+    },
+    {
+      "nome": "Alina",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Irmã mais nova de Rosiem, com 17 anos. Pode se sentir atraída por um jogador de alto Carisma.",
+      "campos": {"Onde está": "Abrasil", "Idade": "17 anos"},
+      "paginas": [7]
+    },
+    {
+      "nome": "Haroldo",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Irmão de Rosiem, com 15 anos, franzino como a mãe e sonhando ser grande guerreiro como o pai. Quer acompanhar o grupo, mas Arnolfo jamais permitiria.",
+      "campos": {"Onde está": "Abrasil", "Idade": "15 anos", "Objetivos": "Tornar-se guerreiro; acompanhar a escolta da irmã"},
+      "paginas": [7]
+    },
+    {
+      "nome": "Tarislar",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Meio-elfo de boa família, noivo de Rosiem e guarda a serviço do Barão Rimbard no Forte Águas Profundas. É primo de personagens elfos ou meio-elfos do grupo.",
+      "campos": {"Raça": "Meio-elfo", "Profissão": "Guarda", "Onde está": "Forte Águas Profundas, prisioneiro dos orcos na área 13", "Segredo": "Se houver um rastreador no grupo, pode ser rastreador de status e futuro mentor da Trilha"},
+      "paginas": [6, 13]
+    },
+    {
+      "nome": "Barão Rimbard",
+      "tipo": "personagem",
+      "aliases": ["Rimbard", "Barão Rimbardi"],
+      "resumo": "Senhor do Forte Águas Profundas, nas montanhas perto de Tória. Seu brasão é um prato azul em fundo branco com bordura cinza. Cultua Cruine. Ao ser libertado dos orcos torna-se amigo dos personagens e, anos depois, os convoca para missão do Alto Conselheiro Léon. Tem voz de trovão.",
+      "campos": {"Cargo": "Barão, senhor do Forte Águas Profundas", "Onde está": "Forte Águas Profundas", "Objetivos": "Recuperar o corpo do filho para os atos fúnebres e as oferendas a Cruine", "Nota": "O texto grafa também Rimbardi, provável erro de revisão."},
+      "paginas": [8, 12, 13]
+    },
+    {
+      "nome": "Filho do Barão Rimbard",
+      "tipo": "personagem",
+      "aliases": ["Zumbi do filho do Barão"],
+      "resumo": "Filho do Barão Rimbard, morto no forte após derrubar vários orcos enquanto carregava a arca de moedas de ouro do pai. Seu corpo foi levado pelo rio subterrâneo.",
+      "campos": {"Onde está": "Ilha do Tesouro, área 16 (Forte Águas Profundas)", "Segredo": "Seu ódio manteve o corpo ativo como zumbi consciente, que acha que todos são orcos; tem só 15 de EH. Derrotado, seu espírito descansa. Leva o Anel de Robus."},
+      "paginas": [13, 14]
+    },
+    {
+      "nome": "Mana",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Filha do Barão Rimbard, prisioneira dos orcos junto com suas duas damas de companhia.",
+      "campos": {"Onde está": "Forte Águas Profundas, área 13"},
+      "paginas": [13]
+    },
+    {
+      "nome": "Raste",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Jovem líder dos arruaceiros que invadem a festa em O Barril de Cedro. Já foi apaixonado por Rosiem.",
+      "campos": {"Objetivos": "Armar duelo com um dos jogadores no meio da taberna", "Onde está": "O Barril de Cedro"},
+      "paginas": [7, 8]
+    },
+    {
+      "nome": "Argos",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Oficial presente na sala quando Raste e seus homens invadem a festa; pede aos personagens que evitem um banho de sangue.",
+      "campos": {"Profissão": "Oficial do Exército Real", "Onde está": "O Barril de Cedro"},
+      "paginas": [8]
+    },
+    {
+      "nome": "Cássius",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Chefe da guarda do Barão Rimbard, que pode ser usado como Guerreiro veterano para futuramente orientar o guerreiro do grupo rumo a uma Academia.",
+      "campos": {"Profissão": "Guerreiro veterano (Estágio 5, pelo menos)", "Cargo": "Chefe da guarda", "Onde está": "Forte Águas Profundas"},
+      "paginas": [16]
+    },
+    {
+      "nome": "Grutal",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Orco covarde que dorme no topo da torre principal do Forte Águas Profundas. Fala Kurng e Malês e, se ameaçado, entrega tudo que sabe.",
+      "campos": {"Raça": "Orco", "Onde está": "Forte Águas Profundas, área 11", "Segredo": "Diz que migraram do interior das montanhas de Verrogar (verdadeiro); cerca de 500 saíram de suas terras (verdadeiro); o líder é protegido dos Deuses, talvez semideus (na verdade é um Sacerdote); haveria 80 ogros (falso, só 15 se juntaram)"},
+      "paginas": [13]
+    },
+    {
+      "nome": "Forte Águas Profundas",
+      "tipo": "local",
+      "aliases": ["Fortaleza Águas Profundas", "Forte do Barão Rimbard"],
+      "resumo": "Fortaleza do Barão Rimbard no topo de uma das montanhas menores, perto de Tória, no sul de Calco. Tem pátio, torres, torre principal, subterrâneos com rio e calabouços. É palco do casamento de Rosiem e Tarislar e base da missão ao templo.",
+      "campos": {"Onde fica": "Montanhas perto de Tória, sul de Calco", "Função": "Fortaleza e residência do Barão Rimbard", "Perigos": "Tomada por orcos na aventura O Casamento: 5 orcos nas áreas 1 a 3, 4 orcos torturando um prisioneiro na área 14 e o orco subalterno que se faz de chefe na 14a", "Segredo": "Áreas 1 a 16: pátio, sala da guarda, torre do portão, torre do pátio (3 humanos mortos), pátio principal com poço ligado ao rio subterrâneo, salão do torreão, escada para os subterrâneos com alarme de sinos, quartos das damas e do barão (compartimento secreto com cota de malha, elmo, escudo com dragão azul e espada mão e meia cravejada de pedras valendo cerca de 8 M.O.), prisioneiros, cozinha, rio subterrâneo e Ilha do Tesouro"},
+      "paginas": [9, 10, 11, 12, 13]
+    },
+    {
+      "nome": "Ilha do Tesouro",
+      "tipo": "local",
+      "aliases": ["Área 16"],
+      "resumo": "Caverna alta e escura de luz azulada, no fim do rio subterrâneo do Forte Águas Profundas, com uma pequena ilha e um baú.",
+      "campos": {"Onde fica": "Forte Águas Profundas, abaixo do rio subterrâneo", "Perigos": "Frio e correnteza (Resistência Física contra FA 3, perde 5 EH); zumbi consciente do filho do Barão; volta leva 3 rodadas com teste de Resistência contra FA 6", "Segredo": "Só 10 moedas de ouro restam; o Anel de Robus está no dedo do zumbi"},
+      "paginas": [14, 15]
+    },
+    {
+      "nome": "Orco",
+      "tipo": "raca",
+      "aliases": ["Orcos"],
+      "resumo": "Seres de aparência humana incrivelmente feios, com braços grandes, corpo peludo, rosto deformado, dentes caninos inferiores protuberantes e levemente corcundas. Falam Kurng. Foram expulsos de Filanti para as cordilheiras de Keiss pelas guerras de que Arnolfo participou; no livro, vindos das montanhas de Verrogar, invadem o sul de Calco.",
+      "campos": {"Aparência": "Braços grandes, corpo peludo, rosto deformado, caninos inferiores salientes, ligeiramente corcundas", "Onde vive": "Cordilheiras de Keiss; montanhas de Verrogar", "Língua": "Kurng"},
+      "paginas": [5, 10, 13]
+    },
+    {
+      "nome": "Orcos de Verrogar",
+      "tipo": "povo",
+      "aliases": ["Tribo de orcos", "Milícias de orcos"],
+      "resumo": "Tribo de cerca de 500 orcos, talvez mais, que migrou do interior das montanhas de Verrogar, onde vivia há gerações. Avança sobre o sul de Calco acompanhada de 15 ogros e liderada por um Sacerdote.",
+      "campos": {"Raça": "Orco", "Onde vive": "Saiu das montanhas de Verrogar; atua perto de Tória e Abrasil"},
+      "paginas": [13]
+    },
+    {
+      "nome": "Verrogar",
+      "tipo": "regiao",
+      "aliases": ["Montanhas de Verrogar"],
+      "resumo": "Montanhas de onde migrou a tribo de orcos que invadiu o sul de Calco; lá viviam há várias gerações.",
+      "campos": {"Terreno": "Montanhas"},
+      "paginas": [13]
+    },
+    {
+      "nome": "Filanti",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "Reino de onde, segundo a história de Arnolfo, orcos foram expulsos para as cordilheiras de Keiss em guerras que tiveram participação dos anões.",
+      "campos": {},
+      "paginas": [6]
+    },
+    {
+      "nome": "Cordilheiras de Keiss",
+      "tipo": "regiao",
+      "aliases": ["Keiss"],
+      "resumo": "Cordilheiras para onde os orcos foram empurrados vindos de Filanti.",
+      "campos": {"Terreno": "Cordilheiras", "Habitantes": "Orcos"},
+      "paginas": [6]
+    },
+    {
+      "nome": "Ogro",
+      "tipo": "criatura",
+      "aliases": ["Ogros"],
+      "resumo": "Criatura citada como aliada dos orcos invasores: apenas 15 ogros se juntaram a eles.",
+      "campos": {},
+      "paginas": [13]
+    },
+    {
+      "nome": "Zumbi Consciente",
+      "tipo": "criatura",
+      "aliases": ["Zumbi consciente"],
+      "resumo": "Morto-vivo que mantém consciência pelo ódio. O do Forte Águas Profundas é o filho do Barão Rimbard, que confunde todos com orcos; por seu processo de criação incompleto tem só 15 pontos de EH.",
+      "campos": {"Categoria": "Mortos-Vivos", "Pontos fracos": "Criação incompleta (15 EH); espírito se liberta quando derrotado"},
+      "paginas": [14]
+    },
+    {
+      "nome": "Pequenino",
+      "tipo": "raca",
+      "aliases": ["Pequeninos"],
+      "resumo": "Raça civilizada dos filhos de Tagmar. Os pequeninos de Calco fundaram a cidade de Abrasil.",
+      "campos": {"Onde vive": "Abrasil, Calco"},
+      "paginas": [6]
+    },
+    {
+      "nome": "Anão",
+      "tipo": "raca",
+      "aliases": ["Anões"],
+      "resumo": "Raça civilizada, muito presente na festa em Abrasil. Respeita Arnolfo Mão Forte pelo heroísmo nas guerras contra orcos.",
+      "campos": {},
+      "paginas": [6]
+    },
+    {
+      "nome": "Cruine",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus da morte. O Barão Rimbard faz oferendas a ele e quer realizar os atos fúnebres do filho com dignidade.",
+      "campos": {"Domínios": "Morte"},
+      "paginas": [13]
+    },
+    {
+      "nome": "Sevides",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus da agricultura e da fertilidade, que ajudou os agricultores a construir Tória.",
+      "campos": {"Domínios": "Agricultura e fertilidade"},
+      "paginas": [17, 30]
+    },
+    {
+      "nome": "Kurng",
+      "tipo": "conceito",
+      "aliases": [],
+      "resumo": "Língua dos orcos.",
+      "campos": {},
+      "paginas": [13]
+    },
+    {
+      "nome": "Malês",
+      "tipo": "conceito",
+      "aliases": ["Língua Malês"],
+      "resumo": "Língua humana, com variantes Setentrional, Central e Meridional.",
+      "campos": {},
+      "paginas": [13]
+    }
+  ],
+  "relacoes": [
+    {"de": "Abrasil", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "O Casamento", "para": "Abrasil", "tipo": "se_passa_em"},
+    {"de": "O Casamento", "para": "Forte Águas Profundas", "tipo": "se_passa_em"},
+    {"de": "Abrasil", "para": "Calco", "tipo": "fica_em"},
+    {"de": "Tória", "para": "Calco", "tipo": "fica_em"},
+    {"de": "Saravossa", "para": "Calco", "tipo": "capital_de"},
+    {"de": "Pequenino", "para": "Abrasil", "tipo": "habita"},
+    {"de": "O Barril de Cedro", "para": "Abrasil", "tipo": "fica_em"},
+    {"de": "O Barril de Cedro", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Arnolfo Mão Forte", "para": "O Barril de Cedro", "tipo": "governa"},
+    {"de": "Arnolfo Mão Forte", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Rosiem", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Rosiem", "para": "Arnolfo Mão Forte", "tipo": "parente_de"},
+    {"de": "Alina", "para": "Arnolfo Mão Forte", "tipo": "parente_de"},
+    {"de": "Haroldo", "para": "Arnolfo Mão Forte", "tipo": "parente_de"},
+    {"de": "Alina", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Haroldo", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Tarislar", "para": "Rosiem", "tipo": "parente_de"},
+    {"de": "Tarislar", "para": "Barão Rimbard", "tipo": "serve_a"},
+    {"de": "Tarislar", "para": "Forte Águas Profundas", "tipo": "fica_em"},
+    {"de": "Tarislar", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Barão Rimbard", "para": "Forte Águas Profundas", "tipo": "governa"},
+    {"de": "Barão Rimbard", "para": "Cruine", "tipo": "cultua"},
+    {"de": "Barão Rimbard", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Filho do Barão Rimbard", "para": "Barão Rimbard", "tipo": "parente_de"},
+    {"de": "Mana", "para": "Barão Rimbard", "tipo": "parente_de"},
+    {"de": "Filho do Barão Rimbard", "para": "Ilha do Tesouro", "tipo": "fica_em"},
+    {"de": "Filho do Barão Rimbard", "para": "Zumbi Consciente", "tipo": "tipo_de"},
+    {"de": "Mana", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Filho do Barão Rimbard", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Raste", "para": "O Barril de Cedro", "tipo": "fica_em"},
+    {"de": "Raste", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Argos", "para": "O Barril de Cedro", "tipo": "fica_em"},
+    {"de": "Argos", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Cássius", "para": "Barão Rimbard", "tipo": "serve_a"},
+    {"de": "Cássius", "para": "Forte Águas Profundas", "tipo": "fica_em"},
+    {"de": "Cássius", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Grutal", "para": "Orco", "tipo": "membro_de"},
+    {"de": "Grutal", "para": "Forte Águas Profundas", "tipo": "fica_em"},
+    {"de": "Grutal", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Forte Águas Profundas", "para": "Calco", "tipo": "fica_em"},
+    {"de": "Forte Águas Profundas", "para": "Tória", "tipo": "relacionado_a"},
+    {"de": "Forte Águas Profundas", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Ilha do Tesouro", "para": "Forte Águas Profundas", "tipo": "fica_em"},
+    {"de": "Ilha do Tesouro", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Orcos de Verrogar", "para": "Orco", "tipo": "tipo_de"},
+    {"de": "Orcos de Verrogar", "para": "Verrogar", "tipo": "originario_de"},
+    {"de": "Orcos de Verrogar", "para": "Forte Águas Profundas", "tipo": "inimigo_de"},
+    {"de": "Orcos de Verrogar", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Orco", "para": "Cordilheiras de Keiss", "tipo": "habita"},
+    {"de": "Orco", "para": "Filanti", "tipo": "originario_de"},
+    {"de": "Ogro", "para": "Orcos de Verrogar", "tipo": "aliado_de"},
+    {"de": "Zumbi Consciente", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Anão", "para": "Arnolfo Mão Forte", "tipo": "aliado_de"},
+    {"de": "Cruine", "para": "Barão Rimbard", "tipo": "patrono_de"},
+    {"de": "Tória", "para": "Sevides", "tipo": "cultua"},
+    {"de": "Verrogar", "para": "Orcos de Verrogar", "tipo": "relacionado_a"}
+  ]
+}

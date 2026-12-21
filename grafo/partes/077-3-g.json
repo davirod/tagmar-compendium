@@ -1,0 +1,805 @@
+{
+ "livro": "077",
+ "paginas": [
+  199,
+  207
+ ],
+ "entidades": [
+  {
+   "nome": "Tesouros",
+   "tipo": "regra",
+   "resumo": "Toda aventura deve ter uma recompensa à altura dos perigos. Os tesouros se dividem em monetários (riqueza material: moedas, joias, pedras preciosas) e mágicos (objetos de poder e material raro).",
+   "campos": {
+    "Como funciona": [
+     "O Mestre equilibra a recompensa: nem excessiva nem escassa, subordinada ao sucesso da missão, vitórias em combate e ações individuais.",
+     "Em geral há uma recompensa por cumprir a missão; tesouros adicionais encontrados não devem superar de forma absurda o valor dela.",
+     "Criar os tesouros com antecedência e equilibrá-los ao grupo e à aventura.",
+     "Ter cuidado com itens mágicos e adequá-los ao estágio do grupo.",
+     "Tesouro deve vir com dificuldade; o obtido facilmente desmotiva."
+    ]
+   },
+   "paginas": [
+    199
+   ]
+  },
+  {
+   "nome": "Tesouros Monetários",
+   "tipo": "regra",
+   "resumo": "Riqueza em moedas e bens; os heróis gastam grande parte em preparativos (Guerreiros em equipamento e cavalos, místicos em magias e rituais caros, Ladinos têm a fortuna como objetivo).",
+   "campos": {
+    "Como funciona": "O Mestre avalia a dificuldade da missão, os inimigos e o tipo de lugar (cidade rica antes, depósito de tesouros, inimigo acumulador).",
+    "Valores": "Fórmula média: 2 m.o. x soma dos Estágios dos personagens que participam da missão; o valor é dividido entre o grupo."
+   },
+   "paginas": [
+    199
+   ]
+  },
+  {
+   "nome": "Tesouros Mágicos",
+   "tipo": "regra",
+   "resumo": "Objetos mágicos estão além do alcance do dinheiro: são o maior dos tesouros e podem desequilibrar uma aventura ou campanha ou tornar um personagem muito mais poderoso que os demais.",
+   "campos": {
+    "Como funciona": "Mais detalhes e uma coletânea de objetos únicos e lendários estão no Livro dos Objetos Mágicos."
+   },
+   "paginas": [
+    199,
+    200
+   ]
+  },
+  {
+   "nome": "Colocando Objetos Mágicos nas Aventuras",
+   "tipo": "regra",
+   "resumo": "Objetos mágicos não devem ser prêmio de campanha nem motivador de missão.",
+   "campos": {
+    "Como funciona": [
+     "São raros e não podem ser comprados em lojas nem mercados.",
+     "Em excesso desequilibram a campanha; sua criação é demorada e cara, então ninguém os faz para vender.",
+     "Quando feitos, têm história, razão e criador com motivo; o Mestre deve usar isso ao criar ou escolher objetos.",
+     "Não colocar objetos muito poderosos para personagens fracos.",
+     "Coerência: um objeto com um PDM será usado contra o grupo; num covil, justifique como foi parar lá."
+    ]
+   },
+   "paginas": [
+    200
+   ]
+  },
+  {
+   "nome": "Propósito e Nome do Objeto Mágico",
+   "tipo": "regra",
+   "resumo": "Todo objeto mágico tem um propósito e uma origem claros: para que foi criado, como é e que poderes tem. Recebe nome do criador ou de quem o recebeu.",
+   "campos": {
+    "Valores": [
+     "Nome ligado ao poder (anel de mutação, que transforma o usuário em um animal específico)",
+     "Nome ligado ao criador (espada de Crezir, feita pelo próprio deus e entregue a alguém)",
+     "Nome ligado ao usuário (capa do Ladino, que dá bônus de Furtar Objetos a Ladinos)"
+    ]
+   },
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Origem dos Objetos Mágicos",
+   "tipo": "regra",
+   "resumo": "A classificação por origem importa, por exemplo: um objeto feito por demonista normalmente não pode ser usado por Sacerdotes e pode trazer consequências ruins a ele.",
+   "campos": {
+    "Valores": [
+     "Divina: feito por um deus ou com ajuda dele",
+     "Sagrada: feito por um Sacerdote",
+     "Arcana: feito por um Mago",
+     "Profana: feito por um demonista",
+     "Demoníaca: feito por um demônio"
+    ]
+   },
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Origem Divina",
+   "tipo": "conceito",
+   "resumo": "Objeto mágico feito por um deus ou com a ajuda dele. Normalmente está com Sacerdotes muito importantes ou perdido em algum lugar, com poderes relacionados ao próprio deus.",
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Origem Sagrada",
+   "tipo": "conceito",
+   "resumo": "Objeto mágico feito por um Sacerdote, sem participação direta de um deus, mas com poder relacionado ao deus que ele serve. O Sacerdote deve conhecer a magia que coloca no objeto.",
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Origem Arcana",
+   "tipo": "conceito",
+   "resumo": "Objeto mágico feito por um Mago, que deve conhecer a magia que coloca no objeto.",
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Origem Profana",
+   "tipo": "conceito",
+   "resumo": "Objeto mágico feito por um demonista, na maioria das vezes com efeitos destrutivos ou prejudiciais a quem o usa ou é afetado. O demonista deve conhecer a magia que coloca nele.",
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Origem Demoníaca",
+   "tipo": "conceito",
+   "resumo": "Objeto mágico feito por um demônio. São muito raros e ficam com um demonista poderoso, com um demônio ou perdidos em algum lugar.",
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Raridade dos Objetos Mágicos",
+   "tipo": "regra",
+   "resumo": "Os objetos mágicos se enquadram em três categorias de raridade, que indicam a dificuldade de achá-los: muito difícil, raro e único.",
+   "campos": {
+    "Valores": [
+     "Muito difícil: pergaminhos mágicos e poções",
+     "Raro",
+     "Único"
+    ]
+   },
+   "paginas": [
+    201,
+    202
+   ]
+  },
+  {
+   "nome": "Objetos Muito Difíceis",
+   "tipo": "conceito",
+   "resumo": "Objetos de criação relativamente fácil, mas ainda demorada e cara: pergaminhos mágicos e poções, de uso único (consumidos ou destruídos). Têm qualquer origem, mas comumente arcana, e produzem efeitos rápidos, como lançar uma bola de fogo ou abrir uma fechadura; seus criadores os fazem para ajudar em missões perigosas.",
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Objetos Raros",
+   "tipo": "conceito",
+   "resumo": "Objetos que devem ser achados, criados com objetivo específico (para um rei, para amaldiçoar um Mago, para fortalecer bênçãos de um Sacerdote). Dificilmente existe outro igual; há muitas histórias de objetos perdidos ou enterrados, misturando lenda e verdade, e de seu uso ainda no Segundo Ciclo.",
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Objetos Únicos",
+   "tipo": "conceito",
+   "resumo": "Objetos feitos uma única vez, muito poderosos e de origem divina ou demoníaca. Todos de que se ouviu falar foram criados no Primeiro ou Segundo Ciclo; poucos dizem ter visto um e ninguém sabe de quem os possua.",
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Primeiro Ciclo",
+   "tipo": "evento",
+   "resumo": "Era mítica do cenário em que foram criados objetos mágicos únicos de origem divina ou demoníaca.",
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Segundo Ciclo",
+   "tipo": "evento",
+   "resumo": "Era do cenário em que foram criados objetos mágicos únicos e raros, ainda usados.",
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Tipos de Objetos Mágicos",
+   "tipo": "regra",
+   "resumo": "Criadores usam objetos variados; alguns aceitam encantamento mais facilmente, com menos limitações e poderes maiores. Para facilitar, os objetos levam pedras preciosas incrustadas, que guardam o encantamento mas não o retêm sozinhas: pedra e objeto dependem um do outro e, separados, perdem o poder. Alguns objetos são feitos com as joias por dentro, sem sinal visual de magia.",
+   "campos": {
+    "Valores": [
+     "Armas",
+     "Armaduras, elmos e escudos",
+     "Anéis, colares e roupas",
+     "Cetros e cajados",
+     "Objetos especiais",
+     "Fócus mágico",
+     "Pergaminhos mágicos e poções",
+     "Elixires"
+    ]
+   },
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Armas Mágicas (tipo de objeto)",
+   "tipo": "item",
+   "resumo": "Costumam dar bônus no ataque (Coluna de Ataque) ou no dano, com limitações de alvo ou de usuário. Poucos conseguem pôr magia nelas; podem trazer encantamentos extras, como uma espada +bônus com Raio Elétrico 2.",
+   "campos": {
+    "Tipo": "arma mágica",
+    "Poderes": "Bônus de ataque e/ou de dano.",
+    "Exemplo": "Espada com dano +2 e ataque +3: dano 22, 17, 12 e 7 (100/75/50/25%) mais ajuste de Força; Coluna de Ataque L 6 (3+3), M 3 (0+3), P 0 (-3+3), mais bônus de Agilidade."
+   },
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Armaduras, Elmos e Escudos Mágicos",
+   "tipo": "item",
+   "resumo": "Dão bônus de defesa ou de absorção, com limitações de usuário ou de tipo de dano; só é possível pôr magia de proteção. Unem-se ao possuidor, e a absorção, sempre maior que a normal, conta mesmo contra golpe crítico. Regeneram 1 ponto de absorção por hora.",
+   "campos": {
+    "Tipo": "armadura, elmo ou escudo mágico",
+    "Exemplo": "Armadura de couro rígido (Defesa Base L2, Absorção +12) +2 tem Defesa Base L4 e Absorção +14, com possível magia como Piroproteção 1."
+   },
+   "paginas": [
+    202,
+    203
+   ]
+  },
+  {
+   "nome": "Anéis, Colares e Roupas Mágicos",
+   "tipo": "item",
+   "resumo": "Qualquer objeto usado no corpo (capa, bota, bracelete, colar, anel); mais fáceis de encantar que armas e armaduras e sempre com joias preciosas incrustadas.",
+   "campos": {
+    "Tipo": "objeto vestível mágico",
+    "Exemplo": "Luva que dá +2 no total da Habilidade Trabalhos Manuais."
+   },
+   "paginas": [
+    203
+   ]
+  },
+  {
+   "nome": "Cetros e Cajados Mágicos",
+   "tipo": "item",
+   "resumo": "Têm a melhor ligação com as joias e por isso são muito usados para encantar. Carregam certa quantidade de Karma própria, usada pelo Mago para as magias guardadas; o operador não pode usar o próprio Karma. Se o Karma acaba, é preciso esperar recuperar. Funcionam como se o Mago soubesse a magia no nível do objeto.",
+   "campos": {
+    "Tipo": "cetro ou cajado mágico",
+    "Poderes": "Pode evocar qualquer efeito igual ou menor que o indicado.",
+    "Exemplo": "Cetro com Covardia 5 e 10 de Karma realiza 2 vezes Covardia 5, ou 2 vezes o nível 3 e mais 2 vezes o nível 2."
+   },
+   "paginas": [
+    203
+   ]
+  },
+  {
+   "nome": "Objetos Mágicos Especiais",
+   "tipo": "item",
+   "resumo": "Podem ter qualquer forma, tipo ou tamanho, conforme o que o Mestre quer encantar; os mais comuns são portas, baús e chaves encantados para dificultar o acesso de estranhos.",
+   "campos": {
+    "Tipo": "objeto mágico especial"
+   },
+   "paginas": [
+    203
+   ]
+  },
+  {
+   "nome": "Fócus Mágico",
+   "tipo": "item",
+   "resumo": "Objeto valioso para as profissões místicas (Bardos, Magos, Rastreadores e Sacerdotes), que libera energia (Karma) para uso como se fosse própria.",
+   "aliases": [
+    "Focus Mágico"
+   ],
+   "campos": {
+    "Tipo": "foco mágico",
+    "Poderes": "O número do Fócus (+1, +2, +3…) é a quantidade de pontos de Karma do item, disponíveis ao possuidor. O Karma gasto volta à razão de 1 ponto por hora, usado ou não o objeto.",
+    "Requisitos": "Ritual de ligação de um dia (purificação interior) com o dono; se o místico já tem um Fócus, este perde a ligação. Alguns cetros e cajados também são Fócus mágicos."
+   },
+   "paginas": [
+    203
+   ]
+  },
+  {
+   "nome": "Pergaminhos Mágicos",
+   "tipo": "item",
+   "resumo": "Pergaminhos nos quais o criador escreve um encantamento; ao ser lido ele é executado e o pergaminho vira pó. Uso único; criação entre 3 e 10 dias, em maior quantidade.",
+   "campos": {
+    "Tipo": "pergaminho",
+    "Requisitos": "Deve ser lido em voz alta, corretamente do início ao fim e na língua em que foi escrito; o evocador ainda precisa passar num teste de Resistência à Magia contra o nível do efeito, senão a magia não entra em efeito."
+   },
+   "paginas": [
+    204
+   ]
+  },
+  {
+   "nome": "Poção",
+   "tipo": "item",
+   "resumo": "Mais comum que o pergaminho; deve ser bebida para ter efeito. Uso único, criação entre 3 e 10 dias. Se o efeito for negativo, o alvo pode fazer Resistência à Magia.",
+   "campos": {
+    "Tipo": "poção"
+   },
+   "paginas": [
+    204
+   ]
+  },
+  {
+   "nome": "Elixir",
+   "tipo": "item",
+   "resumo": "Uso único, mais raro e geralmente mais poderoso que a poção. Se o efeito for negativo, quem o usou pode fazer Resistência à Magia. Aparece em quatro formas, que só afetam o uso.",
+   "campos": {
+    "Tipo": "elixir",
+    "Valores": {
+     "Líquido ou pó": "engolido ou, se especificado, jogado sobre algo ou alguém",
+     "Unguento": "pasta esfregada na parte relacionada ao efeito (unguento para falar élfico vai na boca)",
+     "Pastilha": "deve ser queimada e libera fumaça numa área; afeta quem está no centro, a critério do Mestre"
+    }
+   },
+   "paginas": [
+    204
+   ]
+  },
+  {
+   "nome": "Limitação de Uso dos Objetos Mágicos",
+   "tipo": "regra",
+   "resumo": "Devido à dificuldade de criar objetos mágicos, muitos têm limitações que equilibram a campanha e permitem poderes maiores. Podem-se combinar várias limitações.",
+   "campos": {
+    "Valores": [
+     "Limitação de Usuário",
+     "Limitação de Quantidade",
+     "Gasto de Karma",
+     "Efeito Seletivo",
+     "Efeitos Incômodos"
+    ],
+    "Exemplo": "Um cetro que dispara Bola de Fogo 3 pode ser limitado a duas vezes por dia e ainda gastar 3 de Karma por uso."
+   },
+   "paginas": [
+    205
+   ]
+  },
+  {
+   "nome": "Limitação de Usuário",
+   "tipo": "regra",
+   "resumo": "O objeto só pode ser usado por um tipo de personagem, comportamento, quem domine certa Habilidade, tenha certa religião ou situação ligada ao usuário.",
+   "campos": {
+    "Exemplo": "Lança pesada só para Guerreiros, para pessoas boas ou para quem saiba cavalgar."
+   },
+   "paginas": [
+    205
+   ]
+  },
+  {
+   "nome": "Limitação de Quantidade",
+   "tipo": "regra",
+   "resumo": "O objeto só pode ser usado um número limitado de vezes num período. Não vale para cetros e cajados, já limitados pelo Karma.",
+   "campos": {
+    "Exemplo": "Anel usado duas vezes por dia, uma vez por semana ou que se quebra após cinco usos."
+   },
+   "paginas": [
+    205
+   ]
+  },
+  {
+   "nome": "Gasto de Karma (limitação)",
+   "tipo": "regra",
+   "resumo": "Limitação só de cajados e cetros: a magia depende do Karma do próprio objeto, e o usuário dosa o gasto (poucas vezes efeitos altos, ou muitas vezes efeitos baixos). Ao criar, o Mestre põe Karma equivalente à limitação de quantidade; o Karma se recupera como no Fócus Mágico.",
+   "campos": {
+    "Exemplo": "Cajado com 10 de Karma e Raio Elétrico 6: gasta 6 para o efeito 6, sobram 4 (uma vez o efeito 4, duas vezes o 2 ou quatro vezes o 1). Objeto comum com Análise 4 limitado a duas vezes por dia equivale a cetro com 8 de Karma."
+   },
+   "paginas": [
+    205
+   ]
+  },
+  {
+   "nome": "Efeito Seletivo",
+   "tipo": "regra",
+   "resumo": "O objeto só funciona em certas condições ou funciona de forma diferente com pessoas diferentes (não é igual à limitação de usuário). Normalmente cajados e cetros não têm esta limitação.",
+   "campos": {
+    "Exemplo": "Só funciona de dia ou só à noite; para fiéis de Cambu dá bônus em Negociação e para fiéis de outros deuses dá redutores."
+   },
+   "paginas": [
+    205
+   ]
+  },
+  {
+   "nome": "Efeitos Incômodos",
+   "tipo": "regra",
+   "resumo": "O objeto tem efeito incômodo ou prejudicial enquanto usado ou carregado; muitos são objetos amaldiçoados que impedem o dono de se livrar deles.",
+   "campos": {
+    "Exemplo": "Punhal de Ladino que brilha ao ser empunhado; colar que aumenta a Força do Guerreiro mas libera cheiro de ovo podre."
+   },
+   "paginas": [
+    205
+   ]
+  },
+  {
+   "nome": "Usando os Objetos Mágicos",
+   "tipo": "regra",
+   "resumo": "Os poderes dos objetos podem ter o mesmo efeito de uma magia ou efeito específico (aumento de Colunas de Resolução de Habilidade, sucesso de teste, ou algo sem teste como mudar a cor do cabelo).",
+   "campos": {
+    "Valores": [
+     "Ativando o Poder do Objeto Mágico",
+     "Magia em Itens",
+     "Objetos Mágicos com Poderes Contínuos",
+     "Sucessos e Falhas dos Objetos Mágicos"
+    ]
+   },
+   "paginas": [
+    206
+   ]
+  },
+  {
+   "nome": "Ativando o Poder do Objeto Mágico",
+   "tipo": "regra",
+   "resumo": "Muitas vezes é preciso saber como ativar o objeto: pronunciar uma palavra ou frase na língua de quem o fez, ou fazer gestos. O criador define a ativação.",
+   "campos": {
+    "Como funciona": [
+     "O Mago pode descobrir a frase conhecendo o objeto ou usando a magia Análise.",
+     "Poucos objetos têm a palavra escrita neles.",
+     "Saber ativar não basta se houver outra limitação (espada contra mortos-vivos ativada com o nome de Cruine só funciona para Sacerdotes de Cruine).",
+     "Exemplo de gesto: bota de velocidade só funciona após três pulos."
+    ]
+   },
+   "paginas": [
+    206,
+    207
+   ]
+  },
+  {
+   "nome": "Magia em Itens",
+   "tipo": "regra",
+   "resumo": "Objetos mágicos têm encantos incrustados, descritos com a magia, o efeito e as vezes por dia (por exemplo Piroproteção 5, uma vez por dia; Invisibilidade 7, 3 vezes por dia).",
+   "campos": {
+    "Como funciona": [
+     "O número indica o efeito exato que pode ser usado: com Medo 5 não se usa Medo 1 nem Medo 6. Cetros e cajados são exceção: evocam qualquer efeito igual ou menor.",
+     "Sem o número de vezes por dia (cetros, cajados, poções), o texto explica os limites; cetros e cajados têm Karma fixo.",
+     "O nível do evocador na magia é igual ao efeito indicado: \"Sono 5, uma vez por dia\" é como magia de quem tem nível 5 e gastou 5 de Karma.",
+     "Alcance, duração e tempo de evocação seguem a magia, mas a evocação nunca pode ser interrompida.",
+     "\"Chamar\" o poder do item é uma ação: o personagem não age de novo na rodada (espada com Curas Físicas 4, duas vezes por dia: não ataca na rodada em que chama o poder)."
+    ]
+   },
+   "paginas": [
+    207
+   ]
+  },
+  {
+   "nome": "Objetos Mágicos com Poderes Contínuos",
+   "tipo": "regra",
+   "resumo": "Objetos cujo efeito é contínuo enquanto usados, sem ativação: basta usar.",
+   "campos": {
+    "Exemplo": "Capa que dá invisibilidade enquanto vestida."
+   },
+   "paginas": [
+    207
+   ]
+  },
+  {
+   "nome": "Sucessos e Falhas dos Objetos Mágicos",
+   "tipo": "regra",
+   "resumo": "Depois de ativados, muitos objetos disparam magia (Bola de Fogo, Detecção de Magia…): o evocador faz os testes como se lançasse magia do nível do objeto.",
+   "campos": {
+    "Como funciona": "Magia de dano: ataque normal. Magia com Resistência à Magia: o oponente resiste. Alguns poderes não exigem teste (Abrigo, Bênção, Curas Espirituais), conforme o objeto ou a magia."
+   },
+   "paginas": [
+    207
+   ]
+  },
+  {
+   "nome": "Análise",
+   "tipo": "magia",
+   "resumo": "Magia usada pelo Mago para descobrir a palavra de ativação de um objeto mágico, entre outros efeitos.",
+   "campos": {
+    "Profissões": "Mago"
+   },
+   "paginas": [
+    206
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Origem Divina",
+   "para": "Origem dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Origem Sagrada",
+   "para": "Origem dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Origem Arcana",
+   "para": "Origem dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Origem Profana",
+   "para": "Origem dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Origem Demoníaca",
+   "para": "Origem dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tesouros Monetários",
+   "para": "Tesouros",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tesouros Mágicos",
+   "para": "Tesouros",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tesouros Monetários",
+   "para": "Sistema Monetário de Tagmar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tesouros Monetários",
+   "para": "Estágio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Colocando Objetos Mágicos nas Aventuras",
+   "para": "Tesouros Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Propósito e Nome do Objeto Mágico",
+   "para": "Tesouros Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Origem dos Objetos Mágicos",
+   "para": "Tesouros Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Raridade dos Objetos Mágicos",
+   "para": "Tesouros Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tipos de Objetos Mágicos",
+   "para": "Tesouros Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Limitação de Uso dos Objetos Mágicos",
+   "para": "Tesouros Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Usando os Objetos Mágicos",
+   "para": "Tesouros Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Objetos Muito Difíceis",
+   "para": "Raridade dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Objetos Raros",
+   "para": "Raridade dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Objetos Únicos",
+   "para": "Raridade dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Objetos Raros",
+   "para": "Segundo Ciclo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Objetos Únicos",
+   "para": "Primeiro Ciclo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Objetos Únicos",
+   "para": "Segundo Ciclo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Origem Divina",
+   "para": "Objetos Únicos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Origem Demoníaca",
+   "para": "Objetos Únicos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Origem Arcana",
+   "para": "Mago",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Origem Sagrada",
+   "para": "Sacerdote",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Armas Mágicas (tipo de objeto)",
+   "para": "Tipos de Objetos Mágicos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Armaduras, Elmos e Escudos Mágicos",
+   "para": "Tipos de Objetos Mágicos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Anéis, Colares e Roupas Mágicos",
+   "para": "Tipos de Objetos Mágicos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Cetros e Cajados Mágicos",
+   "para": "Tipos de Objetos Mágicos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Objetos Mágicos Especiais",
+   "para": "Tipos de Objetos Mágicos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Fócus Mágico",
+   "para": "Tipos de Objetos Mágicos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Pergaminhos Mágicos",
+   "para": "Tipos de Objetos Mágicos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Poção",
+   "para": "Tipos de Objetos Mágicos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Elixir",
+   "para": "Tipos de Objetos Mágicos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Armas Mágicas (tipo de objeto)",
+   "para": "Armas Mágicas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fócus Mágico",
+   "para": "Focus",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cetros e Cajados Mágicos",
+   "para": "Karma",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fócus Mágico",
+   "para": "Karma",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Pergaminhos Mágicos",
+   "para": "Resistência à Magia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Poção",
+   "para": "Resistência à Magia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elixir",
+   "para": "Resistência à Magia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Pergaminhos Mágicos",
+   "para": "Objetos Muito Difíceis",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Poção",
+   "para": "Objetos Muito Difíceis",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Limitação de Usuário",
+   "para": "Limitação de Uso dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Limitação de Quantidade",
+   "para": "Limitação de Uso dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Gasto de Karma (limitação)",
+   "para": "Limitação de Uso dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Efeito Seletivo",
+   "para": "Limitação de Uso dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Efeitos Incômodos",
+   "para": "Limitação de Uso dos Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Gasto de Karma (limitação)",
+   "para": "Cetros e Cajados Mágicos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Efeito Seletivo",
+   "para": "Cambu",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ativando o Poder do Objeto Mágico",
+   "para": "Usando os Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Magia em Itens",
+   "para": "Usando os Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Objetos Mágicos com Poderes Contínuos",
+   "para": "Usando os Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Sucessos e Falhas dos Objetos Mágicos",
+   "para": "Usando os Objetos Mágicos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ativando o Poder do Objeto Mágico",
+   "para": "Análise",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ativando o Poder do Objeto Mágico",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Propósito e Nome do Objeto Mágico",
+   "para": "Crezir",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Análise",
+   "para": "Mago",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Sucessos e Falhas dos Objetos Mágicos",
+   "para": "Resistência à Magia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Magia em Itens",
+   "para": "Karma",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Armas Mágicas (tipo de objeto)",
+   "para": "Raio Elétrico",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Magia em Itens",
+   "para": "Bola de Fogo",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

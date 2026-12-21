@@ -1,0 +1,1112 @@
+{
+ "livro": "051",
+ "paginas": [
+  9,
+  23
+ ],
+ "entidades": [
+  {
+   "nome": "Conto de Kerdal",
+   "tipo": "obra",
+   "aliases": [
+    "conto introdutório do Livro dos Deuses"
+   ],
+   "resumo": "Conto que abre e fecha O Livro dos Deuses. Narra a história do jovem meio-elfo Kerdal, seguidor de Crizagom, que se envolve com seus companheiros em uma sangrenta batalha contra orcos no Acampamento das Três Bandeiras, o que pode lhe custar a vida. O desfecho aparece no epílogo do livro.",
+   "campos": {
+    "Onde se passa": "Acampamento das Três Bandeiras e uma colina próxima",
+    "Fonte": "conto",
+    "Sinopse": "Orcos invadem o Acampamento das Três Bandeiras. Kerdal escolhe ficar na enfermaria para defender os feridos e é derrubado pelo orco Moraquis. Desperta numa colina, onde encontra o espírito de Leonim, seu antigo mestre, que lhe apresenta dois caminhos além da morte. Epílogo: Kerdal viaja com enviados dos deuses (Abigom e outros) pelo Plano Etéreo caçando demônios, volta ao acampamento, derrota Moraquis e resiste até o destacamento de Bor chegar."
+   },
+   "paginas": [
+    9,
+    13
+   ]
+  },
+  {
+   "nome": "Kerdal",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Meio-elfo, sargento sob o comando de Monfatis e devoto de Crizagom. Seu vilarejo natal foi devastado por orcos cerca de uma década antes da batalha, e desde então ele luta contra as hordas orcas, tornando-se exímio espadachim. No conto, enfrenta Moraquis para proteger os feridos da enfermaria. No epílogo, após a morte, viaja pelo Plano Etéreo caçando demônios com os enviados dos deuses e retorna à enfermaria com uma aura sobrenatural, matando Moraquis e invocando um relâmpago divino com a espada.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Profissão": "Sargento do exército, espadachim",
+    "Fonte": "conto",
+    "Personalidade": "Corajoso, leal aos companheiros, apegado à guerra justa de Crizagom"
+   },
+   "paginas": [
+    10,
+    12
+   ]
+  },
+  {
+   "nome": "Monfatis",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Meio-elfo de aparência jovial, Comandante Nomeado do Acampamento das Três Bandeiras. Devoto de Crizagom, tem fama de bravura e perspicácia e é amigo e comandante de Kerdal. Idealiza o plano de defesa e retirada contra os orcos.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Cargo": "Comandante Nomeado do Acampamento das Três Bandeiras",
+    "Onde está": "Acampamento das Três Bandeiras",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    9,
+    10
+   ]
+  },
+  {
+   "nome": "Saulos",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Comandante da cavalaria no Acampamento das Três Bandeiras, de voz poderosa, barba e cabelos desgrenhados, membro de uma casa antiga e belicosa. Impaciente, defende o ataque imediato e jura por Blator.",
+   "campos": {
+    "Cargo": "Comandante da cavalaria",
+    "Onde está": "Acampamento das Três Bandeiras",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    9,
+    10
+   ]
+  },
+  {
+   "nome": "Frenel",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfo de face pálida e polida, comandante dos arqueiros no Acampamento das Três Bandeiras. Propõe abandonar o acampamento diante dos orcos.",
+   "campos": {
+    "Raça": "Elfo",
+    "Cargo": "Comandante dos arqueiros",
+    "Onde está": "Acampamento das Três Bandeiras",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    9,
+    10
+   ]
+  },
+  {
+   "nome": "Leonim",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfo que ensinou Kerdal a lutar com um bastão de carvalho e acompanhou sua primeira jornada. Kerdal segurou seu corpo morto anos antes, mas ele reaparece como guia de Kerdal no pós-morte, dizendo que Leonim já fez a passagem. Faz reverência a um homem de túnica branca sobre cota de malha dourada, de pele morena e cabelo e barba prateados, a quem chama de meu senhor.",
+   "campos": {
+    "Raça": "Elfo",
+    "Fonte": "conto",
+    "Segredo": "A aparência de Leonim é uma forma assumida para guiar Kerdal; a figura de barba prateada que o observa sugere que ambos agem a serviço de um poder divino, mas o texto não o nomeia."
+   },
+   "paginas": [
+    12,
+    13
+   ]
+  },
+  {
+   "nome": "Moraquis",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Orco enorme, bárbaro temido e respeitado entre os seus, embora não seja líder. Empunha uma pesada maça cheia de cravos e derruba Kerdal na enfermaria do Acampamento das Três Bandeiras. É ovacionado pelos orcos ao entrar.",
+   "campos": {
+    "Raça": "Orco",
+    "Armas": "Maça cravejada",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Acampamento das Três Bandeiras",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Acampamento militar de forças combinadas de humanos, elfos, meio-elfos e anões, comandado por Monfatis, cercado e invadido por uma horda de orcos no conto. Tem muralhas, portões, enfermaria e destacamentos de cavalaria, arqueiros e anões.",
+   "campos": {
+    "Função": "Acampamento militar",
+    "Fonte": "conto",
+    "Perigos": "Horda de orcos"
+   },
+   "paginas": [
+    9,
+    11
+   ]
+  },
+  {
+   "nome": "Eldair",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Lugar cuja perda deixou os orcos famintos e frustrados, segundo o conto; antes, o Príncipe Donatar travou uma batalha por Eldair expulsando orcos do Vale de Sumuta.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "nome": "Vale de Sumuta",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Vale de onde o Príncipe Donatar expulsou os orcos na batalha por Eldair.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "nome": "Donatar",
+   "tipo": "personagem",
+   "aliases": [
+    "Príncipe Donatar"
+   ],
+   "resumo": "Príncipe citado por Saulos como exemplo de quem venceu os orcos na batalha por Eldair, expulsando-os do Vale de Sumuta.",
+   "campos": {
+    "Cargo": "Príncipe",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "nome": "Bor",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Anão, comandante do destacamento de infantaria anã do Acampamento das Três Bandeiras, pequeno porém sólido, e velho amigo de Kerdal. No epílogo, vai resgatar Kerdal e luta ombro a ombro com ele; crê que Blator sorri para o amigo.",
+   "campos": {
+    "Raça": "Anão",
+    "Cargo": "Líder do destacamento anão",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    9,
+    10,
+    97
+   ]
+  },
+  {
+   "nome": "Ilara",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Antiga amada de Kerdal, já falecida, citada por ele ao pedir para se reunir ao pai e a ela na morte.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "nome": "Terras Selvagens",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região para além da qual Kerdal combateu incontáveis bandos de orcos; zona de fronteira com os orcos.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Orco",
+   "tipo": "raca",
+   "aliases": [
+    "Orcos"
+   ],
+   "resumo": "Raça de selvagens guerreiros que, no conto, invade o Acampamento das Três Bandeiras em horda com tambores e aríetes, devastando vilarejos e fronteiras.",
+   "campos": {
+    "Temperamento": "Selvagem e feroz",
+    "Onde vive": "Terras Selvagens"
+   },
+   "paginas": [
+    9,
+    11
+   ]
+  },
+  {
+   "nome": "Elfo",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos"
+   ],
+   "resumo": "Raça criada por Palier, com a habilidade de mesclar-se à natureza e trabalhar elementos naturais, criando armas, armaduras e construções em harmonia com ela; veneram Palier com fervor. No conto, os elfos são descritos com rosto pálido e polido e fazem parte das forças do acampamento.",
+   "campos": {
+    "Criador": "Palier",
+    "Onde vive": [
+     "Âmiem",
+     "Lar"
+    ]
+   },
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "nome": "Meio-Elfo",
+   "tipo": "raca",
+   "aliases": [
+    "Meio-elfo",
+    "Meio Elfo",
+    "meio elfo",
+    "mestiço"
+   ],
+   "resumo": "Mestiços de humano e elfo; Monfatis e Kerdal são meio-elfos, com aparência esguia ou jovial por sua herança élfica.",
+   "campos": {},
+   "paginas": [
+    9,
+    10
+   ]
+  },
+  {
+   "nome": "Anão",
+   "tipo": "raca",
+   "aliases": [
+    "Anões"
+   ],
+   "resumo": "Povo forte e bélico criado por Blator, que é seu grande Pai. Formam infantaria pequena porém sólida no conto.",
+   "campos": {
+    "Temperamento": "Bélico",
+    "Onde vive": "Blur"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Humano",
+   "tipo": "raca",
+   "aliases": [
+    "Humanos"
+   ],
+   "resumo": "Raça civilizada que forma, com elfos e meio-elfos, as forças do Acampamento das Três Bandeiras.",
+   "campos": {},
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus da Guerra",
+    "Senhor dos anões",
+    "Senhor da Guerra"
+   ],
+   "resumo": "Deus da guerra e senhor e criador dos anões. Prega que a paz deve ser conquistada pela guerra e mantida pela força, mas é justo e piedoso nos momentos oportunos. Pai de Crizagom e Crezir, vive em Goldonor e tem grande influência entre as nações bélicas.",
+   "campos": {
+    "Domínios": [
+     "Guerra",
+     "Vitória em esportes e desafios",
+     "Força interior"
+    ],
+    "Símbolo": "Dois machados de guerra cruzados",
+    "Cor": "Dourado",
+    "Aparência": "Anão de cabelos e barbas trançadas, armadura avermelhada com detalhes dourados e peles de animais exóticos, armado com machado ou grande martelo dourado",
+    "Temperamento": "Aguerrido, justo e bom; enérgico com seguidores; passa muito tempo solitário pensando em conquista e defesa; alegria no campo de batalha e nas festas da vitória",
+    "Descendentes": [
+     "Crizagom (nascido de seu indicador direito)",
+     "Crezir (nascida de seu indicador esquerdo)"
+    ],
+    "Netos": [
+     "Plandis",
+     "Lena"
+    ],
+    "Relações com outros deuses": "Ama e admira Crizagom e Crezir; comunga ideal de paz com Selimom por métodos distintos; amor escondido com a neta Lena; vê Plandis como inútil; antipatia natural por Parom, que disputa a mesma amante; respeita Cambu; antiga amada Diatrimis",
+    "Reinos onde mais atua": [
+     "Blur",
+     "Verrogar",
+     "Dantsem"
+    ],
+    "Popularidade": "Cada vez mais adorado em um mundo envolto em disputas e guerras",
+    "Festas": [
+     "Festival da Benção Militar (dia 02 do mês do Conflito)",
+     "Jejum de Piedade (dia 05 do mês da Água)",
+     "Condecoração Póstuma (dia 05 do mês da Paz)",
+     "Festival da Vitória (dia 27 do mês da Rosa)"
+    ],
+    "Doutrinas do culto": [
+     "Força interna",
+     "Dedicação a sua causa",
+     "Busca interior",
+     "Luta pela liberdade"
+    ]
+   },
+   "paginas": [
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "nome": "Ordem de Blator",
+   "tipo": "organizacao",
+   "aliases": [
+    "ordem de Blator",
+    "sacerdotes de Blator"
+   ],
+   "resumo": "Ordem sacerdotal de Blator que ajuda as pessoas a recuperar o ânimo e despertar o guerreiro interior. Seus sacerdotes integram conselhos de alguns reinos para assuntos bélicos e são contratados para treinar generais e oficiais. Seus templos parecem fortalezas ou quartéis.",
+   "campos": {
+    "Objetivo": "Despertar a força interior e a vitória contra o medo",
+    "Templo": "Retângulo com quatro torres de sinos; três salões: oração, aulas de estratégia e prática de armas (cursos caros, para poucos)",
+    "Vestimenta": "Saiote longo estampado em dourado com o símbolo de Blator, armadura de couro avermelhada sob túnica de linho bordada em dourado, botas até os joelhos, bastões de madeira de treino",
+    "Locais sagrados": "Antigas arenas e palcos de grandes batalhas onde Blator se fez presente",
+    "Itens sagrados": "Fragmentos do machado de Blator",
+    "Influência política": "Consultados em assuntos bélicos; treinam generais e oficiais",
+    "Doutrina": [
+     "Força interna",
+     "Dedicação a sua causa",
+     "Busca interior",
+     "Luta pela liberdade"
+    ]
+   },
+   "paginas": [
+    17,
+    18
+   ]
+  },
+  {
+   "nome": "Mocna",
+   "tipo": "divindade",
+   "aliases": [
+    "príncipe demoníaco Mocna"
+   ],
+   "resumo": "Príncipe demoníaco senhor dos haalins, criaturas que dominavam os mortais e os traziam à vontade de seu criador. Lutou contra Blator na grande batalha dos deuses contra os demônios, perdeu todos os seus filhos e foi salvo da morte por Diatrimis.",
+   "campos": {
+    "Domínios": "Senhor dos haalins"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Diatrimis",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Antiga amada de Blator, que surgiu em um portal e salvou Mocna da morte certa na batalha entre Blator e Mocna.",
+   "campos": {},
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Haalin",
+   "tipo": "criatura",
+   "aliases": [
+    "Haalins"
+   ],
+   "resumo": "Criatura sanguinária criada por Mocna, que dominava os mortais e os trazia à vontade de seu criador. Lutaram ao lado do amo na batalha contra os deuses e foram massacrados por Blator.",
+   "campos": {
+    "Categoria": "Demônios",
+    "Comportamento": "Dominam mortais e os trazem à vontade do criador"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Goldonor",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Castelo de Blator, cujo grande salão tem mesa oval côncava de ônix negro em forma de escudo emborcado, onde heróis de batalha banqueteiam com o deus. É onde Blator tem encontros escondidos com Lena.",
+   "campos": {
+    "Onde fica": "Plano Divino",
+    "Função": "Morada de Blator"
+   },
+   "paginas": [
+    15,
+    16
+   ]
+  },
+  {
+   "nome": "Biblioteca de Saravossa",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Biblioteca de onde são extraídos os livros citados no Livro dos Deuses, como A Batalha de Blator, O Cataclísmo (Livro de Maudi) e A Paz e a Guerra.",
+   "campos": {
+    "Função": "Acervo de textos religiosos e históricos"
+   },
+   "paginas": [
+    15,
+    20,
+    25
+   ]
+  },
+  {
+   "nome": "Batalha de Blator contra Mocna",
+   "tipo": "evento",
+   "aliases": [
+    "A Batalha de Blator"
+   ],
+   "resumo": "Em tempos em que os deuses lutavam contra os demônios pela supremacia, o príncipe demoníaco Mocna e seus haalins enfrentaram os deuses nos campos eternos. Blator avançou em fúria justa, massacrando os haalins até um rio de sangue tingir o firmamento, e depois lutou sozinho contra Mocna, salvo pela intervenção de Diatrimis. Durante a batalha o machado de Blator foi despedaçado.",
+   "campos": {
+    "Quando": "Tempos passados, na guerra dos deuses contra os demônios",
+    "Onde": "Campos eternos",
+    "Consequências": "Machado de Blator despedaçado; Mocna perde seus filhos"
+   },
+   "paginas": [
+    15,
+    18
+   ]
+  },
+  {
+   "nome": "Fragmentos do Machado de Blator",
+   "tipo": "item",
+   "aliases": [
+    "machado de Blator"
+   ],
+   "resumo": "Fragmentos do machado de Blator, despedaçado na batalha contra Mocna, que a Ordem de Blator diz possuir. Conta-se que foram transformados em uma espada, guardada para o momento da revelação de um grande herói.",
+   "campos": {
+    "Tipo": "Arma sagrada",
+    "Onde está": "Com a Ordem de Blator",
+    "História": "Quebrado contra Mocna e depois refeito como espada"
+   },
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino humano devotadíssimo a Blator, onde se realiza o Festival da Benção Militar em um enorme anfiteatro. O culto a Crezir cresce rapidamente ali.",
+   "campos": {
+    "Religião": [
+     "Blator",
+     "Crezir"
+    ]
+   },
+   "paginas": [
+    17,
+    26
+   ]
+  },
+  {
+   "nome": "Dantsem",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino humano devoto dos deuses da guerra; Blator ainda é mais popular, mas Crezir passa a ter influência.",
+   "campos": {
+    "Religião": [
+     "Blator",
+     "Crezir"
+    ]
+   },
+   "paginas": [
+    17,
+    26
+   ]
+  },
+  {
+   "nome": "Blur",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino dos anões, onde Blator é adorado intensamente.",
+   "campos": {
+    "Raças": "Anão",
+    "Religião": "Blator"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Levânia",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino conhecido por sua adoração a Blator, que se torna terreno fértil para Crezir; também onde a adoração a Cambu é mais evidente.",
+   "campos": {
+    "Religião": [
+     "Blator",
+     "Cambu",
+     "Crezir"
+    ]
+   },
+   "paginas": [
+    21,
+    26
+   ]
+  },
+  {
+   "nome": "Plana",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino onde a adoração a Cambu é mais evidente e a influência crescente de seus sacerdotes liga a ordem cada vez mais ao comércio. Pode abrigar a Moeda de Ilkaliin Silkan.",
+   "campos": {
+    "Religião": "Cambu"
+   },
+   "paginas": [
+    21,
+    22
+   ]
+  },
+  {
+   "nome": "Cambu",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus do Comércio"
+   ],
+   "resumo": "Deus do comércio, da diplomacia e das relações entre as raças, venerado por comerciantes. Mensageiro dos deuses e portador de bênçãos e maldições, foi formidável arqueiro na guerra contra os titãs. Viaja com as sandálias dos ventos feitas por Parom e é convocado por Maira para levar a ira dos deuses, como no Cataclismo.",
+   "campos": {
+    "Domínios": [
+     "Comércio",
+     "Diplomacia",
+     "Relações entre as raças"
+    ],
+    "Símbolo": "Círculo sobreposto a setas em todas as direções (moeda e pontos cardeais)",
+    "Cor": "Amarelo",
+    "Aparência": "Jovem atlético sempre portando arco e flecha, mensageiro enigmático",
+    "Temperamento": "Alegre, comunicativo, inquieto; prefere a companhia de Plandis, Selimom e Lena",
+    "Descendentes": "Não possui",
+    "Relações com outros deuses": "O mais cordial com todos; Blator o respeita; Palier se impacienta com sua agitação; Parom o tem como irmão",
+    "Reinos onde mais atua": [
+     "Levânia",
+     "Plana"
+    ],
+    "Popularidade": "Popular entre os mais pobres e os comerciantes, grandes e pequenos",
+    "Festas": [
+     "Festa da Fartura (30º dia do mês da Semente e 1º do mês do Ouro), com Sevides",
+     "Dia da Multiplicação (21º dia do mês do Ouro)",
+     "Noite do Entendimento entre os Povos (27º dia do mês da Justiça)"
+    ],
+    "Doutrinas do culto": [
+     "Multiplicação das riquezas",
+     "Prosperidade",
+     "Entendimento dos povos",
+     "Crescimento do comércio",
+     "Busca da justiça de valores"
+    ]
+   },
+   "paginas": [
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "nome": "Ordem de Cambu",
+   "tipo": "organizacao",
+   "aliases": [
+    "ordem de Cambu",
+    "sacerdotes de Cambu"
+   ],
+   "resumo": "Ordem sacerdotal de Cambu, hoje fragmentada: os sacerdotes mais jovens, ligados ao comércio de Plana, alteram tradições para ganhar produtividade, enquanto os mais velhos e remotos preservam os cultos antigos. Todos devem dedicar a vida a servir os povos e buscar o entendimento entre eles.",
+   "campos": {
+    "Sede": "Cidade Dourada (local sagrado)",
+    "Templo": "Os mais esplêndidos entre as ordens: pedra e granito, murais, altares folheados a ouro; nos locais remotos, tijolo cozido ao sol e palha; sempre há caixa de doações e jarra de água para purificar o dinheiro",
+    "Vestimenta": "Vestes amarelas com desenhos em prata e medalhão de latão, cobre, prata ou ouro conforme a hierarquia, sandálias de couro",
+    "Itens sagrados": [
+     "Caixa das Mil Pragas",
+     "Moeda de Ilkaliin Silkan",
+     "Sandálias dos Viajantes"
+    ],
+    "Influência política": "Grande: antes de viagens e acordos, mercadores e mercadorias recebem bênçãos"
+   },
+   "paginas": [
+    21,
+    22
+   ]
+  },
+  {
+   "nome": "Caixa das Mil Pragas",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Pequena caixa de madeira encontrada aos pés de Cambu após o Cataclismo, guardada por um sacerdote seu. Contém a violência e a ira que Cambu não lançou, e a lenda diz que só uma fresta aberta causou todo o Cataclismo. Seu paradeiro é desconhecido.",
+   "campos": {
+    "Tipo": "Artefato lendário",
+    "Onde está": "Desconhecido"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Moeda de Ilkaliin Silkan",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Moeda de puro ouro que concede riquezas e prosperidade além dos sonhos. Dizem que está perdida, escondida em um templo em Plana, ou que é só lenda.",
+   "campos": {
+    "Tipo": "Moeda mágica",
+    "Onde está": "Perdida ou em algum templo em Plana"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Sandálias dos Viajantes",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Sandálias do sacerdote Arcerlam que nunca se desgastaram, consideradas sagradas e guardadas pela Ordem de Cambu. Muitos afirmam que foram ofertadas pelo próprio Cambu.",
+   "campos": {
+    "Tipo": "Item sagrado",
+    "Onde está": "Guardadas pela Ordem de Cambu"
+   },
+   "paginas": [
+    22,
+    23
+   ]
+  },
+  {
+   "nome": "Arcerlam",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Antigo sacerdote de Cambu, nobre e respeitado diplomata incansável que evitou guerras caminhando pelo mundo. Suas sandálias tornaram-se sagradas.",
+   "campos": {
+    "Profissão": "Sacerdote de Cambu"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Sandálias dos Ventos",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Sandálias feitas por Parom que levam Cambu, rápido como o pensamento, a qualquer domínio divino ou terrestre.",
+   "campos": {
+    "Tipo": "Item divino",
+    "Poderes": "Deslocamento instantâneo a qualquer domínio dos deuses ou terrestre"
+   },
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "nome": "Cidade Dourada",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Local sagrado da Ordem de Cambu na Cordilheira de Sotopor, para onde os membros mais velhos vão na última viagem, administrando cultos e gozando um fim de vida despreocupado.",
+   "campos": {
+    "Conhecida por": "Aposentadoria dos sacerdotes de Cambu"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Cordilheira de Sotopor",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Cordilheira onde fica a Cidade Dourada.",
+   "campos": {
+    "Terreno": "Cordilheira"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Cataclismo",
+   "tipo": "evento",
+   "aliases": [
+    "Cataclísmo",
+    "O Cataclísmo"
+   ],
+   "resumo": "Grande castigo enviado pelos deuses, decididos por Maira, a filhos que os haviam desrespeitado e esquecido os cultos. Cambu, mensageiro da ira divina, lançou raios, tremores e luz no horizonte, ceifando muitos. Foi a última vez que os deuses desceram ao plano material, segundo o livro.",
+   "campos": {
+    "Onde": "Mundo de Tagmar",
+    "Consequências": "Mortes de homens, mulheres, crianças e idosos; a Caixa das Mil Pragas surge aos pés de Cambu"
+   },
+   "paginas": [
+    20,
+    6
+   ]
+  },
+  {
+   "nome": "Guerra contra os Titãs",
+   "tipo": "evento",
+   "aliases": [
+    "guerra contra os titãs"
+   ],
+   "resumo": "Guerra em que os deuses derrotaram os titãs. Cambu foi arqueiro formidável e Crezir derrotou o titã Fogo com as mãos nuas.",
+   "campos": {},
+   "paginas": [
+    20,
+    25
+   ]
+  },
+  {
+   "nome": "Titãs",
+   "tipo": "conceito",
+   "aliases": [
+    "Titã"
+   ],
+   "resumo": "Seres contra quem os deuses guerrearam; desde o tempo dos Titãs as guerras decidem o futuro do mundo.",
+   "campos": {},
+   "paginas": [
+    15,
+    25
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Conto de Kerdal",
+   "para": "Acampamento das Três Bandeiras",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Conto de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Monfatis",
+   "para": "Conto de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Saulos",
+   "para": "Conto de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Frenel",
+   "para": "Conto de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Leonim",
+   "para": "Conto de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Moraquis",
+   "para": "Conto de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Monfatis",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Monfatis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Meio-Elfo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Monfatis",
+   "para": "Meio-Elfo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Frenel",
+   "para": "Elfo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Leonim",
+   "para": "Elfo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Moraquis",
+   "para": "Orco",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Monfatis",
+   "para": "Acampamento das Três Bandeiras",
+   "tipo": "governa"
+  },
+  {
+   "de": "Saulos",
+   "para": "Acampamento das Três Bandeiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Frenel",
+   "para": "Acampamento das Três Bandeiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Moraquis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Anão",
+   "para": "Blur",
+   "tipo": "habita"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Ilara",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Blator",
+   "para": "Anão",
+   "tipo": "criou"
+  },
+  {
+   "de": "Anão",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Blator",
+   "para": "Anão",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Crizagom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Crezir",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Lena",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Plandis",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Selimom",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Parom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Mocna",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Mocna",
+   "para": "Haalin",
+   "tipo": "criou"
+  },
+  {
+   "de": "Blator",
+   "para": "Diatrimis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Blator",
+   "para": "Goldonor",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Blator",
+   "para": "Ordem de Blator",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Fragmentos do Machado de Blator",
+   "para": "Ordem de Blator",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Fragmentos do Machado de Blator",
+   "para": "Batalha de Blator contra Mocna",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Batalha de Blator contra Mocna",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Mocna",
+   "para": "Batalha de Blator contra Mocna",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Haalin",
+   "para": "Batalha de Blator contra Mocna",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Blur",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Levânia",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Cambu",
+   "para": "Ordem de Cambu",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Cambu",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Cambu",
+   "para": "Cidade Dourada",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Cidade Dourada",
+   "para": "Cordilheira de Sotopor",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Plana",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Levânia",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Caixa das Mil Pragas",
+   "para": "Cambu",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Caixa das Mil Pragas",
+   "para": "Cataclismo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Moeda de Ilkaliin Silkan",
+   "para": "Plana",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Sandálias dos Viajantes",
+   "para": "Ordem de Cambu",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Sandálias dos Viajantes",
+   "para": "Arcerlam",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Arcerlam",
+   "para": "Ordem de Cambu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Parom",
+   "para": "Sandálias dos Ventos",
+   "tipo": "criou"
+  },
+  {
+   "de": "Sandálias dos Ventos",
+   "para": "Cambu",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Cambu",
+   "para": "Cataclismo",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Maira",
+   "para": "Cataclismo",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Cambu",
+   "para": "Guerra contra os Titãs",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Guerra contra os Titãs",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Cambu",
+   "para": "Parom",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Cambu",
+   "para": "Blator",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Cambu",
+   "para": "Palier",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cambu",
+   "para": "Maira",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Cambu",
+   "para": "Sevides",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Biblioteca de Saravossa",
+   "para": "Cataclismo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Donatar",
+   "para": "Eldair",
+   "tipo": "participou_de"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+# PDFs originais ficam fora do git (baixe com pipeline/02_baixar.py)
+fontes/pdf/
+fontes/bruto/
+.env
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+grafo/fatias/

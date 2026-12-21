@@ -1,0 +1,822 @@
+{
+ "livro": "035",
+ "paginas": [
+  4,
+  24
+ ],
+ "entidades": [
+  {
+   "nome": "A Vingança",
+   "tipo": "obra",
+   "aliases": [
+    "Aventura Pronta - A Vingança",
+    "A Vingança de Aralarch"
+   ],
+   "resumo": "5ª aventura oficial do Tagmar 2 (publicada em 2009), para grupos cuja soma de estágios fique entre 25 e 35, pensada para ligar duas outras aventuras. Os heróis desviam-se por um bloqueio na estrada, ajudam uma jovem atacada por gigantes e acabam investigando desaparecimentos e mortes na pequena cidade de Tálamo. Adaptada de 'A Vingança de Aralarch', de Fernando Couto Garcia.",
+   "campos": {
+    "Estágio recomendado": "Soma dos estágios entre 25 e 35",
+    "Onde se passa": "Estrada para Chipara, Pétalas, Chipara e Tálamo (Reino de Marana, adaptável)",
+    "Sinopse": "O necromante Teloar Goldrin quer reunir as três partes de um feitiço tatuadas nas costas dos irmãos Lançal (Daegus, Augustu e Hesor), que Calmare Lançal deixou para invocar uma criatura gigante, e usar a Necro-Hidra para se vingar de Tálamo. Selimom envia o espírito de Ágata, mãe dos irmãos, para guiar os heróis até Daegus. Augustu e Hesor são mortos pela Sombra Maior de Teloar, os heróis enfrentam assassinos reanimados, sombras e esqueletos, descobrem o esconderijo na caverna e tentam impedir a invocação no topo da montanha. Se a 3ª pele não for obtida, a Necro-Hidra fica fora de controle e ataca o vilarejo.",
+    "Ganchos": [
+     "Continuação oficial de A Fronteira: carta do Visconde de Litória a Iauranc em Léon",
+     "Escolta de um nobre entre cidades",
+     "Aventura intermediária entre duas outras"
+    ],
+    "Fonte": "Livro 035"
+   },
+   "paginas": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "nome": "O Torneio",
+   "tipo": "obra",
+   "aliases": [],
+   "resumo": "Aventura oficial anunciada para depois de A Vingança, continuação de ambas; o Visconde de Litória só diz que a empreitada de Iauranc é sobre um torneio.",
+   "campos": {},
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "nome": "Reino de Dantsen",
+   "tipo": "reino",
+   "aliases": [
+    "Dantsen"
+   ],
+   "resumo": "Reino cuja capital é Léon, onde vive o nobre Iauranc.",
+   "campos": {
+    "Capital": "Léon"
+   },
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "nome": "Léon",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital do Reino de Dantsen, destino da carta de recomendação do Visconde de Litória.",
+   "campos": {
+    "Reino": "Reino de Dantsen"
+   },
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "nome": "Iauranc",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Nobre influente de Léon, com negócios em diversas partes do Mundo Conhecido, que precisa de gente de confiança para uma empreitada ligada a um torneio.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Nobre",
+    "Onde está": "Léon"
+   },
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "nome": "Marana",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Marana"
+   ],
+   "resumo": "Reino em cujo centro fica Tálamo. Já sofreu a invasão dos Bankdis e foi reconstituído pelo Capitão Romã.",
+   "campos": {},
+   "paginas": [
+    12,
+    13
+   ]
+  },
+  {
+   "nome": "Durandaus de Litória",
+   "tipo": "personagem",
+   "aliases": [
+    "Visconde de Litória"
+   ],
+   "resumo": "Visconde de Litória, que depois de dois meses de hospitalidade entrega aos heróis uma carta de recomendação para Iauranc de Léon.",
+   "campos": {
+    "Cargo": "Visconde de Litória"
+   },
+   "paginas": [
+    5,
+    6
+   ]
+  },
+  {
+   "nome": "Molieno, o Cego",
+   "tipo": "personagem",
+   "aliases": [
+    "Molieno"
+   ],
+   "resumo": "Conselheiro cego do Visconde de Litória, sempre taciturno.",
+   "campos": {
+    "Cargo": "Conselheiro do Visconde"
+   },
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Gliferom",
+   "tipo": "personagem",
+   "aliases": [
+    "Gliferon",
+    "Patriarca Gliferon de Mutina"
+   ],
+   "resumo": "Patriarca de Mutina desmascarado em A Fronteira por rituais demonistas.",
+   "campos": {
+    "Cargo": "Patriarca de Mutina"
+   },
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "A Fronteira",
+   "tipo": "obra",
+   "aliases": [],
+   "resumo": "Aventura anterior de que A Vingança é continuação oficial.",
+   "campos": {},
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Litória",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade e castelo do Visconde, onde o grupo descansa dois meses.",
+   "campos": {},
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Tálamo",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade pequena e pacata no centro do Reino de Marana, quase um vilarejo, cuja economia gira em torno de cereais (trigo, milho, cevada, arroz) trocados por escambo. Governada por Romã, neto do Capitão Romã, foi renomeada em homenagem ao herói da Reconquista. Não consta do Livro dos Reinos e pode ser adaptada a qualquer reino.",
+   "campos": {
+    "Reino": "Marana",
+    "Governante": "Romã",
+    "População": "Pequena; todos trabalham, até crianças",
+    "Conhecida por": "Produção de cereais e história dos Bankdis",
+    "Economia": "Escambo de cereais por tecidos, bebidas e artigos comuns; pouca circulação de moedas",
+    "Clima": "Chuvoso na chegada",
+    "Terreno": "Solo pouco fértil, plantações e pecuária",
+    "Rumores": [
+     "Aventureiros com mapas do tesouro dos Bankdis chegam de tempos em tempos e são alvo de deboche",
+     "Anciãos contam que dois magos, não o Capitão Romã, expulsaram os Bankdis"
+    ],
+    "Segredo": "Foram os magos Calmare Lançal e Vítor Mártir que expulsaram os Bankdis; Teloar Goldrin, o necromante, planeja se vingar da cidade."
+   },
+   "paginas": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "nome": "Chipara",
+   "tipo": "cidade",
+   "aliases": [
+    "Chipava"
+   ],
+   "resumo": "Cidade fervilhante cujo grande negócio é o comércio de cavalos, com arena de leilões e uma arena oval de corridas. Marcas de um antigo incêndio ainda são vistas e há muitas obras de restauração. Descrita também no Livro dos Reinos.",
+   "campos": {
+    "Conhecida por": "Comércio de cavalos e corridas",
+    "Nota": "O livro escreve Chipava e Chipara; a estrada principal para o destino do grupo passa por ela e Tálamo fica logo depois."
+   },
+   "paginas": [
+    8,
+    10
+   ]
+  },
+  {
+   "nome": "Vila de Pétalas",
+   "tipo": "cidade",
+   "aliases": [
+    "Pétalas"
+   ],
+   "resumo": "Vila movimentada pelo bloqueio da estrada, com uma única estalagem lotada, precária infraestrutura, poucos guardas e uma guilda de ladrões em ação. A uma tarde de viagem do bloqueio.",
+   "campos": {
+    "Conhecida por": "Ser o desvio obrigatório do bloqueio",
+    "Perigos": "Ladrões e aproveitadores"
+   },
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "nome": "Bloqueio da Estrada",
+   "tipo": "evento",
+   "aliases": [
+    "O Bloqueio"
+   ],
+   "resumo": "Interdição da estrada principal por mais de 30 soldados e arqueiros fortemente armados, por ordem do rei, devido à revolta de uma cidade no caminho. Obriga os viajantes a desviar por Pétalas e Chipara.",
+   "campos": {
+    "Quando": "Início da aventura",
+    "Onde": "Estrada para o destino do grupo",
+    "Consequências": "Carroças desviadas, estalagens lotadas, ladrões aproveitam; o grupo precisa de um guia"
+   },
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "nome": "Guilda de Ladrões",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guilda que se aproveita do bloqueio para roubar viajantes em Pétalas e segue o grupo; é composta por 5 ladinos e um Ladino Líder, armados de punhais e gládios.",
+   "campos": {
+    "Sede": "Caverna dos Ladrões",
+    "Líder": "Ladino Líder",
+    "Objetivo": "Fortuna fácil",
+    "Membros": "5 Ladinos e um Ladino Líder"
+   },
+   "paginas": [
+    8,
+    9
+   ]
+  },
+  {
+   "nome": "Caverna dos Ladrões",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Caverna natural e mal vigiada em uma encosta, para onde os ladrões levam a carroça roubada. Nela há utensílios sem valor, cerca de 30 moedas de prata e joias de 2 moedas de ouro.",
+   "campos": {
+    "Onde fica": "Perto da trilha entre Pétalas e Chipara",
+    "Função": "Esconderijo da Guilda de Ladrões"
+   },
+   "paginas": [
+    9,
+    10
+   ]
+  },
+  {
+   "nome": "Biritas de Fogo",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Taberna de Tálamo suja e barulhenta, de bebidas fortes que causam dano de EF aos incautos; os frequentadores são arruaceiros e o taberneiro adora brigar.",
+   "campos": {
+    "Onde fica": "Rua principal de Tálamo",
+    "Função": "Taberna"
+   },
+   "paginas": [
+    13,
+    14
+   ]
+  },
+  {
+   "nome": "Corcel Dourado",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Taberna refinada e quase deserta de Tálamo, com música de um jovem bardo e quartos a preço dobrado. Tem na parede um quadro de Romã, Calmare Lançal e Vítor Mártir e o brasão da cidade.",
+   "campos": {
+    "Onde fica": "Rua principal de Tálamo",
+    "Função": "Taberna e estalagem"
+   },
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "A Dose Salvadora",
+   "tipo": "local",
+   "aliases": [
+    "Dose Salvadora"
+   ],
+   "resumo": "Taberna pouco frequentada do outro lado de Tálamo, onde Augustu Lançal tem dívida de 3 moedas de ouro e de onde saem cobradores à sua procura.",
+   "campos": {
+    "Onde fica": "Afastada do centro de Tálamo",
+    "Função": "Taberna",
+    "Rumores": [
+     "Um gato preto passou a seguir Augustu",
+     "Duas crianças teriam visto um monstro alado"
+    ]
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Grande Santuário",
+   "tipo": "local",
+   "aliases": [
+    "Santuário de Tálamo"
+   ],
+   "resumo": "Templo principal de Tálamo, onde o corpo de Hesor é encontrado e onde atua o sacerdote Alchivor.",
+   "campos": {
+    "Onde fica": "Tálamo",
+    "Função": "Templo (de Selimom)"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Esconderijo de Teloar",
+   "tipo": "local",
+   "aliases": [
+    "Caverna de Teloar"
+   ],
+   "resumo": "Caverna natural alterada e inacabada, ao sul de Tálamo depois de um bosque, vigiada por esqueletos e um mastim infernal; tem uma segunda entrada subaquática, salões de treino, depósito, santuário de Plandis, cemitério, sala de experimentos e os aposentos do necromante, de onde uma escada leva ao cume da montanha.",
+   "campos": {
+    "Onde fica": "Sul de Tálamo, montanha após o bosque do banco de madeira",
+    "Função": "Refúgio e laboratório de Teloar",
+    "Perigos": [
+     "Esqueletos, zumbis conscientes, sombras e mastim infernal",
+     "Armadilha de estacas com veneno paralisante na Área 8",
+     "Corredores escuros"
+    ],
+    "Segredo": "No quarto (Área 17) estão o Diário de Teloar (compartimento secreto, Manusear Armadilhas Muito Difícil), um pergaminho de Quebra de Encantos e uma arca com 50 moedas de prata e gemas de 5 moedas de ouro. No cume, Teloar invoca a Necro-Hidra com as peles tatuadas dos irmãos Lançal; se os heróis demorarem mais de 10 rodadas, a Hidra já estará invocada e controlada. Os bosques e a caverna levam à entrada B, subaquática, que sai na Área 11."
+   },
+   "paginas": [
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "nome": "Máscara de Plandis",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Máscara pendurada no santuário do esconderijo, metade de ouro e metade de ferro escuro, que representa Plandis e vale cerca de 10 moedas de ouro; é protegida por uma armadilha de estacas envenenadas.",
+   "campos": {
+    "Tipo": "Máscara cerimonial",
+    "Onde está": "Área 8 do Esconderijo de Teloar",
+    "Maldições": "Armadilha de veneno paralisante (-4 em colunas de ataque e -10 na velocidade se falhar)"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Capitão Romã",
+   "tipo": "personagem",
+   "aliases": [
+    "Capitão Romã Tálamo",
+    "Romã Tálamo"
+   ],
+   "resumo": "Herói da libertação do Reino de Marana contra os Bankdis; por volta do ano 1407 reorganizou o exército e reconquistou os territórios, e a cidade de Tálamo foi rebatizada em sua homenagem.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Capitão do Exército da Reconquista",
+    "Quando": "Por volta de 1407"
+   },
+   "paginas": [
+    13,
+    14
+   ]
+  },
+  {
+   "nome": "Romã",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Neto do Capitão Romã, governante de Tálamo e da região vizinha, a área de menor importância do reino.",
+   "campos": {
+    "Cargo": "Governante de Tálamo"
+   },
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "nome": "Invasão Bankdi",
+   "tipo": "evento",
+   "aliases": [
+    "Invasão dos Bankdis"
+   ],
+   "resumo": "Invasão dos Bankdis ao Reino de Marana, em que Tálamo, antes imponente e habitada por povo pacífico, foi ocupada, escravizada e parcialmente destruída. Terminou com a queda dos Bankdis no norte e a Reconquista de Romã por volta de 1407.",
+   "campos": {
+    "Quando": "Antes de 1407",
+    "Onde": "Reino de Marana",
+    "Consequências": "Tálamo nunca se recuperou e os Bankdis teriam deixado tesouros escondidos nos arredores"
+   },
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "nome": "Bankdis",
+   "tipo": "povo",
+   "aliases": [
+    "Bankdi",
+    "Bandkis"
+   ],
+   "resumo": "Povo invasor do Reino de Marana, vencido no norte de Tagmar; seus saques supostamente estão escondidos perto de Tálamo.",
+   "campos": {
+    "Raça": "Humano"
+   },
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "nome": "Calmare Lançal",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago necromântico, bisavô dos irmãos Lançal, herói que com Vítor Mártir expulsou os Bankdis de Tálamo. Já enfermo, tatuou nas costas dos três bisnetos uma poderosa magia.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Mago necromântico",
+    "Onde está": "Falecido",
+    "Segredo": "Deixou uma carta em élfico com palavras em Malês e um feitiço dividido em três partes (as costas de Hesor, Augustu e Daegus) capaz de dar vida a uma criatura gigantesca voadora; a parte de Daegus controla a criatura."
+   },
+   "paginas": [
+    19,
+    26,
+    28
+   ]
+  },
+  {
+   "nome": "Vítor Mártir",
+   "tipo": "personagem",
+   "aliases": [
+    "Vitor Mártir"
+   ],
+   "resumo": "Mago elemental, companheiro de Calmare, que morreu nos combates finais contra os Bankdis e foi enterrado com um dos anéis O Elo dos Heróis.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Mago elemental",
+    "Onde está": "Falecido"
+   },
+   "paginas": [
+    13,
+    28
+   ]
+  },
+  {
+   "nome": "O Elo dos Heróis",
+   "tipo": "item",
+   "aliases": [
+    "Elo dos Heróis"
+   ],
+   "resumo": "Par de anéis arcanos criado por Vitor Mártir e Calmare Lançal; ambos dão Focus 3 e permitem elevar em 1 nível o efeito de uma magia uma vez por semana. Apenas um está com Teloar.",
+   "campos": {
+    "Tipo": "Anel mágico",
+    "Poderes": "Focus 3; +1 nível de efeito em uma magia, 1×/semana",
+    "História": "Criados pelos dois magos amigos na guerra contra a Seita; Calmare enterrou ambos com Vitor",
+    "Onde está": "Um com Teloar Goldrin"
+   },
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "A Seita"
+   ],
+   "resumo": "Organização demonista contra a qual lutaram Vitor Mártir e Calmare Lançal e cuja guerra deu origem a objetos como o Amuleto de Proteção de Selimom.",
+   "campos": {},
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Colégio Necromântico",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Colégio de magia necromântica a que pertence Teloar Goldrin e cujos membros poderiam vingar sua morte.",
+   "campos": {},
+   "paginas": [
+    24,
+    31
+   ]
+  },
+  {
+   "nome": "Corrida de Cavalos de Chipara",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Jogo de aposta numa corrida de dez cavalos, com pagamento de 1,5× para o favorito, 2× para os demais e 4× para o azarão, sorteados em segredo pelo Mestre; ganhar muito atrai a guilda de ladrões.",
+   "campos": {
+    "Valores": "Favorito 1,5×, outro cavalo 2×, azarão 4×"
+   },
+   "paginas": [
+    10
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "A Vingança",
+   "para": "Tálamo",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "A Vingança",
+   "para": "Chipara",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "A Vingança",
+   "para": "Vila de Pétalas",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "A Vingança",
+   "para": "Esconderijo de Teloar",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "A Vingança",
+   "para": "A Fronteira",
+   "tipo": "relacionado_a",
+   "de_tipo": "obra",
+   "para_tipo": "obra"
+  },
+  {
+   "de": "O Torneio",
+   "para": "A Vingança",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Léon",
+   "para": "Reino de Dantsen",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Iauranc",
+   "para": "Léon",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Durandaus de Litória",
+   "para": "Litória",
+   "tipo": "governa"
+  },
+  {
+   "de": "Molieno, o Cego",
+   "para": "Durandaus de Litória",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Durandaus de Litória",
+   "para": "Iauranc",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Gliferom",
+   "para": "A Fronteira",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Tálamo",
+   "para": "Marana",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Tálamo",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Chipara",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Vila de Pétalas",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Esconderijo de Teloar",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Esconderijo de Teloar",
+   "para": "Tálamo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Biritas de Fogo",
+   "para": "Tálamo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Corcel Dourado",
+   "para": "Tálamo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "A Dose Salvadora",
+   "para": "Tálamo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Grande Santuário",
+   "para": "Tálamo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Caverna dos Ladrões",
+   "para": "Vila de Pétalas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Biritas de Fogo",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Corcel Dourado",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "A Dose Salvadora",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Grande Santuário",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Caverna dos Ladrões",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Guilda de Ladrões",
+   "para": "Caverna dos Ladrões",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda de Ladrões",
+   "para": "Vila de Pétalas",
+   "tipo": "habita"
+  },
+  {
+   "de": "Guilda de Ladrões",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Bloqueio da Estrada",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Vila de Pétalas",
+   "para": "Bloqueio da Estrada",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Corrida de Cavalos de Chipara",
+   "para": "Chipara",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Romã",
+   "para": "Tálamo",
+   "tipo": "governa"
+  },
+  {
+   "de": "Romã",
+   "para": "Capitão Romã",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Capitão Romã",
+   "para": "Invasão Bankdi",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Capitão Romã",
+   "para": "Marana",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Invasão Bankdi",
+   "para": "Marana",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Invasão Bankdi",
+   "para": "Tálamo",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Bankdis",
+   "para": "Invasão Bankdi",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Bankdis",
+   "para": "Marana",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Calmare Lançal",
+   "para": "Invasão Bankdi",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Vítor Mártir",
+   "para": "Invasão Bankdi",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Calmare Lançal",
+   "para": "Vítor Mártir",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Calmare Lançal",
+   "para": "Tálamo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Calmare Lançal",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Vítor Mártir",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Calmare Lançal",
+   "para": "O Elo dos Heróis",
+   "tipo": "criou"
+  },
+  {
+   "de": "Vítor Mártir",
+   "para": "O Elo dos Heróis",
+   "tipo": "criou"
+  },
+  {
+   "de": "O Elo dos Heróis",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Calmare Lançal",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Vítor Mártir",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Capitão Romã",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Romã",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Máscara de Plandis",
+   "para": "Esconderijo de Teloar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Máscara de Plandis",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Iauranc",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Durandaus de Litória",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Molieno, o Cego",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Léon",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Seita",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  }
+ ]
+}

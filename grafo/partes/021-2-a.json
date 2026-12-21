@@ -1,0 +1,232 @@
+{
+  "livro": "021",
+  "paginas": [90, 96],
+  "entidades": [
+    {
+      "nome": "Lepidóptera Gigante",
+      "tipo": "criatura",
+      "aliases": ["Lepidóptera Gigante Comum", "Lepidóptera Gigante Escarlate", "Lepidóptera Gigante Azul", "Lepidóptera Gigante Dourada", "Lepidóptera Gigante Sombria"],
+      "resumo": "Criatura voadora de picada (tipo mariposa gigante) com envergadura de 2 a 3 m e cerca de 6 a 8 kg. Há cinco variantes (Comum, Escarlate, Azul, Dourada e Sombria); as de cor possuem pós mágicos e visão no escuro. A fatia começa no meio da ficha, então a descrição completa não aparece nesta parte do texto.",
+      "campos": {
+        "Estágio": "Comum 1; Escarlate 2; Azul, Dourada e Sombria 3",
+        "Variantes": [
+          "Comum (estágio 1, EF 4, EH 5)",
+          "Escarlate (estágio 2, EF 5, EH 10)",
+          "Azul (estágio 3, EF 5, EH 15)",
+          "Dourada (estágio 3, EF 5, EH 15): Pó Paralisante, similar à magia Paralisia 10, 1 vez por dia em raio de 5 m; vê no escuro e usa Camuflagem 1, 3 vezes por dia",
+          "Sombria (estágio 3, EF 5, EH 15): Pó Putrefante, similar à magia Putrefação 3, 1 vez por dia em raio de 5 m; vê no escuro e usa Camuflagem 1, 3 vezes por dia"
+        ],
+        "Defesa": "L3",
+        "Ataques": "Picada",
+        "Peso e altura": "Comum: 6 kg, 0,57 a 1 m de altura, envergadura 2 a 3 m; Escarlate 7 kg; Azul, Dourada e Sombria 8 kg",
+        "Atributos": "Comum: INT(i), AUR(0), CAR(2), FOR(1), FIS(0), AGI(3), PER(1). Escarlate: CAR(4). Azul, Dourada e Sombria: AUR(2), CAR(5), FOR(2), AGI(3), PER(1)",
+        "Velocidade": "20 (voando)",
+        "Nota": "A ficha começa na página anterior (fora da fatia); a tabela de ataque saiu embaralhada e os números L/M/P/RF/RM/Moral não foram associados com segurança."
+      },
+      "paginas": [90]
+    },
+    {
+      "nome": "Monstro dos Mangues",
+      "tipo": "criatura",
+      "aliases": ["Monstros dos Mangues", "Crocodilo Terrível"],
+      "resumo": "Crocodilo gigante de cerca de 15 m e 2 toneladas, também conhecido como Crocodilo Terrível, que se acreditava extinto mas sobrevive na região mística dos Mangues, no sul do continente. É um carnívoro voraz que ataca furtivamente quem bebe água, camuflado na lama como uma árvore flutuante. É irracional, não possui tesouros e desdenha tudo que não seja uma refeição.",
+      "campos": {
+        "Estágio": "23",
+        "EF": "94",
+        "EH": "345",
+        "Defesa": "P2",
+        "Ataques": ["Mordida", "Cauda (só uma vez por combate contra o mesmo oponente)"],
+        "Aparência": "Crânio de cerca de 2 m, corpo de 15 m, coloração acinzentada, placas córneas ao longo do dorso e da cauda formando serrilhado; cauda achatada como remo; olhos e narinas no topo da cabeça",
+        "Comportamento": "Fica imóvel por horas, parece lerdo em terra mas dispara em velocidade 25 ao caçar; na água boia distraído e depois ataca de repente. Vaga solitário ou em bandos de até 3 que caçam juntos; sem comida, o mais fraco do bando vira alimento dos demais.",
+        "Organização": "Solitário ou Grupo Pequeno",
+        "Habitat": "Orlas dos mangues, no sul do continente",
+        "Pontos fortes": [
+          "Camuflagem natural equivalente à magia Camuflagem 4, usada livremente; o primeiro ataque de um crocodilo camuflado tem bônus +5",
+          "Bônus +3 em testes de audição ou olfato (+4 se envolver ambos)",
+          "Blindagem natural de placas ósseas"
+        ],
+        "Pontos fracos": "Aparentemente lerdo em terra (velocidade 25 em terra); ovos demoram um ano e meio para nascer e são atacados por roedores, o que limita a espécie",
+        "Habilidades": ["Enganação(10)", "Usar os Sentidos(11)"],
+        "Técnicas de combate": ["Ataque Oportuno(29)", "Bote(23)"],
+        "Peso e altura": "2000 kg / 15 m de comprimento",
+        "Atributos": "INT(i), AUR(-3), CAR(-3), FOR(10), FIS(5), AGI(2), PER(6)",
+        "Tesouro": "Nenhum",
+        "Velocidade": "25 (terra) / nadando (valor ilegível)",
+        "Nota": "Os números da tabela de dano (L M P, 100% a 25%, RF, RM, Moral) saíram embaralhados e não foram registrados."
+      },
+      "paginas": [90, 91, 92]
+    },
+    {
+      "nome": "Serpente Marinha",
+      "tipo": "criatura",
+      "aliases": ["Serpentes Marinhas"],
+      "resumo": "Predadora gigantesca dos mares do norte, parecida com uma cobra de corpo achatado, de 10 a 16 m e 5000 kg, coberta de escamas verde musgo. Caçadora noturna, vive em grandes tocas submersas entre recifes, onde acumula tesouros porque se interessa por objetos brilhantes. Ataca com extrema brutalidade qualquer um que se aproxime do seu território.",
+      "campos": {
+        "Estágio": "12",
+        "EF": "141",
+        "EH": "168",
+        "Defesa": "P2",
+        "Ataques": "Mordida (L 15, M 14, P 13; 100% 28, 75% 22, 50% 16, 25% 10)",
+        "RF": "12",
+        "RM": "12",
+        "Moral": "12",
+        "Velocidade": "40 (nadando)",
+        "Aparência": "Corpo alongado achatado com grandes escamas verde musgo, olhos adaptados à visão subaquática, pulmões compridos, dentes curvos serrilhados",
+        "Comportamento": "Geralmente solitária, passa os dias na toca vigiando a redondeza; caça à noite, percorrendo grandes distâncias, e volta ao nascer do sol. Reage violentamente à aproximação de indivíduos ou embarcações.",
+        "Organização": "Solitário",
+        "Habitat": "Mar do norte",
+        "Ataques especiais": "Tenta engolir a vítima inteira (precisa de 100% de dano na EF com a mordida). Quando a EH da vítima acaba, usa constrição (precisa de 50% de dano na EF), enrolando-se e causando 10 pontos de dano na EF por rodada sem rolamento.",
+        "Técnicas de combate": "Ataque Oportuno(14)",
+        "Peso e altura": "5000 kg / 10 a 16 m",
+        "Atributos": "INT(i), AUR(0), CAR(-1), FOR(4), FIS(0), AGI(2), PER(2)",
+        "Tesouro": "Acumula tesouros em uma grande caverna entre recifes submersos longe da costa"
+      },
+      "paginas": [92, 93]
+    },
+    {
+      "nome": "Verme Carniceiro",
+      "tipo": "criatura",
+      "aliases": ["Vermes Carniceiros"],
+      "resumo": "Verme subterrâneo gigantesco, parecido com uma minhoca, de 3 a 6 m, com boca circular cheia de dentes voltados para o centro e carapaça rígida preta, marrom ou cinzenta. Alimenta-se de animais mortos no subsolo e por isso é comum em cemitérios abandonados, locais amaldiçoados e pântanos da região dos mangues. Sua mordida causa uma infecção grave.",
+      "campos": {
+        "Estágio": "3",
+        "EF": "42",
+        "EH": "48",
+        "Defesa": "M2",
+        "Ataques": ["Cabeçada", "Mordida"],
+        "Comportamento": "Solitário; raramente sobe à superfície, só quando falta alimento no subsolo, e então é fácil de detectar pelo mau cheiro. É hermafrodita: dois vermes se unem brevemente e depois liberam anéis de ovos; os filhotes não vão à superfície até a idade adulta.",
+        "Organização": "Solitário",
+        "Habitat": "Subterrâneo, cavernas, cemitérios abandonados, locais amaldiçoados e pântanos da região dos mangues",
+        "Habilidades": ["Ações Furtivas(3)", "Usar os Sentidos(4)"],
+        "Magias e poderes especiais": "Cavar: enterra-se completamente em 2 rodadas para fugir ou alcançar a presa sem ser detectado",
+        "Ataques especiais": "Quem escapa ferido da mordida (dano direto na EF ou 100% da EH) faz teste de resistência física contra força de ataque 8; se falhar, fica com infecção grave que só cede a Medicina em dificuldade Absurda ou à magia Recuperação Física 5. A infecção faz perder 1 ponto de EF por dia, -2 na movimentação (metade se for na perna) e -3 em testes de esforço físico; em 1 semana pode perder um membro e em 2 semanas morre.",
+        "Peso e altura": "400 kg / 0,8 a 1,5 m de altura e largura / 3 a 6 m de comprimento",
+        "Atributos": "INT(i), AUR(0), CAR(-3), FOR(2), FIS(2), AGI(0), PER(1)",
+        "Nota": "A tabela de ataque saiu embaralhada; só estágio, EF, EH e defesa foram associados com segurança."
+      },
+      "paginas": [93]
+    },
+    {
+      "nome": "Verme do Deserto",
+      "tipo": "criatura",
+      "aliases": ["Vermes do Deserto"],
+      "resumo": "Gigantesco predador dos desertos de Tagmar, de 25 m e 2200 kg, com couraça segmentada cor de areia, boca guardada por duas fileiras de dentes e mandíbulas em pinça. Fica enterrado sob a areia, detecta vibrações e emboscada as presas com mordida, esmagamento, agarrão e hálito ácido. Sua carapaça é muito valorizada para escudos e armaduras.",
+      "campos": {
+        "Estágio": "16",
+        "EF": "95",
+        "EH": "144",
+        "Defesa": "P2",
+        "Ataques": ["Agarrar", "Esmagar", "Hálito Ácido", "Mordida"],
+        "Aparência": "Corpo alongado com couraça segmentada cor de areia; cabeça triangular enorme; três olhos pequenos sem pálpebras no topo; duas mandíbulas em pinça sob a boca",
+        "Comportamento": "Apetite insaciável: devora de pequenos animais a camelos inteiros e também pedras e minerais. Costuma ser solitário; na época da reprodução forma grupos de até 5 em tocas e depois sai faminto em caçadas coletivas. Regurgita ossos e metais não digeridos.",
+        "Organização": "Grupo Pequeno",
+        "Habitat": "Desertos; túneis de 1,5 m de diâmetro que se estendem por quilômetros, sujeitos a desabamentos",
+        "Pontos fortes": [
+          "Sensor natural de vibrações: sente localização, quantidade e tamanho de criaturas em movimento sobre o solo",
+          "Camuflagem natural cor de areia e emboscada enterrado",
+          "Couraça que dá certa proteção contra golpes"
+        ],
+        "Ataques especiais": [
+          "Hálito ácido (enzimas gástricas jorradas até 20 m), 1 vez a cada 4 minutos ou 16 rodadas",
+          "Agarrar com mandíbulas: ataque igual ou superior a 75% prende a vítima, 2 pontos extras de dano na EF e imobilização por 3 rodadas",
+          "Preso, a vítima recebe vômito ácido: teste de resistência física contra força de ataque 5; passando perde 1 ponto de EF, falhando perde 2 e fica desacordada por 3 rodadas",
+          "Engolir: com ataque de 50% ou mais engole a vítima viva; dentro dela sofre 1 ponto de EF por digestão e 1 por ácido a cada rodada e -3 na coluna de resolução; escapa com 25 pontos de dano na EF (esmagamento) ou 20 (corte/perfuração)"
+        ],
+        "Habilidades": ["Enganação(7)", "Seguir Trilhas(10)", "Usar os Sentidos(9)"],
+        "Peso e altura": "2200 kg / 1,5 m de altura / 25 m de comprimento",
+        "Atributos": "INT(i), AUR(0), CAR(-3), FOR(5), FIS(2), AGI(2), PER(3)",
+        "Tesouro": "Objetos diversos, alguns de grande valor, ao longo dos túneis do covil",
+        "Valor": "Cada metro de couro vale cerca de 3 m.o. nos grandes centros comerciais",
+        "Nota": "A tabela de dano e as resistências saíram embaralhadas e não foram registradas."
+      },
+      "paginas": [94, 95]
+    },
+    {
+      "nome": "Verme do Gelo",
+      "tipo": "criatura",
+      "aliases": ["Vermes do Gelo"],
+      "resumo": "Monstro serpenteante de 15 m e 1700 kg que vaga pelas planícies congeladas do sul de Tagmar, com carapaça de anéis cor de marfim e boca com três fileiras de dentes. Caça em pequenos grupos de dois ou três, cavando túneis no gelo, e é odiado pelos rúbeos por devorar o Mamulaque que consideram sagrado. É imune ao frio e vulnerável ao fogo.",
+      "campos": {
+        "Estágio": "12",
+        "EF": "84",
+        "EH": "108",
+        "Defesa": "P3",
+        "Ataques": ["Agarrar", "Hálito Ácido", "Mordida"],
+        "Aparência": "Corpo forte e sinuoso com anéis retorcidos de cor marfim, cabeça larga e achatada, dois olhos azuis agitados, três fileiras de dentes",
+        "Comportamento": "Caça a qualquer hora em grupos de 2 ou 3 adultos, cercando a presa e emergindo do gelo juntos. Fareja sangue fresco a quilômetros. Comunica-se por um som que causa pavor, por vibrações no gelo e por odores.",
+        "Organização": "Grupo Pequeno",
+        "Habitat": "Geleiras (planícies congeladas do sul de Tagmar); túneis que permitem passagem de humanoides",
+        "Pontos fortes": [
+          "Totalmente imune ao frio e a qualquer efeito dele",
+          "Carapaça isolante e resistente",
+          "Grito de horror com efeito semelhante à magia Medo 9",
+          "Sentidos aguçados; segura o fôlego por horas e nada com destreza"
+        ],
+        "Pontos fracos": "Não suporta calor; ataques de fogo ou algo muito quente causam 25% a mais de dano",
+        "Ataques especiais": [
+          "Agarrar: precisa de ataque (agarrar) que acerte a EF ou 100% da EH; a vítima pode tentar Escapar (médio) e, presa, tem -5 em qualquer rolamento",
+          "Hálito ácido gelado, 1 vez a cada 4 minutos ou 16 rodadas"
+        ],
+        "Habilidades": ["Natação(7)", "Seguir Trilhas(12)", "Usar os Sentidos(10)"],
+        "Técnicas de combate": ["Ataque Oportuno(15)", "Prender(médio)"],
+        "Peso e altura": "1700 kg / 1,5 m de altura / 15 m de comprimento",
+        "Atributos": "INT(1), AUR(0), CAR(-2), FOR(4), FIS(2), AGI(3), PER(3)",
+        "Tesouro": "Cada peça de carne vale cerca de 10 m.p. nos principais centros comerciais; iguaria apreciada pelos povos vermelhos da região",
+        "Nota": "A tabela de dano saiu embaralhada e não foi registrada."
+      },
+      "paginas": [95, 96]
+    },
+    {
+      "nome": "Mangues",
+      "tipo": "regiao",
+      "aliases": ["região dos Mangues"],
+      "resumo": "Região mística de pântanos no sul do continente, onde sobrevivem os Monstros dos Mangues e onde vivem Caçadores dos Mangues; abundante em mortos e mortos-vivos.",
+      "campos": {"Perigos": "Monstro dos Mangues, Verme Carniceiro"},
+      "paginas": [90, 93]
+    },
+    {
+      "nome": "Mar do Norte",
+      "tipo": "regiao",
+      "aliases": ["mares do norte"],
+      "resumo": "Mares do norte onde vivem as Serpentes Marinhas, pouco navegados em certas áreas.",
+      "paginas": [92]
+    },
+    {
+      "nome": "Deserto de Blirga",
+      "tipo": "regiao",
+      "resumo": "Deserto de Tagmar citado como lar de nômades e de perigosos Vermes do Deserto.",
+      "paginas": [94]
+    },
+    {
+      "nome": "Geleiras",
+      "tipo": "regiao",
+      "aliases": ["região das Geleiras"],
+      "resumo": "Região gelada no sul de Tagmar, de planícies e vales congelados, por onde migra o Mamulaque e onde vivem os Vermes do Gelo e os povos vermelhos.",
+      "paginas": [95]
+    },
+    {
+      "nome": "Rúbeo",
+      "tipo": "povo",
+      "aliases": ["Rúbeos", "povos vermelhos"],
+      "resumo": "Povo da região das Geleiras que considera sagrados os alces do Mamulaque; odeia os Vermes do Gelo, mas aprecia a carne deles.",
+      "paginas": [95]
+    },
+    {
+      "nome": "Mamulaque",
+      "tipo": "conceito",
+      "resumo": "Caravana com centenas de alces que migram pelos vales e planícies da região das Geleiras; alvo predileto dos Vermes do Gelo e sagrada para os rúbeos.",
+      "paginas": [95]
+    }
+  ],
+  "relacoes": [
+    {"de": "Monstro dos Mangues", "para": "Mangues", "tipo": "habita"},
+    {"de": "Verme Carniceiro", "para": "Mangues", "tipo": "habita"},
+    {"de": "Serpente Marinha", "para": "Mar do Norte", "tipo": "habita"},
+    {"de": "Verme do Deserto", "para": "Deserto de Blirga", "tipo": "habita"},
+    {"de": "Verme do Gelo", "para": "Geleiras", "tipo": "habita"},
+    {"de": "Rúbeo", "para": "Geleiras", "tipo": "habita"},
+    {"de": "Verme do Gelo", "para": "Rúbeo", "tipo": "inimigo_de"},
+    {"de": "Verme do Gelo", "para": "Mamulaque", "tipo": "inimigo_de"},
+    {"de": "Rúbeo", "para": "Mamulaque", "tipo": "relacionado_a"}
+  ]
+}

@@ -1,0 +1,844 @@
+{
+ "livro": "071",
+ "paginas": [
+  50,
+  67
+ ],
+ "entidades": [
+  {
+   "nome": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "regra",
+   "aliases": [
+    "Lista das Técnicas de Combate"
+   ],
+   "resumo": "Técnicas de Combate acrescentam diversidade e personalização aos combates e são compradas com Pontos de Aquisição na criação ou ao subir de estágio. O LATS descreve as técnicas inéditas e as de Academias e Guildas das Terras Selvagens, além das raciais Combate Aéreo e Aquático.",
+   "campos": {
+    "Como funciona": [
+     "Lista Básica: acessível a todas as profissões desde o 1º estágio",
+     "Lista Restrita: só para Guerreiro e Ladino, desde o 1º estágio",
+     "Listas Avançadas: específicas das Academias do Guerreiro (Arqueiro, Cavaleiro, Gladiador, Infante, Guarda e Duelista) e das Guildas do Ladino (Assassino, Ladrão, Pirata, Trapaceiros e Caçadores de Recompensa), só adquiridas ao entrar na especialização",
+     "Berserkeres, Feiticeiros, Bardos, Magos e Rastreadores usam só a Lista Básica",
+     "Combate Aéreo e Combate Aquático só podem ser adquiridas por quem tem Velocidade Base de voo ou nado"
+    ],
+    "Valores": [
+     "Lista Básica: Aparar, Ataque Oportuno, Carga, Combate Montado, Combate não letal, Concentração, Desviar, Esquiva, Imprevisibilidade, Luta às Cegas, Provocar, Resistência à Dor",
+     "Guilda dos Trapaceiros: Confundir Oponentes (custo 1), Golpe Sujo (2), Imprevisibilidade (1), Resistência à Dor (1), Intimidar (1), Explorar Ponto Fraco (2) (a última linha traz 'custo reduzido em 1' para Imprevisibilidade e Resistência à Dor, que já são básicas)",
+     "Academia dos Duelistas: Acurar (2), Ambidestria (1), Animosidade (1), Defletir Ataque (2), Desviar, Duelar, Explorar Ponto Fraco, Inibir Ataque, Leitura da Batalha, Ripostar",
+     "Academia dos Guardas: Combate com Escudo, Contra-Ataque, Desarmar, Guarda Alta, Guardar Posição, Imobilizar, Incapacitar, Ocupar Espaço, Recuo estratégico, Resistência à Dor"
+    ],
+    "Nota": "A tabela das listas veio embaralhada; a divisão entre Duelistas e Guardas das técnicas das páginas 51-52 é a mais provável pelo conteúdo das descrições e pode estar errada. Custos e pré-requisitos das demais técnicas não foram associados com segurança.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "nome": "Acurar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Agressão (atributo Percepção) em que o combatente concentra a perícia e a percepção em um único alvo, ganhando bônus contra ele ao custo de expor-se aos demais.",
+   "campos": {
+    "Como funciona": "No início da rodada anuncia-se a técnica; cada ataque contra o alvo soma Percepção à coluna de ataque e ao dano; todos os outros adversários recebem, como bônus de coluna para atacar o usuário, metade da Percepção arredondada para cima. Só usável se o total na técnica for igual ou maior que o estágio.",
+    "Aprimoramento": "Uma vez por rodada, ao acertar, aumenta o dano (não o acerto) em 25%.",
+    "Especialização": "Academia dos Duelistas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Ambidestria",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Ataque que permite atacar quase simultaneamente com duas armas leves ou médias, uma em cada mão.",
+   "campos": {
+    "Como funciona": "Rolam-se dois ataques, reduzindo um nível de cada resultado; se um ou ambos forem de Combate Desarmado ou Grupos Leves, o resultado não é reduzido. Possui Imperícia. Sem requisitos.",
+    "Aprimoramento": "Permite usar as duas mãos fora do combate em tarefas corriqueiras (desenhar, escrever, prestidigitar).",
+    "Especialização": "Academia dos Duelistas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    52,
+    53
+   ]
+  },
+  {
+   "nome": "Animosidade",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Perícia (Físico) que avive o fulgor instintivo do guerreiro, convertendo-o em energia extra de combate.",
+   "campos": {
+    "Como funciona": "Sempre que o guerreiro estiver em iminência de combate ou em combate, o total na técnica é duplicado e somado à EH; a energia dura até o fim do combate e não pode ser recuperada com encantos. Possui Limite Diário.",
+    "Aprimoramento": "Triplica em vez de duplicar.",
+    "Especialização": "Academia dos Duelistas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Aprimorar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Perícia em que o combatente se dedica a um único grupo de armas, ganhando ataque extra periódico e bônus alternados em dano e coluna.",
+   "campos": {
+    "Como funciona": "Escolhe-se um grupo de armas (que passa a custar 2 pontos extras). A cada três rodadas atacando com a mesma arma, um ataque extra. A cada nível ímpar na técnica, +1 alternado: primeiro no dano, depois na coluna (5º nível: +2 de dano e +1 de coluna).",
+    "Aprimoramento": "Escolhe um segundo grupo e o intervalo cai de três para duas rodadas.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    53,
+    54
+   ]
+  },
+  {
+   "nome": "Combate Aéreo",
+   "tipo": "regra",
+   "aliases": [
+    "Combate Aéreo (técnica)"
+   ],
+   "resumo": "Técnica racial de Perícia (Físico) para lutar voando, usada por criaturas aladas como os Napóis. Permite ataques corpo a corpo ou à distância parado ou em voo. Requer Velocidade Base de Voo.",
+   "campos": {
+    "Como funciona": [
+     "Em combate normal não há teste; em situação de controle maior, teste contra o total na técnica",
+     "Dificuldade Fácil com chuva ou vento moderado, Média com vento forte ou nuvens, Difícil sob ataque pesado (chuva de flechas, baforada de dragão)",
+     "Falha: não ataca na rodada, e fica desequilibrado, sem atacar na seguinte",
+     "Outras técnicas combinadas devem ter nível maior ou igual ao de Combate Aéreo",
+     "Sem nível na técnica ainda é possível combater no ar, mas o teste é feito na coluna -7"
+    ],
+    "Aprimoramento": "Aprimorados não precisam fazer testes, qualquer que seja a dificuldade.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "nome": "Combate Aquático",
+   "tipo": "regra",
+   "aliases": [
+    "Combate Aquático (técnica)"
+   ],
+   "resumo": "Técnica racial de Perícia (Físico) para lutar debaixo d'água, usada por criaturas aquáticas como Gouras e Sekbetes. Requer Velocidade Base de Nado.",
+   "campos": {
+    "Como funciona": [
+     "Em combate normal não há teste; em situação de controle maior, teste contra o total na técnica",
+     "Dificuldade Fácil com correnteza moderada, Média com correnteza forte, Difícil sob ataque de múltiplos oponentes",
+     "Falha: não ataca na rodada",
+     "Outras técnicas combinadas devem ter nível maior ou igual",
+     "Sem nível, em situações fora do normal o teste é feito na coluna -7"
+    ],
+    "Aprimoramento": "Aprimorados não precisam fazer testes.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    54,
+    55
+   ]
+  },
+  {
+   "nome": "Combate com Escudo",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Proteção (Força) para usar o escudo com mais eficácia, atacando com ele e defendendo-se de ataques não mágicos sem depender da absorção do escudo.",
+   "campos": {
+    "Como funciona": [
+     "Atacar: método convencional, com total na técnica igual ao total na arma, usando os valores da tabela de escudos",
+     "Defender: anuncia-se no início da rodada e só se pode fazer ações de movimento; rola-se o total na técnica simulando um ataque, o resultado é duplicado e compara-se com a tabela para ver quanto dano é reduzido",
+     "Ao bloquear em corpo a corpo, pode revidar imediatamente usando Combate com Escudo",
+     "Ataques críticos (Cinza) só são absorvidos se o usuário também obtiver Cinza",
+     "Se perceber o ataque fora de combate, não precisa anunciar"
+    ],
+    "Valores": [
+     "Escudo Pequeno: Força mínima -1; Escudo Médio: 0; Escudo Grande: 1 (tabela de danos por percentual embaralhada)"
+    ],
+    "Aprimoramento": "A Defesa Base do escudo dobra (Escudo Médio +1 passa a +2).",
+    "Especialização": "Academia dos Guardas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Confundir Oponentes",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Suporte (Carisma) do trapaceiro: no lugar do ataque, faz truques de fala e gesto para enganar um ou mais oponentes. Requer Enganar 5.",
+   "campos": {
+    "Como funciona": [
+     "Exemplos: gritar 'Cuidado!', fingir render-se, fingir ter aliados escondidos",
+     "Se um oponente percebe a enganação, a técnica não funciona mais com ele e ele pode alertar os aliados",
+     "Rolagem: Verde = provoca dois inimigos contra si e cinco percebem; Branco = nenhum confundido e três percebem; Amarelo = um adversário perde a iniciativa; Laranja = dois; Vermelho = três; Azul = um adversário ataca um dos próprios aliados; Cinza = todos que veem e ouvem se rendem ou fogem, a critério do mestre"
+    ],
+    "Aprimoramento": "Aumenta em um nível o resultado da rolagem.",
+    "Especialização": "Guilda dos Trapaceiros",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    55,
+    56
+   ]
+  },
+  {
+   "nome": "Contra-Ataque",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Precisão (Agilidade) em que o combatente aproveita as brechas do oponente para contra-atacar.",
+   "campos": {
+    "Como funciona": "Se um oponente obtém Branco (Rotineiro) ou Verde (Falha) contra o combatente, este soma seu total na técnica como bônus de coluna ao próximo ataque contra o oponente, até o próximo ataque ou o fim da próxima rodada. Possui Intermitência.",
+    "Aprimoramento": "Pode ser usada após outras manobras ou técnicas defensivas que levaram o oponente a Verde, Branco ou que reduziram todo o dano.",
+    "Especialização": "Academia dos Guardas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Defletir Ataque",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Ataque (Percepção) que usa o movimento do oponente e da própria postura para desviar um golpe corpo a corpo para outro alvo.",
+   "campos": {
+    "Como funciona": [
+     "Anuncia-se no início da rodada, em conjunto com técnica defensiva que use arma ou escudo; só ações de movimento",
+     "Ao receber o golpe, teste de resistência com FD igual ao total na técnica contra FA igual ao total na arma do adversário",
+     "Sucesso: redireciona o ataque a alvo à escolha dentro do alcance, com efetividade -25%, nunca o próprio atacante (pode ser um ser ou uma construção)",
+     "Falha: usa a técnica de apoio para se defender",
+     "Só funciona corpo a corpo; não vale contra armas arremessadas, flechas ou virotes"
+    ],
+    "Aprimoramento": "Um terço do total na técnica é somado à FD.",
+    "Especialização": "Academia dos Duelistas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    56,
+    57
+   ]
+  },
+  {
+   "nome": "Desarmar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Perícia (Força): ataque dirigido à arma ou escudo do oponente para que ele o solte. Só pode ser usada contra oponente sem EH.",
+   "campos": {
+    "Como funciona": [
+     "Anuncia-se no início da rodada abdicando dos ataques; rola-se o total na técnica",
+     "O oponente deve fazer teste de Força com resultado de nível superior ao do desarmar; se falhar, a arma ou escudo cai a 3 m",
+     "Em vez de Força, o oponente pode usar Malabarismo",
+     "Tratado como teste de habilidade: acima da coluna 20 fazem-se mais rolagens (uma a cada 20 colunas e uma para o resto) e usa-se a melhor",
+     "Possui Imperícia"
+    ],
+    "Aprimoramento": "Pode ser usada em oponentes com EH, desde que o dano seja de pelo menos 100% na EH ou direto na EF.",
+    "Especialização": "Academia dos Guardas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    57,
+    58
+   ]
+  },
+  {
+   "nome": "Desviar",
+   "tipo": "regra",
+   "aliases": [
+    "Desviar (técnica)"
+   ],
+   "resumo": "Técnica de Proteção (Agilidade) que usa a arma própria para desviar a trajetória do golpe do adversário.",
+   "campos": {
+    "Como funciona": [
+     "Anuncia-se no início da rodada; só ações de movimento",
+     "Ao receber o ataque, rola-se o total na técnica simulando um ataque; a porcentagem obtida reduz a porcentagem do ataque do oponente",
+     "Se desvia por completo, o adversário faz teste Fácil de Agilidade para não ser desarmado; resultado Cinza desarma imediatamente",
+     "Ataque Cinza (Crítico) só é defendido com Cinza",
+     "Possui Ignorar a Iniciativa"
+    ],
+    "Especialização": "Lista Básica; também citada na Academia dos Duelistas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Duelar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Postura (Percepção) que isola o duelista de outros adversários enquanto pressiona o alvo, só usável em corpo a corpo.",
+   "campos": {
+    "Como funciona": "Rola-se o total para ver quantos adversários conseguem atacar o usuário: Verde = falha e todos ganham +3 colunas contra ele; Branco = todos atacam; Amarelo = 4; Laranja = 3; Vermelho = 2; Azul = 1; Cinza = nenhum. O alvo escolhido tem defesa e técnicas defensivas reduzidas em valor igual ao atributo usado.",
+    "Aprimoramento": "Reduz em um nível a efetividade de qualquer técnica defensiva do alvo.",
+    "Especialização": "Academia dos Duelistas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    58,
+    59
+   ]
+  },
+  {
+   "nome": "Explorar Ponto Fraco",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Precisão (Percepção) em que o combatente estuda um oponente por uma rodada para achar falhas na armadura ou postura.",
+   "campos": {
+    "Como funciona": "Requer teste de Usar os Sentidos (Médio com boa iluminação, Muito Difícil sem, Impossível no escuro). Se passa, usa 1/3 do total na técnica (arredondado para cima) como bônus nas colunas dos ataques contra o oponente nas rodadas seguintes.",
+    "Aprimoramento": "Segunda chance no teste de Usar os Sentidos.",
+    "Especialização": "Academia dos Duelistas e Guilda dos Caçadores de Recompensa",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    59
+   ]
+  },
+  {
+   "nome": "Golpe Sujo",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Agressão (Intelecto): em vez de dano, o golpe aplica penalidades. Quem a usa pode ser considerado desonrado. Possui Imperícia. Oponentes imunes a dor não sofrem os efeitos.",
+   "campos": {
+    "Como funciona": "Anuncia-se qual golpe; se acerta direta ou indiretamente a EF, aplica o efeito. Penalidades do mesmo golpe não se acumulam (exceto joelho e cotovelo).",
+    "Valores": [
+     "Costelas ou Rins: RF contra FA = total na técnica; se falha, um nível de penalidade em ações físicas por 4 rodadas",
+     "Joelho ou Perfurar o Pé: metade da movimentação por 4 rodadas; dois golpes nos dois joelhos impedem de mover-se e exigem RF ou cair",
+     "Cotovelo: -3 nas ações com o braço por 4 rodadas (uma vez em cada braço)",
+     "Dedada ou Beliscão Indecente: -2 nos ataques pelo resto do combate; impossível com o oponente em movimento",
+     "Dedada nos Olhos: cego por 5 minutos (RF para evitar; crítico cega permanentemente)",
+     "Jogar Areia: cega totalmente na próxima rodada e parcialmente nas duas seguintes",
+     "Virilha ou Mamas: parcialmente paralisado por uma rodada (RF para evitar mais três)",
+     "Ouvido: RF ou tonto, -5 em todas as ações por uma rodada; zumbido dá um nível a mais de dificuldade para escutar por 2 minutos",
+     "Puxar Cabelo ou Barba: imobiliza parcialmente; teste Fácil de Escapar",
+     "Rasteira: oponente em pé, bípede e até duas vezes o tamanho do combatente; se acerta, cai"
+    ],
+    "Aprimoramento": "FA e colunas na técnica aumentam em +2.",
+    "Especialização": "Guilda dos Trapaceiros",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    59,
+    60
+   ]
+  },
+  {
+   "nome": "Guarda Alta",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Postura (Percepção) de quem está sempre alerta: reduz a gravidade de golpes críticos recebidos.",
+   "campos": {
+    "Como funciona": "Se não surpreendido, ao sofrer crítico o personagem subtrai o total da técnica da coluna de resolução usada para o efeito/dano na tabela de críticos. Sem EH, o dano sofrido é 100% independentemente da rolagem. Permite somar a absorção do escudo à EF mesmo contra críticos.",
+    "Aprimoramento": "Funciona parcialmente se surpreendido (subtrai metade do total).",
+    "Especialização": "Academia dos Guardas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    60
+   ]
+  },
+  {
+   "nome": "Guardar Posição",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Precisão (Agilidade) em que o combatente guarda uma área pronto para atacar quem entrar em seu alcance. Requer Combate com Escudo e Contra-ataque.",
+   "campos": {
+    "Como funciona": "No início da rodada avisa-se; o combatente não se move exceto para defender. Se atacar oponente que se aproximou corpo a corpo, soma o total na técnica aos ataques; o número de ataques por rodada não muda.",
+    "Aprimoramento": "Um ataque extra com o escudo ao usar a técnica.",
+    "Especialização": "Academia dos Guardas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    60,
+    61
+   ]
+  },
+  {
+   "nome": "Heroísmo",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Suporte (Físico) para recuperar parte da EH perdida em combate, ao custo de grande exaustão.",
+   "campos": {
+    "Como funciona": [
+     "Anuncia-se; o guerreiro não pode mover-se mais que metade da VB, correr, atacar nem receber dano na EF ou o dano máximo possível do adversário na rodada",
+     "No fim da rodada rola-se o total: EH recuperada = % da rolagem x EH perdida ÷ 100 (limitada à EH que tinha no início do combate)",
+     "Cada novo uso após sucesso reduz a eficácia em 20% cumulativos",
+     "Limite diário igual ao Físico (ou 5 vezes se Físico 5 ou mais); só uma vez por combate; só se o total for igual ou maior que o estágio",
+     "Recupera-se com um dia de descanso leve ou uma noite de sono (cerca de 6 horas)"
+    ],
+    "Valores": [
+     "Verde: falha, nauseado (-3 colunas por 5 rodadas)",
+     "Branco: impossível usar na rodada",
+     "Amarelo: recupera 10% da EH perdida",
+     "Laranja: 25%",
+     "Vermelho: 40%",
+     "Azul: 55%",
+     "Cinza: 75%"
+    ],
+    "Aprimoramento": "+5% cumulativo nos resultados funcionais a cada nível ímpar, até o Cinza chegar a 100%.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    61,
+    62
+   ]
+  },
+  {
+   "nome": "Imobilizar",
+   "tipo": "regra",
+   "aliases": [
+    "Imobilizar (técnica)"
+   ],
+   "resumo": "Técnica de Perícia (Força) para manter um oponente imobilizado com mais segurança, aplicada à segunda etapa da imobilização.",
+   "campos": {
+    "Como funciona": "Ao imobilizar, rola-se o total na técnica para ganhar bônus enquanto durar a imobilização, na FA contra testes para se soltar e nas colunas de ataque contra o imobilizado.",
+    "Valores": [
+     "Verde e Branco: não conseguiu",
+     "Amarelo +1; Laranja +2; Vermelho +3; Azul +4; Cinza +5"
+    ],
+    "Aprimoramento": "+1 nível no resultado.",
+    "Especialização": "Academia dos Guardas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Incapacitar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Agressão (Percepção) que troca o dano na EF por tentar incapacitar ou deixar inconsciente o oponente. Possui Imperícia e Intermitência.",
+   "campos": {
+    "Como funciona": "Anuncia-se no início da rodada; se o ataque causaria dano na EF, descarta-se o dano e rola-se o total na técnica; pode escolher efeito igual ou menor ao máximo atingido.",
+    "Valores": [
+     "Verde: falha, penalidade de 1/4 do total na iniciativa por 3 rodadas",
+     "Branco: nada",
+     "Amarelo: oponente desconcertado, mesma penalidade na iniciativa",
+     "Laranja: penalidade de 1/4 do total em todas as colunas por 3 rodadas (Resistência à Dor anula)",
+     "Vermelho: golpe na perna ou asa reduz a movimentação em 50% por 3 rodadas (dois golpes: VB 1; em voo, perde altitude)",
+     "Azul: braço com penalidade de 1/4 por 3 rodadas",
+     "Cinza: golpe na cabeça atordoa por uma rodada, ainda pode usar a EH"
+    ],
+    "Aprimoramento": "Descarta só metade do dano; a outra metade é aplicada normalmente.",
+    "Especialização": "Academia dos Guardas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    62,
+    63
+   ]
+  },
+  {
+   "nome": "Inibir Ataque",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Proteção (Percepção) que cria uma zona de segurança contra um único alvo, anulando os golpes dele que não atinjam certa porcentagem.",
+   "campos": {
+    "Como funciona": "Escolhe-se um alvo; se o ataque acerta, até a próxima rodada qualquer golpe do adversário que não alcance a porcentagem do acerto (ou um nível inferior) não causa dano. Possui Intermitência. Só pode ser usada se o total for igual ao estágio.",
+    "Aprimoramento": "O adversário só acerta com porcentagem igual ou superior.",
+    "Especialização": "Academia dos Duelistas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    63
+   ]
+  },
+  {
+   "nome": "Intimidar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Suporte (Carisma): a presença ameaçadora do combatente abala a confiança do adversário antes ou no início da luta.",
+   "campos": {
+    "Como funciona": [
+     "Teste de Resistência: FA = total na técnica; FD = Moral do alvo (para jogadores, Estágio + Carisma)",
+     "Cada adversário é testado, mas só uma vez por combate",
+     "Falha: perde EH igual ao total na técnica, atrasa a primeira ação e sofre -4 na iniciativa e na moral",
+     "Alvos sem mente ou imunes a medo ou covardia não sofrem; quem resiste fica imune até o usuário vencê-lo em combate"
+    ],
+    "Aprimoramento": "Efeito dobrado e iniciativa automática contra os intimidados.",
+    "Especialização": "Guilda dos Caçadores de Recompensa",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Leitura da Batalha",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Suporte (Percepção) que anula completamente uma técnica usada por um adversário, desde que o total dela seja igual ou menor ao total na Leitura da Batalha.",
+   "campos": {
+    "Como funciona": "Só uma técnica por adversário por vez (pode ser trocada a cada início de rodada), já usada por ele neste combate; o número de alvos é um terço do total, arredondado para baixo; não impede o adversário de usar a técnica contra outros alvos.",
+    "Valores": [
+     "Técnicas não anuláveis: Ambidestria, Animosidade, Aprimorar, Combate Montado, Combate Não Letal, Concentração, Dano Agravado, Disparo Rápido, Flechadas Múltiplas, Força Interior, Fúria, Golpe Duplo, Heroísmo, Intimidar, Luta às Cegas, Remover Debilitação, Resistência à Dor, Resistência Extrema, Retalhar, Ricochetear e Sangramento"
+    ],
+    "Aprimoramento": "Soma um quinto do total na técnica a ela mesma.",
+    "Especialização": "Academia dos Duelistas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    64,
+    65
+   ]
+  },
+  {
+   "nome": "Ocupar Espaço",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Proteção (Físico) em que o guarda barra a passagem com escudo e lança ou arma pesada, ocupando mais espaço.",
+   "campos": {
+    "Como funciona": "Requer escudo e lança ou arma pesada. O guarda não se move mais de 2 m na rodada, e passa a ocupar 2 m adicionais para cada lado; oponentes na área sofrem penalidades de lugares apertados, o guarda não; o terreno é difícil para adversários, com penalidade igual à metade do nível na técnica.",
+    "Aprimoramento": "Mais 2 m de cada lado.",
+    "Especialização": "Academia dos Guardas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Recuo estratégico",
+   "tipo": "regra",
+   "aliases": [
+    "Recuo Estratégico"
+   ],
+   "resumo": "Técnica de Suporte (Percepção) que cobre a fuga de aliados sem lhes causar desvantagem nem dar bônus ao ataque oportuno do inimigo.",
+   "campos": {
+    "Como funciona": "O combatente só defende; aliados beneficiados só podem fugir até a próxima rodada do protetor; o protetor foge depois que todos fugirem ou na ação da próxima rodada.",
+    "Valores": [
+     "Verde: nenhuma fuga coberta",
+     "Branco: não usa",
+     "Amarelo: 1 aliado (ou ele mesmo)",
+     "Laranja: 2",
+     "Vermelho: 3",
+     "Azul: 4",
+     "Cinza: 10 aliados e a própria fuga sem desvantagem"
+    ],
+    "Aprimoramento": "Um nível a mais no resultado.",
+    "Especialização": "Academia dos Guardas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    65,
+    66
+   ]
+  },
+  {
+   "nome": "Resistência à Dor",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Perícia (Físico) que permite resistir às penalidades da dor extrema e continuar lutando com EF negativa.",
+   "campos": {
+    "Como funciona": "Para continuar de pé com EF negativa, teste no total da técnica: de 0 a -5 de EF, Amarelo (Fácil); de -6 a -10, Laranja (Médio); de -11 a -15, Vermelho (Difícil). Também permite ignorar penalidades de dor, em teste de dificuldade a critério do mestre.",
+    "Aprimoramento": "Sem penalidades de dor, sem testes, e um quinto do total vira resistência física extra.",
+    "Especialização": "Lista Básica; Academia dos Guardas e Guilda dos Caçadores de Recompensa",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Ripostar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de Perícia (Agilidade) que rebate e replica um ataque do adversário. Requer Defletir Ataque e Desviar. Não pode ser usada com armas do Grupo Pesado.",
+   "campos": {
+    "Como funciona": [
+     "Anuncia-se em conjunto com Defletir ou Desviar; só ações de movimento",
+     "Defletir: ao defletir com sucesso, rola-se o total simulando ataque; se o nível de dano supera o do adversário, causa a diferença (golpe de 75% defletido, resposta de 125%: 50%)",
+     "Desviar: se o desvio tem pelo menos um nível a mais, o dano é a diferença"
+    ],
+    "Aprimoramento": "O dano final da técnica sobe em 1 nível.",
+    "Especialização": "Academia dos Duelistas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    66,
+    67
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Acurar",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ambidestria",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Animosidade",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Aprimorar",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Combate Aéreo",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Combate Aquático",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Combate com Escudo",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Confundir Oponentes",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Contra-Ataque",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Defletir Ataque",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Desarmar",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Desviar",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Duelar",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Explorar Ponto Fraco",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Golpe Sujo",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Guarda Alta",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Guardar Posição",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Heroísmo",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Imobilizar",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Incapacitar",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Inibir Ataque",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Intimidar",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Leitura da Batalha",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ocupar Espaço",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Recuo estratégico",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Resistência à Dor",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ripostar",
+   "para": "Técnicas de Combate (Terras Selvagens)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ripostar",
+   "para": "Defletir Ataque",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ripostar",
+   "para": "Desviar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Guardar Posição",
+   "para": "Combate com Escudo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Guardar Posição",
+   "para": "Contra-Ataque",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Academia dos Duelistas",
+   "para": "Acurar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Duelistas",
+   "para": "Ambidestria",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Duelistas",
+   "para": "Animosidade",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Duelistas",
+   "para": "Defletir Ataque",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Duelistas",
+   "para": "Duelar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Duelistas",
+   "para": "Inibir Ataque",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Duelistas",
+   "para": "Leitura da Batalha",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Duelistas",
+   "para": "Ripostar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Guardas",
+   "para": "Combate com Escudo",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Guardas",
+   "para": "Contra-Ataque",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Guardas",
+   "para": "Desarmar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Guardas",
+   "para": "Guarda Alta",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Guardas",
+   "para": "Guardar Posição",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Guardas",
+   "para": "Imobilizar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Guardas",
+   "para": "Incapacitar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Guardas",
+   "para": "Ocupar Espaço",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Guardas",
+   "para": "Recuo estratégico",
+   "tipo": "usa"
+  },
+  {
+   "de": "Guilda dos Trapaceiros",
+   "para": "Confundir Oponentes",
+   "tipo": "usa"
+  },
+  {
+   "de": "Guilda dos Trapaceiros",
+   "para": "Golpe Sujo",
+   "tipo": "usa"
+  },
+  {
+   "de": "Guilda dos Caçadores de Recompensa",
+   "para": "Intimidar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Guilda dos Caçadores de Recompensa",
+   "para": "Explorar Ponto Fraco",
+   "tipo": "usa"
+  },
+  {
+   "de": "Napóis",
+   "para": "Combate Aéreo",
+   "tipo": "usa"
+  },
+  {
+   "de": "Goura",
+   "para": "Combate Aquático",
+   "tipo": "usa"
+  },
+  {
+   "de": "Sekbete",
+   "para": "Combate Aquático",
+   "tipo": "usa"
+  }
+ ]
+}

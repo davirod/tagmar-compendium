@@ -1,0 +1,779 @@
+{
+ "livro": "036",
+ "paginas": [
+  6,
+  62
+ ],
+ "entidades": [
+  {
+   "nome": "Ancom",
+   "tipo": "divindade",
+   "aliases": [
+    "Mocna",
+    "O Selvagem",
+    "demônio-lobo"
+   ],
+   "resumo": "Divindade supostamente adorada desde a fundação de Anganom, representada por uma estátua de sete metros: ser de tronco e quatro braços de homem, cabeça e pernas de lobo, olhar feroz e dentes afiados, com uma grande espada de metal de cabo dourado na mão inferior esquerda. Nenhum sacerdote ou bardo ouviu falar dele e não há referência histórica a uma divindade assim.",
+   "campos": {
+    "Domínios": "Lobos e licantropia (segundo o culto)",
+    "Símbolo": "Broche dourado com sua imagem, dado aos vencedores da justa",
+    "Alinhamento": "Maligno",
+    "Seguidores": "A população de Anganom e o prefeito Taurkam",
+    "Segredo": "Ancom é nome falso do demônio-lobo Mocna, um dos treze príncipes-demônios, quase esquecido em Tagmar e adorado apenas pela Seita. Corrompeu alguns tessaldarianos e aprisionou suas almas na estátua da Arena para criar os haalins a partir de humanos. Perdeu o poder quando os cultos demonistas foram eliminados e a Arena foi seu único contato com o mundo, até que Turak a descobriu. Na Lua Negra transforma os haalins em maiores. Os tessaldarianos o abominam. Se a estátua cair, seus seguidores menores voltam a ser humanos"
+   },
+   "paginas": [
+    31,
+    58,
+    59
+   ]
+  },
+  {
+   "nome": "Cambu",
+   "tipo": "divindade",
+   "resumo": "Divindade com templos em Anganom e nas montanhas e sacerdotes como Neldor. Segundo Iauranc, Anganom seria uma cidade devota de Cambu, o que não é verdade.",
+   "campos": {
+    "Seguidores": "Neldor e seus irmãos sacerdotes"
+   },
+   "paginas": [
+    11,
+    26,
+    36
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "resumo": "Divindade guerreira ligada à criação de armas, cujo povo teve um templo roubado: foi com seu conhecimento que se forjou o punhal de Blator e dele partiu a estatueta de cerâmica que o continha. Chatarr o invoca no Torneio.",
+   "campos": {
+    "Seguidores": "Chatarr; o povo do Templo de Blator"
+   },
+   "paginas": [
+    12,
+    55,
+    61
+   ]
+  },
+  {
+   "nome": "Crisagom",
+   "tipo": "divindade",
+   "resumo": "Divindade cujos sacerdotes recolhem e curam feridos de guerra e prezam a honra. Mendagor Hirandi e Iriana lhe são devotos, e uma cidade devota sua guerreou contra outra devota de Crezir.",
+   "campos": {
+    "Seguidores": "Ordem de Crisagom"
+   },
+   "paginas": [
+    54,
+    55,
+    61
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "resumo": "Divindade cultuada numa cidade que guerreou contra a devota de Crisagom nos anos nevoentos do Segundo Ciclo. É o deus de Bramur.",
+   "campos": {
+    "Seguidores": "Bramur"
+   },
+   "paginas": [
+    61,
+    63
+   ]
+  },
+  {
+   "nome": "Selimon",
+   "tipo": "divindade",
+   "resumo": "Divindade que apaziguou Crisagom e Crezir quando suas cidades guerreavam e depois ensinou um encanto a um sacerdote seu para limitar o punhal de Blator. É o deus de Filemom Arlatus, que o serve como guerreiro de coração puro.",
+   "campos": {
+    "Seguidores": "Filemom Arlatus"
+   },
+   "paginas": [
+    54,
+    61
+   ]
+  },
+  {
+   "nome": "Plandis",
+   "tipo": "divindade",
+   "resumo": "Deus da loucura, cujo sacerdote criou o medalhão de má sorte de Bantor Cicatriz para espalhar a confusão.",
+   "campos": {
+    "Domínios": "Loucura"
+   },
+   "paginas": [
+    61
+   ]
+  },
+  {
+   "nome": "Lena",
+   "tipo": "divindade",
+   "resumo": "Deusa cujos três fios de cabelo foram postos em torno do pescoço do dragão Goranca, como maldição, para anular quase todo o seu poder e obrigá-lo a viver entre paredes de pedra.",
+   "campos": {
+    "Nota": "Nenhum objeto conhecido corta seus fios, exceto o punhal de Blator"
+   },
+   "paginas": [
+    59,
+    61
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "resumo": "Terrível organização demonista contra a qual Tagmar travou uma grande guerra. Adorava demônios como Mocna e destruiu o Templo de Blator por meio de uma horda demoníaca; Iauranc (o verdadeiro) já foi envolvido com ela.",
+   "campos": {
+    "Objetivo": "Servir e espalhar demônios",
+    "Nota": "Seus cultos foram eliminados com a expulsão dos demônios"
+   },
+   "paginas": [
+    55,
+    58,
+    61
+   ]
+  },
+  {
+   "nome": "O Mais Sábio",
+   "tipo": "personagem",
+   "resumo": "Figura cujo surgimento coincidiu com a expulsão dos demônios e a eliminação dos cultos demonistas em Tagmar; o texto não o descreve.",
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Guerra contra a Seita",
+   "tipo": "evento",
+   "resumo": "Grande conflito de Tagmar contra a Seita e seus demônios, ao fim do qual os cultos demonistas, adoradores e templos foram destruídos. O texto o cita como o maior desafio que Tagmar já enfrentou.",
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Batalha entre Deuses e Titãs",
+   "tipo": "evento",
+   "resumo": "Antiga batalha na qual deuses e titãs buscaram aliados entre os dragões; Goranca, que não escolheu lado, tentou dominar os céus ao final e foi derrubado pelos deuses aliados.",
+   "campos": {
+    "Quando": "Tempo das mais antigas lendas de Tagmar",
+    "Consequências": "Goranca foi lançado do céu e amaldiçoado com os fios de Lena"
+   },
+   "paginas": [
+    59
+   ]
+  },
+  {
+   "nome": "Exército dos Zumbis",
+   "tipo": "evento",
+   "resumo": "Exército de mortos-vivos que aterrorizou as florestas de Ludgrim há três anos e foi eliminado, em parte, por Filemom Arlatus.",
+   "campos": {
+    "Quando": "Há três anos",
+    "Onde": "Florestas de Ludgrim"
+   },
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "nome": "Milícia da Guarda de Anganom",
+   "tipo": "organizacao",
+   "resumo": "Guarda de Anganom, composta de milícias de 10 soldados liderados por um tenente, patrulhando a cidade e convocando reforços com rapidez. Os soldados não são lutadores excepcionais; há ainda um capitão que comanda vinte guardas. Aplica o toque de recolher às 20:00, escolta quem desrespeita as regras e apreende armas à vista.",
+   "campos": {
+    "Sede": "Quartel da guarda de Anganom",
+    "Líder": "Capitão da guarda",
+    "Membros": "Soldados (estágio 6, defesa P4(P1), EF 36), tenentes (estágio 9, P5(P2), EF 41)",
+    "Objetivo": "Manter a ordem; na verdade protegem a cidade e o culto de Ancom"
+   },
+   "paginas": [
+    15,
+    38,
+    62
+   ]
+  },
+  {
+   "nome": "Ordem de Crisagom",
+   "tipo": "organizacao",
+   "resumo": "Ordem de sacerdotes de Crisagom que vivem em reclusão e recolhem devotos feridos nos campos de batalha para enterrá-los ou tratá-los. Mendagor foi curado e consagrado por ela.",
+   "campos": {
+    "Doutrina": "Caminho da honra"
+   },
+   "paginas": [
+    54,
+    66
+   ]
+  },
+  {
+   "nome": "Garaijobal",
+   "tipo": "organizacao",
+   "resumo": "Linhagem de nobres assassinos tessaldarianos devotados à caça de licantropos renegados. Fedrog é um deles.",
+   "campos": {
+    "Objetivo": "Livrar o mundo dos renegados e flagelos semelhantes"
+   },
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Guerreiras do Muro",
+   "tipo": "povo",
+   "resumo": "Aldeia só de mulheres no topo de uma montanha escarpada no Muro, vista por muitos como uma ordem monástica. As guerreiras fazem voto de silêncio para poderem se aventurar em Tagmar e são famosas pela perícia em combate. Nenhum homem voltou de lá.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Muro, no sul de Tagmar",
+    "Costumes": "Voto de silêncio; comunicam-se por gestos"
+   },
+   "paginas": [
+    23,
+    57
+   ]
+  },
+  {
+   "nome": "Equipe de Bramur",
+   "tipo": "organizacao",
+   "resumo": "Grupo de guerreiros do bárbaro Bramur, com um arqueiro e dois lutadores de combate corporal, mais Bramur. Deixa rastros de antipatias onde passa e se retira quando Bramur cai.",
+   "campos": {
+    "Líder": "Bramur",
+    "Membros": [
+     "Arqueiro",
+     "Dois lutadores"
+    ]
+   },
+   "paginas": [
+    19,
+    55
+   ]
+  },
+  {
+   "nome": "Grupo de Alexis",
+   "tipo": "organizacao",
+   "resumo": "Seis jovens cavaleiros de cerca de vinte e cinco anos, liderados por Alexis, que chegam a Iauranc antes dos jogadores. Zombam de Bantor.",
+   "campos": {
+    "Líder": "Alexis",
+    "Defesa": "Estágio 6, P4(P1), EF 36"
+   },
+   "paginas": [
+    7,
+    8
+   ]
+  },
+  {
+   "nome": "Tessaldariano",
+   "tipo": "raca",
+   "aliases": [
+    "Licantropo tessaldariano",
+    "Tessaldarianos"
+   ],
+   "resumo": "Raça de licantropos verdadeiros, antiga linhagem que existe há tempos em Tagmar, de grandes lobos negros racionais. A descrição completa está no Livro de Criaturas. Odeiam Mocna e perseguem os renegados.",
+   "campos": {
+    "Aparência": "Grandes lobos negros com movimentos racionais",
+    "Onde vive": "Tagmar; passam a ter base em Anganom depois da aventura",
+    "Temperamento": "Honrado e vingativo",
+    "Aliados": "Fedrog e os seus"
+   },
+   "paginas": [
+    45,
+    56,
+    60
+   ]
+  },
+  {
+   "nome": "Haalin",
+   "tipo": "criatura",
+   "aliases": [
+    "Haalins",
+    "Haalin menor",
+    "Haalin maior",
+    "semi-licantropo"
+   ],
+   "resumo": "Licantropo semi-humano que anda em dois pés, com presas e garras de lobo e pelo castanho, mantendo traços humanos e a altura de sua forma humana. É mais fraco que o licantropo verdadeiro e não tem regeneração. Em sua versão final, o haalin maior, é muito mais poderoso e feroz.",
+   "campos": {
+    "Categoria": "Licantropos (semi-licantropos)",
+    "Estágio": "Menor: 5; maior: 7",
+    "Aparência": "Pelo castanho, feições animais; o maior de Taurkam tem quase 3 metros",
+    "Comportamento": "Tendem à selvageria e a se tornar bestas sedentas de sangue",
+    "Ataques": [
+     "Garras",
+     "Mordida",
+     "Maça (haalins maiores, exceto Taurkam)"
+    ],
+    "Magias e poderes especiais": [
+     "Escuridão 3 (haalins menores, para fugir)",
+     "Maiores: quem for ferido e for de raça civilizada faz resistência à magia de força de ataque 10 ou se torna haalin na próxima lua cheia"
+    ],
+    "Pontos fracos": [
+     "Menos poderosos que os licantropos verdadeiros",
+     "Sem regeneração",
+     "Os menores voltam a ser humanos se a estátua de Ancom for destruída; os maiores continuam lutando até morrer"
+    ],
+    "Variantes": [
+     "Haalin menor (estágio 5): estágio inicial dos moradores de Anganom",
+     "Haalin maior (estágio 7): forma final"
+    ],
+    "Segredo": "São criados por Mocna a partir de humanos que entregam a alma a ele; toda Anganom é de haalins. Na Lua Negra os menores viram maiores e poderiam espalhar a praga por Tagmar",
+    "Nota": "Os números de defesa e EF na tabela de combate (página 62) estão embaralhados e não foram associados com segurança"
+   },
+   "paginas": [
+    58,
+    59,
+    62
+   ]
+  },
+  {
+   "nome": "Feral",
+   "tipo": "criatura",
+   "resumo": "Criatura que ruge e vive em tocas; um grupo de cinco ferais faz do templo de Cambu abandonado em Anganom sua toca. Sem relação com os haalins.",
+   "campos": {
+    "Estágio": "6",
+    "Defesa": "L4",
+    "Energia física (EF)": "32",
+    "Comportamento": "Ataca imediatamente quem sai do templo",
+    "Nota": "O texto não descreve a criatura"
+   },
+   "paginas": [
+    28,
+    62
+   ]
+  },
+  {
+   "nome": "Dragonete",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragonete (ilusão)"
+   ],
+   "resumo": "Criatura ilusória conjurada por Iauranc na prova do Solar de Pedra: dragonete com olhos malignos e baba incandescente, que luta como um monstro real mas cujo dano é ilusório.",
+   "campos": {
+    "Estágio": "10",
+    "Defesa": "M2",
+    "Energia física (EF)": "108",
+    "Ataques": [
+     "Cauda",
+     "Garras",
+     "Mordida"
+    ],
+    "Segredo": "É ilusão; quem perde toda a EF cai, mas ao final desaparece sem ferimentos"
+   },
+   "paginas": [
+    10,
+    11,
+    62
+   ]
+  },
+  {
+   "nome": "Urso Polar",
+   "tipo": "criatura",
+   "resumo": "Urso branco usado como montaria de combate por Bramur, com armadura cravejada de espinhos e elmo aberto de aço polido.",
+   "campos": {
+    "Comportamento": "Treinado para combate, com singular empatia com Bramur"
+   },
+   "paginas": [
+    32,
+    55
+   ]
+  },
+  {
+   "nome": "Salteador",
+   "tipo": "criatura",
+   "resumo": "Bandido de estrada armado com porrete que ataca viajantes em Eredra; o número é o dobro do dos jogadores, com um líder de espada.",
+   "campos": {
+    "Categoria": "Humanos (PDM)",
+    "Estágio": "3",
+    "Defesa": "M3(M1)",
+    "Energia física (EF)": "26",
+    "Comportamento": "Fogem quando metade cai"
+   },
+   "paginas": [
+    13,
+    14,
+    62
+   ]
+  },
+  {
+   "nome": "Mercenário",
+   "tipo": "criatura",
+   "aliases": [
+    "Mercenário líder"
+   ],
+   "resumo": "Guerreiro de preto a cavalo que tenta tomar à força a carta de Bantor; há um líder. Fogem ao serem feridos.",
+   "campos": {
+    "Categoria": "Humanos (PDM)",
+    "Estágio": "4 (líder 7)",
+    "Defesa": "M4(M2) (líder M5(M2))",
+    "Energia física (EF)": "31 (líder 32)",
+    "Ataques": [
+     "Espada"
+    ]
+   },
+   "paginas": [
+    6,
+    62
+   ]
+  },
+  {
+   "nome": "Soldado da Milícia",
+   "tipo": "criatura",
+   "aliases": [
+    "Guarda de Anganom",
+    "Tenente da Milícia"
+   ],
+   "resumo": "Soldado da guarda de Anganom, de milícia de dez homens liderados por um tenente.",
+   "campos": {
+    "Categoria": "Humanos (PDM)",
+    "Estágio": "6 (tenente 9)",
+    "Defesa": "P4(P1) (tenente P5(P2))",
+    "Energia física (EF)": "36 (tenente 41)",
+    "Ataques": [
+     "Espada"
+    ]
+   },
+   "paginas": [
+    15,
+    62
+   ]
+  },
+  {
+   "nome": "Servo de Iauranc",
+   "tipo": "criatura",
+   "resumo": "Servo silencioso do Solar de Pedra, sob controle mental de Goranca, que recebe e acompanha os visitantes. Ao verem o punhal de Blator, atacam com punhais num transe assassino, gritando em língua desconhecida.",
+   "campos": {
+    "Categoria": "Humanos (PDM)",
+    "Estágio": "3",
+    "Defesa": "L2(L0)",
+    "Energia física (EF)": "17",
+    "Ataques": [
+     "Punhal"
+    ]
+   },
+   "paginas": [
+    10,
+    48,
+    62
+   ]
+  },
+  {
+   "nome": "Lanta",
+   "tipo": "conceito",
+   "resumo": "Língua escrita em que está a inscrição \"Sorte\" do anel da biblioteca; pequeninos a reconhecem.",
+   "paginas": [
+    30
+   ]
+  },
+  {
+   "nome": "Malês",
+   "tipo": "conceito",
+   "resumo": "Língua da inscrição \"Guarda o que te foi confiado\" no pedestal da armadura da biblioteca de Anganom.",
+   "paginas": [
+    30
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Ancom",
+   "para": "Tessaldariano",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ancom",
+   "para": "Haalin",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ancom",
+   "para": "Arena de Pedra de Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Haalin",
+   "para": "Anganom",
+   "tipo": "habita"
+  },
+  {
+   "de": "Haalin",
+   "para": "Ancom",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Haalin",
+   "para": "Tessaldariano",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tessaldariano",
+   "para": "Anganom",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tessaldariano",
+   "para": "Haalin",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Feral",
+   "para": "Templo de Cambu em Anganom",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dragonete",
+   "para": "Iauranc",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Dragonete",
+   "para": "Solar de Pedra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Urso Polar",
+   "para": "Bramur",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Salteador",
+   "para": "Eredra",
+   "tipo": "habita"
+  },
+  {
+   "de": "Soldado da Milícia",
+   "para": "Milícia da Guarda de Anganom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Milícia da Guarda de Anganom",
+   "para": "Anganom",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Milícia da Guarda de Anganom",
+   "para": "Taurkam",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Servo de Iauranc",
+   "para": "Goranca",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Servo de Iauranc",
+   "para": "Solar de Pedra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Crisagom",
+   "para": "Ordem de Crisagom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Plandis",
+   "para": "Medalhão de Bantor Cicatriz",
+   "tipo": "criou"
+  },
+  {
+   "de": "Blator",
+   "para": "Templo de Blator",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Punhal de Blator",
+   "tipo": "criou"
+  },
+  {
+   "de": "Blator",
+   "para": "Estatueta de Blator",
+   "tipo": "criou"
+  },
+  {
+   "de": "Cambu",
+   "para": "Templo de Cambu em Anganom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Cambu",
+   "para": "Templo Sagrado de Cambu",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Seita",
+   "para": "Ancom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "O Mais Sábio",
+   "para": "Guerra contra a Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Goranca",
+   "para": "Batalha entre Deuses e Titãs",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Seita",
+   "para": "Guerra contra a Seita",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Exército dos Zumbis",
+   "para": "Ludgrim",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Guerreiras do Muro",
+   "para": "Muro",
+   "tipo": "habita"
+  },
+  {
+   "de": "Grupo de Alexis",
+   "para": "Iauranc",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Garaijobal",
+   "para": "Tessaldariano",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ancom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Cambu",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Blator",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Crisagom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Crezir",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Selimon",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Plandis",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Lena",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Seita",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "O Mais Sábio",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Guerra contra a Seita",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Batalha entre Deuses e Titãs",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Exército dos Zumbis",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Milícia da Guarda de Anganom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ordem de Crisagom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Garaijobal",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Guerreiras do Muro",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Equipe de Bramur",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Grupo de Alexis",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Tessaldariano",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Haalin",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Feral",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Dragonete",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Urso Polar",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Salteador",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Mercenário",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Soldado da Milícia",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Servo de Iauranc",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Lanta",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Malês",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  }
+ ]
+}

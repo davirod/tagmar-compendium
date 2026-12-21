@@ -1,0 +1,877 @@
+{
+ "livro": "013",
+ "paginas": [
+  1,
+  57
+ ],
+ "entidades": [
+  {
+   "nome": "Iaquim Cibac",
+   "tipo": "personagem",
+   "resumo": "Cronista e catalogador de eras de 66 anos que, em 1500 D.C., escreve em um sepulcro o romance da lenda de Elira para o rei Azuma I, a pedido do barão Felas Irlim. Narra e observa sem participar da trama.",
+   "campos": {
+    "Profissão": "Cronista e bardo",
+    "Onde está": "Sepulcro na biblioteca real, Léon",
+    "Cargo": "Escriba da biblioteca real",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    5,
+    57
+   ]
+  },
+  {
+   "nome": "Azuma Olives I",
+   "tipo": "personagem",
+   "resumo": "Rei de Dantsem em 1500 D.C., chamado O Rei da Esperança. Conduz a defesa contra Verrogar e não tem herdeiro com a rainha Mirna Tarama.",
+   "campos": {
+    "Cargo": "Rei de Dantsem",
+    "Alcunha": "O Rei da Esperança",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "Azuma I"
+   ],
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Mirna Tarama",
+   "tipo": "personagem",
+   "resumo": "Rainha de Dantsem em 1500 D.C., meia-elfa de grande beleza. Não deu herdeiro a Azuma I.",
+   "campos": {
+    "Cargo": "Rainha de Dantsem",
+    "Raça": "Meia-elfa",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Felas Irlim",
+   "tipo": "personagem",
+   "resumo": "Barão, curador da biblioteca real no Castelo das Brumas em 1500 D.C. Pediu a Iaquim Cibac que escrevesse o romance e está ocupado com os preparativos de guerra.",
+   "campos": {
+    "Cargo": "Barão; curador da biblioteca real",
+    "Onde está": "Castelo das Brumas",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "Barão Felas"
+   ],
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Attos I",
+   "tipo": "personagem",
+   "resumo": "Rei de Verrogar em 1500 D.C., cujo filho morreu antes de Verrogar declarar guerra a Dantsem.",
+   "campos": {
+    "Cargo": "Rei de Verrogar",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Elril",
+   "tipo": "personagem",
+   "resumo": "Jovem sacerdote de Selimom de 20 anos, abandonado bebê no Templo, escolhido por Servilis para provar a inocência de Figvel. Descobre ser filho de Figvel e da princesa Elira, gêmeo de Cresuel, e vence o assassino Elmer. Tem cabelo escuro, queixo aquilino e olhos azuis claros; seu nome élfico significa 'alma nobre'.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Sacerdote de Selimom",
+    "Onde está": "Templo de Selimom, Léon",
+    "Segredo": "É filho de Elira e do mago Figvel; guarda o segredo e parte com o pai.",
+    "Personalidade": "Sonhador, bondoso, inexperiente em combate",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    7,
+    42
+   ]
+  },
+  {
+   "nome": "Elira",
+   "tipo": "personagem",
+   "resumo": "Princesa de Dantsem, esposa de Jorge II e mãe de Cresuel, famosa pela justiça e por interceder pelos pobres e condenados. Teve um romance com Figvel e, sem saber, dois filhos, Cresuel e Elril. Não pode mais ter filhos. Salva-se de Elmer graças a Servilis e Elril.",
+   "campos": {
+    "Raça": "Humana",
+    "Cargo": "Princesa; futura rainha de Dantsem",
+    "Onde está": "Castelo das Brumas",
+    "Segredo": "Teve um filho gêmeo secreto com Figvel; sabe do segredo desde poucas semanas antes da morte de Cresuel.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    10,
+    38
+   ]
+  },
+  {
+   "nome": "Figvel Treves",
+   "tipo": "personagem",
+   "resumo": "Velho mago do Castelo das Brumas, conselheiro de Jorge I em Magia Arcana, preso em algemas mágicas na masmorra acusado da morte de Cresuel. É o pai de Elril, amante antigo de Elira. Após livre, parte com o filho, vestido de preto.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Mago",
+    "Cargo": "Mago do Castelo das Brumas",
+    "Alcunha": "O Mago de Dantsem",
+    "Onde está": "Torre e calabouço do Castelo das Brumas; parte de Léon com o filho",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "Figvel",
+    "Figvel O Mago"
+   ],
+   "paginas": [
+    11,
+    39
+   ]
+  },
+  {
+   "nome": "Jorge I",
+   "tipo": "personagem",
+   "resumo": "Rei de Dantsem por 45 anos, com 71 anos de idade, moribundo e com tosse. Foi cruel, mas conduziu o reino a um crescimento invejado. Casou-se com Emen e teve por amante Amanda. Encomenda a morte do bastardo de Elira e morre estrangulado por Avriom de Calinior.",
+   "campos": {
+    "Cargo": "Rei de Dantsem",
+    "Onde está": "Castelo das Brumas",
+    "Segredo": "Prometeu a Servilis o título de lorde em troca da morte do filho bastardo de Elira.",
+    "Nota": "O texto o diz 'príncipe casado com Emen' quando Elril foi deixado no Templo, o que contradiz seu reinado de 45 anos.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    15,
+    16,
+    53
+   ]
+  },
+  {
+   "nome": "Jorge II",
+   "tipo": "personagem",
+   "resumo": "Príncipe de Dantsem e futuro rei, filho de Jorge I e Emen, casado com Elira. É chamado 'Deus-Feito-Homem'. Perde o filho Cresuel, manda prender Figvel e nunca descobre a verdade sobre o pai e a mulher.",
+   "campos": {
+    "Cargo": "Príncipe; herdeiro do trono",
+    "Onde está": "Castelo das Brumas",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    12,
+    17
+   ]
+  },
+  {
+   "nome": "Cresuel",
+   "tipo": "personagem",
+   "resumo": "Príncipe de Dantsem, filho de Jorge II e Elira, herdeiro que seria Jorge III. Morreu amaldiçoado por um mago encapuzado que se vingou de seu pai; o relato oficial de bravura esconde que ele se mostrou covarde.",
+   "campos": {
+    "Cargo": "Príncipe herdeiro",
+    "Segredo": "Em sua morte, mostrou-se covarde; Tilosos e seis soldados juraram silêncio.",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "Jorge III"
+   ],
+   "paginas": [
+    16,
+    20
+   ]
+  },
+  {
+   "nome": "Emen",
+   "tipo": "personagem",
+   "resumo": "Primeira rainha de Dantsem, esposa de Jorge I, que morreu ao dar à luz Jorge II.",
+   "campos": {
+    "Cargo": "Rainha de Dantsem",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Amanda",
+   "tipo": "personagem",
+   "resumo": "Serva de Emen e amante de Jorge I por décadas, que o cuida na doença. Tem cabelos pretos, olhos azul-celeste e pele morena.",
+   "campos": {
+    "Cargo": "Serva e amante do rei",
+    "Onde está": "Castelo das Brumas",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Servilis",
+   "tipo": "personagem",
+   "resumo": "Mestre do Templo de Selimom em Léon, conhecido como O Enviado, de 62 anos. Obteve de Jorge I a promessa de um título de lorde em troca da morte do filho de Elira e contratou Elmer, mas se arrependeu e morreu envenenado ao tentar salvar Elira e Elril.",
+   "campos": {
+    "Cargo": "Mestre do Templo; Mestre do Salão",
+    "Alcunha": "O Enviado",
+    "Onde está": "Templo de Selimom, Léon",
+    "Segredo": "Conspirou para matar Elril e fez Figvel ser preso.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    21,
+    34,
+    44
+   ]
+  },
+  {
+   "nome": "Ernest",
+   "tipo": "personagem",
+   "resumo": "Velho condutor da carroça do Templo de Selimom, que lembrava Elril de como chegou ao Templo. Foi dispensado por Servilis.",
+   "campos": {
+    "Cargo": "Condutor",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    7,
+    22
+   ]
+  },
+  {
+   "nome": "Refal",
+   "tipo": "personagem",
+   "resumo": "Servo de Elira por 27 anos, órfão adotado por ela. É informante secreto de Lorde Calinior no castelo, em troca de herdar seu título, e afasta as servas de Elira no dia do atentado.",
+   "campos": {
+    "Cargo": "Servo da princesa Elira",
+    "Segredo": "Espião de Lorde Calinior.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    10,
+    36
+   ]
+  },
+  {
+   "nome": "Querel",
+   "tipo": "personagem",
+   "resumo": "Criada de Elira, namorada de Vitori, que pediu a ajuda da princesa para Bruneus.",
+   "campos": {
+    "Cargo": "Criada de Elira",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "nome": "Vitori",
+   "tipo": "personagem",
+   "resumo": "Rapaz louro, filho de Bruneus e amante de Querel.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "nome": "Bruneus",
+   "tipo": "personagem",
+   "resumo": "Camponês preso por caçar um cervo na floresta real e solto dois dias depois por intercessão de Elira.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "nome": "Avriom de Calinior",
+   "tipo": "personagem",
+   "resumo": "Velho lorde guerreiro de cadeira de rodas, que sofre de tosse e asma, avarento e arrogante. Humilhado por Jorge II e Elira em seu banquete de 56 anos, planeja uma vingança contra a família real, contrata Elmer e estrangula Jorge I antes de morrer.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Lorde de Calinior",
+    "Alcunha": "Lorde Calinior",
+    "Segredo": "Mandou matar a família real e comprou Refal como espião; prometeu a Refal a fortuna e o título.",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "Lorde Calinior",
+    "Lorde Avriom"
+   ],
+   "paginas": [
+    12,
+    37,
+    48
+   ]
+  },
+  {
+   "nome": "Tilosos",
+   "tipo": "personagem",
+   "resumo": "Comandante de Dantsem que acompanhou Cresuel na emboscada dos orcos, formou uma barreira de escudos humana e forçou seus soldados a jurar silêncio sobre a verdade.",
+   "campos": {
+    "Cargo": "Comandante",
+    "Segredo": "Esconde a covardia de Cresuel.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    17,
+    20
+   ]
+  },
+  {
+   "nome": "Elmer",
+   "tipo": "personagem",
+   "resumo": "Assassino de menos de 25 anos, mestre em venenos e punhais, contratado por Servilis (que disfarçou a voz) e por Lorde Calinior, a quem serve como 'Janus', para matar membros da família real. Mata Servilis e é morto por Elril e Elira no jardim.",
+   "campos": {
+    "Profissão": "Assassino",
+    "Alcunha": "O Assassino",
+    "Segredo": "Usa o disfarce de Janus, servo de Calinior.",
+    "Nota": "O texto nunca afirma que Janus e Elmer são a mesma pessoa; a identidade é inferida do colete vermelho, do punhal envenenado e do contrato duplo.",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "Janus",
+    "O Assassino"
+   ],
+   "paginas": [
+    14,
+    26,
+    50
+   ]
+  },
+  {
+   "nome": "Deril",
+   "tipo": "personagem",
+   "resumo": "Sacerdote conselheiro do rei em assuntos divinos, que não pôde reverter a maldição de Cresuel.",
+   "campos": {
+    "Cargo": "Conselheiro divino",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    24,
+    27
+   ]
+  },
+  {
+   "nome": "Milatos",
+   "tipo": "personagem",
+   "resumo": "General que comanda os exércitos de Dantsem sob Jorge I.",
+   "campos": {
+    "Cargo": "General",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Leônio",
+   "tipo": "personagem",
+   "resumo": "Fundador da vila de Leônio, que deu origem a Léon. Morreu de febre em 425 D.C., sem herdeiros.",
+   "campos": {
+    "Cargo": "Fundador",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "vila de Leônio"
+   ],
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Venezio III",
+   "tipo": "personagem",
+   "resumo": "Antepassado de Calinior, enterrado no cemitério da colina; sua lápide lembra sua defesa do castelo contra um ataque de Ferais.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Avanil",
+   "tipo": "personagem",
+   "resumo": "Amigo de Elril que lhe emprestou sapatos.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "nome": "Barão Sangrento",
+   "tipo": "personagem",
+   "resumo": "Senhor lembrado por seu período em um afresco do portão do Castelo das Brumas, que mostra um cavaleiro matando uma quimera.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    9
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Iaquim Cibac",
+   "para": "Azuma Olives I",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Iaquim Cibac",
+   "para": "Felas Irlim",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Azuma Olives I",
+   "para": "Dantsem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Azuma Olives I",
+   "para": "Mirna Tarama",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Attos I",
+   "para": "Verrogar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Felas Irlim",
+   "para": "Castelo das Brumas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Jorge I",
+   "para": "Dantsem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Jorge II",
+   "para": "Dantsem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Jorge I",
+   "para": "Emen",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Jorge I",
+   "para": "Jorge II",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Jorge II",
+   "para": "Elira",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Jorge II",
+   "para": "Cresuel",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Elira",
+   "para": "Cresuel",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Elira",
+   "para": "Elril",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Figvel Treves",
+   "para": "Elril",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Figvel Treves",
+   "para": "Elira",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Cresuel",
+   "para": "Elril",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Elril",
+   "para": "Clero de Selimom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Elril",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Servilis",
+   "para": "Clero de Selimom",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Servilis",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Servilis",
+   "para": "Templo de Selimom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ernest",
+   "para": "Templo de Selimom",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Elril",
+   "para": "Templo de Selimom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Elril",
+   "para": "Escola da Luz",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Refal",
+   "para": "Elira",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Refal",
+   "para": "Avriom de Calinior",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Amanda",
+   "para": "Jorge I",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Amanda",
+   "para": "Emen",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Elira",
+   "para": "Castelo das Brumas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Figvel Treves",
+   "para": "Castelo das Brumas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Figvel Treves",
+   "para": "Torre do Castelo das Brumas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Querel",
+   "para": "Elira",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Querel",
+   "para": "Vitori",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Vitori",
+   "para": "Bruneus",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Avriom de Calinior",
+   "para": "Jorge I",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Avriom de Calinior",
+   "para": "Elira",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Avriom de Calinior",
+   "para": "Jorge II",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Avriom de Calinior",
+   "para": "Elmer",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Servilis",
+   "para": "Elmer",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elmer",
+   "para": "Servilis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Elmer",
+   "para": "Elril",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Elril",
+   "para": "Elmer",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Tilosos",
+   "para": "Cresuel",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Tilosos",
+   "para": "Jorge I",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Deril",
+   "para": "Jorge I",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Milatos",
+   "para": "Jorge I",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Avanil",
+   "para": "Elril",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Leônio",
+   "para": "Léon",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Venezio III",
+   "para": "Avriom de Calinior",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Barão Sangrento",
+   "para": "Castelo das Brumas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Anel de Jade",
+   "para": "Elril",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Cresuel",
+   "para": "Morte do príncipe Cresuel",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Tilosos",
+   "para": "Morte do príncipe Cresuel",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Morte do príncipe Cresuel",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Jorge I",
+   "para": "Morte do rei Jorge I",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Avriom de Calinior",
+   "para": "Morte do rei Jorge I",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Elril",
+   "para": "Selimom",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Tilosos",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Orco",
+   "para": "Cresuel",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Jorge I",
+   "para": "Dinastia Jorge",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Jorge II",
+   "para": "Dinastia Jorge",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Cresuel",
+   "para": "Dinastia Jorge",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Leônio",
+   "para": "Disputa das tribos do rio Aura",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Iaquim Cibac",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Azuma Olives I",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Mirna Tarama",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Felas Irlim",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Attos I",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Elril",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Elira",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Figvel Treves",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Jorge I",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Jorge II",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Cresuel",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Emen",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Amanda",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Servilis",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ernest",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Refal",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Querel",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Vitori",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Bruneus",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Avriom de Calinior",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Tilosos",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Elmer",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Deril",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Milatos",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Leônio",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Venezio III",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Avanil",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Barão Sangrento",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  }
+ ]
+}

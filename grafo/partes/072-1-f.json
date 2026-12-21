@@ -1,0 +1,754 @@
+{
+ "livro": "072",
+ "paginas": [
+  47,
+  53
+ ],
+ "entidades": [
+  {
+   "nome": "Colégio Necromântico",
+   "tipo": "organizacao",
+   "aliases": [
+    "Necromantes",
+    "Colégio dos Necromantes",
+    "Colégio Necromanta"
+   ],
+   "resumo": "Confraria de magos que evocam e canalizam a energia do Tártaro, o mar de fogo e caos de onde emergiram os infernos e os elementos primitivos anteriores aos deuses e titãs. Surgiu no segundo ciclo como oposição aos Elfos Sombrios, e se reorganizou sob Gregorius ao adotar o fogo tartáreo como fonte de Karma. Temidos e odiados, creem que a morte interrompe a expansão da consciência e buscam a imortalidade e a libertação do ciclo das encarnações. São ateístas por convicção, embora creiam nos deuses. Organização muito descentralizada e secreta.",
+   "campos": {
+    "Sede": "descentralizada: cada mago tem seu laboratório; presença em Telas (Torre dos Necromânticos), Terras Selvagens, Geleiras, Uno (mangues), Floresta de Edelnur, Pórtis, Saravossa; Torre de Ébano nas Estepes Vítreas guarda o saber pós-Cisma Flamejante",
+    "Líder": "Nabu, o Encapuzado, voz dos Arquinecromantes",
+    "Hierarquia": [
+     "Arquinecromantes (conselho; só um, o Encapuzado, vaga pelo mundo)",
+     "Mestres",
+     "Necromantes plenos, tutores",
+     "Aprendizes (célula básica: aprendiz e tutor)"
+    ],
+    "Objetivo": "retardar e evitar a morte e conquistar a imortalidade, compartilhando segredos entre irmãos, como cruzada pela libertação de todos os seres inteligentes submetidos às parcas",
+    "Doutrina": "Os deuses são seres de um ciclo evolutivo anterior que prendem os mortais no ciclo de morte e renascimento; os necromantes querem atravessar a roda das encarnações em vez de girar nela. Tornar-se morto-vivo é engano lamentável. O fogo tartáreo abre brechas na barreira dos reinos da morte guardada pelas hostes de Cruine",
+    "Requisitos de ingresso": "mente inquisitiva e livre de preconceitos, dedicação, autoconfiança e coragem; caminho de solitários; pragmáticos",
+    "Composição": "em geral humanos; anões e pequeninos raramente por serem religiosos e avessos à magia não divina; hesitam muito em aceitar elfos e meio-elfos",
+    "Símbolo": "tomo aberto encimado por uma estrela; anel com opala polida e estrela de prata engastada, entregue a cada membro",
+    "Regras do Colégio": [
+     "1. O culto aos deuses cega e leva ao ciclo de esquecimentos; o destino é a transcendência",
+     "2. Conhecer a morte para retardá-la e evitá-la, não só por si mas por todos",
+     "3. Fugir da morte, mas aceitá-la com dignidade; quem abraçar a morte em vida é gregorii e inimigo mortal a ser destruído",
+     "4. Conjurar não-nascidos (demônios) hoje é crime tão grave quanto abraçar a morte em vida",
+     "5. Manter silêncio sobre as próprias habilidades"
+    ],
+    "Benefícios e restrições em jogo": "Édito proíbe invocação de demônios depois de eventos num capítulo em Calco; vampirismo, necroarcanismo ou morte em vida tornam o membro inimigo mortal",
+    "Rumores": [
+     "Sacerdotes de Cruine pressionam os templos de Cruine, Maira e Crizagom por guerra santa; a Ordem da Noite Eterna contrata espiões e aventureiros; membros foram caçados",
+     "Um grupo de aventureiros tem a localização da ruína dos Três Malditos, que guardaria o primeiro ritual para criar um exército de mortos; Nabu busca voluntários",
+     "Os Gregorii se expandem, cooptando necromantes por meio de corvos negros com mensagens secretas",
+     "Necromantes pagam bem a quem vá além das Geleiras, onde mortos-vivos impregnam os Mangues e fica a Terra dos Mortos; poucos grupos voltam",
+     "Necromantes e Naturalistas negociam aliança por causa de um poderoso necroarcano que assola florestas e cria Abominações com corpos de animais; Nabu e Harlam estariam envolvidos",
+     "A maioria dos necromantes já seria gregorii e se aliaria aos Bankdi, em troca de segredo da vida eterna dos demônios; cultistas e elfos negros teriam participação, e se fala do Dia da Vingança, expurgo dos antigos mestres"
+    ]
+   },
+   "paginas": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "nome": "Nabu",
+   "tipo": "personagem",
+   "aliases": [
+    "Nabu, o Encapuzado",
+    "o Encapuzado"
+   ],
+   "resumo": "Velho necromante, o Encapuzado: a voz que comunica ao Colégio Necromântico a vontade dos Arquinecromantes, por si ou por mensageiros com cartas de assinatura mística infalsificável. Quase ubíquo, há quem pense que seja uma identidade criada pelos Arquinecromantes. Recebeu Meel no Colégio. Dizem ser parente consanguíneo de Harlam, com antipatia mútua, e pai de Victor Ibendraco. Encontrou-se secretamente com Estringardi em Abadom.",
+   "campos": {
+    "Raça": "Humano (provável)",
+    "Profissão": "Necromante, Arquinecromante",
+    "Cargo": "Voz do Colégio Necromântico",
+    "Personalidade": "ousado, acolhedor com os pupilos",
+    "Rumores": "estaria envolvido em aliança com Harlam; busca a ruína dos Três Malditos"
+   },
+   "paginas": [
+    47,
+    48,
+    52
+   ]
+  },
+  {
+   "nome": "Meel",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Jovem feiticeira aceita por Nabu no Colégio Necromântico, narradora do prólogo.",
+   "campos": {
+    "Profissão": "Feiticeira, aprendiz de necromante"
+   },
+   "paginas": [
+    47,
+    49
+   ]
+  },
+  {
+   "nome": "Gregorius",
+   "tipo": "personagem",
+   "aliases": [
+    "Primus"
+   ],
+   "resumo": "Mago inato e talentoso, de raça incerta (humano, elfo ou mestiço), que reorganizou os necromantes, eleito Primus inter parens. Descobriu que se podia extrair Karma do fogo tartáreo, abastecendo o Colégio de poder. Criou o capítulo dos Gregorii, corrompeu-se e levou muitos junto, provocando o Cisma Flamejante, no qual foi destruído.",
+   "campos": {
+    "Profissão": "Necromante",
+    "Cargo": "Primus do Colégio Necromântico",
+    "Personalidade": "arguto, eloquente, depois arrogante e corrompido"
+   },
+   "paginas": [
+    47,
+    48
+   ]
+  },
+  {
+   "nome": "Seret",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Figura associada a seus asseclas, deformados física e mentalmente pelo poder infernal; os dissidentes diziam que o procedimento de Gregorius lembrava o de Seret.",
+   "campos": {},
+   "paginas": [
+    48
+   ]
+  },
+  {
+   "nome": "Gregorii",
+   "tipo": "organizacao",
+   "aliases": [
+    "Gregorii",
+    "Capítulo Gregorii",
+    "gregorii"
+   ],
+   "resumo": "Capítulo criado por Gregorius dentro do Colégio Necromântico, elite que se corrompeu pelo fogo tartáreo e virou anjos caídos. Dispersos após o Cisma Flamejante. O termo passou a designar qualquer necromante decaído (vampiros, necroarcanos), caçado e destruído. Rumores dizem que voltam a se expandir como cabala.",
+   "campos": {
+    "Objetivo": "poder",
+    "Líder": "Gregorius (fundador)",
+    "Rumores": "recrutam necromantes por corvos negros; teriam como aliados Bankdi, cultistas e elfos negros"
+   },
+   "paginas": [
+    48,
+    50,
+    53
+   ]
+  },
+  {
+   "nome": "Círculo Interno",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Grupo dos membros mais influentes do Colégio Necromântico, que desconfiaram das práticas de Gregorius. Seus membros radicais desejam estender o anátema ao Colégio do Conhecimento.",
+   "campos": {
+    "Objetivo": "decidir questões do Colégio Necromântico"
+   },
+   "paginas": [
+    18,
+    48
+   ]
+  },
+  {
+   "nome": "Arquinecromante",
+   "tipo": "conceito",
+   "aliases": [
+    "Arquinecromantes"
+   ],
+   "resumo": "Mais alto título do Colégio Necromântico. Só um, o Encapuzado, percorre o mundo comunicando a vontade do conselho dos Arquinecromantes.",
+   "campos": {},
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Tártaro",
+   "tipo": "regiao",
+   "aliases": [
+    "fogo tartáreo",
+    "Fogo Tartáreo"
+   ],
+   "resumo": "Mar de fogo e caos primordial, berço do caos, de onde emergiram os infernos e os elementos primitivos anteriores aos deuses e titãs. O Colégio Necromântico extrai dele Karma para suas magias, mas é força caótica, entrópica e corruptora, causa de loucura nos necromantes antigos.",
+   "campos": {
+    "Perigos": "corrompe e enlouquece; abre brechas dimensionais",
+    "Habitantes": "nenhum citado"
+   },
+   "paginas": [
+    48,
+    49
+   ]
+  },
+  {
+   "nome": "Cisma Flamejante",
+   "tipo": "evento",
+   "aliases": [
+    "Cisma"
+   ],
+   "resumo": "Grande guerra entre os necromantes, tão sangrenta que é lembrada por esse nome, desencadeada quando a corrupção de Gregorius e dos Gregorii veio à tona. Terminou com Gregorius destruído e os gregorii dispersos. A Torre de Ébano foi construída para guardar o saber que sobrou.",
+   "campos": {
+    "Quando": "segundo ciclo",
+    "Consequências": "Gregorius destruído, gregorii dispersos, Colégio sem lar e evitado pelos outros magos"
+   },
+   "paginas": [
+    48,
+    50
+   ]
+  },
+  {
+   "nome": "Três Malditos",
+   "tipo": "organizacao",
+   "aliases": [
+    "ruína dos Três Malditos"
+   ],
+   "resumo": "Necromantes aos quais se atribui a criação do primeiro monstro Abominação. Sua ruína guardaria a primeira versão do ritual de criação de um exército de mortos.",
+   "campos": {
+    "Segredo": "Ruína que guardaria o ritual de criação de um exército de mortos; localização em posse de aventureiros (rumor)."
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Abominação",
+   "tipo": "criatura",
+   "aliases": [
+    "Abominações"
+   ],
+   "resumo": "Monstro criado por necromantes; o primeiro teria sido obra dos Três Malditos. Rumores falam de Abominações feitas com corpos de animais.",
+   "campos": {
+    "Categoria": "Mortos-Vivos"
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Necroarcano",
+   "tipo": "criatura",
+   "aliases": [
+    "Necroarcanos"
+   ],
+   "resumo": "Aberração em que necromantes antigos e poderosos se tornam por morte em vida, sinal de decadência. O Colégio os declara gregorii e destrói ou usa em experimentos. Um poderoso necroarcano assolaria florestas, segundo rumores.",
+   "campos": {
+    "Categoria": "Mortos-Vivos"
+   },
+   "paginas": [
+    49,
+    51,
+    53
+   ]
+  },
+  {
+   "nome": "Cronoespectro",
+   "tipo": "criatura",
+   "aliases": [
+    "Cronoespectros"
+   ],
+   "resumo": "Aberração produzida pela loucura e corrupção de necromantes poderosos; para o Colégio Necromântico é ícone de decadência.",
+   "campos": {
+    "Categoria": "Mortos-Vivos"
+   },
+   "paginas": [
+    49,
+    51
+   ]
+  },
+  {
+   "nome": "Vampiro",
+   "tipo": "criatura",
+   "aliases": [
+    "Vampiros"
+   ],
+   "resumo": "Morto-vivo cujo vampirismo é, para os necromantes, via de decadência; o membro que o abrace é inimigo mortal.",
+   "campos": {
+    "Categoria": "Mortos-Vivos"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [
+    "Parcas de Cruine",
+    "mensageiros de Cruine"
+   ],
+   "resumo": "Divindade ligada à morte, cujas hostes guardam a barreira dos reinos da morte e cujas parcas conduzem os mortos. Seus clérigos odeiam abertamente os necromantes como hereges e simoníacos, e a pressão por guerra santa vem de seus sacerdotes.",
+   "campos": {
+    "Domínios": [
+     "morte"
+    ],
+    "Seguidores": "sacerdotes de Cruine",
+    "Dogmas": "A barreira dos reinos da morte; as parcas cortam a vida."
+   },
+   "paginas": [
+    48,
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "nome": "Crizagom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cujos templos, junto com os de Cruine e Maira, são pressionados por sacerdotes a decretar os necromantes como hereges.",
+   "campos": {},
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Ordem da Noite Eterna",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Ordem que, segundo rumores, contrata espiões e aventureiros para colher informações sobre os necromantes e formas de identificá-los.",
+   "campos": {
+    "Objetivo": "identificar e caçar os necromantes"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Abadom",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Lugar onde Estringardi e Nabu se encontraram secretamente para tratar do envolvimento do Colégio do Conhecimento com os Irmãos das Sombras.",
+   "campos": {},
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Torre dos Necromânticos",
+   "tipo": "local",
+   "aliases": [
+    "torre dos necromânticos"
+   ],
+   "resumo": "Único local realmente público dos necromantes, em Telas, quartel-general e principal trincheira na guerra das sombras contra elfos sombrios e criaturas decaídas perto do Domus de Arminus. Descrita no livro Terras Selvagens.",
+   "campos": {
+    "Função": "quartel-general dos necromantes",
+    "Onde fica": "Telas"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Torre de Ébano",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Torre nas Estepes Vítreas, uma das construções mais misteriosas de Tagmar, construída para guardar o saber que sobrou após o Cisma Flamejante. Nem os necromantes sabem onde fica nem como atravessar as estepes até ela; no seu entorno a magia está anulada e há água, terra e plantas.",
+   "campos": {
+    "Função": "guardar o conhecimento do Colégio Necromântico",
+    "Onde fica": "Estepes Vítreas",
+    "Perigos": "estepes mortais"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Estepes Vítreas",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Estepes mortais onde se esconde a Torre de Ébano.",
+   "campos": {
+    "Terreno": "estepes",
+    "Perigos": "mortais"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Terras Selvagens",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região com relevante concentração de necromantes, entre nômades ao sul da Muralha de Goguista, onde são curandeiros nas tribos. Também é o nome de outro livro de Tagmar.",
+   "campos": {},
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Muralha de Goguista",
+   "tipo": "regiao",
+   "aliases": [
+    "grande muralha"
+   ],
+   "resumo": "Grande muralha que divide o continente. Ao sul vivem nômades entre os quais há necromantes curandeiros.",
+   "campos": {},
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Geleiras",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região onde necromantes patrulham e estudam emanações de poder maligno; segundo rumores, além dela há regiões misteriosas para onde necromantes enviam aventureiros.",
+   "campos": {
+    "Perigos": "emanações de poderes malignos"
+   },
+   "paginas": [
+    50,
+    53
+   ]
+  },
+  {
+   "nome": "Mangues",
+   "tipo": "regiao",
+   "aliases": [
+    "Terra dos Mortos"
+   ],
+   "resumo": "Região pantanosa onde hostes de mortos-vivos impregnam o território, conhecida também como a Terra dos Mortos. Necromantes se estabelecem em Uno.",
+   "campos": {
+    "Terreno": "mangue",
+    "Perigos": "hostes de mortos-vivos"
+   },
+   "paginas": [
+    50,
+    53
+   ]
+  },
+  {
+   "nome": "Uno",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade nos mangues onde necromantes disfarçados são acolhidos pelo líder local, Edil.",
+   "campos": {
+    "Governante": "Edil"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Edil",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder local de Uno, que acolhe necromantes disfarçados.",
+   "campos": {
+    "Cargo": "Líder de Uno",
+    "Onde está": "Uno"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Floresta de Edelnur",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Floresta de Âmiem na divisa com Levânia, com muitas criaturas míticas raras, onde necromantes ajudam na defesa contra visitantes noturnos, em simbiose de interesse com os elfos.",
+   "campos": {
+    "Terreno": "floresta",
+    "Habitantes": "criaturas míticas raras"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Maginor",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de ruas sombrias na magocracia de Pórtis, perto de Runa, onde há instalações necromantes.",
+   "campos": {
+    "Reino": "Pórtis"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Mortos-Vivos",
+   "tipo": "criatura",
+   "aliases": [
+    "Morto-Vivo",
+    "desmortos"
+   ],
+   "resumo": "Categoria de criaturas que abrange os mortos que continuam a agir, como vampiros, cronoespectros, necroarcanos e Abominações.",
+   "campos": {
+    "Categoria": "Mortos-Vivos"
+   },
+   "paginas": [
+    51
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Colégio Necromântico",
+   "para": "Colégios de Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Torre dos Necromânticos",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Torre de Ébano",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Uno",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Floresta de Edelnur",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Maginor",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Saravossa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Torre dos Necromânticos",
+   "para": "Telas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torre de Ébano",
+   "para": "Estepes Vítreas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Uno",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Edelnur",
+   "para": "Âmiem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Maginor",
+   "para": "Pórtis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Edil",
+   "para": "Uno",
+   "tipo": "governa"
+  },
+  {
+   "de": "Nabu",
+   "para": "Colégio Necromântico",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Nabu",
+   "para": "Arquinecromante",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Nabu",
+   "para": "Meel",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Nabu",
+   "para": "Harlam",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Nabu",
+   "para": "Abadom",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Meel",
+   "para": "Colégio Necromântico",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Gregorius",
+   "para": "Colégio Necromântico",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Gregorius",
+   "para": "Gregorii",
+   "tipo": "criou"
+  },
+  {
+   "de": "Gregorius",
+   "para": "Cisma Flamejante",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Gregorius",
+   "para": "Tártaro",
+   "tipo": "usa"
+  },
+  {
+   "de": "Seret",
+   "para": "Gregorius",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Gregorii",
+   "para": "Colégio Necromântico",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Gregorii",
+   "para": "Bankdi",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Círculo Interno",
+   "para": "Colégio Necromântico",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Arquinecromante",
+   "para": "Colégio Necromântico",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Cisma Flamejante",
+   "para": "Colégio Necromântico",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Cisma Flamejante",
+   "para": "Gregorii",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Torre de Ébano",
+   "para": "Cisma Flamejante",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Três Malditos",
+   "para": "Abominação",
+   "tipo": "criou"
+  },
+  {
+   "de": "Três Malditos",
+   "para": "Colégio Necromântico",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Abominação",
+   "para": "Colégio Necromântico",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Necroarcano",
+   "para": "Colégio Necromântico",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cronoespectro",
+   "para": "Colégio Necromântico",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Vampiro",
+   "para": "Colégio Necromântico",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Abominação",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Necroarcano",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Cronoespectro",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Vampiro",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Mangues",
+   "para": "Terras Selvagens",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Cruine",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Colégio Necromântico",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Elfo Sombrio",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Ordem da Noite Eterna",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ordem da Noite Eterna",
+   "para": "Cruine",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Crizagom",
+   "para": "Colégio Necromântico",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Bankdi",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Colégio do Conhecimento",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Humano",
+   "para": "Colégio Necromântico",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Tártaro",
+   "tipo": "usa"
+  }
+ ]
+}

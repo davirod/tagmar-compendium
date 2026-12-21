@@ -1,0 +1,177 @@
+{
+  "livro": "077",
+  "paginas": [32, 33],
+  "entidades": [
+    {
+      "nome": "Blator",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a guerra e o conflito. O livro cita um templo de Blator que possui um teclado (instrumento).",
+      "campos": { "Domínios": "Guerra, conflito" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Cambu",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a diplomacia, o comércio e as inter-relações.",
+      "campos": { "Domínios": "Diplomacia, comércio, inter-relações" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Crezir",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a fúria, a matança e o prazer da luta.",
+      "campos": { "Domínios": "Fúria, matança, prazer da luta" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Crizagom",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a honra, a estratégia e a bravura.",
+      "campos": { "Domínios": "Honra, estratégia, bravura" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Cruine",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a morte, a proteção das almas e a reencarnação.",
+      "campos": { "Domínios": "Morte, protetor das almas, reencarnação" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Ganis",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a água e o mar.",
+      "campos": { "Domínios": "Água, mar" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Lena",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é o prazer erótico e o prazer no trabalho.",
+      "campos": { "Domínios": "Prazer erótico e prazer no trabalho" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Liris",
+      "tipo": "divindade",
+      "aliases": ["Líris"],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a colheita. Junto de Sevides e Quiris forma a tríade da agricultura, a quem os camponeses oram muito.",
+      "campos": { "Domínios": "Colheita" },
+      "paginas": [33, 44]
+    },
+    {
+      "nome": "Maira mon",
+      "tipo": "divindade",
+      "aliases": ["Maira Mon"],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a natureza em seu aspecto mineral.",
+      "campos": { "Domínios": "Natureza em aspecto mineral" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Maira nil",
+      "tipo": "divindade",
+      "aliases": ["Maira Nil"],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a natureza em seu aspecto animal.",
+      "campos": { "Domínios": "Natureza em aspecto animal" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Maira vet",
+      "tipo": "divindade",
+      "aliases": ["Maira Vet"],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a natureza em seu aspecto vegetal.",
+      "campos": { "Domínios": "Natureza em aspecto vegetal" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Palier",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é o conhecimento e a magia.",
+      "campos": { "Domínios": "Conhecimento, magia" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Parom",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação são os artífices.",
+      "campos": { "Domínios": "Artífices" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Plandis",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a paixão cega, a loucura e a inconsequência.",
+      "campos": { "Domínios": "Paixão cega, loucura, inconsequência" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Quiris",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é o plantio. Junto de Sevides e Liris forma a tríade da agricultura.",
+      "campos": { "Domínios": "Plantio" },
+      "paginas": [33, 44]
+    },
+    {
+      "nome": "Selimom",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a paz e o amor.",
+      "campos": { "Domínios": "Paz, amor" },
+      "paginas": [33]
+    },
+    {
+      "nome": "Sevides",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Divindade de Tagmar cuja esfera de atuação é a agricultura e a fertilidade. Junto de Quiris e Liris forma a tríade da agricultura; seus sacerdotes são grandes mestres da Habilidade Agricultura.",
+      "campos": { "Domínios": "Agricultura, fertilidade" },
+      "paginas": [33, 44]
+    },
+    {
+      "nome": "Escolha de Divindade",
+      "tipo": "regra",
+      "aliases": ["Escolhendo um Deus", "Divindade patrona"],
+      "resumo": "O jogador escolhe a divindade patrona do personagem na lista de 17 deuses e anota na ficha. A escolha não é obrigatória, exceto para Sacerdotes, que devem seguir os mandamentos do deus escolhido sob pena de heresia e cólera divina. Detalhes no Livro dos Deuses.",
+      "campos": {
+        "Como funciona": "Escolher um deus pela esfera de atuação; Sacerdotes são obrigados.",
+        "Valores": "Deuses listados: Blator, Cambu, Crezir, Crizagom, Cruine, Ganis, Lena, Liris, Maira mon, Maira nil, Maira vet, Palier, Parom, Plandis, Quiris, Selimom, Sevides."
+      },
+      "paginas": [33]
+    }
+  ],
+  "relacoes": [
+    { "de": "Escolha de Divindade", "para": "Sacerdote", "tipo": "relacionado_a" },
+    { "de": "Sacerdote", "para": "Escolha de Divindade", "tipo": "usa" },
+    { "de": "Sevides", "para": "Quiris", "tipo": "aliado_de" },
+    { "de": "Sevides", "para": "Liris", "tipo": "aliado_de" },
+    { "de": "Quiris", "para": "Liris", "tipo": "aliado_de" },
+    { "de": "Sevides", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Blator", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Cambu", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Crezir", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Crizagom", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Cruine", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Ganis", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Lena", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Liris", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Maira mon", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Maira nil", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Maira vet", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Palier", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Parom", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Plandis", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Quiris", "para": "Escolha de Divindade", "tipo": "parte_de" },
+    { "de": "Selimom", "para": "Escolha de Divindade", "tipo": "parte_de" }
+  ]
+}

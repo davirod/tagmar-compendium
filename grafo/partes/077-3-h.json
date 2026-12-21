@@ -1,0 +1,354 @@
+{
+ "livro": "077",
+ "paginas": [
+  208,
+  215
+ ],
+ "entidades": [
+  {
+   "nome": "Comportamento dos Personagens",
+   "tipo": "regra",
+   "resumo": "Modelo para o jogador responder \"o meu personagem faria isso?\": a personalidade é do jogador, mas as ações devem ser coerentes na campanha, de forma colaborativa com o Mestre. A maioria dos indivíduos fica entre dois extremos (um personagem mais altruísta que egoísta ainda pode abandonar alguém uma vez ou outra). Vale também para os PDM.",
+   "campos": {
+    "Valores": {
+     "Raça": "cinco raças jogáveis (humanos, elfos com duas variantes, meio-elfos, pequeninos e anões); siga as tendências raciais do capítulo Características Básicas e escolha exceções que deixem o jogo divertido",
+     "Profissão": "define como as regras se aplicam e as habilidades especiais; pergunte o que torna o personagem único, como foi treinado, que relacionamentos tem e por que arrisca a vida",
+     "Honra": "baseada nas doutrinas dos deuses (lealdade, coragem, disciplina, sobretudo nas religiões de guerra); varia por função social e raça (o comerciante honrado segue os preceitos de Cambu; elfos valorizam o conhecimento e a natureza); cada um pode ter seu código",
+     "Família": "conecta o personagem a um lugar explorável pelo Mestre; o ímpeto aventureiro ou o talento pode ser herdado",
+     "Origem": "os livros de ambientação ajudam a definir; quem foge do estereótipo local é visto como estrangeiro; diferenças culturais como a escravidão moldam a personalidade",
+     "Fé": "central em Tagmar, onde os deuses se manifestam; a maioria tem uma divindade patrona; só influencia as regras para Sacerdotes; todas as divindades são respeitadas",
+     "Altruísmo x Egoísmo": "pergunta: defender um jovem agredido por guardas no portão da cidade que você precisa atravessar?",
+     "Clemência x Crueldade": "pergunta: torturar um prisioneiro para obter a localização dos comparsas, com tempo limitado?",
+     "Virtude x Oportunismo": "virtude é lealdade e honestidade; pergunta: obedecer à ordem do rei de ir a outra batalha sabendo que sua presença salvaria vidas na aldeia infiltrada?"
+    }
+   },
+   "paginas": [
+    209,
+    210
+   ]
+  },
+  {
+   "nome": "Percepção Social da Magia",
+   "tipo": "regra",
+   "resumo": "Orientação ao Mestre sobre o tom do cenário: Tagmar é fantasia heroica com tecnologia de Idade Média; armas de fogo não existem (se incluídas, serão raras, caras e talvez únicas) e a magia não cria alta tecnologia. A população teme magos e místicos.",
+   "campos": {
+    "Como funciona": [
+     "O medo vem de gerações que ouvem que manipular o karma traz consequências ruins; muitos não distinguem um mago de um demonista, e magos exibicionistas arriscam revolta, prisão e execução (fogo ou afogamento) ou linchamento.",
+     "A aceitação da magia deve ser a exceção, não a regra; mesmo em reinos tolerantes (Calco, Portis, Âmiem) a discrição é fundamental.",
+     "Qualquer uso de magia atrai atenção (barulho, brilho, cheiro, palavras e gestos inesperados), exceto o das profissões que evocam discretamente, como Bardos e Rastreadores; por isso a magia não serve para furtividade.",
+     "Magia sagrada, os \"milagres\", é considerada benéfica: o tagmariano comum é religioso e os Sacerdotes têm grande prestígio, mesmo de religião diferente.",
+     "A comunicação é lenta e as estradas são precárias (privilégios dos bardos e menestréis); pequenas diferenças culturais surgem entre comunidades separadas por florestas e montanhas; lendas de criaturas misteriosas alimentam a crença de que magia é maligna; poucos desbravam o desconhecido, e os personagens são essa minoria."
+    ]
+   },
+   "paginas": [
+    210,
+    211
+   ]
+  },
+  {
+   "nome": "Dramatização",
+   "tipo": "regra",
+   "resumo": "O jogador interpreta o personagem com base nas suas características, e o conhecimento do personagem é limitado ao histórico e ao que o Mestre informa.",
+   "campos": {
+    "Como funciona": [
+     "Um personagem sabe do líder da vila onde vive, mas não do rei de Calco, salvo com Habilidades como Sabedoria ou Etiqueta.",
+     "Iniciantes têm conhecimento superficial; experientes fazem analogias com suas experiências.",
+     "A profissão influencia: o Guerreiro conhece armas, o Bardo tavernas, o Rastreador ermos e monstros.",
+     "O Mestre incentiva a boa interpretação com experiência, contatos, prêmios ou menor dificuldade em testes."
+    ]
+   },
+   "paginas": [
+    211
+   ]
+  },
+  {
+   "nome": "Preparativos para uma Aventura",
+   "tipo": "regra",
+   "resumo": "O primeiro passo é ter enredo definido: por que os personagens arriscam o pescoço (tesouro antigo, resgatar a filha do burgomestre, recuperar relíquia roubada, explorar região desconhecida)?",
+   "campos": {
+    "Como funciona": [
+     "Aventuras prontas oficiais (no site do Tagmar) trazem enredo, eventos sequenciais, reações previstas dos jogadores e lista de tesouros e oponentes; recomenda-se jogá-las primeiro.",
+     "Para criar as próprias, inspire-se em livros, filmes e quadrinhos, respeitando os limites de história, geografia, biologia e sociedade de Tagmar; basta definir objetivo e elementos principais.",
+     "Use a história e as peculiaridades dos personagens como ganchos."
+    ]
+   },
+   "paginas": [
+    212
+   ]
+  },
+  {
+   "nome": "Como Conduzir uma Aventura",
+   "tipo": "regra",
+   "resumo": "O Mestre apresenta os eventos que levaram ao início do jogo, com cada personagem introduzido de forma colaborativa; depois anuncia eventos e os jogadores reagem. O enredo deve ser flexível e o Mestre deve improvisar com bom senso.",
+   "campos": {
+    "Como funciona": [
+     "As decisões do Mestre são finais, mas ele deve ouvir os jogadores e não os penalizar por agir diferente do esperado; o Mestre não compete contra os jogadores.",
+     "Rigorosidade: as regras visam campanhas de aventura e fantasia heroica; discordâncias devem ser discutidas antes do jogo, evitando mudar regras no meio da aventura.",
+     "O Livro de Regras Complementares traz regras oficiais adicionais.",
+     "Casos não previstos: usar bom senso, regra semelhante ou extrapolação; a decisão do Mestre é final."
+    ]
+   },
+   "paginas": [
+    213
+   ]
+  },
+  {
+   "nome": "Resolvendo Ações Complexas: Uso de Habilidades",
+   "tipo": "regra",
+   "resumo": "Orientações ao Mestre sobre testes de Habilidade: o nível de dificuldade é fundamental e o Mestre avalia o grau de sucesso necessário em cada tentativa (recomendado informá-lo antes).",
+   "campos": {
+    "Como funciona": [
+     "Considere tempo, luminosidade, tensão e equipamento; mais de uma Habilidade pode servir (chutar uma porta com Aplicar Esforço ou usar gazuas com Destravar Fechaduras), com grau mínimo próprio para cada.",
+     "O Mestre é árbitro final de quando uma Habilidade se aplica; recuse situações forçadas, mas colabore com o uso criativo.",
+     "O jogador deve lembrar de usar as Habilidades (quem esquece Manusear Armadilhas sofre as consequências)."
+    ]
+   },
+   "paginas": [
+    213,
+    214
+   ]
+  },
+  {
+   "nome": "Habilidades Passivas",
+   "tipo": "regra",
+   "resumo": "Habilidades cujo uso é indicado pelo Mestre, pois o treinamento se manifesta sem ação específica: vários usos de Usar os Sentidos, Sensitividade e Empatia.",
+   "campos": {
+    "Como funciona": "O Mestre manda rolar o teste (por exemplo Usar os Sentidos) e revela a informação no momento que escolher; o resultado ainda é dado pela tabela. Às vezes o próprio Mestre faz o teste, para que os jogadores não tenham pistas (pedir Sensitividade ao entrar numa sala já deixa o grupo em alerta)."
+   },
+   "paginas": [
+    214
+   ]
+  },
+  {
+   "nome": "Conduzindo o Combate",
+   "tipo": "regra",
+   "resumo": "Orientações ao Mestre para combates: tabela de EH e EF de membros do grupo e adversários, com conhecimento da coluna de ataque e defesa de cada um.",
+   "campos": {
+    "Como funciona": [
+     "Permitir ou não que o grupo discuta táticas conforme as condições (grupo atacado, surpresa).",
+     "Ter estratégia para os oponentes e conhecer bem suas capacidades físicas e mágicas.",
+     "Definir uma ordem de execução em que cada jogador completa a ação antes do próximo.",
+     "O Kit do Mestre traz planilhas e ferramentas de apoio."
+    ]
+   },
+   "paginas": [
+    214
+   ]
+  },
+  {
+   "nome": "Conduzindo Magia no Jogo",
+   "tipo": "regra",
+   "resumo": "Orientações ao Mestre para o uso de magias, parte mais complexa do sistema.",
+   "campos": {
+    "Como funciona": "Incentive os jogadores a conhecerem as magias que mais usam; prepare resumo dos efeitos e poderes especiais dos inimigos; mantenha à mão a tabela de testes de resistência; registre efeitos ativos e durações (pode pedir ajuda a um jogador de confiança)."
+   },
+   "paginas": [
+    215
+   ]
+  },
+  {
+   "nome": "Administrando a Situação",
+   "tipo": "regra",
+   "resumo": "Reduzir o improviso mantém o ritmo; quando a aventura fica difícil ou fácil demais, o Mestre ajusta de forma discreta.",
+   "campos": {
+    "Como funciona": "Enfraquecer ou fortalecer inimigos, aumentar ou diminuir tesouros, introduzir reforços de forma lógica se o combate estiver fácil, criar saída realista para inimigos fortes demais, sem que os jogadores percebam."
+   },
+   "paginas": [
+    215
+   ]
+  },
+  {
+   "nome": "Rolamento dos Dados",
+   "tipo": "regra",
+   "resumo": "Em ações cujo sucesso o jogador não deve saber (Usar os Sentidos, Manusear Armadilhas), saber o resultado leva ao metajogo (agir com conhecimento do jogador e não do personagem).",
+   "campos": {
+    "Como funciona": "Três abordagens: o Mestre rola tudo em segredo; os jogadores fazem todos os rolamentos; ou alguns em segredo e outros abertos, a mais recomendada. As condições externas indicam se o rolamento é secreto."
+   },
+   "paginas": [
+    215
+   ]
+  },
+  {
+   "nome": "Azanti",
+   "tipo": "reino",
+   "resumo": "Reino de Tagmar onde a população é em maioria de loiros ou ruivos.",
+   "paginas": [
+    210,
+    211
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "resumo": "Reino de Tagmar onde a população é em maioria de loiros ou ruivos.",
+   "paginas": [
+    210,
+    211
+   ]
+  },
+  {
+   "nome": "Levânia",
+   "tipo": "reino",
+   "resumo": "Reino habitado por humanos de pele escura; seus caçadores escravizavam guerreiros de tribos bárbaras para lutar em arenas de gladiadores, o que deu origem a parte das Técnicas da Academia dos Gladiadores.",
+   "paginas": [
+    210,
+    211
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "reino",
+   "resumo": "Reino citado como tolerante com a magia, que ali é vista como natural; tem rei.",
+   "paginas": [
+    210,
+    211
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "reino",
+   "resumo": "Reino citado como tolerante com a magia, que ali é vista como natural.",
+   "paginas": [
+    210,
+    211
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Percepção Social da Magia",
+   "para": "Calco",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Percepção Social da Magia",
+   "para": "Portis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Percepção Social da Magia",
+   "para": "Âmiem",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Comportamento dos Personagens",
+   "para": "Azanti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Comportamento dos Personagens",
+   "para": "Filanti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Comportamento dos Personagens",
+   "para": "Levânia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Comportamento dos Personagens",
+   "para": "Cambu",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Dramatização",
+   "para": "Calco",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Habilidades Passivas",
+   "para": "Usar os Sentidos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Habilidades Passivas",
+   "para": "Empatia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Resolvendo Ações Complexas: Uso de Habilidades",
+   "para": "Aplicar Esforço",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Resolvendo Ações Complexas: Uso de Habilidades",
+   "para": "Destravar Fechaduras",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Resolvendo Ações Complexas: Uso de Habilidades",
+   "para": "Manusear Armadilhas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Resolvendo Ações Complexas: Uso de Habilidades",
+   "para": "Habilidades",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Habilidades Passivas",
+   "para": "Habilidades",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Rolamento dos Dados",
+   "para": "Usar os Sentidos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Rolamento dos Dados",
+   "para": "Manusear Armadilhas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Conduzindo Magia no Jogo",
+   "para": "Magia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Conduzindo o Combate",
+   "para": "Energia Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Conduzindo o Combate",
+   "para": "Energia Heroica",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Preparativos para uma Aventura",
+   "para": "Como Conduzir uma Aventura",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Administrando a Situação",
+   "para": "Como Conduzir uma Aventura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Rolamento dos Dados",
+   "para": "Como Conduzir uma Aventura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Conduzindo o Combate",
+   "para": "Como Conduzir uma Aventura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Conduzindo Magia no Jogo",
+   "para": "Como Conduzir uma Aventura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Habilidades Passivas",
+   "para": "Resolvendo Ações Complexas: Uso de Habilidades",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Resolvendo Ações Complexas: Uso de Habilidades",
+   "para": "Como Conduzir uma Aventura",
+   "tipo": "parte_de"
+  }
+ ]
+}

@@ -1,0 +1,738 @@
+{
+  "livro": "038",
+  "paginas": [
+    7,
+    14
+  ],
+  "entidades": [
+    {
+      "nome": "Império Aktar",
+      "tipo": "reino",
+      "aliases": [
+        "Império",
+        "Aktar",
+        "Império de Aktar",
+        "Aktares"
+      ],
+      "resumo": "Poderoso império do continente além das montanhas do Muro e das Estepes Vítreas, unificado a partir de 940 D.C. pelas conquistas de Senaquerib, inspirado por Aktur. Domina as cidades-estado vassalas por tributos, escravidão e punições cruéis como o empalamento, e mantém toda a magia sob controle estrito do Estado. Seu poder se apoia no Grande Pacto com os anões Crinsom e no culto a Aktur, Tanis e Bismaral.",
+      "campos": {
+        "Governo": "Império governado por um imperador; cidades-estado vassalas governadas por reis-vassalos",
+        "Governante": "Assur",
+        "Religião": "Aktur (deus nacional), Tanis, Bismaral",
+        "Clima": "Desertos gélidos ao sul e estepes temperadas no centro",
+        "Terreno": "Desertos gelados do Sul e estepes temperadas no centro",
+        "Perigos": "Crueldade dos imperadores aktares; soldados transmutados; tributos e escravização; edito imperial que pune com a morte a magia sem controle do Estado",
+        "Data atual": "1500 D.C."
+      },
+      "paginas": [
+        7,
+        14
+      ]
+    },
+    {
+      "nome": "Assur",
+      "tipo": "personagem",
+      "aliases": [
+        "Imperador Assur"
+      ],
+      "resumo": "Imperador do Império Aktar na data atual (1500 D.C.). Ascendeu ao trono em 1488 D.C. após derrotar e esfolar seu meio-irmão Banípal, assassino do pai Sarktom, e renovou o Grande Pacto com os Crinsom. É cruel com os rebeldes e dominou a revolta de Gercham.",
+      "campos": {
+        "Cargo": "Imperador de Aktar",
+        "Raça": "Humano (aktar)",
+        "Onde está": "Império Aktar",
+        "Personalidade": "Cruel, vaidoso e exaltado em suas conquistas"
+      },
+      "paginas": [
+        7,
+        14
+      ]
+    },
+    {
+      "nome": "Sernaqui",
+      "tipo": "personagem",
+      "aliases": [
+        "Rei Sernaqui"
+      ],
+      "resumo": "Rei-vassalo da cidade-estado de Gercham, que conspirou com outras seis cidades-estado uma revolta contra o Império. A conspiração foi descoberta e ele foi capturado por Assur depois do cerco a Gercham.",
+      "campos": {
+        "Cargo": "Rei de Gercham",
+        "Onde está": "Gercham",
+        "Objetivos": "Revolta contra o Império Aktar (fracassada)"
+      },
+      "paginas": [
+        7
+      ]
+    },
+    {
+      "nome": "Gercham",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado vassala do Império cujas muralhas foram destruídas pelas máquinas de guerra de Assur após cerco, por ter se rebelado sob o rei Sernaqui. Seus oficiais foram desmembrados e a população empalada ou escravizada.",
+      "campos": {
+        "Governante": "Rei Sernaqui",
+        "Conhecida por": "Revolta fracassada contra o Império"
+      },
+      "paginas": [
+        7
+      ]
+    },
+    {
+      "nome": "Estepes Vítreas",
+      "tipo": "regiao",
+      "aliases": [
+        "Estepes Vitreas"
+      ],
+      "resumo": "Região que limita ao sul o mundo do Império; as terras além das Estepes Vítreas e do Muro são o território do Império.",
+      "campos": {
+        "Perigos": "Fronteira misteriosa, pouco conhecida em Tagmar"
+      },
+      "paginas": [
+        7,
+        8
+      ]
+    },
+    {
+      "nome": "Muralha dos Deuses",
+      "tipo": "regiao",
+      "aliases": [
+        "Muralhas dos Deuses",
+        "Montanha dos deuses"
+      ],
+      "resumo": "Cordilheira intransponível que fecha ao norte o mundo do Império, num vasto deserto. Refúgio dos Reis Feiticeiros que fugiram do cataclismo, e onde foram recuperadas as Torres Rubras de Vrichem e Mechur.",
+      "campos": {
+        "Terreno": "Cordilheira intransponível",
+        "Perigos": "Reis Feiticeiros ocultos"
+      },
+      "paginas": [
+        8,
+        11,
+        12
+      ]
+    },
+    {
+      "nome": "Muro",
+      "tipo": "regiao",
+      "aliases": [
+        "Montanhas do Muro"
+      ],
+      "resumo": "Montanhas que separam os Reinos Livres de Tagmar das terras do Império.",
+      "campos": {},
+      "paginas": [
+        7
+      ]
+    },
+    {
+      "nome": "Península de Tessaldar",
+      "tipo": "regiao",
+      "aliases": [
+        "Tessaldar",
+        "Península de Tessaltar",
+        "Baía de Tessaldar"
+      ],
+      "resumo": "Península a leste das Cidades-Estado Dictíneas, habitada pelos licantropos Tessaldarianos e pelos bestiais. Foi palco de guerras de domínio e alcançada pelas tropas do Império em 1048 D.C., que tiveram de fugir. Seu litoral é a Baía de Tessaldar.",
+      "campos": {
+        "Habitantes": [
+          "Tessaldarianos",
+          "Bestiais"
+        ]
+      },
+      "paginas": [
+        8,
+        12,
+        14
+      ]
+    },
+    {
+      "nome": "Cidades-Estado Dictíneas",
+      "tipo": "reino",
+      "aliases": [
+        "Dictíneos",
+        "Díctineas",
+        "Cidades-Estado Dictínias",
+        "Cidades-estado díctineas"
+      ],
+      "resumo": "Cidades-estado dos oásis, em posição central entre a península de Tessaldar a leste e as Cidades-Estado Birsas a oeste. Surgiram em 800 D.C. a partir da reconstrução de antigas cidades híctias e rechaçaram as tentativas de invasão do Império em 1350 e 1498 D.C.",
+      "campos": {
+        "Terreno": "Oásis",
+        "Religião": "Sarina e Tauram, com o casamento sagrado",
+        "Raças": "Dictíneos (humanos)"
+      },
+      "paginas": [
+        8,
+        13,
+        14
+      ]
+    },
+    {
+      "nome": "Cidades-Estado Birsas",
+      "tipo": "reino",
+      "aliases": [
+        "Birsos",
+        "Cidades-Estado Birsa",
+        "Cidades-estado birsas",
+        "Cidades birsas"
+      ],
+      "resumo": "Cidades-estado que ocupam a costa noroeste; as mais ao sul são vassalas do Império Aktar. Povo de marinheiros e comerciantes, dominaram as rotas marítimas por suas guildas de comércio e foram submetidas pelo Império em 1492 D.C.",
+      "campos": {
+        "Terreno": "Costa noroeste",
+        "Economia": "Comércio marítimo e guildas de comércio",
+        "Religião": "Bursi (Cambú), em especial"
+      },
+      "paginas": [
+        8,
+        12,
+        14
+      ]
+    },
+    {
+      "nome": "Povo do Deserto",
+      "tipo": "povo",
+      "aliases": [
+        "Povos do Deserto",
+        "Povo dos Desertos"
+      ],
+      "resumo": "Povo que habita os desertos temperados entre as estepes, os oásis e os desertos entre os oásis e a Muralha dos Deuses. Teve o primeiro contato com os híctios em 350 D.C.",
+      "campos": {
+        "Onde vive": "Desertos temperados entre estepes, oásis e a Muralha dos Deuses"
+      },
+      "paginas": [
+        8,
+        12
+      ]
+    },
+    {
+      "nome": "Tessaldarianos",
+      "tipo": "povo",
+      "aliases": [
+        "Tessaldariano",
+        "Licantropos Tessaldarianos"
+      ],
+      "resumo": "Povo de licantropos da Península de Tessaldar, vassalos dos Arcondi num momento da história. Cinco reinos tessaldarianos foram fundados em 20 D.C., cada um governado por um clã. Cultuam a deusa da lua.",
+      "campos": {
+        "Raça": "Licantropo",
+        "Onde vive": "Península de Tessaldar",
+        "Religião": "Deusa da lua"
+      },
+      "paginas": [
+        7,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "nome": "Bestiais",
+      "tipo": "povo",
+      "aliases": [
+        "Bestial",
+        "Homens-fera"
+      ],
+      "resumo": "Homens-fera da Península de Tessaldar, de vida simples e pouco desenvolvida, que passaram de matilhas a clãs e foram escravizados pelos híctios e depois pelos Crinsom. Parte converteu-se ao culto da deusa da lua.",
+      "campos": {
+        "Onde vive": "Península de Tessaldar",
+        "Costumes": "Aldeias bestiais; escambo; comunicação por símbolos e sons"
+      },
+      "paginas": [
+        7,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "nome": "Crinsom",
+      "tipo": "raca",
+      "aliases": [
+        "Crinsons",
+        "Anões Crinsom"
+      ],
+      "resumo": "Anões que despertaram a titã-segunda Tanis e a adoram. Banidos de Tagmar e vagando pelos Subterrâneos, chegaram ao Império em 924 D.C. e celebraram o Grande Pacto. São vistos como raça sanguinária e cometem grandes atrocidades; usam bestiais como mão de obra escrava.",
+      "campos": {
+        "Religião": "Tanis",
+        "Temperamento": "Sanguinários; fazem oferendas às chamas de Tanis nos subterrâneos",
+        "Onde vive": "Subterrâneos do Império"
+      },
+      "paginas": [
+        9,
+        10,
+        11,
+        13
+      ]
+    },
+    {
+      "nome": "Sorpion",
+      "tipo": "raca",
+      "aliases": [
+        "Sorpions"
+      ],
+      "resumo": "Raça inteligente brutal que, em sua maioria, se opõe aos humanos; há relatos de viajantes salvos por sorpions.",
+      "campos": {
+        "Temperamento": "Brutais"
+      },
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Dzaren",
+      "tipo": "raca",
+      "aliases": [
+        "Dzarens"
+      ],
+      "resumo": "Raça inteligente ardilosa, mas honrada: uma vez dada a palavra, a cumpre até o fim.",
+      "campos": {
+        "Temperamento": "Ardilosos e honrados"
+      },
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Ksaro",
+      "tipo": "raca",
+      "aliases": [
+        "Ksaros"
+      ],
+      "resumo": "Raça do Império de que há relatos de viajantes salvos por ksaros.",
+      "campos": {},
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Gigante do Deserto",
+      "tipo": "criatura",
+      "aliases": [
+        "Gigantes do deserto"
+      ],
+      "resumo": "Gigantes dos desertos; há histórias de viajantes que tiveram a vida salva por eles.",
+      "campos": {
+        "Habitat": "Desertos"
+      },
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Reis Feiticeiros",
+      "tipo": "povo",
+      "aliases": [
+        "Rei Feiticeiro",
+        "Rei-feiticeiro"
+      ],
+      "resumo": "Poderosos magos governantes de uma era de caos, destruídos pelos deuses com cataclismas. Ainda existem ocultos nas regiões mais inóspitas, e seu poder em algumas noites rivaliza com o dos dragões-imperiais.",
+      "campos": {
+        "Onde vive": "Regiões inóspitas; Muralha dos Deuses"
+      },
+      "paginas": [
+        9,
+        11
+      ]
+    },
+    {
+      "nome": "Dragão-Imperial",
+      "tipo": "criatura",
+      "aliases": [
+        "Dragões-imperiais"
+      ],
+      "resumo": "Dragões cujo poder é rivalizado, em algumas noites, pelo dos Reis Feiticeiros.",
+      "campos": {},
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Aktur",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus nacional de Aktar e seu principal protetor; é como Blator é conhecido no Império. Deus da guerra, deseja batalhas por todo o mundo e inspirou a política de conquista cruel dos imperadores. Apareceu a Senaquerib em 920 D.C.",
+      "campos": {
+        "Domínios": "Guerra",
+        "Símbolo": "Homens-touros alados",
+        "Nome em Tagmar": "Blator"
+      },
+      "paginas": [
+        10,
+        11
+      ]
+    },
+    {
+      "nome": "Bismaral",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus da fertilidade, agricultura e vida no campo; é como Sevides é conhecido no Império. Considerado justo, precisa ser ajudado pelos homens com irrigação e adubagem. Os díctineos acreditam que o casamento sagrado de Sarina e Tauram assegura sua vinda após a seca.",
+      "campos": {
+        "Domínios": "Fertilidade, agricultura, vida no campo",
+        "Nome em Tagmar": "Sevides"
+      },
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "nome": "Bursi",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus do comércio e da diplomacia, muito venerado pelos birsos. Também conhecido como Cambú.",
+      "campos": {
+        "Domínios": "Comércio, diplomacia"
+      },
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "nome": "Sarina",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deusa da natureza, fertilidade e vida, de paz e veneração à natureza; é como Maira é conhecida pelos dictíneos.",
+      "campos": {
+        "Domínios": "Natureza, fertilidade, vida",
+        "Nome em Tagmar": "Maira"
+      },
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "nome": "Tanis",
+      "tipo": "divindade",
+      "aliases": [
+        "Titã-Segunda Tanis"
+      ],
+      "resumo": "Titã-segunda despertada de seu sono subterrâneo pelos anões Crinsom, que a adoram. Quis ser deusa, deu poderes a seus sacerdotes e inspirou os Crinsom a subjugar outros anões, até ser derrotada por Parom, Blator, Crisagom e Selimom e passar a agir discretamente. Pelo Grande Pacto estabeleceu sua igreja no Império. É infantil e voluntariosa, mas se preocupa com seus adoradores.",
+      "campos": {
+        "Domínios": "Fogo, chama eterna",
+        "Símbolo": "Pilar de chama eterna",
+        "Personalidade": "Infantil e voluntariosa"
+      },
+      "paginas": [
+        9,
+        10
+      ]
+    },
+    {
+      "nome": "Tauram",
+      "tipo": "divindade",
+      "aliases": [
+        "Deus-touro"
+      ],
+      "resumo": "Deus-touro da virilidade, força, honra e bravura, que concede legitimidade ao poder real. É conhecido em Tagmar como Crisagom.",
+      "campos": {
+        "Domínios": "Virilidade, força, honra, bravura, legitimidade do poder real",
+        "Nome em Tagmar": "Crisagom"
+      },
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "nome": "Trina",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deusa do mar, das nascentes e dos rios, caprichosa e de temperamento instável. Também conhecida como Gânis.",
+      "campos": {
+        "Domínios": "Mar, nascentes, rios",
+        "Personalidade": "Caprichosa, instável"
+      },
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "nome": "Parom",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus que repreendeu Tanis e a enfrentou, vencendo-a com a ajuda de Blator, Crisagom e Selimom.",
+      "campos": {},
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "nome": "Selimon",
+      "tipo": "divindade",
+      "aliases": [
+        "Selimom"
+      ],
+      "resumo": "Deus de Tagmar que auxilia a região do Império, mas cujo culto foi esquecido ali; uniu-se a Parom contra Tanis.",
+      "campos": {},
+      "paginas": [
+        9,
+        10
+      ]
+    },
+    {
+      "nome": "Lena",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deusa de Tagmar que auxilia o Império, mas cujo culto foi esquecido ali.",
+      "campos": {},
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Plandis",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus de Tagmar que auxilia o Império, mas cujo culto foi esquecido ali.",
+      "campos": {},
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Cruine",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus de Tagmar que auxilia o Império, mas cujo culto foi esquecido ali.",
+      "campos": {},
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Palier",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus de Tagmar que auxilia o Império, mas cujo culto foi esquecido ali.",
+      "campos": {},
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Crezir",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus de Tagmar que auxilia o Império, mas cujo culto foi esquecido ali.",
+      "campos": {},
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Quiris",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus de Tagmar que auxilia o Império, mas cujo culto foi esquecido ali.",
+      "campos": {},
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Liris",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus de Tagmar que auxilia o Império, mas cujo culto foi esquecido ali.",
+      "campos": {},
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Grande Pacto",
+      "tipo": "conceito",
+      "aliases": [
+        "grande pacto"
+      ],
+      "resumo": "Acordo celebrado em 924 D.C. entre o Império Aktar e os anões Crinsom: em troca da Magia Magmática e do culto a Tanis, o Império adora Tanis e fornece, por magia transmutadora, uma mulher Crinsom a cada dois anos. É renovado a cada novo imperador.",
+      "campos": {
+        "Quando": "924 D.C., renovado a cada coroação"
+      },
+      "paginas": [
+        11,
+        13
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "Assur",
+      "para": "Império Aktar",
+      "tipo": "governa"
+    },
+    {
+      "de": "Sernaqui",
+      "para": "Gercham",
+      "tipo": "governa"
+    },
+    {
+      "de": "Gercham",
+      "para": "Império Aktar",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Sernaqui",
+      "para": "Assur",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Estepes Vítreas",
+      "para": "Império Aktar",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Muralha dos Deuses",
+      "para": "Império Aktar",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Cidades-Estado Dictíneas",
+      "para": "Península de Tessaldar",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Cidades-Estado Dictíneas",
+      "para": "Cidades-Estado Birsas",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Império Aktar",
+      "para": "Cidades-Estado Birsas",
+      "tipo": "governa"
+    },
+    {
+      "de": "Império Aktar",
+      "para": "Cidades-Estado Dictíneas",
+      "tipo": "em_guerra_com"
+    },
+    {
+      "de": "Povo do Deserto",
+      "para": "Muralha dos Deuses",
+      "tipo": "habita"
+    },
+    {
+      "de": "Tessaldarianos",
+      "para": "Península de Tessaldar",
+      "tipo": "habita"
+    },
+    {
+      "de": "Bestiais",
+      "para": "Península de Tessaldar",
+      "tipo": "habita"
+    },
+    {
+      "de": "Crinsom",
+      "para": "Império Aktar",
+      "tipo": "habita"
+    },
+    {
+      "de": "Crinsom",
+      "para": "Tanis",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Crinsom",
+      "para": "Império Aktar",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Crinsom",
+      "para": "Bestiais",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Reis Feiticeiros",
+      "para": "Muralha dos Deuses",
+      "tipo": "habita"
+    },
+    {
+      "de": "Império Aktar",
+      "para": "Aktur",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Império Aktar",
+      "para": "Tanis",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Império Aktar",
+      "para": "Bismaral",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Cidades-Estado Dictíneas",
+      "para": "Sarina",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Cidades-Estado Dictíneas",
+      "para": "Tauram",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Cidades-Estado Birsas",
+      "para": "Bursi",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Aktur",
+      "para": "Império Aktar",
+      "tipo": "patrono_de"
+    },
+    {
+      "de": "Tanis",
+      "para": "Crinsom",
+      "tipo": "patrono_de"
+    },
+    {
+      "de": "Tanis",
+      "para": "Parom",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Parom",
+      "para": "Tanis",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Selimon",
+      "para": "Parom",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Grande Pacto",
+      "para": "Crinsom",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Império Aktar",
+      "para": "Grande Pacto",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Crinsom",
+      "para": "Grande Pacto",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Sorpion",
+      "para": "Império Aktar",
+      "tipo": "habita"
+    },
+    {
+      "de": "Dzaren",
+      "para": "Império Aktar",
+      "tipo": "habita"
+    },
+    {
+      "de": "Ksaro",
+      "para": "Império Aktar",
+      "tipo": "habita"
+    },
+    {
+      "de": "Gigante do Deserto",
+      "para": "Povo do Deserto",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Dragão-Imperial",
+      "para": "Reis Feiticeiros",
+      "tipo": "relacionado_a"
+    }
+  ]
+}

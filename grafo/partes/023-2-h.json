@@ -1,0 +1,402 @@
+{
+ "livro": "023",
+ "paginas": [
+  126,
+  131
+ ],
+ "entidades": [
+  {
+   "nome": "Estátua de Cristal",
+   "tipo": "item",
+   "resumo": "Estátua de cristal fosco de um homem de joelhos com a espada cravada na cabeça de um dragão, memorial de Hector Folha-Pálida; quem se aproxima revive em visões a batalha.",
+   "campos": {
+    "Tipo": "Estátua",
+    "Origem": "Arcana",
+    "Raridade": "Única",
+    "Descrição": "Estátua de cristal levemente fosco de um homem ajoelhado sobre a espada, cravada na cabeça de um dragão",
+    "Poderes": "Quem chega a 100 m começa a ter visões da batalha, mais claras quanto mais perto; cada pessoa é afetada uma vez, sem resistência possível; o cristal é indestrutível por meios comuns",
+    "História": "Após a morte de Hector contra o Dragão Vermelho, o mago e o bardo, seus amigos, transformaram a cabeça do dragão, Hector e sua espada em cristal e lançaram o feitiço da visão.",
+    "Onde está": "No centro do vilarejo defendido por Hector, perto das montanhas onde ele nasceu"
+   },
+   "paginas": [
+    126,
+    127,
+    128
+   ]
+  },
+  {
+   "nome": "Hector Folha-Pálida",
+   "tipo": "personagem",
+   "resumo": "Meio-elfo do Segundo Ciclo, Cavaleiro da Honra e sacerdote de Crizagom, que morreu matando um Dragão Vermelho ao defender um vilarejo; seu sacrifício virou a Estátua de Cristal.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Profissão": "Cavaleiro da Honra, sacerdote de Crizagom"
+   },
+   "paginas": [
+    126,
+    127,
+    128
+   ]
+  },
+  {
+   "nome": "Reis-Feiticeiros",
+   "tipo": "personagem",
+   "resumo": "Governantes malignos das terras ao norte, que espalham morte e escravidão; um deles tinha o Dragão Vermelho como servo.",
+   "paginas": [
+    127
+   ]
+  },
+  {
+   "nome": "Fabulus, A Manipuladora",
+   "tipo": "item",
+   "resumo": "Flauta doce negra e dourada que controla uma pessoa por uma semana como a magia Sugestão; criada por Gernal para o bardo Febian.",
+   "campos": {
+    "Tipo": "Flauta",
+    "Origem": "Arcana",
+    "Raridade": "Única",
+    "Descrição": "Flauta doce negra com detalhes dourados e entalhes que brilham levemente ao luar",
+    "Poderes": "Controla uma pessoa como Sugestão (10), mas com duração de uma semana, um alvo por vez",
+    "História": "O bardo Febian, amargurado com as injustiças, ouviu de Gernal, mago da Guarda Arcana de Runa, que ele criaria um encanto; Gernal foi enforcado por traição contra o Conselho depois de enviar a flauta."
+   },
+   "paginas": [
+    128,
+    129
+   ]
+  },
+  {
+   "nome": "Febian",
+   "tipo": "personagem",
+   "resumo": "Bardo que viajou por toda Tagmar, tornou-se cético e recebeu de Gernal a flauta Fabulus.",
+   "campos": {
+    "Profissão": "Bardo"
+   },
+   "paginas": [
+    128,
+    129
+   ]
+  },
+  {
+   "nome": "Gernal",
+   "tipo": "personagem",
+   "resumo": "Mago, oficial da Guarda Arcana de Runa, que criou Fabulus e foi enforcado por traição contra o Conselho.",
+   "campos": {
+    "Profissão": "Mago",
+    "Cargo": "Oficial da Guarda Arcana"
+   },
+   "paginas": [
+    128,
+    129
+   ]
+  },
+  {
+   "nome": "Guarda Arcana",
+   "tipo": "organizacao",
+   "resumo": "Guarda de Runa/Portis, ligada ao Conselho de magos, à qual pertencia Gernal.",
+   "campos": {
+    "Sede": "Runa"
+   },
+   "paginas": [
+    117,
+    128
+   ]
+  },
+  {
+   "nome": "Harpa de Zeena",
+   "tipo": "item",
+   "resumo": "Harpa de madeira ornada de ouro e prata que evoca uma manifestação de Maira na forma de um animal escolhido pelo harpista; feita pelo sacerdote Calicante.",
+   "campos": {
+    "Tipo": "Harpa",
+    "Origem": "Sagrada",
+    "Raridade": "Única",
+    "Descrição": "Harpa de madeira com entalhes dourados e prateados e cordas levemente esverdeadas; nome Zeena entalhado; 70 x 25 x 12 cm, 5 kg, 19 cordas",
+    "Poderes": "Evoca um animal (manifestação de Maira) em círculo de 10 m, com todas as características do ser escolhido, sob controle do harpista; exige teste de Música Instrumental: Fácil (domésticos), Difícil (selvagens) ou Absurdo (criaturas místicas); impossível conjurar ser racional; demora rodadas iguais ao Estágio do animal; dura até o animal ser destruído ou o harpista ficar inconsciente; 1 vez por dia",
+    "Restrições": "Corda que arrebenta (falha) é substituída após consagração a Maira por um sacerdote",
+    "História": "Criada por Calicante, sacerdote de Maira, inspirado em Zeena tocando para pássaros; enviada por uma águia a Zeena, que partira a Savarossa, e nunca mais se soube dela.",
+    "Onde está": "Desaparecida com Zeena"
+   },
+   "paginas": [
+    129,
+    130
+   ]
+  },
+  {
+   "nome": "Zeena",
+   "tipo": "personagem",
+   "resumo": "Barda devota de Maira e amiga dos animais, que inspirou a harpa que leva seu nome e partiu para Savarossa.",
+   "campos": {
+    "Profissão": "Barda"
+   },
+   "paginas": [
+    129
+   ]
+  },
+  {
+   "nome": "Calicante",
+   "tipo": "personagem",
+   "resumo": "Sacerdote de Maira que criou a Harpa de Zeena.",
+   "campos": {
+    "Profissão": "Sacerdote de Maira"
+   },
+   "paginas": [
+    129
+   ]
+  },
+  {
+   "nome": "Savarossa",
+   "tipo": "cidade",
+   "resumo": "Cidade com grande biblioteca, onde Matreo estudou e onde Zeena foi ver seu antigo mestre.",
+   "paginas": [
+    129,
+    130
+   ],
+   "aliases": [
+    "Saravossa"
+   ]
+  },
+  {
+   "nome": "Leitor Voraz",
+   "tipo": "item",
+   "resumo": "Lente monocular de prata com o símbolo da Ordem da Luz, capaz de decifrar qualquer escrita de Tagmar; 23 foram feitas para pesquisadores da Ordem.",
+   "campos": {
+    "Tipo": "Lente monocular",
+    "Origem": "Sagrada",
+    "Raridade": "Muito Raro",
+    "Descrição": "Lente monocular de vidro em armação de prata com o símbolo da Ordem da Luz",
+    "Poderes": "Decifra qualquer escrita existente em Tagmar",
+    "História": "O sacerdote curioso Matreo decifrou rapidamente uma escrita em Malês Meridional Arcaico com termos de línguas selvagens; com seu método, um mago criou 23 lentes para a Ordem, algumas extraviadas."
+   },
+   "paginas": [
+    130
+   ]
+  },
+  {
+   "nome": "Matreo",
+   "tipo": "personagem",
+   "resumo": "Sacerdote da Ordem da Luz de Palier, brilhante e curioso, que inspirou a criação dos Leitores Vorazes.",
+   "campos": {
+    "Profissão": "Sacerdote da Ordem da Luz"
+   },
+   "paginas": [
+    130
+   ]
+  },
+  {
+   "nome": "Ordem da Luz",
+   "tipo": "organizacao",
+   "resumo": "Ordem sacerdotal de Palier, com congregação e pesquisadores ligados a Savarossa.",
+   "campos": {
+    "Sede": "Savarossa (biblioteca)"
+   },
+   "paginas": [
+    130
+   ]
+  },
+  {
+   "nome": "Livro da História de Tagmar",
+   "tipo": "item",
+   "resumo": "Tomo enorme deixado por Palier com toda a história do mundo desde o Primeiro Ciclo, esquecido após o Cataclisma.",
+   "campos": {
+    "Tipo": "Livro",
+    "Origem": "Divino",
+    "Raridade": "Único",
+    "Descrição": "Livro de 1 m de altura, couro sempre liso mas de aparência velha, páginas de seda, escrito em élfico antigo",
+    "Poderes": "Registra todo feito que move a história de Tagmar; é impossível lê-lo por inteiro, mas dizendo um nome específico, o livro abre na página dos feitos dele",
+    "História": "Deixado por Palier aos elfos para ser protegido, não lido; acreditava-se que Cruine o leria quando as raças dialogassem com os deuses; após o Cataclisma foi esquecido, citado só em pergaminhos do Segundo Ciclo."
+   },
+   "paginas": [
+    130,
+    131
+   ]
+  },
+  {
+   "nome": "Maldição de Prata",
+   "tipo": "item",
+   "resumo": "Moeda de prata demoníaca que dobra a prata da bolsa em que está, mas leva seus donos à loucura e ao crime; criada pelo demônio Argentori.",
+   "campos": {
+    "Tipo": "Moeda",
+    "Origem": "Demoníaca",
+    "Raridade": "Rara",
+    "Descrição": "Moeda de prata comum, de brilho muito atraente à primeira vista que depois se perde",
+    "Poderes": "Dobra a quantia de moedas de prata na algibeira ou carteira em que estiver (fazendo surgir outra após 24 horas junto de ao menos uma moeda de prata)",
+    "Maldições": "Resiste a qualquer marca e sempre se confunde com moedas comuns, trocando de mão; todo possuidor enlouqueceu e há crime em sua história",
+    "História": "Julgada dádiva de Cambu e depois brincadeira de Palier, um sacerdote descobriu que era criação de Argentori."
+   },
+   "paginas": [
+    131
+   ]
+  },
+  {
+   "nome": "Argentori",
+   "tipo": "divindade",
+   "resumo": "Poderoso demônio que criou a Maldição de Prata.",
+   "campos": {
+    "Alinhamento": "Demoníaco"
+   },
+   "paginas": [
+    131
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Estátua de Cristal",
+   "para": "Hector Folha-Pálida",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Hector Folha-Pálida",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Hector Folha-Pálida",
+   "para": "Dragão Vermelho",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Dragão Vermelho",
+   "para": "Reis-Feiticeiros",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Hector Folha-Pálida",
+   "para": "Segundo Ciclo",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Hector Folha-Pálida",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Hector Folha-Pálida",
+   "para": "Reis-Feiticeiros",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Reis-Feiticeiros",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Fabulus, A Manipuladora",
+   "para": "Gernal",
+   "tipo": "criou"
+  },
+  {
+   "de": "Fabulus, A Manipuladora",
+   "para": "Febian",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Gernal",
+   "para": "Guarda Arcana",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Gernal",
+   "para": "Runa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Guarda Arcana",
+   "para": "Runa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Febian",
+   "para": "Gernal",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Harpa de Zeena",
+   "para": "Calicante",
+   "tipo": "criou"
+  },
+  {
+   "de": "Harpa de Zeena",
+   "para": "Zeena",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Calicante",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Zeena",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Harpa de Zeena",
+   "para": "Maira",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Zeena",
+   "para": "Savarossa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Calicante",
+   "para": "Zeena",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Leitor Voraz",
+   "para": "Ordem da Luz",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Matreo",
+   "para": "Ordem da Luz",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ordem da Luz",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Matreo",
+   "para": "Savarossa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ordem da Luz",
+   "para": "Savarossa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Livro da História de Tagmar",
+   "para": "Palier",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Palier",
+   "para": "Livro da História de Tagmar",
+   "tipo": "criou"
+  },
+  {
+   "de": "Livro da História de Tagmar",
+   "para": "Cataclismo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Livro da História de Tagmar",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Argentori",
+   "para": "Maldição de Prata",
+   "tipo": "criou"
+  },
+  {
+   "de": "Maldição de Prata",
+   "para": "Cambu",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

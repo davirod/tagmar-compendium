@@ -1,0 +1,227 @@
+{
+  "livro": "031",
+  "paginas": [29, 46],
+  "entidades": [
+    {
+      "nome": "Templo de Todos os Deuses",
+      "tipo": "local",
+      "aliases": ["Templos de Todos os Deuses", "Ruínas do templo"],
+      "resumo": "Antigo templo erguido para adorar todos os deuses, baluarte das forças sagradas contra os demonistas Bankdi no Terceiro Ciclo. Estava soterrado e foi revelado pelos tremores, no centro de um vale profundo atrás das montanhas de Tória. Tem estátuas de leões, dois obeliscos e inscrição à memória de todos os deuses; paredes e cúpula são indestrutíveis.",
+      "campos": {
+        "Onde fica": "Vale atrás das montanhas ao sul de Calco, perto de Tória e do Forte Águas Profundas",
+        "Função": "Templo de culto a todos os deuses e base de operações contra os demonistas Bankdi",
+        "Perigos": "Orcos sobreviventes, demônios menores, blatárias, armadilha da arca, maldição para ateus (Maldições 4, Força de Ataque 10)",
+        "Segredo": "Áreas: 1 pátio principal (centenas de orcos mortos, 6 orcos emboscados, 12 colunas com símbolos de deuses); 2 antecâmara (alavanca e portão armadilhados, 8 colunas sobre o Segundo Ciclo); 3 nave (estátua de 4 m de um sacerdote; porta com enigma: empurrar Maira, Cruine, Crezir nessa ordem); 4 sala de reuniões; 5 depósito (orco assustado); 6 cozinha (Lidienne); 7 biblioteca (dois demônios menores e altar de ocultista); 8 sala de orações (fantasma de Licanor, colunas do Primeiro Ciclo); 9 dormitórios (ninhos de blatárias em 1 a 3 de 1d10); 10 laboratório (forja alimentada por lava); 11 quarto do grão-mestre (arca com 3 trancas e Livro das Revelações). Inconsistência de numeração: o texto chama a área 10 de 'quarto do grão-mestre' e de 'laboratório'."
+      },
+      "paginas": [29, 30, 34, 38]
+    },
+    {
+      "nome": "Licanor, O Bravo",
+      "tipo": "personagem",
+      "aliases": ["Licanor", "Fantasma do grão-mestre"],
+      "resumo": "18º Grão-Mestre do templo, cujo busto está entre as pinturas da sala de orações. Depois de morto recusou-se a entrar no descanso do Reino dos Mortos e jurou proteger o templo.",
+      "campos": {"Cargo": "18º Grão-Mestre da Ordem", "Onde está": "Sala de orações do Templo de Todos os Deuses", "Segredo": "Aparece só a um personagem, de preferência sacerdote ou de maior Aura, de joelhos em oração com brilho azulado; é inofensivo, exceto se o grupo conspurcar o templo, por exemplo invocando demônios."},
+      "paginas": [37, 38]
+    },
+    {
+      "nome": "Ocultista do Templo",
+      "tipo": "personagem",
+      "aliases": ["Ocultista de roupas negras"],
+      "resumo": "Humano de roupas negras e símbolos demoníacos, achado morto aos pés do altar na biblioteca do templo.",
+      "campos": {"Profissão": "Ocultista", "Onde está": "Biblioteca do Templo de Todos os Deuses (área 7)", "Segredo": "É o homem de preto que mandava nos orcos: quebrou o encanto da lanterna e libertou um demônio poderoso, que o matou e deixou dois servos para procurar o Livro das Revelações, que traria a localização de outras lanternas."},
+      "paginas": [37, 43]
+    },
+    {
+      "nome": "Lamparina de Aprisionamento",
+      "tipo": "item",
+      "aliases": ["Lanterna de aprisionamento", "Lamparina de prata"],
+      "resumo": "Grande lamparina de prata decorada com ouro branco, com vidros partidos e corpo retorcido, num altar da biblioteca do templo. Era um objeto mágico antigo de aprisionamento.",
+      "campos": {"Tipo": "Objeto mágico de aprisionamento", "Poderes": "Aprisionava um demônio poderoso; Análise a revela encantada; teste de Misticismo (Médio) revela sua função", "Onde está": "Altar na biblioteca (área 7)", "História": "Foi quebrada pelo ocultista com um ritual de Quebra de Encantos de origem demoníaca"},
+      "paginas": [37]
+    },
+    {
+      "nome": "Livro das Revelações",
+      "tipo": "item",
+      "aliases": ["Livro de Revelações"],
+      "resumo": "Livro de mais de 200 páginas em branco que responde a uma pergunta falada, escrevendo a resposta (por vezes em enigma) na primeira página em branco. Imune a meios naturais. Teve papel fundamental na guerra contra a Seita Bankdi. Hoje tem só três folhas em branco; quando acabarem, perde os poderes.",
+      "campos": {"Tipo": "Livro mágico", "Poderes": "Responde a uma pergunta por uso; só 3 páginas restantes; imune a água, fogo e tempo", "Onde está": "Com o grupo, após ser entregue por Jarede (que ficou com os demais itens); os orcos não souberam decifrá-lo", "História": "Origem desconhecida: o Colégio do Conhecimento diz que dele Artradis escreveu O Tratado; a Ordem da Luz diz que foi dado aos elfos por um enviado na Ponte de Palier, nas florestas de Âmien, para o Mais Sábio usar contra os demonistas"},
+      "paginas": [41, 45]
+    },
+    {
+      "nome": "Diário do Último Grão-Mestre",
+      "tipo": "item",
+      "aliases": ["Livro do diário do grão-mestre"],
+      "resumo": "Livro de capa negra e dura achado na arca de pedra do quarto do grão-mestre. Quase todo em idioma desconhecido, com trechos em Malês, relata o ritual que aprisionou o mal e criou cinco armas poderosas contra os demônios.",
+      "campos": {"Tipo": "Diário", "Onde está": "Arca de pedra do quarto do grão-mestre", "Segredo": "É o livro que os demônios procuravam; descreve os cinco objetos mágicos que permitiram ao Mais Sábio derrotar os demônios; não é mágico"},
+      "paginas": [41, 42]
+    },
+    {
+      "nome": "Anel de Robus",
+      "tipo": "item",
+      "aliases": [],
+      "resumo": "Anel de anilien incrustado com rubi, dado por Robus Costa-Larga ao Barão Rimbard. Evoca a magia Resistência 2 uma vez ao dia.",
+      "campos": {"Tipo": "Anel mágico", "Poderes": "Resistência 2, uma vez ao dia", "Onde está": "No dedo do zumbi do filho do Barão, na Ilha do Tesouro", "História": "O rubi era de um colar de proteção da mãe de Robus; Robus mandou forjar o anel e o ofereceu ao Barão como pagamento pela estadia dos anões, pelo material perdido na tempestade e pela escolta"},
+      "paginas": [15, 45]
+    },
+    {
+      "nome": "Robus Costa-Larga",
+      "tipo": "personagem",
+      "aliases": ["Robus CostaLarga"],
+      "resumo": "Anão líder de uma caravana, hóspede do Barão Rimbard numa tempestade; deu ao Barão o anel de rubi que leva seu nome.",
+      "campos": {"Raça": "Anão", "Cargo": "Líder de caravana de anões"},
+      "paginas": [45]
+    },
+    {
+      "nome": "Anilien",
+      "tipo": "item",
+      "aliases": [],
+      "resumo": "Metal comum no Plano Elemental da Terra, muito duro, extremamente resistente e estranhamente leve.",
+      "campos": {"Tipo": "Material"},
+      "paginas": [45]
+    },
+    {
+      "nome": "Colégio do Conhecimento",
+      "tipo": "organizacao",
+      "aliases": ["Colégio do conhecimento"],
+      "resumo": "Colégio de magia cuja doutrina é O Tratado, escrito por seu lendário fundador Artradis.",
+      "campos": {"Sede": "Não informada", "Líder": "Artradis (fundador)"},
+      "paginas": [45]
+    },
+    {
+      "nome": "Artradis",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Lendário fundador do Colégio do Conhecimento e suposto autor de O Tratado a partir do Livro das Revelações.",
+      "campos": {"Cargo": "Fundador do Colégio do Conhecimento"},
+      "paginas": [45]
+    },
+    {
+      "nome": "Ordem da Luz",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Ordem religiosa de devoção a Palier, Deus do conhecimento e da magia.",
+      "campos": {"Objetivo": "Devoção a Palier"},
+      "paginas": [45]
+    },
+    {
+      "nome": "Ponte de Palier",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Local nas florestas de Âmien onde um enviado maior teria entregue aos elfos o Livro das Revelações.",
+      "campos": {"Onde fica": "Florestas de Âmien"},
+      "paginas": [45]
+    },
+    {
+      "nome": "Florestas de Âmien",
+      "tipo": "regiao",
+      "aliases": ["Floresta de Âmien"],
+      "resumo": "Florestas onde fica a Ponte de Palier.",
+      "campos": {"Terreno": "Floresta"},
+      "paginas": [45]
+    },
+    {
+      "nome": "Blur",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade secreta dos anões, de onde vem a liga metálica anã das barras dos portões do templo.",
+      "campos": {"Habitantes": "Anões"},
+      "paginas": [33]
+    },
+    {
+      "nome": "Demônio Menor",
+      "tipo": "criatura",
+      "aliases": ["Demônios Menores"],
+      "resumo": "Demônio pequeno de olhos amarelos brilhantes, que voa e emite chiados incompreensíveis. Dois estavam na biblioteca, enviados pelo demônio libertado para achar um livro.",
+      "campos": {"Categoria": "Demônios", "Estágio": "1", "Defesa": "L3", "EF": "11", "EH": "11", "Ataques": "Mordida", "Habilidades": "Voa", "Nota": "Tabela embaralhada; números associados com baixa segurança."},
+      "paginas": [35, 46]
+    },
+    {
+      "nome": "Demônio Tipo I",
+      "tipo": "criatura",
+      "aliases": ["Demônio tipo I"],
+      "resumo": "Demônio de pouco mais de 1 m, humanoide, pele avermelhada, rosto coberto de espinhos, dentes irregulares e asas de morcego. Ataca com garras e hálito flamejante (a cada 4 rodadas) e emana medo.",
+      "campos": {"Categoria": "Demônios", "Ataques": ["Garras", "Hálito flamejante"], "Habilidades": "Aura de medo, voa", "Nota": "Tabela embaralhada; estatísticas não associadas com segurança."},
+      "paginas": [43, 44, 46]
+    },
+    {
+      "nome": "Demônio Tipo II",
+      "tipo": "criatura",
+      "aliases": ["Demônio de tamanho médio", "Demônio tipo II"],
+      "resumo": "Demônio de tamanho humano, pele escura, patas de bode, dois chifres de carneiro e garras negras. Usa Doenças 1 e Escuridão 1 em quem ataca à distância. No texto da aventura é chamado de 'menor' ou 'tipo médio'.",
+      "campos": {"Categoria": "Demônios", "Ataques": ["Garras negras"], "Magias e poderes especiais": ["Doenças 1", "Escuridão 1"], "Nota": "O livro não numera este tipo; é identificado só pela descrição e pelas magias."},
+      "paginas": [43, 44]
+    },
+    {
+      "nome": "Demônio Tipo III",
+      "tipo": "criatura",
+      "aliases": ["Demônio tipo III"],
+      "resumo": "Demônio de quase 5 m, cabeça de bode com três pares de chifres, braços enormes com garras negras e dois pares de asas de dragão. Está acorrentado por correntes mágicas de prata e amordaçado: não pode usar hálito, magias nem chamas infernais, e só ataca com garras e penalidades. Foge ao sofrer ataques.",
+      "campos": {"Categoria": "Demônios", "Estágio": "12", "Defesa": "P2", "EF": "156", "EH": "63", "Ataques": "Garras", "Pontos fracos": "Correntes mágicas o impedem de usar poderes; foge após várias rodadas de ataques", "Pontos fortes": "Se for libertado, terá todos os poderes", "Nota": "Tabela embaralhada; apenas os primeiros números associados com segurança."},
+      "paginas": [43, 44, 46]
+    },
+    {
+      "nome": "Blatária",
+      "tipo": "criatura",
+      "aliases": ["Blatárias"],
+      "resumo": "Inseto que forma ninhos de até 10 adultas, nos dormitórios do templo, e ataca quem entra.",
+      "campos": {"Categoria": "Insetos", "Estágio": "1", "Defesa": "L3", "EF": "1", "EH": "4", "Ataques": "Ferrão", "Habitat": "Dormitórios do templo", "Nota": "Tabela embaralhada; números associados com baixa segurança."},
+      "paginas": [39, 46]
+    },
+    {
+      "nome": "Arruaceiro",
+      "tipo": "criatura",
+      "aliases": ["Arruaceiros", "Arruaceiro Líder"],
+      "resumo": "Jovens desordeiros da festa em Abrasil, armados com porretes, liderados por Raste, que usa gládio.",
+      "campos": {"Categoria": "Humanos", "Estágio": "1", "Defesa": "L0", "EF": "14", "EH": "0", "Ataques": "Porrete", "Variantes": "Arruaceiro Líder (Raste): gládio, EF 14, EH 8"},
+      "paginas": [8, 46]
+    }
+  ],
+  "relacoes": [
+    {"de": "Templo de Todos os Deuses", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "O Templo de Todos os Deuses", "para": "Templo de Todos os Deuses", "tipo": "se_passa_em"},
+    {"de": "Templo de Todos os Deuses", "para": "Calco", "tipo": "fica_em"},
+    {"de": "Templo de Todos os Deuses", "para": "Tória", "tipo": "fica_em"},
+    {"de": "Licanor, O Bravo", "para": "Templo de Todos os Deuses", "tipo": "fica_em"},
+    {"de": "Licanor, O Bravo", "para": "Templo de Todos os Deuses", "tipo": "governa"},
+    {"de": "Licanor, O Bravo", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Ocultista do Templo", "para": "Templo de Todos os Deuses", "tipo": "fica_em"},
+    {"de": "Ocultista do Templo", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Ocultista do Templo", "para": "Seita Bankdi", "tipo": "serve_a"},
+    {"de": "Lamparina de Aprisionamento", "para": "Templo de Todos os Deuses", "tipo": "fica_em"},
+    {"de": "Lamparina de Aprisionamento", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Livro das Revelações", "para": "Templo de Todos os Deuses", "tipo": "fica_em"},
+    {"de": "Livro das Revelações", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Livro das Revelações", "para": "O Mais Sábio", "tipo": "pertence_a"},
+    {"de": "Livro das Revelações", "para": "Seita Bankdi", "tipo": "inimigo_de"},
+    {"de": "Artradis", "para": "Colégio do Conhecimento", "tipo": "lidera"},
+    {"de": "Colégio do Conhecimento", "para": "Livro das Revelações", "tipo": "relacionado_a"},
+    {"de": "Ordem da Luz", "para": "Palier", "tipo": "cultua"},
+    {"de": "Ordem da Luz", "para": "Livro das Revelações", "tipo": "relacionado_a"},
+    {"de": "Ponte de Palier", "para": "Florestas de Âmien", "tipo": "fica_em"},
+    {"de": "Diário do Último Grão-Mestre", "para": "Templo de Todos os Deuses", "tipo": "fica_em"},
+    {"de": "Diário do Último Grão-Mestre", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Anel de Robus", "para": "Filho do Barão Rimbard", "tipo": "pertence_a"},
+    {"de": "Anel de Robus", "para": "Ilha do Tesouro", "tipo": "fica_em"},
+    {"de": "Anel de Robus", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Robus Costa-Larga", "para": "Anel de Robus", "tipo": "criou"},
+    {"de": "Robus Costa-Larga", "para": "Barão Rimbard", "tipo": "aliado_de"},
+    {"de": "Robus Costa-Larga", "para": "Anão", "tipo": "membro_de"},
+    {"de": "Anilien", "para": "Anel de Robus", "tipo": "parte_de"},
+    {"de": "Blur", "para": "Anão", "tipo": "relacionado_a"},
+    {"de": "Blur", "para": "Templo de Todos os Deuses", "tipo": "relacionado_a"},
+    {"de": "Demônio Menor", "para": "Ocultista do Templo", "tipo": "inimigo_de"},
+    {"de": "Demônio Menor", "para": "Demônio Tipo I", "tipo": "serve_a"},
+    {"de": "Demônio Tipo II", "para": "Demônio Tipo I", "tipo": "aliado_de"},
+    {"de": "Demônio Tipo III", "para": "Demônio Tipo I", "tipo": "serve_a"},
+    {"de": "Demônio Menor", "para": "Templo de Todos os Deuses", "tipo": "habita"},
+    {"de": "Blatária", "para": "Templo de Todos os Deuses", "tipo": "habita"},
+    {"de": "Demônio Menor", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Demônio Tipo I", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Demônio Tipo II", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Demônio Tipo III", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Blatária", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Arruaceiro", "para": "O Casamento", "tipo": "aparece_em"},
+    {"de": "Arruaceiro", "para": "Raste", "tipo": "serve_a"},
+    {"de": "Garbo", "para": "Demônio Tipo I", "tipo": "inimigo_de"}
+  ]
+}

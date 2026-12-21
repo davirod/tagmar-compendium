@@ -1,0 +1,653 @@
+{
+ "livro": "011",
+ "paginas": [
+  90,
+  100
+ ],
+ "entidades": [
+  {
+   "nome": "Ordem de Selimom",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem do Alvorecer",
+    "Ordem do Sol Nascente",
+    "Alvorecer"
+   ],
+   "resumo": "A maior ordem dedicada a Selimom, o Deus da Paz, fundada por Berengar nos séculos após o cataclismo. Sede secreta na Floresta da Paz, em Ludgrim. Divide-se em uma vertente clerical, os Mártires (cerca de 80% dos membros), e uma militar, os Pacificadores, que só combatem em defesa e evitam matar.",
+   "campos": {
+    "Sede": "Floresta de Siltam (Floresta da Paz), a sudoeste de Donatar, em Ludgrim; localização exata secreta",
+    "Líder": "Selros de Galatel",
+    "Hierarquia": "Estrutura das Ordens Clericais; três cargos mais altos: O Grande Sol, O Sol Nascente, O Sol Poente. Pacificadores: Capitão, Tenentes, Soldados, Noviços.",
+    "Objetivo": "Formar noviços para as batalhas do dia a dia e propagar a fé em Selimom pelo mundo conhecido.",
+    "Doutrina": [
+     "Não atacarás um semelhante, salvo para salvar uma vida ou manter a paz",
+     "Nunca se utilizará dos instrumentos da morte (Mártires: só cajado)",
+     "Se utilizará somente das armas permitidas (Pacificadores: lanças leves e maças de armas)",
+     "Nunca negará socorro aos teus semelhantes (humanos, elfos, anões e pequeninos)",
+     "Guardará teu corpo e tua mente de todos os excessos",
+     "Guardarás voto de pobreza pessoal"
+    ],
+    "Símbolo": "Escudo branco ornado de dourado com um sol dourado no centro",
+    "Juramento": "Lealdade a Selimom, à Ordem e a todos os membros; socorrer indefesos independente de credo; propagar a fé; preferir a morte a quebrar o juramento.",
+    "Saudação": "Mão esquerda espalmada sobre o coração: \"Que a paz esteja com você(s)\".",
+    "Benefícios e restrições em jogo": [
+     "Mártires: sem armas além do cajado, sem armadura, apenas robes brancos; mestres da cura e da vida",
+     "Pacificadores: couraça parcial branca e dourada, escudo de corpo inteiro, elmo fechado, lanças leves e maças",
+     "Todos ganham anel de ouro; tiaras de cobre, ouro e prata marcam a ascensão dos Mártires"
+    ],
+    "Relíquias": [
+     "A Pedra da Luz (lenda)"
+    ]
+   },
+   "paginas": [
+    91,
+    92,
+    93,
+    94
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus da Paz"
+   ],
+   "resumo": "Deus da Paz, benevolente, cujo símbolo mais comum é um escudo branco com sol dourado. Apareceu em sonho a Berengar para fundá-lo uma grande ordem em Tagmar.",
+   "campos": {
+    "Domínios": [
+     "paz",
+     "cura",
+     "vida"
+    ],
+    "Símbolo": "Escudo branco adornado de dourado com sol dourado",
+    "Seguidores": "Mártires e Pacificadores"
+   },
+   "paginas": [
+    89,
+    91
+   ]
+  },
+  {
+   "nome": "Berengar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Ancião humano de bondade contagiante, escolhido em sonho por Selimom para fundar a maior Ordem do deus. Caminhou para o sul e, ao chegar a Ludgrim, já tinha mais de cem seguidores.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Fundador da Ordem de Selimom"
+   },
+   "paginas": [
+    91
+   ]
+  },
+  {
+   "nome": "Selros de Galatel",
+   "tipo": "personagem",
+   "aliases": [
+    "Selros"
+   ],
+   "resumo": "Meio-elfo que há duas gerações dirige a Ordem de Selimom; descrito com bondade e beleza invulgar, mente astuta e carisma. Mantém ótima relação com Darniar.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Cargo": "Líder da Ordem de Selimom",
+    "Onde está": "Sede da Ordem, em Ludgrim"
+   },
+   "paginas": [
+    92
+   ]
+  },
+  {
+   "nome": "Darniar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Figura citada como relacionada a Selros; seus Pacificadores defendem noite e dia a Catedral de Selimom em Donatar. Provavelmente governante de Ludgrim.",
+   "campos": {
+    "Nota": "O texto não diz quem é; apenas que Selros mantém ótimo relacionamento com Darniar por causa da defesa da catedral."
+   },
+   "paginas": [
+    92
+   ]
+  },
+  {
+   "nome": "Capitão Farastal",
+   "tipo": "personagem",
+   "aliases": [
+    "Farastal"
+   ],
+   "resumo": "Humano de uns 50 anos, líder dos Pacificadores nas últimas três décadas; sério, cortês e devoto de Selros.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Capitão dos Pacificadores",
+    "Idade": "cerca de 50 anos"
+   },
+   "paginas": [
+    93
+   ]
+  },
+  {
+   "nome": "Catedral de Selimom em Donatar",
+   "tipo": "local",
+   "aliases": [
+    "Catedral de Selimom"
+   ],
+   "resumo": "Catedral de Selimom em Donatar, defendida dia e noite por Pacificadores.",
+   "campos": {
+    "Onde fica": "Donatar",
+    "Função": "Templo de Selimom"
+   },
+   "paginas": [
+    92
+   ]
+  },
+  {
+   "nome": "Donatar",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital de Ludgrim; a sede da Ordem de Selimom fica a sudoeste dela.",
+   "campos": {
+    "Reino": "Ludgrim"
+   },
+   "paginas": [
+    91,
+    92
+   ]
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "reino",
+   "aliases": [
+    "Ludigrim"
+   ],
+   "resumo": "Reino cuja capital é Donatar e onde se ergue a sede da Ordem de Selimom. Foi ocupado longamente pelos Bankdis, que não conseguiram entrar na floresta da Ordem.",
+   "campos": {
+    "Capital": "Donatar",
+    "Religião": "Selimom"
+   },
+   "paginas": [
+    91
+   ]
+  },
+  {
+   "nome": "Floresta de Siltam",
+   "tipo": "regiao",
+   "aliases": [
+    "Floresta da Paz"
+   ],
+   "resumo": "Densa floresta, chamada Floresta da Paz pelos moradores, onde fica oculta a sede da Ordem de Selimom.",
+   "campos": {
+    "Perigos": "Pacificadores Guardiões vigiam o perímetro"
+   },
+   "paginas": [
+    91
+   ]
+  },
+  {
+   "nome": "Pedra da Luz",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Pedra misteriosa do tamanho da cabeça de um humano adulto, que emana luz e calor e, segundo os fiéis, realiza milagres. Seria a maior relíquia da Ordem de Selimom.",
+   "campos": {
+    "Tipo": "Relíquia",
+    "Poderes": "Luz, calor e milagres (lenda)",
+    "Onde está": "Ordem de Selimom"
+   },
+   "paginas": [
+    94
+   ]
+  },
+  {
+   "nome": "Jânus",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Pacificador de corpo e mártir de alma do conto de abertura; cobre com sua capa o inimigo que o feriu e morre lentamente.",
+   "campos": {
+    "Profissão": "Pacificador",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    89
+   ]
+  },
+  {
+   "nome": "Cataclismo",
+   "tipo": "evento",
+   "aliases": [
+    "o cataclismo"
+   ],
+   "resumo": "Evento que devastou o mundo; nos séculos seguintes os deuses vencedores demarcaram seus territórios e fiéis. Cidades teriam submergido na época.",
+   "campos": {},
+   "paginas": [
+    59,
+    91
+   ]
+  },
+  {
+   "nome": "Ordem dos Filhos da Terra",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem de Sevides, Liris e Quiris",
+    "Filhos da Terra",
+    "Tríade agrária"
+   ],
+   "resumo": "Ordem de camponeses e sacerdotes devotos de Sevides e seus filhos Liris e Quiris, a mais numerosa e fácil de achar, ligada ao campo. Seus sacerdotes humildes sustentam Eredra como o \"celeiro do mundo conhecido\". Sede no Templo da Fartura, ao sul de Efrim. Governada por um triunvirato, tendo o sumo-sacerdote de Sevides como grande líder, o \"Grande Lavrador\".",
+   "campos": {
+    "Sede": "Templo da Fartura, ao sul de Efrim, entre os rios Liris, Quiris e Sevides",
+    "Líder": "Marcus Columbano (Grande Lavrador); triunvirato com Ariberto Zugoz e Imiliatânis Therudrim",
+    "Hierarquia": "Triunvirato de três sumos-sacerdotes (Sevides, Liris, Quiris), sem outras diferenças hierárquicas visíveis. Segue a estrutura das Ordens Clericais.",
+    "Objetivo": "Levar a fé nos três deuses aos quatro cantos do mundo conhecido.",
+    "Ramos": [
+     "Semeadores: ajudam o cultivo, a ceifa, a fertilidade de pessoas e animais, casamentos e partos",
+     "Ceifadores: braço militar que defende vilas e plantações contra bárbaros, orcos e outras ameaças"
+    ],
+    "Doutrina": [
+     "Reconhecerás a terra como a origem do sustento da criação dos deuses (enterram os mortos sem caixão)",
+     "Reconhecerás todos os Filhos da Terra como seus legítimos irmãos",
+     "Dará de comer aos que têm fome e de beber aos que têm sede",
+     "Guardar-te-ás do acúmulo irracional de riquezas"
+    ],
+    "Símbolo": "Homem de barro sentado em posição fetal, com feixe de trigo numa mão e foice na outra, cercado por círculo de estrelas",
+    "Juramento": "Cerimônia simples e pública; o acólito jura perante a Tríade divina somente ferir a terra para o sustento, proteger a terra e os animais, nutrir os necessitados, ajudar na semeadura e na colheita e encorajar a fecundidade.",
+    "Saudação": "Braços erguidos, mãos espalmadas para cima: \"Que os deuses mantenham sua mesa farta\".",
+    "Benefícios e restrições em jogo": "Mantos pesados marrom terroso com capuz, corda cerimonial; como Ceifadores usam couraça parcial marrom, escudo redondo e elmo simples, com espadas curvas (similares a cimitarras e foices). Sumo Sacerdote usa medalhão de ferro.",
+    "Relíquias": [
+     "Boatos de tomos que arruínam ou fertilizam plantações",
+     "Artefato que causaria esterilidade a todas as fêmeas vivas (boato)"
+    ]
+   },
+   "paginas": [
+    97,
+    98,
+    99,
+    100
+   ]
+  },
+  {
+   "nome": "Sevides",
+   "tipo": "divindade",
+   "aliases": [
+    "Senhor das plantações",
+    "Deus das colheitas"
+   ],
+   "resumo": "Grande deus das colheitas e plantações, da fertilidade das raças e da manutenção das espécies. Talvez o deus mais popular do panteão entre camponeses; pai de Liris e Quiris.",
+   "campos": {
+    "Domínios": [
+     "colheitas",
+     "plantações",
+     "fertilidade"
+    ],
+    "Seguidores": "Camponeses e sacerdotes da Ordem dos Filhos da Terra",
+    "Relações com outros deuses": "Pai de Liris e Quiris"
+   },
+   "paginas": [
+    96,
+    97
+   ]
+  },
+  {
+   "nome": "Liris",
+   "tipo": "divindade",
+   "aliases": [
+    "Líris"
+   ],
+   "resumo": "Filho de Sevides, cultuado pelos camponeses de modo indireto como contribuinte do sucesso do plantio. Seu culto é restrito a poucos locais, em especial junto ao rio Liris.",
+   "campos": {
+    "Seguidores": "Camponeses; populações ribeirinhas do rio Liris",
+    "Relações com outros deuses": "Filho de Sevides, irmão de Quiris",
+    "Nota": "O texto grafa \"Liris\" e \"Líris\"; a sumo-sacerdote é Imiliatânis Therudrim."
+   },
+   "paginas": [
+    96,
+    98
+   ]
+  },
+  {
+   "nome": "Quiris",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Filho de Sevides, cultuado pelos camponeses de modo indireto como contribuinte do sucesso do plantio. Culto restrito a poucos locais, em especial junto ao rio Quiris.",
+   "campos": {
+    "Seguidores": "Camponeses; populações ribeirinhas do rio Quiris",
+    "Relações com outros deuses": "Filho de Sevides, irmão de Liris"
+   },
+   "paginas": [
+    96,
+    98
+   ]
+  },
+  {
+   "nome": "Templo da Fartura",
+   "tipo": "local",
+   "aliases": [
+    "Templo da fartura"
+   ],
+   "resumo": "Sede da Ordem dos Filhos da Terra: construção antiga, rústica e sólida de pedra e barro cozido com acabamento em madeira, cercada de plantações cultivadas pelos acólitos. Sua localização é conhecida de todos. O estilo arquitetônico é muito antigo.",
+   "campos": {
+    "Onde fica": "Ao sul de Efrim, em Eredra, entre os rios Liris (norte), Quiris (sul) e Sevides (oeste)",
+    "Função": "Sede e escola agrícola da Ordem dos Filhos da Terra"
+   },
+   "paginas": [
+    97
+   ]
+  },
+  {
+   "nome": "Sorvares",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "O mais velho dentre os sacerdotes de Sevides, fundador da Ordem dos Filhos da Terra, que em pouco mais de dez anos ergueu o Templo da Fartura com ajuda de camponeses.",
+   "campos": {
+    "Profissão": "Sacerdote de Sevides",
+    "Cargo": "Fundador da Ordem dos Filhos da Terra"
+   },
+   "paginas": [
+    97
+   ]
+  },
+  {
+   "nome": "Marcus Columbano",
+   "tipo": "personagem",
+   "aliases": [
+    "Columbano",
+    "Grande Lavrador"
+   ],
+   "resumo": "Venerável ancião de mais de 70 anos, sumo-sacerdote de Sevides em Eredra e Grande Lavrador da Ordem há mais de 30 anos. Humilde e de energia sobrenatural; sua benção é presságio de boa colheita.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Sumo-sacerdote de Sevides",
+    "Cargo": "Líder da Ordem dos Filhos da Terra",
+    "Idade": "mais de 70 anos",
+    "Onde está": "Eredra"
+   },
+   "paginas": [
+    98,
+    100
+   ]
+  },
+  {
+   "nome": "Ariberto Zugoz",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo-sacerdote de Quiris, parte do triunvirato da Ordem dos Filhos da Terra, em Eredra.",
+   "campos": {
+    "Profissão": "Sumo-sacerdote de Quiris",
+    "Onde está": "Eredra"
+   },
+   "paginas": [
+    100
+   ]
+  },
+  {
+   "nome": "Imiliatânis Therudrim",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo-sacerdotisa de Liris, parte do triunvirato da Ordem dos Filhos da Terra, em Eredra.",
+   "campos": {
+    "Profissão": "Sumo-sacerdotisa de Liris",
+    "Onde está": "Eredra"
+   },
+   "paginas": [
+    100
+   ]
+  },
+  {
+   "nome": "Rio Liris",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio ao norte do Templo da Fartura, junto ao qual se concentra o culto de Liris.",
+   "campos": {},
+   "paginas": [
+    97
+   ]
+  },
+  {
+   "nome": "Rio Quiris",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio ao sul do Templo da Fartura, junto ao qual se concentra o culto de Quiris.",
+   "campos": {},
+   "paginas": [
+    97
+   ]
+  },
+  {
+   "nome": "Rio Sevides",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio a oeste do Templo da Fartura.",
+   "campos": {},
+   "paginas": [
+    97
+   ]
+  },
+  {
+   "nome": "Haoz",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote de Sevides do conto de abertura; homenageia o jovem Ruaz, morto defendendo o templo da aldeia, e promete a bênção de Sevides sobre a lavoura.",
+   "campos": {
+    "Profissão": "Sacerdote de Sevides",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    96
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade do descanso após a morte, citada como o reino dos mortos e como quem recebe o fiel ao fim da vida.",
+   "campos": {
+    "Domínios": [
+     "morte",
+     "descanso"
+    ]
+   },
+   "paginas": [
+    96,
+    113
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Selimom",
+   "para": "Ordem de Selimom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Selimom",
+   "para": "Floresta de Siltam",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Floresta de Siltam",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Donatar",
+   "para": "Ludgrim",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Catedral de Selimom em Donatar",
+   "para": "Donatar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Berengar",
+   "para": "Ordem de Selimom",
+   "tipo": "criou"
+  },
+  {
+   "de": "Berengar",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Selros de Galatel",
+   "para": "Ordem de Selimom",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Capitão Farastal",
+   "para": "Ordem de Selimom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Capitão Farastal",
+   "para": "Selros de Galatel",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Selros de Galatel",
+   "para": "Darniar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Ordem de Selimom",
+   "para": "Catedral de Selimom em Donatar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Pedra da Luz",
+   "para": "Ordem de Selimom",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Jânus",
+   "para": "Ordem de Selimom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Ludgrim",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Sevides",
+   "para": "Ordem dos Filhos da Terra",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Liris",
+   "para": "Ordem dos Filhos da Terra",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Ordem dos Filhos da Terra",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Liris",
+   "para": "Sevides",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Sevides",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Liris",
+   "para": "Quiris",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Ordem dos Filhos da Terra",
+   "para": "Templo da Fartura",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Templo da Fartura",
+   "para": "Efrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Liris",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Quiris",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Sevides",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Sorvares",
+   "para": "Ordem dos Filhos da Terra",
+   "tipo": "criou"
+  },
+  {
+   "de": "Sorvares",
+   "para": "Templo da Fartura",
+   "tipo": "criou"
+  },
+  {
+   "de": "Sorvares",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Marcus Columbano",
+   "para": "Ordem dos Filhos da Terra",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Marcus Columbano",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ariberto Zugoz",
+   "para": "Ordem dos Filhos da Terra",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ariberto Zugoz",
+   "para": "Quiris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Imiliatânis Therudrim",
+   "para": "Ordem dos Filhos da Terra",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Imiliatânis Therudrim",
+   "para": "Liris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Haoz",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Haoz",
+   "para": "Ordem dos Filhos da Terra",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ordem dos Filhos da Terra",
+   "para": "Eredra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem dos Filhos da Terra",
+   "para": "Levânia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Efrim",
+   "para": "Eredra",
+   "tipo": "capital_de"
+  }
+ ]
+}

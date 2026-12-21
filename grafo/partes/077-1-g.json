@@ -1,0 +1,232 @@
+{
+  "livro": "077",
+  "paginas": [66, 74],
+  "entidades": [
+    {
+      "nome": "Medicina",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Reconhecer enfermidades, diagnosticar lesões, tratar ferimentos, curar doenças, usar ervas medicinais e salvar quem está à beira da morte. Divide-se em três ramos: Primeiros Socorros (todo médico conhece), Cura e Herbalismo; o médico escolhe Cura ou Herbalismo como ramo primário e o outro vira secundário (+1 nível de dificuldade).",
+      "campos": {
+        "Grupo": "Conhecimento",
+        "Atributo base": "Intelecto",
+        "Teste sem nível": "Não",
+        "Restrita": "Sim",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Estabilização (EF entre -11 e -15): uma Falha mata o paciente imediatamente. Condições do local, utensílios e ervas alteram o nível. Herbalismo vem da tradição oral e é incomum em personagens urbanos.",
+        "Valores": "Rotineiro: diagnosticar contusão em 1 rodada; (Cura) curar 1 EF após 8 h; (Herbalismo) remédio +1 RF contra doença ou abstinência. Fácil: estabilizar em condições favoráveis; curar doença em incubação; remédio +2 RF. Médio: estabilizar em local inapropriado; recuperar 1 EF até 30 min após combate (10 min por paciente); deduzir a arma de um ferimento; sangria (remove veneno recente, custa 3 EF sem sedação) ou amputação (10 EF sem sedação, 5 com anestésico herbal); anestésico que sedam por 2 h. Difícil: retirar flechas sem dano; estabilizar em campo de batalha; estimar tempo de morte; elixires +4 RF com efeitos colaterais (-2 Colunas por 2 h). Muito Difícil: estabilizar humanoides exóticos; recuperar 2 EF após combate; antídotos de veneno avançado; reconhecer doenças mágicas; anestésico de 8 h; remédios +5 RF. Absurdo: remover projéteis de pontos letais; neutralizar venenos desconhecidos. Impossível: curar doenças terminais; transplantes; implantes."
+      },
+      "paginas": [67, 68]
+    },
+    {
+      "nome": "Primeiros Socorros",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Ramo da Medicina que todo médico conhece: identificar e tratar dores, sintomas e ferimentos evidentes de batalha com ataduras, ferramentas e fios, e estabilizar pacientes à beira da morte. Depende pouco de equipamentos específicos (improvisar dá +1 nível de dificuldade).",
+      "campos": {},
+      "paginas": [66]
+    },
+    {
+      "nome": "Cura",
+      "tipo": "regra",
+      "aliases": ["Medicina (Cura)"],
+      "resumo": "Ramo da Medicina para o cuidado intensivo de doentes e feridos: orientar o comportamento do paciente, recuperar EF com o tempo (teste de Medicina (Cura)) e fazer pequenas cirurgias, que às vezes custam EF (sangrias) em troca da recuperação.",
+      "campos": {},
+      "paginas": [66]
+    },
+    {
+      "nome": "Herbalismo",
+      "tipo": "regra",
+      "aliases": ["Medicina (Herbalismo)"],
+      "resumo": "Ramo da Medicina que prepara e emprega extratos de ervas para remédios e anestésicos, acelerando a regeneração de doença, vício ou ferimento. Saber transmitido por tradição oral, sobretudo em sociedades tribais.",
+      "campos": {},
+      "paginas": [68]
+    },
+    {
+      "nome": "Misticismo",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Conhecimento dos caminhos e componentes da magia, das fórmulas mágicas e dos produtos alquímicos; todo Mago precisa saber, mas nem todo conhecedor usa magia, pois não usa a Aura do evocador. Estudo técnico e teórico de poucos. Testes sobre magias discretas têm +2 níveis. A alquimia deriva do Misticismo e exige laboratório equipado.",
+      "campos": {
+        "Grupo": "Conhecimento",
+        "Atributo base": "Intelecto",
+        "Teste sem nível": "Sim",
+        "Restrita": "Sim",
+        "Penalidades": "Nenhuma",
+        "Valores": "Rotineiro: identificar que houve um ritual por vestígios. Fácil: perceber alguém usando magia pelos gestos e sons; laboratório para inflamáveis. Médio: natureza de um ritual (necromântica, elemental, ilusionista, natural); tipo de criatura mágica; reconhecer magia sendo invocada. Difícil: natureza de magia usada por Mago; tipo exato de criatura; qual magia foi usada; líquido viscoso retardante. Muito Difícil: identificar magia em situação desfavorável; destilar poção em componentes. Absurdo: identificar magia só pelos gestos e materiais. Impossível: efeito de magia desconhecida."
+      },
+      "paginas": [69]
+    },
+    {
+      "nome": "Montar Animais",
+      "tipo": "regra",
+      "aliases": ["Montaria"],
+      "resumo": "Permite montar todo tipo de animal (cavalos, camelos, elefantes, grifos, pégasus), com a base de dificuldade nos equinos. Também serve para conduzir criaturas por rédeas (carroça), com 1 nível a menos. Fracasso: o personagem só é carregado, sem controle. Em corridas soma-se o Total em Montar Animais ao Total em Corrida da montaria.",
+      "campos": {
+        "Grupo": "Manobra",
+        "Atributo base": "Físico",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Carga",
+        "Como funciona": "Não equinos aumentam o nível (cavalo dócil na estrada Rotineiro; elefante Fácil; grifo em voo calmo Médio). Tamanho do montador versus montaria e animal xucro ou treinado também alteram (cavalo de guerra é 1 nível mais fácil).",
+        "Valores": "Rotineiro: andar calmamente; controlar susto banal. Fácil: saltar obstáculo de até 1 m; manter calma em perigo; cavalgar a toda velocidade. Médio: controlar sob ataque se não ferido; galope em situação adversa. Difícil: saltar 1 a 1,5 m; controlar montaria ferida; trocar de montaria em movimento. Muito Difícil: controlar em catástrofe natural. Absurdo: saltar mais de 1,5 m ou 6 m de comprimento; sob ataque de predador. Impossível: montaria ferida não adestrada em perseguição."
+      },
+      "paginas": [69, 70]
+    },
+    {
+      "nome": "Natação",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Permite sobreviver e deslocar-se em águas profundas (onde não se apoia no fundo mantendo a cabeça fora d'água). Quem não tem a Habilidade não sabe nadar. Não pode ser usada com cota de malha parcial ou armadura mais pesada; peso carregado aumenta o nível de dificuldade.",
+      "campos": {
+        "Grupo": "Manobra",
+        "Atributo base": "Físico",
+        "Teste sem nível": "Não",
+        "Restrita": "Não",
+        "Penalidades": "Carga e Armadura",
+        "Como funciona": "Fracasso: perde 2 EF por afogamento (acumula para penalidades) e avança no máximo metade da VB; pode repetir na rodada seguinte. Novo teste a cada 10 x VB nadando ou 5 x VB mergulhando. Velocidade máxima sem magia = VB.",
+        "Valores": "Rotineiro: águas calmas. Fácil: mar com ondas ou rio de correnteza forte. Médio: águas agitadas. Difícil: águas bravas, corredeiras. Muito Difícil: águas assassinas (mar tempestuoso). Absurdo: achar corrente favorável e mover-se a 2 x VB. Impossível: águas torrenciais de monção, dilúvio, maremoto."
+      },
+      "paginas": [70, 71]
+    },
+    {
+      "nome": "Náutica",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Capacidade de usar e comandar uma embarcação e sua tripulação. Habilidade restrita que exige tutor, ensinada por piratas, corsários e militares que patrulham o Lago Denégrio e os mares de Tagmar. A tripulação precisa ser suficiente; se for menor que a ideal, o Nível de Dificuldade sobe.",
+      "campos": {
+        "Grupo": "Profissional",
+        "Atributo base": "Intelecto",
+        "Teste sem nível": "Não",
+        "Restrita": "Sim",
+        "Penalidades": "Nenhuma",
+        "Valores": "Rotineiro: atracar, zarpar ou manobrar em condições normais. Fácil: condições desfavoráveis (maré baixa, chuva, nevoeiro, noite). Médio: navegar rotas comerciais; posicionar embarcação grande para ataque à distância. Difícil: condições muito desfavoráveis; mapear nova rota; posicionar para abordagem. Muito Difícil: manter rota em tempestade. Absurdo: mapear nova rota na tempestade. Impossível: mapear rota durante maremoto ou furacão."
+      },
+      "paginas": [70, 71]
+    },
+    {
+      "nome": "Navegação",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Senso de direção e orientação espacial do personagem: usar astros para direções cardeais ou posição aproximada (erro de cerca de 500 km no mar), orientar-se em cidades, florestas, cavernas e labirintos sem andar em círculos, e usar e confeccionar mapas. Não indica o caminho certo. Exceto anões, quem navega em ambiente subterrâneo sofre +1 nível.",
+      "campos": {
+        "Grupo": "Geral",
+        "Atributo base": "Percepção",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Valores": "Rotineiro: direções cardeais a céu aberto. Fácil: não se perder em cidade desconhecida. Médio: determinar a posição; não se perder em floresta fechada ou caverna. Difícil: ler mapa de região desconhecida. Muito Difícil: refazer caminho em labirinto criado para confundir. Absurdo: compreender mapa em língua e região desconhecidas. Impossível: sem ponto de referência; mapa errado."
+      },
+      "paginas": [71]
+    },
+    {
+      "nome": "Negociação",
+      "tipo": "regra",
+      "aliases": ["Barganha"],
+      "resumo": "Tino para trocas comerciais e escambos: determinar valor comercial, autenticidade e onde comprar ou vender itens, e negociar preços melhores que o de mercado. O Mestre fixa o nível em segredo ao avaliar itens. Barganha é um Teste Resistido contra o comprador ou vendedor; a diferença de níveis altera o preço justo.",
+      "campos": {
+        "Grupo": "Influência",
+        "Atributo base": "Carisma",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Barganha por diferença de níveis (vender / comprar): empate = preço justo; 1 nível = +10% / 90%; 2 = +25% / 80%; 3 = +50% / 70%; 4 = +75% / 60%; 5 = dobro / metade; 6 = triplo / 30%.",
+        "Valores": "Rotineiro: avaliar item comum; onde comprar cavalo treinado. Fácil: mercadoria complexa; cavalo de guerra. Médio: mercadoria rara; falsificação grosseira; onde comprar montante. Difícil: mercadorias estranhas; falsificação razoável; materiais de magia em cidade grande. Muito Difícil: obras de arte; excelentes falsificações; materiais de magia em cidade média. Absurdo: objetos únicos; materiais de magia em cidade pequena. Impossível: objetos além da experiência; materiais necromânticos em vila."
+      },
+      "paginas": [73]
+    },
+    {
+      "nome": "Operação de Cerco",
+      "tipo": "regra",
+      "aliases": ["Poliorcética"],
+      "resumo": "Conjunto de técnicas militares para realizar ou defender-se de um cerco e para coordenar operadores de máquinas de guerra (balestras, catapultas, torres de cerco, aríetes), além de escolher pontos estratégicos. Teste vale 1 hora. Não serve para atacar, mas para operar corretamente. Texto da fatia termina no nível Médio; o restante está na página seguinte do livro.",
+      "campos": {
+        "Grupo": "Profissional",
+        "Atributo base": "Percepção",
+        "Teste sem nível": "Não",
+        "Restrita": "Sim",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Um teste por grande grupo de máquinas iguais no período de validade. Fracasso: -1 nível para todos os envolvidos nos testes com as máquinas; Falha: máquinas enguiçam até serem consertadas por carpinteiro (1 h). Ao posicionar tropas, fracasso dá liberdade ao oponente; Falha abre brecha (1 nível a menos para a movimentação inimiga). Operadores rivais: Teste Resistido; empate mantém a situação, favorecendo a defesa. Liderança põe a teoria em prática.",
+        "Valores": "Rotineiro: cerco com 1–2 rotas de acesso; disparar mecanismo preparado. Fácil: racionar água e mantimentos para durar o dobro; coordenar recarga. Médio: controlar entrada e saída de área com muitos acessos; mirar arma de cerco; mover aríete ou torre."
+      },
+      "paginas": [74]
+    },
+    {
+      "nome": "Usar os Sentidos",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade citada nesta parte: seu Total é a Força do Ataque nos Testes Resistidos de quem tenta perceber Ações Furtivas e Furtar Objetos.",
+      "campos": {},
+      "paginas": [43, 60]
+    },
+    {
+      "nome": "Persuasão",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade de Influência citada nesta parte: contraposta a Empatia e semelhante a Enganação quanto às artes dramáticas.",
+      "campos": {},
+      "paginas": [52]
+    },
+    {
+      "nome": "Lago Denégrio",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Lago de Tagmar que militares patrulham, citado como local onde piratas, corsários e militares ensinam a Habilidade Náutica.",
+      "campos": {},
+      "paginas": [70]
+    },
+    {
+      "nome": "Mundo Conhecido",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Nome dado ao mundo de Tagmar conhecido pelos personagens; os Bardos são seus principais transmissores de informações.",
+      "campos": {},
+      "paginas": [27]
+    },
+    {
+      "nome": "Tagmar",
+      "tipo": "regiao",
+      "aliases": ["Mundo de Tagmar"],
+      "resumo": "Nome do jogo e também do mundo onde vivem e atuam os personagens: semelhante e diferente da Terra, com magia cotidiana e raças, povos e monstros míticos. Pronuncia-se 'Tágmar'. Primeiro RPG totalmente brasileiro, publicado em 1991 pela GSA; o Projeto Tagmar, criado em 2004, mantém a versão atual 3.0 Edição Revisada.",
+      "campos": {},
+      "paginas": [11, 16]
+    }
+  ],
+  "relacoes": [
+    { "de": "Medicina", "para": "Grupo Conhecimento", "tipo": "tipo_de" },
+    { "de": "Primeiros Socorros", "para": "Medicina", "tipo": "parte_de" },
+    { "de": "Cura", "para": "Medicina", "tipo": "parte_de" },
+    { "de": "Herbalismo", "para": "Medicina", "tipo": "parte_de" },
+    { "de": "Misticismo", "para": "Grupo Conhecimento", "tipo": "tipo_de" },
+    { "de": "Montar Animais", "para": "Grupo Manobra", "tipo": "tipo_de" },
+    { "de": "Natação", "para": "Grupo Manobra", "tipo": "tipo_de" },
+    { "de": "Náutica", "para": "Grupo Profissional", "tipo": "tipo_de" },
+    { "de": "Navegação", "para": "Grupo Geral", "tipo": "tipo_de" },
+    { "de": "Negociação", "para": "Grupo Influência", "tipo": "tipo_de" },
+    { "de": "Operação de Cerco", "para": "Grupo Profissional", "tipo": "tipo_de" },
+    { "de": "Medicina", "para": "Intelecto", "tipo": "relacionado_a" },
+    { "de": "Misticismo", "para": "Intelecto", "tipo": "relacionado_a" },
+    { "de": "Montar Animais", "para": "Físico", "tipo": "relacionado_a" },
+    { "de": "Natação", "para": "Físico", "tipo": "relacionado_a" },
+    { "de": "Náutica", "para": "Intelecto", "tipo": "relacionado_a" },
+    { "de": "Navegação", "para": "Percepção", "tipo": "relacionado_a" },
+    { "de": "Negociação", "para": "Carisma", "tipo": "relacionado_a" },
+    { "de": "Operação de Cerco", "para": "Percepção", "tipo": "relacionado_a" },
+    { "de": "Mago", "para": "Misticismo", "tipo": "usa" },
+    { "de": "Montar Animais", "para": "Corrida", "tipo": "relacionado_a" },
+    { "de": "Natação", "para": "Velocidade Base", "tipo": "relacionado_a" },
+    { "de": "Operação de Cerco", "para": "Liderança", "tipo": "relacionado_a" },
+    { "de": "Operação de Cerco", "para": "Náutica", "tipo": "relacionado_a" },
+    { "de": "Operação de Cerco", "para": "Carpintaria", "tipo": "relacionado_a" },
+    { "de": "Navegação", "para": "Anão", "tipo": "relacionado_a" },
+    { "de": "Náutica", "para": "Lago Denégrio", "tipo": "relacionado_a" },
+    { "de": "Usar os Sentidos", "para": "Grupo Geral", "tipo": "relacionado_a" },
+    { "de": "Lago Denégrio", "para": "Tagmar", "tipo": "fica_em" },
+    { "de": "Mundo Conhecido", "para": "Tagmar", "tipo": "relacionado_a" },
+    { "de": "Humano", "para": "Tagmar", "tipo": "habita" },
+    { "de": "Pequenino", "para": "Tagmar", "tipo": "habita" },
+    { "de": "Anão", "para": "Tagmar", "tipo": "habita" },
+    { "de": "Elfo", "para": "Tagmar", "tipo": "habita" },
+    { "de": "Meio-Elfo", "para": "Tagmar", "tipo": "habita" }
+  ]
+}

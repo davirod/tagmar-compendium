@@ -1,0 +1,790 @@
+{
+ "livro": "038",
+ "paginas": [
+  174,
+  193
+ ],
+ "entidades": [
+  {
+   "nome": "Aktur",
+   "tipo": "divindade",
+   "aliases": [
+    "deus Aktur"
+   ],
+   "resumo": "Deus dos aktarianos que alertou o rei Senaquerib da chegada dos anões. Estudiosos o veem como versão de Blator, e seu culto cresce entre os Crinsom, sendo combatido pelos sacerdotes de Tanis com massacres de infiéis.",
+   "campos": {
+    "Seguidores": "Aktarianos, cada vez mais Crinsom"
+   },
+   "paginas": [
+    178,
+    187,
+    192
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus cultuado pelos ancestrais dos Crinsom; um santuário e escrituras suas foram descobertos nos tempos de Larcor. Hoje há boatos de um culto secreto a Blator nas cidades Crinsom, perseguido pela Ordem de Tanis.",
+   "campos": {
+    "Seguidores": "Ancestrais dos Crinsom, culto secreto"
+   },
+   "paginas": [
+    175,
+    193
+   ]
+  },
+  {
+   "nome": "Sagrado Conselho de Tanis",
+   "tipo": "organizacao",
+   "aliases": [
+    "Conselho Sagrado de Tanis",
+    "Conselho Sacerdotal"
+   ],
+   "resumo": "Conselho de notáveis sumo-sacerdotes de Tanis, cargos vitalícios com sucessor indicado em testamento, que governa os Crinsom em todos os aspectos e escolhe os generais. É presidido por um sumo-sacerdote eleito por unanimidade entre a Elite Sacerdotal, com voto de desempate.",
+   "campos": {
+    "Sede": "Vaaloer",
+    "Líder": "Ra-tur (sumo-sacerdote)",
+    "Membros": [
+     "Ra-tur",
+     "Tu-marrar",
+     "Ur-mixir",
+     "Ur-lismer",
+     "Se-machir",
+     "Ba-alvaar",
+     "Ur-tais",
+     "To-nudjar",
+     "Ra-casmir",
+     "Ar-torm",
+     "Is-machir"
+    ],
+    "Nota": "O texto fala em 10 notáveis na p. 178 e em 15 nas p. 187-188 e 192; lista conhecida aqui tem 11 nomes."
+   },
+   "paginas": [
+    178,
+    188,
+    189
+   ]
+  },
+  {
+   "nome": "Ordem de Tanis",
+   "tipo": "organizacao",
+   "aliases": [
+    "Sagrada Ordem de Tanis"
+   ],
+   "resumo": "Ordem sacerdotal de Tanis, dos Crinsom. Hierarquia: Aprendiz Sacerdote (cerca de 5 anos), Sacerdote dos Círculos Sedimentar, Metamórfico e Ígneo, e Ksar. Detém a magia magmática, ensina os jovens após a iniciação, mantém santuários nas cidades Crinsom e imperiais e caça hereges do culto a Blator.",
+   "campos": {
+    "Sede": "Vaaloer",
+    "Líder": "Sagrado Conselho de Tanis",
+    "Hierarquia": [
+     "Aprendiz Sacerdote",
+     "Sacerdote do Círculo Sedimentar",
+     "Sacerdote do Círculo Metamórfico",
+     "Sacerdote do Círculo Ígneo",
+     "Ksar"
+    ],
+    "Doutrina": "Tanis é a única deusa verdadeira",
+    "Requisitos de ingresso": "Comprovar habilidades místicas e fidelidade a Tanis e ao povo Crinsom"
+   },
+   "paginas": [
+    187,
+    188
+   ]
+  },
+  {
+   "nome": "Magia Magmática",
+   "tipo": "magia",
+   "aliases": [
+    "Magia Ancestral de Tanis"
+   ],
+   "resumo": "Magia ancestral de Tanis, de controle de rochas, pressão, temperatura e magma. Seu ensino é comandado pelo Sumo-sacerdote de Vaaloer, com um dos membros do Conselho indicado a cada cinco anos para dirigir os estudos. Ensiná-la a não iniciado ou não Crinsom é alta traição: o traidor perde o domínio por maldição de Tanis e é caçado.",
+   "campos": {
+    "Profissões": "Sacerdotes de Tanis",
+    "Níveis": [
+     "Círculo Sedimentar",
+     "Círculo Metamórfico",
+     "Círculo Ígneo"
+    ],
+    "Alcance": "Controle do clima próximo a Vaaloer; falha nas Estepes Vítreas"
+   },
+   "paginas": [
+    175,
+    187,
+    188
+   ]
+  },
+  {
+   "nome": "Círculo Sedimentar",
+   "tipo": "magia",
+   "aliases": [
+    "Sacerdote do Círculo Sedimentar"
+   ],
+   "resumo": "Primeiro círculo do conhecimento da ordem de Tanis, de manipulação de rochas em três fases: clástica (arenito, argilito, varvito, folhelho), da água (sal gema, estalactites, estalagmites) e da vida (calcário de conchas e corais, carvão mineral).",
+   "campos": {
+    "Profissões": "Sacerdotes de Tanis",
+    "Níveis": [
+     "Fase clástica",
+     "Fase da água",
+     "Fase da vida"
+    ]
+   },
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Círculo Metamórfico",
+   "tipo": "magia",
+   "aliases": [
+    "Sacerdote do Círculo Metamórfico"
+   ],
+   "resumo": "Segundo círculo, de alquimia: transmutação de rochas por controle de pressão e temperatura (gnaisses do granito, ardósia do xisto, mármore do calcário, quartzito do arenito).",
+   "campos": {
+    "Profissões": "Sacerdotes de Tanis"
+   },
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Círculo Ígneo",
+   "tipo": "magia",
+   "aliases": [
+    "Sacerdote do Circulo Ígneo"
+   ],
+   "resumo": "Último círculo, de controle completo do magma e de sua solidificação, em duas fases: vulcânica (controle incompleto, erupções e resfriamento rápido; basalto e pedra-pomes) e plutônica (controle completo e resfriamento lento; granito e diabásio).",
+   "campos": {
+    "Profissões": "Sacerdotes de Tanis",
+    "Níveis": [
+     "Fase vulcânica",
+     "Fase plutônica"
+    ]
+   },
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Ksar",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Mais alto cargo da ordem de sacerdotes de Tanis; entre os ksars, os mais ilustres são escolhidos como notáveis do Sagrado Conselho.",
+   "campos": {},
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Livro das Passagens de Tanis",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Livro dos sacerdotes de Tanis que narra a origem do mundo e das raças, as traições dos deuses usurpadores do panteão de Tagmar, o exílio dos titãs e o contato de Tanis com os Rurbons; traz magias da ordem e três profecias para os Crinsom (a vinda de um ser delicado do leste que traz traição, o retorno dos irmãos mortos e a queda de Tanis com a destruição das cidades).",
+   "campos": {
+    "Tipo": "Livro sagrado",
+    "Poderes": "Contém magias da ordem de Tanis e três profecias"
+   },
+   "paginas": [
+    188,
+    189
+   ]
+  },
+  {
+   "nome": "Grimório Negro",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grimório lendário em que um regente chamado 'O Feiticeiro' registrou todo o conhecimento arcano proibido; considerado perdido, os sumo-sacerdotes o procuram, enquanto palavras como Rurbom e Larcor reaparecem.",
+   "campos": {
+    "Tipo": "Grimório",
+    "História": "Escrito por 'O Feiticeiro'",
+    "Onde está": "Desconhecido (rumor)"
+   },
+   "paginas": [
+    193
+   ]
+  },
+  {
+   "nome": "Disciplinador",
+   "tipo": "profissao",
+   "aliases": [
+    "Chisva"
+   ],
+   "resumo": "Cargo alto de um cidadão Crinsom, semelhante a juiz, júri e executor, usado também para treinar filhos de famílias. Exige vida regrada e passar dois anos aprendendo o chicote e as leis, mais cinco anos de supervisão. Só ele pode usar o chicote. Treinadores (Raalcar) ocupam cargos menores com porrete ou varas.",
+   "campos": {
+    "Restrições": "Não ter cometido afronta a Tanis; só disciplinadores usam o chicote"
+   },
+   "paginas": [
+    179,
+    182
+   ]
+  },
+  {
+   "nome": "Caçador de Bestiais",
+   "tipo": "profissao",
+   "aliases": [],
+   "resumo": "Profissão crinsom das mais arriscadas e bem pagas: captura bestiais para minas e jogos de inverno. A vida útil é de 20 anos; os melhores montam sua Casa da Caça. Enfrentam resistência crescente dos bestiais.",
+   "campos": {
+    "Restrições": "Tempo de vida de cerca de 20 anos"
+   },
+   "paginas": [
+    182
+   ]
+  },
+  {
+   "nome": "Torneio de Boll",
+   "tipo": "evento",
+   "aliases": [
+    "Torneios de Boll"
+   ],
+   "resumo": "Único torneio crinsom que pode ser até a morte, desestimulado pelos governantes: acerto de contas entre rivais com bola de aço presa a corda, em plataforma sobre estacas de ferro sobre fosso de 5 m. Entrada de cem moedas de ouro retida pelo governo.",
+   "campos": {
+    "Quando": "Anualmente"
+   },
+   "paginas": [
+    185
+   ]
+  },
+  {
+   "nome": "Jogos de Inverno dos Crinsom",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Jogos dos nobres crinsom em honra a Tanis em que grupos de bestiais são soltos no deserto e caçados por nobres, e as cabeças dos capturados são levadas ao santuário como oferenda; também se oferecem escravos Crinsom à deusa e se distribuem pão e cerveja.",
+   "campos": {
+    "Quando": "Inverno"
+   },
+   "paginas": [
+    185
+   ]
+  },
+  {
+   "nome": "Sorpions",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Inimigos contra os quais houve grandes confrontos em que Marbar abrigou líderes e parte da população de Elbarnar.",
+   "campos": {},
+   "paginas": [
+    189
+   ]
+  },
+  {
+   "nome": "Ra-tur",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo-sacerdote de Tanis e líder de Vaaloer, de idade incerta; oratória inflama multidões e é chamado 'o profeta de Tanis'. Hábil em magias magmáticas e da ordem; defende levar os desígnios de Tanis a todos os povos, o que lhe valeu perseguição e depois fama pela popularidade da deusa entre os aktarianos.",
+   "campos": {
+    "Raça": "Anão Crinsom",
+    "Cargo": "Sumo-sacerdote, líder de Vaaloer",
+    "Onde está": "Vaaloer"
+   },
+   "paginas": [
+    190
+   ]
+  },
+  {
+   "nome": "Tu-marrar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Conselheiro Sagrado mais antigo, de saúde frágil, conselheiro de Ra-tur; o rumor aponta Ga-baoter, seu discípulo, como sucessor.",
+   "campos": {
+    "Raça": "Anão Crinsom",
+    "Cargo": "Conselheiro Sagrado de Tanis",
+    "Onde está": "Vaaloer"
+   },
+   "paginas": [
+    191
+   ]
+  },
+  {
+   "nome": "Ur-mixir",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Conselheiro Sagrado, responsável pela escola magmática de magia por indicação de Ra-tur, seu braço direito e quase irmão. Perspicaz, interpreta sonhos e astros; sua magia só se compara à de Ra-tur.",
+   "campos": {
+    "Raça": "Anão Crinsom",
+    "Cargo": "Conselheiro Sagrado; responsável pela escola magmática",
+    "Onde está": "Vaaloer"
+   },
+   "paginas": [
+    191
+   ]
+  },
+  {
+   "nome": "Ur-lismer",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mais novo Conselheiro Sagrado e principal opositor de Ra-tur; defende que todos os povos sejam subjugados e que o Grande Pacto é afronta à deusa. Tem apoio dos militares e do povo.",
+   "campos": {
+    "Raça": "Anão Crinsom",
+    "Cargo": "Conselheiro Sagrado de Tanis",
+    "Objetivos": "Subjugar todos os povos; revogar o Grande Pacto"
+   },
+   "paginas": [
+    191
+   ]
+  },
+  {
+   "nome": "Se-machir",
+   "tipo": "personagem",
+   "aliases": [
+    "Sa-machir"
+   ],
+   "resumo": "Conselheiro Sagrado e líder de Elbarnar, responsável pelo santuário local; considerado santo e os 'ouvidos de Tanis' por receber peregrinos, o que o faz faltar a reuniões do Conselho.",
+   "campos": {
+    "Raça": "Anão Crinsom",
+    "Cargo": "Conselheiro Sagrado; líder de Elbarnar",
+    "Onde está": "Elbarnar"
+   },
+   "paginas": [
+    191
+   ]
+  },
+  {
+   "nome": "Ba-alvaar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Conselheiro Sagrado que gosta de caçar bestiais e usar magia magmática para a guerra. Obteve três anãs pelo Grande Pacto, o que alimenta a insatisfação popular.",
+   "campos": {
+    "Raça": "Anão Crinsom",
+    "Cargo": "Conselheiro Sagrado de Tanis"
+   },
+   "paginas": [
+    191
+   ]
+  },
+  {
+   "nome": "Ur-tais",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Conselheiro Sagrado e líder de Marbar, preocupado com boatos de culto a Aktur na cidade e que busca descobrir seus líderes, contratando mercenários.",
+   "campos": {
+    "Raça": "Anão Crinsom",
+    "Cargo": "Conselheiro Sagrado; líder de Marbar",
+    "Onde está": "Marbar"
+   },
+   "paginas": [
+    192
+   ]
+  },
+  {
+   "nome": "To-nudjar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Conselheiro Sagrado e líder das minas de Dalcor, cujas pregações incitam o ódio contra os bestiais. Soube de um plano para assassiná-lo; a segurança foi reforçada e bestiais inocentes são torturados e mortos até se achar os culpados.",
+   "campos": {
+    "Raça": "Anão Crinsom",
+    "Cargo": "Conselheiro Sagrado; líder de Dalcor",
+    "Onde está": "Dalcor"
+   },
+   "paginas": [
+    192
+   ]
+  },
+  {
+   "nome": "Ra-casmir",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Conselheiro Sagrado e líder de Bellobar, o mais ativo opositor da vida desregrada da cidade, com pregações duras e inúteis; usa oráculos de punição divina para conclamar à retidão.",
+   "campos": {
+    "Raça": "Anão Crinsom",
+    "Cargo": "Conselheiro Sagrado; líder de Bellobar",
+    "Onde está": "Bellobar"
+   },
+   "paginas": [
+    192
+   ]
+  },
+  {
+   "nome": "Ar-torm",
+   "tipo": "personagem",
+   "aliases": [
+    "Ar-Torm"
+   ],
+   "resumo": "Conselheiro Sagrado, estudioso dos astros e da história dos Crinsom, com biblioteca pessoal enorme; é o mais visto em terras aktarianas e birsas à procura de livros, com seguranças.",
+   "campos": {
+    "Raça": "Anão Crinsom",
+    "Cargo": "Conselheiro Sagrado de Tanis",
+    "Nota": "Na narrativa de Eridru (p. 174) 'Ar-Torm' é comandante anão das tropas do império; pode ser o mesmo personagem, o texto não esclarece."
+   },
+   "paginas": [
+    192,
+    174
+   ]
+  },
+  {
+   "nome": "Is-machir",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Conselheiro Sagrado especialista em doenças, magias curativas e ervas, responsável pelas casas medicinais; criou o sacerdote médico nos exércitos e defende sacrificar soldados gravemente feridos. Enriquece tratando ricos e nobres.",
+   "campos": {
+    "Raça": "Anão Crinsom",
+    "Cargo": "Conselheiro Sagrado de Tanis"
+   },
+   "paginas": [
+    192,
+    193
+   ]
+  },
+  {
+   "nome": "La-otila",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "General de Vaaloer, o mais velho, chamado favorito de Tanis por sobreviver e vencer batalhas perdidas; planeja e participa dos combates, com braço esquerdo tatuado por vitórias.",
+   "campos": {
+    "Raça": "Anão Crinsom",
+    "Cargo": "General de Vaaloer",
+    "Onde está": "Vaaloer"
+   },
+   "paginas": [
+    193
+   ]
+  },
+  {
+   "nome": "Rajim",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Jovem de 21 anos de Eridru que viu pai, irmão e primo mortos pelo império em rebeliões.",
+   "campos": {
+    "Onde está": "Eridru",
+    "Segredo": "Traiu os rebeldes: indicou ao comandante Ar-Torm a sede secreta da rebelião em troca de dinheiro e da segurança de sua família."
+   },
+   "paginas": [
+    172,
+    174
+   ]
+  },
+  {
+   "nome": "Abbul Handar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder rebelde que discursava sobre liberdade na sede secreta da rebelião de Eridru.",
+   "campos": {
+    "Onde está": "Eridru",
+    "Cargo": "Líder rebelde"
+   },
+   "paginas": [
+    173
+   ]
+  },
+  {
+   "nome": "Assur",
+   "tipo": "personagem",
+   "aliases": [
+    "rei Assur"
+   ],
+   "resumo": "Rei que contém, com suas tropas, as revoltas em Eridu/Eridru; seu comandante crinsom passou a noite esfolando e enterrando vivos os rebeldes.",
+   "campos": {
+    "Cargo": "Rei (comandante de tropas imperiais)",
+    "Onde está": "Eridu"
+   },
+   "paginas": [
+    174,
+    181
+   ]
+  },
+  {
+   "nome": "Rebelião de Eridru",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Conspiração de rebeldes para a maior revolta contra o império em Eridru, traída por Rajim ao comandante Ar-Torm; dias depois estoura uma grande revolta e Assur precisa vir controlá-la.",
+   "campos": {
+    "Onde": "Eridru (Eridu)",
+    "Segredo": "A sede foi entregue por Rajim ao comandante anão Ar-Torm."
+   },
+   "paginas": [
+    172,
+    174
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Aktur",
+   "para": "Império Aktar",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Aktur",
+   "para": "Blator",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Blator",
+   "para": "Crinsom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Tanis",
+   "para": "Blator",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sagrado Conselho de Tanis",
+   "para": "Ordem de Tanis",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ordem de Tanis",
+   "para": "Tanis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Tanis",
+   "para": "Vaaloer",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Sagrado Conselho de Tanis",
+   "para": "Vaaloer",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Sagrado Conselho de Tanis",
+   "para": "Crinsom",
+   "tipo": "governa"
+  },
+  {
+   "de": "Ra-tur",
+   "para": "Sagrado Conselho de Tanis",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Tu-marrar",
+   "para": "Sagrado Conselho de Tanis",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ur-mixir",
+   "para": "Sagrado Conselho de Tanis",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ur-lismer",
+   "para": "Sagrado Conselho de Tanis",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Se-machir",
+   "para": "Sagrado Conselho de Tanis",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ba-alvaar",
+   "para": "Sagrado Conselho de Tanis",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ur-tais",
+   "para": "Sagrado Conselho de Tanis",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "To-nudjar",
+   "para": "Sagrado Conselho de Tanis",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ra-casmir",
+   "para": "Sagrado Conselho de Tanis",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ar-torm",
+   "para": "Sagrado Conselho de Tanis",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Is-machir",
+   "para": "Sagrado Conselho de Tanis",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ra-tur",
+   "para": "Vaaloer",
+   "tipo": "governa"
+  },
+  {
+   "de": "Ur-mixir",
+   "para": "Ra-tur",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Tu-marrar",
+   "para": "Ra-tur",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Ur-lismer",
+   "para": "Ra-tur",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ur-lismer",
+   "para": "Grande Pacto",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Se-machir",
+   "para": "Elbarnar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Se-machir",
+   "para": "Santuário de Elbarnar",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ur-tais",
+   "para": "Marbar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Ur-tais",
+   "para": "Aktur",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "To-nudjar",
+   "para": "Dalcor",
+   "tipo": "governa"
+  },
+  {
+   "de": "To-nudjar",
+   "para": "Bestial",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ba-alvaar",
+   "para": "Bestial",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ra-casmir",
+   "para": "Bellobar",
+   "tipo": "governa"
+  },
+  {
+   "de": "La-otila",
+   "para": "Vaaloer",
+   "tipo": "governa"
+  },
+  {
+   "de": "La-otila",
+   "para": "Crinsom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Magia Magmática",
+   "para": "Tanis",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Círculo Sedimentar",
+   "para": "Magia Magmática",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Círculo Metamórfico",
+   "para": "Magia Magmática",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Círculo Ígneo",
+   "para": "Magia Magmática",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ordem de Tanis",
+   "para": "Magia Magmática",
+   "tipo": "usa"
+  },
+  {
+   "de": "Ksar",
+   "para": "Ordem de Tanis",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Livro das Passagens de Tanis",
+   "para": "Ordem de Tanis",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Grimório Negro",
+   "para": "Clã Rurbom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Disciplinador",
+   "para": "Crinsom",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Caçador de Bestiais",
+   "para": "Crinsom",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Caçador de Bestiais",
+   "para": "Bestial",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Torneio de Boll",
+   "para": "Crinsom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Jogos de Inverno dos Crinsom",
+   "para": "Bestial",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Jogos de Inverno dos Crinsom",
+   "para": "Tanis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Sorpions",
+   "para": "Marbar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Rajim",
+   "para": "Eridu",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Abbul Handar",
+   "para": "Eridu",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Assur",
+   "para": "Eridu",
+   "tipo": "governa"
+  },
+  {
+   "de": "Assur",
+   "para": "Império Aktar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Rajim",
+   "para": "Rebelião de Eridru",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Abbul Handar",
+   "para": "Rebelião de Eridru",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Rebelião de Eridru",
+   "para": "Eridu",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Ordem de Tanis",
+   "para": "Aktur",
+   "tipo": "inimigo_de"
+  }
+ ]
+}

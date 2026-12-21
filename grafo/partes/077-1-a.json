@@ -1,0 +1,302 @@
+{
+  "livro": "077",
+  "paginas": [18, 30],
+  "entidades": [
+    {
+      "nome": "Humano",
+      "tipo": "raca",
+      "aliases": ["Humanos"],
+      "resumo": "Raça mais populosa de Tagmar, vive em qualquer ambiente e se reproduz bem mais rápido que anões ou elfos. Os humanos comuns são o padrão de comparação das outras raças; os personagens humanos, por serem aventureiros, têm sempre 'algo a mais' que a média. Podem ser de qualquer profissão e são a conexão do jogo com o mundo real.",
+      "campos": {
+        "Aparência": "Altura média 1,77 m e peso médio 77 kg; diferenças étnicas não alteram regras.",
+        "Expectativa de vida": "Até cerca de 80 anos (mais que um humano medieval real, graças à melhor compreensão da natureza e ao uso da magia).",
+        "Ajustes de atributo": "Nenhum ajuste fixo; o personagem humano recebe +1 em um Atributo à escolha do jogador. Tem 16 pontos de Atributo para distribuir (as demais raças têm 15).",
+        "Velocidade Base": "20 + Físico",
+        "Idade inicial": "16 a 25 anos",
+        "Idiomas": "Malês (língua materna, comum em toda Tagmar, com sotaques regionais)",
+        "Poderes especiais": "Nenhum",
+        "Profissões permitidas": "Guerreiro, Ladino, Sacerdote, Mago, Rastreador e Bardo (todas)",
+        "Pontos fortes": "Versatilidade: podem seguir qualquer profissão; 16 pontos de Atributo e +1 livre.",
+        "Pontos fracos": "Não têm poderes especiais nem ajustes raciais de Atributo."
+      },
+      "paginas": [22, 31]
+    },
+    {
+      "nome": "Pequenino",
+      "tipo": "raca",
+      "aliases": ["Pequeninos", "povo pequeno"],
+      "resumo": "Raça humanoide de pequena estatura, amante da paz, tímida, epicurista e muito ágil. Vive em povoados bem camuflados, difíceis de localizar, mas hospitaleiros e alegres com quem é aceito. Preferem a cautela a atos impensados, e por isso alguns os julgam covardes, o que é um equívoco. São incomparáveis como Ladinos.",
+      "campos": {
+        "Aparência": "Altura média 1,14 m, peso médio 30 kg, pés desproporcionalmente grandes e peludos; semelhantes a humanos exceto pela altura.",
+        "Expectativa de vida": "Cerca de 80 anos.",
+        "Temperamento": "Tímidos, pacíficos, extrovertidos e alegres entre amigos; apreciam boa mesa, música, dança e festas; evitam combates diretos mas são corajosos; pouco interessados em riqueza, conhecimento ou poder. Alguns deixam o lar por curiosidade ou (raramente) ambição. Bardos são sempre bem-vindos em suas comunidades.",
+        "Ajustes de atributo": "Texto da raça: +2 Agilidade, +1 Carisma, +1 Percepção, +1 Físico, -2 Força. A tabela de criação traz '+2 AGI / +1 CAR / -1 FIS / -2 FOR' (divergência de sinal em Físico e ausência de Percepção; ver nota).",
+        "Velocidade Base": "14 + Físico",
+        "Idade inicial": "16 a 25 anos",
+        "Idiomas": "Lanta (materna) e malês",
+        "Poderes especiais": "-1 Nível de Dificuldade em testes de Ações Furtivas e Acrobacias (descrito no texto como +1 nível de bônus).",
+        "Profissões permitidas": "Guerreiro, Ladino, Sacerdote e Bardo",
+        "Profissões proibidas": "Mago e Rastreador (não compreendem a magia que não vem dos deuses)",
+        "Pontos fortes": "Grande Agilidade, ótima Resistência Física, bônus em Ações Furtivas e Acrobacias; ladrões incomparáveis; bons Guerreiros apesar da Força baixa.",
+        "Pontos fracos": "Força -2; não podem ser Magos nem Rastreadores.",
+        "Nota": "Divergência no livro: o texto fala em +1 Físico e +1 Percepção, mas a tabela mostra -1 FIS e não lista Percepção."
+      },
+      "paginas": [23, 31]
+    },
+    {
+      "nome": "Anão",
+      "tipo": "raca",
+      "aliases": ["Anões", "Anã"],
+      "resumo": "Raça humanoide baixa e atarracada, mais forte e resistente que os humanos. Vive em cidades subterrâneas no interior de montanhas e enxerga bem em pouquíssima luz. São orgulhosos, ambiciosos, melindrosos e avarentos, mas leais e destemidos; mestres artífices que apreciam escultura e joalheria. Desprezam e desconfiam de Magos.",
+      "campos": {
+        "Aparência": "Altura média 1,39 m, peso médio 53 kg; baixos e atarracados.",
+        "Expectativa de vida": "Cerca de 450 anos, mas são pouco numerosos; as mulheres são ainda mais raras e muito protegidas (raramente aventureiras).",
+        "Temperamento": "Orgulhosos, ambiciosos, melindrosos (nunca brinque com a altura), taciturnos, irritadiços e tendentes à avareza; muito leais aos companheiros e de confiança. Buscam fama de grande aventureiro mais que tesouros.",
+        "Ajustes de atributo": "-1 Agilidade, +1 Força, +2 Físico",
+        "Velocidade Base": "16 + Físico",
+        "Idade inicial": "25 a 50 anos",
+        "Idiomas": "Voz da pedra (materna, com runas) e malês; Escrita 1 em voz da pedra.",
+        "Poderes especiais": "Enxerga em escuridão parcial não mágica.",
+        "Profissões permitidas": "Guerreiro, Sacerdote e Ladino (muito raramente)",
+        "Profissões proibidas": "Mago, Bardo e Rastreador (não usam magia não divina)",
+        "Pontos fortes": "Força e Físico altos; Guerreiros excepcionais; artífices natos; visão no escuro.",
+        "Pontos fracos": "Pouco ágeis; desconfiança de Magos; antipatia mútua com os elfos florestais.",
+        "Onde vive": "Cidades subterrâneas, geralmente no interior de montanhas; são vistos em cidades humanas como chefes de corporações de ofício ou artífices de reis e nobres."
+      },
+      "paginas": [24, 31]
+    },
+    {
+      "nome": "Elfo",
+      "tipo": "raca",
+      "aliases": ["Elfos", "Elfa"],
+      "resumo": "Criaturas de boa índole e respeito reverente à natureza que habitam cidades em florestas, bosques e copas de árvores. Existem dois tipos jogáveis: o Elfo Florestal e o Elfo Dourado. Vivem em média 800 anos, são guardiões do conhecimento e têm igualdade entre os sexos.",
+      "campos": {
+        "Aparência": "Um pouco mais baixos que os humanos, tipo físico leve, orelhas pontudas.",
+        "Expectativa de vida": "Média de 800 anos; atingem a maturidade aos 25 anos e não mudam fisicamente até perto dos 800, quando perdem as forças e morrem em menos de um ano. Quem perde a alegria de viver sucumbe depressa.",
+        "Temperamento": "Curiosos, cautelosos (têm 2 filhos em média, no máximo 6), poucos são ambiciosos; sai do lar por curiosidade ou tédio. Muito letrados.",
+        "Idiomas": "Élfico (língua ancestral ligada à magia) e malês",
+        "Nota": "Há ainda o Meio-Elfo, mestiço de elfo e humano."
+      },
+      "paginas": [24, 25]
+    },
+    {
+      "nome": "Elfo Florestal",
+      "tipo": "raca",
+      "aliases": ["Elfos Florestais", "Elfa Florestal"],
+      "resumo": "Tipo mais comum e numeroso de elfo; separatista e xenófobo, com antipatia por anões (recíproca) e por quem não habita florestas. Sua sociedade valoriza o poder marcial e produz muitos Guerreiros. Respeitam os elfos dourados como nobres. Recentemente, por intervenção dos elfos dourados e pelos contatos que geraram os meio-elfos, aceitam mais contato com o mundo exterior.",
+      "campos": {
+        "Aparência": "Corpo leve e frágil, altura média 1,63 m, peso 53 kg.",
+        "Expectativa de vida": "Cerca de 800 anos.",
+        "Temperamento": "Separatistas, xenófobos, guerreiros, atentos; reverentes aos elfos dourados.",
+        "Ajustes de atributo": "+1 Agilidade, +1 Aura, -1 Físico, -1 Força, +2 Percepção",
+        "Velocidade Base": "18 + Físico",
+        "Idade inicial": "25 a 75 anos",
+        "Idiomas": "Élfico e malês; Escrita 1 em élfico.",
+        "Poderes especiais": "Nenhum",
+        "Profissões permitidas": "Todas: Guerreiro, Ladino, Sacerdote (raros), Mago, Rastreador e Bardo (raríssimos)",
+        "Pontos fortes": "Percepção e Agilidade altas; muitos Guerreiros, Rastreadores, Magos e bons Ladinos.",
+        "Pontos fracos": "Físico e Força baixos; xenofobia causou guerras sangrentas que reduziram sua população; poucos Sacerdotes e raríssimos Bardos (não se comunicam bem com outras raças); são os elfos que menos usam magia.",
+        "Onde vive": "Florestas e bosques."
+      },
+      "paginas": [25, 31]
+    },
+    {
+      "nome": "Elfo Dourado",
+      "tipo": "raca",
+      "aliases": ["Elfos Dourados", "Elfa Dourada"],
+      "resumo": "Elfos belos e altivos, os mais raros da raça, com sociedade voltada ao saber e à magia. Poucos existem e vivem associados a outras raças, geralmente entre tribos de elfos florestais, em lugares de destaque (exceto clãs que formam cidade ou nação). Fisicamente frágeis, compensam com intelecto e capacidade mágica lendária.",
+      "campos": {
+        "Aparência": "Belos e altivos, madeixas brancas, douradas ou ruivas; altura 1,63 m, peso 53 kg.",
+        "Expectativa de vida": "Cerca de 800 anos; há lendas de elfos dourados que viveram muito mais por nunca saciarem a sede de conhecimento.",
+        "Temperamento": "Curiosidade insaciável e amor fanático pelo conhecimento; por vezes entediados.",
+        "Ajustes de atributo": "+1 Agilidade, +2 Aura, -1 Físico, -1 Força, +1 Intelecto",
+        "Velocidade Base": "18 + Físico",
+        "Idade inicial": "25 a 75 anos",
+        "Idiomas": "Élfico e malês; Escrita 1 em élfico.",
+        "Poderes especiais": "Nenhum",
+        "Profissões permitidas": "Todas: sociedade produz muitos Magos e Bardos; alguns Rastreadores; poucos Sacerdotes; raros Guerreiros e Ladinos (Ladinos considerados indignos da raça).",
+        "Pontos fortes": "Aura +2 e Intelecto +1; Magos e Bardos.",
+        "Pontos fracos": "Físico e Força baixos.",
+        "Onde vive": "Junto a tribos de elfos florestais ou em clãs que formam cidades; podem ser professores prestigiosos fora de suas comunidades."
+      },
+      "paginas": [26, 31]
+    },
+    {
+      "nome": "Meio-Elfo",
+      "tipo": "raca",
+      "aliases": ["Meio-elfos", "Meio-Elfa"],
+      "resumo": "Mestiços de elfos e humanos, fenômeno muito observado em Tagmar. Somam a personalidade fascinante dos elfos à Força e Resistência Física dos humanos e se adaptam bem a qualquer profissão. Não formam comunidades próprias: vivem entre humanos ou elfos, sendo aceitos, com alguma desconfiança. A decisão mais dura é escolher entre as leis e costumes humanos ou élficos.",
+      "campos": {
+        "Aparência": "Altura média 1,68 m, peso 69 kg.",
+        "Expectativa de vida": "Cerca de 450 anos, com envelhecimento como o dos elfos; amadurecem devagar e passam a primeira parte da vida entre elfos.",
+        "Temperamento": "Carismáticos e vivazes; vão aventurar-se para conhecer o mundo antes de escolher a raça em que viverão.",
+        "Ajustes de atributo": "+1 Agilidade, +1 Carisma",
+        "Velocidade Base": "17 + Físico",
+        "Idade inicial": "25 a 50 anos",
+        "Idiomas": "Não têm idioma nativo; falam malês e a língua da região de origem, além de élfico; Escrita 1 em élfico ou malês.",
+        "Poderes especiais": "Nenhum",
+        "Profissões permitidas": "Todas",
+        "Pontos fortes": "Adaptáveis a qualquer profissão; Agilidade e Carisma.",
+        "Pontos fracos": "Desconfiança ocasional de humanos e elfos; sem comunidade própria."
+      },
+      "paginas": [26, 31]
+    },
+    {
+      "nome": "Malês",
+      "tipo": "conceito",
+      "aliases": ["malês"],
+      "resumo": "Língua comum em toda Tagmar e língua materna dos humanos; todos os personagens dos jogadores a falam, com sotaques regionais.",
+      "campos": {},
+      "paginas": [22]
+    },
+    {
+      "nome": "Lanta",
+      "tipo": "conceito",
+      "aliases": ["lanta"],
+      "resumo": "Língua materna das comunidades pequeninas.",
+      "campos": {},
+      "paginas": [23]
+    },
+    {
+      "nome": "Voz da Pedra",
+      "tipo": "conceito",
+      "aliases": ["voz da pedra"],
+      "resumo": "Língua materna das comunidades anãs; idioma muito antigo, escrito com runas e bem difundido entre os anões ambientados em sua cultura.",
+      "campos": {},
+      "paginas": [24]
+    },
+    {
+      "nome": "Élfico",
+      "tipo": "conceito",
+      "aliases": ["élfico"],
+      "resumo": "Língua materna dos elfos, ancestral e intimamente ligada à magia; meio-elfos também a falam.",
+      "campos": {},
+      "paginas": [25]
+    },
+    {
+      "nome": "Bardo",
+      "tipo": "profissao",
+      "aliases": ["Bardos"],
+      "resumo": "Profissão livre e comunicativa, principais transmissores de informações do Mundo Conhecido. Sua maior força está na Arte, que lhes permite cativar pessoas e ser bem recebidos na maioria dos reinos. Todo Bardo conhece ao menos uma expressão artística (a música é a mais comum, pois é portátil e estimula a dança); o ensino da arte costuma ser acessível só às classes privilegiadas, o que explica a raridade dos Bardos.",
+      "campos": {
+        "Atributos principais": "Carisma (principal), Aura (intimidade com a Arte, fonte de seus poderes), Percepção; depois Intelecto, Agilidade, Físico e Força.",
+        "Especialização": "Confraria",
+        "Raças permitidas": "Humano, Meio-Elfo, Elfo Florestal, Elfo Dourado e Pequenino; proibido a Anões",
+        "Habilidade característica": "Arte"
+      },
+      "paginas": [27]
+    },
+    {
+      "nome": "Guerreiro",
+      "tipo": "profissao",
+      "aliases": ["Guerreiros"],
+      "resumo": "Profissão mais combativa de Tagmar, capaz de executar mais manobras de luta que qualquer outra. Pode participar de Academias de Combate, com acesso a técnicas exclusivas e restritas de luta. A Força é o atributo principal, seguida de Físico e Agilidade; os que almejam liderar desenvolvem Carisma e Intelecto, e a Aura é o menos privilegiado.",
+      "campos": {
+        "Atributos principais": "Força (principal), Físico (sobreviver a ferimentos), Agilidade (evitar golpes e revidar); Carisma e Intelecto para líderes; Aura é o menos privilegiado.",
+        "Especialização": "Academia (de Combate)",
+        "Raças permitidas": "Todas"
+      },
+      "paginas": [28]
+    },
+    {
+      "nome": "Ladino",
+      "tipo": "profissao",
+      "aliases": ["Ladinos"],
+      "resumo": "Aventureiros que se destacam no uso de Habilidades; com considerável poder de combate são valiosos em quase qualquer situação. Compartilham versatilidade e grande capacidade de sobreviver a perigos diversos. Podem pertencer a três Guildas: Assassinos, Ladrões e Piratas, para as quais são convidados após se tornarem conhecidos ou realizarem feitos recentes, normalmente depois de uma missão de prova.",
+      "campos": {
+        "Atributos principais": "Agilidade e Percepção (uso de Habilidades), depois Carisma, Intelecto, Físico, Força e Aura, nessa ordem.",
+        "Especialização": "Guilda (Assassinos, Ladrões, Piratas)",
+        "Raças permitidas": "Todas; Elfos Dourados raramente (considerados indignos); Anões muito raramente"
+      },
+      "paginas": [28]
+    },
+    {
+      "nome": "Mago",
+      "tipo": "profissao",
+      "aliases": ["Magos"],
+      "resumo": "Estudioso de textos místicos e formas arcanas de conhecimento, com um vasto arsenal de magias. É fraco nos primeiros Estágios e fisicamente frágil, mas se torna capaz de feitos devastadores ao evoluir. Armaduras impedem a manipulação do mana e a execução de magias, por isso Magos usam roupões. Evita a força bruta e é cauteloso.",
+      "campos": {
+        "Atributos principais": "Aura (fonte do Karma e manipulação do mana), Intelecto (compreensão dos textos e memorização); Agilidade e Físico desejáveis; Força desprezada.",
+        "Restrições": "Não pode evocar magias usando armaduras; conhecimento marcial mínimo.",
+        "Especialização": "Colégio (de magia)",
+        "Raças permitidas": "Humano, Meio-Elfo, Elfo Florestal, Elfo Dourado; proibido a Anões e Pequeninos"
+      },
+      "paginas": [29]
+    },
+    {
+      "nome": "Rastreador",
+      "tipo": "profissao",
+      "aliases": ["Rastreadores"],
+      "resumo": "Guerreiros adaptados a viver e lutar em florestas, com magias ligadas ao meio em que vivem. Usam todo tipo de armas (preferem arcos e espadas), são o segundo em domínio de armas, atrás só dos Guerreiros, e surpreendem inimigos na floresta (Subterfúgio). Seu poder vem da natureza: metal em excesso impede a magia e a destruição das florestas lhes causa sérios problemas. São guias, caçadores, exploradores e guardiões autoproclamados de matas.",
+      "campos": {
+        "Atributos principais": "Força, Aura (fonte do Karma), Percepção (comunhão com a natureza); Agilidade e Físico bons; Carisma menos importante.",
+        "Restrições": "Só faz magias usando no máximo armadura de cota de malha parcial e sem elmos ou escudos.",
+        "Especialização": "Trilha",
+        "Raças permitidas": "Humano, Meio-Elfo, Elfo Florestal, Elfo Dourado; proibido a Anões e Pequeninos"
+      },
+      "paginas": [29, 30]
+    },
+    {
+      "nome": "Sacerdote",
+      "tipo": "profissao",
+      "aliases": ["Sacerdotes"],
+      "resumo": "Parecido com o clérigo medieval, treinado na fé e nas armas, leva a palavra dos deuses e luta quando necessário. Evoca magias por intermédio de sua divindade, os chamados milagres, único tipo de magia aceito por todas as culturas. Deve seguir os mandamentos de seu deus sob pena de heresia e da cólera divina; os milagres são usados com reverência, de preferência para ajudar seguidores da mesma religião.",
+      "campos": {
+        "Atributos principais": "Aura (fonte do Karma), Carisma (convicção e fé, define quantos milagres evoca); Força e Intelecto importantes; Físico e Agilidade secundários.",
+        "Restrições": "Obrigado a escolher uma divindade e seguir seus mandamentos.",
+        "Especialização": "Ordem",
+        "Raças permitidas": "Todas (elfos dourados têm poucos Sacerdotes)"
+      },
+      "paginas": [30]
+    }
+  ],
+  "relacoes": [
+    { "de": "Elfo Florestal", "para": "Elfo", "tipo": "tipo_de" },
+    { "de": "Elfo Dourado", "para": "Elfo", "tipo": "tipo_de" },
+    { "de": "Meio-Elfo", "para": "Elfo", "tipo": "descende_de" },
+    { "de": "Meio-Elfo", "para": "Humano", "tipo": "descende_de" },
+    { "de": "Elfo Florestal", "para": "Anão", "tipo": "inimigo_de" },
+    { "de": "Anão", "para": "Elfo Florestal", "tipo": "inimigo_de" },
+    { "de": "Elfo Florestal", "para": "Elfo Dourado", "tipo": "serve_a" },
+    { "de": "Humano", "para": "Malês", "tipo": "usa" },
+    { "de": "Pequenino", "para": "Lanta", "tipo": "usa" },
+    { "de": "Pequenino", "para": "Malês", "tipo": "usa" },
+    { "de": "Anão", "para": "Voz da Pedra", "tipo": "usa" },
+    { "de": "Anão", "para": "Malês", "tipo": "usa" },
+    { "de": "Elfo", "para": "Élfico", "tipo": "usa" },
+    { "de": "Elfo", "para": "Malês", "tipo": "usa" },
+    { "de": "Meio-Elfo", "para": "Élfico", "tipo": "usa" },
+    { "de": "Meio-Elfo", "para": "Malês", "tipo": "usa" },
+    { "de": "Humano", "para": "Bardo", "tipo": "pode_ser" },
+    { "de": "Humano", "para": "Guerreiro", "tipo": "pode_ser" },
+    { "de": "Humano", "para": "Ladino", "tipo": "pode_ser" },
+    { "de": "Humano", "para": "Mago", "tipo": "pode_ser" },
+    { "de": "Humano", "para": "Rastreador", "tipo": "pode_ser" },
+    { "de": "Humano", "para": "Sacerdote", "tipo": "pode_ser" },
+    { "de": "Meio-Elfo", "para": "Bardo", "tipo": "pode_ser" },
+    { "de": "Meio-Elfo", "para": "Guerreiro", "tipo": "pode_ser" },
+    { "de": "Meio-Elfo", "para": "Ladino", "tipo": "pode_ser" },
+    { "de": "Meio-Elfo", "para": "Mago", "tipo": "pode_ser" },
+    { "de": "Meio-Elfo", "para": "Rastreador", "tipo": "pode_ser" },
+    { "de": "Meio-Elfo", "para": "Sacerdote", "tipo": "pode_ser" },
+    { "de": "Elfo Florestal", "para": "Bardo", "tipo": "pode_ser" },
+    { "de": "Elfo Florestal", "para": "Guerreiro", "tipo": "pode_ser" },
+    { "de": "Elfo Florestal", "para": "Ladino", "tipo": "pode_ser" },
+    { "de": "Elfo Florestal", "para": "Mago", "tipo": "pode_ser" },
+    { "de": "Elfo Florestal", "para": "Rastreador", "tipo": "pode_ser" },
+    { "de": "Elfo Florestal", "para": "Sacerdote", "tipo": "pode_ser" },
+    { "de": "Elfo Dourado", "para": "Bardo", "tipo": "pode_ser" },
+    { "de": "Elfo Dourado", "para": "Guerreiro", "tipo": "pode_ser" },
+    { "de": "Elfo Dourado", "para": "Ladino", "tipo": "pode_ser" },
+    { "de": "Elfo Dourado", "para": "Mago", "tipo": "pode_ser" },
+    { "de": "Elfo Dourado", "para": "Rastreador", "tipo": "pode_ser" },
+    { "de": "Elfo Dourado", "para": "Sacerdote", "tipo": "pode_ser" },
+    { "de": "Anão", "para": "Guerreiro", "tipo": "pode_ser" },
+    { "de": "Anão", "para": "Ladino", "tipo": "pode_ser" },
+    { "de": "Anão", "para": "Sacerdote", "tipo": "pode_ser" },
+    { "de": "Pequenino", "para": "Bardo", "tipo": "pode_ser" },
+    { "de": "Pequenino", "para": "Guerreiro", "tipo": "pode_ser" },
+    { "de": "Pequenino", "para": "Ladino", "tipo": "pode_ser" },
+    { "de": "Pequenino", "para": "Sacerdote", "tipo": "pode_ser" }
+  ]
+}

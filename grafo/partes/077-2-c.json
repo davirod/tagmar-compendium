@@ -1,0 +1,332 @@
+{
+  "livro": "077",
+  "paginas": [99, 118],
+  "entidades": [
+    {
+      "nome": "Realizando o Ataque",
+      "tipo": "regra",
+      "aliases": ["Resultado do Ataque", "Cores da Tabela de Resolução"],
+      "resumo": "Com a Coluna de Resolução definida, rola-se 1d20 na Tabela de Resolução de Ações. A cor do fundo do número sorteado indica o resultado: Falha, erro ou percentual do dano máximo da arma, até o Crítico.",
+      "campos": {
+        "Valores": [
+          "Verde: Falha; o golpe foi péssimo e pode acontecer algo trágico.",
+          "Branco: o golpe errou o adversário.",
+          "Amarelo: golpe não muito bom, causa 25% do dano máximo.",
+          "Laranja: acerto razoável, 50% do dano máximo.",
+          "Vermelho: golpe potente e certeiro, 75% do dano máximo.",
+          "Azul claro: ótimo golpe, 100% do dano máximo.",
+          "Azul escuro: excelente golpe, 125% do dano máximo.",
+          "Cinza: perfeito, penetrou as defesas: Crítico (efeitos além do dano)."
+        ],
+        "Nota": "A tabela de resolução (números 1 a 20 por coluna de -7 a 20) saiu apenas como números repetidos na conversão do PDF; as cores de cada célula (que dependem da coluna) não aparecem no texto."
+      },
+      "paginas": [99]
+    },
+    {
+      "nome": "Descobrindo o Dano",
+      "tipo": "regra",
+      "aliases": ["Dano"],
+      "resumo": "O dano de um ataque é o valor da tabela de armas da ficha (colunas 100%, 75%, 50% e 25%) correspondente à porcentagem indicada pela cor da rolagem. Esse dano é descontado primeiro da Energia Heroica e, esgotada esta, da Energia Física.",
+      "campos": {
+        "Como funciona": "Pega-se o resultado da cor (25%, 50%, 75%, 100%, 125%...) e lê-se na tabela da arma o dano equivalente, somando Força e bônus mágicos conforme a regra de dano acima de 100%."
+      },
+      "paginas": [99]
+    },
+    {
+      "nome": "Dano na Energia Heroica",
+      "tipo": "regra",
+      "aliases": ["Dano na EH"],
+      "resumo": "Em combate o dano é descontado primeiro da EH. Se um mesmo golpe leva a EH a zero ou menos, a EH fica em zero e o dano excedente desaparece; só os ataques seguintes passam a descontar da EF.",
+      "campos": {},
+      "paginas": [100]
+    },
+    {
+      "nome": "Dano na Energia Física",
+      "tipo": "regra",
+      "aliases": ["Dano na EF"],
+      "resumo": "Depois que a EH acaba, o dano passa a ser descontado da EF, e o estado do personagem depende do valor que sobra: ferido (acima de 0), fora de combate consciente (0 a -5), inconsciente (-6 a -10), gravemente ferido (-11 a -15) e morto (abaixo de -15). Gravemente ferido sem cuidados médicos (Medicina Média) morre em uma hora.",
+      "campos": {
+        "Valores": "Maior que 0: ferido, ainda em condições normais. 0 a -5: fora de combate, consciente. -6 a -10: fora de combate, inconsciente. -11 a -15: inconsciente e gravemente ferido. Menor que -15: morto."
+      },
+      "paginas": [100]
+    },
+    {
+      "nome": "Crítico e Falha",
+      "tipo": "regra",
+      "aliases": ["Crítico", "Falha", "Falha Crítica", "Acerto crítico"],
+      "resumo": "Cor cinza na rolagem é Crítico; cor verde é Falha. Em ambos rola-se de novo 1d20 na mesma coluna e consulta-se a cor resultante na tabela correspondente. O dano de Crítico atinge diretamente a EF, ignorando armadura, elmo e escudo (que também não sofrem avarias). Pode causar efeitos especiais como decapitar, paralisar, sangrar ou impor ajustes negativos.",
+      "campos": {
+        "Como funciona": "Há tabelas de Crítico por tipo de arma: corte, esmagamento e penetração (pelos Grupos de armas), garras/mordidas (só criaturas), magia (só magias de ataque como Raio Elétrico, Bola de Fogo, Relâmpago), criaturas grandes e combate desarmado. O número na frente do texto indica o dano (100%, 75%, 50% ou 25%). Criaturas construídas e mortos-vivos podem ser imunes a certos efeitos; o Mestre decide, e se o efeito não é possível aplica-se só o dano. Ajustes negativos (-1, -2, -4...) reduzem a Coluna de Resolução em Habilidades eminentemente físicas, em Combate (Coluna de Ataque) e em magias de ataque físico. Sem EH disponível, o dano de um Crítico é automaticamente 100% e a rolagem serve só para o efeito especial. A Falha tem uma só tabela; se o resultado não for possível, o efeito é nulo. Contra Crítico, Esquiva faz o ataque virar o máximo de dano possível.",
+        "Nota": "As tabelas de Crítico e de Falha são imagens ou tabelas (páginas 101 e finais do livro) e não aparecem no texto da fatia."
+      },
+      "paginas": [102, 110]
+    },
+    {
+      "nome": "Recuperação de Energia",
+      "tipo": "regra",
+      "aliases": ["Recuperando a EH e a EF"],
+      "resumo": "Após o combate, a EH volta rapidamente com descanso, a EF cura-se devagar e os efeitos de Crítico duram o tempo da própria descrição. Magia acelera tudo: Curas Espirituais (ou Heroicas) para EH, Curas Físicas para EF e Regeneração para Críticos.",
+      "campos": {
+        "Valores": [
+          "EH: dormindo, 2 pontos por hora; descansando ou esforço leve, 1 ponto por hora; esforço pesado e grande tensão impedem a recuperação.",
+          "EF acima de zero: 1 ponto por dia descansando ou com esforços leves; esforço pesado impede qualquer recuperação.",
+          "EF entre -11 e -15: recuperação muito difícil; é preciso antes estabilizar o paciente com Medicina.",
+          "Crítico: tempo de recuperação na própria descrição; é independente da EF (um braço quebrado continua quebrado mesmo com a EF cheia)."
+        ],
+        "Magias": "Curas Espirituais (Curas Heroicas) curam EH; Curas Físicas curam EF (até a «EF sem Absorção»); Regeneração cura mais depressa os efeitos de Críticos. Sacerdotes podem usar as duas primeiras."
+      },
+      "paginas": [104]
+    },
+    {
+      "nome": "Ataques Acima da Coluna 20",
+      "tipo": "regra",
+      "aliases": ["Colunas acima de 20", "Dano acima de 100%"],
+      "resumo": "Quando a Coluna de Resolução passa de 20, subtrai-se 20 repetidamente até cair entre 1 e 20 e soma-se, no resultado, o ajuste de dois níveis de dano (+50%) a cada 20 colunas reduzidas, mantendo a linearidade do sistema.",
+      "campos": {
+        "Como funciona": "Coluna 32 vira 12 com +2 níveis de dano: erro (0%) vira 50%, 25% vira 75%, 50% vira 100%, 75% vira 125%, 100% vira 150%. Coluna 49 vira 9 (49-20-20) com +100% (4 níveis); coluna 78 vira 18 com +150% (6 níveis). O dano acima de 100% não conta duas vezes Força e ajuste mágico: é o dano básico da arma mais os ajustes (espada de dano 100% = 16: 25% = 4, 50% = 8, 75% = 12, 100% = 16, 125% = 20, 150% = 24, 175% = 28; com Força +2 e arma mágica +1, 125% = 23). A ficha de personagens avançados traz esses danos. Crítico acima da coluna 20: a segunda jogada é normal; o dano na EF é o da tabela de Crítico, mas todo bônus por colunas acima de 20 vai para a EH (ou para a EF se a EH estiver zerada). Exemplo: ataque na coluna 25 com Crítico azul causa 19 na EF e +50% (11) na EH."
+      },
+      "paginas": [105]
+    },
+    {
+      "nome": "Modificadores de Combate",
+      "tipo": "regra",
+      "aliases": ["Ataques em Situações Vantajosas", "Atacante Caído", "Defensor Flanqueado"],
+      "resumo": "Modificadores que dão bônus ou penalidades à Coluna de Resolução de atacantes e defensores, para dar realismo ao combate.",
+      "campos": {
+        "Valores": [
+          "Situação vantajosa do atacante ou desvantajosa do defensor: +2 na Coluna de Resolução (atacante acima do defensor, em escada ou montado; defensor em terreno ruim como água no joelho ou lama; atacante escondido e defensor em surpresa parcial ou total; outras a critério do Mestre). Acumula com Técnicas de Combate, exceto Ataque Oportuno e Ataque Surpresa.",
+          "Atacante caído: usa só 50% das Colunas de Resolução, arredondando para baixo.",
+          "Defensor flanqueado: cada atacante recebe +3 na Coluna de Resolução (exceto se usar Ataque Oportuno). Flanquear exige ao menos dois atacantes em lados opostos (180º); mais de dois podem flanquear desde que em lados opostos.",
+          "Ataques à distância: alvo andando 0; em corrida de fundo -5; em corrida curta -10; pouca cobertura (até 40%) -3; mediana (até 75%) -6; muita (até 95%) -10; alvo longe (50% a 75% do alcance) -5; perto do limite (acima de 75%) -10. Modificadores de movimento e cobertura são cumulativos; Direcionamento pode anulá-los ou reduzi-los.",
+          "Exemplos de cobertura: 100% totalmente atrás de uma pedra; 95% olhando por brecha de portão; 75% entre escombros com parte do tórax ou braço visível; 40% em pé dentro de um tambor.",
+          "Acertar alguém no meio de um grupo em combate: -2 na Coluna do atacante por combatente envolvido; Falha (verde) sempre acerta o alvo errado, sorteado pelo Mestre.",
+          "Arco ou besta contra oponente corpo a corpo: não se pode recarregar (fica sem EH e usa Defesa Passiva), exceto com a técnica Combate com Arco."
+        ]
+      },
+      "paginas": [106, 107, 108]
+    },
+    {
+      "nome": "Combate Desarmado",
+      "tipo": "regra",
+      "aliases": ["Ataque Desarmado", "CD"],
+      "resumo": "Usar o corpo como arma não é eficiente, pois em Tagmar não há artes marciais para combate desarmado. É possível comprar nível no Grupo de Armas Combate Desarmado (CD), treinamento para socos e chutes; seus Críticos usam a tabela especial para Combate Desarmado.",
+      "campos": {},
+      "paginas": [108]
+    },
+    {
+      "nome": "Combate às Cegas",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Regra para lutar na escuridão parcial, na escuridão total ou cego, ou contra alguém invisível, com penalidade na Coluna de Resolução. A técnica Luta às Cegas reduz essas penalidades.",
+      "campos": {
+        "Valores": "Escuridão parcial (pouca luz): -7 na Coluna de Resolução. Escuridão total ou combatente cego: -10. Oponente invisível: -10, mas a Falha (verde) só ocorre se o resultado, na coluna original, também fosse verde.",
+        "Exemplo": "Atacante na coluna -3 com o redutor passa à -7; um 4 é erro normal (branco), mas um 2 é Falha porque na coluna original (-3) seria verde."
+      },
+      "paginas": [108]
+    },
+    {
+      "nome": "Combate com Armas Sem Nível",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Quem usa uma arma na qual não tem nível ataca sempre na Coluna de Ataque -7, sem somar ajustes, embora o dano seja calculado normalmente (com ajuste de Força).",
+      "campos": {},
+      "paginas": [108]
+    },
+    {
+      "nome": "Combate Montado (regra)",
+      "tipo": "regra",
+      "aliases": ["Combate Montado em regras", "Lutar montado"],
+      "resumo": "Lutar montado é vantagem e desvantagem. Animais não treinados se assustam: no início de cada rodada o cavaleiro testa a Habilidade Combate Montado (Fácil) ou, sem ela, Montar Animais (Médio); se falhar, não age na rodada. A Coluna de Ataque nunca pode passar do Total em Montar Animais (exceto na Carga). Os bônus de combater montado só valem com a técnica Combate Montado; sem ela só se aproveita a velocidade da montaria.",
+      "campos": {},
+      "paginas": [109]
+    },
+    {
+      "nome": "Energia Física Indisponível",
+      "tipo": "regra",
+      "aliases": ["Quando a Energia Física NÃO Pode Ser Utilizada"],
+      "resumo": "Quando o personagem está totalmente indefeso (inconsciente, totalmente imobilizado), nem EH nem EF servem. O Mestre pode decidir que qualquer ataque de perto é acerto automático com dano máximo, e que um ataque direcionado sem empecilho a um ponto vital (coração, cérebro, artérias) é golpe mortal. Deve ser usado com parcimônia.",
+      "campos": {},
+      "paginas": [109]
+    },
+    {
+      "nome": "Surpresa Completa",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Ocorre quando a vítima não tem nenhuma consciência da presença do atacante nem sabe que será atacada (falhou em Usar os Sentidos). O ataque é resolvido normalmente, mas o dano vai para a EF normal (com Absorção); a EH não serve nesse primeiro ataque. Indefesos (acorrentados, inconscientes) sofrem efeitos iguais.",
+      "campos": {
+        "Como funciona": "O agredido não revida no primeiro ataque, que acontece antes da iniciativa. Em seguida começa uma nova rodada e se rola a iniciativa. A técnica Ataque Oportuno pode aumentar a Coluna de Resolução."
+      },
+      "paginas": [110]
+    },
+    {
+      "nome": "Surpresa Parcial",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Ocorre quando uma pessoa ou grupo emboscar outro (saindo do mato, atrás de uma porta, num armário), mas foi possível perceber a iminência do ataque. O emboscador vence automaticamente a iniciativa da primeira rodada e pode usar a técnica Ataque Oportuno.",
+      "campos": {},
+      "paginas": [110]
+    },
+    {
+      "nome": "Regras para Criaturas",
+      "tipo": "regra",
+      "aliases": ["Livro de Criaturas"],
+      "resumo": "Combates com criaturas têm regras diferentes, não tratadas neste livro: hálitos encantados, ataques especiais, Críticos para criaturas grandes ou imateriais, Técnicas Especiais de Combate, magia e moral. Consulta-se o Livro de Criaturas.",
+      "campos": {},
+      "paginas": [111]
+    },
+    {
+      "nome": "Movimentação",
+      "tipo": "regra",
+      "aliases": ["Movimentação em combate", "4.3 Movimentação"],
+      "resumo": "Regras de deslocamento no campo de batalha. A distância que alguém se move numa rodada de 15 segundos é medida pela Velocidade Base (VB), que equivale aos metros que se pode mover sem se tornar alvo fácil. A VB é um estoque consumível: cada metro percorrido gasta 1 ponto e volta ao máximo no início da rodada seguinte. Recomenda-se uma grade quadriculada, mas ela é dispensável.",
+      "campos": {
+        "Como funciona": "Grade: quadros de 1 cm que representam 1 metro (mapa especial para miniaturas usa 2 cm); cada personagem ocupa um ou mais quadrados; há papel quadriculado no Kit do Mestre de Jogo. Movimento e ataque na mesma rodada: o alvo deve estar a no máximo metade da VB (VB 22: 11 metros), e mover não dá ataque extra. Distância medida de quadrado adjacente a quadrado adjacente; movimentos só na horizontal ou vertical (diagonal faz-se por passos); jogador escolhe ponto inicial, final e caminho, limitado por obstáculos; personagens encostados (aresta ou vértice) não precisam se mover para atacar de perto; dois ou mais podem ocupar o mesmo quadrado mas sofrem as penalidades de Obstruções. Exemplo: Filicia gasta 10 m para chegar ao amigo Aliam; Corbak gasta 1 m; Miriam, a Sacerdotisa, precisa contornar um fosso e gasta 13 m."
+      },
+      "paginas": [111, 112]
+    },
+    {
+      "nome": "Velocidade Base",
+      "tipo": "regra",
+      "aliases": ["VB"],
+      "resumo": "Atributo secundário que mede quantos metros o personagem consegue se deslocar em 15 segundos (uma rodada) em condições ideais: terreno plano, sem obstáculos, sem muita carga, dedicado apenas ao movimento. É anotada na ficha e funciona como atributo consumível: cada metro gasta 1 ponto.",
+      "campos": {},
+      "paginas": [111, 113]
+    },
+    {
+      "nome": "Penalidades de Movimento",
+      "tipo": "regra",
+      "aliases": ["Penalidades Aplicadas ao Movimento", "Penalidades Especiais de Movimento"],
+      "resumo": "Penalidades que aumentam o custo em VB de cada metro: uma penalidade de 1 faz o quadrado consumir 2 pontos de VB. São aplicadas metro a metro, em três categorias (Terreno, Visibilidade e Carga) que se acumulam entre categorias diferentes, mas dentro da mesma categoria vale só a pior. Nunca impedem de mover ao menos 1 metro por turno (se VB maior que 0 e sem outra ação).",
+      "campos": {
+        "Como funciona": "Exemplo: Corbak percorre 4 m, 2 deles em riacho fundo (penalidade 1 por metro): gasta 6 pontos de VB. Visibilidade baixa conta como movimento prudente; pode-se ignorar a penalidade agindo de forma inconsequente, mas falha-se automaticamente em detectar armadilhas ou inimigos na área e pode-se esbarrar e cair. As penalidades especiais valem sobre qualquer outra e algumas se aplicam ao movimento inteiro, não a cada metro (exemplo: Mélor, VB 20, penalidade 3 por água na cintura mais correnteza, só se move 20/4 = 5 m).",
+        "Valores": [
+          "Terreno: piso inclinado 30º = 1; 45º = 2; 60º = 3 (pode exigir apoio de escalada); 90º = 4 (só com apoio); mata muito fechada, areia solta ou neve = 1; obstáculo com teto na altura do ombro, abdômen, cintura ou coxa = 1 a 3 (ordem de teto mais baixo, mais alta penalidade); obstáculo de terreno irregular (buracos, superfície estreita ou frágil) = 1 ou 2; líquido até os joelhos, cintura ou peito = 1, 2 ou 3 (acima disso é preciso Natação).",
+          "Visibilidade: baixa = 1; muito baixa = 2; nula = 4.",
+          "Carga: medianamente carregado = 1; muito carregado = 2; totalmente carregado = 3.",
+          "Especiais (somam-se às demais): mover e atacar, ou atacar e mover = 1; mover e executar magia instantânea = 1; mover e executar Habilidade = 1; estava caído e levantou-se para se locomover = 1; caído e locomovendo-se sem levantar = 3; ferido (critério do Mestre) = 1 a 3; sob veneno ou magia específica = 1 a 3; área ocupada por personagem hostil = 2; piso escorregadio, altas temperaturas = 1; correnteza = 1 ou 2; vento = 1 ou 2; temperatura extrema = 1; líquido muito viscoso (lama) = 1."
+        ],
+        "Exemplos": "Grogi (orco, VB 18) persegue Lila (pequenina): só mover, chega com 10 quadrados; mover e atacar, penalidade 1 faz cada quadrado custar 2, e só avança 9; a 8 m de Lila com 3 m de ladeira de 30º, paga 2 nos primeiros 3 m e 1 nos 5 restantes e não consegue atacar.",
+        "Nota": "A tabela de penalidades de terreno saiu embaralhada na conversão (valores 1 2 3 4 1, 1 2 3 4 1 ou 2 1 2 3 1 para a lista de situações); a associação acima é a mais provável pela ordem das linhas, mas a de obstáculos de teto e de líquidos é incerta."
+      },
+      "paginas": [113, 114, 115]
+    },
+    {
+      "nome": "Correndo",
+      "tipo": "regra",
+      "aliases": ["Corrida de fundo", "Corrida curta", "Correr em combate"],
+      "resumo": "Correr em combate expõe o personagem e o fatiga; ao correr, nenhuma outra ação é permitida na rodada (salvo exceção do Mestre ou da ação). Há dois tipos: corrida curta (grande esforço e alta velocidade, até 2 rodadas ou 30 segundos) e corrida de fundo (menos esforço e menos velocidade, até 40 rodadas ou 10 minutos). A velocidade é múltiplo da VB conforme a maior penalidade do movimento.",
+      "campos": {
+        "Valores": "Corrida de fundo: penalidade 0 = x3; 1 = x2; 2 = x2; mais de 2 = não pode. Corrida curta: penalidade 0 = x6; 1 = x3; 2 ou mais = não pode.",
+        "Como funciona": "A Habilidade Corrida pode aumentar a velocidade. Todos os atacantes corpo a corpo recebem +2 na Coluna de Resolução contra quem correu na rodada (substituível por Ataque Oportuno); o alvo de uma Carga não recebe o bônus contra seu atacante."
+      },
+      "paginas": [115, 116]
+    },
+    {
+      "nome": "Obstruções",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Humanos, elfos e anões combatem com eficiência ocupando 4 quadrados (2x2 m). Cada quadrado obstruído por outro personagem ou objeto impõe 2 colunas de penalidade em todas as ações (reduzida em 2 com armas leves, aumentada em 4 com armas pesadas) e 1 ponto de penalidade na Defesa Ativa contra corpo a corpo. Pequeninos são imunes às penalidades de ataque e só sofrem a de defesa se ao menos 2 dos 4 quadrados estiverem obstruídos.",
+      "campos": {
+        "Exemplo": "Corbak, humano com espada montante, obstruindo uma abertura de portal tem 1 quadrado obstruído: -2 pelo quadrado e -4 pela arma pesada, 6 colunas de penalidade nos ataques e 1 ponto na Defesa Ativa."
+      },
+      "paginas": [116]
+    },
+    {
+      "nome": "Outras Ações de Movimentação",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Regras sobre mover e atacar (penalidade 1), correr (+2 para atacantes), cruzar áreas hostis, trocar de arma e usar magia ou Habilidades enquanto se move.",
+      "campos": {
+        "Como funciona": [
+          "Mover e atacar (ou atacar e mover): penalidade 1, porque a VB supõe deslocamento durante os 15 segundos.",
+          "Cruzar área ocupada por personagem hostil: 2 pontos extras de penalidade por quadrado; o ocupante pode tentar impedir e quem cruza precisa de Acrobacias (médio); não se pode terminar o movimento nessa área.",
+          "Largar, sacar ou guardar arma não afeta o movimento, mas é preciso abdicar da iniciativa para trocar de arma e atacar; recuperar arma caída em quadrados adjacentes também exige abdicar da iniciativa.",
+          "Magia instantânea pode ser lançada em movimento (com a penalidade); magias com tempo de evocação em rodadas ou rituais exigem não se mover.",
+          "Habilidades em conjunto com movimento: o Mestre julga a coerência (Acrobacias ou Usar os Sentidos podem, Medicina não), com a penalidade especificada."
+        ]
+      },
+      "paginas": [116]
+    },
+    {
+      "nome": "Uso de Habilidades Durante o Combate",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Em combate só se pode usar uma Habilidade por rodada, compatível com a ação de combater. Habilidades mentais em geral podem; as que exigem movimento físico dependem da autorização do Mestre (Trabalho em Metal ou Carpintaria não, Acrobacias e Malabarismo talvez). O nível de dificuldade é do Mestre e costuma ser maior que fora de combate.",
+      "campos": {
+        "Como funciona": "A Habilidade pode ser usada antes ou depois do ataque, se compatível. Testes extras exigidos pelo Mestre durante o combate (Usar os Sentidos para notar mais inimigos, Acrobacia para não cair com um tremor, Língua para entender os inimigos) não contam para o limite de uma Habilidade por rodada."
+      },
+      "paginas": [104]
+    },
+    {
+      "nome": "Técnicas de Combate",
+      "tipo": "regra",
+      "aliases": ["Técnica de Combate", "4.4 Técnicas de Combate", "4.5 Descrição das Técnicas de Combate"],
+      "resumo": "Movimentos avançados que o personagem pode usar em combate, em geral junto com o ataque, mas algumas (as de defesa) substituem o ataque. A menos que se diga o contrário, só uma Técnica por rodada e nunca em conjunto com magias. Cada técnica tem Atributo, Mecânica, Duração, Teste de resistência, Restrição e Pré-requisito; sua Força do Ataque (FA) é o nível na técnica mais o Atributo associado.",
+      "campos": {
+        "Como funciona": "O limite de uma técnica por rodada conta apenas quando ela é iniciada (efeitos de várias rodadas não bloqueiam as seguintes).",
+        "Mecânicas": [
+          "Bônus de FA: usam a FA da técnica como bônus (ou penalidade, ou redução de penalidade) em alguma ação.",
+          "Efeito de nível: lista de efeitos semelhante a magias, aplicados sem rolagem, definidos pelo nível.",
+          "Rolamento de dados: rola-se na FA da técnica na Tabela de Resolução; a cor define o efeito.",
+          "Bônus especiais: bônus fixos, como ataque extra.",
+          "Aprimoramento de Técnica: expande outra técnica (o pré-requisito) e soma ou melhora o efeito."
+        ],
+        "Duração": "Ataque (número de ataques), Rodadas ou Combate (até o fim do combate).",
+        "Teste de resistência": "Feito pela Tabela de Confronto de Forças; a maioria das técnicas não tem.",
+        "Requisitos": [
+          "Nível: sem nível na técnica não se pode usá-la.",
+          "Limite de uso: intervalo em rodadas ou um por combate.",
+          "Pré-requisito: para Aprimoramento, ter a técnica pré-requisito no mesmo nível.",
+          "Técnicas de Defesa: quem as usa não ataca na rodada (pode se mover); se já atacou, não pode usá-las; em geral usam Rolamento de dados.",
+          "Posicionamento: algumas exigem posição de personagem e oponentes.",
+          "Tipo da arma: restrita por peso (leve, média, pesada), por forma de uso (corpo a corpo ou à distância) ou específica (só arcos).",
+          "Situação específica: a maioria só vale em certas situações (Combate Montado só montado).",
+          "Imperícia: o nível na técnica deve ser igual ou maior que o nível no Grupo de Armas usado (CmE, CmM, Em...); com duas armas vale o grupo de menor nível."
+        ],
+        "Efeitos": "Efeitos não aplicáveis (sangramento em golem, medo em imune) ficam a critério do Mestre. Perder a iniciativa significa agir por último, com desempate por 1D10 entre os que fazem o mesmo. Bônus ou penalidade de nível nunca criam Falha (verde) ou Crítico (cinza), mas bônus podem melhorar o dano (125% vira 150%, ainda contado como azul escuro)."
+      },
+      "paginas": [117, 118]
+    }
+  ],
+  "relacoes": [
+    {"de": "Realizando o Ataque", "para": "Sequência de Combate", "tipo": "parte_de"},
+    {"de": "Realizando o Ataque", "para": "Tabela de Resolução de Ações", "tipo": "usa"},
+    {"de": "Descobrindo o Dano", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Dano na Energia Heroica", "para": "Descobrindo o Dano", "tipo": "parte_de"},
+    {"de": "Dano na Energia Física", "para": "Descobrindo o Dano", "tipo": "parte_de"},
+    {"de": "Dano na Energia Heroica", "para": "Energia Heroica", "tipo": "relacionado_a"},
+    {"de": "Dano na Energia Física", "para": "Energia Física", "tipo": "relacionado_a"},
+    {"de": "Crítico e Falha", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Crítico e Falha", "para": "Realizando o Ataque", "tipo": "relacionado_a"},
+    {"de": "Recuperação de Energia", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Recuperação de Energia", "para": "Energia Heroica", "tipo": "relacionado_a"},
+    {"de": "Recuperação de Energia", "para": "Energia Física", "tipo": "relacionado_a"},
+    {"de": "Recuperação de Energia", "para": "Medicina", "tipo": "relacionado_a"},
+    {"de": "Ataques Acima da Coluna 20", "para": "Coluna de Resolução", "tipo": "relacionado_a"},
+    {"de": "Modificadores de Combate", "para": "Coluna de Resolução", "tipo": "relacionado_a"},
+    {"de": "Modificadores de Combate", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Combate Desarmado", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Combate às Cegas", "para": "Modificadores de Combate", "tipo": "parte_de"},
+    {"de": "Combate às Cegas", "para": "Luta às Cegas", "tipo": "relacionado_a"},
+    {"de": "Combate com Armas Sem Nível", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Combate Montado (regra)", "para": "Combate Montado", "tipo": "relacionado_a"},
+    {"de": "Combate Montado (regra)", "para": "Montar Animais", "tipo": "usa"},
+    {"de": "Energia Física Indisponível", "para": "Energia Física", "tipo": "relacionado_a"},
+    {"de": "Surpresa Completa", "para": "Energia Heroica", "tipo": "relacionado_a"},
+    {"de": "Surpresa Completa", "para": "Ataque Oportuno", "tipo": "relacionado_a"},
+    {"de": "Surpresa Parcial", "para": "Ataque Oportuno", "tipo": "relacionado_a"},
+    {"de": "Surpresa Parcial", "para": "Iniciativa", "tipo": "relacionado_a"},
+    {"de": "Regras para Criaturas", "para": "Combate", "tipo": "relacionado_a"},
+    {"de": "Movimentação", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Velocidade Base", "para": "Movimentação", "tipo": "parte_de"},
+    {"de": "Penalidades de Movimento", "para": "Movimentação", "tipo": "parte_de"},
+    {"de": "Correndo", "para": "Movimentação", "tipo": "parte_de"},
+    {"de": "Obstruções", "para": "Movimentação", "tipo": "parte_de"},
+    {"de": "Outras Ações de Movimentação", "para": "Movimentação", "tipo": "parte_de"},
+    {"de": "Correndo", "para": "Corrida", "tipo": "relacionado_a"},
+    {"de": "Uso de Habilidades Durante o Combate", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Uso de Habilidades Durante o Combate", "para": "Habilidades", "tipo": "relacionado_a"},
+    {"de": "Técnicas de Combate", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Técnicas de Combate", "para": "Força do Ataque", "tipo": "usa"}
+  ]
+}

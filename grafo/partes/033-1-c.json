@@ -1,0 +1,362 @@
+{
+  "livro": "033",
+  "paginas": [1, 34],
+  "entidades": [
+    {
+      "nome": "Cajado dos Oceanos",
+      "tipo": "item",
+      "aliases": ["Cajado dos Mares"],
+      "resumo": "Belo cajado de metal esverdeado com joia azulada em forma de Nautilus, encantado por uma bênção de Ganis na inauguração da catedral de Maerus. Vários foram feitos, perdidos ou destruídos na invasão dos Bankdis.",
+      "campos": {
+        "Tipo": "Cajado +1",
+        "Poderes": "Evoca Auxílio Natural 3 uma vez ao dia (nível 5 para devotos de Ganis); quem o segura ouve o mar ao longe",
+        "Maldições": "Ao atacar criatura marinha, lança Maldição (6) sobre o portador",
+        "História": "Achado por Ildrim numa pilhagem a um navio mercante de Plana",
+        "Onde está": "Sala do Cetro (Área Especial E), aberta com as três chaves juntas",
+        "Nota": "O texto da p. 22 o chama de 'Cajado dos Mares'."
+      },
+      "paginas": [22, 27]
+    },
+    {
+      "nome": "Punhal de Cruine",
+      "tipo": "item",
+      "aliases": [],
+      "resumo": "Punhal finamente decorado, um dos forjados por uma congregação de Cruine para cavaleiros da Ordem da Noite Eterna. Dá +2 contra mortos-vivos e +1 contra outros seres.",
+      "campos": {
+        "Tipo": "Punhal mágico",
+        "Poderes": "+2 contra mortos-vivos, +1 contra outros; brilha a menos de 5 m de morto-vivo na mão de devoto de Cruine; +3 na resistência contra magias de mortos-vivos na mão de sacerdote de Cruine",
+        "Requisitos": "Quem não pertence à Ordem pode ter o punhal exigido de volta à força por um membro",
+        "Onde está": "Gaveta secreta sob a mesa do quarto do mago (área 23); Usar os Sentidos Difícil"
+      },
+      "paginas": [16, 27]
+    },
+    {
+      "nome": "Perdão de Selimon",
+      "tipo": "item",
+      "aliases": ["Perdão de Selimom", "elixir da vida"],
+      "resumo": "Antiga poção que traz de volta à vida quem morreu há menos de 1 dia; não funciona em suicidas. Há apenas uma dose.",
+      "campos": {
+        "Tipo": "Poção",
+        "Poderes": "Ressuscita morto há menos de 1 dia",
+        "Requisitos": "Não funciona em quem se suicidou",
+        "Onde está": "Pedestal da sala secreta do mago, junto à chave de Ganis, após pegar a joia da gárgula"
+      },
+      "paginas": [20, 27]
+    },
+    {
+      "nome": "Poção Mágica de Transmutação",
+      "tipo": "item",
+      "aliases": ["Poção de Transmutação"],
+      "resumo": "Poção que dá o efeito da magia Transmutação 8, instantaneamente: derrama-se um pouco sobre o material e pensa-se em outro nome. Resta dose para mais um uso.",
+      "campos": {
+        "Tipo": "Poção",
+        "Poderes": "Transmutação 8, uso instantâneo",
+        "Onde está": "Atrás de um livro de alquimia na estante do laboratório; Usar os Sentidos Difícil (Médio se procurar frascos)"
+      },
+      "paginas": [18, 27]
+    },
+    {
+      "nome": "Pergaminho de Bola de Fogo",
+      "tipo": "item",
+      "aliases": [],
+      "resumo": "Pergaminho de mago com a magia Bola de Fogo em nível 5, de uso único.",
+      "campos": {
+        "Tipo": "Pergaminho",
+        "Onde está": "Estante do laboratório do mago"
+      },
+      "paginas": [18, 27]
+    },
+    {
+      "nome": "Pergaminho de Raio Elétrico",
+      "tipo": "item",
+      "aliases": [],
+      "resumo": "Pergaminho de mago com a magia Raio Elétrico em nível 2, que pode ser invocada duas vezes antes de virar pó.",
+      "campos": {
+        "Tipo": "Pergaminho",
+        "Onde está": "Estante do laboratório do mago"
+      },
+      "paginas": [18, 27]
+    },
+    {
+      "nome": "Aristarco",
+      "tipo": "item",
+      "aliases": ["espada Aristarco"],
+      "resumo": "Espada mágica consciente que, nesta aventura, reconhece o zumbi de Cardigam como seu alvo.",
+      "campos": {
+        "Poderes": "Contra Cardigam: Resistência 9 ativada no início da primeira rodada e poder de ataque de +1 para +2 (permanente depois do combate)",
+        "Requisitos": "Força o portador, sem teste de RM, a atacar o zumbi, mesmo de longe",
+        "Nota": "Em 'O Arado de Ouro' a espada dá Resistência 9 contra 'Etron', não contra Cardigam."
+      },
+      "paginas": [20]
+    },
+    {
+      "nome": "Olho de vidro do barão",
+      "tipo": "item",
+      "aliases": ["Chave Circular", "Olho do Barão"],
+      "resumo": "Olho de vidro que cai do crânio do esqueleto do barão ao ser tocado e funciona como chave circular para a sala secreta do barão, no espelho da sala de reunião.",
+      "campos": {
+        "Tipo": "Chave mágica",
+        "Onde está": "No esqueleto do barão Martingram, quarto do barão (área 25)",
+        "Segredo": "Junto cai a folha arrancada do diário."
+      },
+      "paginas": [16, 17]
+    },
+    {
+      "nome": "Chave Quadrangular",
+      "tipo": "item",
+      "aliases": ["chave mágica do mago"],
+      "resumo": "Chave quadrangular do mago, escondida no livro 'Palier' da biblioteca, que abre a sala secreta do mago. O livro só abre se alguém disser 'Palier' em voz alta antes de abri-lo.",
+      "campos": {
+        "Tipo": "Chave mágica",
+        "Onde está": "Livro 'Palier' da biblioteca (área 7)"
+      },
+      "paginas": [13, 16]
+    },
+    {
+      "nome": "Joia Triangular",
+      "tipo": "item",
+      "aliases": ["Chave Triangular"],
+      "resumo": "Joia que fica quando o fantasma de Damiel se dissolve; usada no espelho do salão de reunião, abre a sala do sacerdote Ildrim.",
+      "campos": {
+        "Tipo": "Chave mágica"
+      },
+      "paginas": [16, 21]
+    },
+    {
+      "nome": "Chave de Ganis",
+      "tipo": "item",
+      "aliases": ["grande chave com o Símbolo de Ganis"],
+      "resumo": "Grande chave com o símbolo de Ganis, que abre a porta metálica do santuário de Ganis. Fica atrás do pedestal da gárgula.",
+      "campos": {
+        "Onde está": "Sala secreta do mago (Área Especial C)"
+      },
+      "paginas": [14, 20]
+    },
+    {
+      "nome": "Badalo do sino",
+      "tipo": "item",
+      "aliases": [],
+      "resumo": "Badalo de metal do sino da torre de vigia, escondido por Cardigam e que, aos pés da estátua de Ganis, o espírito de Damiel recupera para tocar o sino.",
+      "campos": {
+        "Onde está": "Santuário de Ganis"
+      },
+      "paginas": [15, 20, 22]
+    },
+    {
+      "nome": "Livro das Águas",
+      "tipo": "item",
+      "aliases": [],
+      "resumo": "Livro do sacerdote Ildrim em que se escrevem os nomes de quem quebrou a maldição.",
+      "campos": {
+        "Onde está": "Com o fantasma de Ildrim"
+      },
+      "paginas": [21]
+    },
+    {
+      "nome": "Manual do Marinheiro de Tagmar",
+      "tipo": "item",
+      "aliases": [],
+      "resumo": "Livro da biblioteca com um mapa de Tagmar; permite adquirir a habilidade Náutica com estudo e treino.",
+      "campos": {
+        "Onde está": "Biblioteca da fortaleza (área 7)"
+      },
+      "paginas": [13]
+    },
+    {
+      "nome": "Serpente Marinha (Ilusão)",
+      "tipo": "criatura",
+      "aliases": ["Serpente Marinha", "ilusão da serpente marinha"],
+      "resumo": "Ilusão de gigantesca serpente marinha que ataca na caverna e bloqueia a saída, parte da maldição da ilha. Representa o maior medo dos marinheiros e desaparece ao ser derrotada.",
+      "campos": {
+        "Categoria": "Ilusões",
+        "Habitat": "Praia e caverna da Ilha dos Corvos",
+        "Ataques": "Mordida",
+        "Defesa": "M3",
+        "EF": "25",
+        "EH": "45 (aumenta se o fantasma demorar a possuir alguém)",
+        "Pontos fracos": "É ilusão e some ao ser derrotada"
+      },
+      "paginas": [11, 29]
+    },
+    {
+      "nome": "Elemental da Água",
+      "tipo": "criatura",
+      "aliases": ["Elemental da Água Menor", "Elemental da Água (Ilusão)", "Estátua (Ilusão)"],
+      "resumo": "Elemental que ataca com punhos e jato de água. Surge de um frasco (Menor) no quarto de estudo, e como ilusão do espírito de Damiel no santuário, bloqueando a porta por 2 ou 3 rodadas; a estátua de Ganis também assume forma monstruosa por ilusão.",
+      "campos": {
+        "Categoria": "Elementais",
+        "Estágio": "2",
+        "Ataques": "Punhos, Jato",
+        "Defesa": "L3",
+        "EF": "22",
+        "EH": "14",
+        "Variantes": ["Elemental da Água Menor (frasco de Maurim)", "Elemental da Água (Ilusão): M3, EF 25, EH 45", "Estátua (Ilusão): M3, EF 25, EH 45, mãos"],
+        "Nota": "Ficha embaralhada no PDF; valores associados pela ordem."
+      },
+      "paginas": [15, 16, 29]
+    },
+    {
+      "nome": "Gárgula",
+      "tipo": "criatura",
+      "aliases": ["guardião da chave"],
+      "resumo": "Gárgula de aparência demoníaca ajoelhada, segurando um tomo, que guarda a sala secreta do mago. Desperta quando se pega a chave de Ganis e tranca a passagem até ser destruída.",
+      "campos": {
+        "Categoria": "Constructos",
+        "Estágio": "5",
+        "Habitat": "Sala secreta do mago (Área Especial C)",
+        "Ataques": "Garras de Pedra",
+        "Defesa": "P0",
+        "EF": "74",
+        "Segredo": "A joia negra na testa, entre os chifres, abre o pedestal quando apertada. O tomo traz um enigma em malês setentrional.",
+        "Nota": "Ficha embaralhada no PDF."
+      },
+      "paginas": [19, 20, 29]
+    },
+    {
+      "nome": "Esqueleto Humano",
+      "tipo": "criatura",
+      "aliases": ["Esqueleto", "Esqueletos"],
+      "resumo": "Mortos-vivos piratas com lança leve, que no terraço atacam o personagem possuído e o grupo (um ou dois por personagem), chegando um novo por rodada durante 7 rodadas.",
+      "campos": {
+        "Categoria": "Mortos-Vivos",
+        "Estágio": "1",
+        "Ataques": "Lança leve",
+        "Defesa": "L3",
+        "EF": "13",
+        "EH": "8"
+      },
+      "paginas": [20, 29]
+    },
+    {
+      "nome": "Zumbi Consciente",
+      "tipo": "criatura",
+      "aliases": ["zumbi de manto roxo", "Zumbi de Cardigam"],
+      "resumo": "Morto-vivo que mantém consciência. Aqui é Cardigam em forma de zumbi, de manto roxo, que lidera os mortos no terraço e conjura magias.",
+      "campos": {
+        "Categoria": "Mortos-Vivos",
+        "Estágio": "4",
+        "Ataques": "Mordida",
+        "Defesa": "L1",
+        "EF": "18",
+        "EH": "32",
+        "Magias e poderes especiais": "Cataclisma, Escudo Místico, Explosão Mística, Geoanimação, Invisibilidade, Raio Elétrico, Telecinese (nível 4)",
+        "Pontos fracos": "Se alguém anuncia em voz alta o nome do verdadeiro culpado, todos os mortos atacam o zumbi e se desfazem em pó"
+      },
+      "paginas": [20, 21, 29]
+    },
+    {
+      "nome": "Pirata",
+      "tipo": "criatura",
+      "aliases": ["Piratas"],
+      "resumo": "Combatente humano do navio pirata que ataca o Gaivota Azul, com cimitarra ou arco simples. Normalmente 15 mais o capitão.",
+      "campos": {
+        "Categoria": "PdM",
+        "Estágio": "2",
+        "Ataques": "Cimitarra, Arco simples",
+        "Defesa": "M4",
+        "EF": "28 (19)",
+        "EH": "22",
+        "Nota": "Ficha embaralhada; valores associados pela ordem."
+      },
+      "paginas": [7, 8, 29]
+    },
+    {
+      "nome": "Anulação Mística",
+      "tipo": "magia",
+      "aliases": [],
+      "resumo": "Magia que impede evocar qualquer magia; foi colocada na área externa do santuário de Ganis.",
+      "campos": {},
+      "paginas": [14, 15]
+    },
+    {
+      "nome": "Auxílio Natural",
+      "tipo": "magia",
+      "aliases": ["Auxílio Natural 3"],
+      "resumo": "Magia evocada pelo Cajado dos Oceanos, como se fosse um sacerdote de Ganis.",
+      "campos": {},
+      "paginas": [27]
+    },
+    {
+      "nome": "Transmutação",
+      "tipo": "magia",
+      "aliases": ["Transmutação 8"],
+      "resumo": "Magia cujo efeito (transformar um material em outro) a poção imita; objetivo da alquimia de Cardigam.",
+      "campos": {},
+      "paginas": [27]
+    },
+    {
+      "nome": "Maldição",
+      "tipo": "magia",
+      "aliases": ["Maldição 6", "Maldição (6)"],
+      "resumo": "Maldição que recai sobre quem pega as moedas da estátua de Ganis (Resistência à Magia contra força 6) ou usa o Cajado dos Oceanos contra criatura marinha.",
+      "campos": {},
+      "paginas": [15, 27]
+    }
+  ],
+  "relacoes": [
+    { "de": "Cajado dos Oceanos", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Cajado dos Oceanos", "para": "Ganis", "tipo": "pertence_a" },
+    { "de": "Cajado dos Oceanos", "para": "Catedral de Maerus", "tipo": "originario_de" },
+    { "de": "Cajado dos Oceanos", "para": "Ildrim", "tipo": "pertence_a" },
+    { "de": "Cajado dos Oceanos", "para": "Fortaleza dos Corvos", "tipo": "fica_em" },
+    { "de": "Cajado dos Oceanos", "para": "Auxílio Natural", "tipo": "usa" },
+    { "de": "Cajado dos Oceanos", "para": "Maldição", "tipo": "usa" },
+    { "de": "Punhal de Cruine", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Punhal de Cruine", "para": "Congregação de Cruine", "tipo": "originario_de" },
+    { "de": "Punhal de Cruine", "para": "Ordem da Noite Eterna", "tipo": "pertence_a" },
+    { "de": "Punhal de Cruine", "para": "Fortaleza dos Corvos", "tipo": "fica_em" },
+    { "de": "Congregação de Cruine", "para": "Punhal de Cruine", "tipo": "criou" },
+    { "de": "Perdão de Selimon", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Perdão de Selimon", "para": "Selimon", "tipo": "relacionado_a" },
+    { "de": "Perdão de Selimon", "para": "Fortaleza dos Corvos", "tipo": "fica_em" },
+    { "de": "Poção Mágica de Transmutação", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Poção Mágica de Transmutação", "para": "Transmutação", "tipo": "usa" },
+    { "de": "Poção Mágica de Transmutação", "para": "Fortaleza dos Corvos", "tipo": "fica_em" },
+    { "de": "Cardigam", "para": "Poção Mágica de Transmutação", "tipo": "criou" },
+    { "de": "Pergaminho de Bola de Fogo", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Pergaminho de Bola de Fogo", "para": "Cardigam", "tipo": "pertence_a" },
+    { "de": "Pergaminho de Raio Elétrico", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Pergaminho de Raio Elétrico", "para": "Cardigam", "tipo": "pertence_a" },
+    { "de": "Aristarco", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Aristarco", "para": "Cardigam", "tipo": "inimigo_de" },
+    { "de": "Olho de vidro do barão", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Olho de vidro do barão", "para": "Martingram", "tipo": "pertence_a" },
+    { "de": "Chave Quadrangular", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Chave Quadrangular", "para": "Cardigam", "tipo": "pertence_a" },
+    { "de": "Chave Quadrangular", "para": "Palier", "tipo": "relacionado_a" },
+    { "de": "Joia Triangular", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Joia Triangular", "para": "Damiel", "tipo": "pertence_a" },
+    { "de": "Chave de Ganis", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Chave de Ganis", "para": "Santuário de Ganis", "tipo": "relacionado_a" },
+    { "de": "Chave de Ganis", "para": "Ganis", "tipo": "pertence_a" },
+    { "de": "Badalo do sino", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Badalo do sino", "para": "Santuário de Ganis", "tipo": "fica_em" },
+    { "de": "Livro das Águas", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Livro das Águas", "para": "Ildrim", "tipo": "pertence_a" },
+    { "de": "Manual do Marinheiro de Tagmar", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Manual do Marinheiro de Tagmar", "para": "Fortaleza dos Corvos", "tipo": "fica_em" },
+    { "de": "Serpente Marinha (Ilusão)", "para": "Caverna da Ilha dos Corvos", "tipo": "habita" },
+    { "de": "Serpente Marinha (Ilusão)", "para": "Maldição da Ilha dos Corvos", "tipo": "parte_de" },
+    { "de": "Serpente Marinha (Ilusão)", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Elemental da Água", "para": "Fortaleza dos Corvos", "tipo": "habita" },
+    { "de": "Elemental da Água", "para": "Maurim", "tipo": "serve_a" },
+    { "de": "Elemental da Água", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Gárgula", "para": "Fortaleza dos Corvos", "tipo": "habita" },
+    { "de": "Gárgula", "para": "Cardigam", "tipo": "serve_a" },
+    { "de": "Gárgula", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Esqueleto Humano", "para": "Piratas da Ilha dos Corvos", "tipo": "membro_de" },
+    { "de": "Esqueleto Humano", "para": "Fortaleza dos Corvos", "tipo": "habita" },
+    { "de": "Esqueleto Humano", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Zumbi Consciente", "para": "Cardigam", "tipo": "relacionado_a" },
+    { "de": "Zumbi Consciente", "para": "Fortaleza dos Corvos", "tipo": "habita" },
+    { "de": "Zumbi Consciente", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Pirata", "para": "Piratas do Lago Denégrio", "tipo": "membro_de" },
+    { "de": "Pirata", "para": "Lago Denégrio", "tipo": "habita" },
+    { "de": "Pirata", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Anulação Mística", "para": "Santuário de Ganis", "tipo": "relacionado_a" },
+    { "de": "Anulação Mística", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Auxílio Natural", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Transmutação", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Maldição", "para": "A Ilha dos Corvos", "tipo": "aparece_em" }
+  ]
+}

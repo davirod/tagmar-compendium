@@ -1,0 +1,711 @@
+{
+ "livro": "046",
+ "paginas": [
+  6,
+  14
+ ],
+ "entidades": [
+  {
+   "nome": "Tagmar",
+   "tipo": "regiao",
+   "aliases": [
+    "Mundo de Tagmar"
+   ],
+   "resumo": "Mundo de fantasia medieval criado a partir do caos pelo poder dos grandes deuses, onde magia e milagres são reais. Seu ar, vida, sol, luas e mares lembram os da Terra, mas ele é dividido entre elfos, anões, pequeninos, humanos e inúmeras raças e criaturas mágicas como dragões, demônios, orcos e gigantes. Possui vários continentes e ilhas; o livro descreve o continente chamado Mundo Conhecido e as regiões próximas.",
+   "campos": {
+    "Pronúncia": "Tág-mar",
+    "Regiões políticas": [
+     "Região dos Reinos",
+     "Região das Terras Selvagens",
+     "Região do Império",
+     "Região das Ilhas Independentes"
+    ]
+   },
+   "paginas": [
+    6,
+    37
+   ]
+  },
+  {
+   "nome": "Livro de Maudi",
+   "tipo": "obra",
+   "aliases": [
+    "Extratos do Livro de Maudi"
+   ],
+   "resumo": "Manuscrito escrito pela mente unificada de Maudi, Aldrabar, Petas e Malim, cinquenta anos depois da fuga do acampamento bankdi. Seus extratos narram a cosmologia primordial (caos, titãs, demônios, deuses) intercalada com a fuga dos quatro por uma torre e um túnel cercados por demônios.",
+   "campos": {
+    "Onde se passa": "Torre na Moldânia Superior e túnel subterrâneo",
+    "Sinopse": "Quatro aventureiros escoltam o último homem santo da adoração ancestral, Malim; cercados por bankdis e demônios, usam magia antiga para unir as quatro almas no corpo de Maudi e escapar através das dimensões."
+   },
+   "paginas": [
+    7,
+    11
+   ]
+  },
+  {
+   "nome": "Maudi",
+   "tipo": "personagem",
+   "aliases": [
+    "Maudi, o que é quatro"
+   ],
+   "resumo": "Guerreiro, narrador do Livro de Maudi, portador da espada Belador. Seu corpo serviu de recipiente para a magia antiga que uniu as almas de Maudi, Aldrabar, Petas e Malim, fazendo dele o homem que é quatro e UM, que trouxe paz ao mundo material.",
+   "campos": {
+    "Profissão": "Guerreiro",
+    "Segredo": "Seu corpo abriga também as almas de Aldrabar, Petas e Malim."
+   },
+   "paginas": [
+    7,
+    11
+   ]
+  },
+  {
+   "nome": "Aldrabar",
+   "tipo": "personagem",
+   "resumo": "Arqueiro de rosto fino que acompanhava Maudi, Petas e Malim na fuga da torre bankdi; sua alma foi unida às demais no corpo de Maudi.",
+   "campos": {
+    "Profissão": "Arqueiro"
+   },
+   "paginas": [
+    7,
+    11
+   ]
+  },
+  {
+   "nome": "Petas",
+   "tipo": "personagem",
+   "resumo": "Mago do grupo de Maudi que usou magia negra para banir metade dos demônios e hordas bankdis para os níveis inferiores do Caos Infernal e conduziu o encanto antigo que uniu as quatro almas.",
+   "campos": {
+    "Profissão": "Mago"
+   },
+   "paginas": [
+    7,
+    11
+   ]
+  },
+  {
+   "nome": "Malim",
+   "tipo": "personagem",
+   "aliases": [
+    "Homem Santo"
+   ],
+   "resumo": "Último representante vivo da adoração ancestral, homem santo e guardião das antigas tradições, escoltado por Maudi e companheiros e que recita os versos da criação do mundo. Segundo a cronologia da Aliança dos Povos, foi conselheiro do rei Alvór XI em Saravossa, unificou os idiomas de Tagmar em um novo alfabeto mais simples e foi supremo líder da Aliança dos Povos.",
+   "campos": {
+    "Cargo": "Conselheiro do rei Alvór XI e líder da Aliança dos Povos",
+    "Onde está": "Moldânia Superior"
+   },
+   "paginas": [
+    7,
+    22
+   ]
+  },
+  {
+   "nome": "Belador",
+   "tipo": "item",
+   "resumo": "Espada de Maudi, que cintila em azul intenso ao cortar a carne inimiga.",
+   "campos": {
+    "Tipo": "Espada",
+    "Poderes": "Brilho azul pungente em combate."
+   },
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "nome": "Bankdi",
+   "tipo": "organizacao",
+   "aliases": [
+    "Bankdis",
+    "Clã Bankdi"
+   ],
+   "resumo": "Clã sulista da Levânia, conhecido por ser sanguinário e cruel, que por volta de 1100 D.C. dominou a maior parte do território leva por casamentos entre cortes e depois fundou a Seita. Com o tempo, a palavra bankdi passou a significar adorador de demônios.",
+   "campos": {
+    "Sede": "Região do Aurim, Levânia",
+    "Líder": "Ras’Zoul",
+    "Objetivo": "Dominar a Levânia e, depois, servir aos senhores infernais."
+   },
+   "paginas": [
+    20,
+    22
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "Seita Bankdi"
+   ],
+   "resumo": "Culto pagão que reverencia as criaturas infernais, prega que Tagmar foi criada por demônios e não pelos deuses, e defende a dominação dos humanos sobre todas as outras espécies. Surgiu após o Cataclismo e foi organizada pelos bankdis; quase subjugou parte expressiva do mundo antes da vitória do Mais Sábio.",
+   "campos": {
+    "Doutrina": "Só os humanos possuem grau de divindade; os deuses agem contra a raça humana; elfos, anões e pequeninos são inferiores.",
+    "Origem": "Levânia, por volta de 1140 D.C."
+   },
+   "paginas": [
+    14,
+    21
+   ]
+  },
+  {
+   "nome": "Titãs Primordiais",
+   "tipo": "conceito",
+   "aliases": [
+    "Titãs",
+    "Titãs primeiros"
+   ],
+   "resumo": "Os treze seres da consciência e emanações das forças da criação que nasceram quando o caos se separou. Dos titãs nasceram os deuses e os dragões; foram derrotados pelos deuses, e da sua essência foi criado o Plano Material.",
+   "campos": {
+    "Nomes": [
+     "Treva",
+     "Luz",
+     "Água",
+     "Terra",
+     "Fogo",
+     "Ar",
+     "Crônus",
+     "Crio",
+     "Ânimus",
+     "Étere",
+     "Maná",
+     "Entropia",
+     "Gênese"
+    ]
+   },
+   "paginas": [
+    7,
+    13
+   ]
+  },
+  {
+   "nome": "Príncipes Demônios",
+   "tipo": "conceito",
+   "aliases": [
+    "Príncipes infernais",
+    "13 Senhores do Inferno",
+    "Senhores infernais"
+   ],
+   "resumo": "Primeiros seres infernais, nascidos das emanações do caos destruidor. Eram sete destruidores originais que depois formaram os treze príncipes da destruição; mais tarde, os treze Senhores do Inferno lideraram a invasão demoníaca da Região dos Reinos.",
+   "campos": {
+    "Número": "13"
+   },
+   "paginas": [
+    7,
+    21
+   ]
+  },
+  {
+   "nome": "Titãs-Segundos",
+   "tipo": "conceito",
+   "aliases": [
+    "Titãs segundos"
+   ],
+   "resumo": "Seres nascidos da união dos deuses com criaturas dos reinos inferiores. Uniram-se aos deuses contra os titãs primordiais e hoje vagam pelas dimensões sem motivo conhecido. Tanis é a única cuja ascendência é citada.",
+   "campos": {
+    "Nomes citados": [
+     "Tanis",
+     "Tulã",
+     "Metalicana",
+     "Raiz",
+     "Cristália",
+     "Astro",
+     "Nébula"
+    ]
+   },
+   "paginas": [
+    8,
+    10,
+    32
+   ]
+  },
+  {
+   "nome": "Titã Treva",
+   "tipo": "divindade",
+   "aliases": [
+    "Treva"
+   ],
+   "resumo": "Um dos treze titãs; foi capturado e subjugado, e seu antigo reino foi tomado por Cruine.",
+   "paginas": [
+    10,
+    32
+   ]
+  },
+  {
+   "nome": "Titã Luz",
+   "tipo": "divindade",
+   "aliases": [
+    "Luz"
+   ],
+   "resumo": "Um dos treze titãs; foi capturado e subjugado, e seu antigo reino foi tomado por Cruine, com ajuda de Palier.",
+   "paginas": [
+    10,
+    32
+   ]
+  },
+  {
+   "nome": "Titã Água",
+   "tipo": "divindade",
+   "aliases": [
+    "Água (titã)",
+    "Aqua"
+   ],
+   "resumo": "Titã que fugiu para além da Lei e do Caos e deu forma ao reino elemental de Aqua.",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Titã Terra",
+   "tipo": "divindade",
+   "aliases": [
+    "Terra (titã)"
+   ],
+   "resumo": "Titã que fugiu para além da Lei e do Caos e deu forma ao reino elemental da Terra.",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Titã Fogo",
+   "tipo": "divindade",
+   "aliases": [
+    "Fogo (titã)"
+   ],
+   "resumo": "Titã que fugiu para além da Lei e do Caos e deu forma ao reino elemental do Fogo.",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Titã Ar",
+   "tipo": "divindade",
+   "aliases": [
+    "Ar (titã)"
+   ],
+   "resumo": "Titã que fugiu para além da Lei e do Caos e deu forma ao reino elemental do Ar.",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Étere",
+   "tipo": "divindade",
+   "resumo": "Quinto titã a fugir para além da Lei e do Caos; ocupou o vazio entre os reinos elementais. O éter em suas fronteiras faz o reino material girar.",
+   "paginas": [
+    10,
+    35
+   ]
+  },
+  {
+   "nome": "Ânimus",
+   "tipo": "divindade",
+   "resumo": "Titã que, na fuga, uniu-se ao universo material criado pelos deuses.",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Maná",
+   "tipo": "divindade",
+   "resumo": "Titã que se uniu ao universo material criado pelos deuses; sua essência é o mana, espalhado e mesclado com a de todos os reinos.",
+   "paginas": [
+    10,
+    33
+   ]
+  },
+  {
+   "nome": "Entropia",
+   "tipo": "divindade",
+   "resumo": "Titã que se uniu ao universo material criado pelos deuses.",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Crio",
+   "tipo": "divindade",
+   "resumo": "Titã que se uniu ao universo material criado pelos deuses.",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Crônus",
+   "tipo": "divindade",
+   "resumo": "Titã que se uniu ao universo material; foi derrotado pelo deus Plandis na guerra contra os titãs.",
+   "paginas": [
+    10,
+    28
+   ]
+  },
+  {
+   "nome": "Gênese",
+   "tipo": "divindade",
+   "resumo": "Um dos treze titãs; dele nada se sabe, nem verdades, nem lendas.",
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Primeiro Ciclo",
+   "tipo": "evento",
+   "aliases": [
+    "Tempo das Névoas",
+    "O Tempo das Névoas"
+   ],
+   "resumo": "Era da criação de Tagmar e de sua dimensão, quando só existiam os titãs e os primeiros demônios e o caos imperava. Dos titãs nasceram os deuses e os dragões; os deuses venceram os titãs e criaram o Plano Material. Pouco se sabe dela, daí o nome Tempo das Névoas.",
+   "campos": {
+    "Quando": "Antes da criação do mundo material, muito antes da Grande Falha",
+    "Consequências": "Vitória da ordem, criação do Plano Material"
+   },
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "nome": "Segundo Ciclo",
+   "tipo": "evento",
+   "aliases": [
+    "Tempo dos Filhos",
+    "O Tempo dos Filhos"
+   ],
+   "resumo": "Período entre a criação de Tagmar e dos mortais (elfos, anões, humanos, pequeninos e demais seres vivos) e a Grande Falha. Os deuses se afastaram para provar a fé dos mortais, que aprenderam magia, ergueram impérios e cidades esplêndidas, tornaram-se soberbos e entraram em guerras colossais que deixaram ruínas mortais pelo mundo.",
+   "campos": {
+    "Quando": "Da criação dos mortais até a Grande Falha",
+    "Consequências": "Intervenção dos deuses com o Cataclismo"
+   },
+   "paginas": [
+    13,
+    14
+   ]
+  },
+  {
+   "nome": "Terceiro Ciclo",
+   "tipo": "evento",
+   "aliases": [
+    "Tempo das Mentiras Infernais"
+   ],
+   "resumo": "Era iniciada após o Cataclismo, marcada pelo fim da influência élfica e anã e pela ascensão das nações humanas, por grandes migrações, pela revelação demoníaca e pelo surgimento da Seita. É a era em que o cenário atual se desenrola.",
+   "campos": {
+    "Quando": "Depois do Cataclismo (D.C.)"
+   },
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Guerra dos Deuses contra os Titãs",
+   "tipo": "evento",
+   "aliases": [
+    "Guerra contra os titãs"
+   ],
+   "resumo": "Conflito em que os deuses, unidos a seus primeiros descendentes (os titãs-segundos), se ergueram contra os senhores do caos, os titãs primordiais, e trouxeram ordem ao universo, o início da Lei. Dela veio a criação do Plano Material.",
+   "campos": {
+    "Quando": "Fim do Primeiro Ciclo",
+    "Consequências": "Derrota dos titãs; criação do Plano Material"
+   },
+   "paginas": [
+    8,
+    13
+   ]
+  },
+  {
+   "nome": "Grande Falha",
+   "tipo": "evento",
+   "aliases": [
+    "Cataclismo",
+    "Grande Terremoto",
+    "O Cataclismo"
+   ],
+   "resumo": "Grande terremoto provocado pelos deuses para disciplinar os mortais orgulhosos, que destruiu cidades e impérios, aniquilou milhões de vidas, queimou conhecimento e memória, e fez continentes serem tragados pelas águas ou reduzidos a ilhas. Marca o fim do Segundo Ciclo; as datas de Tagmar são contadas a partir dele (D.C.).",
+   "campos": {
+    "Quando": "Fim do Segundo Ciclo (ano 0 D.C.)",
+    "Consequências": "Deuses reconhecidos; migrações; revelação demoníaca"
+   },
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Plano Material",
+   "tipo": "conceito",
+   "aliases": [
+    "Reino Material"
+   ],
+   "resumo": "Reino criado pelos deuses da essência dos titãs derrotados, contendo o céu, a terra e todos os seres que o habitam. Fica no centro entre os demais reinos planares e gira em torno de seu centro por conta do éter em suas fronteiras.",
+   "paginas": [
+    13,
+    35
+   ]
+  },
+  {
+   "nome": "Tempo das Migrações",
+   "tipo": "evento",
+   "resumo": "Época de grandes migrações após o Cataclismo, em que sobreviventes de diversas raças e culturas percorreram o mundo em busca de novo lar e deram origem aos reinos que seriam o embrião das nações atuais.",
+   "campos": {
+    "Quando": "Depois do Cataclismo"
+   },
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Período da União",
+   "tipo": "evento",
+   "aliases": [
+    "Unificação"
+   ],
+   "resumo": "Era de 57 anos vividos à sombra do Mais Sábio, em que quase todas as fronteiras políticas foram extintas; países como Plana e Verrogar deixaram de existir e a Moldânia desapareceu para dar origem a novos reinos. Foi concebida em 1393 D.C. como união política entre todos os reinos, governados por representantes enviados a Saravossa. Após a morte do Sábio, em 1449 D.C., desfez-se em dois anos de guerras e discussões.",
+   "campos": {
+    "Quando": "1393 D.C. a 1449 D.C.",
+    "Consequências": "Reinos retomaram a autonomia após a morte do Sábio"
+   },
+   "paginas": [
+    14,
+    23
+   ]
+  },
+  {
+   "nome": "O Mais Sábio",
+   "tipo": "personagem",
+   "aliases": [
+    "Grande Sábio",
+    "O Grande Sábio",
+    "o Sábio"
+   ],
+   "resumo": "Poderoso líder, enviado dos deuses e preservador das tradições, que guiou os exércitos, uniu os povos e venceu os príncipes infernais, banindo os 13 Senhores com feitiços poderosos. Recebeu de Maira o cetro dourado, que deu à rainha Enora de Âmiem, e concebeu a Unificação. Os bankdis sobreviventes foram marcados com a Marca da Vergonha.",
+   "campos": {
+    "Cargo": "Líder da Unificação",
+    "Objetivos": "Unificar os povos e destruir a Seita",
+    "Onde está": "Mundo Conhecido; esteve nele por 57 anos"
+   },
+   "paginas": [
+    14,
+    23
+   ]
+  },
+  {
+   "nome": "Kerdal Güindram",
+   "tipo": "personagem",
+   "resumo": "Autor, em Donatar no outono de 1500 D.C., do texto que resume a história do Terceiro Ciclo na Região dos Reinos e faz votos de que Ludgrim ajude a defender a vontade dos deuses.",
+   "campos": {
+    "Onde está": "Donatar"
+   },
+   "paginas": [
+    14,
+    15
+   ]
+  },
+  {
+   "nome": "Dragão",
+   "tipo": "criatura",
+   "resumo": "Soberbos seres nascidos dos titãs, junto com os deuses, no Primeiro Ciclo. Segundo um sacerdote, os dragões de coração nobre, de mesma origem dos deuses, podem ser os seres dos reinos inferiores que geraram os titãs-segundos.",
+   "campos": {
+    "Categoria": "Dragões"
+   },
+   "paginas": [
+    13,
+    34
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Maudi",
+   "para": "Livro de Maudi",
+   "tipo": "criou"
+  },
+  {
+   "de": "Maudi",
+   "para": "Livro de Maudi",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Aldrabar",
+   "para": "Livro de Maudi",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Petas",
+   "para": "Livro de Maudi",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Malim",
+   "para": "Livro de Maudi",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Belador",
+   "para": "Maudi",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Maudi",
+   "para": "Aldrabar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Maudi",
+   "para": "Petas",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Maudi",
+   "para": "Malim",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Seita",
+   "tipo": "criou"
+  },
+  {
+   "de": "Seita",
+   "para": "Príncipes Demônios",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Maudi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Malim",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Titãs Primordiais",
+   "para": "Príncipes Demônios",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Titã Treva",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Titã Luz",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Titã Água",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Titã Terra",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Titã Fogo",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Titã Ar",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Étere",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ânimus",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Maná",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Entropia",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Crio",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Crônus",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Gênese",
+   "para": "Titãs Primordiais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Plandis",
+   "para": "Crônus",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Dragão",
+   "para": "Titãs Primordiais",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Titãs-Segundos",
+   "para": "Príncipes Demônios",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Titãs-Segundos",
+   "para": "Titãs Primordiais",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Primeiro Ciclo",
+   "para": "Guerra dos Deuses contra os Titãs",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Guerra dos Deuses contra os Titãs",
+   "para": "Plano Material",
+   "tipo": "criou"
+  },
+  {
+   "de": "Segundo Ciclo",
+   "para": "Grande Falha",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Grande Falha",
+   "para": "Terceiro Ciclo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tempo das Migrações",
+   "para": "Terceiro Ciclo",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "O Mais Sábio",
+   "para": "Período da União",
+   "tipo": "criou"
+  },
+  {
+   "de": "O Mais Sábio",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "O Mais Sábio",
+   "para": "Maira",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Kerdal Güindram",
+   "para": "Donatar",
+   "tipo": "fica_em"
+  }
+ ]
+}

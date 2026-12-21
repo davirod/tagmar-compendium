@@ -1,0 +1,900 @@
+{
+ "livro": "011",
+ "paginas": [
+  7,
+  21
+ ],
+ "entidades": [
+  {
+   "nome": "Ordem Sacerdotal",
+   "tipo": "conceito",
+   "aliases": [
+    "Ordens Sacerdotais",
+    "Ordem Sagrada",
+    "Ordens Sagradas",
+    "Ordem",
+    "Ordens"
+   ],
+   "resumo": "Organização religiosa de alcance continental, criada por decisão direta da própria divindade, que reúne os seguidores mais fiéis e capazes de um deus. Não responde a nenhum governo, pois existe para lutar por uma religião e não por um rei, nação ou povo. Reforça a fé na divindade e resguarda sua existência; por isso quase todas têm a sede em regiões secretas e bem guardadas. Cada deus tem uma Ordem própria, e nenhuma é igual à outra.",
+   "campos": {
+    "Alcance": "todo o Mundo Conhecido",
+    "Tipos": [
+     "Clerical",
+     "Militar",
+     "Ocultista",
+     "organização diferente (algumas Ordens)"
+    ],
+    "Sede": "normalmente o local de surgimento, de difícil acesso e conhecimento restrito",
+    "Congregações da Ordem": "respondem à sede, mas têm relativa independência (por exemplo para ordenar novos membros); ficam sobretudo nas capitais importantes, e todas as Ordens mantêm uma congregação em Saravossa",
+    "Ingresso": "o sacerdote prova seu valor ao deus e é convidado a integrar a Ordem; o postulante é apresentado a novos mistérios da devoção, que aumentam seu vínculo com a divindade e sua capacidade de invocar milagres"
+   },
+   "paginas": [
+    7,
+    18,
+    19
+   ]
+  },
+  {
+   "nome": "Congregação Comum",
+   "tipo": "conceito",
+   "aliases": [
+    "Congregações comuns",
+    "Igreja comum",
+    "Congregação (Igreja) comum"
+   ],
+   "resumo": "Grupo de fiéis de uma divindade que administra, dirige, fiscaliza e ensina dogmas, doutrinas e regras de conduta por meio de sacerdotes nos templos locais. Cada congregação tem sua própria hierarquia, rígida ou informal. Seu alcance é extremamente regionalizado: normalmente não ultrapassa as fronteiras de um país, e uma congregação de Maira em Filanti não sabe o que ocorre com outra do mesmo deus em local distante. Não se confunde com as congregações mantidas pelas Ordens Sacerdotais.",
+   "campos": {
+    "Alcance": "local ou regional, em geral dentro de um país"
+   },
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Templo",
+   "tipo": "conceito",
+   "aliases": [
+    "Templos"
+   ],
+   "resumo": "Estrutura dedicada a serviço religioso, oração, sacrifícios e rituais, onde fiéis se reúnem sob a condução de um sacerdote autorizado pela divindade, que atua como mediador entre o deus e o homem. Em Tagmar há templos tão suntuosos quanto um palácio imperial e outros simples como uma casa comum; em essência funcionam como a 'habitação terrena do seu deus'.",
+   "campos": {},
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Ordem Clerical",
+   "tipo": "conceito",
+   "aliases": [
+    "Ordens Clericais",
+    "Ordens Espirituais",
+    "Ordem Espiritual"
+   ],
+   "resumo": "Tipo de Ordem Sacerdotal dedicado ao estudo dos escritos antigos, à ajuda aos fiéis necessitados (conforto físico e espiritual) e à propagação da fé. Seus sacerdotes costumam ser sábios em religião, calmos e contemplativos, e entre eles estão os maiores curandeiros. Muitos têm pouca inclinação ao treino militar ou um voto quase extremo de não agressão, o que os faz não vestir armaduras. Seus templos são um elemento tranquilizador em terras estrangeiras. Hierarquia bem definida, mas menos rígida que a das Militares.",
+   "campos": {
+    "Hierarquia": [
+     "Sumo Sacerdote: maior posto, rege a Ordem com amor e sabedoria",
+     "Alto Sacerdote: imediato do Sumo Sacerdote, ajuda a manobrar a máquina monástica junto aos Sacerdotes Superiores",
+     "Sacerdotes Superiores: controlam as possessões da Ordem junto aos Diáconos",
+     "Diáconos: regem as congregações de Párocos",
+     "Párocos: comandam Igrejas ou Templos",
+     "Sacerdotes: atuam sob os Párocos junto aos fiéis",
+     "Noviços: posto inicial"
+    ],
+    "Promoção": "graus conferidos em solene juramento com a presença de todos de mesmo grau e superiores; avanço por reunião e votação dos de grau superior; o cargo máximo é conferido em solenidade em que votam apenas os Altos Sacerdotes"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Ordem Militar",
+   "tipo": "conceito",
+   "aliases": [
+    "Ordens Militares",
+    "Ordens Guerreiras",
+    "Ordem Guerreira"
+   ],
+   "resumo": "Tipo de Ordem Sacerdotal que funciona como escola de Guerreiros Sagrados (Guerreiros da Fé). São os membros que efetivamente pegam em armas pelo deus: elite dos guerreiros divinos, com treino profundo na guerra, poderes divinos e capacidade de liderança que os torna grandes generais. Têm código de conduta muito rígido e quase nenhum conforto. Estrutura complexa, extremamente rígida e cegamente respeitada.",
+   "campos": {
+    "Hierarquia": [
+     "Grão Mestre: maior posto, rege a Ordem com mão de ferro",
+     "Comendador: subordinado do Grão Mestre para assuntos diplomáticos",
+     "Alto Comandante: subordinado do Grão Mestre, comanda as tropas",
+     "Chefe Maior: comanda grandes regimentos de sacerdotes",
+     "Comandante: comanda grupamentos de sacerdotes",
+     "Imediato: assegura as ordens dos Comandantes junto aos sacerdotes",
+     "Sacerdote: onde está a maioria dos membros",
+     "Noviço: posto inicial"
+    ],
+    "Promoção": "graus conferidos em solene juramento; avanço por reunião e votação dos de grau superior; o cargo máximo é conferido em solenidade em que votam apenas os Comendadores e Altos Comandantes"
+   },
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "nome": "Ordem Ocultista",
+   "tipo": "conceito",
+   "aliases": [
+    "Ordens Ocultistas",
+    "Sociedade Ocultista"
+   ],
+   "resumo": "Tipo de Ordem Sacerdotal secreta, sem aparição pública, cujos membros são os maiores sábios do oculto de Tagmar, com saber que por vezes supera o de místicos arcanos. Seu papel é encontrar, estudar e zelar por verdades absolutas que não podem cair em mãos erradas nem no conhecimento público. Têm hierarquia tão rígida quanto a das Clericais, mas nenhum membro se diz Mestre ou Grão Mestre. Escolhem membros com extrema cautela, investigando a história do candidato e de seus antepassados; ninguém se oferece, a Ordem é quem determina os futuros membros.",
+   "campos": {
+    "Hierarquia": [
+     "Venerável Mestre: maior posto, mantém a harmonia da Ordem; influência sobre todo Tagmar",
+     "Vigilante: imediato do Venerável, ajuda a conduzir a Sociedade",
+     "Mestre Conselheiro: imediato do Venerável, conselheiro com influência sobre o continente",
+     "Conselheiro: imediato do Vigilante, conselheiro",
+     "Mestre de Cerimônias: prepara as cerimônias e profere os ritos se o Venerável se abstiver",
+     "Grande Secretário: responsável pelos documentos e formalidades; entrega relatórios semanais ao Vigilante",
+     "Grande Tesoureiro: presta contas das finanças e mantém o inventário do patrimônio",
+     "Diáconos: mensageiros, executores, negociantes; mestres em parecer pessoas comuns",
+     "Preceptores: ensinam os Aprendizes sobre hierarquia e ritos",
+     "Sentinelas: grande concentração de membros; vigiam tudo e todos, inclusive membros da Ordem",
+     "Aprendizes: primeiro estágio, desconhecem os segredos e a influência da Ordem"
+    ],
+    "Escolha de cargos": "cada Venerável escolhe seus Vigilantes e pode destituí-los; os Conselheiros são escolhidos por Vigilantes e Venerável; os demais cargos são distribuídos por quem responde por eles",
+    "Juramento": "solene no ingresso, mais um juramento específico para cada cargo"
+   },
+   "paginas": [
+    20,
+    21
+   ]
+  },
+  {
+   "nome": "Fé Individual",
+   "tipo": "conceito",
+   "aliases": [
+    "Fé individual"
+   ],
+   "resumo": "Primeiro nível de adoração às divindades: a pessoa professa crença numa divindade específica por orações, caráter, modo de vida, caridade e fidelidade aos dogmas, sem depender de estrutura religiosa. A fé não se baseia em evidências físicas; o compromisso não precisa ser cego, mas por vezes é imposto pela comunidade ou pela família.",
+   "campos": {},
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Religião em Tagmar",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Em Tagmar cada divindade tem seus campos de influência (domínios) e abrangências, e os deuses existem de fato: cedem poder a seus sacerdotes, que por milagres interferem no cotidiano dos fiéis. Os deuses também podem intervir por demonstrações sobrenaturais de poder e por enviados, mas raramente, preferindo meios sutis como sonhos, mensagens e situações específicas. O desafio das religiões não é provar que o deus existe, mas convencer de que seus valores são os mais adequados ao presente.",
+   "campos": {},
+   "paginas": [
+    7,
+    8
+   ]
+  },
+  {
+   "nome": "Kerdal",
+   "tipo": "personagem",
+   "aliases": [
+    "Mestre Kerdal"
+   ],
+   "resumo": "Meio-elfo, sacerdote de Crizagom, narrador do prólogo. Em 1290 DC comanda um grupo de sacerdotes e acólitos que recua de Abadom, em guerra contra a Seita, rumo a Filanti, e comanda a abordagem a um drakkar verrogari no Lago Denégrio. É também o autor da epígrafe da Introdução.",
+   "campos": {
+    "Raça": "meio-elfo",
+    "Profissão": "sacerdote",
+    "Cargo": "comandante do grupo de sacerdotes de Crizagom (assume o comando por ser o mais antigo presente)",
+    "Onde está": "Chats, Filanti, após a travessia"
+   },
+   "paginas": [
+    10,
+    12,
+    13,
+    15
+   ]
+  },
+  {
+   "nome": "Leimar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Jovem neófito humano de Crizagom, vindo da Cordilheira do Sotopor, que acompanha Kerdal no recuo de Abadom. Fica ferido na luta no Lago Denégrio, mas se recupera.",
+   "campos": {
+    "Raça": "humano",
+    "Profissão": "acólito/neófito"
+   },
+   "paginas": [
+    10,
+    11
+   ]
+  },
+  {
+   "nome": "Altiom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Velho conhecido de Kerdal, sacerdote de Crizagom de cicatriz na face. Atingido por um sortilégio de um Sacerdote Negro ao proteger Kerdal na batalha do Lago Denégrio, morre dos ferimentos.",
+   "campos": {
+    "Profissão": "sacerdote de Crizagom"
+   },
+   "paginas": [
+    12,
+    15
+   ]
+  },
+  {
+   "nome": "Dahrio",
+   "tipo": "personagem",
+   "aliases": [
+    "Mestre Dahrio"
+   ],
+   "resumo": "Sacerdote mais graduado do grupo de Kerdal; em vez de seguir para Filanti, lidera as forças restantes para defender a fortaleza de Fleuter.",
+   "campos": {
+    "Profissão": "sacerdote",
+    "Onde está": "fortaleza de Fleuter"
+   },
+   "paginas": [
+    11,
+    12
+   ]
+  },
+  {
+   "nome": "Simas",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Jovem sacerdote do grupo de Kerdal, que perdeu três dedos num ataque de um orco e foi morto por bankdis em Abadom. Kerdal prometeu não o esquecer.",
+   "campos": {
+    "Profissão": "sacerdote"
+   },
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Hagrim",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Capitão humano de meia-idade, grisalho e de braços cheios de cicatrizes, do navio que leva o grupo de Kerdal de Pórtis até perto de Tória.",
+   "campos": {
+    "Raça": "humano",
+    "Cargo": "capitão de navio"
+   },
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "a Seita",
+    "demonistas",
+    "Bankdis",
+    "bankdis",
+    "Bankdi"
+   ],
+   "resumo": "Seita de demonistas, adoradores dos seres das profundezas, que há quase quarenta anos (em 1290 DC, segundo o prólogo) invade o norte do continente com apoio de tropas verrogaris. Domina Ludgrim, Eredra, Verrogar e Dantsem e pressiona Abadom, Plana e Filanti. Seus soldados são chamados bankdis e seus clérigos-magos, Sacerdotes Negros.",
+   "campos": {
+    "Objetivo": "conquista do norte e do sul do continente",
+    "Inimigos": [
+     "Aliança",
+     "Ordem de Crizagom",
+     "Abadom",
+     "Filanti"
+    ]
+   },
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Aliança",
+   "tipo": "organizacao",
+   "aliases": [
+    "a Aliança"
+   ],
+   "resumo": "Coalizão de reinos e forças que se opõe à Seita; segundo rumores do prólogo, o rei de Filanti se juntou a ela, embora tarde.",
+   "campos": {},
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Sacerdote Negro",
+   "tipo": "criatura",
+   "aliases": [
+    "Sacerdotes Negros"
+   ],
+   "resumo": "Demonista verdadeiro: amálgama de clérigo e mago das profundezas que vendeu a alma aos seres infernais por poder maligno, com poderes concedidos por demônios. Num encontro do prólogo usa armadura cinzenta completa, elmo com penacho de crina, escudo prateado com insígnia bankdi e martelo de batalha, lança sortilégio que queima como enxofre e comanda pequenos demônios.",
+   "campos": {
+    "Categoria": "Demonistas",
+    "Aparência": "armadura completa cinzenta, elmo com penacho de crina de cavalo, escudo prateado com insígnia bankdi",
+    "Ataques": "martelo de batalha; sortilégio que causa queimaduras com cheiro de enxofre",
+    "Poderes especiais": "comanda pequenos demônios"
+   },
+   "paginas": [
+    15,
+    16
+   ]
+  },
+  {
+   "nome": "Pequeno Demônio",
+   "tipo": "criatura",
+   "aliases": [
+    "pequenos demônios",
+    "seres das profundezas"
+   ],
+   "resumo": "Seres de corpo pequeno e coloração avermelhada, olhos negros e redondos, boca com presas, garras de três dedos, patas de bode e pequenos chifres curvos, que falam um linguajar gutural. Servem aos Sacerdotes Negros e atacam em grupo de dez ou doze; fogem em pânico diante de uma prece de afastamento de Crizagom.",
+   "campos": {
+    "Categoria": "Demônios",
+    "Aparência": "pequenos, avermelhados, olhos negros redondos, presas, garras de três dedos, patas de bode, chifres curvos",
+    "Ataques": "mordidas e arranhões",
+    "Pontos fracos": "fogem em pânico diante de um milagre de Crizagom"
+   },
+   "paginas": [
+    15,
+    16
+   ]
+  },
+  {
+   "nome": "Crizagom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus da justiça, da honra e da verdade, cuja fé exige pureza de alma e corpo e um comportamento honrado e justo. Seus sacerdotes entram em batalha pelo senso de justiça, e sua Ordem é a dos Bravos Cavaleiros da Justiça.",
+   "campos": {
+    "Domínios": [
+     "justiça",
+     "honra",
+     "verdade"
+    ],
+    "Dogmas": "justiça, honra, bravura, disciplina e estratégia"
+   },
+   "paginas": [
+    11,
+    14
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [
+    "Ceifador",
+    "Semeador",
+    "deus da morte"
+   ],
+   "resumo": "Deus da morte, temido e reverenciado: toda criatura consciente o encontra ao morrer, e ele julga a alma e decide seu caminho. Parte das almas é recolocada em novos corpos para aprender e evoluir ('A morte é apenas o começo'). Chamado também de Ceifador e Semeador, seus domínios são os 'campos de Cruine' e a Ordem de Cruine é a dos Vingadores Negros. Odeia que demônios levem almas.",
+   "campos": {
+    "Domínios": [
+     "morte",
+     "ciclo da vida"
+    ],
+    "Seguidores": "Ordem de Cruine"
+   },
+   "paginas": [
+    12,
+    14
+   ]
+  },
+  {
+   "nome": "Ganis",
+   "tipo": "divindade",
+   "aliases": [
+    "A Grande Mãe",
+    "Deusa das Águas",
+    "Deusa Mãe"
+   ],
+   "resumo": "Deusa das Águas, conhecida entre seus fiéis como A Grande Mãe; seus seguidores defendem que a vida veio dos deuses através da água. Fé de caráter matriarcal, sua Ordem é a Ordem de Ganis. Marujos a invocam pedindo proteção. Os seguidores de Maira, também chamada A Grande Mãe, não veem com bons olhos essa atribuição.",
+   "campos": {
+    "Domínios": [
+     "águas",
+     "vida",
+     "nutrição"
+    ],
+    "Símbolo": "figura feminina metade mulher, metade peixe, amamentando um recém-nascido",
+    "Aliases": "A Grande Mãe, Deusa das Águas"
+   },
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus da guerra, cultuado como general divino; seus sacerdotes trazem seus favores ao exército a que se unem. A Ordem de Blator é a dos Destemidos Senhores da Guerra.",
+   "campos": {
+    "Domínios": [
+     "guerra"
+    ]
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [
+    "A Grande Mãe"
+   ],
+   "resumo": "Divindade também chamada A Grande Mãe, a quem seus seguidores atribuem a origem do dom da vida; citada como exemplo de congregação comum em Filanti. Os 'campos de Maira' são atravessados no caminho de Magnus Supramati. Sua Ordem é a dos Runcaim.",
+   "campos": {},
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Abadom",
+   "tipo": "reino",
+   "aliases": [
+    "Império de Abadom"
+   ],
+   "resumo": "País do norte (segundo o prólogo) invadido pela Seita; em 1290 DC está sem rei, com o sul perdido e o exército abadrim refugiado na Cordilheira do Sotopor. Sua capital é Tronum. Seu povo é chamado abadrim.",
+   "campos": {
+    "Capital": "Tronum",
+    "Governo": "sem rei (em 1290 DC)",
+    "Perigos": "guerra contra a Seita"
+   },
+   "paginas": [
+    10,
+    12
+   ]
+  },
+  {
+   "nome": "Tronum",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital de Abadom, com altas muralhas, torres, grandes portos, estalagens e ruas de comércio. Seu Palácio Imperial foi palco de uma tragédia (traição, magia, demônios) três anos antes do prólogo.",
+   "campos": {
+    "Reino": "Abadom",
+    "Conhecida por": "altas muralhas, portos, Palácio Imperial"
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Guarda da Lança",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Elite do exército abadrim, famosa por seus guerreiros.",
+   "campos": {},
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Fleuter",
+   "tipo": "local",
+   "aliases": [
+    "fortaleza de Fleuter"
+   ],
+   "resumo": "Fortaleza no sul de Abadom que ainda resiste à Seita e contra a qual se organiza um grande ataque.",
+   "campos": {
+    "Onde fica": "sul de Abadom"
+   },
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "nome": "Cordilheira do Sotopor",
+   "tipo": "regiao",
+   "aliases": [
+    "Sotopor",
+    "Montanhas de Sotopor"
+   ],
+   "resumo": "Cordilheira de Abadom onde soldados abadrim se refugiam para tentar nova estratégia de defesa; mais tarde, a Ordem de Cambu é transferida para lá.",
+   "campos": {
+    "Terreno": "montanhoso"
+   },
+   "paginas": [
+    10,
+    12
+   ]
+  },
+  {
+   "nome": "Plana",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "País ao norte de Abadom, para onde fogem refugiados; Pórtis é seu porto no sul e Caleonir sua capital.",
+   "campos": {
+    "Capital": "Caleonir"
+   },
+   "paginas": [
+    10,
+    12
+   ]
+  },
+  {
+   "nome": "Pórtis",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade portuária no sul de Plana, às margens do Lago Denégrio.",
+   "campos": {
+    "Reino": "Plana"
+   },
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "nome": "Lago Denégrio",
+   "tipo": "regiao",
+   "aliases": [
+    "Denégrio"
+   ],
+   "resumo": "Grande lago de águas escuras do norte, cruzado por navios; barcos da Seita patrulham cada vez mais longe de suas bases em Verrogar. Cenário da luta de Kerdal contra um drakkar verrogari.",
+   "campos": {
+    "Perigos": "patrulhas de drakkares verrogaris"
+   },
+   "paginas": [
+    12,
+    13
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino cujo rei se juntou à Aliança contra a Seita; sua capital é Chats. Onde o grupo de Kerdal se une às forças de defesa.",
+   "campos": {
+    "Capital": "Chats"
+   },
+   "paginas": [
+    12,
+    16
+   ]
+  },
+  {
+   "nome": "Chats",
+   "tipo": "cidade",
+   "aliases": [
+    "Chatz"
+   ],
+   "resumo": "Capital de Filanti, onde ocorre a cerimônia de união do grupo de Kerdal às forças de defesa.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    12,
+    16
+   ]
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino em mãos da Seita, base de seus drakkares no Lago Denégrio; seus povo é chamado verrogari.",
+   "campos": {},
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "nome": "Moldânia",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino (extinto, segundo o texto sobre a Ordem de Blator) em cujo sul fica Ambernita.",
+   "campos": {},
+   "paginas": [
+    12,
+    24
+   ]
+  },
+  {
+   "nome": "Ambernita",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade no sul da Moldânia, escala da viagem do grupo de Kerdal rumo a Chats.",
+   "campos": {
+    "Reino": "Moldânia"
+   },
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "nome": "Tória",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade ao lado da foz do rio Frefo, perto do porto onde o navio de Hagrim atraca.",
+   "campos": {},
+   "paginas": [
+    12,
+    13
+   ]
+  },
+  {
+   "nome": "Saravossa",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino que possui embarcações de guerra no Lago Denégrio e onde todas as Ordens Sacerdotais mantêm uma congregação.",
+   "campos": {},
+   "paginas": [
+    13,
+    19
+   ]
+  },
+  {
+   "nome": "Rio Baloc",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio de Abadom onde o grupo de Kerdal travou luta e de cujas margens fez retirada seis meses antes do prólogo.",
+   "campos": {},
+   "paginas": [
+    10,
+    12
+   ]
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino do sul citado como dominado pelos adoradores dos seres das profundezas.",
+   "campos": {},
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Eredra",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino citado como dominado pelos adoradores dos seres das profundezas.",
+   "campos": {},
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Dantsem",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino citado como dominado pelos adoradores dos seres das profundezas.",
+   "campos": {},
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Marana",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino invadido pelas tropas verrogaris com apoio dos demonistas, início da guerra contra a Seita no norte.",
+   "campos": {},
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Queda do Palácio Imperial de Tronum",
+   "tipo": "evento",
+   "aliases": [
+    "tragédia de Tronum"
+   ],
+   "resumo": "Tragédia ocorrida numa noite de festa no Palácio Imperial de Tronum, três anos antes do prólogo, com traição, demônios e magia; o rei morreu e o país ficou sem governante.",
+   "campos": {
+    "Quando": "cerca de 1287 DC",
+    "Onde": "Palácio Imperial, Tronum"
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Batalha do Lago Denégrio",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Combate em que o grupo de Kerdal aborda um drakkar verrogari no Lago Denégrio, derrota os demonistas e queima a nau; Altiom morre.",
+   "campos": {
+    "Quando": "1290 DC",
+    "Onde": "Lago Denégrio"
+   },
+   "paginas": [
+    13,
+    16
+   ]
+  },
+  {
+   "nome": "Guerra contra a Seita",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Guerra que dura quase quarenta anos no norte, desde a invasão de Marana por tropas verrogaris com apoio dos demonistas, que dominou grande parte do continente.",
+   "campos": {
+    "Quando": "desde cerca de 1250 DC (quase quarenta anos antes de 1290)"
+   },
+   "paginas": [
+    10
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Kerdal",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Leimar",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Altiom",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dahrio",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Simas",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Altiom",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Leimar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Dahrio",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Leimar",
+   "para": "Cordilheira do Sotopor",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Dahrio",
+   "para": "Fleuter",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Batalha do Lago Denégrio",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Altiom",
+   "para": "Batalha do Lago Denégrio",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Leimar",
+   "para": "Batalha do Lago Denégrio",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Batalha do Lago Denégrio",
+   "para": "Lago Denégrio",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Queda do Palácio Imperial de Tronum",
+   "para": "Tronum",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Guerra contra a Seita",
+   "para": "Marana",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Seita",
+   "para": "Aliança",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Seita",
+   "para": "Abadom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Seita",
+   "para": "Filanti",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Seita",
+   "para": "Verrogar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Seita",
+   "para": "Ludgrim",
+   "tipo": "governa"
+  },
+  {
+   "de": "Seita",
+   "para": "Eredra",
+   "tipo": "governa"
+  },
+  {
+   "de": "Seita",
+   "para": "Dantsem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Sacerdote Negro",
+   "para": "Seita",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Pequeno Demônio",
+   "para": "Sacerdote Negro",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Guarda da Lança",
+   "para": "Abadom",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Tronum",
+   "para": "Abadom",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Chats",
+   "para": "Filanti",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Pórtis",
+   "para": "Plana",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ambernita",
+   "para": "Moldânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Fleuter",
+   "para": "Abadom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cordilheira do Sotopor",
+   "para": "Abadom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Baloc",
+   "para": "Abadom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Abadom",
+   "para": "Plana",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Filanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ordem Clerical",
+   "para": "Ordem Sacerdotal",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ordem Militar",
+   "para": "Ordem Sacerdotal",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ordem Ocultista",
+   "para": "Ordem Sacerdotal",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Congregação Comum",
+   "para": "Templo",
+   "tipo": "usa"
+  }
+ ]
+}

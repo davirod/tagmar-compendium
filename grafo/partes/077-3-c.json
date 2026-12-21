@@ -1,0 +1,882 @@
+{
+ "livro": "077",
+ "paginas": [
+  153,
+  165
+ ],
+ "entidades": [
+  {
+   "nome": "Ajustar Disparo",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Arqueiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Arqueiros)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Direcionamento",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Arqueiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Arqueiros)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Flechadas Múltiplas",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Arqueiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Arqueiros)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Resguardar",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Arqueiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Arqueiros)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Ricochetear",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Arqueiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Arqueiros)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Animosidade",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Cavaleiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Cavaleiros)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Carga Montada",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Cavaleiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Cavaleiros)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Centaurizar",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Cavaleiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Cavaleiros)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Expectativa",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Cavaleiros). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Cavaleiros)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Brutalizar",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Gladiadores). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Gladiadores)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Desequilibrar",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Gladiadores). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Gladiadores)": "1 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Fúria",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Gladiadores). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Gladiadores)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Retalhar",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Gladiadores). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Gladiadores)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Sangramento",
+   "tipo": "regra",
+   "resumo": "Técnica de Combate avançada, adquirida apenas por quem entrou na especialização correspondente (Academia dos Gladiadores). Custa pontos de aquisição por nível, ver campos de custo.",
+   "campos": {
+    "Custo (Academia dos Gladiadores)": "2 por nível",
+    "Nota": "As tabelas de Técnicas chegaram embaralhadas na conversão do PDF; os custos foram associados pela ordem das colunas e conferidos entre as listas (os custos das 14 Técnicas básicas coincidem em todas). Esta seção só traz o custo e a restrição; o efeito da Técnica é descrito no capítulo de combate."
+   },
+   "paginas": [
+    153,
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Magia",
+   "tipo": "regra",
+   "resumo": "Magia é \"a arte de se provocar mudanças de acordo com a vontade\"; também chamada conhecimento mágico. Cada magia tem uma função básica (curar ferimentos, criar raio, tornar invisível…) e vários efeitos em ordem crescente de poder. Só as quatro profissões místicas (Mago, Sacerdote, Bardo, Rastreador) a usam, com o Karma.",
+   "campos": {
+    "Como funciona": "Escolha do efeito entre os Conhecimentos Mágicos da ficha, verificação do nível na magia, gasto do Karma, evocação e, ao término, o efeito (sujeito a alcance e Resistência à Magia).",
+    "Características": [
+     "Nome",
+     "Evocação",
+     "Alcance",
+     "Duração"
+    ]
+   },
+   "paginas": [
+    158,
+    159
+   ]
+  },
+  {
+   "nome": "Mana",
+   "tipo": "conceito",
+   "resumo": "Mana é a substância da magia. Os místicos entram em sintonia com ela, cada um com o seu método, e daí obtêm o Karma.",
+   "paginas": [
+    158
+   ]
+  },
+  {
+   "nome": "Karma",
+   "tipo": "regra",
+   "resumo": "Karma é a força mágica do místico: um número que diminui a cada magia evocada. Depende do Estágio e da Aura; quem tem Aura 0 ou menos, ou não é místico, tem Karma 0.",
+   "campos": {
+    "Como funciona": "Cada efeito mágico custa Karma igual ao seu Nível do Efeito (não existe efeito grátis). O Karma pode chegar a zero (nunca negativo) e então a força mágica se exaure temporariamente; não se pode usar efeito mais caro que o Karma atual. Pode-se gastar mais Karma que o necessário para aumentar o poder, até o limite do Estágio.",
+    "Valores": [
+     "Karma = (Aura + 1) x (Estágio + 1)",
+     "Estágio 1: (Aura + 1) x 2",
+     "A cada passagem de Estágio soma-se de novo (Aura + 1)",
+     "Exemplo: Estágio 5, Aura 3 = (3+1) x (5+1) = 24",
+     "Aura 0 ou negativa: Karma sempre 0"
+    ]
+   },
+   "paginas": [
+    158,
+    160,
+    165
+   ]
+  },
+  {
+   "nome": "Características das Magias",
+   "tipo": "regra",
+   "resumo": "Toda magia tem Nome, Evocação, Alcance e Duração, além da função.",
+   "campos": {
+    "Valores": {
+     "Nome": "o nome pelo qual a magia é conhecida; as magias do personagem estão na ficha",
+     "Evocação": "tempo de manipulação da energia antes de os efeitos surgirem; instantânea, de tempo determinado ou ritual",
+     "Alcance": "distância a partir do evocador: pessoal, toque ou distância específica (20 m, 100 m…)",
+     "Duração": "quanto a magia permanece após a evocação: instantânea, tempo limitado (uma rodada, três rodadas, um minuto, duas horas…), permanente, durar um rolamento (feito na evocação) ou até o primeiro uso, ficando \"estocada\""
+    }
+   },
+   "paginas": [
+    158
+   ]
+  },
+  {
+   "nome": "Regras para Uso de Magias",
+   "tipo": "regra",
+   "resumo": "Roteiro resumido de uso de uma magia: o uso é simples, embora as descrições sejam longas.",
+   "campos": {
+    "Como funciona": [
+     "Escolher o efeito desejado entre os Conhecimentos Mágicos da ficha.",
+     "Verificar o Nível na Magia: só se executa um efeito até o nível que se tem na magia.",
+     "Verificar o Karma a gastar.",
+     "Gastar o Karma e começar a Evocação.",
+     "Ao fim da evocação, surge o efeito."
+    ],
+    "Nota": "O Livro de Magias traz as listas e as descrições das magias; o Livro de Regras não as reproduz."
+   },
+   "paginas": [
+    159
+   ]
+  },
+  {
+   "nome": "Nível na Magia",
+   "tipo": "regra",
+   "resumo": "Número anotado na ficha para cada magia conhecida, que indica o grau de conhecimento; limita o Nível do Efeito que se pode evocar e define a Força do Ataque (FA) da magia.",
+   "campos": {
+    "Como funciona": "O místico só pode usar efeitos cujo Nível do Efeito seja menor ou igual ao seu nível na magia. O nível de uma magia nunca pode ser maior que o Estágio do personagem. A FA da magia é o nível na magia somado à Aura.",
+    "Valores": "FA = Nível na magia + Aura"
+   },
+   "paginas": [
+    159,
+    160,
+    166
+   ]
+  },
+  {
+   "nome": "Nível do Efeito",
+   "tipo": "regra",
+   "resumo": "Cada magia tem subdivisões (efeitos) com o nome da magia seguido de um número, o Nível do Efeito. Quanto maior o número, maior a potência e o custo em Karma.",
+   "campos": {
+    "Como funciona": "Custo em Karma = Nível do Efeito. Em magias rituais, a evocação dura um número de horas igual ao nível do efeito."
+   },
+   "paginas": [
+    159,
+    160
+   ]
+  },
+  {
+   "nome": "Usando o Karma",
+   "tipo": "regra",
+   "resumo": "Ao evocar um efeito, o místico subtrai do Karma o Nível do Efeito; gastar Karma extra aumenta o poder do encanto.",
+   "campos": {
+    "Como funciona": [
+     "Subtraia o Nível do Efeito do Karma atual.",
+     "Opcionalmente gaste mais Karma do que o necessário: a Força do Ataque passa a ser o Karma gasto + Aura.",
+     "Não é permitido gastar mais pontos de Karma do que o número do Estágio do personagem."
+    ],
+    "Exemplo": "Mago Estágio 9, Aura 3, nível 4 em Raio Elétrico 2: FA 4+3 = 7; gastando 5 de Karma a FA é 8; gastando 9 de Karma a FA é 12."
+   },
+   "paginas": [
+    160,
+    161
+   ]
+  },
+  {
+   "nome": "Evocação",
+   "tipo": "regra",
+   "resumo": "Gestos, cânticos e rituais que manipulam a realidade e criam o efeito mágico. Classifica-se em três categorias pelo tempo de execução.",
+   "campos": {
+    "Valores": {
+     "Instantânea": "uma palavra e um gesto simples; efeitos imediatos; ideal para combate e não pode ser interrompida",
+     "Tempo Determinado": "tempo definido em cada magia (de uma rodada a uma hora); os efeitos só surgem ao fim; arriscada em combate porque pode ser interrompida",
+     "Ritual": "evocação lenta de horas, com sacrifício de objetos caros ou raros ou preparação do ambiente (círculos de pó de diamante, estátuas de marfim destruídas, correntes de prata que somem); dura um número de horas igual ao nível do efeito; o preço de cada ritual está na descrição do efeito e deve ser pago integralmente a cada uso"
+    }
+   },
+   "paginas": [
+    160
+   ]
+  },
+  {
+   "nome": "Atuação Direta",
+   "tipo": "regra",
+   "resumo": "Magia que age diretamente (na forma pura) sobre o alvo, como transformar a vítima em animal ou controlar mentes. Quem tem Aura pode fazer Resistência à Magia; objetos e criaturas sem Aura não resistem.",
+   "campos": {
+    "Como funciona": "Aplica-se o teste de Resistência à Magia (ver Ataques Mágicos Diretos e Resistência à Magia)."
+   },
+   "paginas": [
+    159,
+    161
+   ]
+  },
+  {
+   "nome": "Atuação Indireta",
+   "tipo": "regra",
+   "resumo": "Magia que cria um efeito físico real (como Bola de Fogo ou Relâmpago) que afeta o alvo indiretamente. Não há Resistência à Magia: faz-se um Ataque Mágico.",
+   "campos": {
+    "Como funciona": "Ver Ataques Mágicos Indiretos."
+   },
+   "paginas": [
+    161
+   ]
+  },
+  {
+   "nome": "Ataques Mágicos Indiretos",
+   "tipo": "regra",
+   "resumo": "Resolução e dano das magias de atuação indireta: sorteio como o de ataque com arma, ignorando a Defesa do oponente; a coluna de resolução é a Força do Ataque (FA) da magia.",
+   "campos": {
+    "Como funciona": [
+     "Lança-se o d20 e obtém-se uma cor, que indica o % do dano.",
+     "Calcula-se o % do dano máximo do efeito escolhido e soma-se o atributo Aura.",
+     "O dano atinge primeiro a EH do oponente e, esgotada a EH, a EF.",
+     "Crítico segue a regra de crítico, mas na tabela de crítico específica para magia.",
+     "Magia que atinge várias criaturas exige um ataque para cada oponente; falha crítica no 1º oponente aplica o efeito de Falha Crítica e os demais ataques não ocorrem; nos seguintes, falha é só \"não acertou\" (cor branca).",
+     "Força do Ataque normal = nível na magia + Aura; pode-se gastar mais Karma (até o Estágio) para aumentá-la."
+    ],
+    "Exemplo": "Mago Estágio 9, Aura 3, nível 4 em Raio Elétrico 2 (dano máximo 20): FA 7; sorteio laranja = 50%: 10 + 3 = 13 de dano."
+   },
+   "paginas": [
+    161
+   ]
+  },
+  {
+   "nome": "Ataques Mágicos Diretos e Resistência à Magia",
+   "tipo": "regra",
+   "resumo": "Quando algo com Aura (objeto ou ser) é alvo de magia pura, pode tentar resistir; mesmo efeitos benéficos podem ser resistidos, pois a resistência é voluntária (e o alvo pode falhar de propósito).",
+   "campos": {
+    "Como funciona": [
+     "Força do Ataque = nível na magia + Aura (ou Karma gasto + Aura); Força da Defesa = Resistência à Magia da ficha do alvo.",
+     "Consulte a tabela de resistência no cruzamento da coluna da Força do Ataque com a linha da Força da Defesa: sai um número de 2 a 20.",
+     "O defensor joga 1d20: se o resultado for maior ou igual ao número, a magia não surte efeito; se menor, o efeito ocorre.",
+     "Magias que afetam vários indivíduos exigem que cada um tente resistir separadamente."
+    ],
+    "Exemplo": "Maga Estágio 10, Aura 2, nível 5 em Transformação 2: FA 5+2 = 7; gastando 6 de Karma, FA 8; gastando 9, FA 11."
+   },
+   "paginas": [
+    160,
+    161,
+    162
+   ]
+  },
+  {
+   "nome": "Recuperando o Karma",
+   "tipo": "regra",
+   "resumo": "Gastar Karma é rápido, mas recuperá-lo é lento e às vezes doloroso: recuperar sem proteção mataria o místico. Os dois processos mais eficientes são o Focus e o Ritual de Recuperação.",
+   "campos": {
+    "Valores": [
+     "Com Focus, noite bem dormida e sem interrupção: recupera 100% do Karma",
+     "Descanso interrompido ou noite agitada (batalha iminente, local desconhecido, perigo): 50%",
+     "Menos de 4 horas de sono: nada",
+     "Frações arredondadas para cima",
+     "Simples descanso: 1 ponto de Karma a cada 4 horas",
+     "Todo processo deve ser ininterrupto: cada interrupção reinicia"
+    ],
+    "Como funciona": "Os processos com Focus presumem o místico a no máximo 20 m do seu Focus; fora disso usa-se o Ritual de Recuperação."
+   },
+   "paginas": [
+    162,
+    163
+   ]
+  },
+  {
+   "nome": "Focus",
+   "tipo": "item",
+   "resumo": "Objeto com forte ligação mística com o dono, que filtra as tensões nocivas da recuperação de Karma, deixando passar só a energia mágica. Todo místico começa com o Focus da profissão.",
+   "campos": {
+    "Tipo": "foco de recuperação de Karma",
+    "Exemplos": [
+     "livro (Mago)",
+     "símbolo do Deus (Sacerdote)",
+     "presa de animal (Rastreador)",
+     "instrumento musical (Bardo)"
+    ],
+    "Requisitos": "Só um Focus por vez, ligado ao dono por ritual de 5 horas que custa cerca de 2 moedas de prata. O item deve se relacionar com a profissão.",
+    "Poderes": "Permite recuperar Karma dormindo ou descansando. Existem itens mágicos raros que funcionam como Focus especiais e aumentam o poder mágico."
+   },
+   "paginas": [
+    163
+   ]
+  },
+  {
+   "nome": "Ritual de Recuperação",
+   "tipo": "regra",
+   "resumo": "Ritual longo e doloroso de recuperar Karma sem o Focus: o místico força o corpo a entrar em sintonia com o mana.",
+   "campos": {
+    "Valores": "Dura 12 horas ininterruptas; recupera 2 pontos de Karma; no fim o místico sofre 4 pontos de dano na EF."
+   },
+   "paginas": [
+    163
+   ]
+  },
+  {
+   "nome": "Interrupção de Evocação",
+   "tipo": "regra",
+   "resumo": "Se a evocação de uma magia é interrompida, os pontos de Karma são perdidos e ela não pode recomeçar do ponto onde parou.",
+   "campos": {
+    "Como funciona": "A interrupção deve ser um efeito físico impossível de ignorar (terremoto, sacudir o evocador, ataque). Um ataque contra o evocador interrompe se atingir a EF ou causar 100% de dano na EH. Magias instantâneas não podem ser interrompidas. A técnica de combate Concentração impede a interrupção."
+   },
+   "paginas": [
+    164
+   ]
+  },
+  {
+   "nome": "Concentração em Magias",
+   "tipo": "regra",
+   "resumo": "Algumas magias exigem que o evocador se concentre para funcionar ou continuar funcionando.",
+   "campos": {
+    "Como funciona": "Quem se concentra não pode evocar outras magias nem atacar fisicamente (só andar), não conversa direito e não usa Habilidades. Ser atingido no corpo (na EF ou com 100% de dano na EH) quebra a concentração. A técnica de combate Concentração evita a quebra."
+   },
+   "paginas": [
+    164
+   ]
+  },
+  {
+   "nome": "Evocação de Magias Discretas",
+   "tipo": "regra",
+   "resumo": "Magia discreta que a vítima resistiu não pode ser lançada discretamente de novo na mesma vítima antes de passar um dia.",
+   "campos": {
+    "Como funciona": "Se tentar antes, a magia é evocada normalmente, mas a vítima percebe que tentam enfeitiçá-la. Vale só para a mesma magia: outra magia discreta pode ser usada. Magias de ataque que causam dano e magias com efeitos visuais claros nunca são discretas.",
+    "Exemplo": "Um Bardo usa Amizade discretamente e a vítima resiste; usar Amizade de novo perde a discrição, mas usar Empatia, outra magia discreta, não é percebido (a vítima ainda faz Resistência à Magia)."
+   },
+   "paginas": [
+    164
+   ]
+  },
+  {
+   "nome": "Evocação Conjunta",
+   "tipo": "regra",
+   "resumo": "Opção de evocar duas ou mais magias ao mesmo tempo, com efeitos somados; comum com ilusões, para obter alta perfeição.",
+   "campos": {
+    "Como funciona": "O Karma de todos os efeitos é gasto ao mesmo tempo; o tempo de evocação é o da magia mais demorada; todos os efeitos chegam juntos e cada duração é vista individualmente. Só magias cuja descrição admite evocação conjunta podem ser combinadas."
+   },
+   "paginas": [
+    164
+   ]
+  },
+  {
+   "nome": "Aura e Objetos",
+   "tipo": "regra",
+   "resumo": "Todo ser possui uma Aura (capacidade mágica) que envolve também o que ele segura, veste ou toca, até um metro de distância.",
+   "campos": {
+    "Como funciona": [
+     "O contato contínuo impregna o objeto com a Aura do dono: usado por dois ou três meses, ele a retém mesmo separado.",
+     "A Aura do objeto some após uma semana sem contato com o dono.",
+     "Todo objeto com Aura pode fazer Resistência à Magia, com Força de Defesa igual à do possuidor."
+    ]
+   },
+   "paginas": [
+    165
+   ]
+  },
+  {
+   "nome": "Energia Física",
+   "tipo": "regra",
+   "resumo": "Energia Física (EF) do personagem; recebe o dano depois de esgotada a Energia Heroica (EH).",
+   "aliases": [
+    "EF"
+   ],
+   "paginas": [
+    161
+   ]
+  },
+  {
+   "nome": "Energia Heroica",
+   "tipo": "regra",
+   "resumo": "Energia que o dano atinge: o dano atinge primeiro a Energia Heroica (EH) e, esgotada, a Energia Física (EF).",
+   "aliases": [
+    "EH"
+   ],
+   "paginas": [
+    161
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Ajustar Disparo",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Arqueiros",
+   "para": "Ajustar Disparo",
+   "tipo": "usa"
+  },
+  {
+   "de": "Direcionamento",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Arqueiros",
+   "para": "Direcionamento",
+   "tipo": "usa"
+  },
+  {
+   "de": "Flechadas Múltiplas",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Arqueiros",
+   "para": "Flechadas Múltiplas",
+   "tipo": "usa"
+  },
+  {
+   "de": "Resguardar",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Arqueiros",
+   "para": "Resguardar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Ricochetear",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Arqueiros",
+   "para": "Ricochetear",
+   "tipo": "usa"
+  },
+  {
+   "de": "Animosidade",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Cavaleiros",
+   "para": "Animosidade",
+   "tipo": "usa"
+  },
+  {
+   "de": "Carga Montada",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Cavaleiros",
+   "para": "Carga Montada",
+   "tipo": "usa"
+  },
+  {
+   "de": "Centaurizar",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Cavaleiros",
+   "para": "Centaurizar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Expectativa",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Cavaleiros",
+   "para": "Expectativa",
+   "tipo": "usa"
+  },
+  {
+   "de": "Brutalizar",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Gladiadores",
+   "para": "Brutalizar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Desequilibrar",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Gladiadores",
+   "para": "Desequilibrar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Fúria",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Gladiadores",
+   "para": "Fúria",
+   "tipo": "usa"
+  },
+  {
+   "de": "Retalhar",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Gladiadores",
+   "para": "Retalhar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Sangramento",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Academia dos Gladiadores",
+   "para": "Sangramento",
+   "tipo": "usa"
+  },
+  {
+   "de": "Karma",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Mana",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Características das Magias",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Regras para Uso de Magias",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Nível na Magia",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Nível do Efeito",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Nível na Magia",
+   "para": "Nível do Efeito",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Usando o Karma",
+   "para": "Karma",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Evocação",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Atuação Direta",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Atuação Indireta",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ataques Mágicos Indiretos",
+   "para": "Atuação Indireta",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ataques Mágicos Diretos e Resistência à Magia",
+   "para": "Atuação Direta",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ataques Mágicos Diretos e Resistência à Magia",
+   "para": "Resistência à Magia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ataques Mágicos Indiretos",
+   "para": "Força do Ataque",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Nível na Magia",
+   "para": "Força do Ataque",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ataques Mágicos Indiretos",
+   "para": "Energia Heroica",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ataques Mágicos Indiretos",
+   "para": "Energia Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Energia Heroica",
+   "para": "Energia Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Recuperando o Karma",
+   "para": "Karma",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Focus",
+   "para": "Recuperando o Karma",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ritual de Recuperação",
+   "para": "Recuperando o Karma",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ritual de Recuperação",
+   "para": "Energia Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Interrupção de Evocação",
+   "para": "Evocação",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Concentração em Magias",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Concentração",
+   "para": "Interrupção de Evocação",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Concentração",
+   "para": "Concentração em Magias",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Evocação de Magias Discretas",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Evocação Conjunta",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Aura e Objetos",
+   "para": "Aura",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Karma",
+   "para": "Aura",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Karma",
+   "para": "Estágio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ataques Mágicos Diretos e Resistência à Magia",
+   "para": "Aura",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Usando o Karma",
+   "para": "Estágio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Mago",
+   "para": "Magia",
+   "tipo": "usa"
+  },
+  {
+   "de": "Sacerdote",
+   "para": "Magia",
+   "tipo": "usa"
+  },
+  {
+   "de": "Bardo",
+   "para": "Magia",
+   "tipo": "usa"
+  },
+  {
+   "de": "Rastreador",
+   "para": "Magia",
+   "tipo": "usa"
+  }
+ ]
+}

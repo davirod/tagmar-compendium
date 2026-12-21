@@ -1,0 +1,493 @@
+{
+ "livro": "012",
+ "paginas": [
+  45,
+  55
+ ],
+ "entidades": [
+  {
+   "nome": "O Anel do Golem de Ferro",
+   "tipo": "obra",
+   "aliases": [],
+   "resumo": "Conto de Nelson Rodrigues Rosa sobre o alquimista Josar, de Runa, condenado à forca por vingar-se da amada Laura com alianças encantadas que transformam os noivos em golens de ferro.",
+   "campos": {
+    "Autor": "Nelson Rodrigues Rosa",
+    "Onde se passa": "Cidade de Runa, reino de Portis",
+    "Sinopse": "Josar, jovem alquimista famoso, tem um romance secreto com Laura, filha de um senador, com ajuda do guarda Borivil. Ao saber que Laura se casará com um nobre de Filanti, tranca-se no laboratório e cria duas alianças que, ao serem tocadas, transformam seus portadores em golens de ferro que se matam. Josar é enforcado, mas seu testamento instrui Borivil a levar o corpo para longe e derramar um líquido prateado sobre ele, e Josar volta à vida.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    45,
+    55
+   ]
+  },
+  {
+   "nome": "Josar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Alquimista jovem e renomado de Runa, que inventa poções e encantos, entre eles uma poção de invisibilidade sem o peixe pigi. Condenado por assassinar Laura e o marido com alianças mágicas.",
+   "campos": {
+    "Profissão": "Alquimista e feiticeiro",
+    "Onde está": "Runa",
+    "Objetivos": "Vingar-se da traição de Laura",
+    "Segredo": "Planejou a própria morte e preparou um líquido prateado que o traz de volta à vida depois do enforcamento",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    45,
+    55
+   ]
+  },
+  {
+   "nome": "Borivil",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Soldado da Guarda Arcana de Runa e melhor amigo de Josar, que o ajuda a ver Laura e depois o prende, cumprindo as últimas vontades dele.",
+   "campos": {
+    "Profissão": "Soldado da Guarda Arcana, depois líder-de-praça",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    46,
+    55
+   ]
+  },
+  {
+   "nome": "Laura",
+   "tipo": "personagem",
+   "aliases": [
+    "Lady Laura"
+   ],
+   "resumo": "Filha de um senador de Runa e amante de Josar, que se casa com um nobre de Filanti. Morre ao usar a aliança encantada.",
+   "campos": {
+    "Pais": "Filha de um senador",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    46,
+    51
+   ]
+  },
+  {
+   "nome": "Melvim",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos maiores místicos de Portis, que reconhece o talento de Josar e lhe dá um laboratório novo.",
+   "campos": {
+    "Cargo": "Místico de Portis",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "nome": "Anéis do Golem de Ferro",
+   "tipo": "item",
+   "aliases": [
+    "Anel do Golem de Ferro",
+    "Alianças de Josar"
+   ],
+   "resumo": "Par de alianças de ouro encantadas por Josar. Ao serem usadas, o usuário se torna um golem de ferro agressivo, preso à consciência do portador, e os dois portadores se matam. Um anel sumiu.",
+   "campos": {
+    "Tipo": "Alianças de ouro maciço",
+    "Poderes": "Transforma o portador em golem de ferro violento",
+    "Maldições": "Quem as usa perde o controle emocional",
+    "Onde está": "Um foi recuperado, o outro desapareceu",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    50,
+    51
+   ]
+  },
+  {
+   "nome": "Poção de invisibilidade de Josar",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Óleo que torna coisas invisíveis, criado por Josar sem o peixe pigi, o ingrediente difícil das poções comuns.",
+   "campos": {
+    "Tipo": "Poção",
+    "Poderes": "Invisibilidade",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "nome": "Runa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de Portis, governada por um senado e por mestres, com uma ilha artificial no centro que abriga o governo. Tem Guarda Arcana e templo de Palier.",
+   "campos": {
+    "Reino": "Portis",
+    "Governo": "Senado",
+    "Conhecida por": "Alquimistas, ilha artificial central",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    45,
+    55
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino onde ficam Runa e Tanus. Melvim é um dos maiores místicos dali.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    36,
+    46
+   ]
+  },
+  {
+   "nome": "Ilha artificial de Runa",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Ilha artificial no centro de Runa, sede do governo.",
+   "campos": {
+    "Onde fica": "Runa",
+    "Função": "Sede do governo",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    53,
+    54
+   ]
+  },
+  {
+   "nome": "Guarda Arcana",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Corpo de guarda de Runa, cujos oficiais são magos e cujos soldados rasos não usam magia.",
+   "campos": {
+    "Sede": "Runa",
+    "Objetivo": "Segurança da cidade e de eventos",
+    "Membros": "Soldados e oficiais magos",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    46,
+    53
+   ]
+  },
+  {
+   "nome": "Senado de Runa",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Conselho de senadores que governa Runa e encomenda pesquisas a Josar.",
+   "campos": {
+    "Sede": "Runa",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    47,
+    52
+   ]
+  },
+  {
+   "nome": "Maginor",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade mais ao sul, onde Laura se preparou para o casamento.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino de origem do noivo estrangeiro de Laura, para onde o casal partiria.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    49,
+    50
+   ]
+  },
+  {
+   "nome": "Montes Raltril",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Terreno rochoso a quase três dias de Runa, onde Borivil leva o corpo de Josar.",
+   "campos": {
+    "Terreno": "Rochoso",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "nome": "Rio Lara",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio a oeste de Runa, por onde Borivil queria que Josar fugisse de barco até as Cidades-Estados.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Cidades-Estados",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Terras além do rio Lara, apresentadas como refúgio seguro para Josar.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Conti",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Origem dos barris de vinho trazidos para o casamento de Laura.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Saravossa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade ao sul que Laura sugere para fugirem com Josar.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    47
+   ]
+  },
+  {
+   "nome": "Templo de Palier de Runa",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Templo de Palier em Runa, cujos sacerdotes presenteiam Josar e celebram o casamento de Laura.",
+   "campos": {
+    "Onde fica": "Runa",
+    "Nota": "O texto cita 'o templo de Palier' sem nomear a cidade, e os sacerdotes celebram em Runa",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    47,
+    49
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus do conhecimento e da magia, venerado em Runa.",
+   "campos": {
+    "Domínios": [
+     "Conhecimento",
+     "Magia"
+    ],
+    "Fonte": "conto"
+   },
+   "paginas": [
+    47,
+    55
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus da morte, a quem Borivil agradece pela morte rápida de Josar.",
+   "campos": {
+    "Domínios": [
+     "Morte"
+    ],
+    "Fonte": "conto"
+   },
+   "paginas": [
+    54
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Josar",
+   "para": "O Anel do Golem de Ferro",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Borivil",
+   "para": "O Anel do Golem de Ferro",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Laura",
+   "para": "O Anel do Golem de Ferro",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Melvim",
+   "para": "O Anel do Golem de Ferro",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Anéis do Golem de Ferro",
+   "para": "O Anel do Golem de Ferro",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Poção de invisibilidade de Josar",
+   "para": "O Anel do Golem de Ferro",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Guarda Arcana",
+   "para": "O Anel do Golem de Ferro",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Senado de Runa",
+   "para": "O Anel do Golem de Ferro",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ilha artificial de Runa",
+   "para": "O Anel do Golem de Ferro",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "O Anel do Golem de Ferro",
+   "para": "Runa",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "O Anel do Golem de Ferro",
+   "para": "Portis",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "O Anel do Golem de Ferro",
+   "para": "Montes Raltril",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Runa",
+   "para": "Portis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ilha artificial de Runa",
+   "para": "Runa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo de Palier de Runa",
+   "para": "Runa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montes Raltril",
+   "para": "Portis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Maginor",
+   "para": "Portis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Guarda Arcana",
+   "para": "Runa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Senado de Runa",
+   "para": "Runa",
+   "tipo": "governa"
+  },
+  {
+   "de": "Josar",
+   "para": "Runa",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Josar",
+   "para": "Anéis do Golem de Ferro",
+   "tipo": "criou"
+  },
+  {
+   "de": "Josar",
+   "para": "Poção de invisibilidade de Josar",
+   "tipo": "criou"
+  },
+  {
+   "de": "Josar",
+   "para": "Borivil",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Josar",
+   "para": "Laura",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Josar",
+   "para": "Melvim",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Josar",
+   "para": "Senado de Runa",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Josar",
+   "para": "Palier",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Borivil",
+   "para": "Guarda Arcana",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Borivil",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Laura",
+   "para": "Anéis do Golem de Ferro",
+   "tipo": "usa"
+  },
+  {
+   "de": "Laura",
+   "para": "Filanti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Melvim",
+   "para": "Portis",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Templo de Palier de Runa",
+   "para": "Palier",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

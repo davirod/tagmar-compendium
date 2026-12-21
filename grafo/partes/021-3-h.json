@@ -1,0 +1,638 @@
+{
+ "livro": "021",
+ "paginas": [
+  238,
+  253
+ ],
+ "entidades": [
+  {
+   "nome": "Fera das Sombras",
+   "tipo": "criatura",
+   "aliases": [
+    "Feras das Sombras"
+   ],
+   "resumo": "Lobo-monstro imenso de pelagem negra evanescente feita de trevas materializadas, olhos amarelados e caninos enormes. Foi criado pelo mago elfo sombrio Irenius Crolotom, que fundiu lobos das montanhas nevadas com trevas infernais; as feras mataram o criador e fugiram para as Geleiras. Vive sozinha e só se encontra com outras para reprodução.",
+   "campos": {
+    "Categoria": "Monstros",
+    "Estágio": "10",
+    "Comportamento": "Agressiva e feroz; ataca quem se aproxima dela ou do covil, preferindo caçar à noite. A fêmea cuida sozinha do filhote (raramente mais de um) e, ao protegê-lo, entra em fúria (nível 8 a 12) quando atacada ou acuada.",
+    "Organização": "Solitário",
+    "Habitat": "Região das Geleiras",
+    "Ataques": "Garras, Mordida; Caminhar entre as Sombras para emergir e atacar",
+    "Defesa": "M5",
+    "Energia física": "44",
+    "Energia heroica": "180",
+    "Habilidades": "Ações Furtivas(15), Escalar Superfícies(11), Seguir Trilhas(13), Usar os Sentidos(13); Ataque Oportuno(13)",
+    "Magias e poderes especiais": "Camuflagem (-5 colunas para detectá-la em pouca luz, -2 em luz parcial); Caminhar entre as Sombras (como Transporte Dimensional 7, só para sombras visíveis); Visão Noturna até 20 m. Ao vê-la pela primeira vez, Resistência Mágica contra Força de Ataque 5 ou paralisia por 1 rodada.",
+    "Peso e altura": "400 Kg / 2 m / 2 m de comprimento",
+    "Atributos": "INT(i), AUR(1), CAR(-2), FOR(4), FIS(4), AGI(5), PER(3)",
+    "Pontos fortes": "Resistência a frio; camuflagem; teletransporte entre sombras.",
+    "Pontos fracos": "Luz mágica causa 5 de dano na EF por rodada de contato."
+   },
+   "paginas": [
+    238,
+    239
+   ]
+  },
+  {
+   "nome": "Fera dos Mangues",
+   "tipo": "criatura",
+   "aliases": [
+    "Feras dos Mangues"
+   ],
+   "resumo": "A criatura mais conhecida das terras malditas dos mangues: enorme, de carapaça acinzentada, sem cabeça; no fim do tronco tem 8 tentáculos em círculo ao redor de um olho de 10 cm e uma boca de mais de meio metro com duas fileiras de dentes. Ataca e devora qualquer criatura, mas come pouco para o tamanho, dormindo ou semi-imersa em águas barrentas até a fome voltar.",
+   "campos": {
+    "Categoria": "Monstros",
+    "Estágio": "9",
+    "Comportamento": "Estudiosos de Filanti dizem que come muito pouco; a melhor defesa é sacrificar animais de criação e aproveitar os períodos de sono.",
+    "Organização": "Solitário",
+    "Habitat": "Pântanos e mangues",
+    "Ataques": "Tentáculos (um ataque para cada, ou em conjunto ao agarrar; agarra com 100% na EH, crítico ou 50% ou mais na EF se sem EH; vítima faz resistência física contra Força de Ataque 12 ou perde a ação; ao ser pega leva imediatamente a Mordida), Mordida",
+    "Defesa": "P1",
+    "Energia física": "88",
+    "Energia heroica": "189",
+    "Habilidades": "Natação(12), Seguir Trilhas(8), Usar os Sentidos(3); Ataques múltiplos(8)",
+    "Peso e altura": "1764 Kg / 1,4 a 1,6 m",
+    "Atributos": "INT(i), AUR(0), CAR(-1), FOR(2), FIS(4), AGI(1), PER(0)",
+    "Movimento": "15 em terra, 7 nadando (associação provável)"
+   },
+   "paginas": [
+    239,
+    240
+   ]
+  },
+  {
+   "nome": "Feral",
+   "tipo": "criatura",
+   "aliases": [
+    "Ferais"
+   ],
+   "resumo": "Fera gigantesca semelhante a lobo descomunal, de pelagem preta e marrom, dentes proeminentes e olhos completamente vermelhos. É um ser mágico que costuma se aliar a criaturas perversas e caça à noite.",
+   "campos": {
+    "Categoria": "Monstros",
+    "Estágio": "6",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Florestas",
+    "Ataques": "Garras, Mordida",
+    "Defesa": "L3",
+    "Energia física": "34",
+    "Energia heroica": "54",
+    "Habilidades": "Ações Furtivas(8), Seguir Trilhas(8), Usar os Sentidos(4); Ataque Oportuno(7), Esquiva(9), Imprevisibilidade(7)",
+    "Magias e poderes especiais": "Visão perfeita à noite; ao vê-lo pela primeira vez, Resistência à Magia contra Força de Ataque 2 ou paralisia por 1 rodada (depois a vítima fica imune).",
+    "Peso e altura": "256 Kg / 1,3 a 1,5 m / 1,8 a 2 m de comprimento",
+    "Atributos": "INT(i), AUR(0), CAR(3), FOR(2), FIS(2), AGI(3), PER(1)"
+   },
+   "paginas": [
+    240
+   ]
+  },
+  {
+   "nome": "Medusa",
+   "tipo": "criatura",
+   "aliases": [
+    "Medusas"
+   ],
+   "resumo": "Antes belas mulheres que tentaram igualar a beleza de Lena em seu próprio templo e foram amaldiçoadas: cabelos viraram cobras venenosas, a pele ficou escamosa e as pernas formaram um único membro como corpo de cobra gigante. Seu olhar petrifica. Vagam por montanhas altas e lugares inóspitos, exiladas por Lena, e odeiam os devotos de Lena e os elfos.",
+   "campos": {
+    "Categoria": "Monstros",
+    "Estágio": "8",
+    "Comportamento": "Carnívoras vorazes, exímias caçadoras com arco. Presas preferidas: devotos de Lena e elfos, mas não recusam outras.",
+    "Organização": "Solitário",
+    "Habitat": "Lugares inóspitos (montanhas altas)",
+    "Ataques": "Arco simples, Garras, Cobras (2 por rodada); se as garras obtiverem 100% da EH ou atingirem a EF, agarram com a parte de cobra (+8 colunas nos ataques de cobras e garras). Veneno das cobras: resistência física contra força de ataque 8 ou perde 5 de EF por hora até 15 pontos; necrose; só se neutraliza por magia, senão a vítima morre em uma semana.",
+    "Defesa": "M4",
+    "Energia física": "20",
+    "Energia heroica": "112",
+    "Habilidades": "Ações Furtivas(19), Seguir Trilhas(9), Usar os Sentidos(14); Ataque Oportuno(9), Esquiva(12), Imprevisibilidade(9)",
+    "Magias e poderes especiais": "Olhar: Resistência à Magia contra força de ataque 13 ou petrificação permanente.",
+    "Peso e altura": "100 Kg / 2,5 m",
+    "Atributos": "INT(2), AUR(2), CAR(-3), FOR(1), FIS(0), AGI(4), PER(1)",
+    "Pontos fortes": "Imune ao próprio olhar refletido.",
+    "Pontos fracos": "Fica paralisada por 3 rodadas ao ver o próprio reflexo numa superfície polida.",
+    "Nota": "EH 112 associada ao Arco simples/Cobras na tabela embaralhada."
+   },
+   "paginas": [
+    241
+   ]
+  },
+  {
+   "nome": "Minotauro",
+   "tipo": "criatura",
+   "aliases": [
+    "Minotauros"
+   ],
+   "resumo": "Humanoide extremamente musculoso com cabeça de touro e memória prodigiosa, que conhece e aperfeiçoa o labirinto onde vive com armadilhas, vigias e passagens secretas. Come só carne (prefere elfos dourados), nunca dorme e jamais sai voluntariamente do labirinto; lutador inteligente que atrai inimigos às armadilhas.",
+   "campos": {
+    "Categoria": "Monstros",
+    "Estágio": "10",
+    "Comportamento": "Sempre faminto, embora possa ficar eras sem comer; evita grupos poderosos; leva às vezes vítimas vivas ao lar, no ponto mais inacessível do labirinto, e acumula os pertences dos vencidos.",
+    "Organização": "Solitário",
+    "Habitat": "Cavernas e labirintos",
+    "Ataques": "Chifres, Machado de Guerra (uma mão), Mordida",
+    "Defesa": "M1",
+    "Energia física": "25",
+    "Energia heroica": "200",
+    "Habilidades": "Ações Furtivas(11), Manusear Armadilhas(6), Seguir Trilhas(18), Usar os Sentidos(9); Ataque Oportuno(10)",
+    "Magias e poderes especiais": "Cura 1 EF e 4 EH por hora em atividade (2 EF e 8 EH em descanso).",
+    "Peso e altura": "132 Kg / 2,2 a 2,5 m",
+    "Atributos": "INT(1), AUR(1), CAR(-1), FOR(3), FIS(3), AGI(1), PER(0)",
+    "Pontos fortes": "Dificílimo de surpreender; regeneração; conhecimento total do terreno.",
+    "Tesouro": "Acumula todos os tesouros dos inimigos mortos."
+   },
+   "paginas": [
+    242
+   ]
+  },
+  {
+   "nome": "Nilrom",
+   "tipo": "criatura",
+   "aliases": [
+    "Nilroms",
+    "Monstro Viscoso",
+    "Monstros Viscosos"
+   ],
+   "resumo": "Criatura de lodo gerada pelo próprio poder místico dos Mangues de Tagmar quando o desespero, a angústia e o medo dos viajantes (potencializados pelo Salgueiro dos Mangues) atingem um limiar alto. Bípede gigante de feições monstruosas, sem boca, feito de lama, musgo, árvores e carcaças. Só vive no terreno pantanoso e se recompõe uma semana após destruído. Os Gouras, que não têm sentimentos, não são atacados.",
+   "campos": {
+    "Categoria": "Monstros",
+    "Estágio": "10 (Menor), 12 (Médio), 15 (Maior)",
+    "Comportamento": "Entra em conflito com Plantores dos Mangues. Fortalece-se sugando a água do mangue (recupera 10/7/4 de EF por rodada no Maior/Médio/Menor, imóvel). Perde a estrutura se banhado por sol ou fogo. Entra em fúria ao perder 50% da EF.",
+    "Organização": "Solitário",
+    "Habitat": "Região dos Mangues (exclusiva)",
+    "Ataques": "Punhos, Toque infeccioso. Tenta agarrar e arrastar a vítima para dentro do corpo: cada golpe de arma manejada na EF exige RF contra força de ataque 15 ou arma e membro ficam presos; para se soltar, Escapar Muito Difícil ou Força Absurdo.",
+    "Defesa": "M1 (Menor), M2 (Médio), M2 (Maior)",
+    "Energia física": "62 / 66 / 70",
+    "Energia heroica": "190 / 240 / 300",
+    "Habilidades": "Seguir Trilhas(12), Usar os Sentidos(12)",
+    "Magias e poderes especiais": "Transmutação (10): cria Nilroms pequenos e médios sem poder de criar outros, que apodrecem após 10 minutos (cada um destruído tira 3 EH do Mestre); Proteção Vegetal (4), Armadura Natural (6), Armadura Elemental (6), Presença Intimidadora (7), Proteção Natural (6), Empatia Animal (7), Deslocamento Natural (5), Conhecimento Natural (9), Caçada (8): 1 vez por dia o Menor, 2 o Médio, 3 o Maior.",
+    "Peso e altura": "Menor 911 Kg; Médio 1000 Kg; Maior 1123 Kg",
+    "Atributos": "Menor: INT(0), AUR(1), CAR(-4), FOR(3), FIS(2), AGI(1), PER(2). Médio: CAR(-3), FOR(4), FIS(3), AGI(2). Maior: CAR(-3), FOR(5), FIS(3), AGI(2)",
+    "Pontos fortes": "Nunca é destruído de vez; imune a medo de quem não sente; regenera pela água; ao morrer, sua substância é infecciosa (necrose em 24 h; amputação ou morte em 2 dias; os Gouras conhecem um cogumelo eficiente contra ela).",
+    "Pontos fracos": "Raios solares e fogo desfazem sua estrutura; não sobrevive fora do pântano.",
+    "Variantes": "Nilrom Menor (Est 10), Médio (Est 12), Maior (Est 15)",
+    "Nota": "Tabela embaralhada; Defesas e EH associadas por ordem provável."
+   },
+   "paginas": [
+    243,
+    244
+   ]
+  },
+  {
+   "nome": "Peste de Plandis",
+   "tipo": "criatura",
+   "aliases": [
+    "Pestes de Plandis"
+   ],
+   "resumo": "Pequenos monstros de cerca de 40 cm, mistura de esquilo, rato e cão, de cor do verde musgo ao marrom, olhos esbugalhados e pelos como juba. Segundo os elfos, surgiram no Cataclismo acompanhando manifestações do deus da loucura, vistos como flagelo divino. Atacam em grupos grandes, com forte aura de azar.",
+   "campos": {
+    "Categoria": "Monstros",
+    "Estágio": "1",
+    "Comportamento": "Grupos de cerca de 15 (até 3 subgrupos de 5 em cada oponente); atacam tudo que se move, com gosto por carne de humanos, elfos, anões e pequeninos. Não têm sangue; mortos viram líquido verde em 3 horas, salvo perto de criatura ou objeto com forte aura.",
+    "Organização": "Grupo Grande",
+    "Habitat": "Florestas",
+    "Ataques": "Garras, Mordida",
+    "Defesa": "L3",
+    "Energia física": "4",
+    "Energia heroica": "5",
+    "Habilidades": "Sobrevivência(7)",
+    "Magias e poderes especiais": "Visão no escuro (5); imunidade ao medo natural; Aura de Azar 1 em 2 m (resistência à magia; quem passa fica imune àquela criatura).",
+    "Peso e altura": "4 Kg / 0,2 a 0,3 m",
+    "Atributos": "INT(i), AUR(4), CAR(0), FOR(-1), FIS(0), AGI(3), PER(2)",
+    "Pontos fortes": "Difíceis de afetar por magia; aura de azar; imunes ao próprio azar.",
+    "Pontos fracos": "Só magia as amedronta.",
+    "Tesouro": "Partes amputadas viram amuletos de sorte (somem se afastados do portador); o líquido verde fortifica elixires."
+   },
+   "paginas": [
+    245
+   ]
+  },
+  {
+   "nome": "Sereia",
+   "tipo": "criatura",
+   "aliases": [
+    "Sereias"
+   ],
+   "resumo": "Ninfas amaldiçoadas por Ganis por abandonarem as águas e a imortalidade por amor a um mortal: tronco de mulher de pele muito branca e cabelos longos, parte inferior de peixe sem escamas. Perderam juventude e imortalidade e passaram a odiar os homens, roubando-lhes a energia vital com o canto para obter imortalidade artificial. Os rochedos delas são brancos de ossos.",
+   "campos": {
+    "Categoria": "Monstros",
+    "Estágio": "9",
+    "Comportamento": "Atraem marinheiros com o canto, causando naufrágios; não se interessam por tesouros, mas há muitos submersos ao redor.",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Mar (nas encostas)",
+    "Ataques": "Garras, Mordida",
+    "Defesa": "L3",
+    "Energia física": "17",
+    "Energia heroica": "54",
+    "Magias e poderes especiais": "Controle Climático (7) duas vezes por dia; Sugestão (3) e Sedução (9) livremente por meio do canto.",
+    "Peso e altura": "70 Kg",
+    "Atributos": "INT(1), AUR(4), CAR(3), FOR(1), FIS(1), AGI(3), PER(2)"
+   },
+   "paginas": [
+    246
+   ]
+  },
+  {
+   "nome": "Transmorfo",
+   "tipo": "criatura",
+   "aliases": [
+    "Transmorfos"
+   ],
+   "resumo": "Ser dos mangues cuja forma natural é um humanoide extremamente deformado, em constante agonia. Pode assumir a forma de outro humanoide vivo e consciente devorando partes de seu corpo; leva 10 minutos, cessa a dor e adquire memórias e Habilidades (não magias) do imitado. Mantém a forma por até um ano, depois volta lentamente à natural em 3 meses.",
+   "campos": {
+    "Categoria": "Monstros",
+    "Estágio": "7",
+    "Comportamento": "Nem sempre maligno: alguns lamentam o que fazem e apenas aprisionam as vítimas; outros, cruéis e ambiciosos, substituem pessoas poderosas e torturam as vítimas.",
+    "Organização": "Solitário",
+    "Habitat": "Qualquer um",
+    "Ataques": "Gládio",
+    "Defesa": "L3",
+    "Energia física": "1",
+    "Energia heroica": "0",
+    "Habilidades": "Ações Furtivas(8), Usar os Sentidos(9); Ataque Oportuno(7). Na forma de outro, soma as habilidades do imitado (usa o melhor nível).",
+    "Magias e poderes especiais": "Em qualquer forma: Sono 5 (3 vezes por dia), Sugestão 5 (1 vez por dia), Amizade 2 (4 vezes por dia).",
+    "Peso e altura": "0 Kg / 1,5 a 1,8 m",
+    "Atributos": "INT(2), AUR(1), CAR(0), FOR(0), FIS(1), AGI(3), PER(0)",
+    "Pontos fortes": "Bom combatente na forma natural, superando dor e deformidades.",
+    "Tesouro": "Geralmente possui algum."
+   },
+   "paginas": [
+    247
+   ]
+  },
+  {
+   "nome": "Tritão",
+   "tipo": "criatura",
+   "aliases": [
+    "Tritões"
+   ],
+   "resumo": "Criatura marinha de origem misteriosa (especula-se união proibida entre ninfas e humanos), com tronco humanoide de pele escamada, cauda de peixe com duas nadadeiras, mãos com membranas e garras, olhos totalmente negros. Carnívoro voraz, insuperável em agilidade na água. Vive perto de recifes distantes da costa ou do Mar de Sargaço.",
+   "campos": {
+    "Categoria": "Monstros",
+    "Estágio": "7 (Comum), 12 (Líder)",
+    "Comportamento": "Na lua minguante assume a forma de qualquer humanoide visto sob o luar, mantida enquanto estiver seco e iluminado, por isso não se afasta da água. Às vezes um tritão reúne grupo de caça de 10 a 20 para devorar marinheiros e habitantes costeiros, às vezes destruindo pequenas cidades; a morte do líder desfaz o grupo.",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Mar (recifes, Mar de Sargaço)",
+    "Ataques": "Garras, Tridente",
+    "Defesa": "M3",
+    "Energia física": "18 (Comum), 23 (Líder)",
+    "Energia heroica": "56 (Comum), 108 (Líder)",
+    "Habilidades": "Comum: Natação(21), Usar os Sentidos(13); Ataque Oportuno(8), Esquiva(10), Imprevisibilidade(8). Líder: Ações Furtivas(21), Natação(22), Usar os Sentidos(16); Ataque Oportuno(14), Esquiva(15), Imprevisibilidade(14)",
+    "Magias e poderes especiais": "Sons 2, quatro vezes por dia.",
+    "Peso e altura": "Comum 80 Kg / 1,7 m; Líder 118 Kg / 2,1 m",
+    "Atributos": "Comum: INT(0), AUR(0), CAR(-1), FOR(2), FIS(1), AGI(3), PER(1). Líder: FOR(3), FIS(2), PER(2)",
+    "Movimento": "38 nadando",
+    "Variantes": "Tritão Comum (Est 7) e Tritão Líder (Est 12)"
+   },
+   "paginas": [
+    248
+   ]
+  },
+  {
+   "nome": "Mortos-Vivos",
+   "tipo": "criatura",
+   "aliases": [
+    "6.15 Mortos-Vivos"
+   ],
+   "resumo": "Capítulo 6.15 do bestiário, com mortos-vivos como abominações, animais zumbis e aparições.",
+   "campos": {},
+   "paginas": [
+    250
+   ]
+  },
+  {
+   "nome": "Abominação",
+   "tipo": "criatura",
+   "aliases": [
+    "Abominações"
+   ],
+   "resumo": "Morto-vivo descontrolado, bola gigante de carne e ossos de vários cadáveres fundidos, com vários braços, pernas, cabeças ou olhos e bocas. Surgiu no início do 3º ciclo quando Cruine interferiu no ritual de três necromantes que tentavam animar zumbis. Em constante frenesi, destrói tudo à frente; força descomunal, baixa inteligência e percepção altíssima.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Estágio": "10 (Menor), 15 (Média), 20 (Maior)",
+    "Comportamento": "Incapaz de seguir ordens; caminha ou se arrasta lentamente. Quando um necromante tenta animar muitos zumbis com muita magia, pode surgir uma abominação (estudiosos do colégio necromântico atribuem a falhas no ritual).",
+    "Organização": "Solitário",
+    "Habitat": "Lugares escuros, cemitérios, portos",
+    "Ataques": "Mordida, Punhos; até 2 ataques por rodada por oponente, enfrentando até 5 cercando-a",
+    "Defesa": "P0",
+    "Energia física": "58 (Menor), 71 (Média), 82 (Maior)",
+    "Energia heroica": "170 / 255 / 340",
+    "Habilidades": "Menor: Escalar Superfícies(8), Usar os Sentidos(15); Ataques múltiplos(10), Fúria(13). Média e Maior: Ataques múltiplos(10)",
+    "Peso e altura": "Menor 500 Kg / 2 m; Média 750 Kg / 3,5 m; Maior 1000 Kg / 5 m",
+    "Atributos": "INT(i), AUR(1), CAR(-2), FOR(3), FIS(3), AGI(0), PER(3) (todas)",
+    "Variantes": "Abominação Menor, Média e Maior"
+   },
+   "paginas": [
+    250,
+    251
+   ]
+  },
+  {
+   "nome": "Animal Zumbi",
+   "tipo": "criatura",
+   "aliases": [
+    "Animais Zumbis"
+   ],
+   "resumo": "Animal domesticável reanimado por necromante por um ritual soturno, em horrível estado de decomposição. Mantém as habilidades e técnicas que tinha em vida, mas com metade da EF, -2 colunas em todas as ações e sem aprender novas habilidades; obedece só ao mestre e definha se ele deixa de existir.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Estágio": "0",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Qualquer um",
+    "Defesa": "L0",
+    "Energia física": "Metade da que tinha em vida",
+    "Magias e poderes especiais": "Não recebe efeitos especiais de críticos; não come, bebe, dorme nem se cansa; imune a todas as formas de controle exceto as ordens do mestre. Montaria de morto-vivo soma toda a sua EH à do cavaleiro, como Combate Montado.",
+    "Peso e altura": "0 Kg",
+    "Atributos": "Todos 0",
+    "Nota": "Ficha de combate é variável conforme o animal original."
+   },
+   "paginas": [
+    250,
+    251
+   ]
+  },
+  {
+   "nome": "Aparição",
+   "tipo": "criatura",
+   "aliases": [
+    "Aparições"
+   ],
+   "resumo": "Morto-vivo secular de grande poder e inteligência, antes um Fantasma cujos elos com o mundo dos vivos foram destruídos sem realizar seu desejo; foi tragado ao Reino Escuro, escravizado e torturado até a loucura. Movida por vingança, torna-se fria, meticulosa e letal. Normalmente invisível, pode assumir qualquer forma visível mas não tangível. Tem participação numa suposta Aliança de mortos-vivos que planeja um Reino dos Mortos.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Comportamento": "Cada aparição é única, com histórico a criar pelo mestre. Quem a destruiu quando era Fantasma ou se liga à sua vingança é caçado. Usa Controle da Mente, Possessão e situações medonhas para tornar reais os piores medos da vítima.",
+    "Habitat": "Reino Escuro (Cidade Escura), localizada talvez nos Mangues além das Geleiras; fora dele, nível mais perigoso",
+    "Magias e poderes especiais": "Dois poderes da lista e mais dois a cada 50 anos de existência, à escolha do mestre: Assombração 10 (1x por ano), Aeroataque 10 (1x por dia), Alucinação 6 (3x), Canção do Medo 8 (3x), Covardia 5 (3x), Degeneração Física 9 (1x), Domínio Mental 10 (1x), Ilusões 9 (2x), Imagem 10 (1x), Maldições 10 (1x), Medo 10 (3x), Ordens 6 (3x), Pesadelo 8 (1x), Possessão (1x por ano), Presença Intimidadora 10 (2x), Pseudoconsciência 7 (2x), Pseudomatéria 8 (2x), Sombras 10 (1x). Beijo: após drenar quase toda a EH e EF da vítima e tocá-la calmamente, a aparição gasta pontos de EH (e depois EF) que a vítima perde 1 por turno; durante o beijo torna-se tangível (forma natural, geralmente de zumbi) e vulnerável a armas e magias; depois vai ao Plano Astral por um ano; quem morre vira fantasma; se interrompido, fica tangível mais 10 rodadas antes de ser banida. Vítimas drenadas têm pesadelos e distúrbios (RM contra Força de Ataque igual ao estágio da aparição) até recuperar naturalmente.",
+    "Pontos fortes": "Invisível e intangível; magias em grande quantidade e poder; habilidades de alto nível.",
+    "Pontos fracos": "Loucura; só é atingível ao assumir forma tangível no beijo.",
+    "Nota": "A fatia termina no meio do verbete: a tabela de combate (Estágio, EF, EH, Defesa) e a ficha de habilidades da Aparição não aparecem no texto fornecido."
+   },
+   "paginas": [
+    252,
+    253
+   ]
+  },
+  {
+   "nome": "Irenius Crolotom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Poderoso mago elfo sombrio, estudioso de transmutação animal com energia das trevas, que criou as Feras das Sombras e foi morto por elas.",
+   "campos": {
+    "Raça": "Elfo Sombrio",
+    "Profissão": "Mago"
+   },
+   "paginas": [
+    238
+   ]
+  },
+  {
+   "nome": "Elfo Sombrio",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos Sombrios"
+   ],
+   "resumo": "Elfos expulsos de Lar que seguiram para o sul atravessando as terras selvagens e se fixaram em vales próximos às Geleiras; escravizavam orcos.",
+   "campos": {},
+   "paginas": [
+    238
+   ]
+  },
+  {
+   "nome": "Lar",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Antiga nação dos elfos sombrios, da qual foram expulsos.",
+   "campos": {},
+   "paginas": [
+    238
+   ]
+  },
+  {
+   "nome": "Mangues de Tagmar",
+   "tipo": "regiao",
+   "aliases": [
+    "Região dos Mangues",
+    "Mangues"
+   ],
+   "resumo": "Região mística e opressora de Tagmar, ao sul das Geleiras no relato, onde nascem Nilroms, Transmorfos, Fera dos Mangues e talvez o Reino Escuro das Aparições; tem o Salgueiro dos Mangues e é habitada pelos Gouras.",
+   "campos": {
+    "Perigos": "Sensação de desespero, angústia e medo; Nilrom, Fera dos Mangues, Transmorfo, Plantores"
+   },
+   "paginas": [
+    243,
+    247
+   ]
+  },
+  {
+   "nome": "Goura",
+   "tipo": "raca",
+   "aliases": [
+    "Gouras"
+   ],
+   "resumo": "Raça dos mangues que não possui sentimentos e por isso não é atacada pelos Nilroms; conhece um cogumelo eficaz contra a infecção deles.",
+   "campos": {},
+   "paginas": [
+    243
+   ]
+  },
+  {
+   "nome": "Mar de Sargaço",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região do mar de ventos fracos e enorme tapete de algas que impede o avanço dos navios, próxima aos recifes onde vivem os Tritões.",
+   "campos": {},
+   "paginas": [
+    248
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino cujos estudiosos analisam a Fera dos Mangues.",
+   "campos": {},
+   "paginas": [
+    239
+   ]
+  },
+  {
+   "nome": "Reino Escuro",
+   "tipo": "local",
+   "aliases": [
+    "Cidade Escura"
+   ],
+   "resumo": "Local para onde as almas que se tornam Aparições são tragadas e escravizadas; especula-se que seja um protótipo do futuro Reino dos Mortos, talvez nos Mangues além das Geleiras.",
+   "campos": {},
+   "paginas": [
+    252
+   ]
+  },
+  {
+   "nome": "Elfo Dourado",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos Dourados"
+   ],
+   "resumo": "Raça élfica cuja carne é a preferida dos minotauros.",
+   "campos": {},
+   "paginas": [
+    242
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Fera das Sombras",
+   "para": "Monstros",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Fera dos Mangues",
+   "para": "Monstros",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Feral",
+   "para": "Monstros",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Medusa",
+   "para": "Monstros",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Minotauro",
+   "para": "Monstros",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Nilrom",
+   "para": "Monstros",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Peste de Plandis",
+   "para": "Monstros",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Sereia",
+   "para": "Monstros",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Transmorfo",
+   "para": "Monstros",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Tritão",
+   "para": "Monstros",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Abominação",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Animal Zumbi",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Aparição",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Irenius Crolotom",
+   "para": "Fera das Sombras",
+   "tipo": "criou"
+  },
+  {
+   "de": "Irenius Crolotom",
+   "para": "Elfo Sombrio",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Lar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Fera das Sombras",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Fera dos Mangues",
+   "para": "Mangues de Tagmar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Fera dos Mangues",
+   "para": "Filanti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Nilrom",
+   "para": "Mangues de Tagmar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Nilrom",
+   "para": "Goura",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Transmorfo",
+   "para": "Mangues de Tagmar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Goura",
+   "para": "Mangues de Tagmar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Medusa",
+   "para": "Lena",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sereia",
+   "para": "Ganis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Tritão",
+   "para": "Mar de Sargaço",
+   "tipo": "habita"
+  },
+  {
+   "de": "Minotauro",
+   "para": "Elfo Dourado",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Abominação",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Aparição",
+   "para": "Reino Escuro",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Reino Escuro",
+   "para": "Mangues de Tagmar",
+   "tipo": "fica_em"
+  }
+ ]
+}

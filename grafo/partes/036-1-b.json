@@ -1,0 +1,749 @@
+{
+ "livro": "036",
+ "paginas": [
+  5,
+  66
+ ],
+ "entidades": [
+  {
+   "nome": "Iauranc",
+   "tipo": "personagem",
+   "aliases": [
+    "Iauranc, o Velho",
+    "Iauranc de Leon",
+    "Venerável Iauranc",
+    "Senhor do Solar de Pedra"
+   ],
+   "resumo": "Velho nobre rico e misterioso de Leon, de cerca de 1,80 m, cabelos e barba longos e brancos e voz profunda, que sempre veste um manto vermelho de gola alta cobrindo o pescoço. Mora há cerca de vinte anos no Solar de Pedra, de onde nunca saiu, e é tido pelo povo como bruxo ou necromante. Fala de modo rebuscado e cavalheiresco e convoca guerreiros valorosos, exigindo uma carta de apresentação de algum nobre, para uma missão generosamente paga.",
+   "campos": {
+    "Raça": "Aparentemente humano",
+    "Cargo": "Senhor do Solar de Pedra",
+    "Onde está": "Solar de Pedra, em Leon",
+    "Personalidade": "Cavalheiresco, educado e autoritário; nunca demonstra dominar as artes mágicas",
+    "Objetivos": "Obter por meio dos jogadores a estatueta de Blator, o prêmio do Torneio",
+    "Segredo": "Quem ocupa a identidade de Iauranc é o dragão Goranca, que devorou o verdadeiro Iauranc (um necromante que antes se escondia da Seita) e assumiu sua forma; a gola esconde três fios brilhantes de Lena no pescoço. Quer o punhal de Blator, selado na estatueta de cerâmica, para cortar os fios. O teste do dragonete é ilusão sua; os itens mágicos prometidos jamais serão entregues. Se atacado ou se entregarem o punhal, assume a forma de dragão branco",
+    "Estatísticas": "Ver Goranca. Servos sob seu controle mental: estágio 3, defesa L2(L0)"
+   },
+   "paginas": [
+    10,
+    11,
+    12,
+    56
+   ]
+  },
+  {
+   "nome": "Goranca",
+   "tipo": "personagem",
+   "aliases": [
+    "Mandíbula do Horror",
+    "Dragão Ancestral"
+   ],
+   "resumo": "Dragão da mais antiga lenda de Tagmar, a Mandíbula do Horror, que não tomou partido na batalha entre deuses e titãs e depois tentou dominar os céus. Foi derrotado pelos deuses, lançado do céu e condenado a viver entre paredes de pedra, com três fios de cabelo da deusa Lena em torno do pescoço que anulam a maior parte de seu poder.",
+   "campos": {
+    "Raça": "Dragão (Dragão Ancestral, limitado ao corpo de um Dragão Jovem pela maldição divina)",
+    "Onde está": "Caverna sob o Solar de Pedra, em Leon; vive disfarçado como Iauranc",
+    "Aparência": "Imenso dragão branco; quando morre congela e desmaterializa-se em energia",
+    "Ataques": [
+     "Cauda",
+     "Garras",
+     "Mordida",
+     "Hálito Congelante (não pode usar, destruiria a casa)"
+    ],
+    "Defesa": "Estágio 16, defesa P2; EF 185 (valor mais provável da tabela embaralhada)",
+    "Pontos fracos": [
+     "Os fios de Lena o impedem de usar magia e hálito e de sair dos limites da casa de pedra",
+     "Só pode ser libertado por um punhal que corte os fios (o punhal de Blator), numa noite específica do ano"
+    ],
+    "Segredo": "Despertado por Iauranc, devorou-o e passou a se passar por ele. Enviou os jogadores ao Torneio porque seus servos não podem se afastar muito sem quebrar o encanto. Se libertado, voa para a vingança e transforma os jogadores em escravos. Se escapar vivo, enviará assassinos atrás do grupo"
+   },
+   "paginas": [
+    58,
+    59,
+    60,
+    49
+   ]
+  },
+  {
+   "nome": "Bantor Cicatriz",
+   "tipo": "personagem",
+   "aliases": [
+    "Cicatriz",
+    "Bantor"
+   ],
+   "resumo": "Conhecido mercenário veterano da região, quase sessenta anos, alto e robusto, de armadura de placa parcial, espada de mão e meia e capa negra. Está doente e tossindo, acampado na estrada, e leva uma carta de apresentação do Visconde de Litória para se candidatar ao chamado de Iauranc.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Mercenário veterano",
+    "Onde está": "Acampamento na estrada ao sul de Marana",
+    "Personalidade": "Otimista e teimoso; recusa-se a admitir a doença",
+    "Segredo": "Sofre de uma moléstia rara, não contagiosa, agravada pelo medalhão de má sorte que carrega; só a magia Recuperação Física 9 o cura. Se não for curado, morre numa clareira a caminho de Leon"
+   },
+   "paginas": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "nome": "Alexis",
+   "tipo": "personagem",
+   "resumo": "Jovem cavaleiro arrogante, líder de um grupo de seis cavaleiros de cerca de vinte e cinco anos que se dirige a Iauranc. Zomba da morte de Bantor e afirma ter levado o prêmio que o velho ambicionava.",
+   "campos": {
+    "Estágio": "9, defesa P5(P2), EF 41; companheiros estágio 6, defesa P4(P1), EF 36",
+    "Onde está": "Viaja a cavalo para o Solar de Pedra"
+   },
+   "paginas": [
+    7,
+    8,
+    62
+   ]
+  },
+  {
+   "nome": "Lakim",
+   "tipo": "personagem",
+   "resumo": "Garoto de cerca de dezesseis anos que recebe os jogadores como pajem de sua equipe durante o Torneio de Anganom. Sorridente e orgulhoso, guia o grupo pela cidade, avisa do toque de recolher, pede que deixem as armas e se diz devoto de Ancom.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Pajem da equipe dos jogadores",
+    "Onde está": "Anganom, Fortaleza",
+    "Segredo": "Como toda a cidade, é devoto da falsa divindade Ancom (Mocna) e ajudou a restaurar a estátua; mente sobre o passado da cidade e se afasta quando pressionado"
+   },
+   "paginas": [
+    16,
+    17,
+    31
+   ]
+  },
+  {
+   "nome": "Taurkam",
+   "tipo": "personagem",
+   "resumo": "Prefeito vitalício de Anganom, homem alto e forte de barba castanha e vestes luxuosas, de cerca de 50 anos. Político hábil, preside o Torneio, discursa aos competidores e reside numa mansão perto da praça central. Tratará bem os jogadores enquanto não atrapalharem seus planos.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Prefeito vitalício de Anganom",
+    "Onde está": "Anganom, Mansão de Taurkam; camarote da Arena durante o Torneio",
+    "Personalidade": "Amoral, ambicioso e cortês; não se detém diante de nada",
+    "Objetivos": "Acumular poder submetendo a cidade a Mocna",
+    "Segredo": "Foi um dos primeiros corrompidos por Mocna depois que Turak achou a Arena; instituiu o culto em segredo e arruinou o templo de Cambu com impostos. Reterá os jogadores até a noite da Lua Negra. Ao se transformar tem quase 3 m, estágio 13, ataques de garras e mordida e usa a Espada Presa Demoníaca (+3, bola de fogo 5 duas vezes ao dia)",
+    "Estatísticas": "Taurkam transformado: estágio 13, defesa M0, EF 68; garras 16 13 10 32 26 20 14; Espada Presa Demoníaca 21 18 15 28 23 18 13"
+   },
+   "paginas": [
+    23,
+    36,
+    37,
+    57
+   ]
+  },
+  {
+   "nome": "Sobrinha de Taurkam",
+   "tipo": "personagem",
+   "resumo": "Bela jovem de cerca de vinte anos, sobrinha do prefeito de Anganom, que solta o lenço branco que inicia a justa e entrega os broches de ouro aos vencedores. Pode ser escolhida como \"princesa da Graça e da Beleza\" do Torneio.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde está": "Mansão de Taurkam; camarote durante as provas",
+    "Personalidade": "Discreta; tem um romance escondido com um dos competidores"
+   },
+   "paginas": [
+    26,
+    33,
+    39
+   ]
+  },
+  {
+   "nome": "Neldor",
+   "tipo": "personagem",
+   "resumo": "Sacerdote de Cambu de cinquenta ou sessenta anos, simpático e de natureza inquisidora, que dirigia o culto de Cambu em Anganom e hoje vive no templo sagrado nas montanhas. Foi hostilizado pelos moradores e teve o templo fechado. Aliado valioso dos jogadores, mas não entra em combate.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Sacerdote de Cambu",
+    "Onde está": "Templo Sagrado de Cambu, nas montanhas",
+    "Personalidade": "Cordial, preocupado e curioso; interessa-se pelo passado de Anganom",
+    "Objetivos": "Descobrir o que aconteceu à cidade e proteger seus irmãos",
+    "Segredo": "Tem uma velha chave que abre o portão das montanhas; conhece o nome \"haalin\" de um livro antigo e pode ajudar a deduzir que a estátua de Ancom é a fonte do mal, decidindo ficar para tentar destruí-la"
+   },
+   "paginas": [
+    26,
+    36,
+    42,
+    43,
+    57
+   ]
+  },
+  {
+   "nome": "Fedrog",
+   "tipo": "personagem",
+   "aliases": [
+    "Fedrog de Hinnibar",
+    "Lorde Garaijobal"
+   ],
+   "resumo": "Homem alto e ruivo, de túnica negra, que se apresenta como Fedrog de Hinnibar, cortês e de fala solene, e pede carona até Anganom depois de matar seu cavalo de cansaço. Amaldiçoa a cidade e seus habitantes e pede que não citem seu nome em Anganom.",
+   "campos": {
+    "Raça": "Tessaldariano (lobisomem de antiga linhagem)",
+    "Profissão": "Garaijobal, nobre assassino caçador de licantropos renegados",
+    "Cargo": "Lorde Garaijobal",
+    "Onde está": "Chega a Anganom antes dos jogadores e age na Arena na noite da Lua Negra",
+    "Personalidade": "Honrado; retribui ajuda e é implacável com inimigos",
+    "Objetivos": "Impedir que os habitantes de Anganom se tornem licantropos renegados e destruir o plano de Mocna",
+    "Segredo": "Sente a influência de Mocna sobre a cidade antes de entrar; usa os jogadores para destruir a estátua. Possui um cetro mágico com Terremoto 10 e chama os tessaldarianos para combater a horda. No epílogo, ele e os seus matam os habitantes irrecuperáveis e Anganom vira base dos tessaldarianos"
+   },
+   "paginas": [
+    14,
+    16,
+    45,
+    56
+   ]
+  },
+  {
+   "nome": "Filemom Arlatus",
+   "tipo": "personagem",
+   "resumo": "Jovem cavaleiro de 25 anos, loiro e de olhos claros, 1,82 m, filho de comerciantes de Calco, devoto de Selimon. Alegre, modesto e idealista, ajuda os outros e foi um dos responsáveis por eliminar o Exército dos Zumbis nas florestas de Ludgrim. É um dos aliados prontos que podem se juntar ao grupo.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Guerreiro (Academia dos Cavaleiros)",
+    "Estágio": "7",
+    "Deus": "Selimon",
+    "Personalidade": "Idealista, senso moral forte, recusa medidas questionáveis a menos que a necessidade seja extrema",
+    "Equipamento": "Protetora (espada encantada +3, esconjuração 7, 1x ao dia), couraça metálica parcial, escudo grande, elmo fechado, cavalo, lança de justa; espada de mão e meia, punhal",
+    "Defesa": "Defesa ativa P7, passiva P4",
+    "Energia física (EF)": "44",
+    "Energia heroica (EH)": "25",
+    "Nota": "A ficha da página 64 está rotulada \"Filemom Arlatus e Chatarr\" e é usada para os dois"
+   },
+   "paginas": [
+    54,
+    64
+   ]
+  },
+  {
+   "nome": "Mendagor Hirandi",
+   "tipo": "personagem",
+   "aliases": [
+    "Mendagor de Hirandi",
+    "Mendagor"
+   ],
+   "resumo": "Sacerdote de Crisagom de 34 anos, alto, de barba e cabelos negros, outrora um nobre covarde e libertino da corte de Marana. Depois de uma derrota total e de ser curado por sacerdotes de Crisagom, tornou-se um homem honrado, cortês e firme. Aliado pronto que pode se juntar ao grupo.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Sacerdote (Ordem de Crisagom)",
+    "Estágio": "7",
+    "Deus": "Crisagom",
+    "Personalidade": "Equilibrado e cortês; vira guerreiro feroz se impedido de cumprir a vontade de Crisagom",
+    "Equipamento": "Martelo de guerra, couraça metálica parcial, escudo grande, elmo fechado, cavalo",
+    "Defesa": "Defesa ativa P7, passiva P4",
+    "Energia física (EF)": "41",
+    "Energia heroica (EH)": "22",
+    "Nota": "A ficha da página 66 está rotulada \"Filemom Arlatus e Chatarr\", mas é de um sacerdote de Crisagom, o que bate com Mendagor"
+   },
+   "paginas": [
+    54,
+    55,
+    66
+   ]
+  },
+  {
+   "nome": "Bramur",
+   "tipo": "personagem",
+   "resumo": "Bárbaro viking do sul de Tagmar, de 2,01 m e 103 kg, de traje negro de peles e capacete metálico com dois chifres, ferreiro de uma vila de pescadores. Brutal, desleal e barulhento, chefia um grupo de guerreiros e monta um urso polar treinado para combate. É adversário dos jogadores no Torneio.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Guerreiro (Academia dos Gladiadores)",
+    "Estágio": "5",
+    "Deus": "Crezir",
+    "Personalidade": "Acha que a única desonra é a derrota; trapaceia quando perde energia heroica",
+    "Equipamento": "Lança de justa, montante, faca, couraça metálica parcial, elmo aberto, urso polar de montaria",
+    "Defesa": "Defesa ativa P4, passiva P1",
+    "Energia física (EF)": "36",
+    "Energia heroica (EH)": "20",
+    "Segredo": "Na justa, se sua EH cair à metade, ataca a montaria do adversário e investe contra o caído; é nocauteado pela guarda e expulso da cidade com sua equipe"
+   },
+   "paginas": [
+    19,
+    32,
+    55,
+    63
+   ]
+  },
+  {
+   "nome": "Iriana",
+   "tipo": "personagem",
+   "resumo": "Bela guerreira de 1,74 m e cabelos negros do sul de Tagmar, de uma aldeia só de mulheres tida como ordem monástica, que fez voto de silêncio e só se comunica por gestos. Honrada e distante, monta um cavalo branco e enfrenta o jogador na justa.",
+   "campos": {
+    "Raça": "Humana",
+    "Profissão": "Guerreira (Academia dos Cavaleiros)",
+    "Estágio": "4",
+    "Deus": "Crisagom",
+    "Onde está": "Anganom, competidora do Torneio; sobrevive à noite da Lua Negra",
+    "Equipamento": "Lança de justa, espada, gládio, couraça metálica parcial, cavalo",
+    "Defesa": "Defesa ativa P5, passiva P1",
+    "Energia física (EF)": "33",
+    "Energia heroica (EH)": "18",
+    "Nota": "Ganho possível de interesse romântico com um personagem"
+   },
+   "paginas": [
+    23,
+    26,
+    57,
+    65
+   ]
+  },
+  {
+   "nome": "Chatarr",
+   "tipo": "personagem",
+   "resumo": "Guerreiro de Ludgrim que lutou contra as invasões de orcos, convidado por um nobre a provar que os guerreiros de seu reino são os melhores. Leal, nunca ataca inimigos em desvantagem ou desarmados, e luta em nome de Blator. Vence a justa e o Torneio.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Guerreiro",
+    "Deus": "Blator",
+    "Onde está": "Anganom, competidor do Torneio",
+    "Segredo": "Depois da Lua Negra entrega aos heróis a estatueta de Blator, o prêmio, se estes não a tiverem",
+    "Nota": "Usa a ficha da página 64, a mesma de Filemom Arlatus"
+   },
+   "paginas": [
+    36,
+    46,
+    55
+   ]
+  },
+  {
+   "nome": "Turak",
+   "tipo": "personagem",
+   "resumo": "Caçador de Anganom que, há dois anos, levou o prefeito à descoberta de uma estranha construção nas montanhas. Pouco depois suas cabras foram mortas por um animal e sua família foi encontrada morta.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Caçador",
+    "Segredo": "Seduzido por Mocna sob o nome de Ancom com a promessa de se transformar em lobo, sacrificou a esposa e o filho ao demônio, e foi o primeiro seguidor"
+   },
+   "paginas": [
+    30,
+    31,
+    58
+   ]
+  },
+  {
+   "nome": "Eterar",
+   "tipo": "personagem",
+   "resumo": "Bibliotecário e escrivão de Anganom, que assina a placa de biblioteca fechada. Registrou as crônicas da cidade até acompanhar o prefeito na caçada ao animal, três anos atrás.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Bibliotecário",
+    "Onde está": "Anganom"
+   },
+   "paginas": [
+    29,
+    31
+   ]
+  },
+  {
+   "nome": "Cristofem",
+   "tipo": "personagem",
+   "resumo": "Sábio fundador da Biblioteca de Anganom, de quem há um busto na entrada.",
+   "paginas": [
+    30
+   ]
+  },
+  {
+   "nome": "Jaret",
+   "tipo": "personagem",
+   "resumo": "Filho do capitão da guarda de Anganom que, caçando, viu abutres e encontrou os restos do filho de Turak.",
+   "paginas": [
+    31
+   ]
+  },
+  {
+   "nome": "Galieóus de Verrogar",
+   "tipo": "personagem",
+   "aliases": [
+    "Galieóus de Caleonir",
+    "Galieóus"
+   ],
+   "resumo": "Nome dado por um homem misterioso de enorme cabeleira branca na taverna de Anganom, que diz aos heróis que procurem Galieóus em Trevas, no coração do mal. No epílogo o mesmo nome aparece como Galieóus de Caleonir, em Plana.",
+   "campos": {
+    "Segredo": "Sem significado imediato na aventura; é gancho de mistério para o Mestre",
+    "Nota": "Inconsistência no texto: \"de Verrogar\" na página 20 e \"de Caleonir, em Plana\" na página 51"
+   },
+   "paginas": [
+    20,
+    51
+   ]
+  },
+  {
+   "nome": "Durandaus de Litória",
+   "tipo": "personagem",
+   "aliases": [
+    "Visconde de Litória"
+   ],
+   "resumo": "Visconde de Litória, que assina a carta de apresentação de Bantor Cicatriz e indicou uma missão a um nobre de Leon ao final de \"A Fronteira\".",
+   "campos": {
+    "Cargo": "Visconde de Litória"
+   },
+   "paginas": [
+    5,
+    60
+   ]
+  },
+  {
+   "nome": "Altusim",
+   "tipo": "personagem",
+   "resumo": "Sacerdote autor de \"História do Mundo\", livro que Taurkam tem em seu escritório.",
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Ardas Mone",
+   "tipo": "personagem",
+   "resumo": "Pequenino autor de \"Cultos de Tagmar\", livro que Taurkam tem em seu escritório.",
+   "campos": {
+    "Raça": "Pequenino"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Alexander Montis",
+   "tipo": "personagem",
+   "resumo": "Sábio autor de \"Mitos e Monstros\", livro de lendas de Tagmar no escritório de Taurkam.",
+   "paginas": [
+    40
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Iauranc",
+   "para": "Goranca",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Goranca",
+   "para": "Iauranc",
+   "tipo": "disfarcado_como"
+  },
+  {
+   "de": "Iauranc",
+   "para": "Solar de Pedra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Goranca",
+   "para": "Caverna de Goranca",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Iauranc",
+   "para": "Leon",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Goranca",
+   "para": "Lena",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Bantor Cicatriz",
+   "para": "Durandaus de Litória",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Alexis",
+   "para": "Iauranc",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lakim",
+   "para": "Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lakim",
+   "para": "Ancom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Taurkam",
+   "para": "Anganom",
+   "tipo": "governa"
+  },
+  {
+   "de": "Taurkam",
+   "para": "Ancom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Taurkam",
+   "para": "Mansão de Taurkam",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Sobrinha de Taurkam",
+   "para": "Taurkam",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Sobrinha de Taurkam",
+   "para": "Mansão de Taurkam",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Neldor",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Neldor",
+   "para": "Templo Sagrado de Cambu",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Fedrog",
+   "para": "Tessaldariano",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Fedrog",
+   "para": "Garaijobal",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Fedrog",
+   "para": "Ancom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Fedrog",
+   "para": "Taurkam",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Fedrog",
+   "para": "Hinnibar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Filemom Arlatus",
+   "para": "Selimon",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Filemom Arlatus",
+   "para": "Calco",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Filemom Arlatus",
+   "para": "Exército dos Zumbis",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Mendagor Hirandi",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Mendagor Hirandi",
+   "para": "Ordem de Crisagom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Bramur",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Bramur",
+   "para": "Equipe de Bramur",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Bramur",
+   "para": "Rio Lágrima",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Iriana",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Iriana",
+   "para": "Guerreiras do Muro",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Iriana",
+   "para": "Muro",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Chatarr",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Chatarr",
+   "para": "Ludgrim",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Turak",
+   "para": "Ancom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Eterar",
+   "para": "Biblioteca de Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cristofem",
+   "para": "Biblioteca de Anganom",
+   "tipo": "criou"
+  },
+  {
+   "de": "Galieóus de Verrogar",
+   "para": "Verrogar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Altusim",
+   "para": "História do Mundo",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ardas Mone",
+   "para": "Cultos de Tagmar",
+   "tipo": "criou"
+  },
+  {
+   "de": "Alexander Montis",
+   "para": "Mitos e Monstros",
+   "tipo": "criou"
+  },
+  {
+   "de": "Durandaus de Litória",
+   "para": "Litória",
+   "tipo": "governa"
+  },
+  {
+   "de": "Alexis",
+   "para": "Grupo de Alexis",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Iauranc",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Goranca",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Bantor Cicatriz",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Alexis",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Lakim",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Taurkam",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Sobrinha de Taurkam",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Neldor",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Fedrog",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Filemom Arlatus",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Mendagor Hirandi",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Bramur",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Iriana",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Chatarr",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Turak",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Eterar",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Cristofem",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Jaret",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Galieóus de Verrogar",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Durandaus de Litória",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Altusim",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ardas Mone",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Alexander Montis",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  }
+ ]
+}

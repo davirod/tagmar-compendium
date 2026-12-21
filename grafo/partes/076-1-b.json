@@ -1,0 +1,448 @@
+{
+ "livro": "076",
+ "paginas": [
+  16,
+  27
+ ],
+ "entidades": [
+  {
+   "nome": "Tarefas Aperfeiçoadas",
+   "tipo": "regra",
+   "aliases": [
+    "Tarefa Aperfeiçoada",
+    "Aquisição de Tarefas aperfeiçoadas"
+   ],
+   "resumo": "Cada habilidade tem muitos usos possíveis, representados como tarefas, que o mestre identifica durante a narrativa. Com a evolução, o personagem ganha o direito de aperfeiçoar tarefas específicas: uma tarefa aperfeiçoada a cada 5 níveis totais na habilidade. Tentativas de tarefa aperfeiçoada recebem um grau a mais no resultado final, até o máximo de muito difícil.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "A cada 5 níveis totais na habilidade, escolha uma tarefa aperfeiçoada da lista da habilidade. A tentativa recebe +1 grau no resultado final (máximo muito difícil), somado a qualquer outro bônus de aperfeiçoamento. Só se aproveita uma tarefa aperfeiçoada por vez, mesmo que várias se apliquem à situação.",
+    "Valores": "Listas por habilidade: Ações Furtivas: misturar-se à multidão; andar em silêncio; falar discretamente; seguir; ocultar objetos; esconder-se nas sombras; esconder-se atrás de objetos; despistar examinador. Acrobacias: andar sobre cordas; saltos mortais; cair em pé; equilibrar-se em pisos escorregadios; mudar de posição rapidamente; equilibrar-se em plataforma estreita; escorregar com direção; piruetas apoiando-se com as mãos. Agricultura: prever o clima; reconhecer frutas, legumes e vegetais; identificar pragas; melhorar produção; encontrar água subterrânea; operar moinhos, arados e equipamentos rurais; espalhar pragas; racionar suprimentos. Aplicar Esforço: salto em distância; salto em altura; levantar peso; sustentar peso; segurar a respiração; quebrar ou esmagar; arrastar ou puxar; arrombar portas. Arte: criar arte; identificar arte; criar opiniões; mudar opiniões; impressionar com arte; distrair com arte; trabalhar com materiais improvisados; alterar ou restaurar arte. Carpintaria: construir embarcações, armas, estruturas; reparar objetos e estruturas; trabalhar com materiais improvisados; reconhecer madeiras; recuperar flechas; expulsar e prevenir pragas de madeira. Códigos: escrever em código; criar chave; decifrar chave de código antigo; alterar chave sem alterar complexidade; transferir mensagem codificada; deduzir autores de uma chave; reconhecer erro de decifração; aperfeiçoar chave. Corrida: com obstáculos; em linha reta; em terreno acidentado; em multidões; em locais apertados; em ladeiras; contracorrente; com baixa visibilidade. Destravar Fechaduras: destrancar cofres, cadeados, fechaduras; trabalhar com ferramentas improvisadas; sob tensão; trancar cofres, cadeados, fechaduras; em posição desconfortável. Empatia: seduzir a curto e a longo prazo; desconfiar de mentiras; transmitir as próprias emoções; entender sentimentos; familiarizar-se com estranhos; exibir próprios atributos; dizer o que se quer ouvir. Enganação: maquiagem; máscaras; falsificar documentos; reconhecer falsificação; mentira deslavada; falsificar objetos; arremedo; imitar animais. Engenharia: projetar muralhas, máquinas de guerra, pontes, edificações; encontrar falhas em projetos; encontrar pontos fracos de estruturas; sabotar máquina de guerra; projetar demolição. Escalar Superfícies: correr na vertical; muralhas; árvores; escalar rápido; escalar sem ferramentas; ferir-se e continuar; auxiliar escalada; planejar escalada. Escapar: livrar-se de cordas, animais, mãos/braços, tentáculos; espremer-se; escapar ou morrer; tentar de novo; escapar com tempo de sobra. Escrita: ler linguagens antigas; ler escritas ruins; reconhecer alfabeto; traduzir e transcrever; disfarçar a própria escrita; reconhecer escrita; criar alfabetos; ensinar a escrever. Etiqueta: realeza; comerciantes; clericato; plebe; histórias de clãs; heráldica; festas; ambientar-se. Extrair Informação: provocar sofrimento físico ou psicológico; assustar; confundir; induzir contradições; manter vivo; interrogatório amigável; impor dano psicológico permanente. Furtar Objetos: pegar objetos de cintos; plantar objetos em trajes; furtar na multidão; furtar objetos vigiados; trocar objetos de lugar; roubar e correr; furtar de vítimas distraídas; colocar objetos em locais visíveis discretamente. Jogatina: bom em jogos de carta; bom em jogos de tabuleiro; trapacear; deduzir probabilidades; procurar trapaceiro; preparar conjunto de jogo para trapaça; blefar; aumentar apostas. Lidar com Animais: lidar com grupos; treinar animais; animais gigantes; criaturas místicas; acalmar os ânimos; tratar animais; animais de fazenda; distrair criatura. Liderança: comandar soldados; comandar conscritos; inspirar confiança; inspirar medo; discursar para multidões; conquistar pequenos grupos; manter moral alta; transmitir mensagens entre comandados. Línguas: falar bonito; compreender conversa; disfarçar sotaque; ler lábios; reconhecer idiomas; reconhecer sotaques; falar um dialeto; traduzir simultaneamente. Malabarismo: mágico de circo; malabarista de circo; pegar objetos arremessados; impressionar com armas leves, médias ou pesadas; malabarismo com cordas, correntes e chicotes; manipular objetos com os pés. Manusear Armadilhas: detectar; desarmar; trabalhar sob pressão; construir armadilhas simples ou complexas; inventar; sabotar; modificar armadilha. Medicina: diagnosticar; estabilizar; tratar doenças; encontrar plantas medicinais; preparar remédios; tratar sob condições não ideais; procedimentos cirúrgicos. Misticismo: preparar misturas alquímicas; destilar misturas; reconhecer vestígios de magias; magias arcanas não infernais; magias divinas; magias arcanas infernais; identificar criatura mágica; reconhecer item arcano. Montar Animais: montar animal indomado; criatura exótica; saltar com a montaria; controlar montaria assustada; correr com a montaria; desmontar; conduzir montado e sem rédeas; conduzir várias criaturas com rédeas. Natação: contra e a favor da correnteza; mergulhar; tentar novamente; nadar em ondas; desviar de pedras; nadar por muito tempo; nadar para a superfície. Náutica: operar pequena embarcação; comandar tripulação; manter rota; mapear rota; abordar embarcação; posicionar para combate a distância; cruzar tempestades; navegar a velocidade máxima. Navegação: orientar-se pelas estrelas; mapear e ler mapas; orientar-se no subterrâneo; pontos de referência em terra e no mar; percorrer labirintos; confiar nos instintos; reconhecer erros de cartografia. Negociação: mercadorias baratas; pinturas e esculturas; armas e armaduras; pedras preciosas; joias; somas vultosas; extorquir; escambo. Operação de Cerco: operar e coordenar máquinas de guerra; desestabilizar moral; atravessar cerco; atravessar defesas; interceptar suprimentos; planejar cerco; sobreviver cercado. Persuasão: arremedo; atuação séria; atuação cômica; convencer; ameaçar; humilhar; prolongar discussões; provocar. Religião: cerimônias e rituais sagrados e profanos; reconhecer itens sagrados e profanos; símbolos; doutrinas; ordens sagradas; cultos profanos. Sabedoria: histórias; geografia; heróis; clãs; ameaças locais; lendas; comportamento social; símbolos. Seguir Trilhas: ocultar trilha; rastrear odor; perseguir montarias; perseguir humanoides; encontrar rastros; terrenos e climas ruins; perseguir na cidade. Sensitividade: pressentir karma arcano não infernal, divino e infernal; sentir auras alteradas; sentir auras em objetos; pressentir o perigo; pressentir maldade. Sobrevivência: encontrar abrigo; encontrar ervas comestíveis; caçar; pescar; preparar bebidas e alimentos; reconhecer o perigo; alimentar dezenas de pessoas. Trabalho em Metal: ferramentas improvisadas; consertar armas e armaduras; construir armas e armaduras; melhorar armas e armaduras; cunhar moedas; ferreiro. Trabalhos Manuais: alfaiate; tecelão; sapateiro/curtidor; chapeleiro; cabeleireiro; ferramentas improvisadas; construir, reparar e melhorar armaduras. Usar os Sentidos: perceber armadilhas; encontrar passagens secretas; discriminar odores e sabores; ouvir através do sólido; manter guarda; reconhecer ao tato; reconhecer sons; enxergar na penumbra. Venefício: aplicar veneno em arma; fabricar veneno; preparar antídotos; fabricar droga; disfarçar veneno em bebida ou alimento; coletar ingredientes."
+   },
+   "paginas": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "nome": "Saltar",
+   "tipo": "regra",
+   "aliases": [
+    "Salto",
+    "Tabela de comprimento e altura de saltos"
+   ],
+   "resumo": "Para saltar o personagem precisa ter Velocidade Base restante na rodada suficiente para cobrir toda a distância. O comprimento e a altura do salto dependem da Força, por tabela, assumindo pelo menos 3 metros de corrida; sem essa corrida os valores caem à metade. A habilidade Aplicar Esforço pode melhorar altura e comprimento.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "Gaste Velocidade Base igual à distância do salto. Consulte a tabela pela Força. Sem 3 m de corrida (ou saltando parado) reduza os valores à metade. A altura é o quanto o personagem se afasta do chão sem teste, e também o quanto mais alto alcança com as mãos. Aplicar Esforço melhora o salto.",
+    "Valores": "Força -2 a 6, comprimento (m) / altura (m): -2: 1 / 0,1; -1: 1,4 / 0,2; 0: 1,8 / 0,3; 1: 2,2 / 0,5; 2: 2,6 / 0,7; 3: 3 / 0,9; 4: 3,5 / 1,1; 5: 4 / 1,3; 6: 4,5 / 1,5.",
+    "Nota": "Tabela embaralhada na conversão; a ordem dos valores foi reconstruída em sequência crescente de Força."
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Segurando a Respiração",
+   "tipo": "regra",
+   "aliases": [
+    "Segurar a Respiração",
+    "asfixia",
+    "afogamento"
+   ],
+   "resumo": "Tarefa regida pelo atributo Físico: o personagem fica sem respirar por 4 + Físico rodadas enquanto faz outras atividades, ou o triplo disso se estiver imóvel e concentrado. Passado o tempo, passa a respirar o que houver no ambiente e fica asfixiado (afogando ou sufocando).",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "Duração: 4 + Físico rodadas (ativo); multiplicada por 3 se imóvel e concentrado (ex.: Físico 0 = 4 rodadas lutando ou 12 imóvel). Aplicar Esforço pode estender. Ao acabar o tempo, condição asfixiado: age por 2 rodadas com +1 grau de dificuldade em todos os testes; depois fica incapacitado com -11 de EF e sofre 1 ponto de dano máximo a cada (Físico+1) rodadas até morrer aos -16. Resgate: Medicina leva 2 rodadas e um sucesso médio faz respirar e expelir o líquido; ou, ao ser levado além de -15 de EF, sucesso muito difícil em Físico permite respirar espontaneamente. Venenos não são extraídos assim. O resgatado fica estável com a EF que tinha antes ou 1 de EF, o que for menor.",
+    "Valores": "Sem respirar: 4 + Físico rodadas; imóvel: x3. Asfixiado: 2 rodadas ativo, depois EF -11 e 1 dano a cada Físico+1 rodadas, morte aos -16."
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Levantar, Puxar, Sustentar e Carregar Peso",
+   "tipo": "regra",
+   "aliases": [
+    "Levantar Peso",
+    "Carregar Peso",
+    "Valores absolutos",
+    "Valores relativos",
+    "Sustentar Peso"
+   ],
+   "resumo": "Regras para esforço muscular: erguer, empurrar, puxar, sustentar e carregar. Há dois métodos: valores absolutos, comparando o peso com a tabela de Força e exigindo testes de Aplicar Esforço quando o peso passa da faixa do personagem; e valores relativos, uma alternativa sem tabelas em que o mestre fixa uma dificuldade por tarefa e a Força ajusta a dificuldade.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "ABSOLUTOS: o peso da tabela de Força (até a cintura, duas mãos) é erguido, puxado, empurrado ou sustentado sem teste. Com uma só mão, Força -1. Erguer uma faixa acima: sucesso difícil em Aplicar Esforço; até acima da cabeça vale só metade do valor da tabela; 2 ou mais faixas acima é impossível. Empurrar ou puxar: 1 faixa acima exige sucesso médio, 2 faixas muito difícil, 3 ou mais é impossível. Sustentar uma faixa acima: teste médio por rodada; sucesso muito difícil sustenta até 2 faixas acima. Em grupo: divida o peso pelo número de participantes; a VB de todos cai à metade da menor VB do grupo. VALORES RELATIVOS: o personagem sustenta o próprio peso com os braços por (Força) rodadas sem teste (mínimo 0), com 1 ponto a menos de força se usar uma mão; depois é preciso sucesso fácil de Aplicar Esforço por rodada. Erguer-se com os braços exige sucesso médio; uma mão aumenta a dificuldade em um grau. O mestre fixa a dificuldade em termos de força necessária; cada diferença de força em relação à padrão aumenta ou diminui um nível de dificuldade. Ajudantes: cada um colabora com metade de sua Força arredondada para cima; três com força 0 somam 1, seis com -1 ou doze com -2.",
+    "Valores": "Exemplo: Corbak, Força 3, ergue 340 kg; com uma mão (Força 2) sustenta 190 kg e ergue até 85 kg acima da cintura (190 ÷ 2)."
+   },
+   "paginas": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "nome": "Tipos de Efeitos e Danos",
+   "tipo": "regra",
+   "aliases": [
+    "tipos de dano",
+    "dano comum",
+    "dano mágico"
+   ],
+   "resumo": "Nem todo efeito se manifesta da mesma forma; os efeitos e danos têm tipos que representam resultados diferentes (uma faca e um martelo, por exemplo). O dano pode ainda ser comum ou mágico. O tipo de dano de uma arma vem do seu grupo de armas, o de uma magia vem de seu efeito, e o mestre define o tipo quando a ação não o especifica.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Tipos: esmagamento, corte, perfuração, asfixia, exaustão, queimadura, frio, elétrico, corrosão, psíquico e Karma. Natureza: comum ou mágico. Espada = comum de corte; bola de fogo = mágico de queimadura; afogamento = comum de asfixia; o tipo Karma só causa dano mágico; arma mágica causa dano mágico."
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Danificando Objetos",
+   "tipo": "regra",
+   "aliases": [
+    "Danificar Objetos"
+   ],
+   "resumo": "Regra para quebrar portas, espadas, janelas ou cortar cordas e árvores. A resistência de um objeto não é medida em EF ou EH, mas em um total de pontos de porcentagem atribuído pelo mestre. Cada tentativa precisa alcançar uma dificuldade mínima para somar seus pontos, e os testes se repetem em intervalo definido pelo mestre.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "Teste com o total no grupo de armas (arma), com Aplicar Esforço (mãos nuas) ou com o total na magia. Cada tentativa soma a porcentagem do resultado da tabela de resolução, só se atingir a dificuldade mínima; o objeto cede ao somar a resistência total. Durante a tentativa o personagem só pode falar; se interrompido antes do teste, recomeça a contagem. Normalmente técnicas de combate não valem, salvo exceções razoáveis (Mira para cortar corda com flecha, sucesso muito difícil). A categoria da arma pode alterar a dificuldade mínima e o intervalo, não a resistência total.",
+    "Valores": "Resultados por cor: branco rotineiro 0%, amarelo fácil 25%, laranja médio 50%, azul muito difícil 100%. Exemplos: corda 0% de resistência (ferramenta sem lâmina exige resultado azul, faca exige branco); porta forte 250%; porta comum de madeira 150%. Corbak com machado: 50% + 0% + 25% + 100% = 175% em 4 rodadas."
+   },
+   "paginas": [
+    21,
+    22
+   ]
+  },
+  {
+   "nome": "Imobilização",
+   "tipo": "regra",
+   "aliases": [
+    "Agarrar",
+    "imobilizar"
+   ],
+   "resumo": "Regra para agarrar e imobilizar o adversário. O atacante, com as duas mãos livres, deve atingir a EF ou 100% da EH do alvo com combate desarmado; não causa dano, e a vítima faz imediatamente um teste de escapar para evitar ser agarrada. Imobilizada, a vítima não faz magias, tem VB 0, só ataca quem a agarra e fica sujeita a ataque oportuno.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "Iniciar: duas mãos livres e ataque desarmado que atinja EF ou 100% da EH; Faca e Manopla são exceções (permitem iniciar armado). Vítima testa escapar com dificuldade igual ou maior que a do atacante; falhando, ocupam o mesmo espaço no grid. Imobilizada: sem magias nem habilidades de movimentação livre, sem armas médias ou pesadas, só ataca o imobilizador, VB 0, pode usar EH contra dano de outros, e sofre ataque oportuno corpo a corpo. Escapar: no início de cada turno, jogada na tabela de testes de resistência com força de ataque = nível de combate desarmado do oponente e defesa = nível em Escapar, Força ou Agilidade. O imobilizador pode causar dano desarmado a cada rodada com +25% ao dano; falha crítica encerra a imobilização. Ou pode sufocar: a vítima fica ativa [Físico] rodadas (mínimo 0) antes de sufocar, conforme Segurando a Respiração."
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Interação Social",
+   "tipo": "regra",
+   "aliases": [
+    "interações sociais"
+   ],
+   "resumo": "Regras para os momentos em que o resultado da interação entre personagens dos jogadores e personagens do mestre é incerto. O atributo determinante é o Carisma e o grupo de habilidades principal é Influência. A seção cobre Primeira Impressão, modificadores, Impressão Duradoura e Embates Sociais.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "A interpretação dos participantes deve ser preferida; os testes são usados quando o desfecho é incerto. Atributo: Carisma. Habilidades: grupo Influência."
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Primeira Impressão",
+   "tipo": "regra",
+   "aliases": [
+    "teste de primeira impressão"
+   ],
+   "resumo": "Teste de Carisma feito sempre que um personagem chega a um local onde não é conhecido ou onde sua presença quebra o status quo. A cor obtida na tabela de resolução define a reação dos presentes e aplica bônus ou penalidades às tarefas de influência. O mestre pode testar uma vez por grupo, com o Carisma do porta-voz. Afeta só quem não conhece ou pouco conhece o personagem; personagens ocultos testam só ao se revelar.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "Rola-se Carisma; o resultado vale até o personagem ter chance de mudar a impressão (segundos a anos). Não afeta amigos, aliados, inimigos nem relações de longa data. Simula a reação de PdMs; os PJs reagem conforme a interpretação dos jogadores.",
+    "Valores": "Verde / Terrível: todas as tarefas de influência com +2 níveis de dificuldade (possível violência). Branco / Péssimo: +1 nível de dificuldade (insultos). Amarelo / Desconfortável: -4 colunas de resolução. Laranja / Neutro: sem modificadores. Vermelho / Bom: +4 colunas de resolução. Azul / Excelente: -1 nível de dificuldade. Cinza / Perfeito: -2 níveis de dificuldade."
+   },
+   "paginas": [
+    23,
+    24
+   ]
+  },
+  {
+   "nome": "Modificadores Estabelecidos",
+   "tipo": "regra",
+   "aliases": [
+    "modificadores estabelecidos de primeira impressão"
+   ],
+   "resumo": "Modificadores de primeira impressão ligados a uma característica própria do personagem reconhecida pelos presentes. Afetam diretamente o grau do resultado, eliminando as cores das pontas da tabela. Somam-se bônus e penalidades, limitando o total a -1 ou +1 grau, e esse grau pode acumular com os modificadores de situação.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Tipos": [
+     "Fama",
+     "Cultura"
+    ],
+    "Como funciona": "Fama: onde as ações do grupo já foram sentidas, o resultado pode subir ou descer um nível. Cultura: costumes do povo ou comunidade levam a aceitar mais ou menos um estranho (cidade isolada rude; comunidade de pequeninos receptiva). Total limitado a ±1 grau."
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Modificadores de Situação",
+   "tipo": "regra",
+   "aliases": [
+    "modificadores de situação de primeira impressão"
+   ],
+   "resumo": "Modificadores de primeira impressão ligados a uma situação transitória, que poderia ser outra com acontecimentos ou escolhas diferentes. Cada um dá bônus ou penalidade de 4 colunas de resolução ao teste de Carisma.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Tipos": [
+     "Anúncio",
+     "Aparência",
+     "Sotaque",
+     "Momento",
+     "Fé",
+     "Ação"
+    ],
+    "Como funciona": "Anúncio: personagem bem anunciado (não vale auto anúncio) pode ter bônus ou penalidade conforme a influência do anunciante. Aparência: relativa ao ambiente; o mestre julga se combina. Sotaque: em geral atrapalha, mas pode ajudar (sotaque verrogari em Dantsem é ruim; planense numa negociação comercial é bom). Momento: chegar na hora certa ou errada (festa, praga). Fé: símbolo sagrado à mostra ou influência sobre igreja bem vista ajudam; suspeita de descrença dá a maior penalidade. Ação: o que faziam ao entrar (descoberto se escondendo piora; frase de efeito agrada).",
+    "Valores": "±4 colunas de resolução por modificador.",
+    "Exemplo": "Corbak, Sam (elfa barda, Carisma 3), e Iar (anão sacerdote de Blator) entram numa taverna de Aberdim, ocupada por Verrogar: cultura -1 grau; aparência +4, fé +4, momento -4; Sam testa na coluna 16 (4x3 + 4), tira vermelho, reduzido a laranja."
+   },
+   "paginas": [
+    24,
+    25
+   ]
+  },
+  {
+   "nome": "Impressão Duradoura",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Regra para relações que se prolongam. Usa a mesma escala de cores da Primeira Impressão (Verde terrível, Branco péssimo, Amarelo desconfortável, Laranja neutro, Vermelho bom, Azul excelente, Cinza perfeito). A cada semana, ou outro intervalo do mestre, a relação se desloca em direção ao neutro, alterada apenas pelos modificadores estabelecidos avaliados individualmente.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "A cada intervalo o mestre pede um teste difícil de Carisma; com sucesso o jogador pode optar por não deslocar a impressão até o próximo teste. Ex.: modificadores estabelecidos de -1 grau fazem a escala tender a Desconfortável."
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Embates Sociais",
+   "tipo": "regra",
+   "aliases": [
+    "Embate Social"
+   ],
+   "resumo": "Duelo de habilidades entre pelo menos dois personagens que decide quem terá influência determinante sobre um grupo de pessoas; usa as regras de tentativas repetidas e não exige presença no mesmo local. Define-se o prêmio, os termos (habilidade e tempo por tentativa) e a dificuldade base; quem falha sobe um grau de dificuldade e quem passa de muito difícil é derrotado.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "1) Mestre e jogadores definem o prêmio. 2) O mestre define os termos: habilidade e tempo por tentativa. 3) Dificuldade base (recomendado médio ou no máximo difícil). 4) Ajustes pelas impressões de cada personagem dão a dificuldade inicial; se a dificuldade de alguém sair da escala (abaixo de rotineiro ou acima de muito difícil) o excedente se aplica aos outros participantes. 5) Todos testam; quem falha tem +1 grau de dificuldade no teste seguinte. 6) O embate termina quando todos, menos o(s) vencedor(es), passam de muito difícil. Empate: vence quem tem maior nível na habilidade (especialização conta como +5); persistindo, novas rodadas.",
+    "Exemplo": "Silvar, Fiam e Monar, cavaleiros Azanti, disputam a jovem Meliz com testes de Empatia semanais; Silvar vence por Empatia 10 contra 5 de Fiam, após seis semanas."
+   },
+   "paginas": [
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "nome": "Aplicar Esforço",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Habilidade usada em feitos de força, como erguer, sustentar, empurrar, puxar, quebrar, saltar e segurar a respiração por mais tempo.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Escapar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Habilidade usada para se livrar de cordas, mãos e imobilizações.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Medicina",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Habilidade de tratamento: diagnosticar, estabilizar, tratar doenças e ferimentos. Também reanima asfixiados.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Empatia",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Habilidade social usada, por exemplo, em embates sociais de sedução e cortejo.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Influência",
+   "tipo": "regra",
+   "aliases": [
+    "grupo Influência"
+   ],
+   "resumo": "Grupo de habilidades sociais, o principal nas regras de interação social.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Aberdim",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade citada no exemplo de primeira impressão como ocupada por Verrogar, na região dos montes Solomor, alcançada desde Dantsem.",
+   "campos": {},
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade citada no exemplo, cujo sacerdote anão (Iar) é bem visto entre soldados.",
+   "campos": {},
+   "paginas": [
+    25
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Saltar",
+   "para": "Força",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Saltar",
+   "para": "Aplicar Esforço",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Segurando a Respiração",
+   "para": "Físico",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Segurando a Respiração",
+   "para": "Medicina",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Segurando a Respiração",
+   "para": "Aplicar Esforço",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Levantar, Puxar, Sustentar e Carregar Peso",
+   "para": "Força",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Levantar, Puxar, Sustentar e Carregar Peso",
+   "para": "Aplicar Esforço",
+   "tipo": "usa"
+  },
+  {
+   "de": "Danificando Objetos",
+   "para": "Aplicar Esforço",
+   "tipo": "usa"
+  },
+  {
+   "de": "Imobilização",
+   "para": "Escapar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Imobilização",
+   "para": "Segurando a Respiração",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Primeira Impressão",
+   "para": "Interação Social",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Modificadores Estabelecidos",
+   "para": "Primeira Impressão",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Modificadores de Situação",
+   "para": "Primeira Impressão",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Impressão Duradoura",
+   "para": "Interação Social",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Embates Sociais",
+   "para": "Interação Social",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Interação Social",
+   "para": "Carisma",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Interação Social",
+   "para": "Influência",
+   "tipo": "usa"
+  },
+  {
+   "de": "Embates Sociais",
+   "para": "Empatia",
+   "tipo": "usa"
+  },
+  {
+   "de": "Tarefas Aperfeiçoadas",
+   "para": "Aplicar Esforço",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Aberdim",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Modificadores de Situação",
+   "para": "Verrogar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Modificadores de Situação",
+   "para": "Dantsem",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Modificadores de Situação",
+   "para": "Blator",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Embates Sociais",
+   "para": "Azanti",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+  "livro": "021",
+  "paginas": [323, 329],
+  "entidades": [
+    {
+      "nome": "Pazuzu",
+      "tipo": "criatura",
+      "aliases": ["Pazuzus"],
+      "resumo": "Criatura de corpo humano com cabeça de leão (ou leoa), garras no lugar de pés, dois pares de asas brancas, cauda de escorpião e corpo coberto de escamas cor de terra, com juba dourada. Foi criada por magia transmutadora para servir ao imperador, mas se rebelou causando grande carnificina no Império; perseguida pelos exércitos, fugiu das cidades e passou a atacar vilas, caravanas e viajantes solitários. O Império Aktar considera rebelde qualquer pazuzu que não o sirva. Carnívoros, às vezes se aliam por conveniência aos sorpions nas caçadas a humanos.",
+      "campos": {
+        "Categoria": "Raças Selvagens",
+        "Aparência": "Corpo humano com cabeça de leão, garras nos pés, dois pares de asas brancas, cauda de escorpião, escamas e juba dourada",
+        "Comportamento": "Atacam em grupos de 2 a 6, de surpresa e à noite; olfato e visão muito apurados; cada bando tem um líder que é também xamã; erguem vítimas de menos de 150 kg e as soltam do alto; seu avistamento sobre lavouras é mau agouro",
+        "Organização": "Grupo Pequeno",
+        "Habitat": "Montanhas, estepes e desertos",
+        "Estágio": "Comum 8; Líder 10",
+        "Energia física (EF)": "Comum 40; Líder 39",
+        "Energia heroica (EH)": "Comum 72; Líder 90",
+        "Defesa": "Comum M4; Líder M3",
+        "Ataques": "Garras, Picada; Lança leve (comum), Maça de Armas (líder)",
+        "Habilidades": "Comum: Ações Furtivas(16), Seguir Trilhas(16), Usar os Sentidos(11) / Esquiva(12), Imprevisibilidade(12), Prender(Muito Difícil); Líder: Ações Furtivas(16), Usar os Sentidos(15) / Esquiva(13), Imprevisibilidade(16), Prender(Muito Difícil)",
+        "Magias e poderes especiais": "Veneno paralisante tipo IV na picada (resistência física força 9, depois força 5; paralisia por 30 minutos; -7 em todas as colunas por 12 horas); Covardia 5; Medo 6. Líder: também Controle Climático 9, Aeromanipulação 10, Aeroataque 10, Manipulação de Luz 8, Recuperação Física 9, Curas Físicas 9, Curas Espirituais 10, Relâmpago 10",
+        "Peso e altura": "Comum 365 Kg / 1,5 a 1,7 m / envergadura 7,5 a 9,5 m; Líder 360 Kg",
+        "Atributos": "Comum: INT(0), AUR(4), CAR(-1), FOR(5), FIS(2), AGI(4), PER(4); Líder: INT(2), AUR(6), CAR(2), FOR(4), FIS(2), AGI(3), PER(6)",
+        "Pontos fortes": ["Voam (60 voando, 30 em terra)", "Armadura natural de escamas", "Veneno paralisante", "Agarram e erguem vítimas"],
+        "Pontos fracos": "Perseguidos pelo Império Aktar e pelos humanos; velocidade de voo cai 10 a cada 50 kg carregados; o veneno é neutralizado por antídoto tipo IV ou pelo milagre Recuperação Física 6",
+        "Variantes": ["Pazuzu Comum (8)", "Pazuzu Líder (10)"]
+      },
+      "paginas": [323, 324]
+    },
+    {
+      "nome": "Sekbet",
+      "tipo": "criatura",
+      "aliases": ["Sekbete", "Sekbets", "Sekbetes"],
+      "resumo": "Criatura humanoide híbrida, meio-humana e meio-réptil, dos mangues: garras poderosas, cabeça reptiliana, pesada cauda de lagarto e olhos amarelos de pupila vertical. Maior e mais forte que os humanos, anda arqueada; a pele escamosa é verde-musgo nos machos, verde-clara nas fêmeas e vermelha nos sacerdotes. Excelentes nadadores, rastreadores e guerreiros, gostam de lutar e caçar. Ocupam templos e cidades abandonadas, como Mini-rum e Lui-rem, o que gerou a guerra com os Napóis. Desprezam as raças dos Reinos e têm aliança com os Elfos Sombrios da região da Ergoniana.",
+      "campos": {
+        "Categoria": "Raças Selvagens",
+        "Aparência": "Humanoide reptiliano com garras, cauda de lagarto e olhos amarelos de pupila vertical; mais de 2 m de altura sem a cauda, de corpos magros a massivos",
+        "Comportamento": "Intimidam inimigos só com o olhar; arrastam adversários para áreas alagadas; atacam de frente matando o mais fraco primeiro; usam armadilhas e emboscadas quando em menor número e atacam à noite; fiéis à palavra e sinceros; guerras entre tribos são comuns",
+        "Organização": "Grupo Médio ou Grande",
+        "Habitat": "Mangues",
+        "Estágio": "Filhote 1; Fêmea 4; Caçador 6; Rastreador 9; Guerreiro 10; Sacerdote 10; Mestre das Armas 13; Líder Tribal 15",
+        "Energia física (EF)": "Filhote 10; Fêmea 14(20); Caçador 23(26); Rastreador 18(22); Guerreiro 20(32); Sacerdote 14(21); Mestre das Armas 23(33); Líder Tribal 29(50)",
+        "Energia heroica (EH)": "Filhote 0; Fêmea 36; Caçador 60; Rastreador 90; Guerreiro 110; Sacerdote 90; Mestre das Armas 156; Líder Tribal 165",
+        "Defesa": "Filhote L0; Fêmea L0; Caçador L2; Rastreador P2; Guerreiro P3; Sacerdote M0; Mestre das Armas P4; Líder Tribal P5",
+        "Ataques": "Mordida, Garras, Cauda, Espada, Lança pesada, Montante, Machado de Guerra",
+        "Habilidades": "Guerreiro: Manusear Armadilhas(4), Natação(14), Negociação(1), Seguir Trilhas(4), Usar os Sentidos(11) / Intimidar(10); Líder Tribal: Liderança(15), Manusear Armadilhas(9), Natação(17), Negociação(10), Seguir Trilhas(12), Usar os Sentidos(19) / Ataque Oportuno(17), Intimidar(15) (demais papéis têm perfis próprios)",
+        "Magias e poderes especiais": "Quaisquer magias da lista básica de Rastreador: uma de nível 9, três de nível 7 e cinco de nível 3",
+        "Peso e altura": "Filhote 30 Kg; Fêmea 40 Kg / 2,2 m; Caçador 100 Kg / 2,2 m; Rastreador 60 Kg; Guerreiro 70 Kg; Sacerdote 42 Kg; Mestre das Armas 81 Kg; Líder Tribal 157 Kg / 2,2 m",
+        "Atributos": "Filhote: INT(0), AUR(0), CAR(0), FOR(-2), FIS(0), AGI(0), PER(2); Guerreiro: INT(0), AUR(0), CAR(0), FOR(5), FIS(4), AGI(3), PER(2); Líder Tribal: INT(0), AUR(0), CAR(0), FOR(5), FIS(4), AGI(5), PER(2)",
+        "Pontos fortes": ["Exímios nadadores que enxergam bem debaixo d'água (velocidade 20 nadando, 15 em terra)", "Olfato muito desenvolvido, farejam presas horas após os rastros sumirem", "Físico assustador"],
+        "Pontos fracos": "Conflitos internos e guerras entre tribos reduzem o proveito da aliança com os Elfos Sombrios",
+        "Variantes": ["Sekbete Filhote", "Sekbete Fêmea", "Sekbete Caçador", "Sekbete Rastreador", "Sekbete Guerreiro", "Sekbete Sacerdote", "Sekbete Mestre das Armas", "Sekbete Líder Tribal"]
+      },
+      "paginas": [325, 326, 327]
+    },
+    {
+      "nome": "Trol",
+      "tipo": "criatura",
+      "aliases": ["Trols"],
+      "resumo": "Humanoide de maxilares desproporcionais e olhos amarelos brilhantes, com sangue verde e mal cheiroso. Besta sanguinária de força igualada pela ferocidade e estupidez, vaga pelos campos matando e comendo qualquer coisa, inclusive ursos, orcos e aventureiros; os mais inteligentes viram salteadores. São solitários, nunca vistos em grupo de mais de seis a menos que forçados, lutam com porretes e não atacam pessoas ou grupos muito poderosos ou numerosos.",
+      "campos": {
+        "Categoria": "Raças Selvagens",
+        "Comportamento": "Solitários, raramente se agrupam; usam estratagemas simples",
+        "Organização": "Grupo Pequeno",
+        "Habitat": "Florestas, montanhas e Pântanos",
+        "Estágio": "Filhote 1; Fêmea 5; Comum 9; Líder 11",
+        "Energia física (EF)": "Filhote 20; Fêmea 34; Comum 35; Líder 41",
+        "Energia heroica (EH)": "Filhote 0; Fêmea 0; Comum 72; Líder 88",
+        "Defesa": "Filhote L0; Fêmea L0; Comum M0; Líder M0",
+        "Ataques": "Filhote: Mordida; Fêmea: Porrete; Comum: Porrete, Clava; Líder: Machado de Guerra (com uma mão)",
+        "Habilidades": "Comum: Ações Furtivas(3), Seguir Trilhas(5), Usar os Sentidos(6); Líder: Ataque Oportuno(13)",
+        "Peso e altura": "Filhote 100 Kg / 2,9 m; Fêmea 289 Kg / 3 m; Comum 306 Kg / 3,1 m; Líder 400 Kg / 3,2 m",
+        "Atributos": "Filhote: INT(-3), AUR(-1), CAR(-1), FOR(0), FIS(0), AGI(0), PER(0); Fêmea: INT(-2), AUR(0), CAR(-1), FOR(4), FIS(0), AGI(0), PER(0); Comum: INT(-2), AUR(-1), CAR(-1), FOR(5), FIS(1), AGI(0), PER(1); Líder: INT(-1), AUR(-1), CAR(-2), FOR(6), FIS(1), AGI(0), PER(2)",
+        "Pontos fortes": "Grande força e ferocidade",
+        "Pontos fracos": "Pouca inteligência; evitam alvos muito poderosos ou numerosos",
+        "Tesouro": "As comunidades possuem vários tesouros",
+        "Variantes": ["Trol Filhote (1)", "Trol Fêmea (5)", "Trol Comum (9)", "Trol Líder (11)"]
+      },
+      "paginas": [328]
+    },
+    {
+      "nome": "Trol das Sombras",
+      "tipo": "criatura",
+      "aliases": ["Trols das Sombras", "Trols das Sobras"],
+      "resumo": "Segundo as lendas, os Bankdis, ao preparar a invasão do sul de Tagmar, firmaram pacto demoníaco com uma grande tribo de Trols, que ganharam força e resistência sobrenaturais em troca de submissão aos demonistas, o que teria permitido à Seita tomar o sul no massacre da Fúria do Sul. A maldição os obrigava a um ritual de sangue anual para não virarem pedra. Com a queda da Seita foram caçados quando o Mais Sábio descobriu que viram pedra sob a luz do sol. Quase não há relatos hoje, mas o sumiço de crianças à noite faz temer seu retorno. Parecem Trols comuns.",
+      "campos": {
+        "Categoria": "Raças Selvagens",
+        "Comportamento": "Lutam com porretes e punhos, usam estratagemas simples e não atacam grupos obviamente muito poderosos ou numerosos",
+        "Organização": "Solitário",
+        "Habitat": "Qualquer",
+        "Estágio": "12",
+        "Energia física (EF)": "47",
+        "Energia heroica (EH)": "252",
+        "Defesa": "M2",
+        "Ataques": "Porrete, Punhos",
+        "Habilidades": "Ações Furtivas(11), Seguir Trilhas(12), Usar os Sentidos(12) / Ataque Oportuno(14)",
+        "Peso e altura": "400 Kg / 2,9 a 3,2 m",
+        "Atributos": "INT(0), AUR(-3), CAR(-2), FOR(8), FIS(7), AGI(2), PER(2)",
+        "Pontos fortes": "Força e resistência sobrenaturais, de origem mágica",
+        "Pontos fracos": ["Viram pedra se expostos à luz do sol", "Devem prestar um ritual de sangue uma vez por ano para não virar pedra"]
+      },
+      "paginas": [329]
+    },
+    {
+      "nome": "Sorpion",
+      "tipo": "criatura",
+      "aliases": ["Sorpions"],
+      "resumo": "Raça predadora, perseguida pelos humanos e que os inclui na dieta, que às vezes se alia por conveniência aos pazuzus nas caçadas aos humanos.",
+      "campos": {},
+      "paginas": [323]
+    },
+    {
+      "nome": "Império Aktar",
+      "tipo": "reino",
+      "aliases": ["Aktar"],
+      "resumo": "Império cujo imperador ordenou a criação dos pazuzus por magia transmutadora e que considera rebelde qualquer pazuzu que não o sirva.",
+      "campos": { "Governo": "Império" },
+      "paginas": [323]
+    },
+    {
+      "nome": "Mini-rum",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Um dos maiores templos ou cidades abandonadas ocupadas pelos Sekbets nos mangues, comandado por Sorek; sua ocupação é grande motivo da guerra Sekbet-Napól.",
+      "campos": { "Função": "Centro dos Sekbets" },
+      "paginas": [325]
+    },
+    {
+      "nome": "Lui-rem",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Um dos maiores templos ou cidades abandonadas ocupadas pelos Sekbets nos mangues, comandado por Faror; sua ocupação é grande motivo da guerra Sekbet-Napól.",
+      "campos": { "Função": "Centro dos Sekbets" },
+      "paginas": [325]
+    },
+    {
+      "nome": "Sorek",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Líder sekbet que comanda Mini-rum e goza de prestígio sem igual sobre as demais tribos.",
+      "campos": { "Raça": "Sekbet", "Cargo": "Comandante de Mini-rum", "Onde está": "Mini-rum" },
+      "paginas": [325]
+    },
+    {
+      "nome": "Faror",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Líder sekbet que comanda Lui-rem e goza de prestígio sem igual sobre as demais tribos.",
+      "campos": { "Raça": "Sekbet", "Cargo": "Comandante de Lui-rem", "Onde está": "Lui-rem" },
+      "paginas": [325]
+    },
+    {
+      "nome": "Elfos Sombrios",
+      "tipo": "povo",
+      "aliases": ["Elfo Sombrio", "Elfos Negros"],
+      "resumo": "Misteriosos elfos que habitam os vales da Ergoniana e se aliaram aos Sekbets: dão-lhes armas e armaduras de metal e auxílio mágico em troca de proteção armada de seus templos e salões secretos.",
+      "campos": { "Raça": "Elfo", "Onde vive": "Vales da Cadeia Ergoniana" },
+      "paginas": [326]
+    },
+    {
+      "nome": "Mais Sábio",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Sábio da época da guerra da Seita que descobriu que os Trols das Sombras viram pedra sob a luz do sol, o que permitiu caçá-los.",
+      "campos": {},
+      "paginas": [329]
+    },
+    {
+      "nome": "Fúria do Sul",
+      "tipo": "evento",
+      "aliases": ["grande massacre da Fúria do Sul"],
+      "resumo": "Grande massacre pelo qual a Seita Bankdi tomou o sul de Tagmar, ajudada, segundo as lendas, pela bênção sombria dos Trols das Sombras.",
+      "campos": { "Onde": "Sul de Tagmar" },
+      "paginas": [329]
+    }
+  ],
+  "relacoes": [
+    { "de": "Pazuzu", "para": "Raças Selvagens", "tipo": "tipo_de" },
+    { "de": "Sekbet", "para": "Raças Selvagens", "tipo": "tipo_de" },
+    { "de": "Trol", "para": "Raças Selvagens", "tipo": "tipo_de" },
+    { "de": "Trol das Sombras", "para": "Raças Selvagens", "tipo": "tipo_de" },
+    { "de": "Império Aktar", "para": "Pazuzu", "tipo": "criou" },
+    { "de": "Pazuzu", "para": "Império Aktar", "tipo": "inimigo_de" },
+    { "de": "Pazuzu", "para": "Sorpion", "tipo": "aliado_de" },
+    { "de": "Pazuzu", "para": "Humano", "tipo": "inimigo_de" },
+    { "de": "Sorpion", "para": "Humano", "tipo": "inimigo_de" },
+    { "de": "Sekbet", "para": "Mangues", "tipo": "habita" },
+    { "de": "Sekbet", "para": "Mini-rum", "tipo": "habita" },
+    { "de": "Sekbet", "para": "Lui-rem", "tipo": "habita" },
+    { "de": "Mini-rum", "para": "Mangues", "tipo": "fica_em" },
+    { "de": "Lui-rem", "para": "Mangues", "tipo": "fica_em" },
+    { "de": "Sorek", "para": "Mini-rum", "tipo": "governa" },
+    { "de": "Faror", "para": "Lui-rem", "tipo": "governa" },
+    { "de": "Sekbet", "para": "Napól", "tipo": "em_guerra_com" },
+    { "de": "Sekbet", "para": "Elfos Sombrios", "tipo": "aliado_de" },
+    { "de": "Elfos Sombrios", "para": "Cadeia Ergoniana", "tipo": "habita" },
+    { "de": "Elfos Sombrios", "para": "Elfo", "tipo": "parte_de" },
+    { "de": "Trol das Sombras", "para": "Trol", "tipo": "relacionado_a" },
+    { "de": "Trol das Sombras", "para": "Seita Bankdi", "tipo": "serve_a" },
+    { "de": "Trol das Sombras", "para": "Fúria do Sul", "tipo": "participou_de" },
+    { "de": "Seita Bankdi", "para": "Fúria do Sul", "tipo": "participou_de" },
+    { "de": "Mais Sábio", "para": "Trol das Sombras", "tipo": "inimigo_de" },
+    { "de": "Trol", "para": "Pântanos", "tipo": "habita" },
+    { "de": "Trol", "para": "Orco", "tipo": "aliado_de" },
+    { "de": "Ogro", "para": "Orco", "tipo": "aliado_de" }
+  ]
+}

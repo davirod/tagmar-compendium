@@ -1,0 +1,508 @@
+{
+ "livro": "012",
+ "paginas": [
+  27,
+  32
+ ],
+ "entidades": [
+  {
+   "nome": "Dírtan",
+   "tipo": "obra",
+   "aliases": [],
+   "resumo": "Conto de Alexandre Romero Inforzato narrado pelo bardo Silvus Vauno, que ouve numa taverna de Ludan a história do mago elfo Dírtan: uma expedição a ruínas misteriosas, quatro livros de magia elemental e o destino trágico de quatro arquimagos.",
+   "campos": {
+    "Autor": "Alexandre Romero Inforzato",
+    "Onde se passa": "Vilarejo de Ludan, extremo sudeste de Tagmar e um reino élfico no interior do continente",
+    "Sinopse": "Dírtan lidera expedição arqueológica e descobre um complexo subterrâneo protegido por armadilhas e murais. Após a morte de seus companheiros, foge com quatro livros de magia elemental. No reino élfico, o Conselho de Arquimagos estuda os tomos e quatro arquimagos, entre eles a irmã de Dírtan, adquirem poder elemental ao custo de efeitos colaterais: Fírien enlouquece, Grítias perde a mente, Ardras perde as emoções e Irianna se desfigura. Dírtan se exila e conta a história a Silvus.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    27,
+    32
+   ]
+  },
+  {
+   "nome": "Silvus Vauno",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Bardo e trovador natural de Saravossa, narrador do conto, que ouve a história de Dírtan em Ludan.",
+   "campos": {
+    "Profissão": "Bardo",
+    "Origem": "Saravossa",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Dírtan Galatór",
+   "tipo": "personagem",
+   "aliases": [
+    "Dírtan"
+   ],
+   "resumo": "Mago elfo de uma casa de arquimagos, especializado em artefatos e encantamentos. Liderou a expedição ao complexo subterrâneo e acabou membro do Conselho de Arquimagos antes de se exilar.",
+   "campos": {
+    "Raça": "Elfo",
+    "Profissão": "Mago de artefatos e encantamentos",
+    "Onde está": "Vilarejo de Ludan",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    27,
+    32
+   ]
+  },
+  {
+   "nome": "Castiana",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfa especialista em runas da expedição de Dírtan. Morre ao pegar o pacote de livros e seu pranto ecoa pelo complexo.",
+   "campos": {
+    "Raça": "Elfa",
+    "Profissão": "Especialista em runas",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Olan",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Historiador da expedição, casado com Izenna, morto no complexo subterrâneo.",
+   "campos": {
+    "Profissão": "Historiador",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    28,
+    29
+   ]
+  },
+  {
+   "nome": "Izenna",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Historiadora da expedição, esposa de Olan, que também morre no complexo.",
+   "campos": {
+    "Profissão": "Historiadora",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    28,
+    29
+   ]
+  },
+  {
+   "nome": "Irianna",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Irmã de Dírtan, arquimaga especialista em água e embaixadora do reino, desfigurada pelos efeitos do ritual. Amante de Fírien.",
+   "campos": {
+    "Raça": "Elfa",
+    "Profissão": "Arquimaga da água",
+    "Cargo": "Embaixadora do reino, membro do Conselho de Arquimagos",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    29,
+    32
+   ]
+  },
+  {
+   "nome": "Grítias Nendúril",
+   "tipo": "personagem",
+   "aliases": [
+    "Grítias"
+   ],
+   "resumo": "Estudioso de idiomas mortos que traduziu os livros e domina o elemento ar, viajando pelos ares. Perde a mente.",
+   "campos": {
+    "Profissão": "Arquimago do ar, estudioso de idiomas mortos",
+    "Cargo": "Espião e emissário",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    29,
+    32
+   ]
+  },
+  {
+   "nome": "Ardras Trilence",
+   "tipo": "personagem",
+   "aliases": [
+    "Ardras"
+   ],
+   "resumo": "Arquimago-chefe do reino, responsável pelo livro da terra. Tem as emoções extirpadas e abandona tudo.",
+   "campos": {
+    "Profissão": "Arquimago da terra",
+    "Cargo": "Arquimago-chefe do reino, embaixador",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    29,
+    31
+   ]
+  },
+  {
+   "nome": "Fírien Niênir",
+   "tipo": "personagem",
+   "aliases": [
+    "Fírien"
+   ],
+   "resumo": "Bruxo ígneo encarregado do livro do fogo, torna-se um lunático furioso e desfigurado. Amante de Irianna.",
+   "campos": {
+    "Profissão": "Arquimago do fogo",
+    "Cargo": "Embaixador",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    29,
+    32
+   ]
+  },
+  {
+   "nome": "Celesta",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Esposa de Ardras, abandonada por ele, culpa Dírtan pelo estado do marido.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    31
+   ]
+  },
+  {
+   "nome": "Ludan",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Remoto vilarejo na Levânia setentrional, com taverna, onde Silvus encontra Dírtan.",
+   "campos": {
+    "Reino": "Levânia",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Levânia",
+   "tipo": "regiao",
+   "aliases": [
+    "Levânia setentrional"
+   ],
+   "resumo": "Região a norte, atravessada por travessia montanhosa. Ludan fica na Levânia setentrional.",
+   "campos": {
+    "Terreno": "Montanhas",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Telas",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Lugar do extremo sudeste de Tagmar onde Dírtan passou anos estudando o Domus. A bússola mágica dele foi arruinada ali.",
+   "campos": {
+    "Onde fica": "Extremo sudeste de Tagmar",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Domus",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Segredo arqueológico que Dírtan tentou desvendar por anos em Telas, sem explicação no conto.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "Complexo subterrâneo de murais",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Complexo escondido numa formação rochosa basáltica, fechado por selo mágico em escrita élfica antiga. Tem câmaras, murais e armadilhas mágicas, e os murais marcam quem morre. Foi achado em nevasca ao voltar de Telas.",
+   "campos": {
+    "Onde fica": "Rochedo no caminho de volta de Telas",
+    "Perigos": "Armadilhas mágicas e murais letais",
+    "Nota": "O texto não dá nome ao lugar",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    28,
+    29
+   ]
+  },
+  {
+   "nome": "Tomos de magia elemental élfica",
+   "tipo": "item",
+   "aliases": [
+    "quatro livros"
+   ],
+   "resumo": "Quatro livros em élfico antigo sobre magia elemental que altera a paisagem, um para cada elemento. Distribuídos aos arquimagos, causam efeitos colaterais graves.",
+   "campos": {
+    "Tipo": "Livros de magia",
+    "Poderes": "Magia elemental de grande escala",
+    "Onde está": "Distribuídos entre os arquimagos",
+    "Maldições": "Hibridismo progressivo: loucura, perda de mente, de emoções ou desfiguração",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    29,
+    32
+   ]
+  },
+  {
+   "nome": "Conselho de Arquimagos",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Conselho do reino élfico de Dírtan, formado por arquimagos, ao qual ele ganha uma cadeira.",
+   "campos": {
+    "Membros": [
+     "Dírtan Galatór",
+     "Ardras Trilence",
+     "Fírien Niênir",
+     "Grítias Nendúril",
+     "Irianna"
+    ],
+    "Sede": "Capital do reino élfico",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Reino élfico de Dírtan",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino de elfos no coração do continente, governado por um regente e pelo Conselho de Arquimagos. O texto não dá nome ao reino.",
+   "campos": {
+    "Raças": [
+     "Elfos"
+    ],
+    "Governo": "Regente e Conselho de Arquimagos",
+    "Nota": "O texto não dá nome ao reino",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    27,
+    32
+   ]
+  },
+  {
+   "nome": "Saravossa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade natal de Silvus Vauno, descrita no conto como capital do mundo civilizado.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Elfo",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos"
+   ],
+   "resumo": "Raça de magos elementalistas no conto.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    27
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Silvus Vauno",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Dírtan Galatór",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Castiana",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Olan",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Izenna",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Irianna",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Grítias Nendúril",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ardras Trilence",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Fírien Niênir",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Celesta",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Complexo subterrâneo de murais",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Tomos de magia elemental élfica",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Conselho de Arquimagos",
+   "para": "Dírtan",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Dírtan",
+   "para": "Ludan",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Dírtan",
+   "para": "Telas",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Dírtan",
+   "para": "Reino élfico de Dírtan",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Ludan",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Complexo subterrâneo de murais",
+   "para": "Telas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Silvus Vauno",
+   "para": "Saravossa",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Dírtan Galatór",
+   "para": "Elfo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Dírtan Galatór",
+   "para": "Conselho de Arquimagos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ardras Trilence",
+   "para": "Conselho de Arquimagos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Fírien Niênir",
+   "para": "Conselho de Arquimagos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Grítias Nendúril",
+   "para": "Conselho de Arquimagos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Irianna",
+   "para": "Conselho de Arquimagos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Conselho de Arquimagos",
+   "para": "Reino élfico de Dírtan",
+   "tipo": "governa"
+  },
+  {
+   "de": "Dírtan Galatór",
+   "para": "Irianna",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Irianna",
+   "para": "Fírien Niênir",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ardras Trilence",
+   "para": "Celesta",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Dírtan Galatór",
+   "para": "Tomos de magia elemental élfica",
+   "tipo": "usa"
+  },
+  {
+   "de": "Dírtan Galatór",
+   "para": "Complexo subterrâneo de murais",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Complexo subterrâneo de murais",
+   "para": "Tomos de magia elemental élfica",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Castiana",
+   "para": "Complexo subterrâneo de murais",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Olan",
+   "para": "Izenna",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Elfo",
+   "para": "Reino élfico de Dírtan",
+   "tipo": "habita"
+  }
+ ]
+}

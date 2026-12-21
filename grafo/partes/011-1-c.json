@@ -1,0 +1,867 @@
+{
+ "livro": "011",
+ "paginas": [
+  36,
+  47
+ ],
+ "entidades": [
+  {
+   "nome": "Ordem de Crezir",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem dos Dragões Vermelhos",
+    "Dragões Vermelhos",
+    "Dragões de Fogo",
+    "Filhos do Dragão"
+   ],
+   "resumo": "Ordem Militar da deusa Crezir, dedicada exclusivamente à deusa e a seus desígnios, que forma noviços com extrema rigidez e foco na fúria e nos prazeres da guerra. Seus guerreiros são sanguinários e implacáveis em campo, mas não desordeiros: guardam a fúria para os inimigos. Têm xenofobia em relação a 'os de fora', mantendo só relações políticas, e seus serviços podem ser comprados a alto preço, desde que a deusa não se oponha. Opuseram-se à Seita Bankdi e declararam guerra aos demonistas.",
+   "campos": {
+    "Sede": "Fortaleza dos Dragões Vermelhos (Ninho dos Dragões), nos Montes Crassius, no topo da cordilheira",
+    "Líder": "Linus Draku, o Grande Dragão Vermelho",
+    "Tipo": "Ordem Militar",
+    "Fundador": "Draku",
+    "Objetivo": "levar fúria e massacre aos inimigos de Crezir e impor a fé na deusa",
+    "Símbolo": "dragão de asas abertas soltando uma baforada de fogo",
+    "Hierarquia": "estrutura das Ordens Militares; o líder máximo é o Grande Dragão Vermelho, cargo do mais capaz, quase sempre descendente de Draku",
+    "Votos": [
+     "Não deverás jamais fugir a um combate ainda que em franca desvantagem",
+     "Não te amedrontará diante da morte",
+     "Não atacarás um irmão de Ordem (pena capital só pelo Grão Mestre)",
+     "Guardarás o quinhão de tua matança para a Ordem (um quinto de tudo que for dado, pilhado ou saqueado)"
+    ],
+    "Saudação": "leve meneio de cabeça e aperto do antebraço do companheiro, dizendo 'Fúria e Morte por Crezir'",
+    "Indumentária": "couraça parcial vermelho-sangue com temas de dragão, escudo grande em forma de face de dragão, elmo fechado em forma de cabeça de dragão, capa negra presa por presilhas em forma de cabeça de dragão; marca a ferro quente do dragão no peito esquerdo ao ordenar; patente indicada por tatuagens rituais (quanto maior a patente, maior a parte do corpo)",
+    "Juramento": "pacto de sangue: o candidato corta a palma da mão e deixa o sangue fluir numa vasilha de prata, depois derramado sobre uma imagem da deusa; se a deusa recusar o sangue o candidato é morto e as entranhas são oferecidas a ela",
+    "Armas": "todas permitidas; preferem as de corte, e os mais antigos a montante (o fundador a manuseava com uma só mão)",
+    "Benefícios e restrições em jogo": "falha punida com auto-flagelação; não se deixam aprisionar vivos; traição punida com torturas",
+    "Relíquias": "lendas dizem que a Ordem derrotou ao menos um Dragão e anexou seu tesouro; Draku teria ganho uma couraça de escamas de dragão"
+   },
+   "paginas": [
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa sedenta de sangue da guerra e da fúria, que se manifestou ao povo nômade do extremo sul e abençoou o nascimento de Draku. Seus devotos a veem em combates que culminam com campos cobertos de corpos. Divindade da qual os verrogaris são, em maioria, devotos.",
+   "campos": {
+    "Domínios": [
+     "guerra",
+     "fúria",
+     "sangue"
+    ],
+    "Símbolo": "machado enorme (o 'enorme machado de Crezir')",
+    "Seguidores": "Ordem de Crezir, a maioria dos verrogaris",
+    "Personalidade": "sedenta de sangue"
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Draku",
+   "tipo": "personagem",
+   "aliases": [
+    "Dragão Vermelho",
+    "O Gigante de fogo",
+    "O Dragão de Fogo"
+   ],
+   "resumo": "Fundador e primeiro grande mestre da Ordem dos Dragões Vermelhos, nascido por milagre de Crezir numa tribo nômade do extremo sul e que em duas décadas virou um colosso de mais de dois metros, cabeleira vermelha até a cintura e olhos violeta. Liderou a tribo, destruiu as tribos inimigas e, por ordem da deusa, caminhou para o norte até o pé de uma cordilheira onde ergueu a fortaleza da Ordem. 'Draku' é palavra antiga para dragão.",
+   "campos": {
+    "Raça": "humano nômade",
+    "Cargo": "fundador e primeiro grande mestre da Ordem de Crezir",
+    "Aparência": "mais de dois metros, cabeleira vermelha, olhos cor violeta",
+    "Onde está": "falecido; Linus Draku é seu descendente"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Linus Draku",
+   "tipo": "personagem",
+   "aliases": [
+    "Grande Dragão Vermelho"
+   ],
+   "resumo": "Atual líder da Ordem dos Dragões Vermelhos, descendente de Draku e o mais jovem da história a ser ordenado (aos 18 anos; hoje, 48). Descrito como frio, cruel e incapaz de culpa; sua justiça é cáustica e ninguém ousa contestá-lo. Dizem que nasceu sem coração.",
+   "campos": {
+    "Raça": "humano",
+    "Cargo": "Grande Dragão Vermelho (líder da Ordem de Crezir)",
+    "Personalidade": "frio, cruel, sem remorso"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Fortaleza dos Dragões Vermelhos",
+   "tipo": "local",
+   "aliases": [
+    "Ninho dos Dragões",
+    "O Ninho dos Dragões"
+   ],
+   "resumo": "Fortaleza no topo de uma cordilheira escarpada, sede da Ordem de Crezir, camuflada e de difícil localização por causa de trilhas pouco conhecidas. A cordilheira é chamada pelos moradores 'A cordilheira do Dragão'. As congregações da Ordem respondem a ela.",
+   "campos": {
+    "Onde fica": "Montes Crassius, a noroeste de Treva, em Verrogar, quase na divisa com Dartel e o grande deserto",
+    "Função": "sede da Ordem de Crezir"
+   },
+   "paginas": [
+    37,
+    38
+   ]
+  },
+  {
+   "nome": "Montes Crassius",
+   "tipo": "regiao",
+   "aliases": [
+    "A cordilheira do Dragão",
+    "Cordilheira do Dragão"
+   ],
+   "resumo": "Cadeia de montanhas a noroeste de Treva, em Verrogar, quase na divisa com Dartel e o grande deserto; abriga a fortaleza da Ordem de Crezir.",
+   "campos": {
+    "Terreno": "montanhas com trilhas pouco conhecidas",
+    "Habitantes": "Ordem de Crezir"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Treva",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de Verrogar, a sudeste dos Montes Crassius.",
+   "campos": {
+    "Reino": "Verrogar"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Dartel",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino que faz divisa com Verrogar na região dos Montes Crassius.",
+   "campos": {},
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Marna",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdotisa de Crezir bela e feroz, que no conto de abertura massacra uma tribo de orcos a oeste de Ender, queimando choupanas e matando fêmeas e crias. Divide os homens em úteis, que serve de incenso a Crezir ao morrer, e inúteis, que podem ser amados.",
+   "campos": {
+    "Profissão": "sacerdotisa de Crezir",
+    "Personalidade": "selvagem, insaciável, cruel",
+    "Onde está": "campos a oeste de Ender, perto da fronteira com Conti"
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Dúgal Pássaro-élfico",
+   "tipo": "personagem",
+   "aliases": [
+    "Dúgal"
+   ],
+   "resumo": "Bardo mestiço, amante de Marna e narrador do conto de abertura; fica chocado com o massacre de orcos e compõe uma elegia por vergonha.",
+   "campos": {
+    "Profissão": "bardo (toca harpa)"
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Ender",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Localidade perto da qual, a oeste, ocorre o massacre de uma tribo nômade de orcos no conto de Marna.",
+   "campos": {},
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "nome": "Conti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino cujas fronteiras ficam próximas aos campos a oeste de Ender.",
+   "campos": {},
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "nome": "Terras Selvagens",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Terras do extremo sul de Tagmar atravessadas por um grande grupo de orcos derrotados em Ludgrim, que saqueou nômades locais; de lá vem a lenda de Draku.",
+   "campos": {
+    "Habitantes": "nômades",
+    "Perigos": "orcos saqueadores"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Orco",
+   "tipo": "raca",
+   "aliases": [
+    "Orcos"
+   ],
+   "resumo": "Raça de que há tribos nômades saqueadoras, que atacam vilas e, derrotadas em Ludgrim, atravessam as Terras Selvagens saqueando nômades. Têm fêmeas e crias que acompanham os acampamentos.",
+   "campos": {
+    "Temperamento": "saqueadores",
+    "Onde vive": "tribos nômades"
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Ordem de Crizagom",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem dos Bravos Cavaleiros da Justiça",
+    "Bravos Cavaleiros da Justiça",
+    "Cavaleiros da Justiça",
+    "Paladinos"
+   ],
+   "resumo": "Ordem Militar de Crizagom, ligada à fundação do reino de Azanti, dedicada à defesa de honra, lealdade, incorruptibilidade e justiça. Seus Paladinos são tidos como os homens mais honrados de Tagmar, jamais mentem, lutam do lado da justiça onde quer que haja mal, aceitam rendição de adversários e são excelentes juízes. A Ordem sofreu milhares de baixas em 1403 DC e hoje mantém sua sede em segredo absoluto.",
+   "campos": {
+    "Sede": "vale oculto no topo da Cordilheira de Keiss, em Azanti (entre 1224 e 1403 a sede esteve em Zanta)",
+    "Líder": "Eduardi Supramati III",
+    "Tipo": "Ordem Militar",
+    "Fundador": "Magnus Supramati",
+    "Objetivo": "defender honra, lealdade, justiça; combater o injusto e o desonroso",
+    "Símbolo": "Martelo de Guerra (arma sagrada preferida da Ordem)",
+    "Hierarquia": "estrutura das Ordens Militares; Marechal é um posto citado no conto (Vlader)",
+    "Votos": [
+     "Reconhecerás a todos os Paladinos como verdadeiros irmãos",
+     "Nunca revelarás os segredos de nossa Ordem",
+     "Combaterás a todos aqueles que forem avessos aos preceitos da Ordem e lhes dará justo julgamento",
+     "Guardarás fervorosamente todos os princípios e preceitos de nossa Ordem (honra, lealdade, verdade, justiça, igualdade, fraternidade)"
+    ],
+    "Saudação": "punho direito cerrado levado ao peito esquerdo, dizendo 'Honra e Força'",
+    "Indumentária": "couraça prateada com o símbolo no peitoral, grandes escudos, elmo fechado prateado com 'crina' de rabo de cavalo, capa azul anil presa por presilhas prateadas",
+    "Armas": "todas permitidas; preferem lanças leves e pesadas (combatem a cavalo) e os Martelos de Luz; montam cavalos de guerra criados ao redor da sede (grandes, de patas largas e peludas, selvagens e ferozes)",
+    "Juramento": "numa capela da Ordem, diante de todos os membros presentes; defender até a morte quem estiver sob proteção, propagar a fé em Crizagom, nunca mentir, jamais faltar com a palavra, preferir a morte à desonra",
+    "Benefícios e restrições em jogo": "jamais mentem; devem aceitar a rendição de adversários; não revelam a localização da sede",
+    "Relíquias": "itens mágicos de cura e marciais sob custódia; boatos de um chifre de Unicórnio de poderes miraculosos trazido por Eduardi; Martelos de Luz dos mais antigos são itens mágicos poderosíssimos"
+   },
+   "paginas": [
+    43,
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "nome": "Magnus Supramati",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Primogênito da Casa de Supramati que, ordenado por Crizagom, cavalgou para o norte e ergueu com suas próprias mãos a sede da Ordem de Crizagom, concluída cerca de uma década e meia depois; seus construtores foram os primeiros Cavaleiros da Justiça. Há uma estátua de bronze dele no pátio principal.",
+   "campos": {
+    "Profissão": "nobre e devoto, primeiro líder da Ordem de Crizagom",
+    "Cargo": "fundador da Ordem de Crizagom"
+   },
+   "paginas": [
+    43,
+    44
+   ]
+  },
+  {
+   "nome": "Casa de Supramati",
+   "tipo": "organizacao",
+   "aliases": [
+    "Marca de Supramati",
+    "Marca de Supramati (Filanti)"
+   ],
+   "resumo": "Nobre família de devotos de Crizagom, com centro de poder ao norte de Filanti, que ergueu a Marca de Supramati em honra ao deus ao fundar o reino de Azanti. Dela vieram o fundador e o atual líder da Ordem de Crizagom.",
+   "campos": {
+    "Sede": "Marca de Supramati, ao norte de Filanti",
+    "Membros": [
+     "Magnus Supramati",
+     "Aza",
+     "Eduardi Supramati III",
+     "Uther Supramati II",
+     "Rebeca Olenska"
+    ]
+   },
+   "paginas": [
+    43,
+    46
+   ]
+  },
+  {
+   "nome": "Aza",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sobrinho-neto de Magnus Supramati, grande guerreiro de Filanti que abdicou por injustiças e se uniu à Ordem de Crizagom com muitos de seus melhores homens, ex-membros da antiga Mesa de Prata de Filanti, formando a primeira grande força da Ordem: os paladinos da justiça.",
+   "campos": {
+    "Profissão": "guerreiro",
+    "Cargo": "primeiro líder dos paladinos",
+    "Raça": "humano"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Mesa de Prata de Filanti",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Antiga organização de guerreiros de Filanti cujos membros se juntaram a Aza e se converteram à fé de Crizagom.",
+   "campos": {
+    "Sede": "Filanti"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Eduardi Supramati III",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da Ordem de Crizagom há mais de dez anos, humano nobre de Filanti, com pouco mais de 40 anos, robusto e de estatura avantajada, que guia a Ordem com amor e extrema justiça. Filho do Marquês Uther Supramati II e de Linara Máximus de Verrogar. Seu cavalo de guerra Anar Rufiam (Furioso) morreu recentemente; mantém correspondência com a prima Rebeca Olenska.",
+   "campos": {
+    "Raça": "humano",
+    "Cargo": "líder da Ordem de Crizagom",
+    "Personalidade": "nobre, justo",
+    "Onde está": "sede da Ordem, Cordilheira de Keiss"
+   },
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "nome": "Uther Supramati II",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Marquês de Filanti e senhor da Marca de Supramati; pai de Eduardi Supramati III.",
+   "campos": {
+    "Cargo": "Marquês de Filanti"
+   },
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "nome": "Linara Máximus",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Nobre de Verrogar, mãe de Eduardi Supramati III.",
+   "campos": {
+    "Onde está": "Verrogar (origem)"
+   },
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "nome": "Rebeca Olenska",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Prima e grande amiga de Eduardi, com quem troca correspondências sobre a Marca de Supramati.",
+   "campos": {},
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "nome": "Anar Rufiam",
+   "tipo": "personagem",
+   "aliases": [
+    "Furioso"
+   ],
+   "resumo": "Alvo cavalo de guerra de Eduardi, seu companheiro de aventuras; teve funeral conduzido pelo próprio dono e uma estátua de mármore no pátio de manobras.",
+   "campos": {
+    "Raça": "cavalo de guerra"
+   },
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "nome": "Brilthor",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Rei anão da Cordilheira de Keiss, velho amigo de Eduardi, que presenteou a Ordem de Crizagom com a estátua de mármore de Eduardi e Anar Rufiam.",
+   "campos": {
+    "Raça": "anão",
+    "Cargo": "rei anão",
+    "Onde está": "Cordilheira de Keiss"
+   },
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "nome": "Adam, o Bravo",
+   "tipo": "personagem",
+   "aliases": [
+    "Adam O bravo"
+   ],
+   "resumo": "Cavaleiro da Justiça de Crizagom, narrador do conto de abertura: único sobrevivente que levou aos seus a mensagem do Marechal Vlader sobre o exército invasor após os seiscentos paladinos tombarem no vau.",
+   "campos": {
+    "Profissão": "Cavaleiro da Justiça"
+   },
+   "paginas": [
+    42,
+    43
+   ]
+  },
+  {
+   "nome": "Vlader",
+   "tipo": "personagem",
+   "aliases": [
+    "Marechal Vlader"
+   ],
+   "resumo": "Marechal da Ordem de Crizagom que comandava seiscentos homens e sacrificou a si e aos seus num vau para barrar um exército de mais de vinte mil invasores vindos do leste.",
+   "campos": {
+    "Cargo": "Marechal",
+    "Profissão": "comandante"
+   },
+   "paginas": [
+    41,
+    42
+   ]
+  },
+  {
+   "nome": "Azanti",
+   "tipo": "reino",
+   "aliases": [
+    "Ducado de Azanti"
+   ],
+   "resumo": "Reino fundado em 990 DC, hoje Ducado de Azanti, no extremo norte das terras de Filanti, ligado à fundação da Ordem de Crizagom. A Ordem lamenta a queda moral do reino e luta para revertê-la; tem grande instabilidade política após a derrota da Seita.",
+   "campos": {
+    "Capital": "Zanta",
+    "Governo": "Ducado",
+    "Perigos": "instabilidade política e remanescentes demonistas"
+   },
+   "paginas": [
+    43,
+    45
+   ]
+  },
+  {
+   "nome": "Zanta",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital de Azanti, descrita como fervorosa, onde a Ordem de Crizagom construiu o mais belo templo de Crizagom e se instalou de 1224 a 1403 DC.",
+   "campos": {
+    "Reino": "Azanti",
+    "Conhecida por": "templo de Crizagom"
+   },
+   "paginas": [
+    44,
+    45
+   ]
+  },
+  {
+   "nome": "Cordilheira de Keiss",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Cordilheira que faz divisa natural entre o Ducado de Azanti e as Cidades; em seu topo, em um vale escondido por trilhas labirínticas, está a sede da Ordem de Crizagom. Um rei anão, Brilthor, vive nela.",
+   "campos": {
+    "Terreno": "montanhas com trilhas labirínticas",
+    "Habitantes": "Ordem de Crizagom, anões"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Lago Proibido",
+   "tipo": "local",
+   "aliases": [
+    "lago proibido"
+   ],
+   "resumo": "Lago formado por uma imensa cachoeira da Cordilheira de Keiss; por trás da queda d'água há uma caverna onde passam oito homens montados lado a lado, e dali um caminho de três portais guardados leva ao vale da sede da Ordem de Crizagom. É o único acesso.",
+   "campos": {
+    "Onde fica": "Cordilheira de Keiss",
+    "Função": "acesso secreto à Ordem de Crizagom",
+    "Perigos": "caminho guardado por sentinelas ao longo de três portais"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Aliança dos Povos",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Formação de uma Aliança em 1224 DC, ano em que a Ordem de Crizagom mudou a sede para Zanta.",
+   "campos": {
+    "Quando": "1224 DC"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Batalha dos Mil Mártires",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Batalha de 1403 DC em que a Ordem de Crizagom sofreu milhares de baixas, perdendo inclusive seus líderes. Depois a Seita Bankdi foi derrotada, mas a Ordem ficou frágil e se recolheu à sede original.",
+   "campos": {
+    "Quando": "1403 DC",
+    "Consequências": "Ordem de Crizagom sem líderes e sem estrutura; localização da sede passou a ser secreta"
+   },
+   "paginas": [
+    45
+   ]
+  },
+  {
+   "nome": "Martelo de Luz",
+   "tipo": "item",
+   "aliases": [
+    "Martelos de Luz"
+   ],
+   "resumo": "Martelo de guerra pesado produzido pela Ordem de Crizagom e feito sob medida para cada dono, maior e mais pesado que o comum, de grande poder marcial (igual ao da Maça), usável com uma ou duas mãos. Os dos Paladinos mais antigos são itens mágicos poderosíssimos, e seu uso por quem não adquiriu o direito divino pode ter desfecho terrível.",
+   "campos": {
+    "Tipo": "arma (Martelo de Guerra pesado)",
+    "Poderes": "poder marcial igual ao da Maça; uso com uma ou duas mãos; os antigos são mágicos",
+    "Requisitos": "direito divino concedido pela Ordem",
+    "Maldições": "desfecho terrível para quem o usa sem ter adquirido o direito"
+   },
+   "paginas": [
+    45,
+    46
+   ]
+  },
+  {
+   "nome": "Chifre de Unicórnio",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Chifre com inúmeros poderes miraculosos que, segundo boatos recentes, foi trazido por Eduardi para a custódia da Ordem de Crizagom.",
+   "campos": {
+    "Tipo": "relíquia",
+    "Onde está": "Ordem de Crizagom (boato)"
+   },
+   "paginas": [
+    47
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cujo clero se felicita com a clemência dos Paladinos de Crizagom; sua Ordem é O Alvorecer.",
+   "campos": {},
+   "paginas": [
+    46
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Ordem de Crezir",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Crezir",
+   "para": "Ordem de Crezir",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Crezir",
+   "para": "Ordem Militar",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ordem de Crezir",
+   "para": "Fortaleza dos Dragões Vermelhos",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Fortaleza dos Dragões Vermelhos",
+   "para": "Montes Crassius",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montes Crassius",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Treva",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Dartel",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Draku",
+   "para": "Ordem de Crezir",
+   "tipo": "criou"
+  },
+  {
+   "de": "Draku",
+   "para": "Ordem de Crezir",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Draku",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Draku",
+   "para": "Terras Selvagens",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Linus Draku",
+   "para": "Ordem de Crezir",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Linus Draku",
+   "para": "Draku",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Marna",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Marna",
+   "para": "Ender",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Dúgal Pássaro-élfico",
+   "para": "Marna",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Ender",
+   "para": "Conti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Orco",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Ordem de Crezir",
+   "para": "Seita",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Ordem de Crezir",
+   "para": "Ordem Sacerdotal",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Crizagom",
+   "para": "Ordem de Crizagom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Ordem Militar",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Ordem Sacerdotal",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Cordilheira de Keiss",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Zanta",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Cordilheira de Keiss",
+   "para": "Azanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lago Proibido",
+   "para": "Cordilheira de Keiss",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Zanta",
+   "para": "Azanti",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Azanti",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Magnus Supramati",
+   "para": "Ordem de Crizagom",
+   "tipo": "criou"
+  },
+  {
+   "de": "Magnus Supramati",
+   "para": "Ordem de Crizagom",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Magnus Supramati",
+   "para": "Casa de Supramati",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Casa de Supramati",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Aza",
+   "para": "Magnus Supramati",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Aza",
+   "para": "Casa de Supramati",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Aza",
+   "para": "Ordem de Crizagom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Mesa de Prata de Filanti",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Eduardi Supramati III",
+   "para": "Ordem de Crizagom",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Eduardi Supramati III",
+   "para": "Casa de Supramati",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Eduardi Supramati III",
+   "para": "Uther Supramati II",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Eduardi Supramati III",
+   "para": "Linara Máximus",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Eduardi Supramati III",
+   "para": "Rebeca Olenska",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Eduardi Supramati III",
+   "para": "Anar Rufiam",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Eduardi Supramati III",
+   "para": "Brilthor",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Eduardi Supramati III",
+   "para": "Chifre de Unicórnio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Linara Máximus",
+   "para": "Verrogar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Rebeca Olenska",
+   "para": "Casa de Supramati",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Uther Supramati II",
+   "para": "Filanti",
+   "tipo": "governa"
+  },
+  {
+   "de": "Brilthor",
+   "para": "Cordilheira de Keiss",
+   "tipo": "habita"
+  },
+  {
+   "de": "Adam, o Bravo",
+   "para": "Ordem de Crizagom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Vlader",
+   "para": "Ordem de Crizagom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Adam, o Bravo",
+   "para": "Vlader",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Aliança dos Povos",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Batalha dos Mil Mártires",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Seita",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Martelo de Luz",
+   "para": "Ordem de Crizagom",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Chifre de Unicórnio",
+   "para": "Ordem de Crizagom",
+   "tipo": "pertence_a"
+  }
+ ]
+}

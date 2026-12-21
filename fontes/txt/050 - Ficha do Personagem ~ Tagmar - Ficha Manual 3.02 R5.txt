@@ -1,0 +1,106 @@
+===== página 1 =====
+Características
+
+Nome: Profissão e Raça: Deus:
+
+Estágio: Experiência: Idade: Altura/Peso:
+
+Atributos Primários
+
+Aura
+
+Agilidade Carisma
+
+Físico
+
+Força
+
+Intelecto Percepção
+
+Atributos Secundários
+
+Resistência
+
+Resistência à
+
+Física
+
+Magia
+
+Velocidade Básica
+
+Profissional Agricultura Carpintaria Engenharia ������ Operações de Cerco ������ Náutica ������ Trabalho em Metal Trabalhos Manuais Subterfúgio Ações Furtivas ������ Códigos ������ Destravar Fechaduras ������ Enganação ������ Escapar ������ Furtar Objetos ������ Jogatina ������
+
+Total Total
+
+Habilidades
+Manobra Acrobacias♘������ Aplicar Esforço♘ Corrida♘ Escalar Superfícies♘ Malabarismo♘������ Montar Animais♘ Natação♘������ Influência Arte Empatia Etiqueta Extrair Informação Liderança Negociação Persuasão
+
+Total Total
+
+Conhecimento Escrita ������ Língua Medicina ������ Misticismo Religião Sabedoria Venefício ������ Geral Lidar com Animais
+Manusear Armadilhas ������ ������
+Navegação Seguir Trilhas ������ Sensitividade ������ Sobrevivência Usar os Sentidos ������
+
+Total Total
+
+Tarefas Aperfeiçoadas
+
+Habilidades Aperfeiçoadas
+
+Magia
+
+Nível F.A.
+
+Karma
+
+Combate
+
+LMP 0 1 2 3 4 5 6 7 8
+Dano (%) 25 50 75 100
+
+LMP 0 1 2 3 4 5 6 7 8
+Dano (%) 25 50 75 100
+
+LMP 0 1 2 3 4 5 6 7 8
+Dano (%) 25 50 75 100
+
+LMP 0 1 2 3 4 5 6 7 8
+Dano (%) 25 50 75 100
+
+Técnicas de Combate Nível FA
+
+Armas secundárias
+
+Alcance
+
+L
+
+M
+
+P
+
+25 50 75 100
+
+Equipamento de Defesa / Absorção
+
+Defesa Ativa
+Grupo de Armas
+
+Defesa Passiva
+
+EF
+
+EH
+
+CD Cl CL CLD EL CmE CmM Em PmA PmL PpB PpA CpE CpM Ep Pp
+
+Pertences & Afins
+
+Caracterizações
+
+Dinheiro
+
+EF sem contar a Absorção
+Pontos Acumulados
+Atributos Habilidades Combate Técnicas Magias Caracterizações

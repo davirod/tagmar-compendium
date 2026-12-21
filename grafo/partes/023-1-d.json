@@ -1,0 +1,794 @@
+{
+ "livro": "023",
+ "paginas": [
+  40,
+  49
+ ],
+ "entidades": [
+  {
+   "nome": "Círculo da Chama",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Anel de cobre com um rubi em forma de chama; Cisar Chama de Bronze criou 45 exemplares, um por ano de pesquisa, todos diferentes na aparência e com o mesmo encantamento em potências levemente variadas.",
+   "campos": {
+    "Tipo": "Anel (origem arcana, raridade rara)",
+    "Poderes": "Aquece objetos até pegarem fogo (ferve um litro de água em uma rodada); não afeta seres vivos. Dá a magia Piromanipulação nível 4, de 1 a 8 vezes por dia, conforme o poder do anel. O anel de Cisar lança Piromanipulação nível 10, 5 vezes ao dia.",
+    "História": "Cisar entregou ao conselho do colégio os anéis e um pergaminho com o método; os exemplares foram dados aos discípulos como presente de formatura, e o pergaminho está guardado no Colégio Elemental de Savarossa.",
+    "Onde está": "O mais poderoso com Cisar, em sua torre ao norte de Calinior, em Dantsem."
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Colar de Mutus Líber",
+   "tipo": "item",
+   "aliases": [
+    "Mutus Líber"
+   ],
+   "resumo": "Colar de 1000 contas de pedras semipreciosas com inscrições rúnicas, criado pelos elfos de Lar para os grandes magistrados convocarem, verem e ouvirem os espíritos dos antigos mortos.",
+   "campos": {
+    "Tipo": "Colar (origem arcana, raridade única)",
+    "Poderes": "Ao se concentrar segurando o colar, convoca espíritos ancestrais que ajudam numa decisão difícil, aconselham ou ensinam uma habilidade esquecida; uma vez por mês, 4 rodadas ou um assunto. Os espíritos tendem a ser de boa índole ou de índole semelhante à do convocador e só ajudam se quiserem. Com um tutor, o custo de aprender uma habilidade (escolhida pelo mestre) pode cair até 1 ponto.",
+    "História": "O costume foi substituído por filosofia, escolas e academias; o último exemplar ficava na cidade-estado de Runa, saqueada na invasão bankdi, e seu paradeiro é desconhecido.",
+    "Onde está": "Desconhecido."
+   },
+   "paginas": [
+    41,
+    42
+   ]
+  },
+  {
+   "nome": "Cristal de Sangue",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Medalhão levemente transparente de cristal muito resistente, criado pelos bankdis para tropas especiais de assalto; fica vermelho a cada golpe sofrido pelo portador e, na morte dele, o reergue como zumbi consciente.",
+   "campos": {
+    "Tipo": "Medalhão (origem profana, raridade raro)",
+    "Poderes": "+2 em Resistência à Magia, Resistência Física e Defesa. Dá o dobro dos pontos de vida como sobrevida. Quando EF e EH chegam a zero, o portador vira zumbi e se reergue na rodada seguinte com EF e EH restauradas; ao zerar a EF de novo, cai inerte. Só reanima quem usou o medalhão em vida; depois um novo portador vivo passa a liderar os zumbis.",
+    "História": "Zumbis não destruídos ficam em volta do portador numa irmandade de generais zumbis. Um diário antigo registra a missão de heróis para destruir os 12 generais da morte e enterrar o cristal no fundo do lago Denégrio ou do rio Aura.",
+    "Maldições": "Transforma o portador em zumbi."
+   },
+   "paginas": [
+    42,
+    43
+   ]
+  },
+  {
+   "nome": "Elos de Palier e Amuleto da Servidão",
+   "tipo": "item",
+   "aliases": [
+    "Elos de Palier",
+    "Elo de Palier",
+    "Amuleto da Servidão"
+   ],
+   "resumo": "Colar com pingente de ouro e três runas de prata destacáveis, que servem de broches. Criado por Palier, ou a seu pedido, para ajudar estudiosos da magia a permanecer em combate. Um dos dois Elos conhecidos foi maculado e tornou-se o Amuleto da Servidão.",
+   "campos": {
+    "Tipo": "Colar (origem divina/demoníaca, raridade muito raros)",
+    "Poderes": "Três vezes ao dia, por 10 rodadas, mediante prece a Palier, o dono divide metade do dano recebido na EH com até 3 companheiros (os broches), arredondando para cima; os broches devem estar a menos de 20 m. Podem ser usados por magos, bardos, sacerdotes e rastreadores. O Amuleto da Servidão ativa 10 vezes ao dia, por 20 rodadas, passa 90% do dano em EH ou EF aos 3 broches e não tem distância limite.",
+    "Onde está": "Um Elo com os Sacerdotes de Palier na sede da floresta de Âmiem; o outro, o Amuleto da Servidão, com Gulian Cruz de Sangue.",
+    "Maldições": "Quem usar o Amuleto da Servidão sem ter pacto com demônios recebe maldição nível 10."
+   },
+   "paginas": [
+    43,
+    44
+   ]
+  },
+  {
+   "nome": "Grevas da Punição",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Par de grevas de aço com inscrições laterais em prata e vários rubis na frente, criadas, segundo contam, para punir a traição de um príncipe a seu pai, soberano de um reino poderoso.",
+   "campos": {
+    "Tipo": "Botas (origem arcana, raridade único)",
+    "Poderes": "Condenam o usuário a pagar por seus crimes: dores agudas, -4 em qualquer ação enquanto não cumpre penitência.",
+    "Maldições": "Para colocá-las em alguém é preciso recitar a maldição inscrita. Se o usuário morrer usando-as vira morto-vivo e continua a penitência; só saem com a destruição completa do corpo ou a redenção."
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Histeria Hilariante",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Anel de esmeralda com um lábio de prata em sorriso de palhaço.",
+   "campos": {
+    "Tipo": "Anel (origem profana, raridade única)",
+    "Poderes": "Quando o usuário gargalha, num raio de 25 m causa riso histérico de até meia hora, cansando e consumindo 30 de EH; quem ouve faz Resistência à Magia de força 13. Três vezes ao dia. A magia cessa se a vítima for atacada durante a crise.",
+    "História": "Um jovem pequenino matou um guerreiro numa taverna tomada pelo riso, com uma faca envenenada; o anel fora pagamento da cliente que encomendou o serviço."
+   },
+   "paginas": [
+    44,
+    45
+   ]
+  },
+  {
+   "nome": "Jóias da Fobia",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Qualquer tipo de jóia (anéis, brincos, braceletes, colares), cada uma com uma marca que indica a fobia que guarda.",
+   "campos": {
+    "Tipo": "Jóia diversa (origem profana, raridade rara)",
+    "Poderes": "Guardam as fobias de antigos donos; ao colocar, quem falhar em Resistência à Magia contra força 15 absorve a fobia como uma Caracterização de Personagem, sem receber os pontos da caracterização.",
+    "História": "Um feiticeiro da Seita curava fobias em troca de uma jóia; Ergo foi curado de seu medo de água e entregou o cordão do pai. O feiticeiro planeja distribuir as jóias a sacerdotes quando a Seita se erguer contra os seguidores dos deuses."
+   },
+   "paginas": [
+    45,
+    46
+   ]
+  },
+  {
+   "nome": "Luvas da Perdição",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Par de luvas branco perolado com esmeraldas e jade incrustadas, saque do castelo do Rei-Feiticeiro que causou a ruína de Jaelar.",
+   "campos": {
+    "Tipo": "Luvas (origem demoníaca, raridade única)",
+    "Poderes": "Qualquer objeto sólido não mágico tocado pela palma ou dedos derrete instantaneamente como por ácido, e líquidos evaporam; para por contato interrompido. Contra seres vivos, o usuário precisa agarrar o alvo: 3 de dano na EH e 1 na EF por rodada.",
+    "Maldições": "Destrói tudo o que o usuário toca, até familiares. Pode ser removida com a magia Quebra de Encantos 10.",
+    "História": "Jaelar guardou as luvas como lembrança e passou o resto da vida numa torre servido por um criado (Conto Infantil Moldazi)."
+   },
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "nome": "Luvas de Parom",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Par de luvas prateadas para mãos anãs, de couro macio e resistente, concedido por Parom a Kilam Marreta Braba, que animava esculturas de metal para defender seu templo da invasão da Seita.",
+   "campos": {
+    "Tipo": "Luvas (origem divina, raridade única)",
+    "Poderes": "Moldam metais como massa de modelar: +8 em Trabalho em Metal, tornando um trabalho impossível apenas muito difícil. Uma vez ao ano uma escultura feita com elas vira Golem por comando, conforme a magia Geoanimação 9.",
+    "Requisitos": "Para ativar a Geoanimação, o usuário precisa ser devoto de Parom.",
+    "História": "Os golens de Kilam atrasaram a Seita e deram tempo aos habitantes da capital de fugir ao norte, mas foram destruídos. Depois da invasão, um fiel sobrevivente escondeu as luvas no coração de uma mina.",
+    "Onde está": "Escondidas no coração de uma mina."
+   },
+   "paginas": [
+    46,
+    47
+   ]
+  },
+  {
+   "nome": "Manta de Maira",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Manta de cor discreta (verde-escuro ou marrom) com runas sagradas bordadas nas bordas, tecida com a bênção de Maira por rastreadores e sacerdotes dela.",
+   "campos": {
+    "Tipo": "Capa (origem sagrada, raridade rara)",
+    "Poderes": "Aumenta em 10 níveis a habilidade Ações Furtivas de quem a veste, mesmo sem pontos nela, só em ambientes naturais (florestas, montanhas, cavernas). Ativa-se entoando o primeiro verso do canto bordado.",
+    "Maldições": "Quem a possuir sem ser discípulo de Maira é caçado por seus servos, que tentam recuperá-la a todo custo."
+   },
+   "paginas": [
+    47
+   ]
+  },
+  {
+   "nome": "Marfins de Blark",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Colar de dois longos chifres de lagarto do gelo jovem unidos por tiras de couro do mesmo lagarto, com escamas esverdeadas nos ombros, usado em volta do pescoço como um par de marfins.",
+   "campos": {
+    "Tipo": "Colar (origem sagrada, raridade única)",
+    "Poderes": "Fócus +5 e +1 de defesa na armadura. Uma vez por mês sopra o bafo congelante do lagarto do gelo: alcance 20 m, Resistência à Magia contra força 20; quem resiste sofre 10 de dano na EF, quem falha vira estátua de gelo permanente. Basta uma pancada para quebrar o gelo, mas o choque custa 10 de EF.",
+    "História": "O anão Blark seguiu uma comitiva bankdi que saqueara um povoado nas montanhas de Blur e a atacou à noite, congelando duas tendas e derrotando o demonista."
+   },
+   "paginas": [
+    48
+   ]
+  },
+  {
+   "nome": "Mensageiro Moldazi",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Anel de ouro com o símbolo de uma casa nobre da antiga Moldânia, criado no embrião do reino e usado pelos generais nos anos de guerra. Por parecer um anel simples, dificilmente é reconhecido como mágico.",
+   "campos": {
+    "Tipo": "Anel (origem arcana, raridade muito raro)",
+    "Poderes": "Permite conversar com qualquer usuário de um anel igual, sem limite de distância: diz-se \"Moldazi\" e o nome do outro portador, e falam-se as palavras da mensagem. Sem outro anel e sem saber o nome do portador é inútil.",
+    "Onde está": "A Ordem de Blator possui alguns; ninguém sabe reproduzi-lo hoje."
+   },
+   "paginas": [
+    48,
+    49
+   ]
+  },
+  {
+   "nome": "O Cinturão de Maira",
+   "tipo": "item",
+   "aliases": [
+    "Cinturão de Maira"
+   ],
+   "resumo": "Cinturão de couro com placas de ferro e adornos de ouro com runas sagradas, achado por Dorper num altar de diamantes brutos numa fenda das galerias de Blur.",
+   "campos": {
+    "Tipo": "Cinto (origem divina, raridade único)",
+    "Poderes": "+2 de força e +10 de resistência física e mágica, só em situações críticas (desabamentos, avalanches, terremotos) ou para proteger servos de Maira Mon. Um leve brilho aparece no olhar e exige ao menos um pé no chão; se o portador for erguido do chão, volta ao normal.",
+    "História": "Dorper, sacerdote anão de Blator, deixou de ser sacerdote ao pegar o cinto e tornou-se vontade manifesta de Maira Mon."
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Cisar Chama de Bronze",
+   "tipo": "personagem",
+   "aliases": [
+    "Cisar"
+   ],
+   "resumo": "Meio-elfo, um dos mais poderosos e sábios Magos Elementalistas de Savarossa. Criou o Círculo da Chama após 45 anos de estudo e hoje vive recluso em sua torre ao norte de Calinior, em Dantsem.",
+   "campos": {
+    "Raça": "meio-elfo",
+    "Profissão": "mago elementalista",
+    "Onde está": "torre ao norte de Calinior, em Dantsem"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Gulian Cruz de Sangue",
+   "tipo": "personagem",
+   "aliases": [
+    "Gulian"
+   ],
+   "resumo": "Antigo templário elfo de Palier que, após ser torturado, vendeu a alma aos demônios. Hoje é um Guerreiro Caído e usa o Amuleto da Servidão, mantendo pelo menos três prisioneiros com o auxílio de um demônio menor para absorver sua vitalidade.",
+   "campos": {
+    "Raça": "elfo",
+    "Profissão": "ex-templário de Palier, Guerreiro Caído"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Jaelar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Guerreiro que saqueou o castelo do Rei-Feiticeiro e foi arruinado pelas Luvas da Perdição.",
+   "campos": {},
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "nome": "Kilam Marreta Braba",
+   "tipo": "personagem",
+   "aliases": [
+    "Kilam"
+   ],
+   "resumo": "Sacerdote anão de Parom que animou cinco esculturas gigantes de metal e recebeu as Luvas de Parom durante a invasão da Seita.",
+   "campos": {
+    "Raça": "anão",
+    "Profissão": "sacerdote de Parom"
+   },
+   "paginas": [
+    46,
+    47
+   ]
+  },
+  {
+   "nome": "Blark",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Anão dono dos Marfins de Blark, que destruiu uma comitiva bankdi nas montanhas de Blur.",
+   "campos": {
+    "Raça": "anão"
+   },
+   "paginas": [
+    48
+   ]
+  },
+  {
+   "nome": "Dorper",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote anão de Blator, filho de um grande sacerdote do Clã Vurbom, que se tornou vontade manifesta de Maira Mon ao vestir o Cinturão de Maira.",
+   "campos": {
+    "Raça": "anão",
+    "Profissão": "sacerdote de Blator"
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Cadell",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Barão de Porteval, líder do grupo que, no diário, planejou destruir os 12 generais da morte com sua cavalaria de lanças.",
+   "campos": {
+    "Cargo": "barão de Porteval"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Erweeni",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sábia autora do diário sobre a caça aos generais da morte; planejava atacá-los com flechas, raios e bolas de fogo, com três sósias.",
+   "campos": {
+    "Profissão": "sábia"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Gladius",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Alto-sacerdote de Blator, com visões de batalha, membro do grupo que perseguia os generais da morte.",
+   "campos": {
+    "Profissão": "alto-sacerdote de Blator"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Moronti",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote de Sevides da cidade de Porteval, encarregado da proteção do grupo e de aprisionar o portador do cristal.",
+   "campos": {
+    "Profissão": "sacerdote de Sevides",
+    "Onde está": "Porteval"
+   },
+   "paginas": [
+    42,
+    43
+   ]
+  },
+  {
+   "nome": "Formicus",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Assassino diminuto do grupo que caçava os generais da morte.",
+   "campos": {
+    "Profissão": "assassino"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Ludicus",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Assassino diminuto do grupo que caçava os generais da morte.",
+   "campos": {
+    "Profissão": "assassino"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Generais da Morte",
+   "tipo": "organizacao",
+   "aliases": [
+    "12 generais da morte"
+   ],
+   "resumo": "Doze antigos generais bankdis que perderam a mortalidade e se tornaram zumbis conscientes e poderosos, em geral à frente de grandes contingentes em batalhas grandes; surgiram pelo uso do Cristal de Sangue.",
+   "campos": {
+    "Membros": "12 zumbis, antigos generais bankdis"
+   },
+   "paginas": [
+    42,
+    43
+   ]
+  },
+  {
+   "nome": "Colégio Elemental de Savarossa",
+   "tipo": "organizacao",
+   "aliases": [
+    "Colégio Elemental"
+   ],
+   "resumo": "Colégio de magia elemental que guarda o pergaminho com o método de criação do Círculo da Chama.",
+   "campos": {
+    "Sede": "Savarossa"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Savarossa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade sede do Colégio Elemental, onde Cisar foi mago elementalista.",
+   "campos": {},
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Calinior",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Lugar ao norte do qual fica a torre de Cisar.",
+   "campos": {
+    "Reino": "Dantsem"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Dantsem",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Terra onde fica Calinior e, ao norte dela, a torre de Cisar.",
+   "campos": {},
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Runa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade-estado que guardava o último Colar de Mutus Líber, saqueada na invasão bankdi.",
+   "campos": {},
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Porteval",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de que Cadell é barão e Moronti sacerdote.",
+   "campos": {},
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Rio Aura",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio onde se planejava sepultar o Cristal de Sangue.",
+   "campos": {},
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Tronum",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Lugar a três dias de viagem da comunidade de Kilam, alcançado pelas hordas da Seita.",
+   "campos": {},
+   "paginas": [
+    47
+   ]
+  },
+  {
+   "nome": "Ordem de Blator",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Ordem de Blator, que possui alguns Mensageiros Moldazi.",
+   "campos": {},
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Clã Vurbom",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Clã anão de que um dos grandes sacerdotes de Blator, pai de Dorper, fazia parte.",
+   "campos": {},
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Parom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade dos anões que concedeu as Luvas de Parom a Kilam; sacerdotes de Parom têm facilidades na criação de itens.",
+   "campos": {},
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa cultuada por rastreadores e sacerdotes que tecem as Mantas de Maira.",
+   "campos": {},
+   "paginas": [
+    47
+   ]
+  },
+  {
+   "nome": "Maira Mon",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Senhora da Terra e Rainha das Montanhas, cuja vontade se manifesta no portador do Cinturão de Maira. O livro não afirma que seja a mesma Maira das mantas.",
+   "campos": {
+    "Domínios": [
+     "terra",
+     "montanhas"
+    ]
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Sevides",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cujo sacerdote Moronti integra o grupo do diário.",
+   "campos": {},
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Lagarto do Gelo",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Criatura de cujos chifres se fazem os Marfins de Blark; capaz de soprar um bafo congelante.",
+   "campos": {
+    "Ataques": "bafo congelante"
+   },
+   "paginas": [
+    48
+   ]
+  },
+  {
+   "nome": "Dragão Negro",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Criatura de cujo couro é feito o Buraco Infernal.",
+   "campos": {},
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Guerreiro Caído",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Condição de guerreiro que vendeu a alma aos demônios, como Gulian.",
+   "campos": {},
+   "paginas": [
+    43
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Cisar Chama de Bronze",
+   "para": "Círculo da Chama",
+   "tipo": "criou"
+  },
+  {
+   "de": "Cisar Chama de Bronze",
+   "para": "Colégio Elemental de Savarossa",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Cisar Chama de Bronze",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Calinior",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Colégio Elemental de Savarossa",
+   "para": "Savarossa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colar de Mutus Líber",
+   "para": "Lar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Colar de Mutus Líber",
+   "para": "Runa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cristal de Sangue",
+   "para": "Bankdi",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Generais da Morte",
+   "para": "Cristal de Sangue",
+   "tipo": "usa"
+  },
+  {
+   "de": "Cadell",
+   "para": "Porteval",
+   "tipo": "governa"
+  },
+  {
+   "de": "Moronti",
+   "para": "Porteval",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Moronti",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Gladius",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Erweeni",
+   "para": "Generais da Morte",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cadell",
+   "para": "Generais da Morte",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Gladius",
+   "para": "Generais da Morte",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Moronti",
+   "para": "Generais da Morte",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Formicus",
+   "para": "Generais da Morte",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ludicus",
+   "para": "Generais da Morte",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Elos de Palier e Amuleto da Servidão",
+   "para": "Palier",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Palier",
+   "para": "Elos de Palier e Amuleto da Servidão",
+   "tipo": "criou"
+  },
+  {
+   "de": "Gulian Cruz de Sangue",
+   "para": "Elos de Palier e Amuleto da Servidão",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Gulian Cruz de Sangue",
+   "para": "Guerreiro Caído",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Gulian Cruz de Sangue",
+   "para": "Ordem de Palier",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Elos de Palier e Amuleto da Servidão",
+   "para": "Ordem de Palier",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Histeria Hilariante",
+   "para": "Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Jóias da Fobia",
+   "para": "Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Jaelar",
+   "para": "Luvas da Perdição",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Kilam Marreta Braba",
+   "para": "Luvas de Parom",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Parom",
+   "para": "Luvas de Parom",
+   "tipo": "criou"
+  },
+  {
+   "de": "Kilam Marreta Braba",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Kilam Marreta Braba",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Kilam Marreta Braba",
+   "para": "Tronum",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Maira",
+   "para": "Manta de Maira",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Blark",
+   "para": "Marfins de Blark",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Marfins de Blark",
+   "para": "Lagarto do Gelo",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Buraco Infernal",
+   "para": "Dragão Negro",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Blark",
+   "para": "Blur",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Mensageiro Moldazi",
+   "para": "Império Molda",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Mensageiro Moldazi",
+   "tipo": "usa"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dorper",
+   "para": "O Cinturão de Maira",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Dorper",
+   "para": "Maira Mon",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "O Cinturão de Maira",
+   "para": "Blur",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Maira Mon",
+   "para": "O Cinturão de Maira",
+   "tipo": "patrono_de"
+  }
+ ]
+}

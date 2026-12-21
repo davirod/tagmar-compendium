@@ -1,0 +1,1032 @@
+{
+ "livro": "035",
+ "paginas": [
+  9,
+  40
+ ],
+ "entidades": [
+  {
+   "nome": "Teloar Goldrin",
+   "tipo": "personagem",
+   "aliases": [
+    "Teolar Goldrin",
+    "Teolar Goldrim",
+    "Teloar Goldrim",
+    "Teloar",
+    "Teolar",
+    "o Necromântico"
+   ],
+   "resumo": "Mago necromante do Colégio Necromântico, estágio 7, devoto de Plandis. Herdeiro de uma família rica, abandonou tudo por estudos ocultos e hoje vive escondido numa caverna ao sul de Tálamo, de onde ameaça a cidade.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Mago (Colégio Necromântico)",
+    "Estágio": "7",
+    "Cargo": "Necromante condenado à fogueira, foragido",
+    "Onde está": "Esconderijo de Teloar, ao sul de Tálamo",
+    "Personalidade": "Tímido, recluso e estudioso, hoje vingativo",
+    "Objetivos": "Reunir as três peles tatuadas dos irmãos Lançal, invocar a Necro-Hidra e destruir Tálamo",
+    "Segredo": "Aos 20 anos soube que a família Goldrin enriquecera de modo desleal, forjando títulos e descumprindo pactos, e passou a odiá-la. Apaixonou-se por Ágata, que preferiu um Lançal; depois evocou carniçais comandados por um espectro menor contra a família, foi preso e condenado à fogueira, mas fugiu. Tem um dos anéis de O Elo dos Heróis, usa Reanimados como assassinos, Sombras Maiores e Menores, um Homúnculo e um mastim infernal, e conta com Emili, que lhe passa informações sobre os Lançal. Se escapar, jura vingança.",
+    "Magias e poderes especiais": [
+     "Análise",
+     "Invisibilidade",
+     "Raio Elétrico",
+     "Transporte Dimensional",
+     "Medo",
+     "Necroanimação",
+     "Putrefação"
+    ],
+    "Nota": "O nome varia no livro: Teloar, Teolar, Teloar Goldrin, Goldrim."
+   },
+   "paginas": [
+    26,
+    31
+   ]
+  },
+  {
+   "nome": "Família Goldrin",
+   "tipo": "organizacao",
+   "aliases": [
+    "Goldrins"
+   ],
+   "resumo": "Família abastada e bem relacionada com o senhor do território, de origem desleal, da qual Teloar se afastou; expulsou a governanta Zilmara e foi atacada por mortos-vivos de Teloar.",
+   "campos": {
+    "Membros": [
+     "Teloar Goldrin"
+    ]
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Zilmara",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Governanta da família Goldrin que cuidou de Teloar na infância e foi expulsa da cidade sob acusação de roubo.",
+   "campos": {
+    "Profissão": "Governanta"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Daegus Lançal",
+   "tipo": "personagem",
+   "aliases": [
+    "Daegus"
+   ],
+   "resumo": "Um dos três irmãos Lançal, pai de Henrique, de razoável tesouro e devoto de Selimom, que contrata os heróis para achar o irmão Augustu e depois para protegê-lo.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Comerciante",
+    "Onde está": "Casa amarela em Tálamo (às vezes na casa do filho)",
+    "Personalidade": "Abatido, devoto e orgulhoso do filho",
+    "Objetivos": "Achar Augustu; manter os laços da família com Vei-Portertã; ver Henrique governante",
+    "Segredo": "Tem tatuada nas costas a parte que controla a criatura invocada; se salvo, oferece o Arco de Luz aos heróis. Foi condicionado desde a infância a nunca mostrar a tatuagem."
+   },
+   "paginas": [
+    14,
+    15,
+    19,
+    26
+   ]
+  },
+  {
+   "nome": "Augustu Lançal",
+   "tipo": "personagem",
+   "aliases": [
+    "Augusto",
+    "Augustu"
+   ],
+   "resumo": "Irmão de Daegus, importador de madeira, ferro e comida, apreciador de bebidas, endividado com a taberna A Dose Salvadora. Desaparece antes da aventura.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Importador de matérias-primas",
+    "Onde está": "Desaparecido",
+    "Segredo": "Já está morto, raptado e morto pela Sombra Maior de Teloar para obter a parte do feitiço em suas costas. Era apaixonado por Emili, cuja ambição não via; uma filha, Karina, nasceu dos dois."
+   },
+   "paginas": [
+    15,
+    16,
+    27
+   ]
+  },
+  {
+   "nome": "Hesor Lançal",
+   "tipo": "personagem",
+   "aliases": [
+    "Hesor",
+    "Hersor"
+   ],
+   "resumo": "Irmão de Daegus, ferreiro que consertava armas de aventureiros, o mais pobre dos três. Encontrado morto no Grande Santuário.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Ferreiro",
+    "Onde está": "Falecido (enterrado em Tálamo)",
+    "Segredo": "Foi morto pela Sombra Maior de Teloar, que arrancou a pele das costas para o ritual. Foi aventureiro e amigo de Imiril Pégrande."
+   },
+   "paginas": [
+    17,
+    18,
+    27
+   ]
+  },
+  {
+   "nome": "Henrique",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filho de Daegus, tido pelo pai como mente sábia e futuro governante; mora numa casa pequena amarela em Tálamo.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde está": "Tálamo"
+   },
+   "paginas": [
+    14,
+    26
+   ]
+  },
+  {
+   "nome": "Ágata Lançal",
+   "tipo": "personagem",
+   "aliases": [
+    "Ágata"
+   ],
+   "resumo": "Jovem que os heróis encontram atacada por gigantes e que diz precisar chegar a Tálamo, onde seu filho Daegus estaria doente. Carrega um medalhão mágico e some após lhe passar o amuleto.",
+   "campos": {
+    "Raça": "Humana (espírito)",
+    "Onde está": "Falecida",
+    "Personalidade": "Gentil e insistente",
+    "Segredo": "É o espírito da mãe de Daegus, enviada por Selimom para levar o grupo a Daegus e dar o Amuleto de Proteção de Selimom ao mais honrado do grupo; os gigantes a atacaram de propósito para ser 'salva'. Em vida foi camponesa de trigo, prometida a um Lançal e amada por Teloar Goldrin, que não correspondeu."
+   },
+   "paginas": [
+    9,
+    11,
+    26
+   ]
+  },
+  {
+   "nome": "Alchivor",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote de Selimom de estágio 10, de voz mansa e bondoso com os pobres, forasteiro conquistou Tálamo. Dispõe de 33 pontos de Karma para Curas Físicas e Espirituais e lidera a multidão que invade a caverna após a vitória.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Sacerdote de Selimom",
+    "Estágio": "10",
+    "Cargo": "Sacerdote do Grande Santuário",
+    "Onde está": "Tálamo",
+    "Objetivos": "Tornar-se Sumo Sacerdote, mas falta-lhe apoio político",
+    "Segredo": "Ajuda os heróis revelando a biografia de Teloar."
+   },
+   "paginas": [
+    17,
+    20,
+    21,
+    27
+   ]
+  },
+  {
+   "nome": "Emili",
+   "tipo": "personagem",
+   "aliases": [
+    "Emíli"
+   ],
+   "resumo": "Cortesã frequentadora de tavernas e ex-amante de Augustu, mãe de sua filha Karina, interessada nas posses dos homens. Passou informações sobre os Lançal a Teloar e depois se arrepende.",
+   "campos": {
+    "Raça": "Humana",
+    "Profissão": "Cortesã",
+    "Onde está": "Tálamo",
+    "Segredo": "Sabia que as tatuagens nas costas de Augustu valiam algo e viu em Teloar a chance de enriquecer; hoje sente remorso e medo e pode mostrar o bosque onde se encontravam."
+   },
+   "paginas": [
+    20,
+    21,
+    27
+   ]
+  },
+  {
+   "nome": "Fladir",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Pequenino que trabalha para o taberneiro de A Dose Salvadora e conta sobre a dívida e o gato preto de Augustu.",
+   "campos": {
+    "Raça": "Pequenino",
+    "Profissão": "Atendente de taberna",
+    "Onde está": "A Dose Salvadora"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Imiril Pégrande",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Antigo companheiro de aventuras de Hesor, hoje escritor e desenhista de mapas arruinado na cidade de Tória, em Calco, que pede dinheiro emprestado por carta.",
+   "campos": {
+    "Profissão": "Escritor e cartógrafo",
+    "Onde está": "Tória, Calco"
+   },
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Vei-Portertã",
+   "tipo": "personagem",
+   "aliases": [
+    "VeiPortentã",
+    "Vei-Portentã"
+   ],
+   "resumo": "Autoridade de quem Daegus quer manter a proximidade e a quem uma pessoa poderia levar provas sobre os verdadeiros donos das terras.",
+   "campos": {},
+   "paginas": [
+    25,
+    27
+   ]
+  },
+  {
+   "nome": "Lenotor",
+   "tipo": "criatura",
+   "aliases": [
+    "necrodragão"
+   ],
+   "resumo": "Necrodragão que um historiador poderia encontrar ao correlacionar escritas antigas, gancho de continuação.",
+   "campos": {
+    "Categoria": "Dragões mortos-vivos"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [
+    "Selimon"
+   ],
+   "resumo": "Divindade que envia o espírito de Ágata para ajudar os Lançal e cujo templo é o Grande Santuário de Tálamo; patrono de Alchivor e de Daegus.",
+   "campos": {
+    "Seguidores": [
+     "Daegus Lançal",
+     "Alchivor"
+    ]
+   },
+   "paginas": [
+    5,
+    11,
+    15,
+    28
+   ]
+  },
+  {
+   "nome": "Crisagom",
+   "tipo": "divindade",
+   "aliases": [
+    "Crizagom"
+   ],
+   "resumo": "Divindade cujos devotos Ágata procura para entregar o medalhão de Selimom.",
+   "campos": {},
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Plandis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade venerada por Teloar Goldrin, representada pela máscara metade ouro metade ferro no esconderijo.",
+   "campos": {
+    "Seguidores": [
+     "Teloar Goldrin"
+    ]
+   },
+   "paginas": [
+    22,
+    31
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade invocada por Calmare Lançal na carta aos descendentes.",
+   "campos": {},
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Amuleto de Proteção de Selimom",
+   "tipo": "item",
+   "aliases": [
+    "medalhão",
+    "Amuleto"
+   ],
+   "resumo": "Amuleto divino que dá Círculo de Proteção 6 e, uma vez por semana, luz equivalente a Luz 2 com Canção de Ânimo 5. Se o portador morre (EF < -15), a Proteção de Selimom o ressuscita, após o que o amuleto deve ser passado a um desconhecido merecedor.",
+   "campos": {
+    "Tipo": "Amuleto divino",
+    "Poderes": [
+     "Círculo de Proteção 6 (1×/dia)",
+     "Luz 2 + Canção de Ânimo 5 (1×/semana)",
+     "A Proteção de Selimom: Ressurreição 10 + Curas Espirituais 10 + Curas Físicas 9, automática quando EF < -15"
+    ],
+    "Requisitos": "Dado e recebido de bom grado; liga-se ao novo dono e retorna a ele se perdido ou roubado",
+    "Maldições": "Uso leviano pode causar maldição; sem novo merecedor após uma semana, teste diário de Resistência à Magia (força 20) ou perde 1 EF por dia",
+    "História": "Remonta à guerra contra A Seita",
+    "Onde está": "Com o escolhido por Ágata"
+   },
+   "paginas": [
+    11,
+    28
+   ]
+  },
+  {
+   "nome": "Arco de Luz",
+   "tipo": "item",
+   "aliases": [
+    "Arco Mágico"
+   ],
+   "resumo": "Arco de guerra de origem arcana, criado pelos elfos para sinalizar posições e coordenar caçadas; dá +2 em ataque e dano e permite duas vezes por dia disparar uma flecha com a magia Luz 5.",
+   "campos": {
+    "Tipo": "Arco de guerra",
+    "Poderes": "+2 ataque e dano; flecha com Luz 5, 2×/dia",
+    "Onde está": "Oferecido por Daegus se for salvo"
+   },
+   "paginas": [
+    20,
+    28
+   ]
+  },
+  {
+   "nome": "Diário de Teloar",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Livro com a biografia de Teloar e as descobertas de suas viagens, incluindo a verdade sobre os heróis que salvaram Tálamo; abre ganchos para continuações.",
+   "campos": {
+    "Tipo": "Diário",
+    "Onde está": "Compartimento secreto no quarto do esconderijo"
+   },
+   "paginas": [
+    23,
+    29
+   ]
+  },
+  {
+   "nome": "Encanto dos Irmãos Lançal",
+   "tipo": "conceito",
+   "aliases": [
+    "feitiço das costas dos Lançal"
+   ],
+   "resumo": "Poderoso feitiço dividido em três partes tatuadas nas costas dos irmãos Lançal; juntas dão vida a uma criatura maior que um elefante, voadora. A parte de Daegus contém o controle sobre a criatura.",
+   "campos": {
+    "Quando": "Feitiço fixado alguns meses antes da morte de Calmare",
+    "Consequências": "Sem a terceira pele, a Necro-Hidra invocada fica fora de controle e ataca o vilarejo"
+   },
+   "paginas": [
+    19,
+    23,
+    29
+   ]
+  },
+  {
+   "nome": "Sombra",
+   "tipo": "criatura",
+   "aliases": [
+    "Sombra Maior",
+    "Sombra Menor",
+    "Sombras"
+   ],
+   "resumo": "Morto-vivo de forma sombria flutuante, de pele negra como breu, às vezes com duas asas e duas bocas. A Sombra Maior caça os irmãos Lançal para Teloar, arrancando a pele das costas sem deixar cortes; as Sombras Menores guardam locais e atacam por trás.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Estágio": "Menor e Maior",
+    "Aparência": "Figura totalmente negra com duas asas e duas bocas (descrição infantil)",
+    "Comportamento": "Flutua sem deixar pegadas, infiltra-se por frestas",
+    "Ataques": "Toque (deixa a pele esbranquiçada)",
+    "Variantes": [
+     "Sombra Menor",
+     "Sombra Maior"
+    ],
+    "Habitat": "Esconderijo de Teloar"
+   },
+   "paginas": [
+    16,
+    19,
+    22,
+    30
+   ]
+  },
+  {
+   "nome": "Reanimado",
+   "tipo": "criatura",
+   "aliases": [
+    "Reanimados"
+   ],
+   "resumo": "Mortos reanimados por Teloar como assassinos de cota de malha completa e elmo fechado, armados com arcos e espadas de mão e meia; podem ser tomados por vivos, e lutam até a destruição. Cinco deles eram ladrões executados.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Ataques": [
+     "Arco de guerra",
+     "Espada de mão e meia"
+    ],
+    "Defesa": "Cota de malha completa e elmo fechado",
+    "Comportamento": "Não falam mesmo se capturados"
+   },
+   "paginas": [
+    17,
+    18
+   ]
+  },
+  {
+   "nome": "Mastim Infernal",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Cão demoníaco que acompanha um dos esqueletos na entrada do esconderijo de Teloar; ataca com Hálito Flamejante e mordida.",
+   "campos": {
+    "Categoria": "Cães infernais",
+    "Ataques": [
+     "Hálito Flamejante",
+     "Mordida"
+    ]
+   },
+   "paginas": [
+    21,
+    30
+   ]
+  },
+  {
+   "nome": "Homúnculo",
+   "tipo": "criatura",
+   "aliases": [
+    "Homúnculo do Necromântico"
+   ],
+   "resumo": "Pequena criatura alada de uns 30 cm que se disfarça de gato, chama as Sombras Menores e serve de mensageiro a Teloar.",
+   "campos": {
+    "Categoria": "Criaturas artificiais",
+    "Comportamento": "Fica invisível e retorna a Teloar",
+    "Aparência": "30 cm, com asas"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Necro-Hidra",
+   "tipo": "criatura",
+   "aliases": [
+    "Necro-hidra"
+   ],
+   "resumo": "Gigantesca criatura morta-viva que Teloar invoca com as peles tatuadas dos irmãos Lançal. Existe em versões de 2 e de 3 cabeças que atacam com mordidas; sem o controle da terceira pele, ataca o vilarejo.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Ataques": "Mordida",
+    "Variantes": [
+     "Necro-Hidra de 2 cabeças (Estágio 8, EF 126, EH 48)",
+     "Necro-Hidra de 3 cabeças (Estágio 10, EF 150, EH 70)"
+    ],
+    "Comportamento": "Fora de controle, vai à cidade quando chega a 50% de EH",
+    "Energia física (EF)": "126 ou 150",
+    "Energia heroica (EH)": "48 ou 70",
+    "Nota": "Os números da tabela do PDF saíram embaralhados; os valores citados são os mais prováveis."
+   },
+   "paginas": [
+    23,
+    24,
+    30
+   ]
+  },
+  {
+   "nome": "Gigante da Colina",
+   "tipo": "criatura",
+   "aliases": [
+    "Gigantes da Colina"
+   ],
+   "resumo": "Gigantes enfurecidos que atacam Ágata numa clareira, usando porretes.",
+   "campos": {
+    "Categoria": "Gigantes",
+    "Ataques": "Porrete",
+    "Energia física (EF)": "65 (71)"
+   },
+   "paginas": [
+    8,
+    30
+   ]
+  },
+  {
+   "nome": "Esqueleto",
+   "tipo": "criatura",
+   "aliases": [
+    "Esqueletos"
+   ],
+   "resumo": "Morto-vivo que guarda o esconderijo de Teloar, treina nas áreas internas e se levanta dos ossos no cume.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Ataques": "Lança leve"
+   },
+   "paginas": [
+    21,
+    23,
+    30
+   ]
+  },
+  {
+   "nome": "Zumbi",
+   "tipo": "criatura",
+   "aliases": [
+    "Zumbi consciente",
+    "Zumbis"
+   ],
+   "resumo": "Morto-vivo; dois zumbis conscientes guardam a porta dos aposentos de Teloar.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Variantes": [
+     "Zumbi consciente"
+    ],
+    "Ataques": "Mordida"
+   },
+   "paginas": [
+    22,
+    30
+   ]
+  },
+  {
+   "nome": "Mortos-Vivos",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Categoria do bestiário que agrupa esqueletos, zumbis, sombras, reanimados e a Necro-Hidra.",
+   "campos": {},
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade em cuja região fica Tória, onde vive Imiril Pégrande.",
+   "campos": {},
+   "paginas": [
+    29
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Teloar Goldrin",
+   "para": "Família Goldrin",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Teloar Goldrin",
+   "para": "Colégio Necromântico",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Teloar Goldrin",
+   "para": "Plandis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Teloar Goldrin",
+   "para": "Esconderijo de Teloar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Teloar Goldrin",
+   "para": "Tálamo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Teloar Goldrin",
+   "para": "Daegus Lançal",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Teloar Goldrin",
+   "para": "Ágata Lançal",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Teloar Goldrin",
+   "para": "Emili",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Teloar Goldrin",
+   "para": "Zilmara",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Teloar Goldrin",
+   "para": "O Elo dos Heróis",
+   "tipo": "usa"
+  },
+  {
+   "de": "Teloar Goldrin",
+   "para": "Necro-Hidra",
+   "tipo": "criou"
+  },
+  {
+   "de": "Teloar Goldrin",
+   "para": "Reanimado",
+   "tipo": "criou"
+  },
+  {
+   "de": "Sombra",
+   "para": "Teloar Goldrin",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Reanimado",
+   "para": "Teloar Goldrin",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Homúnculo",
+   "para": "Teloar Goldrin",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Mastim Infernal",
+   "para": "Teloar Goldrin",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Esqueleto",
+   "para": "Teloar Goldrin",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Zumbi",
+   "para": "Teloar Goldrin",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Necro-Hidra",
+   "para": "Teloar Goldrin",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Sombra",
+   "para": "Esconderijo de Teloar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Esqueleto",
+   "para": "Esconderijo de Teloar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Zumbi",
+   "para": "Esconderijo de Teloar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Mastim Infernal",
+   "para": "Esconderijo de Teloar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Necro-Hidra",
+   "para": "Tálamo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sombra",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Reanimado",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Esqueleto",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Zumbi",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Necro-Hidra",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Gigante da Colina",
+   "para": "Ágata Lançal",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Daegus Lançal",
+   "para": "Tálamo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Daegus Lançal",
+   "para": "Henrique",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Daegus Lançal",
+   "para": "Augustu Lançal",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Daegus Lançal",
+   "para": "Hesor Lançal",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Daegus Lançal",
+   "para": "Ágata Lançal",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Daegus Lançal",
+   "para": "Calmare Lançal",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Daegus Lançal",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Daegus Lançal",
+   "para": "Vei-Portertã",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Daegus Lançal",
+   "para": "Arco de Luz",
+   "tipo": "usa"
+  },
+  {
+   "de": "Augustu Lançal",
+   "para": "Tálamo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Augustu Lançal",
+   "para": "Emili",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Augustu Lançal",
+   "para": "A Dose Salvadora",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Hesor Lançal",
+   "para": "Tálamo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Hesor Lançal",
+   "para": "Imiril Pégrande",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Henrique",
+   "para": "Tálamo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ágata Lançal",
+   "para": "Selimom",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Ágata Lançal",
+   "para": "Amuleto de Proteção de Selimom",
+   "tipo": "usa"
+  },
+  {
+   "de": "Amuleto de Proteção de Selimom",
+   "para": "Selimom",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Alchivor",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Alchivor",
+   "para": "Grande Santuário",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Alchivor",
+   "para": "Tálamo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Selimom",
+   "para": "Grande Santuário",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Emili",
+   "para": "Tálamo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Fladir",
+   "para": "A Dose Salvadora",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Imiril Pégrande",
+   "para": "Calco",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lenotor",
+   "para": "Teloar Goldrin",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Máscara de Plandis",
+   "para": "Plandis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Calmare Lançal",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Calmare Lançal",
+   "para": "Encanto dos Irmãos Lançal",
+   "tipo": "criou"
+  },
+  {
+   "de": "Encanto dos Irmãos Lançal",
+   "para": "Daegus Lançal",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Encanto dos Irmãos Lançal",
+   "para": "Necro-Hidra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Teloar Goldrin",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Família Goldrin",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Zilmara",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Daegus Lançal",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Augustu Lançal",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Hesor Lançal",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Henrique",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ágata Lançal",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Alchivor",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Emili",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Fladir",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Imiril Pégrande",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Vei-Portertã",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Lenotor",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Amuleto de Proteção de Selimom",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Arco de Luz",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Diário de Teloar",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Diário de Teloar",
+   "para": "Esconderijo de Teloar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Diário de Teloar",
+   "para": "Teloar Goldrin",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Sombra",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Reanimado",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Mastim Infernal",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Homúnculo",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Necro-Hidra",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Gigante da Colina",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Esqueleto",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Zumbi",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Selimom",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Plandis",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Encanto dos Irmãos Lançal",
+   "para": "A Vingança",
+   "tipo": "aparece_em"
+  }
+ ]
+}

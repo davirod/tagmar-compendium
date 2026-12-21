@@ -1,0 +1,799 @@
+{
+ "livro": "013",
+ "paginas": [
+  1,
+  57
+ ],
+ "entidades": [
+  {
+   "nome": "Traição & Magia",
+   "tipo": "obra",
+   "resumo": "Romance em doze capítulos, com prólogo e epílogo, narrado como um manuscrito escrito em 1500 D.C. pelo cronista Iaquim Cibac para o rei Azuma Olives I de Dantsem. Conta a lenda da princesa Elira e do mago Figvel, passada no Castelo das Brumas, em Léon, por volta de 822 D.C.",
+   "campos": {
+    "Autor": "Antonio Joalison Araujo Moraes",
+    "Ilustração da capa": "Sergio Artigas",
+    "Coordenação": "Marcelo Rodrigues",
+    "Publicação": "Projeto Tagmar, 4/2/2008",
+    "Onde se passa": "Reino de Dantsem, na cidade de Léon e no Castelo das Brumas; moldura em 1500 D.C., enredo por volta de 822 D.C.",
+    "Sinopse": "Em 1500 D.C., com Dantsem ameaçada pela guerra contra Verrogar e sem herdeiro, o cronista Iaquim Cibac registra uma lenda antiga. O príncipe Cresuel morre num ritual de um mago encapuzado que aliou-se a orcos para se vingar de seu pai. O rei Jorge I está moribundo e o príncipe Jorge II manda prender o mago Figvel, que a princesa Elira (amante de juventude de Figvel) pede ao jovem sacerdote Elril que defenda. Na cela, Figvel revela que Elril é filho dele e de Elira, um gêmeo de Cresuel entregue ao Templo ao nascer. O mestre do Templo, Servilis, e o lorde Avriom de Calinior contrataram assassinos pela mesma razão: eliminar Elira ou o filho bastardo. Servilis morre ao salvar Elira, Elril mata o assassino Elmer, Calinior e Jorge I morrem no mesmo dia, e Figvel parte com o filho. O epílogo conta que a história se repete: Dantsem sem herdeiro direto às vésperas de guerra.",
+    "Nota": "Os créditos trazem Antonio Joalison Araujo Moraes como autor; o texto da obra é assinado por seu narrador fictício, Iaquim Cibac.",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "Traição e Magia"
+   ],
+   "paginas": [
+    2,
+    57
+   ]
+  },
+  {
+   "nome": "Dantsem",
+   "tipo": "reino",
+   "resumo": "Reino humano cuja capital é Léon, governado pela dinastia Jorge e depois por Azuma Olives I. Seu brasão é um escudo de ferro com um touro e dois martelos. Em 1500 D.C. enfrenta a guerra contra Verrogar sem herdeiro direto; na lenda de Elira, o reino vive um longo período de paz e prosperidade sob Jorge I.",
+   "campos": {
+    "Capital": "Léon",
+    "Governo": "Monarquia hereditária",
+    "Governante": "Rei Jorge I (no enredo, por volta de 822 D.C.); rei Azuma Olives I (em 1500 D.C.)",
+    "Religião": "Culto a Selimom",
+    "Terreno": "Rios, bosques e morros; costa ao fundo",
+    "Clima": "Estações bem marcadas; primavera florida e outono com árvores desfolhadas",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "Reino de Dantsem",
+    "dantseniano"
+   ],
+   "paginas": [
+    5,
+    38
+   ]
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "resumo": "Reino governado por Attos I. Em 1500 D.C. declarou guerra a Dantsem após a morte de um dos filhos do rei e marcha sobre Léon.",
+   "campos": {
+    "Governante": "Attos I",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "verrogari"
+   ],
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Léon",
+   "tipo": "cidade",
+   "resumo": "Capital de Dantsem, onde ficam o Castelo das Brumas e o Templo de Selimom. Tem ruas de paralelepípedos brancos, comerciantes ricos na rua principal e lojas de lâminas e de magos. Era já uma grande cidade em 425 D.C. Em 1500 D.C. é o alvo do exército de Verrogar.",
+   "campos": {
+    "Reino": "Dantsem",
+    "Conhecida por": "Castelo das Brumas; Templo de Selimom; Taverna Cão de Jade",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    7,
+    9
+   ]
+  },
+  {
+   "nome": "Castelo das Brumas",
+   "tipo": "local",
+   "resumo": "Castelo real de Dantsem no alto de um morro, em Léon. Tem muro de oito metros, portão de ferro-escuro com um navio e uma quimera, jardins, um jardim-labirinto, fonte com a imagem de um homem sobre corpos, torre sem janelas, calabouço e cemitério real.",
+   "campos": {
+    "Onde fica": "Léon, Dantsem",
+    "Função": "Residência da família real e sede da corte",
+    "Perigos": "No enredo, assassinatos e uma conspiração",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "Castelo"
+   ],
+   "paginas": [
+    9,
+    10
+   ]
+  },
+  {
+   "nome": "Templo de Selimom",
+   "tipo": "local",
+   "resumo": "Templo na cidade de Léon, sede dos sacerdotes de Selimom e casa de Elril. Tem paredes de vinte metros de pedra, porta de ferro e duas estátuas de mármore de Selimom. Seu Mestre é Servilis.",
+   "campos": {
+    "Onde fica": "Léon, abaixo do Castelo das Brumas",
+    "Função": "Templo e escola de sacerdotes de Selimom",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    7,
+    55
+   ]
+  },
+  {
+   "nome": "Templo de Selimom do Castelo das Brumas",
+   "tipo": "local",
+   "resumo": "Templo dedicado a Selimom, especialmente para a família real, junto ao Castelo das Brumas. Ali ficou o corpo do príncipe Cresuel, untado com óleos para não apodrecer, e ali ficam estátuas de heróis e performances de Selimom.",
+   "campos": {
+    "Onde fica": "Castelo das Brumas",
+    "Função": "Templo da família real",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    17,
+    23
+   ]
+  },
+  {
+   "nome": "Torre do Castelo das Brumas",
+   "tipo": "local",
+   "resumo": "Torre gigantesca, sem janelas e com uma única porta de ferro mágico, construída em tempos remotos por esforço físico e místico. É o aposento do mago Figvel e onde ele e Elira se encontraram em segredo.",
+   "campos": {
+    "Onde fica": "Castelo das Brumas",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Calabouço do Castelo das Brumas",
+   "tipo": "local",
+   "resumo": "Prisão subterrânea do castelo, de corredores sombrios, grades e celas com portas de ferro mágico cobertas de runas de proteção. Figvel ficou preso ali com algemas mágicas.",
+   "campos": {
+    "Onde fica": "Castelo das Brumas",
+    "Função": "Prisão de condenados",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "calabouço"
+   ],
+   "paginas": [
+    11,
+    24
+   ]
+  },
+  {
+   "nome": "Escola da Luz",
+   "tipo": "local",
+   "resumo": "Escola onde Elril se preparou para o sacerdócio, e onde estudou a História das Guerras.",
+   "campos": {
+    "Função": "Formação de sacerdotes",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "nome": "Taverna Cão de Jade",
+   "tipo": "local",
+   "resumo": "Taverna da capital, em 1500 D.C., batizada em memória do anel de jade que Elril recebeu na noite de seu nascimento.",
+   "campos": {
+    "Onde fica": "Léon",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Regai",
+   "tipo": "cidade",
+   "resumo": "Vila de pescadores no rio, cerca de 20 quilômetros abaixo do vilarejo destruído pelos orcos. Seus pescadores recolheram a menina sobrevivente.",
+   "campos": {
+    "Reino": "Dantsem",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "vila de Regai"
+   ],
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Colina Sonleyon",
+   "tipo": "cidade",
+   "resumo": "Cidade de Dantsem, cujos arredores campestres serviam de senha de reconhecimento: a pergunta sobre as flores dos campos de Novini.",
+   "campos": {
+    "Reino": "Dantsem",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "nome": "Novini",
+   "tipo": "regiao",
+   "resumo": "Campos verdes citados em uma senha de reconhecimento; a resposta certa era cavalinhos-prata e bétulas alaranjadas, flores que não crescem nos arredores de Colina Sonleyon.",
+   "campos": {
+    "Terreno": "Campos verdes",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "campos de Novini"
+   ],
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "nome": "Vulcão Forja",
+   "tipo": "regiao",
+   "resumo": "Vulcão próximo aos anões, de onde vem o minério ferro-morto.",
+   "campos": {
+    "Habitantes": "Anões",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "nome": "Rio Aura",
+   "tipo": "regiao",
+   "resumo": "Rio perto do qual viviam tribos que, em 425 D.C., disputaram o poder após a morte de Leônio, iniciando uma nova guerra.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "resumo": "Deus cultuado em Dantsem, com templos na cidade e no castelo, patrono de Servilis e de Elril. O texto o chama de Deus do amor, Deus Justo, Deus da Firmeza de Espírito e Deus da Paz. É representado por um homem forte com lança e escudo de leão.",
+   "campos": {
+    "Símbolo": "Lança e escudo com rosto de leão (estátua)",
+    "Domínios": "Amor; justiça; firmeza de espírito; paz",
+    "Seguidores": "Sacerdotes e a família real de Dantsem",
+    "Nota": "Os títulos variam entre capítulos e não há nenhum designado como principal.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    7,
+    21
+   ]
+  },
+  {
+   "nome": "Crisagom",
+   "tipo": "divindade",
+   "resumo": "Deus da Bravura, invocado por Tilosos na noite em que Cresuel morreu.",
+   "campos": {
+    "Domínios": "Bravura",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "resumo": "Divindade citada em uma bênção de um sacerdote ao rei de Dantsem.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "resumo": "Entidade citada em uma única metáfora: o 'véu de Cruine' sobre o assassino Elmer ao cair.",
+   "campos": {
+    "Nota": "O texto não diz se é divindade, lugar ou conceito; foi classificada como divindade por conjetura.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Orco",
+   "tipo": "raca",
+   "resumo": "Criaturas descritas como de mal evidente na face, de pele dura e olhos amarelados. Atacam vilarejos, usam lanças de guarda, arcos, espadas e machados, e agem em hordas. No conto, uma horda serve a um mago encapuzado que se vinga de Jorge II.",
+   "campos": {
+    "Aparência": "Olhos amarelados; pele dura",
+    "Temperamento": "Cruel; luta à noite e em grupo",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "Orcos"
+   ],
+   "paginas": [
+    16,
+    19
+   ]
+  },
+  {
+   "nome": "Anão",
+   "tipo": "raca",
+   "resumo": "Raça citada como fornecedora do minério ferro-morto, que vem de perto do vulcão Forja.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "Anões"
+   ],
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "nome": "Elfo",
+   "tipo": "raca",
+   "resumo": "Raça citada por sua memória 'dádiva dos deuses', consultada pelo cronista Iaquim Cibac. A língua élfica deu o nome Elril.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "Elfos",
+    "élfico"
+   ],
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Anel de Jade",
+   "tipo": "item",
+   "resumo": "Anel de prata com um cão de jade entalhado, joia do deserto. Foi o único objeto que Elira deu ao filho levado pela serva na noite do parto, e é a prova que liga Elril a Figvel e Elira.",
+   "campos": {
+    "Tipo": "Joia",
+    "Onde está": "Com Elril",
+    "História": "Entregue à criança desaparecida por Elira, inconsciente; encontrado com Elril bebê no Templo.",
+    "Nota": "O livro descreve o anel ora como 'anel de jade', ora como 'anel de prata com um cão de jade'.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    13,
+    40
+   ]
+  },
+  {
+   "nome": "Algemas Mágicas",
+   "tipo": "item",
+   "resumo": "Algemas encantadas que drenam o karma de um conjurador, impedindo-o de usar magias. Foram postas em Figvel e retiradas por ordem de Elril.",
+   "campos": {
+    "Tipo": "Algemas",
+    "Poderes": "Drenam o karma de quem as usa, impedindo magias",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    11,
+    25
+   ]
+  },
+  {
+   "nome": "Ferro-Morto",
+   "tipo": "item",
+   "resumo": "Minério valioso dos anões próximos ao vulcão Forja, usado em portas de ambientes secretos e aposentos de proteção. Em outros trechos aparece a 'porta de ferro mágico' dos calabouços.",
+   "campos": {
+    "Tipo": "Material",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "ferro-morto"
+   ],
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Clero de Selimom",
+   "tipo": "organizacao",
+   "resumo": "Sacerdotes e acólitos de Selimom, liderados pelo Mestre do Templo (no enredo, Servilis). Servilis chefia o Templo na cidade, e Deril aconselha o rei em assuntos divinos.",
+   "campos": {
+    "Líder": "Servilis",
+    "Sede": "Templo de Selimom",
+    "Objetivo": "Culto a Selimom e obras de bondade",
+    "Fonte": "conto"
+   },
+   "aliases": [
+    "sacerdotes de Selimom"
+   ],
+   "paginas": [
+    7,
+    21
+   ]
+  },
+  {
+   "nome": "Dinastia Jorge",
+   "tipo": "organizacao",
+   "resumo": "Dinastia real de Dantsem formada por Jorge I, Jorge II e o herdeiro frustrado Cresuel (que seria Jorge III).",
+   "campos": {
+    "Membros": [
+     "Jorge I",
+     "Jorge II",
+     "Cresuel"
+    ],
+    "Fonte": "conto"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Guerra entre Dantsem e Verrogar",
+   "tipo": "evento",
+   "resumo": "Guerra declarada por Verrogar a Dantsem em 1500 D.C., sem motivo esclarecido, após a morte de um dos filhos de Attos I.",
+   "campos": {
+    "Quando": "1500 D.C.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Morte do príncipe Cresuel",
+   "tipo": "evento",
+   "resumo": "Emboscada de orcos e de um mago encapuzado ao príncipe Cresuel e 25 soldados, perto de um vilarejo destruído, que terminou com a maldição do príncipe e seu corpo devolvido ao castelo. Tilosos jurou silêncio aos sobreviventes sobre a covardia do príncipe.",
+   "campos": {
+    "Quando": "Início da primavera, três noites antes do enredo principal",
+    "Onde": "Vilarejo de pescadores perto de Regai",
+    "Consequências": "Prisão de Figvel; desencadeou a conspiração de Servilis e Calinior",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    16,
+    20
+   ]
+  },
+  {
+   "nome": "Morte do rei Jorge I",
+   "tipo": "evento",
+   "resumo": "Morte de Jorge I na manhã da segunda semana de primavera, no mesmo dia que Servilis, Elmer e Avriom de Calinior; Calinior o estrangulou e morreu de crise de tosse.",
+   "campos": {
+    "Quando": "Segunda semana da primavera",
+    "Onde": "Castelo das Brumas",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    48,
+    53
+   ]
+  },
+  {
+   "nome": "Disputa das tribos do rio Aura",
+   "tipo": "evento",
+   "resumo": "Guerra entre tribos próximas ao rio Aura, depois da morte do fundador Leônio em 425 D.C.; dada pelo cronista como a primeira vez em que Dantsem ficou sem herdeiro direto.",
+   "campos": {
+    "Quando": "425 D.C.",
+    "Onde": "Rio Aura",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Brasão de Dantsem",
+   "tipo": "conceito",
+   "resumo": "Escudo de ferro com um touro no centro e dois martelos nos cantos superiores, encimado por um touro sobre as patas traseiras brandindo os chifres.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    38
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Léon",
+   "para": "Dantsem",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Léon",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Castelo das Brumas",
+   "para": "Léon",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo de Selimom",
+   "para": "Léon",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Taverna Cão de Jade",
+   "para": "Léon",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo de Selimom do Castelo das Brumas",
+   "para": "Castelo das Brumas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torre do Castelo das Brumas",
+   "para": "Castelo das Brumas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Calabouço do Castelo das Brumas",
+   "para": "Castelo das Brumas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Regai",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Colina Sonleyon",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Escola da Luz",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Verrogar",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Guerra entre Dantsem e Verrogar",
+   "para": "Dantsem",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Clero de Selimom",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Clero de Selimom",
+   "para": "Templo de Selimom",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Selimom",
+   "para": "Clero de Selimom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Vulcão Forja",
+   "para": "Anão",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ferro-Morto",
+   "para": "Anão",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Ferro-Morto",
+   "para": "Vulcão Forja",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Morte do príncipe Cresuel",
+   "para": "Regai",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Morte do rei Jorge I",
+   "para": "Castelo das Brumas",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Disputa das tribos do rio Aura",
+   "para": "Rio Aura",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Dinastia Jorge",
+   "para": "Dantsem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Brasão de Dantsem",
+   "para": "Dantsem",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Taverna Cão de Jade",
+   "para": "Anel de Jade",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Algemas Mágicas",
+   "para": "Calabouço do Castelo das Brumas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Traição & Magia",
+   "para": "Dantsem",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Traição & Magia",
+   "para": "Castelo das Brumas",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Traição & Magia",
+   "para": "Léon",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Léon",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Castelo das Brumas",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Templo de Selimom",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Templo de Selimom do Castelo das Brumas",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Torre do Castelo das Brumas",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Calabouço do Castelo das Brumas",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Escola da Luz",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Taverna Cão de Jade",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Regai",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Colina Sonleyon",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Novini",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Vulcão Forja",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Rio Aura",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Selimom",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Crisagom",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Maira",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Cruine",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Orco",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Anão",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Elfo",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Anel de Jade",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Algemas Mágicas",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ferro-Morto",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Clero de Selimom",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Dinastia Jorge",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Guerra entre Dantsem e Verrogar",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Morte do príncipe Cresuel",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Morte do rei Jorge I",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Disputa das tribos do rio Aura",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Brasão de Dantsem",
+   "para": "Traição & Magia",
+   "tipo": "aparece_em"
+  }
+ ]
+}

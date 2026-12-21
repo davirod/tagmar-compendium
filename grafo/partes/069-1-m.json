@@ -1,0 +1,506 @@
+{
+ "livro": "069",
+ "paginas": [
+  100,
+  108
+ ],
+ "entidades": [
+  {
+   "nome": "Vouxiz",
+   "tipo": "divindade",
+   "aliases": [
+    "A Névoa Gananciosa",
+    "Névoa Gananciosa",
+    "Vouxis",
+    "Princesa Vouxiz"
+   ],
+   "resumo": "Princesa Infernal e titã-segunda, gerada por Antredom no estômago a partir de essência do titã Ar e sangue da deusa Gânis. Herdou o domínio dos ventos, a criação de névoas e a fome convertida em poder. Devorou ninfas de Gânis, foi amaldiçoada e banida ao inferno, e agora cobiça tornar-se rainha dos treze reinos infernais, preparando invasão do reino de Morrigalti.",
+   "campos": {
+    "Domínios": [
+     "Ganância",
+     "Ambição",
+     "Ventos",
+     "Névoas",
+     "Brumas"
+    ],
+    "Símbolo": "Três símbolos: um olho sobre um V; três espirais num triângulo; um olho dentro de espiral de três voltas",
+    "Cores": "Azul escuro",
+    "Aparência": "Névoa densa e fria, humanoide, com dentes, garras e olhos de escuridão; furiosa vira furacão; antes do aprisionamento parecia ninfa alada pálida de pele azul escamosa e asas brancas",
+    "Temperamento": "Ambiciosa, persistente, mutável como o vento, usa palavras do oponente contra ele",
+    "Descendentes": [
+     "Crias dos Ventos"
+    ],
+    "Relação com os demais príncipes": "Alianças temporárias para derrubar outros; quer controlar o inferno; relação fria com Antredom, com quem às vezes divide banquetes; doentia com o meio-irmão Udoviom",
+    "Relação com os deuses": "Rixa com Gânis, sua mãe involuntária",
+    "Festas": [
+     "Noite da Cobiça (dia 8 do mês do Ouro)",
+     "Ritos das Brumas (dia 3 do mês da Água)"
+    ],
+    "Doutrinas": [
+     "Cobice o próximo e aja com ganância",
+     "Quem não cobiça será alvo de cobiça",
+     "Observe a noite da cobiça e o rito das brumas",
+     "Traidores do culto morrem sufocados",
+     "Servos de Gânis morram afogados"
+    ],
+    "Reino": "Oitavo reino infernal"
+   },
+   "paginas": [
+    100,
+    101,
+    102
+   ]
+  },
+  {
+   "nome": "Crias dos Ventos",
+   "tipo": "criatura",
+   "aliases": [
+    "Cria dos Ventos",
+    "Crias do vento"
+   ],
+   "resumo": "Névoas amaldiçoadas, descendentes de Vouxiz, que vagam por pântanos e bosques e tomam o corpo de quem se afogou, de preferência crianças ou mulheres como escárnio a Gânis. Perto da água gritam por socorro para atrair vítimas, afogam-nas, consomem a alma e trocam de corpo.",
+   "campos": {
+    "Categoria": "Descendentes de Vouxiz",
+    "Habitat": "Pântanos e bosques, perto de corpos d'água",
+    "Comportamento": "Atraem e afogam vítimas"
+   },
+   "paginas": [
+    102
+   ]
+  },
+  {
+   "nome": "Noite da Cobiça",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Dia 8 do mês do Ouro: seguidores de Vouxiz apresentam nomes de rivais e as posses que cobiçam e fazem pactos com servos da princesa para prosperar contra os marcados, pagando um preço.",
+   "campos": {
+    "Quando": "Dia 8 do mês do Ouro"
+   },
+   "paginas": [
+    102
+   ]
+  },
+  {
+   "nome": "Ritos das Brumas",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Dia 3 do mês da Água: cultistas listam ambições, lançam-nas num caldeirão e evocam brumas que capturam vítimas, afogadas ao fim da noite como escárnio a Gânis; quem sacrifica mais ganha bênção de prosperidade por um ano.",
+   "campos": {
+    "Quando": "Dia 3 do mês da Água"
+   },
+   "paginas": [
+    102
+   ]
+  },
+  {
+   "nome": "Culto de Vouxiz",
+   "tipo": "organizacao",
+   "aliases": [
+    "Seguidores de Vouxiz",
+    "Casa de Vouxiz"
+   ],
+   "resumo": "Seita da ganância, ativa à noite em locais ermos, florestas sombrias, picos, costas e rios, e cultuada como 'deusa dos ventos' por povos primitivos; alguns navios piratas de Porto Livre seriam tripulados por seguidores. Templo amplo ao ar livre com altar de pedra e dezoito estrelas de 2 m divididas em três partes; mantos azuis de camurça e incensários de ervas profanas.",
+   "campos": {
+    "Líder": "Vouxiz",
+    "Sede": "Templo nos Mangues das Terras Selvagens (mais sagrado)",
+    "Vestimenta": "Mantos azuis de camurça com capuz, incensários, adornos de ouro",
+    "Doutrinas": [
+     "Cobice o próximo",
+     "Ambição e ganância trazem prosperidade",
+     "Traidores sufocados",
+     "Servos de Gânis afogados"
+    ],
+    "Influência política": "Ventos e névoas causam desastres, desaparecimentos e mortes"
+   },
+   "paginas": [
+    103,
+    104
+   ]
+  },
+  {
+   "nome": "Templo de Vouxiz nos Mangues",
+   "tipo": "local",
+   "aliases": [
+    "templo mais sagrado de Vouxiz"
+   ],
+   "resumo": "Local mais sagrado dos devotos de Vouxiz, numa região de ruínas nos Mangues das Terras Selvagens, com dezoito estrelas de mais de 5 m e uma mesa de pedra central com uma pequena caixa.",
+   "campos": {
+    "Onde fica": "Mangues, Terras Selvagens"
+   },
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "nome": "Mangues das Terras Selvagens",
+   "tipo": "regiao",
+   "aliases": [
+    "Mangues"
+   ],
+   "resumo": "Região de mangue nas distantes Terras Selvagens, onde fica o templo mais sagrado de Vouxiz.",
+   "campos": {
+    "Terreno": "Mangue com ruínas"
+   },
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "nome": "Colar de Vou",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Relíquia encontrada nas guerras contra a Seita, de pérolas negras com um símbolo de Vouxiz gravado no centro; quem o porta gera ventos intensos, até ciclones. Faz parte de uma lenda da vinda dos príncipes infernais.",
+   "campos": {
+    "Tipo": "Colar de pérolas negras",
+    "Poderes": "Gera ventos intensos e ciclones"
+   },
+   "paginas": [
+    103,
+    100
+   ]
+  },
+  {
+   "nome": "Laço do Enforcado",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Laço usado por gerações pelos maiores cultistas de Vouxiz para sacrificar vítimas; teria ganhado senciência. Ao comando, salta como cobra e se enrola no pescoço de uma pessoa.",
+   "campos": {
+    "Tipo": "Laço",
+    "Poderes": "Enrola-se no pescoço da vítima ao comando"
+   },
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "nome": "Incenso da Névoa",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Incensário que, com ervas profanas e cânticos, produz nevoeiro cuja direção o portador controla; usado por piratas seguidores de Vouxiz para se aproximar de vítimas ou fugir.",
+   "campos": {
+    "Tipo": "Incensário",
+    "Poderes": "Produz e dirige nevoeiro"
+   },
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "nome": "Caldeirão das Brumas",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Caldeirão de prata abençoado por Vouxiz a um grande cultista Bankdi: produz brumas em qualquer noite e, com sacrifício adequado, evoca um paraelemental da névoa ou elemental do ar por 24 horas.",
+   "campos": {
+    "Tipo": "Caldeirão de prata",
+    "Poderes": "Brumas em qualquer noite; evoca paraelemental da névoa ou elemental do ar por 24 horas"
+   },
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "nome": "Reino de Vouxiz",
+   "tipo": "regiao",
+   "aliases": [
+    "Oitavo Inferno",
+    "oitavo reino infernal"
+   ],
+   "resumo": "Oitavo reino infernal, dos condenados pela ganância, onde as almas são sufocadas de várias formas e os ventos alternam quente e frio. O portal fica a quilômetros sobre um imenso lago: queda livre, afogamento, floresta de brumas com enforcamento em cipós, a cidade de Garfiniane com barracos desabando, e uma torre de escada sem fim. Ilhas voadoras abrigam os covis dos servos, e no salão das brumas no topo Vouxiz devora o que resta das almas.",
+   "campos": {
+    "Capital": "Garfiniane",
+    "Governante": "Vouxiz",
+    "Terreno": "Lago imenso, floresta de brumas, torre central, ilhas voadoras",
+    "Clima": "Ventos alternadamente muito quentes e muito frios",
+    "Habitantes": "Condenados pela ganância, demônios alados, elementais do ar, crias do vento, paraelementais da névoa, demônios semelhantes a sereias",
+    "Perigos": "Cinco provações: queda, afogamento, enforcamento, soterramento e escalada da torre"
+   },
+   "paginas": [
+    104,
+    105
+   ]
+  },
+  {
+   "nome": "Garfiniane",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade do reino de Vouxiz: imensa torre de cujo topo não se vê, cercada de ruínas e pequeno muro, onde condenados são forçados a erguer barracos que desabam soterrando outros.",
+   "campos": {
+    "Reino": "Reino de Vouxiz",
+    "Governante": "Berzeu (guardião)"
+   },
+   "paginas": [
+    104,
+    105
+   ]
+  },
+  {
+   "nome": "Berzeu",
+   "tipo": "personagem",
+   "aliases": [
+    "Guardião Berzeu"
+   ],
+   "resumo": "Guardião de Garfiniane: criatura esquelética em cavalo horripilante, tatuada, com colar de ossos, imensa espada prateada e buracos no lugar dos olhos. Em vida foi líder militar das Tribos do Sul, ambicioso e cruel; matou crianças em sacrifícios e foi morto por Ismiria, devota da deusa das águas e da maternidade.",
+   "campos": {
+    "Cargo": "Guardião de Garfiniane",
+    "Onde está": "Garfiniane",
+    "Aparência": "Esquelético, cavalo horripilante, tatuagens, saia negra, espada prateada",
+    "Segredo": "Em vida tinha visão do futuro; foi morto por Ismiria que lhe arrancou os olhos"
+   },
+   "paginas": [
+    105
+   ]
+  },
+  {
+   "nome": "Ismiria",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Guerreira devota da deusa das águas e da maternidade que, recém-parida, matou Berzeu para proteger a filha, arrancando-lhe os olhos e apunhalando-o com uma adaga de prata.",
+   "paginas": [
+    105
+   ]
+  },
+  {
+   "nome": "Tribos do Sul",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Tribos do sul que Berzeu liderou numa grande expansão territorial.",
+   "campos": {
+    "Onde vive": "Sul"
+   },
+   "paginas": [
+    105
+   ]
+  },
+  {
+   "nome": "Uno",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade murada, com sacerdote de Gânis, que serviu de refúgio aos irmãos Belis e Jagal na perseguição pela névoa.",
+   "paginas": [
+    100
+   ]
+  },
+  {
+   "nome": "Denégrio",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região onde a influência de Vouxiz é maior, principalmente nas costas e rios, com nevoeiros que fazem os seguidores de Gânis se perderem.",
+   "paginas": [
+    104
+   ]
+  },
+  {
+   "nome": "Prussel",
+   "tipo": "regiao",
+   "aliases": [
+    "pico de Prussel"
+   ],
+   "resumo": "Pico onde Vouxiz provoca quedas de gelo sacudidas por tempestades.",
+   "campos": {
+    "Terreno": "Pico de montanha"
+   },
+   "paginas": [
+    104
+   ]
+  },
+  {
+   "nome": "Amuleto de Amira",
+   "tipo": "item",
+   "aliases": [
+    "joia de Amira"
+   ],
+   "resumo": "Joia entre as mais poderosas do mundo, que Petas usou no inferno para dar alguns minutos de proteção; sua luz queima os demônios como raios celestes, mas revela o paradeiro do portador.",
+   "campos": {
+    "Tipo": "Joia",
+    "Poderes": "Protege por alguns minutos; luz queima demônios",
+    "Onde está": "Com Petas"
+   },
+   "paginas": [
+    107,
+    108
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Vouxiz",
+   "para": "Príncipes Infernais",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Vouxiz",
+   "para": "Reino de Vouxiz",
+   "tipo": "governa"
+  },
+  {
+   "de": "Reino de Vouxiz",
+   "para": "Plano Infernal",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Garfiniane",
+   "para": "Reino de Vouxiz",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Garfiniane",
+   "para": "Reino de Vouxiz",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Berzeu",
+   "para": "Garfiniane",
+   "tipo": "governa"
+  },
+  {
+   "de": "Berzeu",
+   "para": "Vouxiz",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Berzeu",
+   "para": "Tribos do Sul",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Ismiria",
+   "para": "Berzeu",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Vouxiz",
+   "para": "Gânis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Gânis",
+   "para": "Vouxiz",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Vouxiz",
+   "para": "Udoviom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Vouxiz",
+   "para": "Morrigalti",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Vouxiz",
+   "para": "Âmiem",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Vouxiz",
+   "para": "Crias dos Ventos",
+   "tipo": "criou"
+  },
+  {
+   "de": "Crias dos Ventos",
+   "para": "Vouxiz",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Crias dos Ventos",
+   "para": "Reino de Vouxiz",
+   "tipo": "habita"
+  },
+  {
+   "de": "Culto de Vouxiz",
+   "para": "Vouxiz",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Culto de Vouxiz",
+   "para": "Gânis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Culto de Vouxiz",
+   "para": "Templo de Vouxiz nos Mangues",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Templo de Vouxiz nos Mangues",
+   "para": "Mangues das Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mangues das Terras Selvagens",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Culto de Vouxiz",
+   "para": "Porto Livre",
+   "tipo": "habita"
+  },
+  {
+   "de": "Culto de Vouxiz",
+   "para": "Levânia",
+   "tipo": "habita"
+  },
+  {
+   "de": "Culto de Vouxiz",
+   "para": "Prussel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Culto de Vouxiz",
+   "para": "Denégrio",
+   "tipo": "habita"
+  },
+  {
+   "de": "Colar de Vou",
+   "para": "Culto de Vouxiz",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Laço do Enforcado",
+   "para": "Culto de Vouxiz",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Incenso da Névoa",
+   "para": "Culto de Vouxiz",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Caldeirão das Brumas",
+   "para": "Culto de Vouxiz",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Noite da Cobiça",
+   "para": "Vouxiz",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ritos das Brumas",
+   "para": "Gânis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ritos das Brumas",
+   "para": "Vouxiz",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Uno",
+   "para": "Gânis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Amuleto de Amira",
+   "para": "Petas",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Baalgor",
+   "para": "Plano Infernal",
+   "tipo": "habita"
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "livro": "076",
+ "paginas": [
+  86,
+  93
+ ],
+ "entidades": [
+  {
+   "nome": "Caracterizações Sociais",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Caracterizações que afetam como os outros veem o personagem e qual o seu lugar no mundo. Duas têm custo especial, que depende da classe social escolhida: Patrono e Contatos.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Caracterizações": [
+     "Aliança",
+     "Classe Social",
+     "Contatos",
+     "Dívidas",
+     "Fama",
+     "Honra do clã/mestre",
+     "Patrono"
+    ]
+   },
+   "paginas": [
+    86
+   ]
+  },
+  {
+   "nome": "Aliança",
+   "tipo": "regra",
+   "aliases": [
+    "Inimigo (Aliança)",
+    "Seguidor",
+    "Aliado"
+   ],
+   "resumo": "Aliança {-4 a 3}: ligação pessoal muito forte e correspondida com outro indivíduo racional, na forma de aliado (que auxilia da melhor forma que puder) ou de inimigo (que se opõe ao personagem em graus variados). Também há o Seguidor.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Inimigo: soma de hostilidade (quer matar -2; quer humilhar -1) e poder/influência (menor 0; igual -1; maior -2). Se o personagem eliminar o inimigo deve recomprar a caracterização, senão surge outro equivalente. Seguidor e Aliado têm custo na tabela de Aliança (arqui-inimigo, inimigo, rival, inimigo invejoso, seguidor, aliado).",
+    "Como funciona": "Seguidor: leal mas não brilhante; ficha feita pelo mestre com apenas 10 pontos de atributo e sem EH. Mundano: 3 pontos em grupos de armas e 10 pontos de habilidades por estágio, com técnicas de combate como um rastreador. Místico: 1 ponto em grupos de armas, 3 pontos por estágio para magias da lista básica de mago ou bardo e 6 pontos de habilidades por estágio, sem técnicas de combate. Aliado: personagem controlado pelo jogador ou mestre, mas com decisões finais do mestre; o mestre escolhe o estágio e o jogador o cria com as regras de criação (ficha própria, história e caracterizações no verso); ganha experiência como personagem. Não é empregado nem seguidor, tem motivações próprias, vai embora se abusado ou insultado e espera ajuda quando precisar (recusar é insulto grave). Só um aliado por vez.",
+    "Nota": "A tabela de custos da aliança está embaralhada; os valores numéricos de Seguidor e Aliado não podem ser associados com segurança."
+   },
+   "paginas": [
+    86,
+    87
+   ]
+  },
+  {
+   "nome": "Classe Social",
+   "tipo": "regra",
+   "aliases": [
+    "Classe social"
+   ],
+   "resumo": "Classe Social {-2 a 5}: influencia como os outros interagem com o personagem. Na maior parte dos reinos de Tagmar divide-se em Nobreza, Comerciantes, Pessoas Livres e Escravos; por padrão todos são Pessoas Livres. Representa o berço: pelo menos um dos pais tem a mesma classe. O título de nobreza em geral passa só ao primogênito; Comerciante e Artífice nunca são hereditárias, exceto se atuar no mercado. Títulos podem ser conquistados na campanha (compra com moedas e pontos, ou concessão de monarca). A renda é gerada na propriedade e deve ser resgatada no local. Só uma classe por vez, mas pode mudar no jogo.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Classes": [
+     "Escravo",
+     "Ex-escravo",
+     "Pessoa Livre",
+     "Pequeno Comerciante",
+     "Artífice",
+     "Grande Comerciante",
+     "Baixa Nobreza",
+     "Alta Nobreza"
+    ],
+    "Valores": "Faixa -2 a 5, custos por classe na tabela embaralhada.",
+    "Nota": "Os custos individuais das classes não aparecem de forma legível; a faixa é a do título."
+   },
+   "paginas": [
+    87,
+    88
+   ]
+  },
+  {
+   "nome": "Escravo",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Classe social: reconhecível por sinais claros (tatuagens, marcas, grilhões); tem um dono que decide seu destino; escravidão desde o nascimento, por crime ou captura. Aventureiros desta classe são raros, em geral porque o dono tem interesse nos produtos que gera. Escravo fugido é procurado em todos os reinos. -1 nível de dificuldade em primeira impressão (modificador estabelecido), exceto entre escravos; sem direito a propriedades, o dono pode tirar suas posses.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "-2 (limite inferior da faixa)."
+   },
+   "paginas": [
+    87,
+    88
+   ]
+  },
+  {
+   "nome": "Ex-escravo",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Classe social: teoricamente pessoa livre, mas a antiga posição é reconhecida por sinais claros; sofre as penalidades de escravo, exceto que não pode ser procurado por fuga e não tem dono para dar ordens ou confiscar posses.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    88
+   ]
+  },
+  {
+   "nome": "Pessoa Livre",
+   "tipo": "regra",
+   "aliases": [
+    "Aldeão",
+    "Cidadão"
+   ],
+   "resumo": "Classe social padrão de todos os personagens. Quem não participa dos negócios de família comerciante ou de artífices é Pessoa Livre.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "0"
+   },
+   "paginas": [
+    87
+   ]
+  },
+  {
+   "nome": "Pequeno Comerciante",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Classe social: tem mercadoria principal com estoque inicial de 1 m.o. (herdado ou adquirido) e contato com um fornecedor criado pelo mestre como personagem do mestre. +1 coluna em testes de negociação envolvendo a mercadoria.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    88
+   ]
+  },
+  {
+   "nome": "Artífice",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Classe social: tem especialidade escolhida pelo jogador e acesso a oficina e ferramentas complexas (não próprias) em alguma cidade ou vilarejo (forjas, estaleiros, curtumes…); tem contato com um comerciante a quem vende pelo preço padrão (personagem do mestre). +1 coluna em fabricação ou restauro do objeto do emprego.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    88
+   ]
+  },
+  {
+   "nome": "Grande Comerciante",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Classe social: herdou ou criou pequena fortuna e grande influência como comerciante de uma mercadoria; é influente em guilda regional e conhece rotas, comerciantes legalizados e itens da área (em geral um reino inteiro). Possui tenda em cidade média ou grande, que rende 6 moedas de prata por semana, resgatadas no local. +4 colunas em primeira impressão com pequenos ou grandes comerciantes e acesso a itens mundanos da área com 10% de desconto.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    88
+   ]
+  },
+  {
+   "nome": "Baixa Nobreza",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Classe social: cavaleiro real, barão ou visconde, por herança (primogênito) ou feito. Direito a brasão, propriedades e vassalos do tamanho de um vilarejo no interior de um reino; renda de 12 moedas de prata por semana. +1 nível (resultado) em impressão contra Pessoas Livres, Comerciantes e Baixa Nobreza do reino e Baixa Nobreza de outros reinos; é a autoridade máxima da cidade na ausência do monarca.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    88
+   ]
+  },
+  {
+   "nome": "Alta Nobreza",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Classe social: conde, marquês, duque ou título equivalente, por herança ou grande feito. Brasão, propriedades e vassalos do tamanho de uma cidade em qualquer lugar do reino; renda de 25 moedas de prata por semana. +1 nível em impressão contra todos os habitantes do reino e a Baixa ou Alta Nobreza de outros reinos; autoridade máxima em sua cidade na ausência do monarca e certa autoridade nas outras cidades do reino.",
+   "campos": {
+    "Origem": "Regras Complementares"
+   },
+   "paginas": [
+    88
+   ]
+  },
+  {
+   "nome": "Contatos",
+   "tipo": "regra",
+   "aliases": [
+    "Contatos Comerciais",
+    "Contatos Criminosos",
+    "Contatos na Nobreza"
+   ],
+   "resumo": "Contatos {0 a 7}: pessoas conhecidas pela família ou na infância, de um tipo específico (nobreza, comércio ou criminosos), em uma área (um país ou diversas cidades importantes). O custo depende da classe social. O jogador descreve quem são; o serviço de um contato não é gratuito, a caracterização só dá acesso aos meios de obter informação ou serviço.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Custo (comerciais / criminosos / nobreza): Escravo 3/0/7; Ex-escravo 2/1/6; Pessoa livre 1/2/5; Pequeno comerciante 0/3/4; Artífice 1/4/3; Grande comerciante 2/5/2; Baixa nobreza 3/6/1; Alta nobreza 4/7/0.",
+    "Como funciona": "Comerciais: comerciantes comuns, sem meios ou índole para missões arriscadas ou ilegais; conhecem rumores, rotas, preços, mercado negro e, por preço, pessoas importantes. Criminosos: assaltantes, mendigos, contrabandistas, salteadores de uma grande cidade e região; dão acesso a esconderijos, contrabando e informação por pagamento ou favor; não há honra entre criminosos e podem trair. Na nobreza: região do tamanho de um ducado ou condado (exemplos: Ducado de Azanti e a região de A Fronteira); dão acolhida, intercessão em problemas legais e favores sem risco para os nobres, que cobram serviços (entregas, assassinatos, cobrança de impostos, eliminação de bandidos) e raramente dinheiro."
+   },
+   "paginas": [
+    89
+   ]
+  },
+  {
+   "nome": "Dívidas",
+   "tipo": "regra",
+   "aliases": [
+    "Dívida eterna",
+    "Dívida longa",
+    "Dívida curta",
+    "Dívida de Honra",
+    "Dívida de Vida"
+   ],
+   "resumo": "Dívidas {-3 a 2}: vínculo de favor entre o personagem ou sua família e uma pessoa ou grupo. Vantagem quando devem favores ao personagem; desvantagem quando o personagem deve favores. A cobrança é feita pelo mestre, em serviços ou dinheiro, com condições não negociáveis; recusar gera inimigo ou cancela os pontos. Mesmo pagando, o credor só para de cobrar se o jogador recomprar a característica.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Dívida eterna -3 (alta complexidade ou muitos favores; exemplo: família acusada de traição salva pelo grupo aliado). Dívida longa (média complexidade ou vários favores; exemplo: escravo gladiador ajudado pelo treinador). Dívida curta (baixa complexidade; exemplo: fiança paga por estranho). Dívida de honra: o personagem prestou grande favor ou salvou a honra de alguém, que ajuda no que for possível se não contrariar a índole. Dívida de vida: o personagem salvou a vida de alguém, que faz qualquer coisa para ajudar. O jogador pode determinar onde vive o devedor; abusar da boa vontade pode encerrar a dívida.",
+    "Nota": "O texto só traz o número -3 para a dívida eterna; os valores de longa/curta e de honra/vida (até 2) não aparecem legíveis na tabela."
+   },
+   "paginas": [
+    89,
+    90
+   ]
+  },
+  {
+   "nome": "Fama",
+   "tipo": "regra",
+   "aliases": [
+    "Boa fama",
+    "Má fama"
+   ],
+   "resumo": "Fama {-1 ou 1}: reputação boa ou ruim por feito notável ou talento excepcional, em um reino ou vários. Famosos recebem ±1 nível em primeira impressão (modificador estabelecido) com quem os reconhece. Cada região em que é famoso custa ou dá 1 ponto; região é fração de terra de cultura semelhante (molda, runa, verrogari, leva…), ou um grupo entre várias regiões (comerciantes do norte de Tagmar). O jogador escreve o motivo; o mestre aprova motivos e locais. Em Tagmar as informações viajam de forma oral, exagerando feitos. A fama pode oscilar conforme as ações; ser famoso em Dantsem não adianta se a campanha é em Conti.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Boa fama 1; Má fama -1; por região."
+   },
+   "paginas": [
+    90,
+    91
+   ]
+  },
+  {
+   "nome": "Honra do clã/mestre",
+   "tipo": "regra",
+   "aliases": [
+    "Honra do clã",
+    "Honra do mestre",
+    "Clã desonrado",
+    "Mestre desonrado",
+    "Mestre/clã famoso",
+    "Mentor"
+   ],
+   "resumo": "Honra do clã/mestre {-2, 2 ou 5}: por padrão o mestre ou clã do personagem é comum e não interfere em sua vida; esta caracterização altera isso. Clã ou mestre desonrado dá -4 colunas em primeira impressão (modificador de situação); nobres dificilmente falam em público com o personagem. Mestre ou clã famoso: +1 nível em impressão contra quem o conhece, +4 colunas em etiqueta (história do clã) ou sabedoria (realizações do mestre); a fama diminui longe da origem. Mentor {5}: grande e famoso mestre de estágio mínimo 20, com até 5 conhecimentos extraordinários a transmitir, que aconselha mas não acompanha aventuras nem dá presentes.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Desonrado sempre vale -2: reconhecido apenas metade das vezes mas em qualquer lugar -2; reconhecido sempre mas em uma única região -2. Não acumulativas. Mestre/clã famoso 2. Mentor 5.",
+    "Nota": "O valor do mestre/clã famoso (2) é inferido da faixa {-2, 2 ou 5}."
+   },
+   "paginas": [
+    91,
+    92
+   ]
+  },
+  {
+   "nome": "Patrono",
+   "tipo": "regra",
+   "aliases": [
+    "Patrono de Guerra",
+    "Patrono Comercial",
+    "Patrono Político"
+   ],
+   "resumo": "Patrono {0 a 6}: pessoa influente que se interessa pela vida do personagem, com história escrita pelo jogador (quem é, personalidade, objetivo). Atua em guerra, comércio ou política e interfere em sua área quando não lhe trouxer grandes prejuízos. O custo depende da classe social. O patrono deve ser tratado com respeito e recebe de tempos em tempos um agrado.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Custo por classe (Escravo / Ex-escravo / Aldeão-cidadão / Pequeno comerciante / Artífice / Grande comerciante / Baixa nobreza / Alta nobreza): Guerra 1/0/1/2/3/4/5/6; Comercial 4/3/2/1/0/1/2/3; Político 6/5/4/3/2/1/0/1.",
+    "Como funciona": "Guerra: nobre ou comerciante que mantém o personagem armado com os melhores equipamentos mundanos (não repõe o que foi estragado ou perdido fora de missão dele); espera auxílio marcial (torneios de justa ou arco e flecha, duelo em julgamento, treinar subordinados). Comercial: comerciante que dá os menores preços iniciais e compra joias, arte e itens mágicos por preço justo; espera escolta de caravanas, eliminação de concorrentes e proteção pessoal. Político: aristocrata que dá cobertura contra a lei e informação privilegiada; espera informações sobre rotas comerciais, outros aristocratas e segredos de cidades ou nações."
+   },
+   "paginas": [
+    92
+   ]
+  },
+  {
+   "nome": "Adquirindo Caracterizações",
+   "tipo": "regra",
+   "aliases": [
+    "Criação 5a Parte",
+    "Pontos de Caracterização"
+   ],
+   "resumo": "Cada personagem tem 3 Pontos de Caracterização no primeiro estágio e +1 em cada estágio ímpar após o primeiro. O custo consome pontos; caracterizações negativas aumentam os pontos disponíveis na razão 1 para 1, sem limite, mas o mestre decide se o personagem é viável. Uma caracterização pode surgir do desenrolar da história (braço arrancado por crítico de ogro, sequelas de magia Medo), então nunca dá nem custa pontos (custo 0) e só se recompra pela história. Pontos podem ser acumulados.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "Acumulando Pontos: os pontos da criação, de estágio ou de caracterização negativa podem ser acumulados, por escolha do jogador. Anulando Caracterizações: se o jogador não interpreta a caracterização, o mestre adverte e reduz o XP da cena ou aventura e pode retirá-la; pontos de positiva anulada se perdem; os de negativa anulada são debitados dos pontos acumulados (ou ficam negativos), podendo o mestre trocar por outra. Lendo as tabelas: caracterizações na mesma linha de uma tabela são incompatíveis (exemplo: Ateu e Proteção dos deuses); as de linhas diferentes podem ser combinadas (exemplo: inimigo e aliado). A exceção é a tabela de Caracterizações de Origem. Muitas são iniciais e, uma vez adquiridas, algumas só se recompram com magias poderosas."
+   },
+   "paginas": [
+    93,
+    94
+   ]
+  },
+  {
+   "nome": "Caracterizações Iniciais",
+   "tipo": "regra",
+   "aliases": [
+    "Caracterizações iniciais ☆"
+   ],
+   "resumo": "Caracterizações que só podem ser obtidas na criação do personagem e o acompanham desde sempre; marcadas com ☆ ao lado do custo. Se o título não tem a marca, pode ser adquirida a qualquer momento por pontos de caracterização.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Marca": "☆"
+   },
+   "paginas": [
+    93
+   ]
+  },
+  {
+   "nome": "Caracterizações Muito Raras",
+   "tipo": "regra",
+   "aliases": [
+    "Caracterizações muito raras Ⓤ"
+   ],
+   "resumo": "Caracterizações que existem em tão poucas pessoas que são consideradas muito raras: é proibido que mais de um personagem do mesmo grupo de jogadores tenha a mesma; marcadas com Ⓤ ao lado do custo.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Marca": "Ⓤ"
+   },
+   "paginas": [
+    93
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Caracterizações Sociais",
+   "para": "Caracterizações",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Aliança",
+   "para": "Caracterizações Sociais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Classe Social",
+   "para": "Caracterizações Sociais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Contatos",
+   "para": "Caracterizações Sociais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Dívidas",
+   "para": "Caracterizações Sociais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Fama",
+   "para": "Caracterizações Sociais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Honra do clã/mestre",
+   "para": "Caracterizações Sociais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Patrono",
+   "para": "Caracterizações Sociais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Escravo",
+   "para": "Classe Social",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ex-escravo",
+   "para": "Classe Social",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Pessoa Livre",
+   "para": "Classe Social",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Pequeno Comerciante",
+   "para": "Classe Social",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Artífice",
+   "para": "Classe Social",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grande Comerciante",
+   "para": "Classe Social",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Baixa Nobreza",
+   "para": "Classe Social",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Alta Nobreza",
+   "para": "Classe Social",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Contatos",
+   "para": "Classe Social",
+   "tipo": "usa"
+  },
+  {
+   "de": "Patrono",
+   "para": "Classe Social",
+   "tipo": "usa"
+  },
+  {
+   "de": "Contatos",
+   "para": "Azanti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fama",
+   "para": "Primeira Impressão",
+   "tipo": "usa"
+  },
+  {
+   "de": "Honra do clã/mestre",
+   "para": "Primeira Impressão",
+   "tipo": "usa"
+  },
+  {
+   "de": "Classe Social",
+   "para": "Primeira Impressão",
+   "tipo": "usa"
+  },
+  {
+   "de": "Escravo",
+   "para": "Primeira Impressão",
+   "tipo": "usa"
+  },
+  {
+   "de": "Fama",
+   "para": "Dantsem",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fama",
+   "para": "Conti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fama",
+   "para": "Molda",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Caracterizações Iniciais",
+   "para": "Adquirindo Caracterizações",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Caracterizações Muito Raras",
+   "para": "Adquirindo Caracterizações",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Adquirindo Caracterizações",
+   "para": "Caracterizações",
+   "tipo": "parte_de"
+  }
+ ]
+}

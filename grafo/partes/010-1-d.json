@@ -1,0 +1,296 @@
+{
+ "livro": "010",
+ "paginas": [
+  40,
+  45
+ ],
+ "entidades": [
+  {
+   "nome": "Adoradores de Edrom",
+   "tipo": "organizacao",
+   "aliases": [
+    "culto a Edrom"
+   ],
+   "resumo": "Culto xenófobo das aldeias de pastores nos limites das Estepes Vítreas que prega o retorno do deus-rei Edrom e a submissão dos povos da região. Há ao menos um santuário discreto em cada aldeia; tratam transeuntes como infiéis e rumores dizem que bebem sangue de animais sacrificados ou sacrificam viajantes.",
+   "campos": {
+    "Sede": "Aldeias de pastores nos limites das estepes",
+    "Líder": "Xepsé Minael",
+    "Objetivo": "Trazer Edrom de volta",
+    "Membros": "Pastores locais, sacerdotisas"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Xepsé Minael",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote nômade de meia-idade, pele queimada pelo sol, líder dos Adoradores de Edrom. Realiza prodígios em nome do deus-rei, comparáveis aos de um místico que conhece magias antigas; hostiliza forasteiros próximos de locais sagrados. Alguns o veem como guardião do legado de Edrom.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Sacerdote",
+    "Cargo": "Líder dos Adoradores de Edrom",
+    "Onde está": "Viaja entre os vilarejos nos limites das Estepes Vítreas"
+   },
+   "paginas": [
+    43,
+    45
+   ]
+  },
+  {
+   "nome": "Semiránis",
+   "tipo": "personagem",
+   "aliases": [
+    "Semináris",
+    "A Noiva de Edrom"
+   ],
+   "resumo": "Jovem de pele clara e olhos cor de mel, a mais bela da região e principal sacerdotisa do culto a Edrom, chamada A Noiva de Edrom. Vive num vilarejo de pastores perto da rota dos Mangues, onde viajantes desaparecem.",
+   "campos": {
+    "Raça": "Humana",
+    "Profissão": "Sacerdotisa",
+    "Cargo": "Sacerdotisa dos Adoradores de Edrom",
+    "Onde está": "Vilarejo de pastores perto da rota dos Mangues",
+    "Objetivos": "O retorno de Edrom",
+    "Rumores": "Dizem que ela e as colegas seduzem viajantes para emboscadas e sacrifícios humanos"
+   },
+   "paginas": [
+    43,
+    45
+   ]
+  },
+  {
+   "nome": "Torre de Ébano",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Edificação construída por necromantes após a Cisma Flamejante para guardar os conhecimentos da alta necromancia. Fica em local desconhecido no interior das Estepes Vítreas e é um oásis onde a magia dos cristais foi cancelada num raio de cem metros.",
+   "campos": {
+    "Onde fica": "Interior das Estepes Vítreas, local desconhecido",
+    "Função": "Guardar o conhecimento da alta necromancia",
+    "Segredo": "Oásis de terra e água em meio aos cristais; os anões de Blur ficam nervosos ao ouvir falar dele"
+   },
+   "paginas": [
+    43,
+    44
+   ]
+  },
+  {
+   "nome": "Cisma Flamejante",
+   "tipo": "evento",
+   "aliases": [
+    "grande Cisma Flamejante"
+   ],
+   "resumo": "Grande cisma do colégio necromântico, após o qual necromantes, temendo perder seus conhecimentos, construíram a Torre de Ébano.",
+   "campos": {},
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Grigorii",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Inimigos jurados do colégio necromântico que construiu a Torre de Ébano.",
+   "campos": {
+    "Objetivo": "Combater o colégio necromântico"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Colégio Necromântico",
+   "tipo": "organizacao",
+   "aliases": [
+    "necromantes",
+    "colégios necromânticos"
+   ],
+   "resumo": "Colégio de necromantes que construiu a Torre de Ébano, interessados também nas Tumbas dos Reis e na lenda do portal. Anões de Blur os veem com desconfiança.",
+   "campos": {
+    "Sede": "Torre de Ébano"
+   },
+   "paginas": [
+    43,
+    44
+   ]
+  },
+  {
+   "nome": "Espírito dos Cristais",
+   "tipo": "criatura",
+   "aliases": [
+    "Presenças Fantasmagóricas",
+    "assombrações dos cristais"
+   ],
+   "resumo": "Espíritos dos mortos pelas criaturas da noite que vagam pelas estepes à noite; alguns, malignos, usam os cristais para alcançar o mundo material e tragam a alma de quem fita o cristal, apossando-se do corpo. A alma só volta se o corpo for levado às estepes e esconjurado em até um ano.",
+   "campos": {
+    "Categoria": "Mortos-vivos e espíritos",
+    "Habitat": "Estepes Vítreas",
+    "Comportamento": "Aparecem como reflexo nos cristais à noite",
+    "Pontos fracos": "Esconjuração dentro de um ano"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Aura Mística das Estepes",
+   "tipo": "regra",
+   "aliases": [
+    "aura mística"
+   ],
+   "resumo": "A magia dos cristais altera a magia local: objetos cristalizados têm aura mágica; falhas na manipulação do mana têm efeitos catastróficos; magias de terra, água, plantas ou animais não funcionam (exceto sobre o que o viajante traz); magias de ar trazem partículas de cristal; luz amplifica ofuscação; necromancia e ilusões ficam mais fortes; teletransporte é impossível.",
+   "campos": {
+    "Como funciona": "Aplica-se dentro da área afetada pela magia dos cristais",
+    "Valores": "Necromancia e ilusões mais fortes; teletransporte impossível"
+   },
+   "paginas": [
+    40,
+    42
+   ]
+  },
+  {
+   "nome": "Portal para os Planos Inferiores",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Lenda anã de que Edrom achou um portal arcano antigo para os planos inferiores, trancado por encanto do Segundo Ciclo; se quebrado, seria o fim de todos os \"filhos\". Muitos anões creem que o fim de Tindael salvou Tagmar.",
+   "campos": {
+    "Rumores": "Necromânticos recitam a lenda em reuniões secretas; veracidade incerta"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "A Seita"
+   ],
+   "resumo": "Seita vista como o grande mal que assolou os reinos humanos do Mundo Conhecido. Nas Terras Selvagens teve influência indireta: migração de bestiais às Torres, passagem de sacerdotes suspeitos e o Levante dos Mortos nos Mangues.",
+   "campos": {
+    "Objetivo": "Citado como grande mal; detalhes em outros livros"
+   },
+   "paginas": [
+    18,
+    44,
+    48
+   ]
+  },
+  {
+   "nome": "Bankdis",
+   "tipo": "povo",
+   "aliases": [
+    "bankdi"
+   ],
+   "resumo": "Povo ligado à Seita, cujo interesse na região é registrado pelos anões de Blur; grupos foram interceptados por patrulhas anãs. Primeiros chegaram a Ludgrim em 1145 D.C.",
+   "campos": {},
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Esquadra de Mortos-Vivos do Suz",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Rumor de piratas de Porto Livre sobre uma poderosa esquadra de mortos-vivos navegando nas brumas do Suz, que desperta interesse dos colégios necromânticos e faz aventureiros evitarem a rota dos Mangues.",
+   "campos": {
+    "Rumores": "Veracidade incerta"
+   },
+   "paginas": [
+    44
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Adoradores de Edrom",
+   "para": "Edrom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Xepsé Minael",
+   "para": "Adoradores de Edrom",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Semiránis",
+   "para": "Adoradores de Edrom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Adoradores de Edrom",
+   "para": "Estepes Vítreas",
+   "tipo": "habita"
+  },
+  {
+   "de": "Torre de Ébano",
+   "para": "Estepes Vítreas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Torre de Ébano",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Torre de Ébano",
+   "tipo": "criou"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Cisma Flamejante",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Grigorii",
+   "para": "Colégio Necromântico",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Blur",
+   "para": "Colégio Necromântico",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Espírito dos Cristais",
+   "para": "Estepes Vítreas",
+   "tipo": "habita"
+  },
+  {
+   "de": "Aura Mística das Estepes",
+   "para": "Estepes Vítreas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Portal para os Planos Inferiores",
+   "para": "Edrom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Seita",
+   "para": "Torre do Leste",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Bankdis",
+   "para": "Seita",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Blur",
+   "para": "Bankdis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Esquadra de Mortos-Vivos do Suz",
+   "para": "Mar de Suz",
+   "tipo": "habita"
+  },
+  {
+   "de": "Esquadra de Mortos-Vivos do Suz",
+   "para": "Porto Livre",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

@@ -1,0 +1,771 @@
+{
+ "livro": "036",
+ "paginas": [
+  7,
+  61
+ ],
+ "entidades": [
+  {
+   "nome": "Estatueta de Blator",
+   "tipo": "item",
+   "aliases": [
+    "estatueta",
+    "prêmio do Torneio"
+   ],
+   "resumo": "Estatueta de cerâmica, o prêmio do Torneio de Anganom, que Iauranc diz ter sido roubada do Templo de Blator, tendo valor para o povo de Leon. É guardada no quarto do prefeito de Anganom, dentro de um círculo traçado no chão, delineado por velas acesas.",
+   "campos": {
+    "Tipo": "Estatueta de cerâmica",
+    "Onde está": "Quarto de Taurkam, na mansão; depois o vencedor do Torneio",
+    "Poderes": "Nenhum em si; parece mais pesada do que devia",
+    "História": "Segundo a lenda, confeccionada e enviada por Blator, selada por um sacerdote de Selimon com o punhal dentro e guardada num templo de Blator, destruído pela Seita; reapareceu em Anganom e foi cultuada antes de virar prêmio",
+    "Segredo": "Contém o punhal de Blator; um teste de Comércio Fácil mostra que não vale nada como obra de arte e tem menos de vinte anos. Se for quebrada em Leon, o punhal desperta o ataque dos servos"
+   },
+   "paginas": [
+    12,
+    40,
+    46,
+    61
+   ]
+  },
+  {
+   "nome": "Punhal de Blator",
+   "tipo": "item",
+   "resumo": "Punhal branco de material desconhecido, de uns vinte centímetros, com a base incrustada de pedras preciosas e detalhes em ouro, criado nos anos nevoentos do Segundo Ciclo com a ajuda de Blator para pôr fim a uma guerra entre duas cidades. Corta qualquer coisa, e portanto atravessa qualquer armadura, exceto seres vivos, depois do encanto de um sacerdote de Selimon.",
+   "campos": {
+    "Tipo": "Punhal mágico",
+    "Poderes": [
+     "Corta qualquer coisa, exceto seres vivos",
+     "Quem o empunha deve ficar à frente da batalha e ter coragem de ser o primeiro a ser atingido"
+    ],
+    "Onde está": "Selado dentro da estatueta de Blator",
+    "Maldições": "Tocá-lo fora da noite certa é morte certa para Goranca",
+    "Segredo": "É a única coisa capaz de cortar os fios de Lena e libertar Goranca. O deus do jogador avisa em sonho para não entregá-lo; quem o entrega ao velho é punido com perda de magias ou metade da EH por meses"
+   },
+   "paginas": [
+    47,
+    59,
+    61
+   ]
+  },
+  {
+   "nome": "Medalhão de Bantor Cicatriz",
+   "tipo": "item",
+   "aliases": [
+    "medalhão de má sorte"
+   ],
+   "resumo": "Grande medalhão dourado e circular, incrustado de pequenas joias, de pouco valor comercial, que Bantor Cicatriz traz ao pescoço. Atrai aventureiros ávidos por objetos mágicos.",
+   "campos": {
+    "Tipo": "Medalhão amaldiçoado",
+    "Poderes": "Nenhum benéfico",
+    "Maldições": "Faz do portador o azarado do grupo: todo \"sorteio\" ruim (pancada, descoberta, queda) recai sobre ele; só se livra quem o tem retirado contra sua vontade (roubo) ou com Quebra de Encantos 9",
+    "História": "Criado por um sacerdote de Plandis para espalhar confusão; passou de mão em mão trazendo loucura, azar e morte",
+    "Onde está": "No pescoço de Bantor; pode ser tomado do corpo"
+   },
+   "paginas": [
+    8,
+    61
+   ]
+  },
+  {
+   "nome": "Espada Presa Demoníaca",
+   "tipo": "item",
+   "resumo": "Espada +3 forjada por demônios e ofertada a um sacerdote-guerreiro de Mocna, hoje empunhada por Taurkam para controlar seus súditos.",
+   "campos": {
+    "Tipo": "Espada mágica",
+    "Poderes": [
+     "Ajuste +3",
+     "Bola de fogo 5 duas vezes ao dia",
+     "Não ataca nenhum tipo de demônio"
+    ],
+    "Onde está": "Com Taurkam"
+   },
+   "paginas": [
+    61
+   ]
+  },
+  {
+   "nome": "Anel da Sorte",
+   "tipo": "item",
+   "resumo": "Pequeno anel prateado com uma inscrição, escondido num compartimento atrás de um quadro na Biblioteca de Anganom.",
+   "campos": {
+    "Tipo": "Anel mágico",
+    "Poderes": "Sorte 2 constante (só descoberto com Análise)",
+    "Onde está": "Biblioteca de Anganom, atrás do quadro; a inscrição \"Sorte\" em Lanta pode ser lida por pequeninos ou com Escrita (Médio)"
+   },
+   "paginas": [
+    30
+   ]
+  },
+  {
+   "nome": "Cetro de Fedrog",
+   "tipo": "item",
+   "resumo": "Cetro mágico dado a Fedrog por um sacerdote de seu povo.",
+   "campos": {
+    "Tipo": "Cetro mágico",
+    "Poderes": "Terremoto 10",
+    "Onde está": "Com Fedrog; na Arena abre uma fenda de quase cinco metros no piso"
+   },
+   "paginas": [
+    45,
+    56
+   ]
+  },
+  {
+   "nome": "Protetora",
+   "tipo": "item",
+   "resumo": "Espada encantada de Filemom Arlatus, presente de um sacerdote de Crisagom que ele salvou da morte.",
+   "campos": {
+    "Tipo": "Espada mágica",
+    "Poderes": [
+     "+3",
+     "Esconjuração 7, uma vez ao dia"
+    ],
+    "Onde está": "Com Filemom Arlatus"
+   },
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "nome": "Estátua de Ancom",
+   "tipo": "item",
+   "resumo": "Imensa estátua de sete metros de tronco e quatro braços de homem e cabeça e pernas de lobo, de mármore, com uma grande espada de metal de cabo dourado na mão inferior esquerda. Está sobre a Arena de Pedra, coberta com lona no primeiro dia e descoberta no segundo.",
+   "campos": {
+    "Tipo": "Estátua e artefato",
+    "Poderes": "Protegida por Proteção Arcana; invulnerável a qualquer dano até a Lua Negra",
+    "Onde está": "Arena de Pedra de Anganom",
+    "Segredo": "É a estátua de Mocna e contém as almas aprisionadas de tessaldarianos corrompidos. Na Lua Negra fica vulnerável somente a dano físico (continua imune à magia): 150 pontos de dano no tronco ou 50 na cabeça (a 7 m do chão); só armas, de preferência de esmagamento, que causam dano máximo. Quando cai, os haalins menores voltam a ser humanos"
+   },
+   "paginas": [
+    24,
+    25,
+    31,
+    45,
+    58
+   ]
+  },
+  {
+   "nome": "Fios de Lena",
+   "tipo": "item",
+   "resumo": "Três finos fios dourados de cabelo da deusa Lena em torno do pescoço de Goranca, que brilham a ponto de cegar e anulam a maior parte de seu poder.",
+   "campos": {
+    "Tipo": "Maldição divina",
+    "Poderes": "Impedem Goranca de usar magia e hálito flamejante, de sair de casa de pedra e de assumir mais que o corpo de um Dragão Jovem",
+    "Onde está": "No pescoço de Iauranc (Goranca), oculto pela gola"
+   },
+   "paginas": [
+    49,
+    50,
+    59
+   ]
+  },
+  {
+   "nome": "Crônicas de Anganom",
+   "tipo": "item",
+   "resumo": "Grossos livros anuais de registro da cidade, guardados atrás do balcão do bibliotecário; o último, de dois anos atrás, descreve as provas do Torneio e depois fatos do cotidiano e termina bruscamente.",
+   "campos": {
+    "Tipo": "Livro",
+    "Onde está": "Biblioteca de Anganom",
+    "Segredo": "Registra a descoberta da Arena por Turak, a caçada ao animal que matou sua família e a participação de Taurkam e Eterar; prova que a cidade adorava Cambu, e não Ancom"
+   },
+   "paginas": [
+    30,
+    31
+   ]
+  },
+  {
+   "nome": "Torres e Castelos",
+   "tipo": "item",
+   "resumo": "Livro bem conservado da Biblioteca de Anganom, com o qual um personagem pode adquirir a habilidade Engenharia com estudo e treino.",
+   "campos": {
+    "Tipo": "Livro",
+    "Onde está": "Biblioteca de Anganom (Observar Médio)"
+   },
+   "paginas": [
+    31
+   ]
+  },
+  {
+   "nome": "Pergaminho Antigo da Biblioteca",
+   "tipo": "item",
+   "resumo": "Pergaminho antiquíssimo, quase se desfazendo, com trechos grifados sobre os indignos se tornarem dignos e os escolhidos serem completados na Noite da Lua Negra.",
+   "campos": {
+    "Tipo": "Pergaminho",
+    "Onde está": "Biblioteca de Anganom, na armadilha do pedestal",
+    "Segredo": "Fala dos haalins e do processo de conversão na Lua Negra"
+   },
+   "paginas": [
+    30
+   ]
+  },
+  {
+   "nome": "Fragmentos do Templo de Cambu",
+   "tipo": "item",
+   "resumo": "Resto queimado de papéis e livros atrás do altar do templo fechado de Cambu em Anganom, com frases sobre o Selvagem, a imagem abominável, a Lua Negra e a fraqueza da imagem maldita.",
+   "campos": {
+    "Tipo": "Papéis queimados",
+    "Onde está": "Templo de Cambu em Anganom",
+    "Segredo": "Indicam que mãos e instrumentos de homem poderão destruir a imagem na noite da Lua Negra"
+   },
+   "paginas": [
+    27
+   ]
+  },
+  {
+   "nome": "Medalhão de Cambu",
+   "tipo": "item",
+   "resumo": "Medalhão comum de Neldor, presente de valor sentimental, encontrado no escritório do templo da cidade. Neldor dá uma poção mágica ao grupo se o recebe de volta.",
+   "campos": {
+    "Tipo": "Medalhão comum",
+    "Onde está": "Escritório do templo de Cambu em Anganom"
+   },
+   "paginas": [
+    28
+   ]
+  },
+  {
+   "nome": "História do Mundo",
+   "tipo": "item",
+   "resumo": "Volume de história do sacerdote Altusim no escritório de Taurkam.",
+   "campos": {
+    "Tipo": "Livro",
+    "Onde está": "Escritório de Taurkam"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Cultos de Tagmar",
+   "tipo": "item",
+   "resumo": "Livro sobre religião escrito pelo pequenino Ardas Mone, no escritório de Taurkam.",
+   "campos": {
+    "Tipo": "Livro",
+    "Onde está": "Escritório de Taurkam"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Mitos e Monstros",
+   "tipo": "item",
+   "resumo": "Livro de lendas de Tagmar do sábio Alexander Montis, no escritório de Taurkam.",
+   "campos": {
+    "Tipo": "Livro",
+    "Onde está": "Escritório de Taurkam"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Carta de Apresentação de Iauranc",
+   "tipo": "item",
+   "resumo": "Carta escrita e selada por Iauranc, apresentando os portadores como seus enviados capazes e valorosos para o Grande Torneio; qualquer ofensa a eles será ofensa a ele. É exigida para inscrição no Torneio.",
+   "campos": {
+    "Tipo": "Documento (Carta 2)",
+    "Onde está": "Com os jogadores"
+   },
+   "paginas": [
+    16,
+    60
+   ]
+  },
+  {
+   "nome": "Carta de Bantor Cicatriz",
+   "tipo": "item",
+   "resumo": "Carta de apresentação do Visconde de Litória para Iauranc, recomendando Bantor Cicatriz por sua lealdade e valentia.",
+   "campos": {
+    "Tipo": "Documento (Carta 1)",
+    "Onde está": "Com Bantor, e depois com os jogadores"
+   },
+   "paginas": [
+    7,
+    60
+   ]
+  },
+  {
+   "nome": "Carta de Fedrog",
+   "tipo": "item",
+   "resumo": "Carta enviada por Fedrog duas semanas após a aventura, informando que Anganom foi purificada e que os moradores corrompidos foram mortos.",
+   "campos": {
+    "Tipo": "Documento (Carta 3)"
+   },
+   "paginas": [
+    51,
+    60
+   ]
+  },
+  {
+   "nome": "Anel dos Tessaldarianos",
+   "tipo": "item",
+   "resumo": "Anel com curioso símbolo que Fedrog dá a cada herói; quem o mostra será atendido por um tessaldariano.",
+   "campos": {
+    "Tipo": "Anel",
+    "Poderes": "Pedido de ajuda a tessaldarianos"
+   },
+   "paginas": [
+    46
+   ]
+  },
+  {
+   "nome": "Regras do Torneio de Anganom",
+   "tipo": "regra",
+   "resumo": "Regras do Torneio: quatro provas (combate armado, justa, arco e flecha e corrida de obstáculos), cada uma com três etapas, ao longo de três dias. Cada equipe apresenta um participante por prova, servindo os demais de escudeiros, treinadores e enfermeiros. Magia não pode substituir o uso de combate ou habilidade, mas pode aumentar as capacidades do competidor.",
+   "campos": {
+    "Como funciona": [
+     "Cada prova tem três etapas, cada uma vale 1 ponto",
+     "Combates são não mortais",
+     "A equipe com mais pontos vence"
+    ],
+    "Valores": "Máximo de 12 pontos"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Regra Geral dos Combates entre Participantes",
+   "tipo": "regra",
+   "aliases": [
+    "Rega Geral para os combates entre participantes"
+   ],
+   "resumo": "Regra comum aos combates do Torneio: o objetivo é apenas ferir levemente, com armas sem fio nem ponta.",
+   "campos": {
+    "Como funciona": [
+     "Termina no primeiro sangue, o primeiro dano na EF",
+     "A luta não é mortal: todas as armas causam apenas metade do dano",
+     "O único efeito do crítico é causar 100% de dano",
+     "Tentar matar o oponente leva à desclassificação, se o juiz perceber (Observar Médio, coluna 5)"
+    ]
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Prova de Combate Armado",
+   "tipo": "regra",
+   "resumo": "Prova de luta do Torneio, usando a regra geral dos combates; 1 ponto ao primeiro que acertar o físico do oponente.",
+   "campos": {
+    "Como funciona": [
+     "Usa a Regra Geral dos Combates entre Participantes",
+     "Cerca de 30 pessoas participam na primeira etapa"
+    ],
+    "Valores": "Adversários: Guerreiro 1, 2 e 3 nos três dias (estágio 3, 5 e 7, defesa P5(P2), EF 41 segundo a tabela)"
+   },
+   "paginas": [
+    25,
+    52
+   ]
+  },
+  {
+   "nome": "Prova de Arco e Flecha",
+   "tipo": "regra",
+   "resumo": "Prova de pontaria em que dois competidores disparam dez flechas cada um num alvo de cinco círculos coloridos.",
+   "campos": {
+    "Como funciona": [
+     "Cada tiro é um teste na coluna de resolução como contra defesa L1",
+     "O resultado dá a cor atingida",
+     "Vence quem somar mais pontos e ganha 1 ponto para a equipe"
+    ],
+    "Valores": "Amarelo 5, laranja 10, vermelho 20, azul 30, preto 50; branco 0; verde perde 5 (flecha fora do alvo). Adversários: Arqueiro 1, 2 e 3 (estágio 3, 5 e 7, defesa L3(L0), EF 19)"
+   },
+   "paginas": [
+    25,
+    52
+   ]
+  },
+  {
+   "nome": "Prova de Corrida de Obstáculos",
+   "tipo": "regra",
+   "resumo": "Prova de corrida entre dois competidores com três obstáculos, de duração média de dois minutos.",
+   "campos": {
+    "Como funciona": [
+     "Partida: teste de iniciativa",
+     "Paredão de 4 m: Escalar Superfícies Médio",
+     "Corrida: Correr Fácil; se ambos passarem, quem tiver menor Velocidade Básica soma 5 s",
+     "Fosso: Natação Fácil, mesma regra",
+     "Corrida: Correr Fácil",
+     "Cordas: Acrobacias Médio",
+     "Cada falha numa habilidade soma 10 s; até 5 tentativas por obstáculo, senão perde",
+     "Quem chega com menor tempo vence e ganha 1 ponto; empate vence a maior Velocidade Básica"
+    ],
+    "Valores": "Adversários: colunas 3, 5 e 7 com Velocidade Básica 15, 17 e 20 nos três dias"
+   },
+   "paginas": [
+    25,
+    32,
+    35,
+    52,
+    53
+   ]
+  },
+  {
+   "nome": "Prova de Justa",
+   "tipo": "regra",
+   "resumo": "Prova montada em que dois competidores se carregam de lados opostos da pista, com lança acolchoada e dano pela metade.",
+   "campos": {
+    "Como funciona": [
+     "Ataque com as regras de Carga e Combate Montado",
+     "Quem recebe um ataque faz teste de Combate Montado com dificuldade da cor do atacante e cai se falhar",
+     "Quem cai é seguido por seu oponente em combate a pé",
+     "Se a EH acaba e o personagem recebe dano no físico ou crítico, é arremessado e perde",
+     "Proibido atacar a montaria ou carregar contra quem já caiu",
+     "Quem acerta primeiro o físico vence e ganha 1 ponto"
+    ],
+    "Valores": "Adversários: Iriana, Bramur e Chatarr nos três dias"
+   },
+   "paginas": [
+    26,
+    32,
+    36,
+    53
+   ]
+  },
+  {
+   "nome": "Pontuação do Torneio",
+   "tipo": "regra",
+   "resumo": "Sistema de colocação do Torneio: 4 provas de 3 etapas, cada uma vale 1 ponto, máximo 12.",
+   "campos": {
+    "Como funciona": "Soma-se os pontos de todas as provas",
+    "Valores": [
+     "10 ou mais: vence o Torneio",
+     "8 ou 9: segundo lugar, com medalhas",
+     "6 ou 7: terceiro lugar, com homenagem"
+    ]
+   },
+   "paginas": [
+    53
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Estatueta de Blator",
+   "para": "Mansão de Taurkam",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Estatueta de Blator",
+   "para": "Taurkam",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Punhal de Blator",
+   "para": "Estatueta de Blator",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Punhal de Blator",
+   "para": "Goranca",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Estatueta de Blator",
+   "para": "Blator",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Medalhão de Bantor Cicatriz",
+   "para": "Bantor Cicatriz",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Espada Presa Demoníaca",
+   "para": "Taurkam",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Anel da Sorte",
+   "para": "Biblioteca de Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cetro de Fedrog",
+   "para": "Fedrog",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Protetora",
+   "para": "Filemom Arlatus",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Estátua de Ancom",
+   "para": "Arena de Pedra de Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Estátua de Ancom",
+   "para": "Ancom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fios de Lena",
+   "para": "Goranca",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Lena",
+   "para": "Fios de Lena",
+   "tipo": "criou"
+  },
+  {
+   "de": "Crônicas de Anganom",
+   "para": "Biblioteca de Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Eterar",
+   "para": "Crônicas de Anganom",
+   "tipo": "criou"
+  },
+  {
+   "de": "Torres e Castelos",
+   "para": "Biblioteca de Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Pergaminho Antigo da Biblioteca",
+   "para": "Biblioteca de Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Fragmentos do Templo de Cambu",
+   "para": "Templo de Cambu em Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Medalhão de Cambu",
+   "para": "Neldor",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "História do Mundo",
+   "para": "Taurkam",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Cultos de Tagmar",
+   "para": "Taurkam",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Mitos e Monstros",
+   "para": "Taurkam",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Iauranc",
+   "para": "Carta de Apresentação de Iauranc",
+   "tipo": "criou"
+  },
+  {
+   "de": "Durandaus de Litória",
+   "para": "Carta de Bantor Cicatriz",
+   "tipo": "criou"
+  },
+  {
+   "de": "Fedrog",
+   "para": "Carta de Fedrog",
+   "tipo": "criou"
+  },
+  {
+   "de": "Fedrog",
+   "para": "Anel dos Tessaldarianos",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ancom",
+   "para": "Estátua de Ancom",
+   "tipo": "criou"
+  },
+  {
+   "de": "Regra Geral dos Combates entre Participantes",
+   "para": "Regras do Torneio de Anganom",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Prova de Combate Armado",
+   "para": "Regras do Torneio de Anganom",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Prova de Arco e Flecha",
+   "para": "Regras do Torneio de Anganom",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Prova de Corrida de Obstáculos",
+   "para": "Regras do Torneio de Anganom",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Prova de Justa",
+   "para": "Regras do Torneio de Anganom",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Pontuação do Torneio",
+   "para": "Regras do Torneio de Anganom",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Prova de Combate Armado",
+   "para": "Regra Geral dos Combates entre Participantes",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Prova de Justa",
+   "para": "Regra Geral dos Combates entre Participantes",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Regras do Torneio de Anganom",
+   "para": "Torneio de Anganom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Estatueta de Blator",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Punhal de Blator",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Medalhão de Bantor Cicatriz",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Espada Presa Demoníaca",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Anel da Sorte",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Cetro de Fedrog",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Protetora",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Estátua de Ancom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Fios de Lena",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Crônicas de Anganom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Torres e Castelos",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Pergaminho Antigo da Biblioteca",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Fragmentos do Templo de Cambu",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Medalhão de Cambu",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "História do Mundo",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Cultos de Tagmar",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Mitos e Monstros",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Carta de Apresentação de Iauranc",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Carta de Bantor Cicatriz",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Carta de Fedrog",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Anel dos Tessaldarianos",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Regras do Torneio de Anganom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Regra Geral dos Combates entre Participantes",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Prova de Combate Armado",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Prova de Arco e Flecha",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Prova de Corrida de Obstáculos",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Prova de Justa",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Pontuação do Torneio",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  }
+ ]
+}

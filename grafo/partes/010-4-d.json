@@ -1,0 +1,987 @@
+{
+ "livro": "010",
+ "paginas": [
+  205,
+  210
+ ],
+ "entidades": [
+  {
+   "nome": "Terras Selvagens",
+   "tipo": "regiao",
+   "aliases": [
+    "Terras Bárbaras"
+   ],
+   "resumo": "Território dos bárbaros e nômades no norte do Mundo Conhecido, limitado ao norte pelas Muralhas de Goguistá (divisa com Eredra) e as montanhas do sul de Ludgrim, a oeste pelas florestas do reino élfico e pelo Muro, a leste pelo mar e ao sul pela Geleira. Fértil e generosa, tem mais de cem dialetos; abriga também orcos, trolls, ogros, goblins e gigantes.",
+   "campos": {
+    "Clima": "Verão de acúmulo de sustento; outono de chuva e neve; inverno rigoroso com avalanches nas montanhas; primavera de colheita",
+    "Terreno": "Planície fértil ao sul de Eredra, planícies do rio Lágrima, Montes baixos de orcos e trolls, altas montanhas junto à Geleira",
+    "Perigos": "Orcos, trolls, ogros, gigantes, goblins, monstros não catalogados, avalanches",
+    "Habitantes": [
+     "Bárbaro",
+     "Nômade",
+     "Orco",
+     "Troll",
+     "Ogro",
+     "Gigante"
+    ],
+    "Língua": "Malês meridional e mais de cem dialetos"
+   },
+   "paginas": [
+    206,
+    210,
+    211
+   ]
+  },
+  {
+   "nome": "Bárbaro",
+   "tipo": "povo",
+   "aliases": [
+    "Bárbaros",
+    "povos bárbaros",
+    "nações bárbaras",
+    "Bárbaros e Nômades das Terras Selvagens"
+   ],
+   "resumo": "Povos sedentários das Terras Selvagens, parentes dos nômades por ancestralidade (cabelos e olhos claros, altos e fortes) mas de cultura distinta. Organizam-se em nações, clãs de cerca de 20 famílias e aldeias; vivem de pecuária e agricultura e fazem escambo. Cada clã tem estilo próprio de cores e trançado, usados em estandartes e mantos. O líder de uma nação é o Portentã.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Terras Selvagens",
+    "Organização": "Nação → clãs (3 a dezenas) → aldeias (até 5)",
+    "Costumes": "Atacar aldeia sem aviso é vil; crianças vão à caça aos 13 anos; mulheres cuidam da casa e treinam as crianças",
+    "Língua": "Malês meridional",
+    "Principais nações": [
+     "Volin",
+     "Iilim",
+     "Nieru",
+     "Nasinqui",
+     "Margron",
+     "Zumi"
+    ]
+   },
+   "paginas": [
+    211,
+    212,
+    213
+   ]
+  },
+  {
+   "nome": "Nômade",
+   "tipo": "povo",
+   "aliases": [
+    "Nômades",
+    "nação nômade"
+   ],
+   "resumo": "Povo sazonal das Terras Selvagens em declínio, que vive em tendas em formato de domo, em acampamentos de verão e moradas de inverno, só do extrativismo, caça e pesca, sem plantar nem criar animais. Medem a honra pelo status, aceitam qualquer raça, inclusive orcos, que prove seu status, e unem-se rápido quando ameaçados. Têm rixa antiga com os bárbaros, que os chamam de ladrões.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Terras Selvagens",
+    "Organização": "Tribos de 20 a 30 pessoas com um ou dois líderes",
+    "Costumes": "Status define dote e influência; mulheres têm os mesmos direitos",
+    "Inimigos": [
+     "Bárbaro"
+    ]
+   },
+   "paginas": [
+    213,
+    214
+   ]
+  },
+  {
+   "nome": "Portentã",
+   "tipo": "conceito",
+   "aliases": [
+    "Tu-Portentã",
+    "Vei-Portentã"
+   ],
+   "resumo": "Título do líder de uma nação bárbara. O líder de um clã é chamado Tu-Portentã e o de uma aldeia, Vei-Portentã.",
+   "campos": {},
+   "paginas": [
+    213
+   ]
+  },
+  {
+   "nome": "Chiim",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Trigo que nasce selvagem nas planícies das Terras Selvagens e é cultivado de modo rudimentar; serve de alimento e moeda de troca e é base de uma bebida levedada. Colhe-se na primavera, plantado no fim do inverno.",
+   "campos": {
+    "Tipo": "Planta"
+   },
+   "paginas": [
+    211,
+    213
+   ]
+  },
+  {
+   "nome": "Goguistá",
+   "tipo": "personagem",
+   "aliases": [
+    "Goguistá, o Conquistador",
+    "O Conquistador"
+   ],
+   "resumo": "Portentã volim, neto de Vulor/Luvor, considerado junto ao irmão Hiurnis o maior Portentã Volim. Libertou Eredra dos outros volins em 1406 com Hiurnis; em 1450 lutou contra o próprio irmão e o matou. Construiu a Muralha de Goguistá, incluindo o túmulo do irmão, foi declarado protetor perpétuo do triunvirato e recebeu o título de O Conquistador. É bisavô de Veinor.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Portentã Volim",
+    "Segredo": "Preferiria que o irmão não tivesse morrido."
+   },
+   "paginas": [
+    205,
+    206,
+    210
+   ]
+  },
+  {
+   "nome": "Hiurnis",
+   "tipo": "personagem",
+   "aliases": [
+    "Portentã Hiurnis"
+   ],
+   "resumo": "Irmão mais velho de Goguistá e Portentã volim, aliado dele na libertação de Eredra. Depois governou Eredra, foi visto como traidor dos volins e morreu na batalha ao sul do rio Quiris. Seu túmulo faz parte da Muralha de Goguistá.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Portentã Volim / regente de Eredra"
+   },
+   "paginas": [
+    205,
+    206,
+    210
+   ]
+  },
+  {
+   "nome": "Iiurnis",
+   "tipo": "personagem",
+   "aliases": [
+    "Iiurnis"
+   ],
+   "resumo": "Filho de Hiurnis, sobrinho de Goguistá. Capturado após a batalha, fugiu, levou a família para as Terras Selvagens e fundou a nação Iilim, jamais jurando fidelidade ao tio. O texto usa também a grafia Iilins para a nação.",
+   "campos": {
+    "Raça": "Humano",
+    "Nota": "O texto grafa Hiurnis (pai) e Iiurnis (filho); também escreve Iilin/Iilim para a nação."
+   },
+   "paginas": [
+    206,
+    210
+   ]
+  },
+  {
+   "nome": "Veinor Dente Negro",
+   "tipo": "personagem",
+   "aliases": [
+    "Veinor"
+   ],
+   "resumo": "Portentã Volim atual, bisneto de Goguistá, que dirige com punho de ferro os clãs volins em Eredra com cerca de 20 mil homens. Nascido em guerras entre clãs, não se adapta à vida urbana e tenta manter vivo o espírito guerreiro volim, em política decadente: aliados passam aos Iilins.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Portentã Volim, líder de Eredra",
+    "Onde está": "Eredra"
+   },
+   "paginas": [
+    210,
+    215
+   ]
+  },
+  {
+   "nome": "Rupelte",
+   "tipo": "personagem",
+   "aliases": [
+    "Sumo-Sacerdote Rupelte"
+   ],
+   "resumo": "Sumo-Sacerdote de Sevides de Eredra, que recebeu uma mágica enviada pelo Mais Sábio para matar os líderes bankdis. Em 1406 liderou a resistência eredri e obteve ajuda de clãs volins para libertar Eredra. O artefato que usou estaria escondido nas Terras Selvagens, procurado pela Seita para destruição.",
+   "campos": {
+    "Profissão": "Sumo-Sacerdote",
+    "Cargo": "Sumo-Sacerdote de Sevides de Eredra",
+    "Nota": "O texto o situa tanto no domínio bankdi do século XII quanto em 1406; podem ser eventos distintos ou grafia repetida."
+   },
+   "paginas": [
+    206,
+    207,
+    210
+   ]
+  },
+  {
+   "nome": "Avena",
+   "tipo": "personagem",
+   "aliases": [
+    "Somo-Sacerdotisa Avena",
+    "Sumo-Sacerdotisa Avena"
+   ],
+   "resumo": "Sumo-Sacerdotisa que, em 1450, usou intrigas tribais volins para conseguir ajuda de outros volins para libertar Eredra de clãs volins que haviam cruzado o rio Quiris.",
+   "campos": {
+    "Profissão": "Sumo-Sacerdotisa",
+    "Raça": "Humano"
+   },
+   "paginas": [
+    210
+   ]
+  },
+  {
+   "nome": "Tulius Caolho",
+   "tipo": "personagem",
+   "aliases": [
+    "Tulius"
+   ],
+   "resumo": "Líder volin, filho de Graer Mão Torta, que freou a decadência de centenas de anos e reconquistou quase todo o norte. Atacou furtivamente o acampamento margron e morreu com Laer na Batalha de Ódio. Foi sucedido pelo sobrinho Luvor.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Líder dos volins"
+   },
+   "paginas": [
+    208
+   ]
+  },
+  {
+   "nome": "Graer Mão Torta",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Pai de Tulius Caolho.",
+   "campos": {},
+   "paginas": [
+    208
+   ]
+  },
+  {
+   "nome": "Luvor",
+   "tipo": "personagem",
+   "aliases": [
+    "Vulor"
+   ],
+   "resumo": "Sobrinho e sucessor de Tulius Caolho, líder volin por apenas 8 anos. Seu neto veria a Seita, a luta entre irmãos e o domínio de Eredra; Goguistá é dito neto de \"Vulor\".",
+   "campos": {
+    "Raça": "Humano",
+    "Nota": "O texto escreve Luvor e Vulor; assumido como a mesma pessoa."
+   },
+   "paginas": [
+    208,
+    210
+   ]
+  },
+  {
+   "nome": "Laer, o Bruto",
+   "tipo": "personagem",
+   "aliases": [
+    "Laer"
+   ],
+   "resumo": "Líder da nação margron, que marchava e matava com apoio de bestas. Morreu na Batalha de Ódio contra Tulius.",
+   "campos": {
+    "Cargo": "Líder dos Margrons"
+   },
+   "paginas": [
+    208
+   ]
+  },
+  {
+   "nome": "Vraamir",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder nasinqui derrotado na batalha do Monte Ultar, que expulsou seu povo daquela terra. Morreu numa carroça na retirada, com a própria lança cravada no peito.",
+   "campos": {
+    "Cargo": "Líder dos Nasinquis"
+   },
+   "paginas": [
+    208
+   ]
+  },
+  {
+   "nome": "Valgule, o Sinistro",
+   "tipo": "personagem",
+   "aliases": [
+    "Valgule"
+   ],
+   "resumo": "Bárbaro sinistro que, segundo boatos, lidera os Nierus e os orcos Ortoor; lenda diz ser bruxo poderoso capaz de reviver mortos para seu exército.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Líder dos Nierus",
+    "Rumores": "Reviveria mortos para lutar em seu exército."
+   },
+   "paginas": [
+    210,
+    216
+   ]
+  },
+  {
+   "nome": "Eredra",
+   "tipo": "reino",
+   "aliases": [
+    "estado de Eredra"
+   ],
+   "resumo": "Reino ao sul das Terras Selvagens, separado pela Muralha de Goguistá. Libertado em 1406, é hoje ocupado pelos volins sob Veinor. Tem cidades como Efrin e Donatar e é cortado pelo rio Quiris. Veja o Livro dos Reinos.",
+   "campos": {
+    "Governante": "Veinor Dente Negro (ocupante)",
+    "Perigos": "Guerras entre clãs volins, ameaça Iilim e Nieru"
+   },
+   "paginas": [
+    205,
+    210,
+    215
+   ]
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino atingido pelo terror dos Bankdis; suas montanhas do sul são disputadas e marcam parte do limite norte das Terras Selvagens.",
+   "campos": {},
+   "paginas": [
+    206,
+    211
+   ]
+  },
+  {
+   "nome": "Dantsem",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino cuja parte sul foi atingida pelo terror dos Bankdis.",
+   "campos": {},
+   "paginas": [
+    206
+   ]
+  },
+  {
+   "nome": "Donatar",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade atacada pelos bankdis em 1157 d.C. na Fúria do Sul.",
+   "campos": {},
+   "paginas": [
+    209
+   ]
+  },
+  {
+   "nome": "Efrin",
+   "tipo": "cidade",
+   "aliases": [
+    "cidade proibida de Efrin"
+   ],
+   "resumo": "Cidade proibida de Eredra, tomada após nove meses de cerco pela Seita com ajuda de volins e bestas; única grande cidade eredri que não foi tomada pelos clãs volins em 1450.",
+   "campos": {
+    "Reino": "Eredra"
+   },
+   "paginas": [
+    209,
+    210
+   ]
+  },
+  {
+   "nome": "Rio Quiris",
+   "tipo": "regiao",
+   "aliases": [
+    "Quiris"
+   ],
+   "resumo": "Rio ao sul do qual ocorreu a batalha entre Goguistá e Hiurnis; os volins o cruzaram em 1450.",
+   "campos": {},
+   "paginas": [
+    205,
+    210
+   ]
+  },
+  {
+   "nome": "Rio Lágrima",
+   "tipo": "regiao",
+   "aliases": [
+    "Lágrima",
+    "planície do Lágrima"
+   ],
+   "resumo": "Rio e planície controlados pelos zumis desde a vitória sobre os volins; planícies ótimas para pastagem só na primavera e extremamente frias no inverno.",
+   "campos": {
+    "Clima": "Pastagem na primavera; frio extremo no inverno"
+   },
+   "paginas": [
+    208,
+    209,
+    211
+   ]
+  },
+  {
+   "nome": "Monte Ultar",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Local da batalha em que os nasinquis, sob Vraamir, foram derrotados por bestas e gigantes.",
+   "campos": {},
+   "paginas": [
+    208
+   ]
+  },
+  {
+   "nome": "Muralha de Goguistá",
+   "tipo": "local",
+   "aliases": [
+    "Muralhas de Goguistá"
+   ],
+   "resumo": "Conjunto de muros fortificados que separa o sul de Eredra das Terras Selvagens, incluindo parte com o túmulo de Hiurnis como monumento volin.",
+   "campos": {
+    "Função": "Divisa entre Eredra e Terras Selvagens"
+   },
+   "paginas": [
+    206,
+    210,
+    211
+   ]
+  },
+  {
+   "nome": "Bankdi",
+   "tipo": "povo",
+   "aliases": [
+    "Bankdis"
+   ],
+   "resumo": "Magos e povo ligados à Seita que, em meados do século XII, depois do Cataclismo, se estabeleceram nas Terras Selvagens, arregimentaram bárbaros e monstros e dominaram por quase dois séculos e meio Ludgrim, Eredra e o sul de Dantsem. Procuravam fragmentos da Pedra Negra no sul. Foram mortos em 1406.",
+   "campos": {
+    "Raça": "Humano",
+    "Objetivos": "Fragmentos da Pedra Negra"
+   },
+   "paginas": [
+    206,
+    209
+   ]
+  },
+  {
+   "nome": "A Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "Seita"
+   ],
+   "resumo": "Praga de mentira, corrupção e morte que assolou o Mundo Conhecido centenas de anos após o Cataclismo, aliando-se a bárbaros e bestas. Seus seguidores atuais procuram o artefato de Rupelte para destruí-lo e preparam uma segunda investida.",
+   "campos": {
+    "Objetivo": "Segunda investida"
+   },
+   "paginas": [
+    207,
+    209
+   ]
+  },
+  {
+   "nome": "Pedra Negra",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Pedra cujos fragmentos os Bankdis procuraram ao sul, ligada às forças do plano infernal e ao poder ou extinção dos Tar Omon.",
+   "campos": {
+    "Tipo": "Artefato",
+    "Onde está": "Região ao sul onde viviam os Tar Omon"
+   },
+   "paginas": [
+    209
+   ]
+  },
+  {
+   "nome": "Cataclisma",
+   "tipo": "evento",
+   "aliases": [
+    "Cataclismo"
+   ],
+   "resumo": "Cataclismo que extinguiu os Kaerons e centenas de aldeias sem nação, mudou a geografia das Terras Selvagens e provavelmente extinguiu os Tar Omons. Marca a divisão da história da região.",
+   "campos": {
+    "Consequências": "Extinção dos Kaerons; enfraquecimento dos volins; surgimento de novas nações"
+   },
+   "paginas": [
+    207
+   ]
+  },
+  {
+   "nome": "Segundo Ciclo",
+   "tipo": "evento",
+   "aliases": [
+    "segundo ciclo"
+   ],
+   "resumo": "Era em que exércitos de magos desafiaram os deuses; origem possível das nações bárbaras e dos clãs nômades, descendentes de infiéis derrotados.",
+   "campos": {},
+   "paginas": [
+    206,
+    214
+   ]
+  },
+  {
+   "nome": "A Fúria do Sul",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Período em que os bankdis, com exército de homens e monstros, escravizaram e causaram fome em Ludgrim e Eredra, tomando Donatar e Efrin em 1157 d.C.",
+   "campos": {
+    "Quando": "1157 d.C."
+   },
+   "paginas": [
+    209
+   ]
+  },
+  {
+   "nome": "Batalha de Ódio",
+   "tipo": "evento",
+   "aliases": [
+    "A Batalha de Ódio"
+   ],
+   "resumo": "Combate noturno em que Tulius atacou furtivamente o acampamento de Laer e exterminou a nação margron; ambos os generais morreram.",
+   "campos": {
+    "Consequências": "Extinção dos margrons"
+   },
+   "paginas": [
+    208
+   ]
+  },
+  {
+   "nome": "Libertação de Eredra",
+   "tipo": "evento",
+   "aliases": [
+    "A Libertação do Sul"
+   ],
+   "resumo": "Em 1406, Rupelte obtém ajuda de clãs bárbaros e Goguistá e Hiurnis libertam Eredra dos bankdis e de outros volins; em 1450 clãs volins retomaram as cidades, exceto Efrin, e Goguistá os derrotou, matando seu irmão.",
+   "campos": {
+    "Quando": "1406 e 1450"
+   },
+   "paginas": [
+    210
+   ]
+  },
+  {
+   "nome": "Volin",
+   "tipo": "povo",
+   "aliases": [
+    "Volins",
+    "Volim",
+    "Volins"
+   ],
+   "resumo": "Maior e mais poderosa nação bárbara, hoje acusada de traição e perversão por viver em Eredra. Estandartes vermelhos e azul-escuros, padrão xadrez e par trançado, espada de mão e meia e escudo; únicos a aceitar armaduras completas. Líder: Veinor.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Eredra e terras ao sul da Muralha de Goguistá",
+    "Cores": "Vermelho e azul-escuro",
+    "Armas": "Espada de mão e meia e escudo"
+   },
+   "paginas": [
+    207,
+    215
+   ]
+  },
+  {
+   "nome": "Kaeron",
+   "tipo": "povo",
+   "aliases": [
+    "Kaerons"
+   ],
+   "resumo": "Nação guerreira, não expansionista, da faixa leste, de costumes desconhecidos; extinta pelo Cataclisma e pela conquista volin.",
+   "campos": {},
+   "paginas": [
+    207
+   ]
+  },
+  {
+   "nome": "Deroe",
+   "tipo": "povo",
+   "aliases": [
+    "Deroes"
+   ],
+   "resumo": "Povo fraco e mau guerreiro, dedicado ao comércio, que ocupava uma parte da Geleira e foi exterminado pelos Tar Omons de forma rápida e misteriosa.",
+   "campos": {},
+   "paginas": [
+    207
+   ]
+  },
+  {
+   "nome": "Tar Omon",
+   "tipo": "povo",
+   "aliases": [
+    "Tar Omons"
+   ],
+   "resumo": "Nação sinistra e poderosa que ocupava região abaixo da Geleira; exterminou os Deroes. Teria sido extinta pelo Cataclisma, pelos bankdis ou pelo poder da Pedra Negra.",
+   "campos": {
+    "Onde vive": "Abaixo da Geleira"
+   },
+   "paginas": [
+    207,
+    209
+   ]
+  },
+  {
+   "nome": "Nasinqui",
+   "tipo": "povo",
+   "aliases": [
+    "Nasinquis",
+    "nação nasinqui",
+    "Narsinque",
+    "narsinquis"
+   ],
+   "resumo": "Nação bárbara surgida após o Cataclisma, primeira a se estabelecer no oeste onde viviam os Kaerons, hoje no extremo oeste. Foi derrotada no Monte Ultar. São escravagistas.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Extremo oeste das Terras Selvagens"
+   },
+   "paginas": [
+    207,
+    208
+   ]
+  },
+  {
+   "nome": "Margron",
+   "tipo": "povo",
+   "aliases": [
+    "Margrons",
+    "nação margron"
+   ],
+   "resumo": "Nação guerreira vinda do oeste, com peles de animais, pintura de pele e rituais, que auxiliada por bestas pilhava aldeias; foi exterminada na Batalha de Ódio.",
+   "campos": {
+    "Líder": "Laer, o Bruto"
+   },
+   "paginas": [
+    208
+   ]
+  },
+  {
+   "nome": "Zumi",
+   "tipo": "povo",
+   "aliases": [
+    "Zumis"
+   ],
+   "resumo": "Nação vinda dos clãs próximos à Geleira que tomou o controle do rio Lágrima ao derrotar os volins em batalha, graças à cavalaria feminina e tropas móveis. Hábitos inalterados desde sempre.",
+   "campos": {
+    "Onde vive": "Rio Lágrima"
+   },
+   "paginas": [
+    208,
+    209
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Terras Selvagens",
+   "para": "Eredra",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Terras Selvagens",
+   "para": "Ludgrim",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Terras Selvagens",
+   "para": "Geleiras",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Terras Selvagens",
+   "para": "Grande Muro",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Bárbaro",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Nômade",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Bárbaro",
+   "para": "Nômade",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Nômade",
+   "para": "Bárbaro",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Volin",
+   "para": "Bárbaro",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Kaeron",
+   "para": "Bárbaro",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Bárbaro",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Margron",
+   "para": "Bárbaro",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Zumi",
+   "para": "Bárbaro",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Volin",
+   "para": "Eredra",
+   "tipo": "governa"
+  },
+  {
+   "de": "Volin",
+   "para": "Eredra",
+   "tipo": "habita"
+  },
+  {
+   "de": "Veinor Dente Negro",
+   "para": "Eredra",
+   "tipo": "governa"
+  },
+  {
+   "de": "Veinor Dente Negro",
+   "para": "Volin",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Veinor Dente Negro",
+   "para": "Goguistá",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Goguistá",
+   "para": "Hiurnis",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Hiurnis",
+   "para": "Iiurnis",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Goguistá",
+   "para": "Muralha de Goguistá",
+   "tipo": "criou"
+  },
+  {
+   "de": "Muralha de Goguistá",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Hiurnis",
+   "para": "Muralha de Goguistá",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Hiurnis",
+   "para": "Eredra",
+   "tipo": "governa"
+  },
+  {
+   "de": "Goguistá",
+   "para": "Libertação de Eredra",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Rupelte",
+   "para": "Libertação de Eredra",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Libertação de Eredra",
+   "para": "Eredra",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Avena",
+   "para": "Eredra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Goguistá",
+   "para": "Volin",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Iiurnis",
+   "para": "Iilim",
+   "tipo": "criou"
+  },
+  {
+   "de": "Iilim",
+   "para": "Volin",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Rupelte",
+   "para": "Bankdi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Rupelte",
+   "para": "Eredra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Rupelte",
+   "para": "A Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Bankdi",
+   "para": "A Seita",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Pedra Negra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Eredra",
+   "tipo": "governa"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Ludgrim",
+   "tipo": "governa"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Dantsem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Tar Omon",
+   "para": "Pedra Negra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tar Omon",
+   "para": "Deroe",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Cataclisma",
+   "para": "Kaeron",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cataclisma",
+   "para": "Tar Omon",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Margron",
+   "para": "Volin",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Zumi",
+   "para": "Volin",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Zumi",
+   "para": "Rio Lágrima",
+   "tipo": "habita"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Monte Ultar",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Vraamir",
+   "para": "Nasinqui",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Tulius Caolho",
+   "para": "Volin",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Tulius Caolho",
+   "para": "Graer Mão Torta",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Tulius Caolho",
+   "para": "Luvor",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Tulius Caolho",
+   "para": "Batalha de Ódio",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Laer, o Bruto",
+   "para": "Batalha de Ódio",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Laer, o Bruto",
+   "para": "Margron",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Valgule, o Sinistro",
+   "para": "Nieru",
+   "tipo": "lidera"
+  },
+  {
+   "de": "A Fúria do Sul",
+   "para": "Donatar",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "A Fúria do Sul",
+   "para": "Efrin",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "A Fúria do Sul",
+   "para": "Eredra",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Efrin",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Quiris",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Lágrima",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Monte Ultar",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lar",
+   "para": "Bárbaro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lar",
+   "para": "Blur",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Segundo Ciclo",
+   "para": "Bárbaro",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Nômade",
+   "para": "Segundo Ciclo",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Chiim",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rupelte",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rupelte",
+   "para": "O Mais Sábio",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

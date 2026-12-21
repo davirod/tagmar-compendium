@@ -1,0 +1,319 @@
+{
+ "livro": "071",
+ "paginas": [
+  33,
+  50
+ ],
+ "entidades": [
+  {
+   "nome": "Armaduras das Terras Selvagens",
+   "tipo": "item",
+   "aliases": [
+    "Equipamentos de defesa das Terras Selvagens"
+   ],
+   "resumo": "Tabela de armaduras com materiais exóticos das Terras Selvagens: couros e escamas de criaturas, aço de Tar Omons, coral de aço, e os materiais Nuem e Pulgur. Cada peça tem tipo e Defesa Base (L, M ou P), Absorção e Físico mínimo; algumas são exclusivas de um povo.",
+   "campos": {
+    "Tipo": "Armadura (defesa base, absorção, físico mínimo)",
+    "Itens": [
+     "Casaco de lã de carneiro da montanha: L0, absorção 1 (Iilim)",
+     "Couro Leve: L1, 8, físico -2",
+     "Couro de Medusa: L1, 4, -2",
+     "Couro de Salamandra e Dragonetes: L1, 6, -1",
+     "Couro e escamas de Lagarto do Gelo: L1, 7, -1",
+     "Escamas de Basiliscos e Cocatrizes: L1, 9, -2",
+     "Couro Rígido: L2, 12, -1",
+     "Couro de Aedra: M2, 20, -1",
+     "Couro de Cerberus: P2, 40, 0",
+     "Escamas de Pazuzu: L2, 16, -1 (Meio-Orco)",
+     "Cota de Malha Parcial: M1, 18, 0; de aço de Tar Omons 25 (folclórico); de coral e aço 18; de Nuem 12 (regional de Uno); de Pulgur 20",
+     "Cota de Malha Completa: M2, 22, +1; Tar Omons 29; coral de aço 22; Nuem 15; Pulgur 24",
+     "Couraça Parcial: P1, 28, +1; Tar Omons 35; coral e aço 28; escaravelho 30; madeira Enida 26; Nuem 19; Pulgur 30",
+     "Couraça Completa: P2, 32, +1; Tar Omons 39; coral de aço 32; escaravelho 34; Nuem 22; Pulgur 34",
+     "Casco de tartaruga: M0, 2 (Gouras); couraça parcial de tartaruga: M0, 6 (Gouras)",
+     "Couraça parcial de ossos: M0, 14; de ossos de monstro dos mangues 15",
+     "Armadura completa de ossos: M1, 18; de ossos de monstro dos mangues 19"
+    ],
+    "Nota": "A tabela veio embaralhada; leia como defesa base, absorção e físico mínimo (os números de Força mínima e as colunas de raças A, E, H não foram associados com segurança).",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "nome": "Escudos das Terras Selvagens",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Escudos Pequeno, Grande e Torre em materiais exóticos. Dão +1 de defesa (Pequeno e Grande) ou +2 (Torre) e absorção própria.",
+   "campos": {
+    "Tipo": "Escudo (defesa, absorção)",
+    "Itens": [
+     "Escudo Pequeno: absorção 4; couro de Aedra 7; couro de Cerberus 14 (defesa 3); aço de Tar Omons 11; coral de aço 4; escaravelho 6; madeira de Enida 2; mogno 1; Nuem 3; ossos 2; ossos de monstro dos mangues 3; Pulgur 6; tartaruga 3",
+     "Escudo Grande: absorção 8; couro de Aedra 11; aço de Tar Omons 15; coral de aço 8; escaravelho 10; madeira de Enida 6; mogno 5; Nuem 5; ossos 5 (Berserker); ossos de monstro dos mangues 6 (Berserker); Pulgur 10 (defesa 2); tartaruga 6 (Gouras)",
+     "Escudo Torre: defesa 2, absorção 12; aço de Tar Omons 19; coral de aço 12; couro de Aedra 15; Nuem 8; Pulgur 14"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Elmos das Terras Selvagens",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Elmos abertos e fechados em materiais exóticos, só com absorção.",
+   "campos": {
+    "Tipo": "Elmo (absorção)",
+    "Itens": [
+     "Gorro de lã de carneiro da montanha: 0 (Iilim)",
+     "Elmo Aberto: 2; aço de Tar Omons 5; coral de aço 2; capacete de escaravelho 4; Nuem 1; ossos 1; ossos de monstro dos mangues 2; capacete de mogno 1; capacete de tartaruga 2 (Gouras); Pulgur 4",
+     "Elmo fechado: 4; aço de Tar Omons 11; coral de aço 4; Nuem 3; ossos 3; ossos de monstro dos mangues 4; Pulgur 6"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Armaduras de Cauda",
+   "tipo": "item",
+   "aliases": [
+    "Cota de Caudas",
+    "Couraça de Caudas",
+    "Correntes de caudas",
+    "Laços de Caudas"
+   ],
+   "resumo": "Equipamentos de proteção usados na cauda, principalmente pelos Sekbetes (e laços de caudas pelos Iilim). Têm versões de Nuem, regionais de Uno e dos Sekbetes.",
+   "campos": {
+    "Tipo": "Armadura para a cauda (C)",
+    "Itens": [
+     "Cota de Caudas: M1, absorção 6; de Nuem 4",
+     "Couraça de Caudas: P1, 8; de Nuem 6",
+     "Correntes de caudas: M1, 3; de Nuem 2",
+     "Laços de Caudas: absorção 1 (Iilim)"
+    ],
+    "Onde está": "Sekbetes; versões de Nuem regionais de Uno",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    37,
+    38
+   ]
+  },
+  {
+   "nome": "Protetor de Asas",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Proteção para as asas, usada somente pelos Napóis: absorção 2 (1 na versão de Nuem), físico mínimo -1. A legenda da tabela indica que só Napóis podem usá-la.",
+   "campos": {
+    "Tipo": "Armadura para asas",
+    "Onde está": "Napóis",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Armas Exóticas das Terras Selvagens",
+   "tipo": "item",
+   "aliases": [
+    "Armas das Terras Selvagens"
+   ],
+   "resumo": "Armas peculiares das Terras Selvagens, muitas exclusivas de um povo ou raça, agrupadas nos Grupos de Armas do Tagmar. A tabela traz alcance, bônus de atributo, força mínima, danos em 100/75/50/25% e o uso por altura de raça; como veio embaralhada, só nomes e exclusividade confiáveis são registrados.",
+   "campos": {
+    "Tipo": "Armas por grupo",
+    "Itens": [
+     "Combate Desarmado: Manopla; Manopla protetora (Sekbetes); Manopla Quebra-Crânio (regional das Arenas)",
+     "Combate Desarmado / Sekbetes: Garras retráteis; Garra com 1 lâmina (Sekbetes); Garras com 2, 3 e 4 lâminas (Nasinqui e Nieru)",
+     "Combate de Imobilização: Boleadeira (alcance 20 m, Nieru); Chicote e Corda com gancho (Nasinqui); Rede (Gouras e Nasinqui)",
+     "Combate com Cauda (Sekbetes): Chicote de Caudas, Espora de Caudas, Lâminas Caudais, Maça de caudas, Machado de caudas, Mangual de caudas, Quebra-crânio",
+     "Corte Leve à Distância e Corte Leve: Adorno de conchas, Adorno de Ferrão de Escorpião Gigante, Adorno de Pulgur, Adornos Negros (Napóis); Faca; Faca Negra (Elfos Negros); Foice de mão (Sangar); Punhal, Punhal de Prata, Punhal Negro (Elfos)",
+     "Arremesso e distância leve: Bumerangue e Bumerangue de Corte (Nieru, 40 m); Funda com projétil de pedra ou de metal (Gouras, 120 m); Zarabatana (15 m, Elfos Negros e Nieru) e Zarabatana com dardos negros (Nieru)",
+     "Esmagamento leve: Apem (Rúbeos); Cajado; Malho; Porrete; Borduna; Clava; Maça; Martelo de Guerra; Maça de Armas; Mangual Leve; Gancho Armado e Gancho Armado de Nuem (regional de Uno)",
+     "Corte médio: Cimitarra (Nômades); Espada; Facão (Tindaeli); Gládio; Katar; Rapiera (Academia dos Duelistas); Sabre élfico (Elfos); Machado; Machadinha; Machado Crescente; Machado de Batalha",
+     "Penetração média: Arco Simples; Arco Composto; Lança Nasinqui; Lança Zumi; Lança Leve; Lança de Guarda (Academia dos Guardas); Lança Pesada",
+     "Cortes pesados e esmagamento pesado: Espada de Mão e Meia (inclusive Iantus), Montante, Foice, Gadanha, Machado Duplo, Machado Montante, Marreta pacificadora, Mangual, Mangual Duplo, Marreta de guerra, Montante de esmagamento, Maça-Machado e Machado-Mangual (arenas e Sekbetes)",
+     "Penetração pesada: Arco de Guerra (160 m); Arco longo élfico (300 m, Elfos Negros); Besta (80 m) e Besta Pesada (140 m) (Anões de Blur); Picareta de combate (Lazúlis)"
+    ],
+    "Nota": "A tabela de armas vem completamente embaralhada; foi listada só a associação nome e exclusividade que o texto permite.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    46,
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "nome": "Grupos de Armas das Terras Selvagens",
+   "tipo": "regra",
+   "aliases": [
+    "Legenda dos Grupos"
+   ],
+   "resumo": "Cada grupo de armas é uma habilidade separada. As siglas usadas na tabela de armas são as dos grupos do Manual de Regras.",
+   "campos": {
+    "Valores": [
+     "CD Combate Desarmado",
+     "CI Combate de Imobilização",
+     "CL Corte Leve",
+     "CLD Combate Leve à Distância",
+     "CC Combate com Cauda",
+     "EL Esmagamento Leve",
+     "CmE Corte Médio com Espadas",
+     "CmM Corte Médio com Machados",
+     "EM Esmagamento Médio",
+     "PmA Penetração Média com Arcos",
+     "PmL Penetração Média com Lanças",
+     "PpA Penetração Pesada com Arcos",
+     "PpB Penetração Pesada com Bestas",
+     "CpE Corte Pesado com Espadas",
+     "CpM Corte Pesado com Machados",
+     "CPF Corte Pesado com Foice",
+     "EP Esmagamento Pesado",
+     "PP Penetração Pesada"
+    ],
+    "Como funciona": "Qualquer arma pode ser arremessada contra alvos a 2 m ou menos; só as armas projetadas para isso têm alcance maior e dano efetivo, conforme a tabela.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Materiais Exóticos das Terras Selvagens",
+   "tipo": "item",
+   "aliases": [
+    "Materiais exóticos"
+   ],
+   "resumo": "Materiais de fabricação de armaduras e armas das Terras Selvagens: aço de Tar Omons, coral de aço, Nuem, Pulgur, madeira de Enida, mogno, ossos de monstro dos mangues, escaravelho, tartaruga e couros de criaturas (Aedra, Cerberus, Medusa, Salamandra e Dragonetes, Lagarto do Gelo, Basilisco e Cocatriz, Pazuzu). O preço do item varia com o material.",
+   "campos": {
+    "Itens": [
+     "Aço de Tar Omons (folclórico dos Tar Omons)",
+     "Coral de Aço",
+     "Nuem (regional de Uno)",
+     "Pulgur",
+     "Madeira de Enida",
+     "Mogno",
+     "Escaravelho",
+     "Ossos de monstro dos mangues",
+     "Couro de Aedra",
+     "Couro de Cerberus",
+     "Couro de Medusa",
+     "Couro de Salamandra e Dragonetes",
+     "Couro e escamas de Lagarto do Gelo",
+     "Escamas de Basiliscos e Cocatrizes",
+     "Escamas de Pazuzu"
+    ],
+    "Nota": "O livro não descreve os materiais nesta fatia; só os nomes aparecem nas tabelas de equipamentos.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Tar Omons",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Povo ou origem do aço folclórico de Tar Omons, usado em armaduras, escudos e elmos das Terras Selvagens.",
+   "campos": {
+    "Costumes": "Fabricação de aço folclórico",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    35
+   ]
+  },
+  {
+   "nome": "Uno",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade da região dos mangues, sede principal da Guilda dos Caçadores de Recompensa nessa região. Os materiais de Nuem são tidos como regionais de Uno.",
+   "campos": {
+    "Reino": "Mangues",
+    "Conhecida por": "Equipamentos de Nuem (regional); sede da Guilda dos Caçadores de Recompensa",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    29,
+    35
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Armaduras das Terras Selvagens",
+   "para": "Materiais Exóticos das Terras Selvagens",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Escudos das Terras Selvagens",
+   "para": "Materiais Exóticos das Terras Selvagens",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elmos das Terras Selvagens",
+   "para": "Materiais Exóticos das Terras Selvagens",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Armaduras de Cauda",
+   "para": "Sekbete",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Protetor de Asas",
+   "para": "Napóis",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Armas Exóticas das Terras Selvagens",
+   "para": "Grupos de Armas das Terras Selvagens",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Materiais Exóticos das Terras Selvagens",
+   "para": "Tar Omons",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Uno",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Armaduras das Terras Selvagens",
+   "para": "Defesa Ativa e Passiva",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Armaduras das Terras Selvagens",
+   "para": "Absorção",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Guilda dos Caçadores de Recompensa",
+   "para": "Uno",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Goura",
+   "para": "Armas Exóticas das Terras Selvagens",
+   "tipo": "usa"
+  },
+  {
+   "de": "Sekbete",
+   "para": "Armas Exóticas das Terras Selvagens",
+   "tipo": "usa"
+  }
+ ]
+}

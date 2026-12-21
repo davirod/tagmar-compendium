@@ -1,0 +1,876 @@
+{
+ "livro": "071",
+ "paginas": [
+  15,
+  18
+ ],
+ "entidades": [
+  {
+   "nome": "Bárbaros",
+   "tipo": "povo",
+   "aliases": [
+    "Bárbaro",
+    "povo bárbaro",
+    "povos para lá da muralha"
+   ],
+   "resumo": "Povo humano que vive entre a Muralha de Goguistá e as Geleiras, organizado em dezenas de nações, cada uma dividida em clãs e aldeias. Falam dialetos próprios de cada nação e o malês meridional, e em sua maioria não sabem ler nem escrever. Adoravam as forças da natureza e os espíritos de animais e ancestrais, e há 50 anos sofrem uma tentativa missionária de implantar o culto aos deuses.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Entre a Muralha de Goguistá e as Geleiras",
+    "Costumes": "Cada nação, tribo e clã tem estandartes; cada nação tem padrões próprios de pintura corporal, cicatrizes e barbas dos guerreiros. Cada deus é representado por um animal que varia entre as tribos. A capital de cada nação é uma cidade paliçada ou murada.",
+    "Governo": "Líder de nação: Portentã; de clã: Tu-Portentã; de aldeia: Vei-Portentã",
+    "Língua": "Dialetos de cada nação e malês meridional",
+    "Religião": "Principal deusa: Crezir; Blator, Cruíne e Crisagom tolerados e até respeitados em algumas tribos; Líris, Quíris e Sevides se instalam entre os Nasinqui; Maira tem lugar importante; os demais deuses são desdenhados. As tradições antigas atrapalham o culto aos deuses ou são incorporadas a ele.",
+    "Armamento": "Varia por nação: Volins com armaduras completas, espada de mão e meia e escudo; Iilim com machados e maças pesadas; Nieru com armas de arremesso e arcos; Zumi com espadas de mão e meia e lanças; Nasinqui com chicotes, redes e a lança Nasinqui (lança média com forquilha na ponta para imobilizar e sufocar fugitivos).",
+    "Rumores": "Corre que a origem do povo é de membros da seita ou de servos dos reis feiticeiros da antiguidade.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    15,
+    16
+   ]
+  },
+  {
+   "nome": "Volins",
+   "tipo": "povo",
+   "aliases": [
+    "Volin"
+   ],
+   "resumo": "A maior nação bárbara, vive ao norte e se espalha também por Eredra. São os únicos bárbaros que usam armaduras, e alguns assimilaram parte da cultura do norte, sendo os mais prováveis a saber ler e escrever.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Norte e Eredra",
+    "Armamento": "Armaduras completas, espadas de mão e meia e escudo",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Nasinqui",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Nação bárbara mais a oeste e a mais rica. Usa armas exóticas como chicotes, redes e a lança Nasinqui. Entre eles se instalam os cultos de Líris, Quíris e Sevides.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Oeste das terras bárbaras",
+    "Armamento": "Chicotes, redes e lança Nasinqui",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Iilim",
+   "tipo": "povo",
+   "aliases": [
+    "Lilins"
+   ],
+   "resumo": "Nação bárbara mais selvagem e violenta, que vive na região montanhosa a nordeste. Usa machados e maças pesadas.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Região montanhosa a nordeste",
+    "Armamento": "Machados e maças pesadas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Zumi",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Nação bárbara matriarcal que vive na parte mais fértil da região leste e domina o território do rio Lágrima. Prefere espadas de mão e meia e lanças.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Leste, território do rio Lágrima",
+    "Governo": "Matriarcado",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Nieru",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Menor e economicamente menos desenvolvida das principais nações bárbaras, vive ao sudeste e aceita orcos entre seu povo. É a única que negocia com a nação bárbara de orcos, os Ortoor Maequir. Usa armas de arremesso e arcos.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Sudeste",
+    "Armamento": "Armas de arremesso e arcos",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Ortoor Maequir",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Nação bárbara de orcos, com a qual só os Nieru negociam.",
+   "campos": {
+    "Raça": "Orco",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Lazúlis",
+   "tipo": "povo",
+   "aliases": [
+    "Lazúli"
+   ],
+   "resumo": "Povo livre das estepes a oeste das geleiras, que por gerações foi escravo nas minas dos orcos ao sul da geleira e há quatro décadas se libertou. Hoje são cerca de quatrocentos, em quatro acampamentos de caça, extremamente xenófobos e territorialistas, mestres de sobrevivência no frio.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Estepes a oeste das geleiras, em quatro acampamentos de caça",
+    "Aparência": "Baixa estatura (os mais altos com 1,68 m), pele albina azulada, olhos repuxados e claros, cabelos negros e lisos",
+    "Costumes": "Casas de gelo (iglus); mantos cosidos com a pele para dentro e o couro para fora; devoram adversários derrotados em combate, o que consideram uma honra (herança canibal dos orcos). Permitem aos vizinhos rúbeos negociar com eles apenas um indivíduo por geração.",
+    "Armamento": "Armaduras de couro; exímios arqueiros",
+    "Língua": "Idioma lazúli, com traços do rúbeo e do orco",
+    "Religião": "Principalmente o Grande Urso Glacial (Maira Nil); reverência especial a Chô-Tupanqui (Lagarto de Gelo), de quem o líder busca conselhos, e que auxilia o Grande Urso Glacial contra o Mal-Sob-o-Gelo.",
+    "Governo": "Cada acampamento tem líder, todos leais ao líder do povo",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Nômades",
+   "tipo": "povo",
+   "aliases": [
+    "Nômade"
+   ],
+   "resumo": "Povo humano que vive entre a Muralha de Goguistá e as Geleiras, sem aldeias nem cidades. Vive em tendas e migra entre áreas de caça de verão e inverno. Invadem vilas bárbaras para 'recuperar' o que foi roubado da mãe terra e são vistos como ladrões e bandoleiros. Aceitam indivíduos de qualquer raça, até selvagens.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Entre a Muralha de Goguistá e as Geleiras, em tendas",
+    "Governo": "Sem nações; os clãs se ajudam contra ameaças de outros povos",
+    "Costumes": "O status social, que independe de raça, crença ou origem, mede honra e glória e depende de habilidade de caça ou luta, do status da família ou tribo e de grandes feitos de coragem; mestiços recebem baixo status.",
+    "Língua": "Dialeto de Malês Meridional com palavras próprias",
+    "Religião": "Adoravam forças da natureza e animais; o culto aos deuses entra com dificuldade, e As Arenas são os principais locais com altares.",
+    "Rumores": "Há rumores de que fizeram parte da seita no passado.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Rúbeos",
+   "tipo": "povo",
+   "aliases": [
+    "Rúbeo",
+    "clã dos rúbeos"
+   ],
+   "resumo": "Povo de alta estatura que vive ao norte e nordeste das geleiras, dividido em dezenas de tribos lideradas por um chefe (líder tribal, que conquista a posição em combate) e uma feiticeira (líder espiritual, treinada em artes medicinais e às vezes magia). São alegres, companheiros, aguerridos e teimosos, e depreciam o arco como arma covarde.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Norte e nordeste das Geleiras",
+    "Aparência": "Alta estatura, cabelos ondulados vermelhos ou dourados, olhos pequenos e claros, homens com barba densa",
+    "Língua": "Idioma rúbeo: poucas palavras, fácil de entender e difícil de falar, gutural, com ausência de vogais em muitas palavras",
+    "Armamento": "Armaduras de couro leve ou rígido; não sabem forjar aço, e armas de aço vêm de anões viajantes do sul; lanças e Apem, bordunas de madeira dura (cedro, mogno) temperada no fogo, adornadas com entalhes e tiras de couro",
+    "Religião": "Cultuam o Grande Urso Glacial (Maira Nil), a Velha Árvore (Maira Vet), o Pai da Terra (Maira Mon), Crisagom, Cruíne e Parom; os feiticeiros reverenciam a Rainha Palidá e o Lagarto de Gelo; celebram a vinda do Leviatã, o Grande Rei do Mar.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Sangar",
+   "tipo": "povo",
+   "aliases": [
+    "Sangares"
+   ],
+   "resumo": "Povo místico e amistoso que vive na Floresta de Eudam, na região do Domo de Arminus, já presente antes de Telas ser reerguida. Vive em tribos de 20 a 30 indivíduos, cada uma governada por um conselho dos membros mais velhos de cada família. Pratica xamanismo, tem agricultura muito avançada e guerreiros camuflados armados de lanças.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Floresta de Eudam",
+    "Tribos principais": [
+     "Acadae",
+     "Umeria",
+     "Ansiria",
+     "Amoriania"
+    ],
+    "Aparência": "Baixa estatura, cabelos negros, pele e olhos claros (sem ser albina-azulada)",
+    "Religião": "Harmonia com a natureza; cultuam principalmente o Grande Espírito (força vital que une os seres vivos e comanda o destino); alguns cultuam a Grande Mãe (Gânis), herança do povo Basttar. Os sacerdotes, chamados Olgari, atribuem a cada pessoa um totem (águia: visão e clareza mental; lobo: astúcia e paciência; serpente: sabedoria e longevidade; búfalo: força e vitalidade) e a pessoa escolhe um elemento (terra, fogo, água, ar) como canal.",
+    "Origem": "Descenderiam de um reino perdido, Basttar, em estepes geladas ao norte; durante A Grande Caminhada se exilaram para fugir da escravidão pelos Sombrios.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17,
+    18
+   ]
+  },
+  {
+   "nome": "Tindaeli",
+   "tipo": "povo",
+   "aliases": [
+    "herdeiros de Tindael"
+   ],
+   "resumo": "Pequeno povoado de cento e cinquenta pessoas na região montanhosa perto das Estepes Vítreas, descendentes dos que escaparam da magia cristalizadora da região. Criam carneiros e avestruzes domesticadas fortes o bastante para montaria, e embalsamam os mortos na esperança de que revivam.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Região montanhosa perto das Estepes Vítreas",
+    "População": "150",
+    "Aparência": "Porte mediano, pele queimada ou dourada; crianças têm cabelo raspado e só adultos usam cabelo; roupas de lã de carneiro",
+    "Língua": "Rina (só dentro de casa); muitos falam malês meridional, élfico e a voz da pedra",
+    "Armamento": "Luta desarmada, facões, lanças e foices",
+    "Religião": "Culto principal ao rei Edrom; começam cultos a Cambu, Palier, Blator, Parom e Sevides por contato com o exterior",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Muralha de Goguistá",
+   "tipo": "local",
+   "aliases": [
+    "Goguistá"
+   ],
+   "resumo": "Muralha que separa os povos do norte, a quem os bárbaros chamam 'povos para lá da muralha', das terras onde vivem Bárbaros e Nômades; as tradições dos berserkeres são vistas com desconfiança ao norte dela.",
+   "campos": {
+    "Função": "Marco divisório ao sul do qual vivem Bárbaros e Nômades",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16,
+    17,
+    22
+   ]
+  },
+  {
+   "nome": "Geleiras",
+   "tipo": "regiao",
+   "aliases": [
+    "Geleira",
+    "Terras Geladas"
+   ],
+   "resumo": "Região gelada das Terras Selvagens. Os Rúbeos vivem ao norte e nordeste, os Lazúlis nas estepes a oeste, e as minas dos orcos ficam ao sul da geleira. Bárbaros e Nômades vivem entre a Muralha de Goguistá e as Geleiras.",
+   "campos": {
+    "Clima": "Frio extremo",
+    "Habitantes": [
+     "Rúbeos",
+     "Lazúlis"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16,
+    17
+   ]
+  },
+  {
+   "nome": "Estepes Vítreas",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região misteriosa cujos habitantes foram cristalizados por magia; os Tindaeli descendem dos que escaparam. Ali a Guilda dos Caçadores de Recompensa é descentralizada em núcleos de dois ou três membros.",
+   "campos": {
+    "Perigos": "Magia cristalizadora",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    18,
+    29
+   ]
+  },
+  {
+   "nome": "Floresta de Eudam",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Floresta na região do Domo de Arminus onde vivem os Sangar.",
+   "campos": {
+    "Habitantes": [
+     "Sangar"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Domo de Arminus",
+   "tipo": "regiao",
+   "aliases": [
+    "região do Domo de Arminus"
+   ],
+   "resumo": "Região das Terras Selvagens onde fica a Floresta de Eudam, lar dos Sangar. A cidade de Telas, reerguida depois deles, é sede principal da Guilda dos Caçadores de Recompensa na região.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17,
+    29
+   ]
+  },
+  {
+   "nome": "Telas",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade da região do Domo de Arminus, reerguida depois que os Sangar já estavam na região. É a sede principal da Guilda dos Caçadores de Recompensa na região.",
+   "campos": {
+    "Reino": "Região do Domo de Arminus",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17,
+    29
+   ]
+  },
+  {
+   "nome": "Rio Lágrima",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio cujo território é dominado pelos Zumi, na região leste das terras bárbaras.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Eredra",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região para onde também se espalham os Volins, no norte.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Basttar",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino perdido, numa região de estepes geladas ao norte, de onde segundo a tradição descendem os Sangar. Seus descendentes se exilaram durante A Grande Caminhada para fugir da escravidão pelos Sombrios.",
+   "campos": {
+    "Terreno": "Estepes geladas",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [
+    "Maira Mon",
+    "Maira Nil",
+    "Maira Vet"
+   ],
+   "resumo": "Divindade em três faces nas Terras Selvagens: Maira Nil (o Grande Urso Glacial), Maira Vet (a Velha Árvore) e Maira Mon (o Pai da Terra). Tem lugar importante entre os adoradores Bárbaros.",
+   "campos": {
+    "Nome nas Terras Selvagens": "Maira Nil: Grande Urso Glacial; Maira Vet: A Velha Árvore; Maira Mon: O Pai da Terra",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16,
+    17,
+    33
+   ]
+  },
+  {
+   "nome": "Cruíne",
+   "tipo": "divindade",
+   "aliases": [
+    "Cruine"
+   ],
+   "resumo": "Divindade do Mundo Conhecido, tolerada e até respeitada em algumas tribos bárbaras; entre os Rúbeos é O Velho, O Ancião.",
+   "campos": {
+    "Nome nas Terras Selvagens": "O Velho, O Ancião (Rúbeos)",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16,
+    17
+   ]
+  },
+  {
+   "nome": "Líris",
+   "tipo": "divindade",
+   "aliases": [
+    "Liris"
+   ],
+   "resumo": "Divindade do Mundo Conhecido cujo culto se instala entre os Nasinqui.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Quíris",
+   "tipo": "divindade",
+   "aliases": [
+    "Quiris"
+   ],
+   "resumo": "Divindade do Mundo Conhecido cujo culto se instala entre os Nasinqui.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Sevides",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade do Mundo Conhecido cujo culto se instala entre os Nasinqui e começa entre os Tindaeli.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16,
+    18
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade do Mundo Conhecido, cujo culto começa entre os Tindaeli.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Edrom",
+   "tipo": "divindade",
+   "aliases": [
+    "rei Edrom"
+   ],
+   "resumo": "Rei venerado como divindade, objeto do culto tradicional e principal dos Tindaeli.",
+   "campos": {
+    "Seguidores": "Tindaeli",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    18
+   ]
+  },
+  {
+   "nome": "Gânis",
+   "tipo": "divindade",
+   "aliases": [
+    "Grande Mãe",
+    "A Grande Mãe"
+   ],
+   "resumo": "A Grande Mãe, cultuada por alguns Sangar como herança do povo Basttar.",
+   "campos": {
+    "Seguidores": "Alguns Sangar",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Grande Espírito",
+   "tipo": "divindade",
+   "aliases": [
+    "O Grande Espírito"
+   ],
+   "resumo": "Força vital que une todos os seres vivos e comanda o destino de todos, principal objeto de culto dos Sangar.",
+   "campos": {
+    "Seguidores": "Sangar",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Chô-Tupanqui",
+   "tipo": "criatura",
+   "aliases": [
+    "Lagarto de Gelo"
+   ],
+   "resumo": "Criatura reverenciada pelos Lazúlis e pelos feiticeiros Rúbeos, chamada Lagarto de Gelo. Segundo os Lazúlis, auxilia o Grande Urso Glacial na luta contra o Mal-Sob-o-Gelo, e o líder do povo busca conselhos com ela.",
+   "campos": {
+    "Categoria": "Criatura venerada",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16,
+    17
+   ]
+  },
+  {
+   "nome": "Rainha Palidá",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Rainha feiticeira do passado, objeto de reverência quase religiosa entre os feiticeiros Rúbeos.",
+   "campos": {
+    "Cargo": "Rainha feiticeira do passado",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Leviatã",
+   "tipo": "criatura",
+   "aliases": [
+    "O Grande Rei do Mar"
+   ],
+   "resumo": "O Grande Rei do Mar, cuja vinda os Rúbeos adoram e celebram.",
+   "campos": {
+    "Categoria": "Entidade marinha venerada",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Mal-Sob-o-Gelo",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Mal contra o qual, segundo os Lazúlis, o Grande Urso Glacial luta com a ajuda de Chô-Tupanqui.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Olgari",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Sacerdotes dos Sangar, que atribuem a cada pessoa um totem ou guia espiritual.",
+   "campos": {
+    "Membros": "Sacerdotes Sangar",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    17,
+    18
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Bárbaros",
+   "para": "Humano",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Lazúlis",
+   "para": "Humano",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Nômades",
+   "para": "Humano",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Rúbeos",
+   "para": "Humano",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Sangar",
+   "para": "Humano",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Tindaeli",
+   "para": "Humano",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Volins",
+   "para": "Bárbaros",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Bárbaros",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Iilim",
+   "para": "Bárbaros",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Zumi",
+   "para": "Bárbaros",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Nieru",
+   "para": "Bárbaros",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ortoor Maequir",
+   "para": "Bárbaros",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ortoor Maequir",
+   "para": "Orco",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Nieru",
+   "para": "Ortoor Maequir",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Nieru",
+   "para": "Orco",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Bárbaros",
+   "para": "Muralha de Goguistá",
+   "tipo": "habita"
+  },
+  {
+   "de": "Bárbaros",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Nômades",
+   "para": "Muralha de Goguistá",
+   "tipo": "habita"
+  },
+  {
+   "de": "Nômades",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Nômades",
+   "para": "Bárbaros",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Volins",
+   "para": "Eredra",
+   "tipo": "habita"
+  },
+  {
+   "de": "Zumi",
+   "para": "Rio Lágrima",
+   "tipo": "habita"
+  },
+  {
+   "de": "Lazúlis",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Lazúlis",
+   "para": "Orco",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Lazúlis",
+   "para": "Rúbeos",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Rúbeos",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sangar",
+   "para": "Floresta de Eudam",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sangar",
+   "para": "Basttar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Sangar",
+   "para": "Elfo Sombrio",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Floresta de Eudam",
+   "para": "Domo de Arminus",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Telas",
+   "para": "Domo de Arminus",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Tindaeli",
+   "para": "Estepes Vítreas",
+   "tipo": "habita"
+  },
+  {
+   "de": "Olgari",
+   "para": "Sangar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Bárbaros",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Bárbaros",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Bárbaros",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Bárbaros",
+   "para": "Cruíne",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Bárbaros",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Líris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Quíris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Lazúlis",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Lazúlis",
+   "para": "Chô-Tupanqui",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeos",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeos",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeos",
+   "para": "Cruíne",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeos",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeos",
+   "para": "Rainha Palidá",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeos",
+   "para": "Chô-Tupanqui",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeos",
+   "para": "Leviatã",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sangar",
+   "para": "Grande Espírito",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sangar",
+   "para": "Gânis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Tindaeli",
+   "para": "Edrom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Tindaeli",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Tindaeli",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Tindaeli",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Tindaeli",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Tindaeli",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Chô-Tupanqui",
+   "para": "Mal-Sob-o-Gelo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Maira",
+   "para": "Mal-Sob-o-Gelo",
+   "tipo": "inimigo_de"
+  }
+ ]
+}

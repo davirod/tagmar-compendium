@@ -1,0 +1,497 @@
+{
+ "livro": "010",
+ "paginas": [
+  8,
+  20
+ ],
+ "entidades": [
+  {
+   "nome": "Cronologia das Terras Selvagens",
+   "tipo": "conceito",
+   "aliases": [
+    "Cronologia"
+   ],
+   "resumo": "Linha do tempo do livro: 0 D.C. Cataclismo; 2 D.C. reconstrução do reino sob o Conselho dos Lordes e despertar dos mortos nos mangues; 5 D.C. Novo Lar chama-se Guainbar; 7 D.C. Eldair é capital de Lar; 100 D.C. primeira ampliação de Blur e surgem os meio-elfos; 114 D.C. guerras étnicas nos mangues; 303 D.C. orcos atacam Blur; 353 D.C. Tar-Neldor; 612 D.C. tratados comerciais; 900 D.C. Donatar sobe ao trono; 952 D.C. Evan acha o Domo; 1090–1112 D.C. Druai-Rir contra Eldair e fim da nação élfica; 1116 D.C. Ludgrim; 1140–1145 D.C. Tar-Inciel; 1174 D.C. elfos sombrios atacam Lar; 1390–1405 D.C. Levante dos Mortos; 1476–1500 D.C. expedição de Edil Nargo; 1500 D.C. dias atuais.",
+   "campos": {
+    "Quando": "0 a 1500 D.C.",
+    "Dias atuais": "1500 D.C."
+   },
+   "paginas": [
+    19,
+    20
+   ]
+  },
+  {
+   "nome": "Conselho dos Lordes",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Liderou a reconstrução do reino élfico (2 D.C.) após o Cataclismo.",
+   "campos": {
+    "Objetivo": "Reconstruir o reino"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Guainbar",
+   "tipo": "cidade",
+   "aliases": [
+    "Novo Lar"
+   ],
+   "resumo": "Nome dado ao Novo Lar em 5 D.C.; ali subiu ao trono Donatar, Filho da Luz, em 900 D.C.",
+   "campos": {
+    "Reino": "Lar"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Eldair",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Eleita capital do novo Reino de Lar em 7 D.C., limitada à floresta de Siltam. Alvo da invasão de Druai-Rir em 1090 D.C. e abandonada em 1170 D.C.",
+   "campos": {
+    "Reino": "Lar",
+    "Situação atual": "Abandonada desde 1170 D.C."
+   },
+   "paginas": [
+    19,
+    20
+   ]
+  },
+  {
+   "nome": "Floresta de Siltam",
+   "tipo": "regiao",
+   "aliases": [
+    "Siltam",
+    "Siltan"
+   ],
+   "resumo": "Floresta a que ficou limitado o Reino de Lar a partir de 7 D.C., chamada \"O Último Refúgio dos Elfos\". Sofreu nova invasão de orcos em 1150 D.C.",
+   "campos": {
+    "Habitantes": "Elfos"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Amien",
+   "tipo": "reino",
+   "aliases": [
+    "Âmiem"
+   ],
+   "resumo": "Reino humano com o qual Lar teve os primeiros contatos em 100 D.C. e se reaproximou em 1457 D.C.",
+   "campos": {},
+   "paginas": [
+    19,
+    20
+   ]
+  },
+  {
+   "nome": "Donatar",
+   "tipo": "personagem",
+   "aliases": [
+    "Donatar, Filho da Luz"
+   ],
+   "resumo": "Rei élfico que subiu ao trono em Guainbar em 900 D.C., enviou expedições às ruínas do antigo Lar e em 1112 D.C. venceu Druai-Rir, mas caiu por uma flecha envenenada.",
+   "campos": {
+    "Raça": "Elfo",
+    "Cargo": "Rei de Lar",
+    "Onde está": "Morto em 1112 D.C."
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Druai-Rir",
+   "tipo": "personagem",
+   "aliases": [
+    "Druai Rir",
+    "DruaiRir"
+   ],
+   "resumo": "Orco guerreiro que, em 1090 D.C., uniu as tribos orcas da Cadeia Morânica e liderou os bárbaros contra Eldair; foi vencido por Donatar em 1112 D.C.",
+   "campos": {
+    "Raça": "Orco",
+    "Cargo": "Líder das tribos orcas das Morânicas"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Fim da Nação Élfica",
+   "tipo": "evento",
+   "aliases": [
+    "Guerra contra a invasão dos orcos"
+   ],
+   "resumo": "Em 1112 D.C. elfos, homens e meio-elfos lutaram lado a lado contra a invasão de orcos; Donatar venceu Druai-Rir mas morreu.",
+   "campos": {
+    "Quando": "1112 D.C.",
+    "Onde": "Eldair e Siltam"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Mical",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Primeiro elfo de Siltan a pisar em Lar, em 1150 D.C.",
+   "campos": {
+    "Raça": "Elfo"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Ataque dos Elfos Sombrios a Lar",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Em 1173 D.C. começaram os preparativos de dominação dos Elfos Sombrios, com grande exército; em 1174 D.C. atacaram Lar.",
+   "campos": {
+    "Quando": "1173–1174 D.C.",
+    "Onde": "Lar"
+   },
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "nome": "Tar-Neldor",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Fortaleza anã construída em 353 D.C. que pôs fim às investidas de orcos a Blur.",
+   "campos": {
+    "Função": "Fortaleza contra orcos"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Tar-Inciel",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Fortaleza anã ao norte do Vulcão Forja, construída de 1140 a 1145 D.C. após a notícia da Seita.",
+   "campos": {
+    "Onde fica": "Norte do Vulcão Forja",
+    "Função": "Fortaleza ligada à Seita"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Clã Vurbom",
+   "tipo": "povo",
+   "aliases": [
+    "Vurbom"
+   ],
+   "resumo": "Clã de anões de Blur cujos primeiros membros saíram em 200 D.C. em busca de condições melhores.",
+   "campos": {
+    "Raça": "Anão"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Sangar",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Povo próximo ao Domo de Arminus com quem os anões assinaram tratados comerciais em 612 D.C.",
+   "campos": {
+    "Onde vive": "Perto do Domo de Arminus"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Evan",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Explorador que em 952 D.C. achou o oásis de Eudan, batizado de Domo de Arminus em homenagem ao mago do grupo.",
+   "campos": {
+    "Profissão": "Explorador"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Arminus",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago do grupo de Evan que passou meses estudando a estrutura do Domo, que recebeu seu nome.",
+   "campos": {
+    "Profissão": "Mago"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Eudan",
+   "tipo": "regiao",
+   "aliases": [
+    "Floresta de Eudan"
+   ],
+   "resumo": "Nome da floresta que circunda o Domo de Arminus, onde Evan encontrou o oásis em 952 D.C.",
+   "campos": {},
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Bismosr",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Colônia fundada em 952 D.C.",
+   "campos": {},
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Al Kangus",
+   "tipo": "personagem",
+   "aliases": [
+    "Al Kangus, rei do Oeste"
+   ],
+   "resumo": "Rei do Oeste que relata, ao olhar para as Estepes Vítreas, o medo do mal antigo que ali habitou.",
+   "campos": {
+    "Cargo": "Rei do Oeste"
+   },
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Eurid",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Escriba cético de Kerdal, que ainda assim deixa pão e água na mesa no Dia dos Justos.",
+   "campos": {
+    "Profissão": "Escriba"
+   },
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "nome": "Malim",
+   "tipo": "personagem",
+   "aliases": [
+    "Malim, o mais sábio"
+   ],
+   "resumo": "O mais sábio; segundo Eurid, desde sua morte os mortos não podem mais vagar pelo mundo dos vivos.",
+   "campos": {},
+   "paginas": [
+    8
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Conselho dos Lordes",
+   "para": "Lar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Guainbar",
+   "para": "Lar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Eldair",
+   "para": "Lar",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Eldair",
+   "para": "Floresta de Siltam",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Siltam",
+   "para": "Lar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Amien",
+   "para": "Lar",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Lar",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Donatar",
+   "para": "Lar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Donatar",
+   "para": "Guainbar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Donatar",
+   "para": "Druai-Rir",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Druai-Rir",
+   "para": "Orco",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Druai-Rir",
+   "para": "Eldair",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Druai-Rir",
+   "para": "Montanhas Morânicas",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Donatar",
+   "para": "Fim da Nação Élfica",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Druai-Rir",
+   "para": "Fim da Nação Élfica",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Fim da Nação Élfica",
+   "para": "Floresta de Siltam",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Fim da Nação Élfica",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Mical",
+   "para": "Lar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Ataque dos Elfos Sombrios a Lar",
+   "para": "Lar",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Ataque dos Elfos Sombrios a Lar",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Lar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Tar-Neldor",
+   "para": "Blur",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tar-Inciel",
+   "para": "Vulcão Forja",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Tar-Inciel",
+   "para": "Blur",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Clã Vurbom",
+   "para": "Blur",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Blur",
+   "para": "Sangar",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Blur",
+   "para": "Napól",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Sangar",
+   "para": "Domo de Arminus",
+   "tipo": "habita"
+  },
+  {
+   "de": "Evan",
+   "para": "Domo de Arminus",
+   "tipo": "criou"
+  },
+  {
+   "de": "Arminus",
+   "para": "Domo de Arminus",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Evan",
+   "para": "Arminus",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Eudan",
+   "para": "Domo de Arminus",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Bismosr",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Al Kangus",
+   "para": "Império do Oeste",
+   "tipo": "governa"
+  },
+  {
+   "de": "Eurid",
+   "para": "Kerdal",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Malim",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cronologia das Terras Selvagens",
+   "para": "Terras Selvagens",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Cataclismo",
+   "para": "Cronologia das Terras Selvagens",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Levante dos Mortos",
+   "para": "Cronologia das Terras Selvagens",
+   "tipo": "parte_de"
+  }
+ ]
+}

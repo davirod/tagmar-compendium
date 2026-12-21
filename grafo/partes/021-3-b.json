@@ -1,0 +1,612 @@
+{
+ "livro": "021",
+ "paginas": [
+  185,
+  195
+ ],
+ "entidades": [
+  {
+   "nome": "Dradenar",
+   "tipo": "criatura",
+   "aliases": [
+    "Dradenar - Dragão da Floresta",
+    "Dragão da Floresta",
+    "Dragões Silvestres",
+    "Dragões das florestas"
+   ],
+   "resumo": "Dragão de corpo longo e sinuoso, quase serpentiforme, de até 18 m, com patas fortes e asas curtas. Descende de dragões leais aos deuses que foram subornados por Pyros para traí-los e, após a derrota dos titãs, foram amaldiçoados: perderam o porte nobre, o fogo interior (virou veneno causticante) e parte do intelecto. Maira os confinou às florestas do Mundo Conhecido. São amargos, solitários, territorialistas e traiçoeiros.",
+   "campos": {
+    "Categoria": "Dragões",
+    "Estágio": "15 (Jovem), 20 (Adulto)",
+    "Aparência": "Escamas do verde claro ao marrom escuro conforme a época do ano, camuflando-os; asas curtas raramente usadas na mata; saltam até 100 m.",
+    "Comportamento": "Atacam sem provocação quem invade seus domínios; só aceitam o sexo oposto no acasalamento (ninhada de 3 a 6 ovos); não se relacionam com outros dragões. Caçam animais grandes, mas comem também vegetais e animais pequenos e médios, inclusive humanos e elfos. Tática: seguir a presa até local com pouco vento, enfraquecê-la com o hálito, separá-la do grupo e atacar de surpresa, geralmente saltando.",
+    "Organização": "Solitário",
+    "Habitat": "Áreas florestais densas",
+    "Ataques": "Mordida com saliva venenosa, Garras, Cauda, Hálito Ácido (a cada 6 rodadas)",
+    "Defesa": "P5 (Jovem), P6 (Adulto)",
+    "Energia física": "158 (Jovem), 182 (Adulto)",
+    "Energia heroica": "360 (Jovem), 420 (Adulto)",
+    "Habilidades": "Jovem: Ações Furtivas(15), Escalar Superfícies(16), Escapar(15), Seguir Trilhas(15). Adulto: Ações Furtivas(24), Acrobacias(21), Escapar(21), Seguir Trilhas(22), Usar os Sentidos(19). Técnica: Ataques múltiplos(3)",
+    "Magias e poderes especiais": "Mordida causa +50% de dano pela saliva corrosiva. Hálito encantado venenoso e causticante: resistência física contra Força de Ataque 15 para a armadura (falha: perde 25% da absorção permanentemente por exposição; armaduras mágicas não são afetadas) e resistência física contra Força de Ataque 18 para si (falha: -5 colunas em habilidades e combate por 5 rodadas).",
+    "Peso e altura": "Jovem: 6000 Kg / 3 a 4 m / 15 a 18 m. Adulto: 8000 Kg / 3 a 4 m / 15 a 18 m",
+    "Atributos": "Jovem: INT(3), AUR(3), CAR(-1), FOR(4), FIS(4), AGI(5), PER(3). Adulto: INT(4), AUR(4), CAR(-1), FOR(5), FIS(4), AGI(6), PER(4)",
+    "Pontos fortes": "Camuflagem natural na floresta; saltos de 100 m; ataque pelas costas com a cauda; hálito que corrói armaduras e intoxica.",
+    "Pontos fracos": "Asas curtas, pouco usadas; amargura e solidão; só tem o perdão de Maira se a ela se devotar.",
+    "Variantes": "Dradenar Jovem (Est 15) e Dradenar Adulto (Est 20)",
+    "Nota": "Valores de ataque e movimento (andando/saltando) da tabela estão embaralhados e não foram associados."
+   },
+   "paginas": [
+    185,
+    186
+   ]
+  },
+  {
+   "nome": "Dragão de Areia",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragões de Areia"
+   ],
+   "resumo": "Dragão que ficou neutro na guerra entre Deuses e Titãs do 1º Ciclo e foi castigado por deuses e titãs-segundos com corpo resistente ao tempo, escamas escuras como barro, necessidades vitais reduzidas e voo quase extinto (cerca de 1 km). Selimom e Maira, achando a punição injusta, deram-lhe o controle de relâmpagos e a Pacificação. É sábio, passivo, vive nos desertos, e é tão raro que muitos o têm por lenda.",
+   "campos": {
+    "Categoria": "Dragões",
+    "Estágio": "21",
+    "Aparência": "Escamas escuras como barro; passa longos períodos enterrado na areia com parte da cabeça de fora, olhando o céu, principalmente à noite.",
+    "Comportamento": "Frio e calculista; tenta convencer o inimigo a não lutar, usando Pacificação; se necessário mergulha na areia e ataca; em último caso convoca tempestade. Alimenta-se uma vez por mês de animais médios e grandes e raramente ataca acampamentos. Estoca alimentos desidratados. Prefere tesouros atemporais (joias, literatura, arte, partituras) que negocia com viajantes por informações. Escavador veloz, expande covis em cavernas profundas e labirínticas. Mantém-se longe dos assuntos mortais e divinos.",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Desertos",
+    "Ataques": "Mordida, Garras, Cauda, Hálito Elétrico (a cada 2 minutos, 8 rodadas)",
+    "Defesa": "P5",
+    "Energia física": "193",
+    "Energia heroica": "294",
+    "Habilidades": "Ações Furtivas(26), Arte(21), Engenharia(30), Etiqueta(16), Línguas(29), Medicina(34), Misticismo(37), Negociação(26), Persuasão(23), Religião(37), Sobrevivência(22), Usar os Sentidos(32). Técnica: Ataques múltiplos(4)",
+    "Magias e poderes especiais": "Pacificação: semelhante à magia Área de Paz 10, 2 vezes ao dia. Convocar Tempestade Elétrica: semelhante a Controle Climático 9 e Relâmpago 10 combinados.",
+    "Peso e altura": "9000 Kg / 3 a 4 m",
+    "Atributos": "INT(9), AUR(5), CAR(1), FOR(8), FIS(4), AGI(3), PER(2)",
+    "Pontos fortes": "Escava e se esconde rapidamente sob a areia; relâmpagos; Pacificação; grande sabedoria.",
+    "Pontos fracos": "Voo reduzido a cerca de 1 km; evita luta.",
+    "Relações com outros dragões": "Respeita só Maira e Selimom; considera tolos os demais dragões por terem entrado na guerra; aversão aos Dragões Negros; vê Dragões de Fogo não Imperiais como bestas e Dragões de Cristal como os mais tolos; leve simpatia recíproca com os Draquae.",
+    "Nota": "Valores de movimento (andando 20, voando 35 e cavando) estão embaralhados na tabela."
+   },
+   "paginas": [
+    187,
+    188
+   ]
+  },
+  {
+   "nome": "Dragão de Cristal",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragões de Cristal",
+    "Dragões de Escama de Cristal"
+   ],
+   "resumo": "Único tipo de dragão que conheceu a redenção. Descende de Dragões de Gelo, aliados dos Titãs na guerra do Tempo das Brumas, que refletiram sobre o erro, passaram séculos servindo os deuses com humildade e foram abençoados por todos os deuses do Panteão: as escamas voltaram a brilhar, o hálito virou energia sagrada e seus poderes passaram a vir dos próprios deuses. Servem os deuses protegendo templos, itens sagrados e devotos importantes.",
+   "campos": {
+    "Categoria": "Dragões",
+    "Estágio": "22",
+    "Aparência": "Corpo robusto e delineado, escamas que emitem luz própria.",
+    "Comportamento": "Altivo e nobre; tenta persuadir adversários a não lutar. 2 vezes por semana pode se transformar em criatura humanoide para se misturar aos Filhos dos Deuses e cumprir missões.",
+    "Organização": "Solitário",
+    "Habitat": "Qualquer um",
+    "Ataques": "Garras, Mordida, Cauda, Hálito Sagrado (raio de energia sagrada, a cada 2 minutos, 8 rodadas)",
+    "Defesa": "P6",
+    "Energia física": "188",
+    "Energia heroica": "462",
+    "Habilidades": "Escalar Superfícies(36), Persuasão(30), Usar os Sentidos(30). Técnica: Ataques múltiplos(4)",
+    "Magias e poderes especiais": "2 magias da lista básica dos sacerdotes e 1 de cada Ordem Sacerdotal (13 magias), escolha e níveis a critério do MJ; Transformação Arcana 2 vezes por semana; pode convocar até 5 Enviados tipo I e 2 Enviados tipo II em extrema necessidade, até 2 vezes por ano.",
+    "Peso e altura": "8500 Kg / 3 a 4 m / 20 a 25 m",
+    "Atributos": "INT(4), AUR(5), CAR(4), FOR(8), FIS(4), AGI(3), PER(2)",
+    "Relações com outros dragões": "Respeita os Dragões Imperiais Dourados; inimigo mortal dos Dragões Negros; condescendente com os de Gelo; indiferente aos de Fogo e Imperiais do Fogo; ignora os de Areia; simpatia pelos Draquae.",
+    "Nota": "Valores de movimento (andando 50 e voando) embaralhados na tabela."
+   },
+   "paginas": [
+    188,
+    189
+   ]
+  },
+  {
+   "nome": "Dragão do Fogo",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragões do Fogo",
+    "Dragão de Fogo"
+   ],
+   "resumo": "Dragão poderoso e temível, o mais encontrado, ainda assim raro; mede cerca de 30 m, tem asas vermelhas e douradas, olhos vermelhos e escamas vermelho vivo com partes douradas. Belo, perverso e ganancioso, vive em locais distantes e voa longe atrás de vítimas. Imune ao fogo e ao calor, só não vive em vulcões por causa dos tesouros, que ama.",
+   "campos": {
+    "Categoria": "Dragões",
+    "Estágio": "16 (Jovem), 25 (Adulto)",
+    "Comportamento": "Pragmático: faz acordos com líderes em troca de comida, tesouros e às vezes sacrifícios humanos; alguns, arrogantes, preferem a caça e a pilhagem.",
+    "Organização": "Solitário",
+    "Habitat": "Montanhas, montes, regiões muito quentes",
+    "Ataques": "Garras, Mordida, Cauda, Hálito Flamejante (a cada 2 minutos, 8 rodadas)",
+    "Defesa": "P2 (Jovem), P5 (Adulto)",
+    "Energia física": "187 (Jovem), 209 (Adulto)",
+    "Energia heroica": "352 (Jovem), 550 (Adulto)",
+    "Habilidades": "Jovem: Escalar Superfícies(27), Persuasão(17), Usar os Sentidos(22), Ataques múltiplos(3). Adulto: Escalar Superfícies(36), Persuasão(27), Usar os Sentidos(32), Ataques múltiplos(4)",
+    "Magias e poderes especiais": "Mesmas capacidades de um Dragão do Gelo adulto quanto a línguas e avaliação de objetos.",
+    "Peso e altura": "Jovem: 8372 Kg / 4 m / 25 m de envergadura. Adulto: 10506 Kg / 5 m / 35 m de envergadura",
+    "Atributos": "Jovem: INT(3), AUR(3), CAR(-1), FOR(7), FIS(5), AGI(2), PER(2). Adulto: INT(6), AUR(5), CAR(1), FOR(8), FIS(5), AGI(5), PER(4)",
+    "Pontos fortes": "Imune a fogo e calor; hálito flamejante.",
+    "Tesouro": "Riquíssimos, com inúmeros tesouros.",
+    "Variantes": "Dragão do Fogo Jovem (Est 16) e Adulto (Est 25)",
+    "Nota": "A tabela de ataques está muito embaralhada; só Estágio, EF, EH e Defesa foram associados."
+   },
+   "paginas": [
+    190
+   ]
+  },
+  {
+   "nome": "Dragão do Gelo",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragões do Gelo",
+    "Dragão de Gelo",
+    "Dragões de Gelo"
+   ],
+   "resumo": "A espécie mais fraca dos dragões, ainda assim poderosa: réptil alado de cerca de 20 m, corpo esguio e ágil, olhos claros e garras, presas e escamas brancas que se confundem com a neve. Perverso, ganancioso e sádico, faz acordos por tesouros e os quebra quando lhe convém. Vive em regiões de neves eternas e voa longe para obter comida.",
+   "campos": {
+    "Categoria": "Dragões",
+    "Estágio": "13 (Jovem), 19 (Adulto)",
+    "Organização": "Solitário",
+    "Habitat": "Montanhas geladas, áreas muito frias",
+    "Ataques": "Garras, Mordida, Cauda, Hálito Congelante (a cada 2 minutos, 8 rodadas)",
+    "Defesa": "P3 (Jovem), P4 (Adulto)",
+    "Energia física": "145 (Jovem), 178 (Adulto)",
+    "Energia heroica": "260 (Jovem), 399 (Adulto)",
+    "Habilidades": "Jovem: Escalar Superfícies(17), Persuasão(8), Usar os Sentidos(12), Ataques múltiplos(2). Adulto: Escalar Superfícies(21), Persuasão(15), Usar os Sentidos(19), Ataques múltiplos(3)",
+    "Magias e poderes especiais": "Jovens falam e leem várias línguas; adultos, todas as línguas conhecidas; avaliam perfeitamente o valor de qualquer objeto.",
+    "Peso e altura": "Jovem: 5112 Kg / 3 m / 20 m de envergadura. Adulto: 7569 Kg / 4 m / 25 m de envergadura",
+    "Atributos": "Jovem: INT(2), AUR(3), CAR(-1), FOR(5), FIS(3), AGI(3), PER(2). Adulto: INT(3), AUR(4), CAR(0), FOR(6), FIS(4), AGI(4), PER(3)",
+    "Variantes": "Dragão do Gelo Jovem (Est 13) e Adulto (Est 19)",
+    "Nota": "Tabela de ataques embaralhada; só Estágio, EF, EH e Defesa associados."
+   },
+   "paginas": [
+    191
+   ]
+  },
+  {
+   "nome": "Dragão Negro",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragões Negros"
+   ],
+   "resumo": "Dragão do gelo corrompido que, na invasão demoníaca, jurou lealdade ao príncipe demônio Rikutatis em troca de mais poder para se vingar dos Deuses. Parece um Dragão do Gelo escuro, com olhos amarelos, um par adicional de asas e cheiro de enxofre. É mestre da necromancia e vive cercado de mortos-vivos.",
+   "campos": {
+    "Categoria": "Dragões",
+    "Estágio": "21",
+    "Organização": "Solitário",
+    "Habitat": "Montanhas e cavernas",
+    "Comportamento": "Ágil e maligno, trama vingança contra os Deuses de Tagmar; mortos-vivos inteligentes servem-no enquanto for conveniente, salvo se dominados.",
+    "Ataques": "Garras (infectam), Mordida, Cauda, Hálito Infernal (raio de energia infernal a cada 2 minutos, 8 rodadas)",
+    "Defesa": "P5",
+    "Energia física": "171",
+    "Energia heroica": "441",
+    "Habilidades": "Misticismo(19), Religião(19), Seguir Trilhas(10), Usar os Sentidos(17). Técnicas: Ataque Oportuno(23), Ataques múltiplos(4), Carga Aérea(24), Carga de Quadrúpede(25), Resistência à Dor(25)",
+    "Magias e poderes especiais": "Necroanimação (10), Necroconhecimento (10), Controle (10), Criação (10), Esconjuração (10), Putrefação (5), Toque Gélido (6). Não pode controlar, aprisionar ou conjurar criaturas infernais. Garras na EF ou 100% da EH: resistência física contra Força de Ataque 18 ou doença degenerativa (perde 10 EH por dia, depois 2 EF por dia, sem recuperar); cura com Recuperação Física 9; quem morre dela volta em 7 dias como Zumbi a serviço do dragão.",
+    "Peso e altura": "7000 Kg / 4 m",
+    "Atributos": "INT(4), AUR(5), CAR(1), FOR(13), FIS(4), AGI(3), PER(2)",
+    "Pontos fortes": "Necromancia; doença das garras; asas adicionais; hordas de mortos-vivos.",
+    "Nota": "Valores de movimento (andando 60, voando) e Karma embaralhados na tabela."
+   },
+   "paginas": [
+    192
+   ]
+  },
+  {
+   "nome": "Dragão Púrpura",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragões Púrpura",
+    "Dragões Púrpuras"
+   ],
+   "resumo": "Dragão gracioso nascido, segundo a lenda, do amor entre o dragão imperial dourado Argonte e a ninfa Orquídea, transformados por Maira, Lena, Ganis e Cruíne em uma nova espécie que abriu mão da imortalidade e juventude eterna. Corpo esguio, escamas púrpuras, asas em forma de asas de borboleta (desenhos mais escuros nos machos, róseos nas fêmeas) e voz melodiosa. Cada um tem uma única companheira por toda a vida. Raríssimo, tido como lenda.",
+   "campos": {
+    "Categoria": "Dragões",
+    "Estágio": "8 (Jovem), 18 (Adulto)",
+    "Comportamento": "Neutro com outros seres, desde que não ameacem a segurança e a harmonia de sua família. Constrói palácios muitas vezes subterrâneos; recruta artistas e artesãos mediante conhecimentos místicos ou valores. Mata só quem provoca sua ira; quando em desvantagem solta névoa púrpura para fugir ou atacar às cegas. Prefere grandes peixes, animais e frutas como melancia.",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Qualquer um, de preferência florestas e áreas com montanhas",
+    "Ataques": "Garras, Mordida, Cauda, Hálito Flamejante, Hálito de Névoa",
+    "Defesa": "P4 (Jovem), P6 (Adulto)",
+    "Energia física": "97 (Jovem), 174 (Adulto)",
+    "Energia heroica": "104 (Jovem), 270 (Adulto)",
+    "Habilidades": "Jovem: Arte(16), Medicina(8), Misticismo(16), Persuasão(16), Religião(16), Sobrevivência(15), Usar os Sentidos(15); Ataques múltiplos(2), Combate não Letal(11), Esquiva(12), Luta às Cegas(11). Adulto: Arte(24), Engenharia(18), Medicina(18), Persuasão(26), Religião(26), Sobrevivência(25), Usar os Sentidos(25); Ataques múltiplos(3), Carga Aérea(24), Carga de Quadrúpede(23), Combate não Letal(23), Esquiva(24), Luta às Cegas(23)",
+    "Magias e poderes especiais": "Jovem: 5 magias da lista do dragão púrpura no nível 8. Adulto: 10 magias da lista no nível 10, mais 2 magias perdidas ou ancestrais relacionadas. Lista: Aeroataque, Amizade, Armadura Elemental, Canção de Alento, Canção do Ânimo, Canção do Medo, Canção do Sono, Canção do Tormento, Contatos Musicais, Controle da Voz, Curas Físicas, Curas Heroicas, Detecção de Magia, Empatia, Força Sentimental, Hidrotolerância, Ilusões, Ligação Afetiva, Paralisia, Persistência, Presença Divina, Quebra de Encantos, Regeneração, Ressurreição, Telecinese.",
+    "Peso e altura": "Jovem: 2250 Kg / 2,5 m / 18 m de largura. Adulto: 7200 Kg / 3,5 m / 25 m de largura",
+    "Atributos": "Jovem: INT(4), AUR(4), CAR(4), FOR(5), FIS(3), AGI(4), PER(3). Adulto: INT(6), AUR(6), CAR(4), FOR(7), FIS(5), AGI(6), PER(5)",
+    "Pontos fracos": "Maira retirou o poder de se metamorfosear; perdeu imortalidade e juventude eterna.",
+    "Nota": "Tabela embaralhada; EH do Jovem (104) e do Adulto (270) e Defesas associadas por provável ordem."
+   },
+   "paginas": [
+    193,
+    194
+   ]
+  },
+  {
+   "nome": "Dragonete",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragonetes"
+   ],
+   "resumo": "Não é dragão verdadeiro, mas lembra um Dragão do Fogo muito menor e menos inteligente, com escamas vermelhas ou alaranjadas, asas descomunais e corpo forte e esguio de 8 a 12 m. Refugia-se em cavernas de difícil acesso, camufladas, e as decora com o pouco tesouro que acumula.",
+   "campos": {
+    "Categoria": "Dragões",
+    "Estágio": "10",
+    "Organização": "Solitário",
+    "Habitat": "Montanhas e montes altos",
+    "Ataques": "Garras, Mordida, Cauda",
+    "Defesa": "M2",
+    "Energia física": "108",
+    "Energia heroica": "190",
+    "Habilidades": "Técnica: Ataques múltiplos(2)",
+    "Peso e altura": "2809 Kg / 2 a 3 m / 20 m de envergadura",
+    "Atributos": "INT(-1), AUR(1), CAR(-1), FOR(3), FIS(2), AGI(2), PER(2)",
+    "Tesouro": "Poucos tesouros.",
+    "Nota": "Tabela de ataques embaralhada."
+   },
+   "paginas": [
+    195
+   ]
+  },
+  {
+   "nome": "Pyros",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Titã do fogo e da destruição, criador e carcereiro dos dragões; convenceu dragões leais aos deuses a traí-los.",
+   "campos": {},
+   "paginas": [
+    185
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade avessa à guerra que concedeu aos Dragões de Areia o controle dos relâmpagos e a Pacificação.",
+   "campos": {},
+   "paginas": [
+    187
+   ]
+  },
+  {
+   "nome": "Crisagom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus que, com Cruine, foi o primeiro a notar o esforço de redenção dos dragões que viriam a ser de Cristal.",
+   "campos": {},
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [
+    "Cruíne"
+   ],
+   "resumo": "Deus da vida e da morte; testou a determinação dos dragões de Cristal e exigiu que Argonte e Orquídea abrissem mão da imortalidade e juventude eterna.",
+   "campos": {},
+   "paginas": [
+    188,
+    193
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus de coração duro, conquistado pelos esforços dos dragões redimidos.",
+   "campos": {},
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus de coração duro, conquistado pelos esforços dos dragões redimidos.",
+   "campos": {},
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Rikutatis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Príncipe demônio que aumentou os poderes de dragões do gelo na invasão demoníaca, originando os Dragões Negros.",
+   "campos": {},
+   "paginas": [
+    192
+   ]
+  },
+  {
+   "nome": "Lena",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa que mais se comoveria com o amor de Argonte e Orquídea.",
+   "campos": {},
+   "paginas": [
+    193
+   ]
+  },
+  {
+   "nome": "Ganis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa criadora das ninfas, consultada pelo casal Argonte e Orquídea.",
+   "campos": {},
+   "paginas": [
+    193
+   ]
+  },
+  {
+   "nome": "Argonte",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Dragão imperial dourado que, amando a ninfa Orquídea, foi transformado com ela na origem dos Dragões Púrpura.",
+   "campos": {
+    "Raça": "Dragão Imperial Dourado"
+   },
+   "paginas": [
+    193
+   ]
+  },
+  {
+   "nome": "Orquídea",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Ninfa que amou Argonte e com ele deu origem aos Dragões Púrpura.",
+   "campos": {
+    "Raça": "Ninfa"
+   },
+   "paginas": [
+    193
+   ]
+  },
+  {
+   "nome": "Império",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino onde se encontra a maior parte dos Dragões de Areia, em seus desertos.",
+   "campos": {},
+   "paginas": [
+    187
+   ]
+  },
+  {
+   "nome": "Levânia",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino com poucos Dragões de Areia em algumas regiões desérticas.",
+   "campos": {},
+   "paginas": [
+    187
+   ]
+  },
+  {
+   "nome": "Grande Falha",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Evento durante o qual os Dragões de Areia migraram para regiões já devastadas e tomaram os tesouros que sobreviveram.",
+   "campos": {},
+   "paginas": [
+    187
+   ]
+  },
+  {
+   "nome": "Zumbi",
+   "tipo": "criatura",
+   "aliases": [
+    "Zumbis"
+   ],
+   "resumo": "Morto-vivo; vítimas da doença das garras do Dragão Negro retornam como zumbis a seu serviço.",
+   "campos": {},
+   "paginas": [
+    192
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Dradenar",
+   "para": "Dragões",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dragão de Areia",
+   "para": "Dragões",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dragão de Cristal",
+   "para": "Dragões",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dragão do Fogo",
+   "para": "Dragões",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dragão do Gelo",
+   "para": "Dragões",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dragão Negro",
+   "para": "Dragões",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dragão Púrpura",
+   "para": "Dragões",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dragonete",
+   "para": "Dragões",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Pyros",
+   "para": "Dradenar",
+   "tipo": "criou"
+  },
+  {
+   "de": "Dradenar",
+   "para": "Maira",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Dradenar",
+   "para": "Pyros",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Pyros",
+   "para": "Dragões",
+   "tipo": "criou"
+  },
+  {
+   "de": "Dragão de Areia",
+   "para": "Império",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dragão de Areia",
+   "para": "Levânia",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dragão de Areia",
+   "para": "Grande Falha",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Dragão de Areia",
+   "para": "Selimom",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Dragão de Areia",
+   "para": "Maira",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Dragão de Areia",
+   "para": "Dragão Negro",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Dragão de Areia",
+   "para": "Draquae",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Dragão de Cristal",
+   "para": "Dragão do Gelo",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Dragão de Cristal",
+   "para": "Dragão Imperial Dourado",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Dragão de Cristal",
+   "para": "Dragão Negro",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Dragão de Cristal",
+   "para": "Draquae",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Crisagom",
+   "para": "Dragão de Cristal",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Dragão de Cristal",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Dragão de Cristal",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Dragão de Cristal",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Dragão Negro",
+   "para": "Dragão do Gelo",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Dragão Negro",
+   "para": "Rikutatis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Dragão Negro",
+   "para": "Zumbi",
+   "tipo": "criou"
+  },
+  {
+   "de": "Dragonete",
+   "para": "Dragão do Fogo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Argonte",
+   "para": "Dragão Imperial Dourado",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Argonte",
+   "para": "Orquídea",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Argonte",
+   "para": "Dragão Púrpura",
+   "tipo": "criou"
+  },
+  {
+   "de": "Orquídea",
+   "para": "Dragão Púrpura",
+   "tipo": "criou"
+  },
+  {
+   "de": "Dragão Púrpura",
+   "para": "Argonte",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Maira",
+   "para": "Dragão Púrpura",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Lena",
+   "para": "Dragão Púrpura",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ganis",
+   "para": "Dragão Púrpura",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Dragão Púrpura",
+   "tipo": "patrono_de"
+  }
+ ]
+}

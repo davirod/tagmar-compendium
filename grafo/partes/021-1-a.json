@@ -1,0 +1,444 @@
+{
+  "livro": "021",
+  "paginas": [17, 25],
+  "entidades": [
+    {
+      "nome": "Características das Criaturas",
+      "tipo": "regra",
+      "aliases": ["Ficha de Criatura", "Tabela de Criaturas"],
+      "resumo": "Explica como ler as tabelas e fichas do Livro de Criaturas. Os números das tabelas são a média da espécie, sem considerar indivíduos especiais; cabe ao Mestre criar seres acima ou abaixo da média. Os itens das tabelas aparecem na ordem: Estágio, Defesa, EF, EH, tipos de ataque, colunas L/M/P, dano, RF, RM e Moral, e o texto de cada criatura traz ainda Altura e Peso, Intelecto, Habitat, Organização e Líderes.",
+      "campos": {
+        "Como funciona": "Todas as características de uso imediato no jogo estão nas tabelas, abreviadas. Colunas de ataque, dano, RF e RM já incluem todos os ajustes e podem ser usadas direto na aventura.",
+        "Valores": "Média da espécie; indivíduos especiais ficam a cargo do Mestre."
+      },
+      "paginas": [18, 19]
+    },
+    {
+      "nome": "Estágio de Criatura",
+      "tipo": "regra",
+      "aliases": ["Estágio (Est)", "Est"],
+      "resumo": "Indica o poder relativo de uma criatura. Não tem relação com a EH nem com as Habilidades que a criatura possui; é apenas um guia para o Mestre estimar o poder do ser.",
+      "campos": {
+        "Como funciona": "Serve de guia para o Mestre. Animais costumam ter estágios baixos, pois já nascem prontos; criaturas mágicas e racionais costumam ter estágios maiores.",
+        "Nota": "O estágio não limita as Habilidades de quem age por instinto: um cão comum tem Estágio 1, mas usa Seguir Trilhas com total 4."
+      },
+      "paginas": [18, 19]
+    },
+    {
+      "nome": "Defesa de Criatura",
+      "tipo": "regra",
+      "aliases": ["Defesa (Def)", "Def"],
+      "resumo": "Valor de defesa da criatura, que leva em conta a resistência ou armadura natural, a armadura usada e outros casos. O texto de cada criatura indica quando cada caso se aplica. É escrito como uma letra (tipo de defesa L, M ou P) seguida de um número.",
+      "campos": {
+        "Como funciona": "O texto de cada criatura informa em que situações vale a armadura natural, a armadura usada ou outros fatores."
+      },
+      "paginas": [18]
+    },
+    {
+      "nome": "Energia Física de Criatura",
+      "tipo": "regra",
+      "aliases": ["Energia Física (EF) de criaturas", "EF de criatura"],
+      "resumo": "Pontos de energia física da criatura. Algumas têm EF extremamente alta porque o peso pesa muito no cálculo (um elefante tem muitos pontos de EF). Uma EF entre parênteses é a EF somada à Absorção da armadura natural (casco, escama, carapaça) ou artificial (elmos, escudos, cota de malha).",
+      "campos": {
+        "Como funciona": "EF entre parênteses = EF + Absorção da armadura natural ou usada."
+      },
+      "paginas": [18]
+    },
+    {
+      "nome": "Energia Heroica de Criatura",
+      "tipo": "regra",
+      "aliases": ["Energia Heroica (EH) de criaturas", "EH de criatura"],
+      "resumo": "A EH é a marca da capacidade de esquiva, velocidade, experiência ou instinto da criatura. Relaciona-se diretamente ao Estágio e à Combatividade; criaturas solitárias têm mais EH por terem maior instinto de autopreservação. Nem toda criatura tem EH: quem não sabe se desviar de ataques não a possui, o que costuma valer para criaturas de Estágio 1 ou sem consciência.",
+      "campos": {
+        "Como funciona": "Estágio e Combatividade determinam a EH; solitários recebem bônus. Criaturas sem forma apurada de desviar-se ficam sem EH."
+      },
+      "paginas": [18, 26]
+    },
+    {
+      "nome": "Tipos de Ataque de Criatura",
+      "tipo": "regra",
+      "aliases": ["Tipo de Ataque"],
+      "resumo": "Indica o que a criatura usa para causar dano físico: de armas naturais (garras, mordidas) a armas empunhadas por criaturas inteligentes. Alguns são eminentemente mágicos, como o hálito flamejante de um dragão ou o toque gélido de um espectro maior. A categoria não inclui o uso de magia nem a maioria das habilidades mágicas, apenas ataques físicos.",
+      "campos": {
+        "Como funciona": "Lista os ataques físicos da criatura; magias e habilidades mágicas ficam fora desta coluna."
+      },
+      "paginas": [18]
+    },
+    {
+      "nome": "Colunas L, M e P",
+      "tipo": "regra",
+      "aliases": ["L, M e P", "Colunas de Resolução"],
+      "resumo": "As colunas L, M e P da ficha são as colunas de resolução do ataque contra cada tipo de Defesa Básica (L = leve, M = média, P = pesada). Já vêm completas, com todos os ajustes, e podem ser usadas diretamente nas aventuras.",
+      "campos": {
+        "Valores": "L = defesa leve, M = defesa média, P = defesa pesada."
+      },
+      "paginas": [18]
+    },
+    {
+      "nome": "Dano de Criatura",
+      "tipo": "regra",
+      "aliases": ["Dano (criaturas)"],
+      "resumo": "Os valores de dano da ficha (100%, 75%, 50% e 25%) já têm todos os fatores contados e não exigem cálculo do Mestre.",
+      "campos": {
+        "Como funciona": "Usar direto os valores da tabela."
+      },
+      "paginas": [18]
+    },
+    {
+      "nome": "Resistência Física e à Magia de Criatura",
+      "tipo": "regra",
+      "aliases": ["RF e RM", "Resistência Física (RF)", "Resistência à Magia (RM)"],
+      "resumo": "A Resistência Física (RF) e a Resistência à Magia (RM) da ficha já estão com todos os ajustes e prontas para uso em aventuras.",
+      "campos": {
+        "Como funciona": "Usar direto os valores da tabela."
+      },
+      "paginas": [18]
+    },
+    {
+      "nome": "Moral de Criatura",
+      "tipo": "regra",
+      "aliases": ["Moral (criaturas)"],
+      "resumo": "O Moral corresponde à coragem, agressividade e determinação da criatura: quanto maior, mais corajoso o ser. Na violência dos combates os seres muitas vezes se intimidam, se acovardam ou deixam a autopreservação falar mais alto. O número da tabela é a coluna básica de resolução usada para determinar se personagens ou monstros fogem; vale também para qualquer PdM.",
+      "campos": {
+        "Como funciona": "O valor de Moral é a coluna básica do teste que decide a fuga; ver Teste de Moral."
+      },
+      "paginas": [18, 19]
+    },
+    {
+      "nome": "Altura e Peso de Criatura",
+      "tipo": "regra",
+      "aliases": ["Altura e Peso"],
+      "resumo": "O peso determina a EF das criaturas e a altura também importa. Raças maiores que humanos usam armas e armaduras mais pesadas, resistentes e efetivas, o que aumenta a Absorção das armaduras e o dano máximo (o 100% de cada arma).",
+      "campos": {
+        "Como funciona": "Peso define a EF; altura maior aumenta Absorção de armaduras e o dano máximo das armas."
+      },
+      "paginas": [19]
+    },
+    {
+      "nome": "Intelecto de Criatura",
+      "tipo": "regra",
+      "aliases": ["Intelecto (criaturas)"],
+      "resumo": "Todo ser com Intelecto é considerado racional; as irracionais são marcadas com a letra i neste atributo. O Intelecto define como o indivíduo age e se porta diante de situações. O irracional age mais por instinto, o que pode torná-lo adversário admirável; a maior diferença é a adaptabilidade, pois quem age com inteligência muda rapidamente de estratégia.",
+      "campos": {
+        "Como funciona": "Intelecto médio vem na descrição; i = irracional.",
+        "Nota": "Algumas criaturas têm vantagens especiais em certas Habilidades: o Minotauro tem Seguir Trilhas 18 dentro de seu labirinto, apesar do Estágio bem menor."
+      },
+      "paginas": [19]
+    },
+    {
+      "nome": "Habitat de Criatura",
+      "tipo": "regra",
+      "aliases": ["Habitat"],
+      "resumo": "Cada descrição informa os ambientes que a raça habita, muitas vezes por motivos importantes. O livro alerta o Mestre a ser coerente ao colocar um monstro numa aventura, para não aparecerem absurdos como Gigantes do Fogo nas geleiras.",
+      "campos": {},
+      "paginas": [19]
+    },
+    {
+      "nome": "Organização de Criatura",
+      "tipo": "regra",
+      "aliases": ["Organização"],
+      "resumo": "Indica a presença de organização coletiva de cada espécie. Os tipos possíveis são Grupo Grande, Grupo Médio, Grupo Pequeno, Solitário e desconhecido. Criaturas solitárias são normalmente muito mais combativas por terem maior dificuldade de sobrevivência, o que já está calculado na EH da ficha.",
+      "campos": {
+        "Valores": "Grupo Grande, Grupo Médio, Grupo Pequeno, Solitário, desconhecido."
+      },
+      "paginas": [19]
+    },
+    {
+      "nome": "Líderes de Criaturas",
+      "tipo": "regra",
+      "aliases": ["Líderes"],
+      "resumo": "A liderança recai normalmente sobre o indivíduo mais capaz, não necessariamente o mais forte. Muitas raças inteligentes têm classes ou hierarquias; a cadeia de comando dos orcos é o exemplo: seus valores dizem que o mais forte é o mais capaz, então os governantes são ótimos em batalha, mas espertos o bastante para submeter, agradar ou eliminar quem pareça perigoso. Líderes usam os melhores equipamentos, mantêm guardas pessoais, magia dos místicos e animais treinados, e por isso têm capacidades, equipamentos e proteções melhores que o normal.",
+      "campos": {
+        "Nota": "O livro dá os tipos mais comuns de líder de cada raça, mas o Mestre pode criar outros."
+      },
+      "paginas": [19]
+    },
+    {
+      "nome": "Críticos para Criaturas Grandes ou Imateriais",
+      "tipo": "regra",
+      "aliases": ["Críticos contra criaturas grandes"],
+      "resumo": "Evita resultados absurdos de críticos, como decapitar um dragão com um gládio. Existem duas tabelas específicas de críticos contra criaturas grandes e uma tabela de críticos opcionais, que considera o tipo de ataque (corte, esmagamento…) e o peso da arma (espada CmE é média; montante CpE é pesada).",
+      "campos": {
+        "Como funciona": "O tamanho é relativo: um gigante do gelo pode decapitar um dragão com um machado, um humano não. Usa-se a primeira tabela se a criatura pesa de 10 a 50 vezes o peso do atacante, e a segunda se pesa mais de 50 vezes.",
+        "Valores": "10 a 50 vezes o peso do atacante: primeira tabela. Mais de 50 vezes: segunda tabela. Imateriais e seres sem órgãos vitais (como Golens de Pedra) usam sempre a tabela de criaturas 50 vezes mais pesadas."
+      },
+      "paginas": [20]
+    },
+    {
+      "nome": "Hálitos Encantados",
+      "tipo": "regra",
+      "aliases": ["Hálito Encantado", "Hálito"],
+      "resumo": "Regra para criaturas que exalam fogo ou outras coisas pela boca. O hálito atinge todos à frente ou de um dos lados da criatura até uma distância igual à sua altura; é rolado um ataque contra cada ser que esteja total ou parcialmente na área. O hálito não é instantâneo, dura alguns segundos, e a criatura pode mexer a cabeça para ampliar a área atingida. Quem tem hálito encantado é imune aos efeitos dos próprios hálitos.",
+      "campos": {
+        "Como funciona": "Um ataque é rolado contra cada ser na área. Área detalhada opcional: retângulo com o lado maior de duas vezes a altura da criatura e o menor de uma vez a altura, em formato livre dentro desses limites.",
+        "Valores": "Alcance = altura da criatura. Exemplo: um Dragão do Fogo atinge até 5 m; qualquer dragão pode preencher 5 m de largura por 10 m de comprimento e 5 m de altura à sua frente."
+      },
+      "paginas": [20]
+    },
+    {
+      "nome": "Invulnerabilidade a Armas não Mágicas",
+      "tipo": "regra",
+      "aliases": ["Imunidade a armas não mágicas"],
+      "resumo": "Algumas criaturas, normalmente de grande poder, só podem ser atingidas por objetos mágicos. Quem é naturalmente mágico fere esses seres com armas naturais (garras, mordidas, punhos) ou armas especiais (bastões de luz dos enviados, armas de fogo dos demônios); armas comuns, como lanças de Esqueletos ou machados de Reanimados Maiores, não têm efeito. Criaturas muito mais pesadas também as atingem, exceto se o alvo for imaterial.",
+      "campos": {
+        "Como funciona": "São naturalmente mágicas todas as criaturas que não pertencem aos grupos Animais Domésticos, Animais Selvagens, Raças Civilizadas, Raças Selvagens e Raças Gigantes. Se o atacante tem mais de 10 vezes o peso do alvo invulnerável, atinge-o normalmente, desde que o alvo não seja imaterial (Sombras, Espectros, Fantasmas).",
+        "Valores": "Mais de 10 vezes o peso do alvo. Exemplo do livro: um Gigante do Fogo de 2000 kg atinge um vampiro de 110 kg, mas não um Espectro (imaterial), nem um Demônio tipo III de 550 kg (teria de pesar 5500 kg)."
+      },
+      "paginas": [20, 21]
+    },
+    {
+      "nome": "Técnicas Especiais de Combate de Criaturas",
+      "tipo": "regra",
+      "aliases": ["Técnicas Especiais de Combate", "Técnicas de criaturas"],
+      "resumo": "A tabela de combate não cobre todas as formas de ataque dos animais (leões, por exemplo, saltam e atacam com as duas patas dianteiras). Este conjunto de regras opcionais, para Mestres que queiram particularizar cada animal e aceitem mais complicação, descreve quatro técnicas de criatura além de Ataques Múltiplos: Bote, Carga Aérea, Carga de Quadrúpede e Prender.",
+      "campos": {
+        "Como funciona": "Técnicas de criatura são semelhantes a técnicas de combate, habilidades ou poderes sobrenaturais; nem todas têm nível ou total, e às vezes o número entre parênteses se refere à mecânica da técnica. Em geral são mais eficientes que as técnicas comuns por representarem instintos e capacidades naturais. O Mestre pode criar novas técnicas usando estas como guia.",
+        "Itens": ["Ataques Múltiplos", "Bote", "Carga Aérea", "Carga de Quadrúpede", "Prender"]
+      },
+      "paginas": [21, 22]
+    },
+    {
+      "nome": "Ataques Múltiplos",
+      "tipo": "regra",
+      "aliases": ["Ataques múltiplos"],
+      "resumo": "Técnica de criatura que permite realizar mais de um ataque na mesma rodada, de forma instintiva. A ficha traz o texto ataques múltiplos no campo Técnica de Combate, com o número de ataques entre parênteses, respeitando limites dados na descrição dos ataques.",
+      "campos": {
+        "Ajuste": "nenhum",
+        "Mecânica": "Bônus Especial",
+        "Como funciona": "Cada ataque usa o total da tabela da criatura e todos ocorrem na mesma iniciativa. A coluna final é determinada pela defesa do alvo, e cada ataque pode ter um alvo diferente (ou vários, se for ataque de área).",
+        "Valores": "Exemplo: criatura com quatro formas de ataque e Ataques múltiplos (3) ataca três vezes na rodada, com qualquer combinação das quatro formas."
+      },
+      "paginas": [21]
+    },
+    {
+      "nome": "Bote",
+      "tipo": "regra",
+      "aliases": ["Bote (técnica de criatura)"],
+      "resumo": "Técnica de animais que preferem atacar a vítima com um bote. O nível da criatura é usado como colunas extras na rodada do bote. Se o primeiro ataque do combate obtiver Dano Máximo na EH ou causar dano na EF e a vítima tiver metade do peso do atacante, este fica por cima dela.",
+      "campos": {
+        "Ajuste": "nenhum",
+        "Mecânica": "Bônus Especial",
+        "Como funciona": "Na rodada do bote, soma-se o nível da criatura como colunas extras. Se o primeiro ataque do combate obtiver Dano Máximo na EH ou causar dano na EF e a vítima tiver metade do peso do atacante, o atacante fica sobre a vítima e recebe +7 colunas enquanto ela permanecer embaixo. Para sair é preciso um teste Laranja (Médio) em Escapar ou Azul (Muito Difícil) no atributo Agilidade. Criaturas aladas, ou com potencial para erguer a vítima, podem optar por carregá-la se o Dano Máximo for alcançado no bote.",
+        "Valores": "+7 colunas enquanto sobre a vítima; escape: Escapar Laranja (Médio) ou Agilidade Azul (Muito Difícil)."
+      },
+      "paginas": [21, 22]
+    },
+    {
+      "nome": "Carga Aérea",
+      "tipo": "regra",
+      "aliases": ["Carga Aérea (técnica de criatura)"],
+      "resumo": "Técnica de criaturas voadoras para atacar em mergulho: a criatura percorre metade de sua velocidade base e soma a FA da técnica à coluna de ataque. Se acerta a EF ou obtém cor Azul ou Cinza na EH, a vítima precisa passar em um teste Vermelho (Difícil) de Físico ou é derrubada.",
+      "campos": {
+        "Ajuste": "Agilidade",
+        "Mecânica": "Bônus de FA",
+        "Como funciona": "A criatura percorre uma distância em metros igual à metade de sua velocidade base e soma a FA da técnica à coluna de ataque. Se atinge a EF ou obtém Azul ou Cinza no dado de ataque contra a EH, a vítima faz teste Vermelho (Difícil) no atributo Físico. Se falhar, cai e perde a ação, levemente tonta; se segurava algo, faz rolamento de Malabarismo (médio) para não deixar cair. Alvos com mais do dobro do peso da criatura não podem ser derrubados. Só beneficia ataques corpo a corpo da própria criatura, nunca quem a monta.",
+        "Valores": "Distância = metade da VB; bônus = FA da técnica; teste da vítima: Físico Vermelho (Difícil); Malabarismo (médio)."
+      },
+      "paginas": [22]
+    },
+    {
+      "nome": "Carga de Quadrúpede",
+      "tipo": "regra",
+      "aliases": ["Carga de Quadrúpede (técnica de criatura)"],
+      "resumo": "Técnica de criaturas quadrúpedes para investir contra o alvo: a criatura percorre metade de sua velocidade base e soma o dobro da FA da técnica à coluna de ataque. Se acerta a EF ou obtém Azul ou Cinza na EH, a vítima faz teste Vermelho (Difícil) de Físico ou é derrubada, e a criatura pode fazer um ataque extra na rodada.",
+      "campos": {
+        "Ajuste": "Físico",
+        "Mecânica": "Bônus de FA",
+        "Como funciona": "A criatura percorre metade da VB em metros e soma a FA da técnica multiplicada por 2 à coluna de ataque. Se atinge a EF ou obtém Azul ou Cinza na EH, a vítima faz teste Vermelho (Difícil) em Físico. Falhando, cai, perde a ação e deve passar em Malabarismo (médio) para não largar o que segura; alvos com mais do dobro do peso da criatura não caem. A criatura fica sobre o oponente e pode fazer um ataque extra na mesma rodada, podendo usar Ataque Oportuno. Só beneficia seus ataques corpo a corpo, nunca quem a monta.",
+        "Valores": "Bônus = FA da técnica x 2; distância = metade da VB."
+      },
+      "paginas": [22]
+    },
+    {
+      "nome": "Prender",
+      "tipo": "regra",
+      "aliases": ["Prender (técnica de criatura)"],
+      "resumo": "Técnica de criaturas com ataques que imobilizam a vítima: grupos de tentáculos ou braços, ou patas postas sobre o peito após uma investida. O atacante precisa obter resultado azul ou azul escuro na rolagem, ou causar qualquer dano na EF. A vítima fica com VB 0 e penalidade de -5 para atacar com armas do grupo P, mas ainda usa a EH e fica vulnerável a ataques oportunos apenas de quem a prende.",
+      "campos": {
+        "Ajuste": "Nenhum",
+        "Mecânica": "Bônus Especial",
+        "Como funciona": "Para se livrar, a vítima precisa ser bem-sucedida num teste de Escapar com a dificuldade definida na técnica da criatura: Prender [difícil] exige teste difícil de Escapar. O Mestre pode ajustar a dificuldade conforme as condições do combate.",
+        "Valores": "VB da vítima = 0; -5 para atacar com armas do grupo P."
+      },
+      "paginas": [22]
+    },
+    {
+      "nome": "Magia de Criaturas",
+      "tipo": "regra",
+      "aliases": ["Magia (criaturas)"],
+      "resumo": "Criaturas que usam magia têm seu Karma e seus encantos discriminados na descrição. Não se confunde com poderes especiais, que não dependem de Karma. A complexidade está em o Mestre conhecer bem as magias do indivíduo e controlar seu gasto de Karma, por isso não é aconselhado a Mestres principiantes usar esses seres de início.",
+      "campos": {
+        "Como funciona": "O Mestre controla o Karma e as magias listadas na ficha."
+      },
+      "paginas": [23]
+    },
+    {
+      "nome": "Poderes Especiais",
+      "tipo": "regra",
+      "aliases": ["Poderes especiais"],
+      "resumo": "Habilidades mágicas das criaturas que não gastam Karma, mas têm limitações próprias. Alguns funcionam uma vez a cada certo período, outros um número de vezes por período, e os mais poderosos são permanentes ou usáveis à vontade. Dão vantagem natural à criatura se o Mestre souber explorá-los, mas podem complicar a vida do Mestre iniciante.",
+      "campos": {
+        "Como funciona": "Uso por intervalo: após usar, espera-se o tempo indicado (o vampiro vira névoa uma vez por hora). Uso por número de vezes por período: conta-se a partir do primeiro uso até a hora de recarregar (Elemental do Fogo faz Piromanipulação 8 duas vezes por dia). Permanentes ou à vontade: o Dragão do Fogo é imune a fogo; o vampiro vira lobo ou morcego quando quiser."
+      },
+      "paginas": [23]
+    },
+    {
+      "nome": "Teste de Moral",
+      "tipo": "regra",
+      "aliases": ["Uso de Moral", "Teste de Moral"],
+      "resumo": "Resolvido como o uso normal de uma Habilidade, com o total no atributo Moral dado na ficha da criatura. A dificuldade depende das perdas do grupo e da força do inimigo. Se o teste é bem-sucedido, os comandados mantêm a posição; se falham, abandonam a posição e provavelmente tentam fugir. Não se aplica aos personagens dos jogadores.",
+      "campos": {
+        "Como funciona": "Rola-se o total de Moral da ficha contra o nível de dificuldade da situação, ajustado pelos modificadores abaixo.",
+        "Valores": "Rotineiro: perdas leves (menos de 5% do grupo fora de combate), inimigo claramente inferiorizado. Fácil: perdas médias (5% a 20%). Médio: perdas médias, inimigo superior. Difícil: perdas pesadas (20% a 50%), inimigo igual ou superior. Muito Difícil: perdas pesadas, inimigo claramente superior. Absurdo: sendo esmagado (mais de 50% de perdas), sem chance de vitória. Modificadores: inimigo odiado -2 níveis; defendendo território natal ou covil -1; rendição é morte certa -3; desmotivado +1; já derrotado pelo mesmo adversário +1; faminto, doente ou muito fatigado +1; líder morto +2."
+      },
+      "paginas": [19, 23]
+    },
+    {
+      "nome": "Criaturas não Incluídas",
+      "tipo": "conceito",
+      "aliases": [],
+      "resumo": "O livro adverte que as centenas de criaturas descritas não são tudo que existe no mundo de Tagmar; quando a ambientação de outras regiões for desenvolvida, muitas novas criaturas serão introduzidas. Os Mestres são incentivados a criar o próprio bestiário para individualizar sua campanha. Duas regiões ficam sem bestiário próprio: o Império e as Ilhas Independentes.",
+      "campos": {},
+      "paginas": [24]
+    },
+    {
+      "nome": "Criaturas do Império",
+      "tipo": "conceito",
+      "aliases": [],
+      "resumo": "Poucas informações existem sobre as terras do Império, vindas de estudantes em Calco e de bárbaros das terras selvagens próximas à geleira. Nelas não existem Pequeninos, Orcos e Trols, os Anões são chamados de sanguinários e bárbaros e os Elfos são vistos como lendas. Há raças inteligentes só dali, como os Bestiais e os Tessaldarianos, e são mais comuns as temíveis criaturas dos mangues.",
+      "campos": {
+        "Habitat": "Império",
+        "Raças exclusivas": ["Bestial", "Tessaldariano"]
+      },
+      "paginas": [24]
+    },
+    {
+      "nome": "Criaturas das Ilhas Independentes",
+      "tipo": "conceito",
+      "aliases": [],
+      "resumo": "O povo altivo e misterioso das Ilhas Independentes aparece nos grandes portos do norte com grandes histórias, mas fala pouco de suas terras. Normalmente não existem anões, elfos e pequeninos ali, e nenhuma das raças selvagens conhecidas, mas há monstros terríveis o bastante para suprir a falta. Graças aos Deuses, esses monstros não chegam ao continente: apenas os grandes barcos do povo das ilhas alcançam o Mundo Conhecido.",
+      "campos": {
+        "Habitat": "Ilhas Independentes"
+      },
+      "paginas": [24]
+    },
+    {
+      "nome": "Império",
+      "tipo": "reino",
+      "aliases": ["Terras do Império"],
+      "resumo": "Grande nação pouco conhecida, sobre a qual chegam informações apenas por estudantes em Calco e bárbaros das terras selvagens próximas à geleira. Não há Pequeninos, Orcos nem Trols, e as criaturas dos mangues são comuns. Habitam ali os Bestiais e os Tessaldarianos.",
+      "campos": {
+        "Raças": ["Bestial", "Tessaldariano"],
+        "Perigos": "Criaturas dos mangues"
+      },
+      "paginas": [24]
+    },
+    {
+      "nome": "Ilhas Independentes",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Arquipélago ao norte, cujo povo aparece nos grandes portos do norte. Especula-se que exista uma grande ilha central, Agéia, cercada de centenas de ilhas menores onde cidades maiores dominam ilhas e formam mini-reinos mutáveis, tomados em guerras rápidas. Não se consegue chegar às ilhas com barcos do continente.",
+      "campos": {
+        "Governo": "Reinos organizados em Agéia; nas ilhas menores, infinidade de pequenos governantes",
+        "Perigos": "Monstros terríveis que não chegam ao continente"
+      },
+      "paginas": [24]
+    },
+    {
+      "nome": "Agéia",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Suposta grande ilha central das Ilhas Independentes, cercada de centenas de ilhas menores. Nela existem alguns reinos organizados.",
+      "campos": {},
+      "paginas": [24]
+    },
+    {
+      "nome": "Bestial",
+      "tipo": "raca",
+      "aliases": ["Bestiais"],
+      "resumo": "Raça inteligente que só se encontra nas terras do Império.",
+      "campos": {
+        "Onde vive": "Império"
+      },
+      "paginas": [24]
+    },
+    {
+      "nome": "Tessaldariano",
+      "tipo": "raca",
+      "aliases": ["Tessaldarianos"],
+      "resumo": "Raça inteligente que só se encontra nas terras do Império, com forma meio humana, meio animal (humanos com cabeça de falcão, ou rosto humano em corpo de leão, por exemplo).",
+      "campos": {
+        "Aparência": "Meio humanos, meio animais: cabeça de falcão em corpo humano, rosto humano em corpo de leão, etc.",
+        "Onde vive": "Império"
+      },
+      "paginas": [24]
+    },
+    {
+      "nome": "Calco",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Lugar onde há estudantes que forneceram ao Mundo Conhecido informações sobre o Império.",
+      "campos": {},
+      "paginas": [24]
+    },
+    {
+      "nome": "Mangues",
+      "tipo": "regiao",
+      "aliases": ["Pântanos dos Mangues"],
+      "resumo": "Região onde vivem as temíveis criaturas dos mangues, muito comuns nas terras do Império.",
+      "campos": {
+        "Perigos": "Criaturas dos mangues"
+      },
+      "paginas": [24]
+    },
+    {
+      "nome": "Mundo Conhecido",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Nome dado pelo livro à parte do mundo que os barcos das Ilhas Independentes conseguem alcançar, mas que os barcos do continente não conseguem ligar às ilhas.",
+      "campos": {},
+      "paginas": [24]
+    }
+  ],
+  "relacoes": [
+    { "de": "Estágio de Criatura", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Defesa de Criatura", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Energia Física de Criatura", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Energia Heroica de Criatura", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Tipos de Ataque de Criatura", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Colunas L, M e P", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Dano de Criatura", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Resistência Física e à Magia de Criatura", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Moral de Criatura", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Altura e Peso de Criatura", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Intelecto de Criatura", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Habitat de Criatura", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Organização de Criatura", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Líderes de Criaturas", "para": "Características das Criaturas", "tipo": "parte_de" },
+    { "de": "Moral de Criatura", "para": "Teste de Moral", "tipo": "relacionado_a" },
+    { "de": "Energia Física de Criatura", "para": "Altura e Peso de Criatura", "tipo": "relacionado_a" },
+    { "de": "Energia Heroica de Criatura", "para": "Estágio de Criatura", "tipo": "relacionado_a" },
+    { "de": "Energia Heroica de Criatura", "para": "Organização de Criatura", "tipo": "relacionado_a" },
+    { "de": "Colunas L, M e P", "para": "Defesa de Criatura", "tipo": "relacionado_a" },
+    { "de": "Hálitos Encantados", "para": "Tipos de Ataque de Criatura", "tipo": "relacionado_a" },
+    { "de": "Ataques Múltiplos", "para": "Técnicas Especiais de Combate de Criaturas", "tipo": "parte_de" },
+    { "de": "Bote", "para": "Técnicas Especiais de Combate de Criaturas", "tipo": "parte_de" },
+    { "de": "Carga Aérea", "para": "Técnicas Especiais de Combate de Criaturas", "tipo": "parte_de" },
+    { "de": "Carga de Quadrúpede", "para": "Técnicas Especiais de Combate de Criaturas", "tipo": "parte_de" },
+    { "de": "Prender", "para": "Técnicas Especiais de Combate de Criaturas", "tipo": "parte_de" },
+    { "de": "Carga de Quadrúpede", "para": "Carga Aérea", "tipo": "relacionado_a" },
+    { "de": "Poderes Especiais", "para": "Magia de Criaturas", "tipo": "relacionado_a" },
+    { "de": "Críticos para Criaturas Grandes ou Imateriais", "para": "Altura e Peso de Criatura", "tipo": "relacionado_a" },
+    { "de": "Invulnerabilidade a Armas não Mágicas", "para": "Altura e Peso de Criatura", "tipo": "relacionado_a" },
+    { "de": "Criaturas do Império", "para": "Criaturas não Incluídas", "tipo": "tipo_de" },
+    { "de": "Criaturas das Ilhas Independentes", "para": "Criaturas não Incluídas", "tipo": "tipo_de" },
+    { "de": "Bestial", "para": "Império", "tipo": "habita" },
+    { "de": "Tessaldariano", "para": "Império", "tipo": "habita" },
+    { "de": "Criaturas do Império", "para": "Império", "tipo": "relacionado_a" },
+    { "de": "Criaturas das Ilhas Independentes", "para": "Ilhas Independentes", "tipo": "relacionado_a" },
+    { "de": "Agéia", "para": "Ilhas Independentes", "tipo": "fica_em" },
+    { "de": "Calco", "para": "Império", "tipo": "relacionado_a" },
+    { "de": "Mangues", "para": "Império", "tipo": "fica_em" },
+    { "de": "Ilhas Independentes", "para": "Mundo Conhecido", "tipo": "comercia_com" }
+  ]
+}

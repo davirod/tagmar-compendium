@@ -1,0 +1,449 @@
+{
+ "livro": "076",
+ "paginas": [
+  10,
+  14
+ ],
+ "entidades": [
+  {
+   "nome": "Definição dos Atributos por Sorteio",
+   "tipo": "regra",
+   "aliases": [
+    "Atributos por Sorteio",
+    "sorteio de atributos"
+   ],
+   "resumo": "Regra opcional (a antiga regra de criação) para gerar os atributos iniciais rolando dados em vez de distribuir pontos. Para cada um dos 7 atributos rola-se 3 vezes o d10, descarta-se o menor e somam-se os dois maiores; soma-se o ajuste racial e o total é convertido em valor de atributo por uma tabela.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "1) Role 3d10 para o atributo. 2) Descarte o menor e some os dois maiores. 3) Some o ajuste racial. 4) Consulte a tabela de conversão. 5) Repita para cada um dos 7 atributos.",
+    "Valores": "Resultado → Atributo: 22 → 6; 21 → 5; 20 → 4; 18 a 19 → 3; 16 a 17 → 2; 13 a 15 → 1; 9 a 12 → 0; 4 a 8 → -1; 1 a 3 → -2."
+   },
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Calor e Frio Extremo",
+   "tipo": "regra",
+   "aliases": [
+    "Calor Extremo",
+    "Frio Extremo",
+    "desidratação",
+    "insolação",
+    "hipotermia"
+   ],
+   "resumo": "Regra para as intempéries e o calor ou frio extremos (inclusive por magia) que podem acabar com um grupo mal preparado. Personagens sem trajes adequados ou sem hidratação sofrem dano de EF por desidratação, insolação ou hipotermia, e o mestre pede testes de Físico cuja dificuldade e frequência dependem de quão inadequado é o traje.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "Acima de 36°C com roupas inadequadas há risco de insolação e é preciso se hidratar (armaduras metálicas contam sempre como roupa inadequada no calor). Abaixo de 12°C é preciso roupa adequada: de 0° a 12° bastam roupas normais mais grossas; abaixo de 0°C roupas mais adequadas; abaixo de -30°C roupas especiais. O mestre julga traje e hidratação; se inadequados, pede teste do atributo Físico com a dificuldade e a periodicidade da tabela.",
+    "Valores": "Rotineiro: traje adequado e hidratado, sem teste. Fácil: traje um pouco inadequado, teste 1 vez por dia. Médio: traje meio inadequado ou hidratação ruim, teste a cada 12 horas. Difícil: traje inadequado ou hidratação muito ruim, a cada 4 horas. Muito Difícil: traje totalmente inadequado ou sem hidratação, a cada 2 horas. Absurdo: traje totalmente inadequado e sem hidratação, a cada hora."
+   },
+   "paginas": [
+    10
+   ]
+  },
+  {
+   "nome": "Loucura",
+   "tipo": "regra",
+   "aliases": [
+    "Loucuras"
+   ],
+   "resumo": "Efeito psíquico com consequências físicas. Pode ser adquirida após grande estresse emocional, por efeito de algumas magias ou após longo período de abstinência. A cada loucura aleatória rola-se 1d10 e consulta-se a lista de 10 loucuras; se o personagem já tem aquela loucura e não há regra de sobreposição, em vez disso perde 1 de Intelecto. Loucuras podem ser temporárias, e então a perda de Intelecto por sobreposição também é temporária.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "Role 1d10 e aplique a loucura correspondente da lista (Obsessão, Compulsão, Alucinado, Esquecimento, Desorientação, Megalomania, Descontrole emocional, Duas personalidades, Paranoia, Tique). Repetição sem regra de sobreposição: -1 de Intelecto."
+   },
+   "paginas": [
+    10,
+    11
+   ]
+  },
+  {
+   "nome": "Obsessão (Loucura)",
+   "tipo": "regra",
+   "aliases": [
+    "Obsessão por pessoa ou objeto"
+   ],
+   "resumo": "Loucura em que atitudes inconscientes fazem o personagem perseguir sua obsessão (por pessoa ou objeto) em qualquer tarefa de lazer, de forma sutil, como perguntar 'como vai a rainha' numa taverna ou enviar um pássaro correio com uma declaração de amor. Obtida uma segunda vez, a perseguição passa a ser consciente.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Sobreposição": "Segunda vez: persegue a obsessão de forma consciente."
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Compulsão (Loucura)",
+   "tipo": "regra",
+   "aliases": [
+    "Compulsão por ação"
+   ],
+   "resumo": "Loucura em que o personagem adquire um hábito que deve repetir constantemente, como gritar 'Salve grande aventureiro' sempre que vê alguém de convívio frequente. Se não puder realizar a ação sofre abstinência até realizá-la.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Sobreposição": "Adiciona uma nova compulsão, até o máximo de 3."
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Alucinado",
+   "tipo": "regra",
+   "aliases": [
+    "Alucinação"
+   ],
+   "resumo": "Loucura em que o personagem vê e ouve coisas que não existem. De início sabe que são alucinações, mas elas o distraem: todo teste que exija concentração, incluindo técnicas de combate como Mira, sofre -4 colunas de resolução. As alucinações surgem pelo menos 2 vezes ao dia, de preferência em momentos de tensão.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "-4 colunas de resolução em testes de concentração; pelo menos 2 alucinações por dia.",
+    "Sobreposição": "Acumula uma vez: o personagem deixa de diferenciar alucinação de realidade e tenta interagir com elas quando pertinente."
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Esquecimento",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Loucura em que o personagem esquece permanentemente algo que sabia, o que é doloroso. A cada vez que sai este resultado perde 6 pontos de habilidade da ficha, sempre de dois em dois, aleatoriamente; personagens místicos também perdem a capacidade de realizar 1 efeito de uma magia aleatória.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "-6 pontos de habilidade (dois a dois, aleatórios) a cada ocorrência; místicos perdem 1 efeito de magia aleatória."
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Desorientação",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Loucura em que o personagem fica incapaz de se orientar no espaço e no tempo. Perde as habilidades Navegação e Náutica, que passam a ser habilidades proibidas de testar sem nível para ele.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Perde Navegação e Náutica."
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Megalomania",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Loucura em que o personagem acredita ser muito melhor que todos os outros seres de Tagmar em uma área, à escolha entre combate, um grupo de habilidades ou um círculo social. Sempre que isso estiver em jogo age como se tivesse total controle da situação, sem medo de errar.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Sobreposição": "Escolhe outra megalomania a cada nova ocorrência."
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Descontrole Emocional",
+   "tipo": "regra",
+   "aliases": [
+    "Descontrole emocional"
+   ],
+   "resumo": "Loucura em que, em situação de tensão, o jogador escolhe par ou ímpar e rola 1d20; se o resultado coincidir, o personagem perde o controle: entra em pânico e foge aos gritos, entra em fúria e ataca o principal causador da tensão, ou entra em profunda tristeza e chora encolhido no chão. O jogador escolhe qual reação, que dura até o fim da tensão.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "Em tensão: escolha par ou ímpar, role 1d20; se acertar a paridade perde o controle e escolhe entre pânico, fúria ou tristeza até a tensão acabar."
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Duas Personalidades",
+   "tipo": "regra",
+   "aliases": [
+    "Duas personalidades",
+    "dupla personalidade"
+   ],
+   "resumo": "Loucura em que, depois de cada sono maior que 6 horas, o jogador escolhe par ou ímpar e rola 1d20: acertando mantém a personalidade principal; errando assume uma segunda personalidade, bem diferente e criada na hora de adquirir a loucura. Ela 'não é louca' e tem os mesmos conhecimentos, mas ninguém dá crédito a quem tem dupla personalidade.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Como funciona": "Após sono > 6 h: par/ímpar com 1d20; erro = segunda personalidade.",
+    "Sobreposição": "Segunda ocorrência: a personalidade original morre e dá origem a outra criada pelo jogador (continuam duas)."
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Paranoia",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Loucura em que o personagem passa a ter pânico de uma situação absurda que acredita ser verdade e hostil a ele (por exemplo, achar que os ceifadores de Sevides o querem morto por ter roubado gado em Calco). Diante dessa situação fica paranoico e todos os testes de carisma, ou de habilidades vinculadas ao carisma, têm dois níveis a mais de dificuldade.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "+2 níveis de dificuldade em testes de carisma e habilidades de carisma nas situações ligadas à paranoia."
+   },
+   "paginas": [
+    11,
+    12
+   ]
+  },
+  {
+   "nome": "Tique",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Loucura em que o personagem tem fortes espasmos musculares, um tique grave que causa perda de coordenação. Testes de destreza e de habilidades vinculadas a destreza ou força têm um nível de dificuldade a mais, e ataques à distância causam um nível de dano a menos.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "+1 nível de dificuldade em destreza e habilidades de destreza ou força; ataques à distância com 1 nível de dano a menos."
+   },
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "nome": "Quantificando os Atributos Principais",
+   "tipo": "regra",
+   "aliases": [
+    "valores dos atributos"
+   ],
+   "resumo": "Seção que explica o que representam os valores dos atributos principais: são medidas de capacidade e talento, a média de um humano comum é 0 e outras raças têm médias diferentes, ajustadas pela tabela de raças antes da distribuição de pontos. Para cada atributo há uma tabela de valores de -2 a 10 com criaturas equivalentes e o significado.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Cada atributo vai de -2 a 10; humano comum = 0.",
+    "Atributos": [
+     "Agilidade",
+     "Aura",
+     "Carisma",
+     "Físico",
+     "Força",
+     "Intelecto",
+     "Percepção"
+    ]
+   },
+   "paginas": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "nome": "Agilidade",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Atributo de reflexos, rapidez e coordenação. É especialmente importante para Subterfúgio (Ações Furtivas, Manusear Armadilhas etc.) e para as manobras (Escalar Superfícies, Montar Animais etc.), além de tornar o personagem mais difícil de ser acertado em combate.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "-2 Humano idoso, doentio; -1 Anão comum, reflexos retardados; 0 Humano comum, reflexos naturais; 1 Elfo comum, ágil; 2 Pequenino comum, muito ágil; 3 Gorila, mágico natural; 4 Tigre, sorrateiro naturalmente; 5 Onça, movimentos precisos e graciosos; 6 Fada, quase absolutamente silencioso; 7 Elemental do ar médio, arremesso com precisão sobre-humana; 8 mãos/manipuladores que não tremem; 9 quase invisível quando quer; 10 reação tão rápida quanto o pensamento."
+   },
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "nome": "Aura",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Todos os seres são envolvidos por uma energia que os conecta a outros planos de existência, chamada Aura. É por ela que se obtém o Karma (poder mágico) e a resistência a efeitos de certas magias.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "-2 desligado da natureza; -1 péssima percepção extrassensorial (Trol); 0 afinidade média (Humano comum); 1 alguma ligação com o karma (Lobisomem); 2 sensitivo (Duende); 3 manipulador nato de magia (Dragão jovem); 4 grande resistência e influência sobre o karma (Ninfa); 5 sensitivo muito habilidoso (Quimera); 6 fluidez perfeita karma-corpo; 7 presença parcialmente integrada ao ambiente natural; 8 presença em mais de um plano de existência; 9 manipulação karma-magia-corpo sem perdas; 10 integração perfeita ao ambiente, percebido a quilômetros por sensitivos (Leviatã).",
+    "Nota": "A coluna de criaturas equivalentes saiu embaralhada na conversão do PDF; os valores 6 a 9 citam Dragão imperial adulto, Dragão imperial do fogo ancestral e Dragão imperial dourado ancestral, mas a associação exata não é segura."
+   },
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "nome": "Carisma",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Atributo que corresponde à voz de comando, à força de vontade e à autoestima; define a força da personalidade. Dele dependem habilidades como Persuasão e Liderança. É também o atributo determinante das interações sociais.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "-2 Fantasmas, mentalidade de escravo; -1 Minotauro, voz fraca, facilmente dominado; 0 Humano comum, indiferente na multidão; 1 Cavalo, alegre, confiante; 2 Sátiro, determinado; 3 Sereia, líder nato; 4 Ninfa, inabalável; 5 Dragão imperial do fogo adulto, autoconhecimento perfeito; 6 Dragão imperial do fogo ancestral, cativante/imponente à primeira vista; 7 Desalmado, vontade inquebrável; 8 imponência incontestável; 9 voz inesquecível (literalmente); 10 imagem inesquecível (literalmente)."
+   },
+   "paginas": [
+    13
+   ]
+  },
+  {
+   "nome": "Físico",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Atributo de resistência ao esforço e à dor, saúde e vigor. Ajuda a resistir à fadiga do combate e, havendo ferimentos, a sobreviver aos golpes. Também rege tarefas como segurar a respiração e testes contra calor e frio extremos.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "-2 Elemental do ar, doentio; -1 Gnomo, frágil; 0 Humano comum, saudável; 1 Cavalo comum, atlético; 2 Mamute, pele dura; 3 Lobisomem, mal precisa de remédios; 4 Hidra, corpo fechado; 5 Gorila gigante, sobre-humano; 6 Rinoceronte, incansável; 7 Demônio tipo V, pele dura como metal; 8 Tartaruga dragão, sobrevivente improvável; 9 inquebrável; 10 Leviatã, impenetrável."
+   },
+   "paginas": [
+    13,
+    14
+   ]
+  },
+  {
+   "nome": "Força",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Atributo da capacidade de levantar pesos e usar os músculos em combate. É muito importante em combate porque aumenta o dano e permite usar armas mais pesadas. A tabela de Força também dá o peso máximo que se ergue sem teste, usado nas regras de levantar, puxar, sustentar e carregar peso.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Força: criatura equivalente, peso máximo erguido (até a cintura, com as duas mãos, em kg): -2 Pequenino comum, 10; -1 Falcão, 20; 0 Homem comum, 40; 1 Homem forte, 90; 2 Como um bestial, 190; 3 Urso, 340; 4 Touro, 540; 5 Gorila, 790; 6 Elefante, 1090; 7 Dragão do fogo, 1440; 8 Gorila gigante, 1840; 9 Dragão imperial adulto, 2290; 10 Leviatã, 2790."
+   },
+   "paginas": [
+    13,
+    14
+   ]
+  },
+  {
+   "nome": "Intelecto",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Atributo da capacidade de raciocínio e memória. É importante para o estudo de magia arcana e para habilidades como Navegação e Medicina.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Valor, criatura equivalente, faixa de QI: -2 Ciclope, 41~70; -1 Ogro, 71~100; 0 Humano comum, 101~115; 1 Elfo dourado comum, 116~130; 2 Esfinge, 131~145; 3 Ninfa, 145~160; 4 Quimera, 161~175; 5 Demônio tipo V, 176~190; 6 Dragão imperial do fogo adulto, 191~205; 7 Dragão imperial do fogo ancestral, 206~220; 8 Enviado tipo V, 221~235; 9 Dragão de areia, 236~250; 10 Dragão imperial dourado ancestral, 251~265."
+   },
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Percepção",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Atributo da capacidade de perceber o ambiente, incluindo atenção e concentração. É de extrema importância para Rastreadores.",
+   "campos": {
+    "Origem": "Regras Complementares",
+    "Valores": "Significado por valor: -2 sentidos precários; -1 desatento; 0 natural; 1 bons sentidos; 2 atento; 3 sempre alerta; 4 compenetrado; 5 olhos de águia; 6 radar; 7 deve possuir um sexto sentido; 8 talvez possua um sétimo sentido; 9 multitarefa até o limite do intelecto; 10 percepção em 360º para múltiplos sentidos. Criaturas citadas: Ogro, Humano comum, Tigre, Lobo, Águia, Gato, Dragão imperial do fogo maduro, Gigante de duas cabeças, Dragão imperial do fogo ancestral, Dragão imperial dourado ancestral.",
+    "Nota": "A tabela saiu embaralhada na conversão do PDF; os significados estão em ordem, mas a associação de cada criatura a um valor é incerta."
+   },
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Sevides",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade citada como exemplo na loucura Paranoia: seus sacerdotes são chamados de ceifadores.",
+   "campos": {},
+   "paginas": [
+    11
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Definição dos Atributos por Sorteio",
+   "para": "Quantificando os Atributos Principais",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Obsessão (Loucura)",
+   "para": "Loucura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Compulsão (Loucura)",
+   "para": "Loucura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Alucinado",
+   "para": "Loucura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Esquecimento",
+   "para": "Loucura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Desorientação",
+   "para": "Loucura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Megalomania",
+   "para": "Loucura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Descontrole Emocional",
+   "para": "Loucura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Duas Personalidades",
+   "para": "Loucura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Paranoia",
+   "para": "Loucura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tique",
+   "para": "Loucura",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Paranoia",
+   "para": "Sevides",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Paranoia",
+   "para": "Calco",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Agilidade",
+   "para": "Quantificando os Atributos Principais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Aura",
+   "para": "Quantificando os Atributos Principais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Carisma",
+   "para": "Quantificando os Atributos Principais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Físico",
+   "para": "Quantificando os Atributos Principais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Força",
+   "para": "Quantificando os Atributos Principais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Intelecto",
+   "para": "Quantificando os Atributos Principais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Percepção",
+   "para": "Quantificando os Atributos Principais",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Calor e Frio Extremo",
+   "para": "Físico",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Loucura",
+   "para": "Intelecto",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

@@ -1,0 +1,832 @@
+{
+ "livro": "010",
+ "paginas": [
+  186,
+  196
+ ],
+ "entidades": [
+  {
+   "nome": "Categoria: Fauna das Geleiras",
+   "tipo": "criatura",
+   "aliases": [
+    "Fauna das Geleiras"
+   ],
+   "resumo": "Conjunto de animais adaptados ao frio das Geleiras: mamutes, rinocerontes e búfalos lanosos, cabritos monteses, lobos glaciais, ursos, tigres brancos, dentes-de-sabre e demônios-da-neve, cães glaciais, alces do Mulague.",
+   "campos": {},
+   "paginas": [
+    186
+   ]
+  },
+  {
+   "nome": "Mamute",
+   "tipo": "criatura",
+   "aliases": [
+    "mamutes"
+   ],
+   "resumo": "Animal enorme e ícone das Geleiras, de rara beleza, sem predador natural e sem medo do frio. Vive sobretudo no leste, das estepes das Terras Selvagens aos vales glaciais, em manadas de até cem, comandadas pela fêmea mais forte e inteligente. É caçado só em ocasiões festivas, em geral pelos Azuis, que aproveitam pele, ossos, carne e gordura.",
+   "campos": {
+    "Categoria": "Fauna das Geleiras",
+    "Habitat": "Leste das Geleiras, estepes das Terras Selvagens e vales glaciais",
+    "Organização": "Manadas de até cerca de cem, lideradas pela fêmea mais forte",
+    "Pontos fortes": "Sem predador natural; indiferente ao frio"
+   },
+   "paginas": [
+    186
+   ]
+  },
+  {
+   "nome": "Rinoceronte Lanoso",
+   "tipo": "criatura",
+   "aliases": [
+    "rinocerontes lanosos"
+   ],
+   "resumo": "Variação de animal conhecido nos Reinos adaptada ao frio, com vasta pelugem e maior e mais pesado que os primos nortistas; caça dos Lazúlis.",
+   "campos": {
+    "Categoria": "Fauna das Geleiras"
+   },
+   "paginas": [
+    186,
+    194
+   ]
+  },
+  {
+   "nome": "Búfalo Lanoso",
+   "tipo": "criatura",
+   "aliases": [
+    "búfalos lanosos"
+   ],
+   "resumo": "Animal de vasta pelugem das Geleiras, maior e mais pesado que seus primos nortistas.",
+   "campos": {
+    "Categoria": "Fauna das Geleiras"
+   },
+   "paginas": [
+    186
+   ]
+  },
+  {
+   "nome": "Demônio-da-Neve",
+   "tipo": "criatura",
+   "aliases": [
+    "demônio-do-gelo",
+    "demônios-da-neve",
+    "Diabo-da-Neve",
+    "Demônio-do-Gelo"
+   ],
+   "resumo": "Parente local do dentes-de-sabre: felino gigante, ágil e compacto, com dentes de sabre, pelos brancos e hirsutos que o camuflam, inteligência rudimentar como a dos macacos e ferocidade ímpar. Vil e traiçoeiro. Não ataca orcos, cuja carne considera insuportável; abunda nos vales do sul.",
+   "campos": {
+    "Categoria": "Fauna das Geleiras",
+    "Comportamento": "Vil e traiçoeiro",
+    "Defesa": "Camuflagem natural nos pelos brancos",
+    "Habitat": "Vales frios, sobretudo ao sul das Geleiras"
+   },
+   "paginas": [
+    186,
+    195
+   ]
+  },
+  {
+   "nome": "Dentes-de-Sabre",
+   "tipo": "criatura",
+   "aliases": [
+    "tigre dentes-de-sabre"
+   ],
+   "resumo": "Terrível mamífero predador das Geleiras, parente do demônio-da-neve. É um dos animais possíveis para a grande caçada ritual dos Rúbeos.",
+   "campos": {
+    "Categoria": "Fauna das Geleiras"
+   },
+   "paginas": [
+    186,
+    192
+   ]
+  },
+  {
+   "nome": "Tigre Branco",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Mamífero predador das Geleiras.",
+   "campos": {
+    "Categoria": "Fauna das Geleiras"
+   },
+   "paginas": [
+    186
+   ]
+  },
+  {
+   "nome": "Urso Glacial",
+   "tipo": "criatura",
+   "aliases": [
+    "Grandes Ursos Glaciais",
+    "Urso Glacial Grande"
+   ],
+   "resumo": "Fera branca de olhos verde-esmeralda que chega a 4,5 m de pé. Poderosa e terrível quando enfurecida, é adorada pelos nativos como encarnação do poder de Maira Nil. É um dos animais possíveis para a caçada ritual dos Rúbeos.",
+   "campos": {
+    "Categoria": "Fauna das Geleiras",
+    "Peso e altura": "Até 4,5 m em pé"
+   },
+   "paginas": [
+    186,
+    192
+   ]
+  },
+  {
+   "nome": "Cão Glacial",
+   "tipo": "criatura",
+   "aliases": [
+    "cães glaciais"
+   ],
+   "resumo": "Cão grande e belo, com cerne de até 1,1 m, parecido com lobo mais gordo. Domesticável, sincero e fiel até a morte; tratado como membro da família, puxa trenós, caça e busca perdidos na neve.",
+   "campos": {
+    "Categoria": "Fauna das Geleiras",
+    "Peso e altura": "Cerne de até 1,1 m",
+    "Comportamento": "Fiel e domesticável"
+   },
+   "paginas": [
+    186,
+    195
+   ]
+  },
+  {
+   "nome": "Mulague",
+   "tipo": "conceito",
+   "aliases": [
+    "Mulague, a caravana de alces"
+   ],
+   "resumo": "Caravana de centenas de alces que migram pelos vales a cada dois anos, tempo que levam para dar a volta em toda a Geleira. É sagrada para o Clã dos Vermelhos, que a protege e não a caça em seu território. Diz-se que seu líder é um alce inteligente, capaz de falar com humanos e de abençoar ou amaldiçoar. Passa pelo território do Vale dos Orcos, que a caçam.",
+   "campos": {
+    "Ciclo": "Dois anos"
+   },
+   "paginas": [
+    186,
+    187
+   ]
+  },
+  {
+   "nome": "Gigante da Geleira",
+   "tipo": "criatura",
+   "aliases": [
+    "Fera-que-Come-Crianças"
+   ],
+   "resumo": "Lenda dos Vermelhos de um gigante monstruoso, duas vezes maior que o maior gigante de gelo já visto. A ele atribuem tribos que sumiram, expedições perdidas, crianças desaparecidas à noite, tempestades e avalanches. Sua existência é incerta.",
+   "campos": {
+    "Categoria": "Lenda"
+   },
+   "paginas": [
+    187
+   ]
+  },
+  {
+   "nome": "Lagarto do Gelo",
+   "tipo": "criatura",
+   "aliases": [
+    "Chô-Tupanqui"
+   ],
+   "resumo": "Fera de incrível beleza e poder, adorada pelos Azuis como expressão máxima do poder e sabedoria das Geleiras; sua morada é segredo absoluto. Quôim se aconselha com um, chamado Chô-Tupanqui, que também auxilia Elenar na luta contra o Mal-Sob-O-Gelo; também ensinou a feiticeira Uli. Rúbeos relatam uma fera alada parecida com lagarto branco e brilhante perto dos picos.",
+   "campos": {
+    "Categoria": "Fauna das Geleiras",
+    "Aparência": "Imenso lagarto branco e brilhante, alado",
+    "Comportamento": "Aconselha e ensina escolhidos"
+   },
+   "paginas": [
+    187,
+    201
+   ]
+  },
+  {
+   "nome": "Verme do Gelo",
+   "tipo": "criatura",
+   "aliases": [
+    "Vermes do Gelo"
+   ],
+   "resumo": "Criaturas terríveis e enormes de carapaça de gelo inquebrantável, que vivem onde há diamantes glaciais. Seguem o Mal-Sobre-O-Gelo e são combatidas pela Ordem do Urso Glacial.",
+   "campos": {
+    "Categoria": "Rumor",
+    "Defesa": "Carapaça de gelo inquebrantável"
+   },
+   "paginas": [
+    199
+   ]
+  },
+  {
+   "nome": "Maira Nil",
+   "tipo": "divindade",
+   "aliases": [
+    "O Grande Urso Glacial",
+    "Grande Urso Glacial",
+    "Espírito do Grande Urso Glacial"
+   ],
+   "resumo": "Forma de Maira cultuada nas Geleiras como O Grande Urso Glacial. Os Rúbeos creem que seu espírito deu o código de honra e os costumes ao clã, e os Azuis creem que ele tocou Quôim; os ursos glaciais são tidos como encarnação sua.",
+   "campos": {
+    "Símbolo": "Urso Glacial"
+   },
+   "paginas": [
+    188,
+    190,
+    191
+   ]
+  },
+  {
+   "nome": "Maira Vet",
+   "tipo": "divindade",
+   "aliases": [
+    "A Velha Árvore"
+   ],
+   "resumo": "Forma de Maira chamada nas Geleiras de A Velha Árvore.",
+   "campos": {},
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Maira Mon",
+   "tipo": "divindade",
+   "aliases": [
+    "O Pai da Terra"
+   ],
+   "resumo": "Forma de Maira chamada nas Geleiras de O Pai da Terra.",
+   "campos": {},
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Crisagom",
+   "tipo": "divindade",
+   "aliases": [
+    "O Justo",
+    "O Valente",
+    "O Corajoso",
+    "O Voraz"
+   ],
+   "resumo": "Deus cultuado nas Geleiras sob nomes como O Justo, O Valente, O Corajoso e O Voraz.",
+   "campos": {},
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [
+    "O Velho",
+    "O Ancião"
+   ],
+   "resumo": "Deus cultuado nas Geleiras como O Velho ou O Ancião.",
+   "campos": {},
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Parom",
+   "tipo": "divindade",
+   "aliases": [
+    "O Mestre"
+   ],
+   "resumo": "Deus cultuado nas Geleiras como O Mestre, em relação aos ofícios.",
+   "campos": {},
+   "paginas": [
+    188
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Possível deus negro de guerra e conflito, citado como talvez cultuado por um reino mágico a sudeste das Geleiras.",
+   "campos": {},
+   "paginas": [
+    187
+   ]
+  },
+  {
+   "nome": "Rúbeo",
+   "tipo": "povo",
+   "aliases": [
+    "Rúbeos",
+    "Vermelhos",
+    "Clã dos Rúbeos",
+    "Grande Clã dos Vermelhos"
+   ],
+   "resumo": "Maior clã das Geleiras (\"Vermelhos\" na língua nativa): humanos altos e maciços (1,80 m mesmo os baixos), de cabelos ondulados dourados ou vermelhos, olhos pequenos e claros, barbas densas. Nômades caçadores que vivem em cavernas, violentos e rudes, mas bondosos, leais e honrados. Cada tribo (10 a 50 membros) tem um Chefe Tribal e uma Feiticeira; rege-os um código oral de costumes dado pelo Espírito do Grande Urso Glacial.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Vales externos ao norte das Geleiras, sobretudo os Vales do Norte",
+    "Costumes": [
+     "Escravo do Amor",
+     "Escravo de Guerra",
+     "Desafio",
+     "Lamento pelos Mortos",
+     "Respeito aos mais fortes",
+     "Cuidado com o fraco"
+    ],
+    "Língua": "Gutural, com poucos verbetes, às vezes sem vogais",
+    "Armas": "Lança leve e média, borduna apem; armas de aço raras",
+    "Organização": "Dezenas de tribos de 10 a 50 membros; cavernas a cerca de 5 dias de distância",
+    "Inimigos": [
+     "Bárbaros das Terras Selvagens",
+     "Narsinquis",
+     "Gigantes de Gelo"
+    ],
+    "Festas": [
+     "Festa do Fim do Inverno",
+     "Festa pelos Mortos (O Lamento)",
+     "Festa da Congregação (Grandes Jogos do Clã)",
+     "A Vinda do Grande Rei do Mar"
+    ]
+   },
+   "paginas": [
+    187,
+    189,
+    190,
+    191,
+    192,
+    193
+   ]
+  },
+  {
+   "nome": "Lazúli",
+   "tipo": "povo",
+   "aliases": [
+    "Lazúlis",
+    "Azuis",
+    "Clã dos Azuis",
+    "Grande Clã dos Azuis"
+   ],
+   "resumo": "Humanos de baixa estatura (até 1,68 m), pele albina em tom azul celeste, cabelos lisos e negros e olhos azuis profundos e repuxados. Descendem de escravos fugidos dos orcos do Vale, libertados há quarenta anos por Quôim e somam cerca de quatrocentos adultos. Xenófobos e territorialistas, resistentes ao frio, fazem casas de blocos de gelo e usam trenós de cães glaciais. São liderados por Quôim e dominam as neves do oeste.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Planícies da região oeste das Geleiras",
+    "Costumes": [
+     "Rito do Gôr",
+     "Duelo e devoração do inimigo valoroso",
+     "Igualdade entre homens e mulheres",
+     "Casamento para a vida toda"
+    ],
+    "Língua": "Dialeto com forte influência do idioma orco",
+    "Organização": "Quatro grandes acampamentos móveis: Norte, Sul, Leste e Oeste",
+    "Inimigos": [
+     "Orco do Vale"
+    ]
+   },
+   "paginas": [
+    187,
+    193,
+    194,
+    195
+   ]
+  },
+  {
+   "nome": "Gôr",
+   "tipo": "conceito",
+   "aliases": [
+    "Gôr (caminho)"
+   ],
+   "resumo": "Ritual dos Azuis: na velhice, o Lazúli distribui seus pertences, parte a pé com a lança e poucos víveres para o interior da Geleira e nunca mais volta.",
+   "campos": {},
+   "paginas": [
+    195
+   ]
+  },
+  {
+   "nome": "Escravo do Amor",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Costume dos Rúbeos pelo qual o pretendente serve ao pai da noiva como dote, em trabalho, pelo tempo estipulado; pode desistir quando quiser ou ser rejeitado. Os Rúbeos têm uma única esposa.",
+   "campos": {},
+   "paginas": [
+    190,
+    191,
+    192
+   ]
+  },
+  {
+   "nome": "Escravo de Guerra",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Costume dos Rúbeos: quem vence em combate singular e obriga o vencido a ajoelhar-se o toma como escravo, que vive na fogueira do senhor, pode caçar e casar, e jamais foge, pois a vergonha é pior que a morte. Ao escravo valente dá-se uma filha como esposa.",
+   "campos": {},
+   "paginas": [
+    192
+   ]
+  },
+  {
+   "nome": "Festa da Congregação",
+   "tipo": "conceito",
+   "aliases": [
+    "Grandes Jogos do Clã"
+   ],
+   "resumo": "A mais bela e longa festa dos Rúbeos, anual por tribo e a cada três anos com todo o Clã, com uma tribo hospedeira. Têm lugar os Grandes Jogos do Clã (corrida, combate singular, caça, arremesso) e o ritual de caçar vivo o animal mais belo, engordá-lo e comê-lo para herdar seu espírito. Já foi o Gigante de Gelo o escolhido.",
+   "campos": {
+    "Frequência": "Anual por tribo; a cada três anos todo o Clã"
+   },
+   "paginas": [
+    193,
+    198
+   ]
+  },
+  {
+   "nome": "Feiticeira Rúbea",
+   "tipo": "conceito",
+   "aliases": [
+    "Feiticeira",
+    "feiticeiras"
+   ],
+   "resumo": "Guia espiritual da tribo Rúbea, ligada à natureza. Muitos feitiços são ervas entorpecentes, mas algumas realizam pequenos milagres. Aprendiz escolhida na infância, dá nome de guerra aos homens na maioridade e, na falta de sucessão, escolhe o novo Chefe.",
+   "campos": {},
+   "paginas": [
+    188,
+    191
+   ]
+  },
+  {
+   "nome": "Vale do Norte",
+   "tipo": "regiao",
+   "aliases": [
+    "Vales do Norte"
+   ],
+   "resumo": "Vales externos ao norte das Geleiras, a melhor área de caça, dominados pelos Rúbeos.",
+   "campos": {},
+   "paginas": [
+    190
+   ]
+  },
+  {
+   "nome": "Nasinqui",
+   "tipo": "povo",
+   "aliases": [
+    "Nasinquis",
+    "narsinquis",
+    "Narsinque"
+   ],
+   "resumo": "Tribo de escravagistas das Terras Selvagens, contra quem os Rúbeos mantêm animosidade feroz e brutal.",
+   "campos": {
+    "Onde vive": "Terras Selvagens"
+   },
+   "paginas": [
+    190
+   ]
+  },
+  {
+   "nome": "Tribo do Puma Ligeiro",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Tribo Rúbea liderada por Pada-Merá, tendo Uli como feiticeira.",
+   "campos": {
+    "Raça": "Humano"
+   },
+   "paginas": [
+    189,
+    201
+   ]
+  },
+  {
+   "nome": "Caçadores Azuis do Norte",
+   "tipo": "organizacao",
+   "aliases": [
+    "Acampamento Azul do Norte"
+   ],
+   "resumo": "Acampamento Lazúli do Norte, chefiado por Doú-Quiú.",
+   "campos": {
+    "Líder": "Doú-Quiú"
+   },
+   "paginas": [
+    193,
+    202
+   ]
+  },
+  {
+   "nome": "Caçadores Azuis do Sul",
+   "tipo": "organizacao",
+   "aliases": [
+    "Acampamento Azul do Sul"
+   ],
+   "resumo": "Acampamento Lazúli do Sul, onde vive Quôim com o neto Quôcheilim.",
+   "campos": {},
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Caçadores Azuis do Leste",
+   "tipo": "organizacao",
+   "aliases": [
+    "Acampamento Azul do Leste"
+   ],
+   "resumo": "Acampamento Lazúli do Leste, chefiado por Quôlum.",
+   "campos": {
+    "Líder": "Quôlum"
+   },
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Caçadores Azuis do Oeste",
+   "tipo": "organizacao",
+   "aliases": [
+    "Acampamento Azul do Oeste"
+   ],
+   "resumo": "Acampamento Lazúli do Oeste, chefiado por Môcum.",
+   "campos": {
+    "Líder": "Môcum"
+   },
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Verrogari",
+   "tipo": "povo",
+   "aliases": [
+    "verrogari"
+   ],
+   "resumo": "Povo cujos generais seriam superados em artimanhas pelos guerreiros Lazúlis, segundo o texto.",
+   "campos": {},
+   "paginas": [
+    195
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Mamute",
+   "para": "Categoria: Fauna das Geleiras",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Rinoceronte Lanoso",
+   "para": "Categoria: Fauna das Geleiras",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Búfalo Lanoso",
+   "para": "Categoria: Fauna das Geleiras",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Demônio-da-Neve",
+   "para": "Categoria: Fauna das Geleiras",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dentes-de-Sabre",
+   "para": "Categoria: Fauna das Geleiras",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Tigre Branco",
+   "para": "Categoria: Fauna das Geleiras",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Urso Glacial",
+   "para": "Categoria: Fauna das Geleiras",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Cão Glacial",
+   "para": "Categoria: Fauna das Geleiras",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Lagarto do Gelo",
+   "para": "Categoria: Fauna das Geleiras",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Mamute",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Rinoceronte Lanoso",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Búfalo Lanoso",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Demônio-da-Neve",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dentes-de-Sabre",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tigre Branco",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Urso Glacial",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Cão Glacial",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Lagarto do Gelo",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Gigante da Geleira",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Verme do Gelo",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Verme do Gelo",
+   "para": "Mal-Sobre-O-Gelo",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Demônio-da-Neve",
+   "para": "Dentes-de-Sabre",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Mulague",
+   "para": "Geleiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mulague",
+   "para": "Rúbeo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Urso Glacial",
+   "para": "Maira Nil",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Maira Nil",
+   "para": "Maira Vet",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Maira Nil",
+   "para": "Maira Mon",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Maira Nil",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Maira Vet",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Maira Mon",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Lazúli",
+   "para": "Maira Nil",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Lazúli",
+   "para": "Lagarto do Gelo",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Leviatã",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Vale do Norte",
+   "tipo": "habita"
+  },
+  {
+   "de": "Vale do Norte",
+   "para": "Geleiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lazúli",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Lazúli",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Nasinqui",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Terras Selvagens",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Anão",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Festa da Congregação",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Escravo do Amor",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Escravo de Guerra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Feiticeira Rúbea",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lazúli",
+   "para": "Gôr",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tribo do Puma Ligeiro",
+   "para": "Rúbeo",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Caçadores Azuis do Norte",
+   "para": "Lazúli",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Caçadores Azuis do Sul",
+   "para": "Lazúli",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Caçadores Azuis do Leste",
+   "para": "Lazúli",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Caçadores Azuis do Oeste",
+   "para": "Lazúli",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Lazúli",
+   "para": "Verrogari",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

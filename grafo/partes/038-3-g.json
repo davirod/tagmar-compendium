@@ -1,0 +1,798 @@
+{
+ "livro": "038",
+ "paginas": [
+  173,
+  190
+ ],
+ "entidades": [
+  {
+   "nome": "Crinsom",
+   "tipo": "raca",
+   "aliases": [
+    "Crinsoms",
+    "Crinsons",
+    "anões Crinsom",
+    "Rurbons"
+   ],
+   "resumo": "Anões do clã Rurbom, exilados e transformados pela deusa Tanis, que dominam a magia magmática e se aliaram ao Império Aktar pelo Grande Pacto. Povo guerreiro, desconfiado, de pele avermelhada, com sociedade rígida, patriarcal e militarizada, cidades escavadas nas montanhas do Muro e economia baseada em escravos. Odeiam bestiais, povos do deserto e birsos, respeitam os dictíneos como adversários, e só nascem machos da raça (as mulheres anãs transmutadas vêm do Império).",
+   "campos": {
+    "Aparência": "Anões de pele avermelhada, com marcas, tatuagens e pierces de ouro",
+    "Temperamento": "Desconfiados, militaristas, cruéis com raças 'inferiores', a rendição é inaceitável",
+    "Pontos fortes": "Magia magmática, metalurgia, disciplina militar",
+    "Pontos fracos": "Dependem do Grande Pacto para ter mulheres; alimento importado",
+    "Onde vive": "Cidades escavadas nas montanhas do Muro, a leste, com capital em Vaaloer",
+    "Governo": "Teocracia: Sagrado Conselho de Tanis (10 notáveis segundo um trecho, 15 segundo outro), com um sumo-sacerdote, generais e lordes das pedras",
+    "Economia": "Moeda de bronze lastreada em ouro (Casa das Moedas), casas profissionais, agricultura feita por escravos, alimentos importados",
+    "Religião": "Tanis, única deusa verdadeira; culto crescente a Aktur",
+    "Nota": "O Conselho de Tanis tem 10 notáveis na p. 178 e 15 nas p. 187-188."
+   },
+   "paginas": [
+    174,
+    175,
+    180,
+    181
+   ]
+  },
+  {
+   "nome": "Tanis",
+   "tipo": "divindade",
+   "aliases": [
+    "deusa Tanis",
+    "Tânis"
+   ],
+   "resumo": "Deusa que se manifestou em chamas aos anões Rurbom, pedindo ser amada como mãe em troca de poder, e depois os acolheu na montanha Varnar, ensinando-lhes a magia magmática. Única deusa verdadeira dos Crinsom, que lhe erguem santuários e cultos obrigatórios; o culto a outros deuses é proibido em suas cidades. Também venerada em parte por tribos do deserto.",
+   "campos": {
+    "Domínios": "Magia magmática, lava, terra",
+    "Símbolo": "Rio de lava do Salão de Tanis",
+    "Seguidores": "Crinsom, algumas tribos do deserto",
+    "Aparência": "Figura de fogo e brasa, depois de lava",
+    "Dogmas": "Amá-la como um filho ama a mãe; cultos obrigatórios; os fracos e infiéis são separados dos fortes",
+    "Dias sagrados": "Festa de Tanis (5 dias)"
+   },
+   "paginas": [
+    177,
+    187
+   ]
+  },
+  {
+   "nome": "Vaaloer",
+   "tipo": "cidade",
+   "aliases": [
+    "cidade de Vaaloer"
+   ],
+   "resumo": "Maior cidade dos Crinsom, capital política e centro religioso, construída em rocha e lava, com um terço no vale dos Reis e dois terços escavados por magia magmática, com corredores e salões adornados de ouro e prata. Fica ao sul do Muro, junto à Tundra, ao deserto do sul e às Estepes Vítreas. Duas vezes ao ano cada Crinsom deve se purificar no Salão de Tanis; é centro de peregrinação.",
+   "campos": {
+    "Reino": "Crinsom (Império Aktar)",
+    "Governante": "Ra-tur, sumo-sacerdote; general La-otila",
+    "Conhecida por": "Salão de Tanis, magia magmática, escola magmática",
+    "População": "Maior cidade Crinsom; lanceiros são 70% da força militar"
+   },
+   "paginas": [
+    174,
+    189
+   ]
+  },
+  {
+   "nome": "Marbar",
+   "tipo": "cidade",
+   "aliases": [
+    "cidade de Marbar"
+   ],
+   "resumo": "Cidade na face norte do Muro, a 4 horas de Vaaloer, com a mais importante escola de guerra dos Crinsom; sua população é exclusivamente de soldados e funciona como imenso quartel, com bairros isolados e túneis secretos. Abrigou líderes e parte da população de Elbarnar durante os confrontos com os sorpions. Rumores a apontam como sede do culto a Aktur.",
+   "campos": {
+    "Reino": "Crinsom",
+    "Governante": "Ur-tais",
+    "Conhecida por": "Escola de guerra"
+   },
+   "paginas": [
+    189
+   ]
+  },
+  {
+   "nome": "Bellobar",
+   "tipo": "cidade",
+   "aliases": [
+    "cidade de Bellobar"
+   ],
+   "resumo": "Cidade caótica e anárquica no interior do Muro, ligada a Vaaloer por um túnel de 3 km, de bordéis e tabernas bizarros, escravos sexuais tratados com sadismo e submundo criminoso. Respeita os sacerdotes de Tanis, mas os oráculos falam de punição divina futura.",
+   "campos": {
+    "Reino": "Crinsom",
+    "Governante": "Ra-casmir",
+    "Conhecida por": "Vida desregrada e crueldade"
+   },
+   "paginas": [
+    189,
+    190,
+    192
+   ]
+  },
+  {
+   "nome": "Elbarnar",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade Crinsom com o segundo mais importante santuário de Tanis; parte de sua população foi abrigada em Marbar durante os confrontos com os sorpions.",
+   "campos": {
+    "Reino": "Crinsom",
+    "Governante": "Se-machir"
+   },
+   "paginas": [
+    190
+   ]
+  },
+  {
+   "nome": "Dalcor",
+   "tipo": "cidade",
+   "aliases": [
+    "Minas de Dalcor"
+   ],
+   "resumo": "Cidade completamente subterrânea de dois pavimentos, com minas de prata e outros minerais de até seis pavimentos, o primeiro a 500 metros de profundidade. Para muitos escravos é o inferno na terra: mais de 90% jamais voltam a passar pelos portões.",
+   "campos": {
+    "Reino": "Crinsom",
+    "Governante": "To-nudjar",
+    "Conhecida por": "Minas de prata",
+    "Perigos": "Condições degradantes nas minas"
+   },
+   "paginas": [
+    190
+   ]
+  },
+  {
+   "nome": "Salão de Tanis",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Primeiro templo erguido a Tanis e local sagrado dos Crinsom, de cerca de 700 m², com setenta colunas de rocha de 4 m em forma de abóbada e piso polido. No centro há uma estátua de pedra de Tanis de 3 m, recoberta de ouro branco, diamantes e rubis, sobre um escudo de ouro apoiado em centenas de crânios. Um rio de lava a leste é sagrado: nele Tanis se manifestou, nele são lançados recém-nascidos imperfeitos e as cinzas dos mortos.",
+   "campos": {
+    "Onde fica": "Vaaloer",
+    "Função": "Templo principal e local de purificação"
+   },
+   "paginas": [
+    180,
+    182,
+    189
+   ]
+  },
+  {
+   "nome": "Santuário de Elbarnar",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Segundo mais importante santuário Crinsom, com quatro pilares de ouro de 5 m onde estão escritos os vinte capítulos das grandes passagens sagradas da ordem de Tanis, e duas piras de rocha abastecidas com lava onde se depositam oferendas.",
+   "campos": {
+    "Onde fica": "Elbarnar",
+    "Função": "Santuário"
+   },
+   "paginas": [
+    190
+   ]
+  },
+  {
+   "nome": "Portal das Estepes",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Rede de túneis e galerias que liga Vaaloer às Estepes Vítreas como rota de fuga caso o Vale dos Reis caia; só os Altos Sacerdotes e o general de Vaaloer sabem sua localização.",
+   "campos": {
+    "Onde fica": "Entre Vaaloer e as Estepes Vítreas",
+    "Função": "Rota de fuga"
+   },
+   "paginas": [
+    190
+   ]
+  },
+  {
+   "nome": "Muro",
+   "tipo": "regiao",
+   "aliases": [
+    "Grande Muro",
+    "Grande Muralha"
+   ],
+   "resumo": "Barreira natural de montanhas que divide o continente em duas partes e abriga as cidades Crinsom, com região árida perto do Deserto do Sul e árvores de pequeno porte. Seus rios alimentam o Lago Mearc.",
+   "campos": {
+    "Terreno": "Montanhas, vales e rios",
+    "Clima": "Seco e árido, tornado ameno pela magia magmática em parte; frio perto da Tundra",
+    "Habitantes": "Crinsom",
+    "Nota": "O livro também chama de Grande Muralha uma região ao norte do Deserto do Norte (p. 141); a relação entre os dois não fica clara."
+   },
+   "paginas": [
+    174,
+    181
+   ]
+  },
+  {
+   "nome": "Vale dos Reis",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Grande vale de cinco quilômetros que sai do Muro e contorna ao sul o Lago Mearc, com mais de 500 metros de altura, protegendo contra o clima e contra invasões. Abriga a parte externa de Vaaloer.",
+   "campos": {
+    "Terreno": "Vale profundo"
+   },
+   "paginas": [
+    174
+   ]
+  },
+  {
+   "nome": "Lago Mearc",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Maior e mais importante lago da região do Muro, alimentado por rios dos picos; sustenta o oásis de Isme.",
+   "campos": {},
+   "paginas": [
+    174
+   ]
+  },
+  {
+   "nome": "Oásis de Isme",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Oásis do Lago Mearc muito usado por viajantes e aventureiros que atravessam o Muro ou se aventuram nas Estepes Vítreas.",
+   "campos": {
+    "Função": "Parada de viajantes"
+   },
+   "paginas": [
+    174
+   ]
+  },
+  {
+   "nome": "Estepes Vítreas",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região considerada amaldiçoada, com lendas de criaturas sedentas de sangue; cristais locais dificultam o deslocamento e exigem guia experiente. O clima varia depressa e a magia magmática não funciona ali.",
+   "campos": {
+    "Clima": "Chuvas fortes e longas secas",
+    "Terreno": "Cristais",
+    "Perigos": "Criaturas sedentas de sangue (lendas)"
+   },
+   "paginas": [
+    174,
+    175
+   ]
+  },
+  {
+   "nome": "Tundra",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região fria junto a Vaaloer, cujo clima nem a magia magmática consegue amenizar.",
+   "campos": {
+    "Clima": "Frio"
+   },
+   "paginas": [
+    174,
+    175
+   ]
+  },
+  {
+   "nome": "Fortaleza de Tanis",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Último ponto civilizado para comprar suprimentos e água antes de cruzar o Deserto do Sul rumo a Vaaloer.",
+   "campos": {
+    "Onde fica": "Deserto do Sul",
+    "Função": "Reabastecimento"
+   },
+   "paginas": [
+    175
+   ]
+  },
+  {
+   "nome": "Clã Rurbom",
+   "tipo": "organizacao",
+   "aliases": [
+    "Rurbom"
+   ],
+   "resumo": "Clã anão que fundou a cidade de Aloer no antigo reino anão de Larcor. Mais capaz na magia ensinada pelos elfos de Lar, foi isolado pela inveja dos clãs Turbom e Vurbom, tentou um golpe fracassado, depois dominou Larcor com exércitos de pedra e argila, e por fim foi derrotado e exilado, tornando-se os Crinsom.",
+   "campos": {
+    "Sede": "Aloer",
+    "Aliados": "Elfos de Seret Analiom",
+    "Rivais": "Clãs Turbom e Vurbom"
+   },
+   "paginas": [
+    175,
+    176,
+    177
+   ]
+  },
+  {
+   "nome": "Clã Turbom",
+   "tipo": "organizacao",
+   "aliases": [
+    "Turbom"
+   ],
+   "resumo": "Clã anão de Larcor rival dos Rurbom; indicou regentes como Ergam V e descobriu a ligação do clã Rurbom com o atentado contra Grondar VI.",
+   "campos": {
+    "Aliados": "Clã Vurbom",
+    "Rivais": "Clã Rurbom"
+   },
+   "paginas": [
+    175,
+    176
+   ]
+  },
+  {
+   "nome": "Clã Vurbom",
+   "tipo": "organizacao",
+   "aliases": [
+    "Vurbom"
+   ],
+   "resumo": "Clã anão de Larcor aliado do clã Turbom contra os Rurbom.",
+   "campos": {
+    "Aliados": "Clã Turbom"
+   },
+   "paginas": [
+    175,
+    176
+   ]
+  },
+  {
+   "nome": "Larcor",
+   "tipo": "reino",
+   "aliases": [
+    "antigo reino anão de Larcor",
+    "império Larcor"
+   ],
+   "resumo": "Antigo reino anão dos clãs Rurbom, Turbom e Vurbom, com regentes alternados entre os clãs. Esteve em amizade com elfos de Lar, sofreu golpe e guerra civil e foi dominado pelo clã Rurbom, depois derrubado por anões de Blur.",
+   "campos": {
+    "Capital": "Edur (antes); Aloer (sob os Rurbom)",
+    "Governo": "Regência alternada entre clãs"
+   },
+   "paginas": [
+    175,
+    176,
+    177
+   ]
+  },
+  {
+   "nome": "Lar",
+   "tipo": "reino",
+   "aliases": [
+    "reino de Lar",
+    "elfos de Lar"
+   ],
+   "resumo": "Reino élfico cujos embaixadores levaram magia a Larcor no tempo de Grondar III; elfos de Seret Analiom planejaram um golpe contra seu regente Crionor I.",
+   "campos": {
+    "Raças": "Elfos"
+   },
+   "paginas": [
+    175,
+    176
+   ]
+  },
+  {
+   "nome": "Aloer",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade fundada pelo clã Rurbom no primeiro ciclo, uma das mais ricas de Larcor, com as Torres Douradas; tornou-se capital do Novo Império Rurbom e foi tomada e destruída.",
+   "campos": {
+    "Reino": "Larcor"
+   },
+   "paginas": [
+    175,
+    176,
+    177
+   ]
+  },
+  {
+   "nome": "Edur",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Antiga capital de Larcor, onde ficava a prisão dos líderes Rurbom; foi reduzida a cinzas pelo clã Rurbom e seus habitantes levados como escravos para Aloer.",
+   "campos": {
+    "Reino": "Larcor"
+   },
+   "paginas": [
+    176
+   ]
+  },
+  {
+   "nome": "Tellcar",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade onde morreram o regente Grondar VI e suas filhas no 'acidente' ligado ao golpe dos Rurbom.",
+   "campos": {
+    "Reino": "Larcor"
+   },
+   "paginas": [
+    176
+   ]
+  },
+  {
+   "nome": "Seret Analiom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfo de fala mansa e intenções malignas, visto pelos Rurbom como serpente, que liderava embaixadores élficos e apoiou os Rurbom na revolta civil. Ligado ao Conselho das Sombras; com sua morte a influência élfica minguou.",
+   "campos": {
+    "Raça": "Elfo",
+    "Cargo": "Líder de embaixadores élficos"
+   },
+   "paginas": [
+    175,
+    176
+   ]
+  },
+  {
+   "nome": "Belgar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder dos anões Rurbom exilados que, seguindo as previsões de Tanis, rumou ao oeste conquistando cidades, desafiou o rei Senaquerib e, com a resposta dele, jurou fidelidade e assinou o Grande Pacto. Seu leal soldado é Tolgar.",
+   "campos": {
+    "Raça": "Anão Rurbom",
+    "Cargo": "Líder dos exilados"
+   },
+   "paginas": [
+    178
+   ]
+  },
+  {
+   "nome": "Senaquerib",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Rei do Império Aktar na cidade de Aktar, alertado pelo deus Aktur da vinda dos anões; resolveu o desafio de Belgar entregando uma anã Rurbom (mulher transmutada) em dois dias e firmou com ele o Grande Pacto.",
+   "campos": {
+    "Cargo": "Rei do Império Aktar",
+    "Onde está": "Cidade de Aktar"
+   },
+   "paginas": [
+    178
+   ]
+  },
+  {
+   "nome": "Grande Pacto",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Acordo entre o líder anão Belgar e o rei Senaquerib: os Rurbom servem ao Império Aktar com a magia de Tanis e o Império fornece mulheres anãs transmutadas a cada festival de Tanis. Salvou os Crinsom da extinção; comemorado na Festa do Grande Pacto (2 dias). Parte dos Crinsom o considera afronta à honra.",
+   "campos": {
+    "Quando": "Após a Grande Marcha",
+    "Consequências": "Rurbons assumem o nome Crinsom e recebem as terras a leste, junto ao Grande Muro"
+   },
+   "paginas": [
+    178,
+    180
+   ]
+  },
+  {
+   "nome": "Grande Marcha",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Marcha para o oeste dos exilados Rurbom, centenas de anões, até a montanha Varnar, onde Tanis os recebeu e ensinou a magia magmática; depois do cataclismo restaram cerca de cem. Seguiram então para o oeste conquistando cidades até Aktar.",
+   "campos": {
+    "Onde": "Rumo oeste até a montanha Varnar"
+   },
+   "paginas": [
+    177,
+    178
+   ]
+  },
+  {
+   "nome": "Guerra Civil de Larcor",
+   "tipo": "evento",
+   "aliases": [
+    "Revolta Civil"
+   ],
+   "resumo": "Guerra em que o clã Rurbom, com elfos de Seret Analiom e soldados de pedra e argila, dominou as cidades dos outros clãs e criou o Novo Império, com capital em Aloer e cidades tributárias.",
+   "campos": {
+    "Onde": "Larcor",
+    "Consequências": "Novo Império Rurbom; Edur destruída; humanos e pequeninos escravizados"
+   },
+   "paginas": [
+    176
+   ]
+  },
+  {
+   "nome": "Batalha de Hongor",
+   "tipo": "evento",
+   "aliases": [
+    "campo de Hongor",
+    "Queda de Aloer"
+   ],
+   "resumo": "Batalha em que os exércitos de pedra do clã Rurbom se desfizeram sob os machados dos anões vindos de Blur; seguiu-se o cerco brutal e a queda de Aloer, com mortes, escravização e destruição dos santuários de Tanis, e exílio dos líderes.",
+   "campos": {
+    "Onde": "Campo de Hongor e Aloer",
+    "Consequências": "Exílio do clã Rurbom"
+   },
+   "paginas": [
+    177
+   ]
+  },
+  {
+   "nome": "Varnar",
+   "tipo": "regiao",
+   "aliases": [
+    "montanha Varnar"
+   ],
+   "resumo": "Grande montanha com um salão e rio de lava onde Tanis se manifestou aos exilados Rurbom e os ensinou por longos anos, até o cataclismo.",
+   "campos": {
+    "Terreno": "Montanha com rio de lava"
+   },
+   "paginas": [
+    177
+   ]
+  },
+  {
+   "nome": "Blur",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino anão de onde vieram os guerreiros que derrotaram os Rurbom em Hongor, com aliados humanos e pequeninos; sua arquitetura é rival de Vaaloer.",
+   "campos": {
+    "Raças": "Anões"
+   },
+   "paginas": [
+    177,
+    189
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Crinsom",
+   "para": "Clã Rurbom",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Crinsom",
+   "para": "Tanis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Crinsom",
+   "para": "Muro",
+   "tipo": "habita"
+  },
+  {
+   "de": "Crinsom",
+   "para": "Império Aktar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Crinsom",
+   "para": "Dictíneo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Crinsom",
+   "para": "Birso",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Crinsom",
+   "para": "Povos do Deserto",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Tanis",
+   "para": "Crinsom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Tanis",
+   "para": "Clã Rurbom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Vaaloer",
+   "para": "Muro",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Vaaloer",
+   "para": "Vale dos Reis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Vaaloer",
+   "para": "Crinsom",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Vaaloer",
+   "para": "Tundra",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Vaaloer",
+   "para": "Deserto do Sul",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Vaaloer",
+   "para": "Estepes Vítreas",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Marbar",
+   "para": "Muro",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Marbar",
+   "para": "Vaaloer",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Bellobar",
+   "para": "Muro",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Bellobar",
+   "para": "Vaaloer",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Elbarnar",
+   "para": "Crinsom",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Dalcor",
+   "para": "Crinsom",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Salão de Tanis",
+   "para": "Vaaloer",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Santuário de Elbarnar",
+   "para": "Elbarnar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Portal das Estepes",
+   "para": "Vaaloer",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Portal das Estepes",
+   "para": "Estepes Vítreas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Vale dos Reis",
+   "para": "Muro",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lago Mearc",
+   "para": "Muro",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Oásis de Isme",
+   "para": "Lago Mearc",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Estepes Vítreas",
+   "para": "Deserto do Sul",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Fortaleza de Tanis",
+   "para": "Deserto do Sul",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Clã Rurbom",
+   "para": "Aloer",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Clã Rurbom",
+   "para": "Larcor",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Clã Turbom",
+   "para": "Larcor",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Clã Vurbom",
+   "para": "Larcor",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Clã Turbom",
+   "para": "Clã Rurbom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Clã Vurbom",
+   "para": "Clã Rurbom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Clã Turbom",
+   "para": "Clã Vurbom",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Lar",
+   "para": "Larcor",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Aloer",
+   "para": "Larcor",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Edur",
+   "para": "Larcor",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Tellcar",
+   "para": "Larcor",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Seret Analiom",
+   "para": "Lar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Seret Analiom",
+   "para": "Clã Rurbom",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Belgar",
+   "para": "Clã Rurbom",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Belgar",
+   "para": "Senaquerib",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Belgar",
+   "para": "Grande Pacto",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Senaquerib",
+   "para": "Grande Pacto",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Senaquerib",
+   "para": "Império Aktar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Grande Marcha",
+   "para": "Varnar",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Guerra Civil de Larcor",
+   "para": "Larcor",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Clã Rurbom",
+   "para": "Guerra Civil de Larcor",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Batalha de Hongor",
+   "para": "Aloer",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Blur",
+   "para": "Batalha de Hongor",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Clã Rurbom",
+   "para": "Blur",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Varnar",
+   "para": "Tanis",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

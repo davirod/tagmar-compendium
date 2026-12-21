@@ -1,0 +1,873 @@
+{
+ "livro": "036",
+ "paginas": [
+  3,
+  66
+ ],
+ "entidades": [
+  {
+   "nome": "O Torneio",
+   "tipo": "obra",
+   "aliases": [
+    "Aventura Pronta - O Torneio",
+    "O Torneio de Anganom"
+   ],
+   "resumo": "Aventura pronta do Projeto Tagmar 2, a 6ª aventura oficial, adaptada do texto \"O Torneio\" de Marcelo Simão de Vasconcellos. Um velho nobre de Leon recruta aventureiros para vencer o tradicional Torneio de Anganom em seu nome e trazer de volta um prêmio. Precisa do Manual de Regras do Tagmar e é material exclusivo do Mestre. Serve de continuação a \"A Fronteira\" e \"A Vingança\", mas pode começar com um encontro na estrada para quem não jogou as anteriores.",
+   "campos": {
+    "Estágio recomendado": "Estágio 7 (os personagens prontos do apêndice são de estágio 7); precisa de alguém com Lança de Cavalaria e Montar Animais e de alguém com Arcos",
+    "Onde se passa": [
+     "Marana (início, estrada para o sul)",
+     "Leon, capital de Dantsen",
+     "Anganom, em Eredra"
+    ],
+    "Duração": "Cerca de 16 dias de viagem de ida; o Torneio dura 3 dias",
+    "Sinopse": "Cena 1: os personagens ficam sabendo de uma missão em Leon (ou encontram Bantor Cicatriz na estrada). Cena 2: Iauranc os testa com um dragonete ilusório e os contrata para vencer o Torneio de Anganom e trazer a estatueta de Blator, o prêmio. Cena 3: viagem com emboscada de salteadores e o encontro com Fedrog. Cenas 4 a 6: três dias de provas em Anganom (combate armado, arco e flecha, corrida de obstáculos e justa), com pesadelos, a biblioteca, o templo abandonado de Cambu, uma noite de ataque de haalins no terraço da Fortaleza e, na terceira noite, o eclipse da Lua Negra, quando toda a cidade, liderada pelo prefeito Taurkam, se transforma em haalins a serviço do demônio-lobo Mocna (que se apresenta como Ancom). Cena 7: os jogadores podem roubar a estatueta na mansão de Taurkam. Cena 8: fuga pelo portão principal (bloqueado) ou pelo portão das montanhas, rumo ao templo de Cambu onde está Neldor. Cena 9: na Arena, sob a Lua Negra, os jogadores enfrentam Taurkam e os haalins maiores enquanto Fedrog e os tessaldarianos seguram a horda, e destroem a estátua de Mocna, que devolve os haalins menores à forma humana. Cena 10: de volta a Leon, Iauranc revela ser o dragão Goranca, que quer o punhal de Blator escondido na estatueta para cortar os três fios de Lena que o prendem; os jogadores podem lutar, fugir ou, por erro, libertá-lo. Epílogo: ganchos para continuar (Anganom virou base dos tessaldarianos).",
+    "Ganchos": [
+     "Cada personagem recebe do Mestre um motivo próprio para viajar ao sul de Marana (tomo arcano em ruínas, armas raras, templo do deus do sacerdote, erva rara, bar que contratou o bardo)",
+     "Mestre ensinando habilidades especiais, que parte para Verrogar",
+     "Falsário que indica um vendedor de itens mágicos em Portis",
+     "Galieóus de Verrogar e o \"coração do mal\", em Trevas",
+     "Guerra entre Verrogar e Dantsen, que contrata mercenários",
+     "Convite de um representante do governante de Marana para um encontro em Sensera, em um mês, para quem ficar entre os três primeiros"
+    ],
+    "Pontos soltos para continuação": [
+     "Anganom virou base dos tessaldarianos em Tagmar",
+     "Mestre de habilidades raptado por um ex-mercenário em uma fortaleza nas montanhas de Verrogar",
+     "Guerra entre dois colégios de magia em Portis",
+     "Galieóus de Caleonir, em Plana, e o \"coração do mal\"",
+     "Missões de espionagem na guerra entre Verrogar e Dantsen",
+     "Se Goranca sobreviver, enviará assassinos atrás do grupo"
+    ],
+    "Experiência": "Os pontos de experiência são dados por cena (ex.: vencer o dragonete 2, derrotar os haalins na Arena 3, vencer a justa sem fugir de Bramur 3, interpretar bem 1)",
+    "Autores": "Adaptação publicada pelo Projeto Tagmar 2 em 11/1/2010; licença CC BY-NC-SA 2.5 Brasil"
+   },
+   "paginas": [
+    4,
+    5,
+    51
+   ]
+  },
+  {
+   "nome": "A Fronteira",
+   "tipo": "obra",
+   "resumo": "Aventura anterior do Tagmar 2, citada como antecedente de \"O Torneio\"; ao final dela o Visconde de Litória indica uma missão a um nobre de Leon.",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "A Vingança",
+   "tipo": "obra",
+   "resumo": "Aventura pronta do Tagmar 2, citada como antecedente imediato de \"O Torneio\": nela os jogadores viajam para Leon e se envolvem numa aventura incidental antes de a missão do Torneio começar.",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Marana",
+   "tipo": "reino",
+   "resumo": "Reino ao norte de Dantsen (que fica ao sul dele), ponto de partida da aventura. É a terra de onde os jogadores seguem para o sul, por estrada, rumo a Leon. Seu governante tem interesse em contratar guerreiros de destaque do Torneio.",
+   "campos": {
+    "Cidades citadas": [
+     "Tálamo"
+    ],
+    "Rumores": "Um representante do governante de Marana propõe aos três primeiros colocados do Torneio um encontro em Sensera, em um mês, para uma eventual missão."
+   },
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Tálamo",
+   "tipo": "cidade",
+   "resumo": "Cidade de Marana onde os jogadores se despedem de moradores que lhes desejam boa viagem antes de partir para Leon.",
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Sensera",
+   "tipo": "cidade",
+   "resumo": "Cidade onde o representante do governante de Marana marca encontro, um mês depois do Torneio, com os três primeiros colocados.",
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "nome": "Dantsen",
+   "tipo": "reino",
+   "resumo": "Reino ao sul de Marana, cuja capital é Leon. Está em guerra com Verrogar e precisa de guerreiros experientes para comandar suas tropas, contratando sem fazer muitas perguntas.",
+   "campos": {
+    "Capital": "Leon",
+    "Perigos": "Guerra com Verrogar; bloqueios nas estradas"
+   },
+   "paginas": [
+    5,
+    20
+   ]
+  },
+  {
+   "nome": "Leon",
+   "tipo": "cidade",
+   "resumo": "Capital de Dantsen e cidade portuária, com a movimentada Rua do Mercado, onde mascates vendem mercadorias vindas de navio. É a cidade onde mora Iauranc, o Velho, no Solar de Pedra, e onde se encontra a taverna O Albatroz.",
+   "campos": {
+    "Reino": "Dantsen",
+    "Conhecida por": "Zona portuária e Rua do Mercado; o misterioso Solar de Pedra"
+   },
+   "paginas": [
+    8,
+    47
+   ]
+  },
+  {
+   "nome": "Anganom",
+   "tipo": "cidade",
+   "resumo": "Pequena cidade no topo de um planalto, com uma cadeia de montanhas atrás, em território de Eredra. Os muros terminam na borda do planalto e só se entra pela estrada principal, por pesados portões de ferro; só um pequeno portão leva às montanhas. Sua independência frente às outras cidades de Eredra vem dessa defesa. Sede a cada dois anos do Torneio de Anganom, está em festa, com ruas de pedra, flâmulas e flores, e é descrita por Iauranc como devota de Cambu.",
+   "campos": {
+    "Reino": "Eredra",
+    "Governante": "Taurkam, prefeito vitalício",
+    "Conhecida por": "O Torneio de Anganom",
+    "Terreno": "Planalto junto a montanhas",
+    "Religião": "Dita devota de Cambu; na verdade todos cultuam Ancom",
+    "Perigos": "Milícias da guarda patrulham; toque de recolher às 20:00; armas aparentes proibidas",
+    "Segredo": "Toda a população é, ou se tornará, haalin a serviço de Mocna (Ancom); na noite da Lua Negra toda a cidade ataca os forasteiros. Ao fim da aventura, os tessaldarianos matam os corrompidos e assumem a cidade, que vira sua base em Tagmar",
+    "Pontos de interesse": [
+     "Fortaleza (hospedagem)",
+     "Arena de Pedra",
+     "Biblioteca",
+     "Mansão de Taurkam",
+     "Templo de Cambu fechado",
+     "Praça da Fonte",
+     "Pequeno portão para as montanhas"
+    ]
+   },
+   "paginas": [
+    15,
+    18,
+    44,
+    51
+   ]
+  },
+  {
+   "nome": "Eredra",
+   "tipo": "reino",
+   "resumo": "Território onde fica Anganom, que goza de certa independência frente às demais cidades de Eredra. A estrada arenosa até Anganom corre entre florestas e salteadores rondam o caminho.",
+   "campos": {
+    "Cidades citadas": [
+     "Anganom"
+    ],
+    "Perigos": "Salteadores de estrada"
+   },
+   "paginas": [
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "resumo": "Reino em guerra com Dantsen. Seus senhores contratam guerreiros experientes para comandar as tropas. É citado como local de residência temporária de um mestre de habilidades e de Galieóus.",
+   "campos": {
+    "Perigos": "Guerra com Dantsen"
+   },
+   "paginas": [
+    20,
+    51
+   ]
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "reino",
+   "resumo": "Reino que sofre invasões de orcos e cujas florestas foram aterrorizadas há três anos pelo Exército dos Zumbis. É a terra do guerreiro Chatarr.",
+   "campos": {
+    "Perigos": "Invasões de orcos"
+   },
+   "paginas": [
+    54,
+    55
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "reino",
+   "resumo": "Local de origem de mercadorias que chegam de navio a Leon e terra de Filemom Arlatus, filho de comerciantes. O texto não descreve o lugar.",
+   "paginas": [
+    8,
+    54
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "cidade",
+   "resumo": "Cidade para onde um falsário da taverna de Anganom indica quem vende itens mágicos de verdade; no epílogo, uma guerra entre dois colégios de magia se desenrola ali.",
+   "paginas": [
+    19,
+    51
+   ]
+  },
+  {
+   "nome": "Plana",
+   "tipo": "local",
+   "resumo": "Lugar mencionado no epílogo como a cidade (ou terra) de Galieóus de Caleonir e do \"coração do mal\". O texto não descreve Plana.",
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Litória",
+   "tipo": "regiao",
+   "resumo": "Domínio do Visconde Durandaus de Litória, que assina a carta de apresentação de Bantor Cicatriz.",
+   "paginas": [
+    7,
+    60
+   ]
+  },
+  {
+   "nome": "Legaer",
+   "tipo": "cidade",
+   "resumo": "Aldeia ao fim de uma série de cavernas que começam atrás do templo de Cambu nas montanhas e terminam diante de um cânion. Acolhe bem os fugitivos de Anganom, que podem comprar provisões e tratar ferimentos; lá se ouvem histórias de monstros selvagens em Anganom.",
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Hinnibar",
+   "tipo": "local",
+   "resumo": "Lugar de origem declarado por Fedrog, que se apresenta como \"Fedrog de Hinnibar\". O texto não o descreve.",
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Floresta Fiorna",
+   "tipo": "regiao",
+   "resumo": "Floresta cujo extremo sul abriga um pântano que Bantor atravessou para chegar antes dos outros guerreiros.",
+   "campos": {
+    "Perigos": "Pântano amaldiçoado ao sul"
+   },
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "nome": "Pântano Amaldiçoado",
+   "tipo": "regiao",
+   "resumo": "Pântano no sul da floresta Fiorna, tido como amaldiçoado por quem o atravessa.",
+   "campos": {
+    "Segredo": "A \"maldição\" é uma moléstia rara, não contagiosa, curável só por magia; foi a que adoeceu Bantor Cicatriz"
+   },
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "nome": "Montanhas de Anganom",
+   "tipo": "regiao",
+   "resumo": "Cadeia de montanhas logo atrás de Anganom, com trilhas pedregosas que levam à Arena de Pedra e ao templo sagrado de Cambu. Uma fissura aberta por um raio permitiu o acesso à Arena.",
+   "campos": {
+    "Terreno": "Trilhas pedregosas, picos escarpados, abismo junto à Arena"
+   },
+   "paginas": [
+    15,
+    24
+   ]
+  },
+  {
+   "nome": "Muro",
+   "tipo": "regiao",
+   "resumo": "Região do sul de Tagmar onde fica, no topo de uma montanha escarpada, a aldeia de guerreiras de Iriana.",
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Rio Lágrima",
+   "tipo": "regiao",
+   "resumo": "Rio do sul de Tagmar perto de cuja vila de pescadores nasceu o bárbaro Bramur.",
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Solar de Pedra",
+   "tipo": "local",
+   "resumo": "Antiga e sombria mansão de pedra em Leon, residência de Iauranc, o Velho, protegida magicamente. Janelas de ferro bloqueadas, portas de ferro seladas, estátuas de guerreiros em nichos e servos silenciosos criam uma atmosfera opressiva.",
+   "campos": {
+    "Onde fica": "Leon",
+    "Perigos": "Proteção mágica contra Geomanipulação e Desintegração; portas trancadas e seladas; servos sob controle mental",
+    "Áreas": [
+     "1 hall de entrada",
+     "2 vestuário",
+     "3 ante-sala",
+     "4 salão",
+     "5 sala de estar (onde Iauranc recebe)",
+     "6 corredor",
+     "7 sala de jantar",
+     "8 cozinha (porta dos fundos)",
+     "9 despensa",
+     "10 laboratório (selado)",
+     "11 nicho",
+     "12 aposentos dos servos",
+     "13 escada",
+     "14 e 15 quartos de mordomos",
+     "16 nicho",
+     "17 quarto de Iauranc (selado)",
+     "18 a 27 quartos de hóspedes"
+    ],
+    "Segredo": "A mansão foi construída sobre a caverna onde dormia Goranca; com a morte do dragão ela desmorona e o terreno afunda em um fosso, sem possibilidade de recuperar os restos"
+   },
+   "paginas": [
+    8,
+    9,
+    10,
+    49,
+    50
+   ]
+  },
+  {
+   "nome": "Caverna de Goranca",
+   "tipo": "local",
+   "resumo": "Caverna sob o Solar de Pedra onde o dragão Goranca esteve confinado por séculos, descoberta por Iauranc por meio de uma fissura no porão.",
+   "campos": {
+    "Onde fica": "Sob o Solar de Pedra, em Leon"
+   },
+   "paginas": [
+    59
+   ]
+  },
+  {
+   "nome": "O Albatroz",
+   "tipo": "local",
+   "resumo": "Estalagem e taverna comum em frente ao cais da zona portuária de Leon, com boa comida a preço razoável. O empregado do balcão conta o que se sabe de Iauranc.",
+   "campos": {
+    "Onde fica": "Cais de Leon"
+   },
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "nome": "Fortaleza de Anganom",
+   "tipo": "local",
+   "resumo": "Antiga fortaleza de guerra de Anganom, agora convertida em estalagem e alojamento oficial dos participantes do Torneio. Tem muro de 5 m de altura por 2 de espessura, quatro grandes torres, pátio, estábulos e prédio de dois andares mais terraço.",
+   "campos": {
+    "Onde fica": "Elevação afastada de Anganom, fora do centro",
+    "Função": "Hospedagem dos competidores do Torneio",
+    "Áreas": [
+     "1 pátio",
+     "2a e 2b estábulos",
+     "3 salão principal e refeitório",
+     "4 cozinha",
+     "5 aposentos dos empregados",
+     "6 depósito de armas dos participantes (trancado)",
+     "7 escritório de administração",
+     "8 quarto do grupo",
+     "9 a 13 quartos dos outros competidores",
+     "14 escada para o terraço e torres (guardada)"
+    ],
+    "Perigos": "Armas aparentes e armaduras maiores que cota de malha parcial são proibidas na cidade; toque de recolher às 20:00",
+    "Segredo": "Na segunda noite haalins menores sobem ao terraço (área 14, deixada vazia) carregando sacos com uniformes de guarda"
+   },
+   "paginas": [
+    15,
+    17,
+    22
+   ]
+  },
+  {
+   "nome": "Arena de Pedra de Anganom",
+   "tipo": "local",
+   "resumo": "Arena oval de pedra, com arquibancada e dois níveis de camarotes, escondida num platô nas montanhas depois de uma fissura aberta por um raio. Acolhe o Torneio de Anganom. Arquitetura de uma construção do 2º ciclo, com decoração e camarotes de madeira recentes. No platô, sobre a pista, domina uma grande estátua coberta com lona.",
+   "campos": {
+    "Onde fica": "Platô nas Montanhas de Anganom, a cerca de uma hora da cidade",
+    "Perigos": "Abismo junto ao platô; guardas e milícias vigiam a estátua e expulsam quem permanece à noite",
+    "Segredo": "Foi descoberta há dois anos pelo caçador Turak. A estátua de Mocna fica sob Proteção Arcana e é invulnerável até a Lua Negra; num raio de 20 m a arena também é intangível. Na noite da Lua Negra ocorre a batalha final"
+   },
+   "paginas": [
+    24,
+    25,
+    44,
+    45
+   ]
+  },
+  {
+   "nome": "Templo de Cambu em Anganom",
+   "tipo": "local",
+   "resumo": "Pequeno templo de Cambu na cidade, próximo à Praça da Fonte, fechado e selado com tábuas. Tem cinco áreas: salão de culto, sala de estar, aposentos dos sacerdotes, cozinha com refeitório e escritório.",
+   "campos": {
+    "Onde fica": "Anganom, perto da praça central",
+    "Função": "Templo de Cambu, fechado por impostos exorbitantes",
+    "Segredo": "Atrás do altar há cinzas de livros queimados com fragmentos sobre a Lua Negra e a destruição da imagem; no escritório, um medalhão comum de Neldor; ferais fizeram do templo sua toca"
+   },
+   "paginas": [
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "nome": "Templo Sagrado de Cambu",
+   "tipo": "local",
+   "resumo": "Mosteiro e templo principal de Cambu nas montanhas, onde vivem Neldor e outros dois sacerdotes (os demais estão em peregrinação). Recebe bem viajantes e conserva uma biblioteca e um escritório do sacerdote principal.",
+   "campos": {
+    "Onde fica": "Montanhas de Anganom",
+    "Função": "Templo e mosteiro de Cambu",
+    "Áreas": [
+     "1 salão de culto com vitral",
+     "2 sala de estudos e biblioteca",
+     "3 aposentos",
+     "4 cozinha e refeitório",
+     "5 escritório do sacerdote principal"
+    ]
+   },
+   "paginas": [
+    26,
+    27,
+    42
+   ]
+  },
+  {
+   "nome": "Biblioteca de Anganom",
+   "tipo": "local",
+   "resumo": "A Grande Biblioteca de Anganom, fundada pelo sábio Cristofem, fechada durante o Torneio. Tem balcão, estantes empoeiradas, brasões, o retrato de um nobre e uma armadura antiga num pedestal.",
+   "campos": {
+    "Onde fica": "Anganom, numa rua que sobe para a Fortaleza, perto do bar",
+    "Função": "Guarda as crônicas anuais da cidade; bibliotecário: Eterar",
+    "Perigos": "Armadilha no pedestal da armadura (5 de dano na EF mais 1 por hora)",
+    "Segredo": "Atrás do retrato há um anel mágico; sob a manopla da armadura há um pergaminho antigo e as Crônicas de Anganom, cujos registros terminam há três anos com a caçada ao animal que matou a família de Turak"
+   },
+   "paginas": [
+    18,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "nome": "Mansão de Taurkam",
+   "tipo": "local",
+   "resumo": "Luxuosa mansão de dois andares perto da Praça da Fonte, residência do prefeito Taurkam, aberta e iluminada na festa de encerramento do Torneio. Por tradição guarda o prêmio do Torneio no quarto do prefeito.",
+   "campos": {
+    "Onde fica": "Anganom, perto da Praça da Fonte",
+    "Perigos": "Duas milícias de guardas (dez com um tenente e vinte com um capitão)",
+    "Áreas": [
+     "1 salão principal",
+     "2 salão de festas",
+     "3 sala de jantar",
+     "4 cozinha",
+     "5 despensa",
+     "6 aposento dos criados",
+     "7 hall e porta dos fundos",
+     "8 escada",
+     "9 a 12 quartos de hóspedes",
+     "13 sala da sobrinha de Taurkam",
+     "14 sala de música",
+     "15 biblioteca",
+     "16 quarto do prefeito",
+     "17 escritório"
+    ],
+    "Segredo": "No quarto do prefeito há um círculo de proteção com a estatueta de Blator e, sob o tapete, um alçapão para um túnel que sai num beco da cidade; a passagem desce pela parede em diagonal da sala de jantar"
+   },
+   "paginas": [
+    19,
+    38,
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "nome": "Praça da Fonte",
+   "tipo": "local",
+   "resumo": "Praça de Anganom enfeitada com flâmulas e flores onde ocorrem as celebrações da cidade, perto da mansão do prefeito e de um templo fechado.",
+   "campos": {
+    "Onde fica": "Anganom"
+   },
+   "paginas": [
+    19
+   ]
+  },
+  {
+   "nome": "Bar de Anganom",
+   "tipo": "local",
+   "resumo": "Bar pequeno, iluminado e movimentado perto da Grande Biblioteca, frequentado por Lakim, onde os jogadores podem ouvir histórias, mercenários e boatos.",
+   "campos": {
+    "Onde fica": "Anganom, rua que sobe para a Fortaleza, junto à Biblioteca"
+   },
+   "paginas": [
+    19,
+    20
+   ]
+  },
+  {
+   "nome": "Templo de Blator",
+   "tipo": "local",
+   "resumo": "Templo do povo de Blator onde era guardada a estatueta de cerâmica com o punhal; foi destruído por uma horda demoníaca enviada pela seita.",
+   "paginas": [
+    12,
+    61
+   ]
+  },
+  {
+   "nome": "Torneio de Anganom",
+   "tipo": "evento",
+   "resumo": "Tradicional torneio realizado a cada dois anos em Anganom, o mais antigo do sul do continente, que atrai aventureiros de todo o sul de Tagmar e generais incógnitos à procura de oficiais. Dura três dias e tem quatro provas: combate armado, arco e flecha, corrida de obstáculos e justa.",
+   "campos": {
+    "Quando": "A cada dois anos; três dias",
+    "Onde": "Arena de Pedra de Anganom (neste ano) e Anganom",
+    "Consequências": "Neste ano, o prêmio é a estatueta de Blator e o evento serve de cobertura para o ritual de Mocna na noite da Lua Negra"
+   },
+   "paginas": [
+    11,
+    52
+   ]
+  },
+  {
+   "nome": "Lua Negra",
+   "tipo": "evento",
+   "resumo": "Noite misteriosa citada por Iauranc, a do terceiro dia do Torneio, em que os jogadores não devem estar na cidade. Ninguém consegue explicar o que seja.",
+   "campos": {
+    "Quando": "Noite do terceiro dia do Torneio",
+    "Segredo": "É apenas um eclipse lunar. Nessa noite o poder de Mocna chega ao máximo, a estátua fica vulnerável a dano físico (continua imune à magia) e os haalins de Anganom se transformam em haalins maiores. Os jogadores nunca ouviram falar dela; o Mestre deve responder que ninguém sabe"
+   },
+   "paginas": [
+    5,
+    13,
+    44
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "O Torneio",
+   "para": "Marana",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "O Torneio",
+   "para": "Leon",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "O Torneio",
+   "para": "Anganom",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "O Torneio",
+   "para": "Solar de Pedra",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "O Torneio",
+   "para": "Arena de Pedra de Anganom",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "O Torneio",
+   "para": "Eredra",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "O Torneio",
+   "para": "Dantsen",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "O Torneio",
+   "para": "A Fronteira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "O Torneio",
+   "para": "A Vingança",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tálamo",
+   "para": "Marana",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Leon",
+   "para": "Dantsen",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Leon",
+   "para": "Dantsen",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Dantsen",
+   "para": "Verrogar",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Anganom",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Pântano Amaldiçoado",
+   "para": "Floresta Fiorna",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montanhas de Anganom",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Arena de Pedra de Anganom",
+   "para": "Montanhas de Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo Sagrado de Cambu",
+   "para": "Montanhas de Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Fortaleza de Anganom",
+   "para": "Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo de Cambu em Anganom",
+   "para": "Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Biblioteca de Anganom",
+   "para": "Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mansão de Taurkam",
+   "para": "Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Praça da Fonte",
+   "para": "Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Bar de Anganom",
+   "para": "Anganom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Solar de Pedra",
+   "para": "Leon",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "O Albatroz",
+   "para": "Leon",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Caverna de Goranca",
+   "para": "Leon",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torneio de Anganom",
+   "para": "Anganom",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Torneio de Anganom",
+   "para": "Arena de Pedra de Anganom",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Lua Negra",
+   "para": "Anganom",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "A Fronteira",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "A Vingança",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Marana",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Tálamo",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Sensera",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Dantsen",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Leon",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Anganom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Eredra",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Verrogar",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Calco",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Portis",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Plana",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Litória",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Legaer",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Hinnibar",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Floresta Fiorna",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Pântano Amaldiçoado",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Montanhas de Anganom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Muro",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Rio Lágrima",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Solar de Pedra",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Caverna de Goranca",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "O Albatroz",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Fortaleza de Anganom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Arena de Pedra de Anganom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Templo de Cambu em Anganom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Templo Sagrado de Cambu",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Biblioteca de Anganom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Mansão de Taurkam",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Praça da Fonte",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Bar de Anganom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Templo de Blator",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Torneio de Anganom",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Lua Negra",
+   "para": "O Torneio",
+   "tipo": "aparece_em"
+  }
+ ]
+}

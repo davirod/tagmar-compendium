@@ -1,0 +1,21 @@
+{
+  "name": "tagmar-compendium",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compendium do RPG Tagmar: grafo de conhecimento dos livros oficiais com um agente de IA por cima.",
+  "license": "CC-BY-NC-SA-3.0",
+  "scripts": {
+    "catalogar": "python pipeline/01_catalogar.py",
+    "baixar": "python pipeline/02_baixar.py",
+    "texto": "python pipeline/03_extrair_texto.py",
+    "fatiar": "python pipeline/04_fatiar.py",
+    "indexar": "node pipeline/05_indexar.mjs",
+    "grafo": "python pipeline/06_montar_grafo.py",
+    "dados": "npm run fatiar && npm run indexar && npm run grafo",
+    "servir": "node pipeline/servir.mjs"
+  },
+  "devDependencies": {
+    "minisearch": "7.1.0"
+  }
+}

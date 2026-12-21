@@ -1,0 +1,622 @@
+{
+ "livro": "010",
+ "paginas": [
+  35,
+  40
+ ],
+ "entidades": [
+  {
+   "nome": "Palácio de Edrom",
+   "tipo": "local",
+   "aliases": [
+    "Palácio Real de Tindael"
+   ],
+   "resumo": "Palácio real de Tindael, o local mais ambicionado da cidade; relatos dizem que, cristalizado, permanece belo e intacto, com sua grande biblioteca real. Lenda fala de uma sala sem cristalização, o aposento de Edrom, com riquezas imensas. Sua existência é questionada por estudiosos de Saravossa.",
+   "campos": {
+    "Onde fica": "Tindael, localização incerta",
+    "Função": "Residência real",
+    "Perigos": "Corredores perigosos para despreparados; objetos cristalizados voltam ao lugar se retirados da região",
+    "Segredo": "Possível sala sem cristalização com tesouros"
+   },
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "nome": "Templo de Edrom",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Templo na praça central de Tindael onde se adorava Edrom e suas esposas; o rei fazia discursos de seus balcões.",
+   "campos": {
+    "Onde fica": "Praça central de Tindael"
+   },
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "nome": "Cantrar",
+   "tipo": "cidade",
+   "aliases": [
+    "a cidade das muralhas"
+   ],
+   "resumo": "Cidade militar surgida em torno da Academia Militar dos Guerreiros de Bronze, entre as Torres do Norte e do Oeste. Tinha cinco muralhas concêntricas: bairros dos oficiais, dos soldados, dos mercenários anões, dos arqueiros élficos e a muralha da cidade. A academia fazia armas e armaduras de cobre, e acredita-se que generais receberam equipamento mágico após o conselho de Marrigal.",
+   "campos": {
+    "Reino": "Império Central",
+    "Conhecida por": "Muralhas concêntricas e academia militar",
+    "Onde fica": "Entre a Torre do Norte e a Torre do Oeste"
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Grã-Cristalida",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade agrícola às margens do rio Cristalida, antes reino independente que se uniu a Tindael no primeiro governo de Edrom. Seu povo era muito religioso e o templo antigo foi preservado depois que Edrom baniu o culto antigo.",
+   "campos": {
+    "Reino": "Império Central",
+    "Conhecida por": "Templo da Adoração Ancestral"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Templo da Adoração Ancestral",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Templo de Grã-Cristalida para adoração da natureza, dos titãs e dos deuses, com átrio, salões, pátio com altar de monólitos, torre de relíquias vigiada por monges e criptas sob os dormitórios.",
+   "campos": {
+    "Onde fica": "Grã-Cristalida",
+    "Função": "Templo de culto antigo"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Arenta",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade comercial em encruzilhada de rotas, surgida de armazéns e mercados para caravanas e depois sede de casas comerciais, oficinas e tecelagens.",
+   "campos": {
+    "Reino": "Império Central",
+    "Conhecida por": "Comércio e Guilda Comercial"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Guilda Comercial de Arenta",
+   "tipo": "organizacao",
+   "aliases": [
+    "Guilda Comercial"
+   ],
+   "resumo": "Guilda que também administrava a cidade de Arenta, com subsolo guardando os impostos, prisão pequena e escritório do prefeito.",
+   "campos": {
+    "Sede": "Arenta",
+    "Líder": "Prefeito de Arenta"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Marrigal",
+   "tipo": "cidade",
+   "aliases": [
+    "A Cidade dos Magos"
+   ],
+   "resumo": "Capital intelectual do Império Central, com seis avenidas formando um hexagrama; sede do Conselho dos Magos, com biblioteca secular e outra mística. Emprestou o nome a uma das rainhas de Edrom, natural da cidade. A torre do Conselho tinha treze andares: dez para os ciclos de magia, dois para magias restritas e o último para o Conselho Maior, com magos nobres, elfos e hemófagos.",
+   "campos": {
+    "Reino": "Império Central",
+    "Conhecida por": "Cidade dos Magos; Conselho dos Magos"
+   },
+   "paginas": [
+    37,
+    38
+   ]
+  },
+  {
+   "nome": "Grã-Rocar",
+   "tipo": "cidade",
+   "aliases": [
+    "cidade das grandes pedreiras"
+   ],
+   "resumo": "Cidade das pedreiras, com maior concentração de vidraceiros, marceneiros, arquitetos e mineiros do reino, e alguns anões remanescentes após a ruptura da aliança. Tem minas de granito, calcário e mármore.",
+   "campos": {
+    "Reino": "Império Central",
+    "Conhecida por": "Pedreiras, minas e artesãos"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Mina de Diamantes",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Mina de carvão e diamantes de Grã-Rocar, descoberta no auge do segundo governo de Edrom, vigiada por guardas. O carvão alimentava as vidraçarias. Não se sabe se foi cristalizada.",
+   "campos": {
+    "Onde fica": "Grã-Rocar",
+    "Função": "Mineração de carvão e diamantes"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Criptael",
+   "tipo": "cidade",
+   "aliases": [
+    "A Cidade Sagrada",
+    "A Cidade das Tumbas"
+   ],
+   "resumo": "Cidade construída por Edrom II para sepultar o pai, com grande cripta protegida por labirintos e armadilhas, que se tornou uma necrópole de nobres.",
+   "campos": {
+    "Reino": "Império Central",
+    "Conhecida por": "Necrópole e Tumba dos Reis"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Tumba dos Reis",
+   "tipo": "local",
+   "aliases": [
+    "Tumbas dos Reis"
+   ],
+   "resumo": "Prédio de mármore em Criptael com térreo de 50x100 m e dois subterrâneos: um labirinto com altares e passagem secreta, e o pavimento com tumbas de todos os reis da linhagem de Edrom até Drinve II, cada qual com seu tesouro. O salão de Edrom está vazio e violado. Estátuas ameaçadoras e, segundo lendas, gárgulas e armadilhas guardam o local.",
+   "campos": {
+    "Onde fica": "Criptael",
+    "Função": "Sepultura dos reis",
+    "Perigos": [
+     "Gárgulas",
+     "Armadilhas mortais",
+     "Labirinto"
+    ]
+   },
+   "paginas": [
+    38,
+    39,
+    44
+   ]
+  },
+  {
+   "nome": "Lavambar",
+   "tipo": "cidade",
+   "aliases": [
+    "a cidade dos pomares"
+   ],
+   "resumo": "Antigo reino às margens do Cristalida, depois cidade do Império Central, famosa por pomares de maçã, uva, manga e pêssego. Seu governante era o Duque de Lavambar, no Forte Crisalis.",
+   "campos": {
+    "Reino": "Império Central",
+    "Governante": "Duque de Lavambar",
+    "Conhecida por": "Pomares"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Forte Crisalis",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Forte no centro de Lavambar, residência do duque e da família, com muralha, estábulo, poço, casarão de servos e construção principal; supõe-se que haja sala secreta atrás do escritório.",
+   "campos": {
+    "Onde fica": "Lavambar",
+    "Função": "Residência do duque",
+    "Segredo": "Possível sala de tesouros mágicos atrás do escritório"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Duque de Lavambar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Governante de Lavambar, educado com a duquesa no Conselho dos Magos; nunca demonstrou sofrer da maldição de Edrom.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Duque",
+    "Onde está": "Forte Crisalis"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Torre do Norte",
+   "tipo": "cidade",
+   "aliases": [
+    "cidade da Torre do Norte",
+    "Torre Cardeal do Norte (cidade)"
+   ],
+   "resumo": "Cidade comercial de grande porte ao redor da Torre do Norte, em rota intermediária entre leste e oeste. Ficou em ruínas entre as montanhas do Muro que se ergueram no Cataclismo; a torre está parcialmente soterrada e guarda riquezas. Aventureiros exploram em busca de salas secretas, enfrentando desmoronamentos e armadilhas.",
+   "campos": {
+    "Onde fica": "Montanhas do Muro, ao norte das Estepes",
+    "Perigos": [
+     "Desmoronamento",
+     "Armadilhas",
+     "Ninguém retornou das incursões à torre"
+    ]
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Torre do Sul",
+   "tipo": "cidade",
+   "aliases": [
+    "cidadela da Torre do Sul"
+   ],
+   "resumo": "Torre e cidadela tragadas pelo mar de Suz; na maré baixa veem-se andares da torre a poucos quilômetros da costa, e a cidade virou recife traiçoeiro. Dizem que um artefato sagrado poderoso estaria em um dos templos submersos.",
+   "campos": {
+    "Onde fica": "Mar de Suz",
+    "Perigos": "Recife e naufrágios"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Torre do Oeste",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Torre de localização desconhecida no deserto gélido; textos da Torre do Leste falam de caminho secreto subterrâneo saindo dela que levaria aos reinos do oeste.",
+   "campos": {
+    "Onde fica": "Deserto Gélido (local incerto)"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Vila da Torre do Leste",
+   "tipo": "cidade",
+   "aliases": [
+    "vila da Torre Leste"
+   ],
+   "resumo": "Vila que floresceu entre as ruínas e a torre, abastecendo viajantes para as estepes, o mar de Suz e a Ilha de Larcor. Tem artesãos que vendem elmos de vidro (frágeis) e restauradores de antiguidades que vendem a Lar, Blur e Mangues. O prefeito é Minalis.",
+   "campos": {
+    "Reino": "Torre do Leste",
+    "Governante": "Minalis",
+    "Conhecida por": "Elmos de vidro, restauração de antiguidades, biblioteca"
+   },
+   "paginas": [
+    40,
+    41
+   ]
+  },
+  {
+   "nome": "Biblioteca da Torre do Leste",
+   "tipo": "local",
+   "aliases": [
+    "biblioteca da Torre Leste"
+   ],
+   "resumo": "Acervo de textos antigos, entre os mais valiosos de Tagmar, guardado por Minalis; sábios de Calco e Portis negociaram acesso e parte está sendo levada a Runa ou Saravossa.",
+   "campos": {
+    "Onde fica": "Torre do Leste",
+    "Função": "Biblioteca e relicário",
+    "Guardião": "Minalis"
+   },
+   "paginas": [
+    40,
+    41
+   ]
+  },
+  {
+   "nome": "Capitão Gorgul",
+   "tipo": "personagem",
+   "aliases": [
+    "Gorgul"
+   ],
+   "resumo": "Anão tido por louco, bronzeado e esguio para um anão, de longos cabelos embaraçados e inclinado à bebida, capitão de muitas embarcações naufragadas na busca da Ilha de Larcor; sempre escapa com vida e consegue nova tripulação. Procura aventureiros valorosos na vila da Torre do Leste.",
+   "campos": {
+    "Raça": "Anão",
+    "Profissão": "Capitão",
+    "Onde está": "Imediações da Torre Leste em alguns meses do ano; navio ancorado na costa sul",
+    "Objetivos": "Encontrar os tesouros da Ilha de Larcor",
+    "Personalidade": "Persistente e desconfiado da tripulação; bebedor",
+    "Rumores": "Seu financiamento é misterioso: dizem que o Império do Oeste ou o reino anão o pagam"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Carmasam",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfo dourado, mago e mestre restaurador, um dos primeiros estrangeiros a se fixar na região; ensinou o ofício à maioria dos restauradores e é um dos comerciantes mais influentes das estepes. Sofre represálias de alguns nativos por ser forasteiro e mago.",
+   "campos": {
+    "Raça": "Elfo Dourado",
+    "Profissão": "Mago e restaurador",
+    "Onde está": "Vila da Torre do Leste",
+    "Segredo": "Único capaz de restaurar objetos mágicos danificados, por uma boa oferta"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Elfo Dourado",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos Dourados"
+   ],
+   "resumo": "Raça élfica citada como a do restaurador Carmasam.",
+   "campos": {},
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Saravossa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Local onde estudiosos questionam a existência do Palácio de Edrom e para onde parte dos textos da Torre do Leste é levada.",
+   "campos": {},
+   "paginas": [
+    36,
+    40
+   ]
+  },
+  {
+   "nome": "Runa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Local para onde parte dos textos da Torre do Leste está sendo transportada.",
+   "campos": {},
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de sábios que negociaram com Minalis o manuseio do acervo da Torre do Leste.",
+   "campos": {},
+   "paginas": [
+    22,
+    41
+   ]
+  },
+  {
+   "nome": "Aarom",
+   "tipo": "cidade",
+   "aliases": [
+    "Cidade-Estado de Aarom"
+   ],
+   "resumo": "Cidade-Estado em cujas ruínas estudiosos de Lar acharam um documento do Segundo Ciclo sobre outros castelos de Edrom.",
+   "campos": {},
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Citira",
+   "tipo": "cidade",
+   "aliases": [
+    "cidade-estado de Citira"
+   ],
+   "resumo": "Cidade-estado élfica com bibliotecas inacessíveis que guardam registros sobre a Seita.",
+   "campos": {
+    "Raças": "Elfos"
+   },
+   "paginas": [
+    44
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Palácio de Edrom",
+   "para": "Tindael",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo de Edrom",
+   "para": "Tindael",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cantrar",
+   "para": "Império Central",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cantrar",
+   "para": "Estepes Vítreas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Grã-Cristalida",
+   "para": "Império Central",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Grã-Cristalida",
+   "para": "Rio Cristalida",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo da Adoração Ancestral",
+   "para": "Grã-Cristalida",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Arenta",
+   "para": "Império Central",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Guilda Comercial de Arenta",
+   "para": "Arenta",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda Comercial de Arenta",
+   "para": "Arenta",
+   "tipo": "governa"
+  },
+  {
+   "de": "Marrigal",
+   "para": "Império Central",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Marrigal",
+   "para": "Marregal",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Grã-Rocar",
+   "para": "Império Central",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mina de Diamantes",
+   "para": "Grã-Rocar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Criptael",
+   "para": "Império Central",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Edrom II",
+   "para": "Criptael",
+   "tipo": "criou"
+  },
+  {
+   "de": "Tumba dos Reis",
+   "para": "Criptael",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lavambar",
+   "para": "Império Central",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lavambar",
+   "para": "Rio Cristalida",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Forte Crisalis",
+   "para": "Lavambar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Duque de Lavambar",
+   "para": "Lavambar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Duque de Lavambar",
+   "para": "Conselho dos Magos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Torre do Norte",
+   "para": "O Muro",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torre do Norte",
+   "para": "Torre Cardeal do Norte",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Torre do Sul",
+   "para": "Mar de Suz",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torre do Sul",
+   "para": "Torre Cardeal do Sul",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Torre do Oeste",
+   "para": "Deserto Gélido",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torre do Oeste",
+   "para": "Torre Cardeal do Oeste",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Vila da Torre do Leste",
+   "para": "Torre do Leste",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Minalis",
+   "para": "Vila da Torre do Leste",
+   "tipo": "governa"
+  },
+  {
+   "de": "Biblioteca da Torre do Leste",
+   "para": "Torre do Leste",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Minalis",
+   "para": "Biblioteca da Torre do Leste",
+   "tipo": "governa"
+  },
+  {
+   "de": "Capitão Gorgul",
+   "para": "Vila da Torre do Leste",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Capitão Gorgul",
+   "para": "Ilha de Larcor",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Carmasam",
+   "para": "Vila da Torre do Leste",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Carmasam",
+   "para": "Elfo Dourado",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Aarom",
+   "para": "Lar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Saravossa",
+   "para": "Palácio de Edrom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Calco",
+   "para": "Biblioteca da Torre do Leste",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Runa",
+   "para": "Biblioteca da Torre do Leste",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

@@ -1,0 +1,845 @@
+{
+ "livro": "010",
+ "paginas": [
+  194,
+  203
+ ],
+ "entidades": [
+  {
+   "nome": "Orco",
+   "tipo": "raca",
+   "aliases": [
+    "orcos",
+    "Malditos"
+   ],
+   "resumo": "Raça citada em vários pontos das Geleiras: os Lazúlis os chamam de Malditos; habitam as montanhas da fronteira sul, onde ocupam galerias de cavernas. Não os há no lado norte. Não precisam de proteção contra o frio.",
+   "campos": {},
+   "paginas": [
+    187,
+    195
+   ]
+  },
+  {
+   "nome": "Orco do Vale",
+   "tipo": "povo",
+   "aliases": [
+    "Orcos do Vale",
+    "Clã dos Orcos do Vale",
+    "orcos das Geleiras"
+   ],
+   "resumo": "Clã orco concentrado nos vales do sul das Geleiras, mais atarracado e gordo que os orcos nortistas, alguns com pelos brancos ou pele acinzentada. Carnívoros, caçam tribos humanas, engordam e devoram os presos e comem os inimigos derrotados. Vivem em cavernas e galerias, mas não sabem abrir túneis. Seu rei é Grouchitam; são rivais mortais dos Lazúlis, que os empurraram para o sudeste. Soldados oportunistas e covardes.",
+   "campos": {
+    "Raça": "Orco",
+    "Onde vive": "Vale dos Orcos",
+    "Governante": "Grouchitam",
+    "Costumes": "Canibalismo, criação violenta de crianças, casamento como posse de escrava",
+    "Inimigos": [
+     "Lazúli"
+    ],
+    "Organização": "Rei, generais que governam o vale e informantes de intriga e espionagem"
+   },
+   "paginas": [
+    195,
+    196,
+    197
+   ]
+  },
+  {
+   "nome": "Vale dos Orcos",
+   "tipo": "local",
+   "aliases": [
+    "O Vale dos Orcos"
+   ],
+   "resumo": "Vale encravado nas montanhas ao sul das Geleiras, mais frio e com mais feras, sobretudo demônios-da-neve. Centenas de túneis antigos formam uma cidade de ruelas dentro das montanhas, talvez minas do Grande Rei ou cidade anã abandonada. Os orcos apenas os usam para abrigo e para guardar pertences e caça. Tem pasto de mamutes e fica no caminho do Mulague.",
+   "campos": {
+    "Perigos": "Orcos do Vale, demônios-da-neve",
+    "Função": "Morada do Clã dos Orcos do Vale"
+   },
+   "paginas": [
+    195,
+    198,
+    199
+   ]
+  },
+  {
+   "nome": "Gigante de Gelo",
+   "tipo": "criatura",
+   "aliases": [
+    "Gigantes de Gelo",
+    "Gigante da Neve",
+    "Gigantes da Neve",
+    "Gigantes das Geleiras",
+    "gigantes do gelo"
+   ],
+   "resumo": "Gigantes antropófagos, de raciocínio lento, caçadores eficientes, imunes ao frio (até o mágico) e com faro admirável, que comem velhos e inválidos. Há pouco mais de cinquenta anos somavam dezenas de tribos no nordeste; os Rúbeos os quase exterminaram em 12 anos de campanha. Os poucos cerca de cinquenta sobreviventes vivem nos picos a leste, em torres em ruínas, sem religião, e jogam um esporte brutal com cabeças em lanças. Odeiam os Rúbeos.",
+   "campos": {
+    "Categoria": "Gigantes",
+    "Habitat": "Picos nevados a leste do território Rúbeo, em torres em ruínas",
+    "Comportamento": "Carnívoros e antropófagos",
+    "Organização": "Tribo de cerca de 50 membros",
+    "Pontos fortes": "Imunes ao frio, inclusive mágico; faro admirável",
+    "Pontos fracos": "Raciocínio lento",
+    "Peso e altura": "Maior gigante de gelo comparado ao Gigante da Geleira, que o dobra"
+   },
+   "paginas": [
+    197,
+    198,
+    199
+   ]
+  },
+  {
+   "nome": "Salões dos Gigantes",
+   "tipo": "local",
+   "aliases": [
+    "Reino dos Gigantes de Gelo",
+    "“Reino” dos Gigantes de Gelo",
+    "torres negras"
+   ],
+   "resumo": "Sete torres negras de granito e um palacete do antigo reino do Grande Rei, erguidos nos picos nevados do limite norte e hoje ocupados pelos Gigantes de Gelo, que desenvolveram uma hierarquia primitiva: quem domina o salão central do palacete domina o \"reino\", e quem domina cada torre tem ascendência sobre os seus. Recentemente saíram luzes multicoloridas de uma das torres, que não seriam obra dos gigantes.",
+   "campos": {
+    "Perigos": "Gigantes de Gelo; luzes estranhas de origem desconhecida",
+    "Rumores": "Luzes multicoloridas vistas por guerreiros Rúbeos saindo de uma das torres; os gigantes não seriam responsáveis."
+   },
+   "paginas": [
+    198,
+    201
+   ]
+  },
+  {
+   "nome": "Cidade de Gelo",
+   "tipo": "local",
+   "aliases": [
+    "Cidade de Gelo (das lendas dos Azuis)"
+   ],
+   "resumo": "Cidade lendária, morada dos servos do Mal-Sobre-O-Gelo, junto à encosta norte do Grande Branco, em vale místico alcançável só pelo poder do Mal-Sobre-O-Gelo. Antes, passam-se colossos de gelo que maldizem quem os encara e o Bosque de Diamante.",
+   "campos": {
+    "Perigos": "Colossos de gelo, maldições, Bosque de Diamante"
+   },
+   "paginas": [
+    198
+   ]
+  },
+  {
+   "nome": "Bosque de Diamante",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Bosque diante da Cidade de Gelo, com plantas de diamante glacial; as folhas cortam como navalhas e missionários que um dia foram rastreadores podem animar as plantas para atacar intrusos.",
+   "campos": {
+    "Perigos": "Folhas cortantes; plantas animadas"
+   },
+   "paginas": [
+    198
+   ]
+  },
+  {
+   "nome": "Garganta dos Reis",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Penhasco de quase setenta metros no litoral norte das Geleiras, na área dos Rúbeos, com monumento de adoração à vinda do Grande Rei do Mar. As feiticeiras dizem emanar ali energias naturais imensuráveis.",
+   "campos": {
+    "Função": "Monumento de adoração ao Leviatã"
+   },
+   "paginas": [
+    200
+   ]
+  },
+  {
+   "nome": "Ursar",
+   "tipo": "local",
+   "aliases": [
+    "Ursar, a academia da Ordem Mística"
+   ],
+   "resumo": "Castelo de cristais de gelo e diamante sobre um iceberg que não se afasta nem se aproxima das Geleiras, ao qual se chega por uma estreita ponte de gelo quebradiço; sobre a entrada há a imagem do Grande Urso Glacial. É a sede da Ordem do Urso Glacial, batizado por Elenar; só os que ouvem o chamado são bem-vindos e apenas um por ano pode atravessar a ponte.",
+   "campos": {
+    "Onde fica": "Sul da Garganta dos Reis, sobre iceberg no mar",
+    "Função": "Sede e academia da Ordem do Urso Glacial"
+   },
+   "paginas": [
+    200
+   ]
+  },
+  {
+   "nome": "Ordem do Urso Glacial",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem Mística",
+    "Ordem Mística do Urso Glacial",
+    "Ordem Mítica dos Ursos do Gelo",
+    "Ordem Mística do Urso Glacial"
+   ],
+   "resumo": "Ordem de guerreiros de grande honra e coragem convocados do pós-vida, ressuscitados pelo Grande Urso Glacial, para combater o Mal-Sobre-O-Gelo e suas crias, mantendo um cerco sob o Grande Branco para que o mal não avance sobre Tagmar. Líder: Elenar. Habita a parte litorânea das Geleiras.",
+   "campos": {
+    "Sede": "Ursar",
+    "Líder": "Elenar",
+    "Objetivo": "Conter o Mal-Sobre-O-Gelo e suas crias",
+    "Membros": "Guerreiros honrados chamados do pós-vida"
+   },
+   "paginas": [
+    188,
+    200,
+    201
+   ]
+  },
+  {
+   "nome": "Seita dos Homens de Gelo",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Seita de homens de gelo próxima ao Grande Branco que cultua o Mal-Sobre-O-Gelo e busca há séculos romper o cerco da Ordem do Urso Glacial para libertá-lo.",
+   "campos": {
+    "Objetivo": "Libertar o Mal-Sobre-O-Gelo",
+    "Rumores": "Existência baseada em rumores."
+   },
+   "paginas": [
+    199
+   ]
+  },
+  {
+   "nome": "Diamante Glacial",
+   "tipo": "item",
+   "aliases": [
+    "diamante glacial"
+   ],
+   "resumo": "Pedra dura como o aço encontrada na neve próxima ao Grande Branco, trocada com os anões por muitos itens; criaturas enormes de carapaça de gelo habitam onde há diamantes glaciais.",
+   "campos": {
+    "Tipo": "Material",
+    "Onde está": "Neve próxima ao Grande Branco"
+   },
+   "paginas": [
+    199
+   ]
+  },
+  {
+   "nome": "Senhores das Profundezas",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Reis de uma grande cidade perdida em cavernas sob as Geleiras, segundo lenda dos Lazúlis; teriam destruído orcos do Vale que tentaram atravessá-la para invadir os Lazúlis. Nenhum Azul confirma a história.",
+   "campos": {
+    "Rumores": "Lenda não confirmada."
+   },
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Guerra dos Rúbeos contra os Gigantes de Gelo",
+   "tipo": "evento",
+   "aliases": [
+    "campanha de extermínio dos gigantes"
+   ],
+   "resumo": "Há cerca de cinquenta anos, a Festa da Congregação elegeu o Gigante de Gelo como animal a caçar e os Rúbeos fizeram 12 anos de campanha de extermínio com dois mil caçadores, quase extinguindo a raça. Os gigantes sobreviventes refugiaram-se nos picos; após um ano de cerco os Rúbeos desistiram.",
+   "campos": {
+    "Quando": "Cerca de 50 anos atrás; duração 12 anos",
+    "Consequências": "Gigantes confinados aos picos; ódio total aos Rúbeos"
+   },
+   "paginas": [
+    198,
+    199
+   ]
+  },
+  {
+   "nome": "Rebelião de Quôim",
+   "tipo": "evento",
+   "aliases": [
+    "Escravidão dos Azuis",
+    "libertação dos Azuis"
+   ],
+   "resumo": "Há quarenta anos, Quôim, Olhos-de-Gelo, convenceu os prisioneiros dos orcos do Vale a se revoltarem; só um punhado chegou às Geleiras, e ali nasceu o clã dos Lazúlis. Depois, três décadas de disputas empurraram os orcos para o sudeste.",
+   "campos": {
+    "Quando": "Há cerca de 40 anos"
+   },
+   "paginas": [
+    193,
+    194,
+    196
+   ]
+  },
+  {
+   "nome": "Quôim",
+   "tipo": "personagem",
+   "aliases": [
+    "Olhos-de-Gelo",
+    "Quôim Olhos-de-Gelo"
+   ],
+   "resumo": "Líder único dos Lazúlis, de cerca de setenta anos, único do clã com olhos verdes, tocado pelo espírito do Grande Urso Glacial. Nasceu escravo dos orcos, liderou a rebelião com a esposa Iaêm e unificou o clã. Vive com os Caçadores do Sul e se aconselha com o Lagarto do Gelo. Teme pela sucessão e confia no neto Quôcheilim.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Líder dos Lazúlis",
+    "Onde está": "Acampamento Azul do Sul",
+    "Idade": "cerca de 70 anos",
+    "Objetivos": "Preparar a sucessão antes do Gôr"
+   },
+   "paginas": [
+    193,
+    194,
+    201
+   ]
+  },
+  {
+   "nome": "Iaêm",
+   "tipo": "personagem",
+   "aliases": [
+    "Voz Clara"
+   ],
+   "resumo": "Esposa de Quôim, conhecida pela beleza e voz suave; mãe de Quôlum e Môcum. Auxiliou o marido e percebe que o Gôr se aproxima.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Esposa do líder dos Lazúlis"
+   },
+   "paginas": [
+    193,
+    201
+   ]
+  },
+  {
+   "nome": "Quôlum",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filho de Quôim e Iaêm, chefe dos Caçadores do Leste, sem ambição nem carisma para liderar os Lazúlis.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Chefe dos Caçadores do Leste",
+    "Nota": "O texto de Quôcheilim o chama de 'filho de Quôim, líder dos Caçadores de Leste', ambíguo quanto à paternidade."
+   },
+   "paginas": [
+    201,
+    202
+   ]
+  },
+  {
+   "nome": "Môcum",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filho de Quôim e Iaêm, chefe dos Caçadores do Oeste, sem ambição de liderar.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Chefe dos Caçadores do Oeste",
+    "Nota": "A seção diz que Quôlum e Môcum chefiam Leste e Oeste, respectivamente; a de Quôcheilim chama Quôim de líder dos Caçadores de Leste, o que parece erro."
+   },
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Quôcheilim",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Neto de Quôim, criança de seis anos de olhos esverdeados e muita curiosidade, que vive com o avô entre os Caçadores do Sul e é treinado em segredo pelos avós para suceder-lhes na liderança dos Lazúlis.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde está": "Caçadores Azuis do Sul",
+    "Idade": "6 anos"
+   },
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Doú-Quiú",
+   "tipo": "personagem",
+   "aliases": [
+    "Vento-Cortante"
+   ],
+   "resumo": "Chefe dos Caçadores Azuis do Norte, alto, de barba e cabelos longos e claros, rude, frio e feroz; amigo de confiança de Quôim desde a rebelião, com poucos amigos entre os outros caçadores.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Chefe dos Caçadores Azuis do Norte"
+   },
+   "paginas": [
+    193,
+    201
+   ]
+  },
+  {
+   "nome": "Elenar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder místico da Ordem do Urso Glacial, baixo para os seus comandados, de cabelos e barba claros. Guerreiro ressuscitado pelo Grande Urso Glacial para conter o Mal-Sobre-O-Gelo; não lembra o passado e usa couraça parcial, machado e escudo de pedras duras que lembram gelo. Batizou Ursar.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Guerreiro",
+    "Cargo": "Líder da Ordem do Urso Glacial"
+   },
+   "paginas": [
+    187,
+    200
+   ]
+  },
+  {
+   "nome": "Uli",
+   "tipo": "personagem",
+   "aliases": [
+    "Uli, a feiticeira"
+   ],
+   "resumo": "Maior feiticeira do povo Vermelho, de aparência de trinta anos e sabedoria de anciã, que aprendeu com espíritos elementais em reclusão nas regiões internas das Geleiras e com o Lagarto do Gelo, que lhe mostrou o futuro. Feiticeira da Tribo do Puma Ligeiro.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Feiticeira",
+    "Cargo": "Feiticeira da Tribo do Puma Ligeiro",
+    "Aparência": "Cabelos e olhos cor de caramelo"
+   },
+   "paginas": [
+    188,
+    201
+   ]
+  },
+  {
+   "nome": "Pada-Merá",
+   "tipo": "personagem",
+   "aliases": [
+    "Cabeça-de-Bisão",
+    "Pada-Merá, Cabeça-de-Bisão"
+   ],
+   "resumo": "Líder da Tribo do Puma Ligeiro, com cerca de 2,10 m, forte, bondoso e brutal na defesa da tribo. Ganhou o nome ao decapitar um bisão enviado por Uli. Foi um dos líderes do cerco aos gigantes de gelo e se preocupa com as luzes nos limites do território dos gigantes.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Chefe da Tribo do Puma Ligeiro",
+    "Peso e altura": "2,10 m"
+   },
+   "paginas": [
+    189,
+    202
+   ]
+  },
+  {
+   "nome": "Grouchitam",
+   "tipo": "personagem",
+   "aliases": [
+    "Grouchitam, O Maldito",
+    "o Maldito"
+   ],
+   "resumo": "Rei do Clã dos Orcos do Vale, grande, feio, esverdeado com manchas amareladas, de armadura parcial de couro rígido; ganhou o trono ao romper o cerco dos Azuis cinco anos atrás e vencer o rei antigo, a quem devorou. Odeia os Azuis e tece uma vasta rede de intrigas e espionagem.",
+   "campos": {
+    "Raça": "Orco",
+    "Cargo": "Rei do Vale dos Orcos",
+    "Objetivos": "Destruir os Azuis; teria soltado prisioneiros para matar Quôim"
+   },
+   "paginas": [
+    197,
+    203
+   ]
+  },
+  {
+   "nome": "Grou-Buldur",
+   "tipo": "personagem",
+   "aliases": [
+    "Carga-de-Ossos"
+   ],
+   "resumo": "Líder tribal do Vale dos Orcos, de pele esverdeada com traços marrons, que odeia os Lazúlis e quer reunir orcos para atacar os caçadores do sul, esperando que a morte de Quôim fragmente os Azuis.",
+   "campos": {
+    "Raça": "Orco",
+    "Cargo": "Líder tribal do Vale dos Orcos"
+   },
+   "paginas": [
+    195,
+    203
+   ]
+  },
+  {
+   "nome": "Borgolam",
+   "tipo": "personagem",
+   "aliases": [
+    "Pança-de-Lama",
+    "Borgolam, Pança-de-Lama"
+   ],
+   "resumo": "Caçador Gigante do Gelo aposentado, que poupou o menino Olho-Feroz só para almoçá-lo, mas aceitou trocá-lo por carne de caça. A tribo passou a alimentá-lo e ele a protegê-la dos demônios do gelo, em contato amistoso raro com os Vermelhos.",
+   "campos": {
+    "Raça": "Gigante de Gelo",
+    "Cargo": "Caçador aposentado"
+   },
+   "paginas": [
+    198,
+    203
+   ]
+  },
+  {
+   "nome": "Olho-Feroz",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Menino Rúbeo salvo de um demônio-do-gelo por Borgolam, que quis comê-lo, mas acabou sendo resgatado pela família.",
+   "campos": {
+    "Raça": "Humano"
+   },
+   "paginas": [
+    198,
+    203
+   ]
+  },
+  {
+   "nome": "Mensageiro da Armadura de Gelo",
+   "tipo": "personagem",
+   "aliases": [
+    "homem de armadura de gelo"
+   ],
+   "resumo": "Homem misterioso de peles e armadura de gelo e grande espada azul que todo ano vem do fundo das Geleiras e segue para o norte sem voltar. Os Rúbeos o têm por mensageiro do Mal-Sobre-O-Gelo; os Lazúlis, por guerreiro da Ordem que cumpriu a missão e ganhou nova vida.",
+   "campos": {
+    "Rumores": "Identidade incerta"
+   },
+   "paginas": [
+    199,
+    201
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Orco do Vale",
+   "para": "Orco",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Orco do Vale",
+   "para": "Vale dos Orcos",
+   "tipo": "habita"
+  },
+  {
+   "de": "Vale dos Orcos",
+   "para": "Geleiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Orco do Vale",
+   "para": "Lazúli",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Lazúli",
+   "para": "Orco do Vale",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Grouchitam",
+   "para": "Orco do Vale",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Grouchitam",
+   "para": "Vale dos Orcos",
+   "tipo": "governa"
+  },
+  {
+   "de": "Grouchitam",
+   "para": "Orco do Vale",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Grou-Buldur",
+   "para": "Orco do Vale",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Grou-Buldur",
+   "para": "Lazúli",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Grouchitam",
+   "para": "Quôim",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Gigante de Gelo",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Gigante de Gelo",
+   "para": "Salões dos Gigantes",
+   "tipo": "habita"
+  },
+  {
+   "de": "Salões dos Gigantes",
+   "para": "Geleiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Gigante de Gelo",
+   "para": "Rúbeo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Gigante de Gelo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Rúbeo",
+   "para": "Guerra dos Rúbeos contra os Gigantes de Gelo",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Gigante de Gelo",
+   "para": "Guerra dos Rúbeos contra os Gigantes de Gelo",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Guerra dos Rúbeos contra os Gigantes de Gelo",
+   "para": "Geleiras",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Pada-Merá",
+   "para": "Guerra dos Rúbeos contra os Gigantes de Gelo",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Rebelião de Quôim",
+   "para": "Vale dos Orcos",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Quôim",
+   "para": "Rebelião de Quôim",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Iaêm",
+   "para": "Rebelião de Quôim",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Doú-Quiú",
+   "para": "Rebelião de Quôim",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Lazúli",
+   "para": "Rebelião de Quôim",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Quôim",
+   "para": "Lazúli",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Quôim",
+   "para": "Iaêm",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Quôim",
+   "para": "Quôlum",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Quôim",
+   "para": "Môcum",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Quôim",
+   "para": "Quôcheilim",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Quôim",
+   "para": "Lagarto do Gelo",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Quôim",
+   "para": "Maira Nil",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Quôlum",
+   "para": "Caçadores Azuis do Leste",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Môcum",
+   "para": "Caçadores Azuis do Oeste",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Doú-Quiú",
+   "para": "Caçadores Azuis do Norte",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Doú-Quiú",
+   "para": "Quôim",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Quôim",
+   "para": "Caçadores Azuis do Sul",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Quôcheilim",
+   "para": "Caçadores Azuis do Sul",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Elenar",
+   "para": "Ordem do Urso Glacial",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Elenar",
+   "para": "Mal-Sobre-O-Gelo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Elenar",
+   "para": "Lagarto do Gelo",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Elenar",
+   "para": "Ursar",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ordem do Urso Glacial",
+   "para": "Ursar",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem do Urso Glacial",
+   "para": "Mal-Sobre-O-Gelo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ordem do Urso Glacial",
+   "para": "Verme do Gelo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ordem do Urso Glacial",
+   "para": "Maira Nil",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Ursar",
+   "para": "Geleiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Garganta dos Reis",
+   "para": "Geleiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cidade de Gelo",
+   "para": "Grande Branco",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Bosque de Diamante",
+   "para": "Cidade de Gelo",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Mal-Sobre-O-Gelo",
+   "para": "Cidade de Gelo",
+   "tipo": "governa"
+  },
+  {
+   "de": "Seita dos Homens de Gelo",
+   "para": "Mal-Sobre-O-Gelo",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Seita dos Homens de Gelo",
+   "para": "Ordem do Urso Glacial",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Seita dos Homens de Gelo",
+   "para": "Grande Branco",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Diamante Glacial",
+   "para": "Grande Branco",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Anão",
+   "para": "Diamante Glacial",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Senhores das Profundezas",
+   "para": "Geleiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Senhores das Profundezas",
+   "para": "Orco do Vale",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Uli",
+   "para": "Tribo do Puma Ligeiro",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Uli",
+   "para": "Lagarto do Gelo",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Uli",
+   "para": "Feiticeira Rúbea",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Pada-Merá",
+   "para": "Tribo do Puma Ligeiro",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Pada-Merá",
+   "para": "Uli",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Borgolam",
+   "para": "Gigante de Gelo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Borgolam",
+   "para": "Olho-Feroz",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Olho-Feroz",
+   "para": "Rúbeo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Borgolam",
+   "para": "Demônio-da-Neve",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Mensageiro da Armadura de Gelo",
+   "para": "Geleiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mensageiro da Armadura de Gelo",
+   "para": "Mal-Sobre-O-Gelo",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Lazúli",
+   "para": "Ordem do Urso Glacial",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Leviatã",
+   "para": "Garganta dos Reis",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

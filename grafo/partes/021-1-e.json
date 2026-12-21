@@ -1,0 +1,635 @@
+{
+ "livro": "021",
+ "paginas": [
+  72,
+  89
+ ],
+ "entidades": [
+  {
+   "nome": "Vaca",
+   "tipo": "criatura",
+   "aliases": [
+    "Vacas"
+   ],
+   "resumo": "Animal doméstico sem nenhuma habilidade especial. Normalmente foge de combate, mas luta usando carga se estiver defendendo o filhote.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Grande",
+    "Habitat": "Planícies e planaltos",
+    "Estágio": "1",
+    "Energia física (EF)": "44",
+    "Energia heroica (EH)": "0",
+    "Defesa": "L0",
+    "Ataques": "Chifres",
+    "Técnicas de Combate": "Carga de Quadrúpede(3)",
+    "Atributos": "INT(i), AUR(0), CAR(1), FOR(2), FIS(2), AGI(0), PER(0)",
+    "Peso e altura": "441 kg, 1,3 a 1,7 m",
+    "Valores": "VB 20",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    72
+   ]
+  },
+  {
+   "nome": "Animais Gigantes",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Categoria do Livro de Criaturas (capítulo 6.2) com versões gigantes de insetos, aracnídeos, répteis e outros animais, além de monstros marinhos como o Kraken e criaturas dos mangues.",
+   "campos": {},
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Abelha Gigante",
+   "tipo": "criatura",
+   "aliases": [
+    "Abelhas Gigantes",
+    "Abelha Gigante Operária",
+    "Abelha Gigante Rainha"
+   ],
+   "resumo": "Inseto raro que vive em colmeias gigantes de 500 a 2.000 indivíduos (até 25 m de altura ou profundidade), de hierarquia rígida: operárias, zangões (só acasalam, e morrem depois) e a rainha, a Grande Mãe, que põe todos os ovos e lidera (em colônias com mais de 2000 pode haver mais de uma). Mede até 1,5 m, com ferrão farpado de cerca de 60 cm, levanta 300 vezes o próprio peso e tem corpo protegido por quitina. Não é agressiva, só ataca para defender a colmeia, e se uma abelha é atacada perto dela, a cada 10 rodadas surgem 1d10+2 indivíduos em socorro. O ferrão injeta veneno (resistência física contra força de ataque 9); quem passa sofre 2 de dano na EF e -3 colunas por 2 horas; quem falha fica paralisado por 2 rodadas, perde 5 de EF e sofre -4 colunas por 24 horas (-7 se houver mais de uma ferroada), com testes de RF a cada 4 horas contra FA 6 (perde 2 de EF por falha), neutralizáveis por Medicina Média, até Medicina Muito Difícil ou fim de 24 horas; livre dos sintomas em 2 a 4 dias. Ao ferroar a EF, o ferrão fica preso e a abelha morre cerca de 30 minutos depois.",
+   "campos": {
+    "Categoria": "Animais Gigantes",
+    "Organização": "Grupo Grande",
+    "Habitat": "Savanas, florestas tropicais, regiões litorâneas e regiões montanhosas (raramente planícies); fendas, buracos, encostas, cavernas e ruínas",
+    "Ataques": "Ferrão",
+    "Variantes": [
+     "Abelha Gigante Operária (Est 4, EF 10, EH 24, M2)",
+     "Abelha Gigante Rainha (ficha não legível na tabela)"
+    ],
+    "Habilidades": "Operária: Usar os Sentidos(8). Rainha: Usar os Sentidos(12)",
+    "Técnicas de Combate": "Operária: Carga Aérea(6), Esquiva(6). Rainha: Carga Aérea(7), Esquiva(7)",
+    "Atributos": "Operária INT(i) AUR(0) CAR(-1) FOR(4) FIS(1) AGI(2) PER(2); Rainha CAR(0) FOR(5) FIS(2) AGI(1) PER(3)",
+    "Peso e altura": "Operária 21 kg, 0,9 m, 1,5 m; Rainha 63 kg, 1,5 m, 3,5 m",
+    "Valores": "Operária: VB 35 voando",
+    "Pontos fortes": "Quitina, ferrão com veneno, visão no escuro e comunicação do enxame (sons, odores, acrobacias aéreas).",
+    "Pontos fracos": "Vulnerável a fogo: ataques de fogo causam 25% a mais de dano e a cera é inflamável, espalhando o fogo pela colmeia; a abelha morre ao ferroar a EF.",
+    "Tesouro": "Cera (1 kg a 2 m.o.), mel (1 litro a 3 m.o.; 300 ml restauram 20 de EH) e geleia real (1 litro até 5 m.o.).",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    74,
+    75
+   ]
+  },
+  {
+   "nome": "Geleia Real",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Produto mais nobre das abelhas gigantes; transforma uma larva comum em rainha. É usada em poções de cura, e uma lenda fala de um herbalista poderoso que a usava num elixir que aumentava permanentemente a inteligência.",
+   "campos": {
+    "Tipo": "Material alquímico e medicinal",
+    "Poderes": "Dose de 300 ml: em pessoa sadia, EF +5 e EH +15 por um dia; em pessoa ferida ou cansada, cura 5 de EF em uma hora ou até 30 de EH instantaneamente; em doente (causas naturais), permite novo teste de RF contra a doença com +2.",
+    "Valor": "Até 5 m.o. por litro; principais clientes: aventureiros, nobres e herbalistas."
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Aranha Gigante",
+   "tipo": "criatura",
+   "aliases": [
+    "Aranhas Gigantes"
+   ],
+   "resumo": "Versão gigante das aranhas, que não constrói teias: caçadora furtiva e veloz, vive em tocas camufladas em encostas e barrancos nas montanhas e junto a árvores na floresta (achá-las exige Usar os Sentidos). Seu veneno (Força de Ataque 7) paralisa em 6 rodadas se a vítima falha na RF; então nova resistência contra FA 1: com sucesso, paralisia por 1d10+1 horas; com falha, morte em 2d10 rodadas sem tratamento. Só se domestica por magia e luta até a morte; ataca e injeta o veneno com as quelíceras.",
+   "campos": {
+    "Categoria": "Animais Gigantes",
+    "Organização": "Solitário",
+    "Habitat": "Florestas fechadas ou tropicais e montanhas",
+    "Estágio": "4",
+    "Energia física (EF)": "16",
+    "Energia heroica (EH)": "56",
+    "Defesa": "L2",
+    "Ataques": "Picada",
+    "Habilidades": "Ações Furtivas(7)",
+    "Técnicas de Combate": "Ataque Oportuno(5), Bote(4)",
+    "Atributos": "INT(i), AUR(0), CAR(-2), FOR(4), FIS(0), AGI(2), PER(1)",
+    "Peso e altura": "64 kg, 2 a 3 m, largura 1 a 1,5 m",
+    "Valores": "L7 M5 P1, dano 24/19/14/9; RF 4, RM 4, Moral 3, VB 13",
+    "Pontos fortes": "Veneno paralisante e mortal; tocas camufladas."
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Blatária",
+   "tipo": "criatura",
+   "aliases": [
+    "Blatárias"
+   ],
+   "resumo": "Inseto carnívoro, uma enorme barata preta ou vermelho-escura, com três pares de pernas, duas asas cornificadas de 15 cm e um ferrão de cerca de 4,5 cm, das florestas densas e úmidas. Os ninhos, feitos pelas fêmeas sob grandes pedras, com túneis e montes de barro e detritos, abrigam ao menos 60 insetos; os machos formam grupos de 10 a 20 nas cascas de árvores altas e voam sobre as presas (surpresa parcial ou completa). Tem visão perfeita no escuro e antenas que funcionam como radar. O veneno natural (tipo I) é mortal para crianças, mas não para adultos: cada ferroada exige RF contra FA 4, e falhando surgem náusea (-1 ou -2 por teste fracassado), perda dos sentidos em duas rodadas (mais testes RF contra FA 2) e desmaio de 1 rodada, com febre e alucinações; o processo causa 8 de dano na EF (4 com Medicina Média). Depois a vítima tem manchas vermelhas, vômito e diarreia por um ou dois dias. Povos vizinhos usariam o veneno em flechas ou como alucinógeno destilado.",
+   "campos": {
+    "Categoria": "Animais Gigantes",
+    "Organização": "Grupo Médio ou Grande",
+    "Habitat": "Florestas tropicais",
+    "Estágio": "1",
+    "Energia física (EF)": "1",
+    "Energia heroica (EH)": "4",
+    "Defesa": "L3",
+    "Ataques": "Ferrão, Mordida",
+    "Habilidades": "Ações Furtivas(9), Acrobacias(11), Usar os Sentidos(16)",
+    "Técnicas de Combate": "Ataque Oportuno(3)",
+    "Atributos": "INT(i), AUR(0), CAR(-2), FOR(0), FIS(-1), AGI(3), PER(2)",
+    "Peso e altura": "1 kg, 8 m de largura e 15 m de comprimento (valores como impressos; provavelmente em cm)",
+    "Valores": "VB 2 andando e 18 voando",
+    "Nota": "As medidas de largura e comprimento (8 m e 15 m) não combinam com um inseto de 1 kg e asas de 15 cm; o texto impresso provavelmente erra a unidade. Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    76,
+    77
+   ]
+  },
+  {
+   "nome": "Caçador dos Mangues",
+   "tipo": "criatura",
+   "aliases": [
+    "Caçadores dos Mangues"
+   ],
+   "resumo": "Besta enorme que lembra o amálgama de uma aranha com um caranguejo: patas de tarântula, corpo de caranguejo (anda de lado), quatro pares de patas, duas grandes pinças-tenazes, carapaça espessa vermelho-terrosa, olho composto de visão 360 graus (não pode ser flanqueada), antenas como chicotes e boca com presas que trituram ossos e metal. A pinça agarra com 100% de dano na EH ou qualquer dano na EF (+25% de dano), exigindo RF contra FA 12, e a vítima é mordida; para escapar, Escapar (muito difícil) ou teste de força. O aguilhão injeta veneno Tipo III (RF contra FA 4) que paralisa a presa para ser devorada depois; o veneno não afeta a Fera dos Mangues, sua principal rival. Solitária, sente presas pela vibração do solo, é onívora e canibal em tempos de escassez, e pode duelar com a Fera dos Mangues por alimento. Vivípara, a fêmea gera 10 a 20 filhotes que, aos 20 dias, devoram a mãe. Os habitantes dos mangues apreciam sua carne (+2 EH) e usam o veneno em setas e lanças.",
+   "campos": {
+    "Categoria": "Animais Gigantes",
+    "Organização": "Solitário",
+    "Habitat": "Pântanos e mangues",
+    "Estágio": "9",
+    "Energia física (EF)": "66",
+    "Energia heroica (EH)": "180",
+    "Defesa": "P4",
+    "Ataques": "Cauda, Garras, Mordida, Patada",
+    "Habilidades": "Natação(11), Seguir Trilhas(7), Usar os Sentidos(6)",
+    "Técnicas de Combate": "Animosidade(12), Ataque Oportuno(10), Ataques múltiplos(2), Bote(9), Carga de Quadrúpede(12), Desviar(13), Esquiva(13), Imprevisibilidade(10), Intimidar(7), Prender(Muito Difícil)",
+    "Magias e poderes especiais": "Visão Noturna; sente a presença das presas pela vibração do solo.",
+    "Atributos": "INT(i), AUR(0), CAR(-2), FOR(2), FIS(3), AGI(4), PER(1)",
+    "Peso e altura": "1000 kg, 1,5 m",
+    "Valores": "VB 16 andando e 10 nadando (leitura provável)",
+    "Tesouro": "Carne saborosa (suco revigorante, +2 EH) e veneno do aguilhão para flechas e lanças.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    78,
+    79
+   ]
+  },
+  {
+   "nome": "Fera dos Mangues",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Criatura dos mangues, principal rival do Caçador dos Mangues, imune ao veneno dele; disputa alimento com ele em duelos impressionantes.",
+   "campos": {
+    "Categoria": "Monstros"
+   },
+   "paginas": [
+    79
+   ]
+  },
+  {
+   "nome": "Camaleão Gigante",
+   "tipo": "criatura",
+   "aliases": [
+    "Camaleões Gigantes"
+   ],
+   "resumo": "Réptil dos oásis que se camufla no ambiente (pele de queratina que fica verde ao sol e marrom na sombra; detectá-lo exige Observar Difícil), com olhos direcionais, visão apurada, capaz de prender a respiração por uma hora e ficar imóvel por horas. A língua pegajosa e pontiaguda alcança 10 m: se causa 100% na EH ou dano direto na EF, a vítima faz Acrobacia Média ou é enrolada e levada à boca, e a mordida ganha +10. Apesar do poder, é pacífico e come insetos, animais pequenos e folhas, só atacando por escassez ou se incomodado, ajudando a manter o equilíbrio dos oásis.",
+   "campos": {
+    "Categoria": "Animais Gigantes",
+    "Organização": "Solitário",
+    "Habitat": "Oásis na região do Império; florestas em outras regiões",
+    "Estágio": "8",
+    "Energia física (EF)": "144",
+    "Energia heroica (EH)": "136",
+    "Defesa": "M3",
+    "Ataques": "Cauda, Garras, Língua, Mordida",
+    "Habilidades": "Ações Furtivas(10), Natação(14), Usar os Sentidos(15)",
+    "Técnicas de Combate": "Ataque Oportuno(13), Prender(Médio)",
+    "Magias e poderes especiais": "Camuflagem natural: difícil de notar em teste de Observar.",
+    "Atributos": "INT(i), AUR(0), CAR(0), FOR(2), FIS(3), AGI(3), PER(5)",
+    "Peso e altura": "5000 kg, 1,4 a 1,6 m, 6 a 8 m de comprimento",
+    "Valores": "VB 20 (leitura provável)",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Centopeia Gigante",
+   "tipo": "criatura",
+   "aliases": [
+    "Centopeias Gigantes"
+   ],
+   "resumo": "Criatura gigantesca de cerca de 2 m de altura e 8 m de comprimento, marrom, carnívora, que vive solitária em desertos (aviso do Povo do Deserto: 'cuidado onde pisa'). Escava e ataca por baixo com uma mordida poderosa (ataque de surpresa, evitável com Escutar Difícil), usa duas presas de 1,5 m ao lado da boca e outras na cauda, e dispara uma saliva grudenta (uma vez por minuto, 4 m): 100% na EH impõe -4 em combate por 10 rodadas; 100% na EF envolve totalmente a vítima por 10 rodadas (sem EH), que se livra com Força (Muito Difícil) ou Escapar (Difícil); aliados cortam a casca em 1 a 4 rodadas conforme a arma (esmagamento é mais eficaz). Com metade da EF perdida, emite ruído ensurdecedor (efeito da magia Ruído 7) e foge. Fêmeas em período fértil exalam fedor por 5 km que atrai os machos, que brigam; põem 3 a 5 larvas enterradas na areia em casca de saliva que as alimenta por 6 meses. As jovens andam em bandos de até 5, concentram-se no mais fraco e emitem Ruído 3 por 15 segundos.",
+   "campos": {
+    "Categoria": "Animais Gigantes",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Deserto",
+    "Ataques": "Mordida, Presa, Saliva",
+    "Variantes": [
+     "Centopeia Gigante Filhote (Est 5, EF 60, EH 40, M2)",
+     "Centopeia Gigante Adulta (Est 9, EF 169, EH 144, M3)"
+    ],
+    "Habilidades": "Filhote: Ações Furtivas(9). Adulta: Ações Furtivas(15)",
+    "Técnicas de Combate": "Filhote: Ataque Oportuno(7). Adulta: Ataque Oportuno(12)",
+    "Magias e poderes especiais": "Ruído 3 (filhote); Ruído 7 (adulta); saliva grudenta.",
+    "Atributos": "Filhote INT(i) AUR(-1) CAR(-1) FOR(2) FIS(1) AGI(2) PER(2); Adulta AUR(0) FOR(4) FIS(2) AGI(3) PER(3)",
+    "Peso e altura": "Filhote 880 kg, 1,3 m, 4 m; Adulta 7000 kg, 2 m, 8 m",
+    "Valores": "VB 20 arrastando e 15 cavando (leitura provável)",
+    "Tesouro": "Carne apreciada (até 1 m.p. o quilo; 40% da massa), carapaça de quitina (8 m.p. a 3 m.o.; armadura M3) e presas (arcos, adagas, acessórios do povo do deserto).",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    81,
+    82
+   ]
+  },
+  {
+   "nome": "Povo do Deserto",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Povo que vive em desertos e usa as presas da Centopeia Gigante para fabricar arcos, adagas e acessórios; é dele o aviso 'cuidado onde pisa'.",
+   "campos": {},
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Escaravelho Rinoceronte",
+   "tipo": "criatura",
+   "aliases": [
+    "Escaravelhos Rinocerontes",
+    "Inseto-Rinoceronte"
+   ],
+   "resumo": "Enorme inseto de três pares de patas e pesada carapaça metálico-brilhante, que habita cavernas em bases de montanhas e florestas densas, sobretudo no sul de Tagmar: Terras Selvagens, Montanhas Morânicas e Florestas de Siltam. Come matéria orgânica em decomposição ou, na falta, qualquer coisa. Belicoso, territorialista, vive com ao menos outro de sua espécie (em geral grupos de 3 a 4 adultos) e vive de 20 a 25 anos. Ataca em carga com o chifre de 1,5 m e morde; só foge se ficar com 10 ou menos de EF (adulto) ou 8 ou menos (jovem). Os ninhos são quase só de fêmeas, que põem 10 a 12 ovos a cada seis anos e meio. A carapaça colorida vale até 10 m.o. (metade se de fêmea ou jovem) e serve de ornamento nobre, armaduras e escudos. Boatos dizem que tribos bárbaras da Cadeia Morânica roubam ovos para criar montarias de guerra ou animais de carga.",
+   "campos": {
+    "Categoria": "Animais Gigantes",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Florestas e montanhas; Terras Selvagens",
+    "Ataques": "Chifre, Mordida",
+    "Variantes": [
+     "Jovem (Est 3, EF 24, EH 21, M1)",
+     "Fêmea (Est 6, EF 46, EH 54, M2)",
+     "Macho (Est 7, EF 43, EH 63, P3)"
+    ],
+    "Técnicas de Combate": "Jovem: Carga de Quadrúpede(3). Fêmea: (8). Macho: (9)",
+    "Atributos": "Jovem INT(i) AUR(0) CAR(2) FOR(3) FIS(0) AGI(1) PER(2); Fêmea FOR(5) FIS(2) AGI(2) PER(2); Macho FOR(6) FIS(2) AGI(2) PER(2)",
+    "Peso e altura": "Jovem 150 kg; Fêmea 500 kg, 1,9 a 2,2 m de comprimento; Macho 425 kg, 1,7 a 2 m",
+    "Pontos fracos": "Fêmea protegendo ninhada luta com leve dificuldade a mais; macho protegendo fêmea gestante ganha +2 em testes.",
+    "Tesouro": "Carapaça (até 10 m.o.).",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    83,
+    84
+   ]
+  },
+  {
+   "nome": "Escorpião Gigante",
+   "tipo": "criatura",
+   "aliases": [
+    "Escorpiões Gigantes",
+    "Escorpião Gigante Preto",
+    "Escorpião Gigante Vermelho"
+   ],
+   "resumo": "Escorpião dezenas de vezes maior que o comum, raro e muito temido pelo veneno, de hábitos noturnos e territorialista; a melhor defesa é evitar seus domínios. Há duas espécies. O Escorpião Gigante Preto vive em cavernas, buracos, ruínas e florestas, é ágil e tem garras fortes; o veneno da cauda (FA 7) paralisa em 3 rodadas se a RF falha, e sem tratamento mata em 5 dias mesmo para quem passou. O Escorpião Gigante Vermelho vive em florestas densas e mangues, é um pouco menor e tem garras mais fracas, mas o veneno é bem mais potente (FA 9, paralisia imediata se falha; senão 5 rodadas; morte certa em 48 horas sem tratamento). As garras agarram com 100% na EH ou dano na EF e dão Ataque Oportuno aos demais golpes; escapar exige teste de força ou Escapar Médio (Fácil contra o Vermelho).",
+   "campos": {
+    "Categoria": "Animais Gigantes",
+    "Organização": "Solitário",
+    "Habitat": "Florestas densas, mangues, cavernas e ruínas",
+    "Ataques": "Garras, Picada",
+    "Variantes": [
+     "Escorpião Gigante Vermelho (Est 4, EF 24, EH 64, P2)",
+     "Escorpião Gigante Preto (Est 5, EF 28, EH 80, P2)"
+    ],
+    "Habilidades": "Vermelho: Ações Furtivas(6), Usar os Sentidos(4). Preto: Ações Furtivas(5), Usar os Sentidos(4)",
+    "Técnicas de Combate": "Vermelho: Ataque Oportuno(6), Prender(médio). Preto: Ataques múltiplos(5), Prender(médio)",
+    "Atributos": "Vermelho INT(i) AUR(0) CAR(-2) FOR(1) FIS(2) AGI(2) PER(2); Preto CAR(-1)",
+    "Peso e altura": "Vermelho 130 kg; Preto 180 kg",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    84,
+    85
+   ]
+  },
+  {
+   "nome": "Gorila Gigante",
+   "tipo": "criatura",
+   "aliases": [
+    "Gorilas Gigantes",
+    "Gorila Gigante Ancião"
+   ],
+   "resumo": "Gorila que chega a ser duas vezes maior que os primos, muito forte e furioso, diferente no comportamento social e na dieta. Tende a ser solitário na velhice, quando é perigoso, irritadiço e mata até fêmeas e filhotes da própria espécie; adquire uma mancha cinza (branca nos muito velhos) nas costas. É onívoro e prefere animais pequenos, mas pode atacar humanos e predadores. Forma grupos menores e mais isolados e está entre os Animais Selvagens mais terríveis do Mundo Conhecido.",
+   "campos": {
+    "Categoria": "Animais Gigantes",
+    "Organização": "Grupo Médio",
+    "Habitat": "Florestas tropicais e temperadas",
+    "Estágio": "9",
+    "Energia física (EF)": "68",
+    "Energia heroica (EH)": "108",
+    "Defesa": "M3",
+    "Ataques": "Mordida, Punhos",
+    "Variantes": [
+     "Gorila Gigante Ancião (Est 9, EF 68, EH 108, M3; FOR 8, Escalar Superfícies(16), INT irracional)"
+    ],
+    "Habilidades": "Acrobacias(9), Escalar Superfícies(15), Seguir Trilhas(10)",
+    "Técnicas de Combate": "Animosidade(14), Carga de Quadrúpede(14), Esquiva(12), Fúria(11), Imprevisibilidade(11)",
+    "Atributos": "INT(1), AUR(0), CAR(0), FOR(7), FIS(5), AGI(3), PER(2)",
+    "Peso e altura": "1000 kg, 5 m (ancião 4 m)",
+    "Valores": "VB 25",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    86
+   ]
+  },
+  {
+   "nome": "Kraken",
+   "tipo": "criatura",
+   "aliases": [
+    "Krakens"
+   ],
+   "resumo": "Monstruoso cefalópode de corpo cônico flexível como o das lulas, boca de dentes córneos cercada por cerca de 10 tentáculos com ventosas, roxo-azulado e capaz de mudar de cor. Solitário e voraz, vive nas profundezas dos oceanos e raramente sobe à superfície. Pode lançar tinta uma vez por dia (cegueira, -1 nas ações por 10 rodadas). Quando afunda, cria um empuxo que arrasta tudo na superfície: criaturas de até 1 tonelada a até 50 m devem passar em Natação (difícil). Ataca com até seis chicotadas simultâneas; ao ferir a EF, o tentáculo agarra e esmaga (8 de dano direto na EF por rodada; escapar exige Escapar muito difícil). Ataca navios inteiros; as maiores criaturas dos oceanos o temem. Os mares em torno dos Recifes de Gandara são conhecidos por seus ataques e navegantes ao norte e leste de Tagmar vigiam a fauna marinha para fugir. Ganis é orgulhosa de tê-lo criado; estátuas dela em cidades costeiras mostram krakens enroscados em suas pernas. Acumula tesouros por acaso, em meio aos destroços.",
+   "campos": {
+    "Categoria": "Animais Gigantes",
+    "Organização": "Solitário",
+    "Habitat": "Oceanos profundos (raramente vem à superfície)",
+    "Estágio": "26",
+    "Energia física (EF)": "132",
+    "Energia heroica (EH)": "598",
+    "Defesa": "L2",
+    "Ataques": "Tentáculos",
+    "Técnicas de Combate": "Ataques múltiplos(6), Prender(muito difícil)",
+    "Atributos": "INT(i), AUR(0), CAR(1), FOR(6), FIS(6), AGI(2), PER(1)",
+    "Peso e altura": "4000 kg, 45 m",
+    "Valores": "VB 50 nadando; RF 32?, RM 26? (tabela ilegível)",
+    "Pontos fortes": "Seis ataques simultâneos, camuflagem, tinta, empuxo.",
+    "Tesouro": "Tesouros de naufrágios acumulados nas áreas de ataque.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    87
+   ]
+  },
+  {
+   "nome": "Lagarto Gigante",
+   "tipo": "criatura",
+   "aliases": [
+    "Lagartos Gigantes"
+   ],
+   "resumo": "Réptil de grossas escamas amareladas ou amarronzadas, encontrado no deserto de Blirga, região dos nômades Corenians, com corpo alongado, três pares de patas e cabeça com par de chifres que não ajudam no combate (ataca com mordida devastadora). Dificilmente ataca viajantes; as tribos Corenians o consideram sagrado, uma bênção dos Deuses, e atacam quem o agride. É incrivelmente resistente a magias (fogo e raios parecem não afetá-lo) e, se capturado com menos de três meses, pode ser domesticado, e em menos de cinco anos vira um combatente poderoso. De tempos em tempos um se torna agressivo e é sacrificado pelos guerreiros em grupo, como teste. Ergue-se nas patas traseiras e cauda para atacar com as outras quatro: dois alvos na mesma rodada, ou +10 colunas e +6 de dano contra um só.",
+   "campos": {
+    "Categoria": "Animais Gigantes",
+    "Organização": "Solitário",
+    "Habitat": "Desertos",
+    "Estágio": "7",
+    "Energia física (EF)": "155",
+    "Energia heroica (EH)": "119",
+    "Defesa": "M3",
+    "Ataques": "Garras, Mordida",
+    "Habilidades": "Ações Furtivas(10), Usar os Sentidos(15)",
+    "Técnicas de Combate": "Ataque Oportuno(10), Esquiva(10), Imprevisibilidade(10)",
+    "Atributos": "INT(i), AUR(0), CAR(0), FOR(3), FIS(3), AGI(3), PER(3)",
+    "Peso e altura": "5852 kg, 2 m, 6 m de comprimento",
+    "Valores": "VB 25",
+    "Pontos fortes": "Muito resistente a magias, mesmo fogo e raios.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    88
+   ]
+  },
+  {
+   "nome": "Lepidóptera Gigante",
+   "tipo": "criatura",
+   "aliases": [
+    "Lepidópteras Gigantes"
+   ],
+   "resumo": "Inseto noturno parecido com enorme mariposa, de bosques, florestas e árvores dos mangues. Parasita árvores (um galho murcha; com mais de um inseto a árvore morre em duas semanas) e também ataca animais e pessoas para se alimentar de sangue, podendo absorver o karma de seres místicos, profanos ou sagrados. Solta uma vez por dia um pó das asas cujo efeito varia conforme a variação, e o tubo sugador atravessa as árvores mais antigas e as couraças mais grossas. Quando uma fêmea drena parte do cérebro de um ser e deposita ovos nele, as larvas se alimentam do corpo e, na metamorfose, tecem seda colorida; a lepidóptera que surge é mais poderosa: Escarlate (de criatura sem Karma), Azul (Karma místico), Dourada (Karma sagrado) ou Sombria (Karma profano ou infernal). Cores vivas só aparecem quando está desperta e bem alimentada. Marinheiros dizem que foi importada das Ilhas Independentes por comerciantes de seda. Rastreadores e sacerdotes de Maira cuidam das áreas onde vive; há prêmios por exemplares vivos e rumores de tentativas de domesticá-las para extrair o pó.",
+   "campos": {
+    "Categoria": "Animais Gigantes",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Ilhas Independentes, bosques, florestas e mangues",
+    "Ataques": "Tubo sugador (sangue)",
+    "Variantes": [
+     "Comum",
+     "Escarlate",
+     "Azul",
+     "Dourada",
+     "Sombria"
+    ],
+    "Habilidades": "Comum: Ações Furtivas(10), Usar os Sentidos(4). Escarlate: (11), (5). Azul, Dourada e Sombria: (12), (6)",
+    "Técnicas de Combate": "Comum: Carga Aérea(4), Esquiva(4). Escarlate: (5), (5). Azul, Dourada, Sombria: (6), (6)",
+    "Magias e poderes especiais": "Comum: Pó Sonífero (efeito de Sono 7, 1 vez por dia, raio de 5 m); Ver no escuro; Camuflagem 1, 3 vezes por dia. Escarlate: Pó Venenoso (Peçonha 5). Azul: Pó Alucinante (Alucinação 7). Dourada e Sombria: o texto da fatia termina antes de listar seus poderes.",
+    "Tesouro": "Seda de cada casulo; pó para uso comercial.",
+    "Nota": "O trecho desta fatia termina no meio do verbete; a tabela de estatísticas e os poderes das variações Dourada e Sombria não aparecem."
+   },
+   "paginas": [
+    88,
+    89
+   ]
+  },
+  {
+   "nome": "Montanhas Morânicas",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Montanhas do sul de Tagmar (Cadeia Morânica), onde há grande concentração de escaravelhos-rinoceronte e tribos bárbaras que caçariam seus ovos.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Florestas de Siltam",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Florestas do sul de Tagmar onde se concentram escaravelhos-rinoceronte.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Recifes de Gandara",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Recifes nos mares ao norte e leste de Tagmar, conhecidos pelos constantes ataques de krakens.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Ganis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa que nutre orgulho especial por ter criado os Krakens; estátuas dela em cidades costeiras mostram krakens enroscados em suas pernas.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Corenians",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Nômades do deserto de Blirga que consideram sagrados os Lagartos Gigantes e atacam quem os agride.",
+   "campos": {},
+   "paginas": []
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Vaca",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Abelha Gigante",
+   "para": "Animais Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Abelha Gigante",
+   "para": "Geleia Real",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Aranha Gigante",
+   "para": "Animais Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Blatária",
+   "para": "Animais Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Caçador dos Mangues",
+   "para": "Animais Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Caçador dos Mangues",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Caçador dos Mangues",
+   "para": "Fera dos Mangues",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Fera dos Mangues",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Camaleão Gigante",
+   "para": "Animais Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Camaleão Gigante",
+   "para": "Império",
+   "tipo": "habita"
+  },
+  {
+   "de": "Centopeia Gigante",
+   "para": "Animais Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Centopeia Gigante",
+   "para": "Povo do Deserto",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Escaravelho Rinoceronte",
+   "para": "Animais Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Escaravelho Rinoceronte",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Escaravelho Rinoceronte",
+   "para": "Montanhas Morânicas",
+   "tipo": "habita"
+  },
+  {
+   "de": "Escaravelho Rinoceronte",
+   "para": "Florestas de Siltam",
+   "tipo": "habita"
+  },
+  {
+   "de": "Escorpião Gigante",
+   "para": "Animais Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Gorila Gigante",
+   "para": "Animais Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Gorila Gigante",
+   "para": "Gorila",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Kraken",
+   "para": "Animais Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Kraken",
+   "para": "Recifes de Gandara",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ganis",
+   "para": "Kraken",
+   "tipo": "criou"
+  },
+  {
+   "de": "Lagarto Gigante",
+   "para": "Animais Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Lagarto Gigante",
+   "para": "Deserto de Blirga",
+   "tipo": "habita"
+  },
+  {
+   "de": "Lagarto Gigante",
+   "para": "Corenians",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lepidóptera Gigante",
+   "para": "Animais Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Lepidóptera Gigante",
+   "para": "Ilhas Independentes",
+   "tipo": "habita"
+  },
+  {
+   "de": "Lepidóptera Gigante",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Lepidóptera Gigante",
+   "para": "Maira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Montanhas Morânicas",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Corenians",
+   "para": "Deserto de Blirga",
+   "tipo": "habita"
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+  "livro": "032",
+  "paginas": [1, 38],
+  "entidades": [
+    {
+      "nome": "Arado de Sevides",
+      "tipo": "item",
+      "aliases": ["Arado Sagrado", "Arado de Ouro", "arado sagrado da cidade"],
+      "resumo": "Arado de ferro com cabo de madeira, aparentemente comum, guardado numa construção de palha na praça de Tória e venerado por peregrinos. Segundo a lenda, foi dado por Sevides a Maramar com poderes e uma maldição contra quem o roubasse; quando bandidos o tomaram, a maldição os matou e ele voltou à cidade.",
+      "campos": {
+        "Tipo": "Artefato religioso",
+        "Poderes": "Mágico, com 'muitos poderes' não detalhados; maldição fatal sobre quem o roubar",
+        "Onde está": "Em Tória, o exibido é uma réplica; o verdadeiro está no templo de Antredom da Cabana da Mina, sobre o pentagrama",
+        "Maldições": "Mata quem o toma à traição, segundo a lenda",
+        "Segredo": "A luz púrpura em volta do arado é da magia de oferenda a Antredom e some quando Zoster deixa o templo. A cerimônia de oferenda a Sevides precisa ser feita com o arado em até 3 dias, ou a ira divina cai sobre Tória."
+      },
+      "paginas": [6, 11, 25]
+    },
+    {
+      "nome": "Aristarco",
+      "tipo": "item",
+      "aliases": ["A Espada Aristarco"],
+      "resumo": "Espada mágica consciente +1, forjada com aço místico do Vulcão Forja, com runas que lhe dão poderes. Brilha tenuemente e foi encontrada em perfeito estado nas mãos de um esqueleto em um salão da caverna de Mildor.",
+      "campos": {
+        "Tipo": "Espada mágica +1 consciente",
+        "Poderes": "Evoca Resistência 2 duas vezes ao dia (Resistência 9 contra Etron); pode evocar sozinha para proteger o portador",
+        "Requisitos": "Quem empunha faz Resistência Mágica (força de ataque 13); falha = transe de 1 minuto em que a espada conta sua história; sucesso = choque elétrico e larga a espada. Depois segunda resistência (força 10)",
+        "Maldições": "Quem falhar na segunda resistência não pode se livrar da espada até destruir o inimigo do criador, o mago Cardigam, e não revela a ninguém a história da espada",
+        "História": "Forjada em Plana por um ferreiro devoto de Blator e um mago devoto de Cruine contra Cardigam; entregue ao guerreiro Blaster, que vivia em Calco. A missão será cumprida em 'A Ilha dos Corvos'.",
+        "Onde está": "Segundo salão da Caverna dos Morcegos",
+        "Segredo": "Foi o último dono da espada que morreu com o irmão envenenado pelas aranhas."
+      },
+      "paginas": [18, 19, 20, 31]
+    },
+    {
+      "nome": "Amuleto Elemental de Krogus",
+      "tipo": "item",
+      "aliases": ["Amuleto de Krogus"],
+      "resumo": "Amuleto feito pelo mago elemental Krogus com ajuda de Parom, depois escondido por Parom e achado por acaso por Zoster. Protege contra frio, calor e ataques elementais.",
+      "campos": {
+        "Tipo": "Amuleto",
+        "Poderes": "Reduz em 20 pontos o dano de ataques elementais (Bola de Fogo, Raio Elétrico, Dardos de Gelo, Meteoros, Aeroataque); evoca Armadura Elemental 6, 3 vezes ao dia; conta como Focus +1",
+        "Onde está": "No pescoço de Zoster Nospell",
+        "História": "Parom o enterrou longe porque Krogus cultuava Palier."
+      },
+      "paginas": [25, 31]
+    },
+    {
+      "nome": "Beijo de Sevides",
+      "tipo": "item",
+      "aliases": ["Geodesus Medicinalis", "sumo mágico"],
+      "resumo": "Remédio milagroso feito pelo sumo do vegetal sagrado Geodesus Medicinalis, cultivado só pela seita Geofilus, que cura 10 pontos de EF em 10 minutos.",
+      "campos": {
+        "Tipo": "Poção medicinal",
+        "Poderes": "Cura 10 pontos de EF em 10 minutos",
+        "Onde está": "Um frasco está no baú de Zoster (área 15), roubado de Solonius",
+        "Nota": "O livro liga o 'Beijo de Sevides' à introdução, que só descreve o sumo do Geodesus Medicinalis; a identificação é provável, não explícita."
+      },
+      "paginas": [6, 26]
+    },
+    {
+      "nome": "Aranha Gigante",
+      "tipo": "criatura",
+      "aliases": ["Aranhas Gigantes"],
+      "resumo": "Aranha grande de picada venenosa que vive na Caverna dos Morcegos. Duas atacam o grupo, uma vinda do teto e outra de um buraco no fundo.",
+      "campos": {
+        "Categoria": "Aranhas",
+        "Estágio": "4",
+        "Habitat": "Cavernas",
+        "Ataques": "Picada (veneno; Mildor tem antídoto)",
+        "Defesa": "L2",
+        "EF": "16",
+        "Tesouro": "Teia que vale 1 m.o. (Negociação Médio)",
+        "Nota": "A ficha está embaralhada no PDF; Estágio, Defesa e EF foram associados pela ordem dos valores."
+      },
+      "paginas": [18, 33]
+    },
+    {
+      "nome": "Mastim Infernal",
+      "tipo": "criatura",
+      "aliases": [],
+      "resumo": "Cão monstruoso que vive no fosso camuflado do corredor da Cabana da Mina e ataca quem cai nele. Morde e solta hálito flamejante.",
+      "campos": {
+        "Categoria": "Cães",
+        "Estágio": "3",
+        "Habitat": "Fosso na área 12",
+        "Ataques": "Hálito Flamejante, Mordida",
+        "Defesa": "L2",
+        "EF": "15",
+        "EH": "24",
+        "Nota": "Valores associados pela ordem na ficha embaralhada."
+      },
+      "paginas": [24, 33]
+    },
+    {
+      "nome": "Zumbi Consciente",
+      "tipo": "criatura",
+      "aliases": ["Zumbi"],
+      "resumo": "Morto-vivo criado numa experiência de Zoster que mantém consciência. Fica na cela da área 20 e ataca em cólera quem entra, pegando-o de surpresa.",
+      "campos": {
+        "Categoria": "Mortos-Vivos",
+        "Estágio": "4",
+        "Habitat": "Cela 20 da Cabana da Mina",
+        "Ataques": "Mordida",
+        "Defesa": "L1",
+        "EF": "18",
+        "EH": "32",
+        "Nota": "Valores associados pela ordem na ficha embaralhada."
+      },
+      "paginas": [27, 33]
+    },
+    {
+      "nome": "Cão Comum",
+      "tipo": "criatura",
+      "aliases": ["cachorro"],
+      "resumo": "Cão de guarda solto sobre os invasores na clareira da Cabana da Mina pelos guardas da porta.",
+      "campos": {
+        "Categoria": "Cães",
+        "Estágio": "1",
+        "Ataques": "Mordida",
+        "Defesa": "L2",
+        "EF": "8"
+      },
+      "paginas": [21, 33]
+    },
+    {
+      "nome": "Plantor",
+      "tipo": "criatura",
+      "aliases": ["Plantores", "Plantor Soldado", "Plantor Líder", "espíritos da natureza"],
+      "resumo": "Espíritos da natureza que servem Mildor. Quatro (3 Soldados e 1 Líder) ficam escondidos na mata em volta da cabana do eremita e só são percebidos com magia.",
+      "campos": {
+        "Categoria": "Espíritos da natureza",
+        "Variantes": ["Plantor Soldado (3)", "Plantor Líder (1)"],
+        "Habitat": "Mata em volta da Cabana de Mildor",
+        "Nota": "O livro deixa as estatísticas a cargo do Mestre."
+      },
+      "paginas": [17]
+    },
+    {
+      "nome": "Cultista de Antredom",
+      "tipo": "criatura",
+      "aliases": ["Cultistas", "cultista"],
+      "resumo": "Seguidor da seita de Zoster, em batina humilde, que luta com cajado ou desarmado. Número médio de 2 no templo, mais 1 por jogador.",
+      "campos": {
+        "Categoria": "PdM",
+        "Estágio": "2",
+        "Ataques": "Cajado, Combate Desarmado",
+        "Defesa": "L0",
+        "EF": "13",
+        "Nota": "Ficha embaralhada no PDF; valores associados pela ordem."
+      },
+      "paginas": [24, 33]
+    },
+    {
+      "nome": "Guardas e Sentinelas da Cabana da Mina",
+      "tipo": "criatura",
+      "aliases": ["Guardas", "Sentinelas", "Tenente da guarda"],
+      "resumo": "3 guardas (lança de guarda, estágio 2, EF 36), 2 sentinelas arqueiros nas guaritas (Arco de Guerra e espada, EF 42) e um tenente da guarda (estágio 3, EF 43, Espada de Mão e Meia) que defendem a cabana de Zoster. Nenhum revela segredos.",
+      "campos": {
+        "Categoria": "PdM",
+        "Defesa": "Guardas L5(L2); sentinelas M4(M1); tenente M4(M2)",
+        "Nota": "A ficha na p. 33 traz também soldados e arqueiros da milícia de Tória (estágio 2, L5(L2), EF 40/36); a associação dos valores é aproximada."
+      },
+      "paginas": [21, 22, 33]
+    },
+    {
+      "nome": "Humano",
+      "tipo": "raca",
+      "aliases": ["Humanos"],
+      "resumo": "Raça de Solonius, Augustus, Mildor, Zoster e da maioria dos PdMs da aventura.",
+      "campos": {},
+      "paginas": [28, 34]
+    },
+    {
+      "nome": "Anão",
+      "tipo": "raca",
+      "aliases": ["Anões"],
+      "resumo": "Raça de Imiril Pégrande, de família de anões mineiros de Acordo.",
+      "campos": {},
+      "paginas": [29]
+    },
+    {
+      "nome": "Elfo",
+      "tipo": "raca",
+      "aliases": ["Elfos"],
+      "resumo": "Raça do bardo Raffestin.",
+      "campos": {},
+      "paginas": [9]
+    },
+    {
+      "nome": "Pequenino",
+      "tipo": "raca",
+      "aliases": ["Pequeninos"],
+      "resumo": "Raça da família de Marana que criou Solonius Primus.",
+      "campos": {},
+      "paginas": [29]
+    },
+    {
+      "nome": "Meio-elfo",
+      "tipo": "raca",
+      "aliases": ["Meio-elfos"],
+      "resumo": "Raça que, com humanos, compôs a colônia fundada por Mildor na Floresta de Aberdin.",
+      "campos": {},
+      "paginas": [29]
+    },
+    {
+      "nome": "Orco",
+      "tipo": "raca",
+      "aliases": ["Orcos"],
+      "resumo": "Raça que fala o dialeto Khurng, conhecido por Solonius.",
+      "campos": {
+        "Língua": "Khurng"
+      },
+      "paginas": [28]
+    },
+    {
+      "nome": "Roxi",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Jogo de dados muito comum em Calco: até 4 jogadores contra a banca tentam somar 20 pontos com d20 sucessivos, sem estourar.",
+      "campos": {
+        "Como funciona": "Cada jogador aposta de 1 a 10 m.c. antes da rodada; lança um d20 coberto e depois pode desistir, ficar, lançar mais um dado aberto ou abrir o primeiro e lançar coberto. Aumenta a aposta (1 a 10 m.c.) antes do 2º dado. Valores acima de 9 contam só a unidade. A banca lança depois; vence quem tem mais pontos que a banca, empate vai à banca, mais de 20 'estoura' e paga o dobro.",
+        "Trapaça": "Jogatina (Médio); com meio escuso, relança um dado",
+        "Pontos de Experiência": "Entrar no jogo 1; sair ganhando 2; trapacear com sucesso +1"
+      },
+      "paginas": [8, 9, 10]
+    },
+    {
+      "nome": "Amizade",
+      "tipo": "magia",
+      "aliases": [],
+      "resumo": "Magia que Mildor lança sobre o líder ou o mais exaltado do grupo para acalmá-lo.",
+      "campos": {
+        "Níveis": "10 (10 pontos de Karma na primeira vez, 12 na segunda)"
+      },
+      "paginas": [16, 18]
+    },
+    {
+      "nome": "Resistência",
+      "tipo": "magia",
+      "aliases": ["Resistência 2"],
+      "resumo": "Magia evocada pela espada Aristarco, duas vezes ao dia.",
+      "campos": {},
+      "paginas": [20, 31]
+    },
+    {
+      "nome": "Armadura Elemental",
+      "tipo": "magia",
+      "aliases": ["Armadura Elemental 6"],
+      "resumo": "Magia evocada pelo Amuleto Elemental de Krogus, que reduz em 20 pontos o dano de ataques elementais.",
+      "campos": {},
+      "paginas": [31]
+    },
+    {
+      "nome": "Escuridão",
+      "tipo": "magia",
+      "aliases": ["Escuridão (4)"],
+      "resumo": "Magia usada por Zoster para fugir quando percebe a derrota.",
+      "campos": {},
+      "paginas": [25, 36]
+    },
+    {
+      "nome": "Malês",
+      "tipo": "conceito",
+      "aliases": [],
+      "resumo": "Língua em que Solonius é fluente.",
+      "campos": {},
+      "paginas": [28]
+    },
+    {
+      "nome": "Lanta",
+      "tipo": "conceito",
+      "aliases": [],
+      "resumo": "Língua em que Solonius é fluente.",
+      "campos": {},
+      "paginas": [28]
+    },
+    {
+      "nome": "Khurng",
+      "tipo": "conceito",
+      "aliases": [],
+      "resumo": "Dialeto usado pelos orcos de Tagmar; Solonius fala alguma coisa.",
+      "campos": {},
+      "paginas": [28]
+    },
+    {
+      "nome": "Voz de Pedra",
+      "tipo": "conceito",
+      "aliases": [],
+      "resumo": "Língua que Solonius aprendeu em conversas com Imiril Pégrande.",
+      "campos": {},
+      "paginas": [28]
+    }
+  ],
+  "relacoes": [
+    { "de": "Arado de Sevides", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Arado de Sevides", "para": "Sevides", "tipo": "pertence_a" },
+    { "de": "Arado de Sevides", "para": "Tória", "tipo": "pertence_a" },
+    { "de": "Arado de Sevides", "para": "Templo de Antredom", "tipo": "fica_em" },
+    { "de": "Sevides", "para": "Arado de Sevides", "tipo": "criou" },
+    { "de": "Zoster Nospell", "para": "Arado de Sevides", "tipo": "usa" },
+    { "de": "Aristarco", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Aristarco", "para": "Caverna dos Morcegos", "tipo": "fica_em" },
+    { "de": "Aristarco", "para": "Blaster", "tipo": "pertence_a" },
+    { "de": "Aristarco", "para": "Cardigam", "tipo": "inimigo_de" },
+    { "de": "Aristarco", "para": "Vulcão Forja", "tipo": "originario_de" },
+    { "de": "Aristarco", "para": "Plana", "tipo": "originario_de" },
+    { "de": "Aristarco", "para": "Resistência", "tipo": "usa" },
+    { "de": "Amuleto Elemental de Krogus", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Krogus", "para": "Amuleto Elemental de Krogus", "tipo": "criou" },
+    { "de": "Parom", "para": "Amuleto Elemental de Krogus", "tipo": "criou" },
+    { "de": "Amuleto Elemental de Krogus", "para": "Zoster Nospell", "tipo": "pertence_a" },
+    { "de": "Amuleto Elemental de Krogus", "para": "Armadura Elemental", "tipo": "usa" },
+    { "de": "Beijo de Sevides", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Beijo de Sevides", "para": "Geofilus", "tipo": "pertence_a" },
+    { "de": "Aranha Gigante", "para": "Caverna dos Morcegos", "tipo": "habita" },
+    { "de": "Aranha Gigante", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Mastim Infernal", "para": "Cabana da Mina", "tipo": "habita" },
+    { "de": "Mastim Infernal", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Zumbi Consciente", "para": "Cabana da Mina", "tipo": "habita" },
+    { "de": "Zumbi Consciente", "para": "Zoster Nospell", "tipo": "serve_a" },
+    { "de": "Zoster Nospell", "para": "Zumbi Consciente", "tipo": "criou" },
+    { "de": "Zumbi Consciente", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Cão Comum", "para": "Cabana da Mina", "tipo": "habita" },
+    { "de": "Cão Comum", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Plantor", "para": "Mildor", "tipo": "serve_a" },
+    { "de": "Plantor", "para": "Cabana de Mildor", "tipo": "habita" },
+    { "de": "Plantor", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Cultista de Antredom", "para": "Seita de Antredom", "tipo": "membro_de" },
+    { "de": "Cultista de Antredom", "para": "Zoster Nospell", "tipo": "serve_a" },
+    { "de": "Cultista de Antredom", "para": "Templo de Antredom", "tipo": "habita" },
+    { "de": "Cultista de Antredom", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Guardas e Sentinelas da Cabana da Mina", "para": "Seita de Antredom", "tipo": "serve_a" },
+    { "de": "Guardas e Sentinelas da Cabana da Mina", "para": "Cabana da Mina", "tipo": "habita" },
+    { "de": "Guardas e Sentinelas da Cabana da Mina", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Humano", "para": "Tória", "tipo": "habita" },
+    { "de": "Anão", "para": "Acordo", "tipo": "habita" },
+    { "de": "Pequenino", "para": "Marana", "tipo": "habita" },
+    { "de": "Meio-elfo", "para": "Floresta de Aberdin", "tipo": "habita" },
+    { "de": "Elfo", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Orco", "para": "Khurng", "tipo": "relacionado_a" },
+    { "de": "Orco", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Roxi", "para": "Calco", "tipo": "originario_de" },
+    { "de": "Roxi", "para": "Estalagem Trevo de Quatro Folhas", "tipo": "relacionado_a" },
+    { "de": "Roxi", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Mildor", "para": "Amizade", "tipo": "usa" },
+    { "de": "Zoster Nospell", "para": "Escuridão", "tipo": "usa" },
+    { "de": "Amizade", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Solonius Primus", "para": "Malês", "tipo": "usa" },
+    { "de": "Solonius Primus", "para": "Lanta", "tipo": "usa" },
+    { "de": "Solonius Primus", "para": "Khurng", "tipo": "usa" },
+    { "de": "Solonius Primus", "para": "Voz de Pedra", "tipo": "usa" },
+    { "de": "Malês", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Lanta", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Khurng", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Voz de Pedra", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Escuridão", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Armadura Elemental", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Resistência", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Humano", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Anão", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Pequenino", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Meio-elfo", "para": "O Arado de Ouro", "tipo": "aparece_em" }
+  ]
+}

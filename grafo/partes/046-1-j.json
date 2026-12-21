@@ -1,0 +1,845 @@
+{
+ "livro": "046",
+ "paginas": [
+  49,
+  52
+ ],
+ "entidades": [
+  {
+   "nome": "Clima de Tagmar",
+   "tipo": "conceito",
+   "resumo": "O norte de Tagmar é a região mais quente e úmida, exceto as cidades-estado, áridas por causa dos altos Montes Basilor. Para o sul o clima passa de tropical a temperado, com quatro estações; Ludgrim é o reino mais frio e o único com neve frequente, por sua latitude e altitude. O clima também é influenciado pelos deuses (calor com Crezir, chuva branda com Sevides, enchentes com Ganis, tempestades com Plandis) e pela magia.",
+   "paginas": [
+    38,
+    49
+   ]
+  },
+  {
+   "nome": "Rio Frefo",
+   "tipo": "regiao",
+   "resumo": "Rio que parte do Lago Denégrio, separa Calco e Plana a nordeste da Região dos Reinos e é o mais importante canal entre as águas doces do continente e o mar, por seu calado e largura propícios à navegação.",
+   "campos": {
+    "Terreno": "Rio navegável"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Ganisse",
+   "tipo": "item",
+   "resumo": "Musgo das margens do Lago Denégrio, no verão. Ingerido com preparo especial permite ficar uma hora sem respirar, muito cobiçado por caçadores de tesouros submersos; um unguento dele impede queimaduras.",
+   "campos": {
+    "Tipo": "Planta alquímica",
+    "Poderes": "Prender o fôlego por uma hora; unguento contra queimaduras",
+    "Onde está": "Margens do Lago Denégrio"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Tartaruga Dragão",
+   "tipo": "criatura",
+   "resumo": "Criatura bela e exótica encontrada no Lago Denégrio.",
+   "campos": {
+    "Categoria": "Animais aquáticos",
+    "Habitat": "Lago Denégrio"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Hipocampus",
+   "tipo": "criatura",
+   "resumo": "Criatura bela e exótica encontrada no Lago Denégrio.",
+   "campos": {
+    "Categoria": "Animais aquáticos",
+    "Habitat": "Lago Denégrio"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Duhidra",
+   "tipo": "criatura",
+   "resumo": "Criatura que, segundo se conta, hiberna nas profundezas do Lago Denégrio.",
+   "campos": {
+    "Categoria": "Hidras",
+    "Habitat": "Fundo do Lago Denégrio"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Rio Belrra",
+   "tipo": "regiao",
+   "resumo": "Um dos principais rios que desembocam no Lago Denégrio, com origem nos Montes Treva, a noroeste da cidade de Belrra, em Verrogar. Ao norte dos montes foram achadas cocatrizes mortas, indício de perigo de contaminação.",
+   "campos": {
+    "Terreno": "Rio"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Montes Treva",
+   "tipo": "regiao",
+   "resumo": "Montes de onde nasce o Rio Belrra, a noroeste da cidade de Belrra, em Verrogar.",
+   "campos": {
+    "Reino": "Verrogar"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Montes Crássios",
+   "tipo": "regiao",
+   "resumo": "Montanhas altas em Verrogar, habitadas por anões trabalhadores de ferro e carvão; picos gélidos no inverno, com linces e coelhos. Na parte onde fica Crássia extraem-se estanho e cobre para o bronze. Em algum ponto está a Fortaleza dos Dragões Vermelhos.",
+   "campos": {
+    "Reino": "Verrogar",
+    "Terreno": "Montanhas altas e geladas",
+    "Habitantes": [
+     "Anões"
+    ]
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Crássia",
+   "tipo": "cidade",
+   "resumo": "Cidade dos Montes Crássios, onde se extraem estanho e cobre para produção de bronze.",
+   "campos": {
+    "Reino": "Verrogar",
+    "Conhecida por": "Estanho e cobre"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Fortaleza dos Dragões Vermelhos",
+   "tipo": "local",
+   "resumo": "Fortaleza construída em algum ponto dos Montes Crássios, sede de uma das ordens dedicadas a Crezir, que lutou bravamente contra a Seita.",
+   "campos": {
+    "Onde fica": "Montes Crássios, Verrogar",
+    "Função": "Sede da ordem de Crezir dos Dragões Vermelhos"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Dragões Vermelhos",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem dos Dragões Vermelhos"
+   ],
+   "resumo": "Ordem dedicada a Crezir, com sede na Fortaleza dos Dragões Vermelhos, que lutou bravamente contra a Seita.",
+   "campos": {
+    "Sede": "Fortaleza dos Dragões Vermelhos"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Montes Solomor",
+   "tipo": "regiao",
+   "resumo": "Cadeia em grande parte dentro da fronteira de Verrogar, perigosa a viajantes por harpias, trols e dragonetes; é um dos motivos pelos quais Verrogar não conquistou Calinior, em Dantsem.",
+   "campos": {
+    "Perigos": "Harpias, trols, dragonetes"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Calinior",
+   "tipo": "cidade",
+   "resumo": "Cidade de Dantsem que Verrogar chegou perto de conquistar, mas não conseguiu, em parte por causa dos perigos dos Montes Solomor.",
+   "campos": {
+    "Reino": "Dantsem"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Ordem dos Destemidos Senhores da Guerra",
+   "tipo": "organizacao",
+   "aliases": [
+    "Destemidos Senhores da Guerra"
+   ],
+   "resumo": "Ordem fundada em honra a Blator, cujo principal templo e sede ficam no meio dos Montes Palomares, na Cordilheira dos Destemidos, que oferece defesa natural e esconde a localização por trilhas labirínticas.",
+   "campos": {
+    "Sede": "Cordilheira dos Destemidos, Montes Palomares",
+    "Doutrina": "Culto a Blator"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Rio Lara",
+   "tipo": "regiao",
+   "resumo": "Enorme rio que nasce nos Montes Palomares e desemboca ao norte de Portis; o mais longo e largo da região, cruza vários reinos e recebe dezenas de afluentes, principalmente da Cordilheira de Keiss e dos Montes Basilor.",
+   "campos": {
+    "Terreno": "Rio"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Montes Basilor",
+   "tipo": "regiao",
+   "aliases": [
+    "Basilor"
+   ],
+   "resumo": "Cadeia alta ao norte que defende a região das cidades-estado, tornando seu clima árido. Com o Rio Degas e o Rio Basilor isola a cidade-estado de Torbel; tem enxofre e salitre, sem uso econômico, e pequenas migrações de anões.",
+   "campos": {
+    "Clima": "Árido na região defendida",
+    "Terreno": "Montanhas altas",
+    "Habitantes": [
+     "Anões"
+    ]
+   },
+   "paginas": [
+    50,
+    51
+   ]
+  },
+  {
+   "nome": "Rio Degas",
+   "tipo": "regiao",
+   "resumo": "Rio que nasce no Monte Degas e, com o Rio Basilor e os Montes Basilor, isola Torbel das demais cidades.",
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Montes Puni",
+   "tipo": "regiao",
+   "resumo": "Montes ao lado dos Montes Basilor que dão a Pino uma boa extração de ferro e quartzo em crescimento. O Rio Branco e a Serra de Pino compõem a fronteira com Conti.",
+   "campos": {
+    "Reino": "Cidades-Estados"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Cordilheira de Keiss",
+   "tipo": "regiao",
+   "aliases": [
+    "Keiss"
+   ],
+   "resumo": "Gigante cordilheira de extensão norte-sul, de onde partem a Cadeia Azanti (fronteira entre as Cidades-Estados e Azanti) e a Cadeia Filanti (antiga fronteira de Filanti e Azanti, perdida por Azanti). Tem possibilidade de diamantes, basiliscos, quimeras e falcões negros; raro encontrar anões. Ao norte fica a sede da Ordem Sagrada dos Bravos Cavaleiros da Justiça.",
+   "campos": {
+    "Terreno": "Cordilheira norte-sul",
+    "Perigos": "Basiliscos reptilianos, quimeras"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Ordem Sagrada dos Bravos Cavaleiros da Justiça",
+   "tipo": "organizacao",
+   "aliases": [
+    "Bravos Cavaleiros da Justiça"
+   ],
+   "resumo": "Ordem dedicada a seguir Crisagom, com sede ao norte da Cordilheira de Keiss.",
+   "campos": {
+    "Sede": "Norte da Cordilheira de Keiss",
+    "Doutrina": "Seguir Crisagom"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Rio Filam",
+   "tipo": "regiao",
+   "resumo": "Pequeno e largo rio da Cordilheira de Keiss que, com o Rio Lara, supre a cidade de Fétor.",
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Fétor",
+   "tipo": "cidade",
+   "resumo": "Cidade suprida pelos rios Filam e Lara.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Rio Sevides",
+   "tipo": "regiao",
+   "resumo": "Rio mais volumoso do extremo sul dos Reinos, em Eredra, que recebe as águas do Rio do Degelo, do Rio Brimir, do Galatel e do Darniar. Seu nome vem do deus da agricultura.",
+   "campos": {
+    "Reino": "Eredra"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Rio Galatel",
+   "tipo": "regiao",
+   "resumo": "Afluente caudaloso do Rio Sevides, em Ludgrim, procurado por magos porque apenas ali vive o pequeno peixe Pigi, ingrediente principal de poções de invisibilidade. Ludgrim vigia sua pesca. Tem duas bifurcações, os rios Quiris e Liris, que isolam as terras mais férteis do mundo em Eredra.",
+   "campos": {
+    "Reino": "Ludgrim"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Pigi",
+   "tipo": "criatura",
+   "resumo": "Pequeno peixe existente apenas no Rio Galatel, principal ingrediente de poções de invisibilidade.",
+   "campos": {
+    "Categoria": "Peixes",
+    "Habitat": "Rio Galatel"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Rio Darniar",
+   "tipo": "regiao",
+   "resumo": "Grande rio que corta todo Ludgrim desde as Montanhas Morânicas e alimenta o Sevides.",
+   "campos": {
+    "Reino": "Ludgrim"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Muralha de Goguistá",
+   "tipo": "local",
+   "resumo": "Grande muralha que se estende das Montanhas Morânicas ao litoral leste de Eredra, abaixo da foz do Rio Quiris, contra os ciclopes que aterrorizavam os camponeses de Agrimir.",
+   "campos": {
+    "Onde fica": "Entre as Montanhas Morânicas e o litoral de Eredra",
+    "Função": "Defesa contra ciclopes e fronteira com as Terras Selvagens"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Montanhas Xarar",
+   "tipo": "regiao",
+   "resumo": "Montanhas fronteiriças entre Âmiem, Levânia e Ludgrim, de inverno rigoroso; em seu sopé crescem pomares de candre (noz que gera farinha fina usada na culinária élfica). Conta-se que numa de suas cavernas está o bloco de cristal onde o demônio Morrigalti foi aprisionado.",
+   "campos": {
+    "Clima": "Inverno rigoroso com nevascas",
+    "Terreno": "Montanhas"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Bloco de Cristal de Morrigalti",
+   "tipo": "item",
+   "resumo": "Bloco de cristal onde o demônio Morrigalti foi aprisionado, escondido, segundo a lenda, numa caverna das Montanhas Xarar.",
+   "campos": {
+    "Tipo": "Prisão de cristal",
+    "Onde está": "Montanhas Xarar"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Trilha das Pétalas",
+   "tipo": "local",
+   "resumo": "Trilha na Cordilheira da Navalha que levaria ao sagrado Labirinto de Roseiras, onde está a única escultura que representa de fato a imagem de Lena.",
+   "campos": {
+    "Onde fica": "Cordilheira da Navalha"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Labirinto de Roseiras",
+   "tipo": "local",
+   "resumo": "Lugar sagrado onde está a única escultura que representa de fato a imagem da deusa Lena, ao fim da Trilha das Pétalas.",
+   "campos": {
+    "Onde fica": "Cordilheira da Navalha",
+    "Função": "Santuário de Lena"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Ordem da Noite Eterna",
+   "tipo": "organizacao",
+   "resumo": "Ordem dedicada a Cruine, com sede no alto da Cordilheira da Navalha, no território de Luna, onde vivem escorpiões vermelhos gigantes.",
+   "campos": {
+    "Sede": "Cordilheira da Navalha, Luna",
+    "Doutrina": "Culto a Cruine"
+   },
+   "paginas": [
+    51,
+    52
+   ]
+  },
+  {
+   "nome": "O Muro",
+   "tipo": "regiao",
+   "resumo": "A maior cadeia de montanhas em altura, comprimento e área, que faz papel de fronteira; cheia de mistérios e lugares inexplorados, nenhum povo a conhece por inteiro. Habitam ali minotauros perversos e fênix lendárias.",
+   "campos": {
+    "Terreno": "Cadeia de montanhas gigantesca",
+    "Perigos": "Minotauros"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Montes Moncurianos",
+   "tipo": "regiao",
+   "resumo": "Montes que partem da Cordilheira de Sotopor até o litoral a oeste da Levânia. No sopé corre o Rio Brual, que desemboca perto de Ingru; em suas cavernas perto de Blirga vivem escorpiões gigantes negros.",
+   "campos": {
+    "Reino": "Levânia"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Ingru",
+   "tipo": "cidade",
+   "resumo": "Cidade da Levânia, perto da foz do Rio Brual, que começou há pouco a extrair minerais, revelando fonte variada de bons minérios.",
+   "campos": {
+    "Reino": "Levânia",
+    "Conhecida por": "Mineração recente"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Templo dos Delírios",
+   "tipo": "local",
+   "resumo": "Sede de uma das ordens dedicadas a Plandis, no extremo sul de Abadom, próximo à fronteira entre as Brumas de Dartel e a Levânia.",
+   "campos": {
+    "Onde fica": "Extremo sul de Abadom",
+    "Função": "Sede de ordem de Plandis"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Jaquepá",
+   "tipo": "item",
+   "resumo": "Erva amarronzada encontrada só na Cordilheira de Sotopor entre os Reinos Civilizados. O chá cura todo tipo de doença segundo curandeiros; a semente é usada em elixires de regeneração física.",
+   "campos": {
+    "Tipo": "Erva medicinal",
+    "Poderes": "Cura de doenças; regeneração física (semente)",
+    "Onde está": "Cordilheira de Sotopor"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Montanhas Solumontis",
+   "tipo": "regiao",
+   "resumo": "Montanhas no extremo sul das Terras Selvagens que, com a Cadeia Ergoniana, circundam a Floresta Sombria e os Vales Ranovel e Solumontis; possivelmente habitadas por um Dragão Negro.",
+   "campos": {
+    "Reino": "Terras Selvagens",
+    "Perigos": "Possível Dragão Negro"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Oceano",
+   "tipo": "regiao",
+   "resumo": "Oceano que banha o litoral dos Reinos Civilizados de norte a leste, navegado por comerciantes e piratas. Nele vivem baleias, o draquae (dragão marinho) e há indícios de uma civilização submersa de tritões; há rota marítima para as Ilhas Independentes.",
+   "campos": {
+    "Perigos": "Navegação incerta; piratas",
+    "Habitantes": [
+     "Draquae",
+     "Tritões",
+     "Baleias"
+    ]
+   },
+   "paginas": [
+    52
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Rio Frefo",
+   "para": "Lago Denégrio",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Rio Frefo",
+   "para": "Calco",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Rio Frefo",
+   "para": "Plana",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ganisse",
+   "para": "Lago Denégrio",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ganisse",
+   "para": "Ganis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tartaruga Dragão",
+   "para": "Lago Denégrio",
+   "tipo": "habita"
+  },
+  {
+   "de": "Hipocampus",
+   "para": "Lago Denégrio",
+   "tipo": "habita"
+  },
+  {
+   "de": "Duhidra",
+   "para": "Lago Denégrio",
+   "tipo": "habita"
+  },
+  {
+   "de": "Rio Belrra",
+   "para": "Lago Denégrio",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montes Treva",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Belrra",
+   "para": "Montes Treva",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Montes Crássios",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Crássia",
+   "para": "Montes Crássios",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Crássia",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Fortaleza dos Dragões Vermelhos",
+   "para": "Montes Crássios",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dragões Vermelhos",
+   "para": "Fortaleza dos Dragões Vermelhos",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Dragões Vermelhos",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dragões Vermelhos",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Anão",
+   "para": "Montes Crássios",
+   "tipo": "habita"
+  },
+  {
+   "de": "Montes Solomor",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Calinior",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ordem dos Destemidos Senhores da Guerra",
+   "para": "Montes Palomares",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem dos Destemidos Senhores da Guerra",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rio Lara",
+   "para": "Montes Palomares",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Rio Lara",
+   "para": "Portis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montes Basilor",
+   "para": "Cidades-Estados",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Degas",
+   "para": "Torbel",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Montes Puni",
+   "para": "Pino",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cordilheira de Keiss",
+   "para": "Azanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Cordilheira de Keiss",
+   "para": "Filanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ordem Sagrada dos Bravos Cavaleiros da Justiça",
+   "para": "Cordilheira de Keiss",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem Sagrada dos Bravos Cavaleiros da Justiça",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rio Filam",
+   "para": "Fétor",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fétor",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Sevides",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Sevides",
+   "para": "Sevides",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Rio Galatel",
+   "para": "Rio Sevides",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Rio Galatel",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Pigi",
+   "para": "Rio Galatel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Rio Darniar",
+   "para": "Rio Sevides",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Rio Darniar",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Muralha de Goguistá",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Muralha de Goguistá",
+   "para": "Montanhas Morânicas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Muralha de Goguistá",
+   "para": "Região das Terras Selvagens",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Montanhas Xarar",
+   "para": "Âmiem",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Montanhas Xarar",
+   "para": "Levânia",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Montanhas Xarar",
+   "para": "Ludgrim",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Bloco de Cristal de Morrigalti",
+   "para": "Morrigalti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Bloco de Cristal de Morrigalti",
+   "para": "Montanhas Xarar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Trilha das Pétalas",
+   "para": "Cordilheira da Navalha",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Trilha das Pétalas",
+   "para": "Labirinto de Roseiras",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Labirinto de Roseiras",
+   "para": "Lena",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem da Noite Eterna",
+   "para": "Cordilheira da Navalha",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem da Noite Eterna",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Montes Moncurianos",
+   "para": "Cordilheira de Sotopor",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Montes Moncurianos",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ingru",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ingru",
+   "para": "Rio Brual",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo dos Delírios",
+   "para": "Abadom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo dos Delírios",
+   "para": "Plandis",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Jaquepá",
+   "para": "Cordilheira de Sotopor",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dragoniano",
+   "para": "Cordilheira de Sotopor",
+   "tipo": "habita"
+  },
+  {
+   "de": "Cordilheira de Sotopor",
+   "para": "Caleonir",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Cordilheira de Sotopor",
+   "para": "Campo Branco",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Cordilheira de Sotopor",
+   "para": "Abadom",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Montanhas Solumontis",
+   "para": "Região das Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Oceano",
+   "para": "Região dos Reinos",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Oceano",
+   "para": "Ganis",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Oceano",
+   "para": "Região das Ilhas Independentes",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Clima de Tagmar",
+   "para": "Ludgrim",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

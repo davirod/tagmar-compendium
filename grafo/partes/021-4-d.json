@@ -1,0 +1,506 @@
+{
+ "livro": "021",
+ "paginas": [
+  286,
+  294
+ ],
+ "entidades": [
+  {
+   "nome": "Sombra Menor",
+   "tipo": "criatura",
+   "aliases": [
+    "Sombras Menores",
+    "Sombra",
+    "Sombras"
+   ],
+   "resumo": "Ser diabólico nascido da fusão de espíritos humanos com essência demoníaca. Normalmente é apenas uma sombra sem carne, que pode assumir forma física por até 4 minutos por dia; intangível, altera forma e tamanho, passa por frestas e se esconde em sombras alheias. Sólida, é esguia, negra e sem feições, com 1,9 m, ágil e veloz, e seu toque de energia negativa mata sem dificuldade. Quem ela mata tem a sombra roubada e, se falhar na Resistência à Magia contra força 2, torna-se sombra após 13 dias, a menos que o corpo receba bênção de sacerdote.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Aparência": "Figura esguia, completamente negra e sem feições, 1,9 m, quando sólida",
+    "Comportamento": "Leva objetos de valor ao covil (só quando tangível); rouba a sombra de quem mata",
+    "Organização": "Grupo Médio",
+    "Habitat": "Lugares escuros",
+    "Estágio": "3",
+    "Energia física (EF)": "15",
+    "Energia heroica (EH)": "21",
+    "Defesa": "L4",
+    "Ataques": "Toque",
+    "Habilidades": "Ações Furtivas(23) (só enquanto imaterial)",
+    "Magias e poderes especiais": "Materialização por até 4 minutos por dia; ao materializar-se perde as Habilidades e pode lançar Medo 4 uma vez por dia",
+    "Peso e altura": "36 Kg / 1,9 m",
+    "Atributos": "INT(0), AUR(2), CAR(-3), FOR(0), FIS(0), AGI(4), PER(2)",
+    "Pontos fortes": [
+     "Imaterial só é afetada por magia ou objetos mágicos",
+     "Altera forma e tamanho e atravessa frestas"
+    ],
+    "Pontos fracos": [
+     "Quando sólida é afetada por armas normais",
+     "Luz mágica a assusta (Resistência Física contra força 1)",
+     "Luz do sol causa 5 pontos de dano na EF por rodada"
+    ],
+    "Tesouro": "Possui alguns tesouros nos esconderijos"
+   },
+   "paginas": [
+    286
+   ]
+  },
+  {
+   "nome": "Vampiro",
+   "tipo": "criatura",
+   "aliases": [
+    "Vampiros"
+   ],
+   "resumo": "Ser humano transformado em morto-vivo por outra criatura demoníaca como ele; a origem da maldição é confusa e conflitante nas lendas. Conserva a aparência de quando morreu: envelhece e fica grotesco após mais de uma semana sem sangue e recupera beleza e jovialidade quando bem alimentado. Normalmente inteligente e sagaz, com muitos servos e recursos. Alimenta-se do sangue fresco das vítimas, único prazer que conhece, e domina mentes com o olhar, controla morcegos e lobos e se transforma neles. Acumula grandes fortunas e itens de poder.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Aparência": "Mantém a aparência de quando foi morto, grotesca se sem sangue e jovem e bela se bem alimentado",
+    "Comportamento": "Inteligente e sagaz, com muitos servos; sono profundo durante o dia, que pode ser adiado por até três dias",
+    "Organização": "Solitário",
+    "Habitat": "Qualquer um",
+    "Estágio": "12",
+    "Energia física (EF)": "Humano 32; Lobo 33; Morcego 29",
+    "Energia heroica (EH)": "Humano 216; Lobo 228; Morcego 156",
+    "Defesa": "Humano L4; Lobo L4; Morcego L5",
+    "Ataques": "Garras (humano), Mordida (lobo)",
+    "Habilidades": "Humano: Ações Furtivas(16), Usar os Sentidos(12) / Ataque Oportuno(16), Esquiva(16); Lobo: Ações Furtivas(9), Seguir Trilhas(16), Usar os Sentidos(16) / Ataque Oportuno(15); Morcego: Ações Furtivas(8), Usar os Sentidos(21) / Esquiva(17)",
+    "Magias e poderes especiais": "Olhar que domina a mente de racionais (Resistência à Magia contra força 20, fora de combate); transformação em lobo ou morcego; forma de névoa; controla até 15 morcegos e lobos; sucção de sangue (5 EF por rodada; a cada 5 pontos ganha 2 EF e 5 EH)",
+    "Peso e altura": "132 Kg / 1,7 a 2,2 m",
+    "Atributos": "Humano: INT(1), AUR(4), CAR(-4), FOR(5), FIS(4), AGI(4), PER(4); Lobo: INT(1), AUR(2), CAR(-4), FOR(6), FIS(5), AGI(4), PER(3); Morcego: INT(1), AUR(4), CAR(-4), FOR(0), FIS(1), AGI(5), PER(6)",
+    "Pontos fortes": [
+     "Imune a frio, eletricidade e veneno",
+     "Armas não-mágicas não o ferem, exceto prata ou madeira",
+     "Transforma-se em lobo ou morcego",
+     "Controla mentes e animais"
+    ],
+    "Pontos fracos": [
+     "Luz solar causa 10 pontos de dano na EF por rodada",
+     "Água benta de religião não demoníaca causa 6 pontos de dano",
+     "Símbolo sagrado o afasta (Resistência à Magia contra força 10)",
+     "Perde 4 EF e 4 EH por dia sem se alimentar",
+     "Ao morder fica vulnerável e não usa sua EH",
+     "Só se destrói de vez cortando a cabeça, enchendo a boca de alho, água benta, queimando separadamente e lavando em água corrente pura"
+    ],
+    "Tesouro": "Acumula grandes fortunas e itens de poder",
+    "Variantes": [
+     "Vampiro (forma de humano)",
+     "Vampiro (forma de lobo)",
+     "Vampiro (forma de morcego)"
+    ]
+   },
+   "paginas": [
+    287,
+    288
+   ]
+  },
+  {
+   "nome": "Vingador Negro",
+   "tipo": "criatura",
+   "aliases": [
+    "Vingadores Negros"
+   ],
+   "resumo": "O mais raro dos mortos-vivos, com apenas um a cada longo período (meses ou anos) em Tagmar. Parece um cavaleiro de velha armadura negra e elmo fechado, com olhos brancos visíveis, corpo cadavérico e ombros largos, sempre acompanhado de um Pégasus totalmente negro. Segundo sacerdotes de vários deuses, nasce quando uma pessoa de grande poder e total devoção a seu deus morre de forma violenta em missão ou por traição, e a divindade pede a Cruine que permita seu retorno para vingança. Dura duas semanas, depois vira pó. É o único morto-vivo permitido pelos Deuses.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Aparência": "Cavaleiro com armadura negra (couraça parcial) e elmo fechado, olhos brancos, corpo cadavérico, ombros largos; acompanhado de Pégasus negro",
+    "Comportamento": "Busca a vingança para a qual retornou; tem duas semanas para cumprir o objetivo",
+    "Organização": "Solitário",
+    "Habitat": "Qualquer um",
+    "Estágio": "15",
+    "Energia física (EF)": "71",
+    "Energia heroica (EH)": "375",
+    "Defesa": "P4",
+    "Ataques": "Espada (equivale a espada +5, só funciona em suas mãos), Toque Gélido",
+    "Habilidades": "Ações Furtivas(9), Acrobacias(10), Escalar Superfícies(16), Liderança(11), Manusear Armadilhas(13), Montar Animais(21), Persuasão(5), Seguir Trilhas(15), Usar os Sentidos(18) / Ataque Oportuno(18), Esquiva(19)",
+    "Magias e poderes especiais": "Armadura Elemental 10 (2x/dia), Rastreamento 7 (5x/dia), Lendas 8 (2x/dia), Detecções 10 (1x/dia), Pesadelo 8 (1x/dia), Medo 8 (2x/dia), Geomanipulação 10 (1x/dia), Visão Noturna 4 (constante), Maldições 10 (5x/dia); regenera 1 EH por minuto e 1 EF a cada 10 minutos",
+    "Peso e altura": "702 Kg / 1,8 a 2 m",
+    "Atributos": "INT(1), AUR(3), CAR(-1), FOR(9), FIS(5), AGI(4), PER(3)",
+    "Pontos fortes": [
+     "Imune a armas normais; só armas mágicas o ferem",
+     "Curas Físicas e Espirituais não funcionam nele",
+     "Regenera EH e EF",
+     "Espada poderosa equivalente a +5"
+    ],
+    "Pontos fracos": "O corpo novo é temporário e se transforma em pó após duas semanas"
+   },
+   "paginas": [
+    289
+   ]
+  },
+  {
+   "nome": "Pégasus Negro",
+   "tipo": "criatura",
+   "aliases": [
+    "Pégasus",
+    "Pégasus negros"
+   ],
+   "resumo": "Animal nobre e altivo, parente dos pégasus que vivem em Tagmar, que acompanha o Vingador Negro; Cruine o cede ao vingador.",
+   "campos": {},
+   "paginas": [
+    289
+   ]
+  },
+  {
+   "nome": "Zumbi",
+   "tipo": "criatura",
+   "aliases": [
+    "Zumbis"
+   ],
+   "resumo": "Criatura feita por necromantes para tarefas menores; sem mente, só segue ordens de até 10 palavras e cumpre-as à letra. Tem aparência horrível que lembra vagamente os humanos, elfos ou meio-elfos cujos corpos foram usados. É lento, porém resistente, não sofre efeitos especiais de críticos e ataca com garras da necroanimação, sem usar armas. Se o criador morre, cumpre a última instrução ou entra em frenesi assassino.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Comportamento": "Protege os mestres e obedece ordens de até 10 palavras, literalmente; sem criador e sem instrução entra em frenesi assassino contra qualquer vivo",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Qualquer um",
+    "Estágio": "2",
+    "Energia física (EF)": "15",
+    "Energia heroica (EH)": "0",
+    "Defesa": "L0",
+    "Ataques": "Garras",
+    "Peso e altura": "36 Kg / 1,6 a 2 m",
+    "Atributos": "INT(-1), AUR(0), CAR(-2), FOR(0), FIS(0), AGI(0), PER(0)",
+    "Pontos fortes": [
+     "Não sofre efeitos especiais de críticos",
+     "Imune a feitiços que afetam a mente, como Covardia, Amizade e Sugestão"
+    ],
+    "Pontos fracos": [
+     "Lento",
+     "Sem inteligência, só cumpre instruções simples",
+     "Não usa armas"
+    ]
+   },
+   "paginas": [
+    290
+   ]
+  },
+  {
+   "nome": "Zumbi Consciente",
+   "tipo": "criatura",
+   "aliases": [
+    "Zumbis Conscientes"
+   ],
+   "resumo": "Surge quando alguém morre de causa violenta e com ódio na alma, em locais onde houve grande concentração de poder. Não tem ciência da própria morte e existe para perpetuar seu ódio cego e enlouquecido. Mantém a aparência de vida, com a carne em decomposição, não possui Habilidades, só um ataque feroz com garras ou a arma que empunhava ao morrer. Só se liberta destruindo-lhe o corpo.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Qualquer um",
+    "Estágio": "4",
+    "Energia física (EF)": "18",
+    "Energia heroica (EH)": "32",
+    "Defesa": "L1",
+    "Ataques": "Mordida, garras ou a arma que empunhava",
+    "Peso e altura": "49 Kg / 1,4 a 2,2 m",
+    "Atributos": "INT(0), AUR(1), CAR(-2), FOR(3), FIS(1), AGI(1), PER(1)",
+    "Pontos fracos": "A única forma de libertá-lo é destruir seu corpo"
+   },
+   "paginas": [
+    291
+   ]
+  },
+  {
+   "nome": "Raças Gigantes",
+   "tipo": "criatura",
+   "aliases": [
+    "6.16 Raças Gigantes"
+   ],
+   "resumo": "Seção do Livro de Criaturas que reúne os gigantes de Tagmar, como ciclopes, gigantes da colina e gigantes de duas cabeças.",
+   "campos": {},
+   "paginas": [
+    293
+   ]
+  },
+  {
+   "nome": "Ciclope",
+   "tipo": "criatura",
+   "aliases": [
+    "Ciclopes"
+   ],
+   "resumo": "Raça bruta e de pouca estrutura social, caricatura do Clã da Lança Sangrenta, tribo de gigantes das colinas da qual descende. Após o clã ser derrotado, Cromelf e os sacerdotes invocaram Trunguh, que, como Príncipe da mentira e da traição, aumentou o tamanho e a força dos gigantes, mas roubou-lhes a inteligência e um dos olhos, para que seguissem só a vingança contra as raças civilizadas. Vivem nas regiões selvagens do sul de Tagmar, de montanhas a costas.",
+   "campos": {
+    "Categoria": "Raças Gigantes",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Planícies, florestas e costas (praias)",
+    "Estágio": "Comum 12; Líder 15",
+    "Energia física (EF)": "Comum 129(132); Líder 145(151)",
+    "Energia heroica (EH)": "Comum 120; Líder 165",
+    "Defesa": "Comum M0; Líder M1",
+    "Ataques": "Comum: Lança leve, Porrete; Líder: Clava, Lança pesada",
+    "Habilidades": "Comum: Carpintaria(3), Escalar Superfícies(13), Sobrevivência(6), Trabalhos Manuais(3) / Carga(15), Fúria(12), Resistência à Dor(15); Líder: Carpintaria(4), Escalar Superfícies(14), Trabalhos Manuais(4) / Carga(19), Fúria(16), Resistência à Dor(19)",
+    "Peso e altura": "Comum 4000 Kg / 8 m; Líder 5000 Kg / 9 m",
+    "Atributos": "Comum: INT(-2), AUR(0), CAR(-1), FOR(8), FIS(3), AGI(0), PER(0); Líder: INT(0), AUR(0), CAR(-1), FOR(9), FIS(4), AGI(1), PER(1)",
+    "Pontos fortes": "Tamanho e força enormes, movidos por fúria cega",
+    "Pontos fracos": "Inteligência roubada e um só olho; pouca estrutura social",
+    "Variantes": [
+     "Ciclope Comum (12)",
+     "Ciclope Líder (15)"
+    ]
+   },
+   "paginas": [
+    293,
+    294
+   ]
+  },
+  {
+   "nome": "Gigante da Colina",
+   "tipo": "criatura",
+   "aliases": [
+    "Gigantes da Colina",
+    "Gigantes das Colinas",
+    "Gigante das Colinas"
+   ],
+   "resumo": "Os mais inteligentes e menos agressivos dos gigantes: corpulentos, bem proporcionados, vestem couro e lã e usam barbas e cabelos compridos. São unidos, têm forte sentimento de honra guerreira e bom humor entre amigos, mas se irritam facilmente e ficam violentos. Vivem em aldeias camufladas no sopé de montanhas, desejando ser deixados em paz, e caçam em grupos de 2 a 6. Trocam artigos de couro, madeira e pedra, principalmente com anões, por metal e ferramentas.",
+   "campos": {
+    "Categoria": "Raças Gigantes",
+    "Comportamento": "Aldeias bem camufladas (Usar os Sentidos Médio para achar); encontros com mercadores em locais predeterminados, com o chefe presente; usam lanças, porretes e clavas, e o chefe pode ter elmo e maça",
+    "Organização": "Grupo Médio",
+    "Habitat": "Colinas",
+    "Estágio": "Comum 11; Líder 14",
+    "Energia física (EF)": "Comum 65(71); Líder 70",
+    "Energia heroica (EH)": "Comum 99; Líder 126",
+    "Defesa": "Comum M0; Líder M1",
+    "Ataques": "Comum: Porrete, Rochas; Líder: Clava, Rochas",
+    "Peso e altura": "Comum 1000 Kg / 4,5 m; Líder 1175 Kg / 5,5 m",
+    "Atributos": "Comum: INT(-2), AUR(0), CAR(0), FOR(6), FIS(2), AGI(0), PER(1); Líder: INT(0), AUR(0), CAR(0), FOR(7), FIS(2), AGI(1), PER(1)",
+    "Pontos fortes": "Bons trabalhadores de couro, madeira e pedra; roupas de grupos de caça ou guerra servem como armadura de couro rígido",
+    "Pontos fracos": "Facilmente irritados; violentos quando nervosos",
+    "Tesouro": "As comunidades costumam guardar tesouros",
+    "Variantes": [
+     "Gigante da Colina Comum (11)",
+     "Gigante da Colina Líder (14)"
+    ]
+   },
+   "paginas": [
+    294
+   ]
+  },
+  {
+   "nome": "Clã da Lança Sangrenta",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Tribo nômade de gigantes das colinas, no sul de Tagmar perto do Reino de Ludgrim, de alto desenvolvimento social, alfabetizada em Malês e vendedora de artesanato. Seus guerreiros estavam entre os mais temidos do mundo; sob Cromelf fizeram campanha de quase dois anos contra orcos, agros, trols, bestiais e vilas, até a derrota por heróis. Rezavam a Trunguh e, ao invocá-lo por vingança, tornaram-se os ciclopes.",
+   "campos": {
+    "Raça": "Gigante da Colina",
+    "Onde vive": "Terras selvagens próximas ao Reino de Ludgrim, sempre ao sul de Tagmar",
+    "Língua": "Malês"
+   },
+   "paginas": [
+    293
+   ]
+  },
+  {
+   "nome": "Cromelf",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mais famoso líder do Clã da Lança Sangrenta, sob quem o clã teve suas maiores vitórias e seu fim; invocou Trunguh e deu origem aos ciclopes.",
+   "campos": {
+    "Raça": "Gigante da Colina",
+    "Cargo": "Líder do Clã da Lança Sangrenta"
+   },
+   "paginas": [
+    293
+   ]
+  },
+  {
+   "nome": "Trunguh",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade adorada pelo Clã da Lança Sangrenta; nenhum sábio descobriu se é um deus perdido ou aspecto de um Titã ou Titã-segundo. Apareceu com cabeça de bode, tronco humano, mãos e pernas de garras e asas enormes, como Príncipe da mentira e da traição.",
+   "campos": {
+    "Domínios": "Mentira e traição",
+    "Seguidores": "Clã da Lança Sangrenta"
+   },
+   "paginas": [
+    293
+   ]
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Ludgrim"
+   ],
+   "resumo": "Reino próximo ao qual vivia o Clã da Lança Sangrenta.",
+   "campos": {},
+   "paginas": [
+    293
+   ]
+  },
+  {
+   "nome": "Terras Selvagens",
+   "tipo": "regiao",
+   "aliases": [
+    "terras selvagens"
+   ],
+   "resumo": "Região selvagem do sul de Tagmar onde viviam os gigantes das colinas e hoje vivem os ciclopes.",
+   "campos": {},
+   "paginas": [
+    293
+   ]
+  },
+  {
+   "nome": "Colinas",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Terreno de colinas, habitat dos Gigantes da Colina.",
+   "campos": {},
+   "paginas": [
+    294
+   ]
+  },
+  {
+   "nome": "Malês",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Língua em que eram alfabetizados os membros do Clã da Lança Sangrenta para se comunicar com outras raças civilizadas.",
+   "campos": {},
+   "paginas": [
+    293
+   ]
+  },
+  {
+   "nome": "Agro",
+   "tipo": "criatura",
+   "aliases": [
+    "Agros"
+   ],
+   "resumo": "Raça atacada pelo Clã da Lança Sangrenta durante sua campanha militar.",
+   "campos": {},
+   "paginas": [
+    293
+   ]
+  },
+  {
+   "nome": "Anão",
+   "tipo": "raca",
+   "aliases": [
+    "Anões"
+   ],
+   "resumo": "Raça com a qual os Gigantes da Colina têm contato ocasional para trocar artigos.",
+   "campos": {},
+   "paginas": [
+    294
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Sombra Menor",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Vampiro",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Vingador Negro",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Zumbi",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Zumbi Consciente",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ciclope",
+   "para": "Raças Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Gigante da Colina",
+   "para": "Raças Gigantes",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Vingador Negro",
+   "tipo": "criou"
+  },
+  {
+   "de": "Vingador Negro",
+   "para": "Pégasus Negro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cruine",
+   "para": "Pégasus Negro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ciclope",
+   "para": "Clã da Lança Sangrenta",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Ciclope",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Trunguh",
+   "para": "Ciclope",
+   "tipo": "criou"
+  },
+  {
+   "de": "Clã da Lança Sangrenta",
+   "para": "Trunguh",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Cromelf",
+   "para": "Clã da Lança Sangrenta",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Clã da Lança Sangrenta",
+   "para": "Gigante da Colina",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Clã da Lança Sangrenta",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Clã da Lança Sangrenta",
+   "para": "Ludgrim",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Clã da Lança Sangrenta",
+   "para": "Orco",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Clã da Lança Sangrenta",
+   "para": "Agro",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Clã da Lança Sangrenta",
+   "para": "Trol",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Clã da Lança Sangrenta",
+   "para": "Bestial",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Gigante da Colina",
+   "para": "Colinas",
+   "tipo": "habita"
+  },
+  {
+   "de": "Gigante da Colina",
+   "para": "Anão",
+   "tipo": "comercia_com"
+  }
+ ]
+}

@@ -1,0 +1,906 @@
+{
+ "livro": "010",
+ "paginas": [
+  8,
+  18
+ ],
+ "entidades": [
+  {
+   "nome": "Terras Selvagens",
+   "tipo": "regiao",
+   "aliases": [
+    "Sul de Tagmar"
+   ],
+   "resumo": "Vasta região ao sul do Mundo Conhecido, além das Montanhas Morânicas, que abrange geleiras, estepes cristalizadas, mangues e os reinos antigos de elfos, anões e elfos sombrios. Os humanos já não são senhores da terra: vivem como bárbaros nômades e são vistos com receio. Não há raça dominante, por isso raças exóticas são mais toleradas do que nos reinos humanos.",
+   "campos": {
+    "Clima": "Severo e frio, mais quente nos Mangues",
+    "Terreno": "Montanhas, geleiras, estepes de cristal, mangues, florestas",
+    "Perigos": [
+     "Clima rigoroso",
+     "Orcos, Trolls e Gigantes",
+     "Mortos-vivos",
+     "Povos hostis a estrangeiros"
+    ],
+    "Situação atual": "Revanchismo e isolacionismo; poucas alianças; um mal antigo cresce nos últimos anos",
+    "Limites": "Norte: Montanhas Morânicas; leste: Grande Mar do Leste; sul: Cadeia Ergoniana; oeste: Baía de Liên e Lar"
+   },
+   "paginas": [
+    14,
+    15,
+    18
+   ]
+  },
+  {
+   "nome": "Agrimir",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "A mais longínqua cidade do Reino de Ludgrim e última parada do mundo conhecido, na face norte das Montanhas Morânicas, perto do topo. É mais um posto avançado, sem conforto, mas o único lugar com cama e refeição quente antes das Terras Selvagens.",
+   "campos": {
+    "Reino": "Ludgrim",
+    "Conhecida por": "Última cidade antes das Terras Selvagens; taverna da Lança Dourada"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Ludgrim"
+   ],
+   "resumo": "Reino humano ao norte das Montanhas Morânicas, fundado em 1116 D.C. por humanos e meio-elfos. Tentou expandir suas fronteiras ao sul e construiu a estrada até a base sul das Morânicas, ainda usada por caravanas.",
+   "campos": {
+    "Cidade mais ao sul": "Agrimir",
+    "Fundação": "1116 D.C."
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Montanhas Morânicas",
+   "tipo": "regiao",
+   "aliases": [
+    "Cadeia Morânica",
+    "Cadeias Morânicas"
+   ],
+   "resumo": "Cadeia que corta o continente de leste a oeste e delimita as Terras Selvagens ao norte, com cumes sempre cobertos de neve e ventos fortes. Separa os últimos reinos humanos das Terras Selvagens.",
+   "campos": {
+    "Clima": "Frio extremo e ventos fortes",
+    "Habitantes": "Tribos orcas e povos bárbaros"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Cadeia Ergoniana",
+   "tipo": "regiao",
+   "aliases": [
+    "Cadeias Ergonianas",
+    "Ergoniana",
+    "Montes Ergonianos"
+   ],
+   "resumo": "Cadeia que corta o continente de leste a oeste e delimita as Terras Selvagens ao sul, com altura semelhante à das Morânicas. Abriga dois dos vulcões ativos mais famosos de Tagmar, o Forja e o Krokanon. Acredita-se que o reino anão de Blur esteja incrustado nela.",
+   "campos": {
+    "Terreno": "Montanhas altas e vulcões"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Vulcão Forja",
+   "tipo": "local",
+   "aliases": [
+    "Forja"
+   ],
+   "resumo": "Um dos dois grandes vulcões ativos famosos de Tagmar, na Cadeia Ergoniana.",
+   "campos": {
+    "Onde fica": "Cadeia Ergoniana"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Krokanon",
+   "tipo": "local",
+   "aliases": [
+    "Vulcão Krokanon"
+   ],
+   "resumo": "Um dos dois grandes vulcões ativos famosos de Tagmar, na Cadeia Ergoniana.",
+   "campos": {
+    "Onde fica": "Cadeia Ergoniana"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Grande Mar do Leste",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Mar que banha o litoral leste das Terras Selvagens, das Morânicas até a Cadeia Ergoniana. Suas praias são rochosas e suas águas muito frias, banhadas pela corrente marítima gelada do sul; o único porto seguro é Trisque.",
+   "campos": {
+    "Clima": "Águas muito frias",
+    "Perigos": [
+     "Corrente marítima gelada",
+     "Blocos de gelo",
+     "Leviatã",
+     "Falta de ancoradouros seguros em tempestades"
+    ]
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Trisque",
+   "tipo": "cidade",
+   "aliases": [
+    "aldeia de Trisque"
+   ],
+   "resumo": "Aldeia no extremo sul do litoral das Terras Selvagens, único porto seguro para desembarque. Viagens por mar levam de três a cinco semanas.",
+   "campos": {
+    "Conhecida por": "Único porto seguro do litoral"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Leviatã",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Criatura marinha citada entre os perigos da navegação ao longo do litoral das Terras Selvagens.",
+   "campos": {
+    "Habitat": "Grande Mar do Leste"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Baía de Liên",
+   "tipo": "regiao",
+   "aliases": [
+    "Baia de Liên"
+   ],
+   "resumo": "Baía a oeste das Terras Selvagens, junto à região do reino élfico de Lar.",
+   "campos": {},
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Lar",
+   "tipo": "reino",
+   "aliases": [
+    "Lar, o Reino Élfico",
+    "Reino Élfico de Lar"
+   ],
+   "resumo": "Reino ancestral dos elfos, região sagrada e berço de sua civilização, protegido por uma grande floresta mística e isolado pela geografia. Humanos não podem ingressar. Tem milhares de anos de história e seus elfos retornaram a florescer após guerras passadas.",
+   "campos": {
+    "Raças": "Elfos",
+    "Terreno": "Grande floresta mística",
+    "Governo": "Reino élfico",
+    "Perigos": "Isolamento natural; proibido a humanos"
+   },
+   "paginas": [
+    16,
+    17
+   ]
+  },
+  {
+   "nome": "Blur",
+   "tipo": "reino",
+   "aliases": [
+    "Blur, o Reino Anão",
+    "Reino de Blur"
+   ],
+   "resumo": "Reino dos anões, de localização incerta e mantida em segredo. Muitos acreditam que esteja incrustado nas montanhas Ergonianas, com salões de ouro e joias dedicados a Parom. Estrangeiros não são bem-vindos.",
+   "campos": {
+    "Raças": "Anões",
+    "Religião": "Parom",
+    "Governo": "Reino anão"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Parom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade a quem os salões de ouro e joias de Blur são dedicados.",
+   "campos": {},
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Caridrândia",
+   "tipo": "reino",
+   "aliases": [
+    "Caridrândia, o Reino dos Elfos Sombrios"
+   ],
+   "resumo": "Reino dos elfos sombrios, com uma grande cidade erguida em um vale sombrio. Seus moradores, soberbos, buscam o controle do mundo e o retorno ao passado glorioso da raça; para estrangeiros que entram, o destino é a morte ou a escravidão.",
+   "campos": {
+    "Raças": "Elfos Sombrios",
+    "Terreno": "Vale sombrio",
+    "Perigos": "Morte ou escravidão para estrangeiros"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Domo de Arminus",
+   "tipo": "regiao",
+   "aliases": [
+    "O Domo de Arminus",
+    "Domus de Arminus"
+   ],
+   "resumo": "Região mística, um oásis em meio ao deserto gelado das Geleiras, cuja história, forma e efeito sobre os habitantes são misteriosos. Muitos migram para lá por uma atração inexplicável, e a região atrai estudiosos e curiosos em busca de segredos.",
+   "campos": {
+    "Clima": "Oásis em meio ao deserto gelado",
+    "Terreno": "Floresta de Eudan em torno do Domo"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Geleiras",
+   "tipo": "regiao",
+   "aliases": [
+    "A Geleira",
+    "Geleira"
+   ],
+   "resumo": "Provavelmente a região mais vasta e inóspita das Terras Selvagens, com frio que aumenta em direção à grande montanha chamada Grande Branco. Dois grandes grupos humanos, os Vermelhos e os Azuis, sobrevivem ali, enfrentando orcos, gigantes do gelo e criaturas terríveis.",
+   "campos": {
+    "Clima": "Frio rigoroso, cada vez maior em direção ao Grande Branco",
+    "Perigos": [
+     "Orcos da Geleira",
+     "Gigantes do Gelo",
+     "Criaturas terríveis",
+     "Falta de alimento"
+    ]
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Grande Branco",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Grande montanha conhecida pelos povos da Geleira, rumo à qual o frio aumenta.",
+   "campos": {},
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Vermelhos",
+   "tipo": "povo",
+   "aliases": [
+    "Rúbeos",
+    "Clã dos Vermelhos"
+   ],
+   "resumo": "Um dos dois grandes grupos humanos da Geleira, que muitas vezes luta contra os Azuis.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Geleiras"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Azuis",
+   "tipo": "povo",
+   "aliases": [
+    "Lazúlis",
+    "Clã dos Azuis"
+   ],
+   "resumo": "Um dos dois grandes grupos humanos da Geleira, que muitas vezes luta contra os Vermelhos.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Geleiras"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Orco da Geleira",
+   "tipo": "criatura",
+   "aliases": [
+    "Orcos da Geleira"
+   ],
+   "resumo": "Orcos sanguinários que habitam as Geleiras e ameaçam os povos humanos da região.",
+   "campos": {
+    "Habitat": "Geleiras"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Gigante do Gelo",
+   "tipo": "criatura",
+   "aliases": [
+    "Gigantes do Gelo"
+   ],
+   "resumo": "Poderosos gigantes que vivem nas Geleiras.",
+   "campos": {
+    "Habitat": "Geleiras"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Povos Nômades e Bárbaros",
+   "tipo": "povo",
+   "aliases": [
+    "Nômades e bárbaros"
+   ],
+   "resumo": "Povos humanos nômades e bárbaros que ocupam a estreita faixa de terra entre as montanhas e a geleira. A região é pouco fértil e hostil, e o confronto com Trolls, Gigantes e Orcos dificulta ainda mais a sobrevivência. Descendem de antigos reinos humanos esquecidos.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Faixa entre as Montanhas Morânicas e a Geleira",
+    "Costumes": "Cultura bárbara e nômade"
+   },
+   "paginas": [
+    16,
+    17
+   ]
+  },
+  {
+   "nome": "Estepes Vítreas",
+   "tipo": "regiao",
+   "aliases": [
+    "Estepes Centrais"
+   ],
+   "resumo": "Planície central cristalizada por uma magia, no passado chamada Estepes Centrais e sede do Império Central. Hoje é uma extensão estéril de cristal e vidro, última parada antes das regiões desoladas, que atrai aventureiros com histórias de ruínas e tesouros.",
+   "campos": {
+    "Terreno": "Planície de cristal e vidro",
+    "Perigos": [
+     "Aura mágica",
+     "Tempestades de cristal",
+     "Mal antigo"
+    ],
+    "Rumores": [
+     "Presenças fantasmagóricas e sussurros aterradores enlouquecem viajantes",
+     "Possível rota secreta de comércio entre leste e oeste",
+     "Documento de Aarom sugere outros castelos de Edrom intactos",
+     "Lenda anã do portal para os planos inferiores",
+     "Grupo de magos tenta coletar cristais; anões acusam vigílias élficas, conflito iminente",
+     "Tropas do Oeste se agrupam para invasão",
+     "Edrom pode ainda estar vivo; adoradores de Edrom sumiram viajantes",
+     "Torre de Ébano oculta no interior das estepes",
+     "Catacumbas do Império Central podem estar intactas",
+     "Esquadra de mortos-vivos nas brumas do Suz"
+    ]
+   },
+   "paginas": [
+    16,
+    22
+   ]
+  },
+  {
+   "nome": "Mangues",
+   "tipo": "regiao",
+   "aliases": [
+    "Os Mangues"
+   ],
+   "resumo": "Região mais meridional do Mundo Conhecido, formada após o Cataclismo quando o Mar de Suz invadiu a planície e a Estepe das Vinte Mil Almas virou pântano. É quente, úmida, repleta de lama, salgueiros negros e o maior berço de mortos-vivos de Tagmar. Vivem ali Sekbet, Napóis e Goura, além de transmorfos; os humanos só em Uno.",
+   "campos": {
+    "Clima": "Quente e úmido; chove todos os dias",
+    "Habitantes": [
+     "Sekbet",
+     "Napól",
+     "Goura",
+     "Mortos-vivos"
+    ],
+    "Acesso": "Por barco, pelo porto do Forte Estrela do Mar",
+    "Terreno": "Pântano e lamaçal de cerca de 500 km (leste-oeste) por 200 km (norte-sul)",
+    "Perigos": [
+     "Mortos-vivos",
+     "Salgueiros dos Mangues",
+     "Águas escuras",
+     "Calor dos Mangues",
+     "Transmorfos",
+     "Monstro do Mangue",
+     "Mosca dos Mortos"
+    ],
+    "Capital": "Uno (colônia humana)"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Uno",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Única colônia humana dos Mangues, no Monte Grendel, fundada por Edil Nargo e sobreviventes da expedição de Portis (1494 D.C. na cronologia). 'Uno' significa Terra Seca ou lugar seguro em Napól. Funciona como base de exploradores, mercenários e estudiosos, e é abastecida por barco a cada seis meses. ",
+   "campos": {
+    "Reino": "Mangues",
+    "Conhecida por": "Única colônia humana dos Mangues; base de exploração",
+    "Governante": "Capitão Edil Nargo",
+    "População": "Fortaleza para até 500 pessoas"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Portis"
+   ],
+   "resumo": "Reino humano de onde vieram os exploradores que fundaram Uno.",
+   "campos": {},
+   "paginas": [
+    14,
+    16
+   ]
+  },
+  {
+   "nome": "Forte Estrela do Mar",
+   "tipo": "local",
+   "aliases": [
+    "forte estrela do mar"
+   ],
+   "resumo": "Forte e porto na costa sul dos Mangues, construído por Edil Nargo a partir de 1480 D.C. (dois meses de obra), dedicado a Ganis. Atacado e destruído por Sekbets e Elfos Sombrios em 1488 e reconstruído em 1496 sob Cassel. Dele sai um barco a cada seis meses para Quessedir.",
+   "campos": {
+    "Onde fica": "Mangues",
+    "Função": "Porto de desembarque"
+   },
+   "paginas": [
+    16,
+    19,
+    20
+   ]
+  },
+  {
+   "nome": "Plana",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Plana"
+   ],
+   "resumo": "Reino encantador ao norte do continente, de onde vem o comerciante Hesoj.",
+   "campos": {},
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Hesoj",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Comerciante, terceiro filho de Drenior de Plana, que há mais de vinte e cinco anos faz comércio com as Terras Selvagens e orienta aventureiros sobre a rota segura.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Comerciante",
+    "Onde está": "Agrimir"
+   },
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Drenior",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Nobre comerciante do reino de Plana, pai de Hesoj.",
+   "campos": {
+    "Profissão": "Comerciante"
+   },
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Rutanor",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Aventureiro vindo de Portis que busca o caminho para as Terras Selvagens com Milael.",
+   "campos": {
+    "Profissão": "Aventureiro"
+   },
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Milael",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Aventureiro vindo de Portis que busca o caminho para as Terras Selvagens com Rutanor.",
+   "campos": {
+    "Profissão": "Aventureiro"
+   },
+   "paginas": [
+    14
+   ]
+  },
+  {
+   "nome": "Alus",
+   "tipo": "cidade",
+   "aliases": [
+    "vila de Alus"
+   ],
+   "resumo": "Pequena e alegre vila próxima à nascente do rio Odem, anterior ao Reino de Ludgrim, lar da infância de Kerdal. Foi massacrada e incendiada por uma horda de orcos vinda do sul no ano 1100 D.C.",
+   "campos": {
+    "Onde fica": "Perto da nascente do rio Odem"
+   },
+   "paginas": [
+    8,
+    10
+   ]
+  },
+  {
+   "nome": "Kerdal",
+   "tipo": "personagem",
+   "aliases": [
+    "lorde Kerdal"
+   ],
+   "resumo": "Narrador do prólogo, paladino de Crisagom, que hoje é um lorde idoso mas foi um menino fazendeiro em Alus. Após o massacre da vila, partiu para o sul e para as Terras Selvagens em busca do pai.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Lorde",
+    "Religião": "Crisagom"
+   },
+   "paginas": [
+    8,
+    12
+   ]
+  },
+  {
+   "nome": "Ilara",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Meia-elfa, filha do comerciante Colgar, por quem Kerdal era apaixonado; foi morta pelos orcos no ataque a Alus.",
+   "campos": {
+    "Raça": "Meio-elfo"
+   },
+   "paginas": [
+    9,
+    11
+   ]
+  },
+  {
+   "nome": "Colgar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Grande comerciante, alto e gordo, de fama justa e humilde, que visitava Alus a cada três meses e dava doces às crianças. Pai de Ilara.",
+   "campos": {
+    "Profissão": "Comerciante"
+   },
+   "paginas": [
+    9
+   ]
+  },
+  {
+   "nome": "Crisagom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade que intercede pelas almas dos justos nos tribunais de Cruine no Dia dos Justos; Kerdal é seu paladino.",
+   "campos": {
+    "Domínios": "Justiça"
+   },
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus da morte, cujos tribunais julgam as almas e cujos portões os mortos atravessam na noite do Dia dos Justos.",
+   "campos": {
+    "Domínios": "Morte"
+   },
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "nome": "Dia dos Justos",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Penúltimo dia do ano, em que Crisagom intercede pelas almas nos tribunais de Cruine. Crê-se que os mortos atravessem o véu e andem entre os vivos; deixa-se comida como oferenda perto dos fogões até que Cruine os leve de volta.",
+   "campos": {
+    "Quando": "Penúltimo dia do ano"
+   },
+   "paginas": [
+    8
+   ]
+  },
+  {
+   "nome": "Orco",
+   "tipo": "raca",
+   "aliases": [
+    "Orcos"
+   ],
+   "resumo": "Humanoides altos e muito fortes, de rostos deformados e corpos peludos como ursos, que portam espadas, machados e lanças. Em Alus são descritos como criaturas selvagens vindas do sul.",
+   "campos": {
+    "Aparência": "Altos, fortes, rosto deformado, peludos como ursos",
+    "Onde vive": "Sul, Montanhas Morânicas e Geleiras"
+   },
+   "paginas": [
+    10,
+    11
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Agrimir",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Agrimir",
+   "para": "Montanhas Morânicas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Agrimir",
+   "para": "Terras Selvagens",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Agrimir",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Montanhas Morânicas",
+   "para": "Terras Selvagens",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Cadeia Ergoniana",
+   "para": "Terras Selvagens",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Vulcão Forja",
+   "para": "Cadeia Ergoniana",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Krokanon",
+   "para": "Cadeia Ergoniana",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Grande Mar do Leste",
+   "para": "Terras Selvagens",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Trisque",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Trisque",
+   "para": "Grande Mar do Leste",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Leviatã",
+   "para": "Grande Mar do Leste",
+   "tipo": "habita"
+  },
+  {
+   "de": "Baía de Liên",
+   "para": "Lar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Lar",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Blur",
+   "para": "Cadeia Ergoniana",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Blur",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Blur",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Caridrândia",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Domo de Arminus",
+   "para": "Geleiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Geleiras",
+   "para": "Terras Selvagens",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grande Branco",
+   "para": "Geleiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Vermelhos",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Azuis",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Vermelhos",
+   "para": "Azuis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Orco da Geleira",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Gigante do Gelo",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Orco da Geleira",
+   "para": "Vermelhos",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Orco da Geleira",
+   "para": "Azuis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Orco da Geleira",
+   "para": "Orco",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Povos Nômades e Bárbaros",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Estepes Vítreas",
+   "para": "Terras Selvagens",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Mangues",
+   "para": "Terras Selvagens",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Napól",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Goura",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Uno",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Uno",
+   "para": "Portis",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Forte Estrela do Mar",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Hesoj",
+   "para": "Plana",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Hesoj",
+   "para": "Drenior",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Rutanor",
+   "para": "Portis",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Milael",
+   "para": "Portis",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Alus",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Alus",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ilara",
+   "para": "Colgar",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Ilara",
+   "para": "Alus",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Colgar",
+   "para": "Alus",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Orco",
+   "para": "Alus",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Crisagom",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Dia dos Justos",
+   "para": "Crisagom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Dia dos Justos",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

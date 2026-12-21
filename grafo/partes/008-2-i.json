@@ -1,0 +1,993 @@
+{
+ "livro": "008",
+ "paginas": [
+  132,
+  134
+ ],
+ "entidades": [
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Filanti",
+    "Moldânia Inferior",
+    "filantiano",
+    "filantianos"
+   ],
+   "resumo": "Reino de grandes planícies, clima subtropical e cavalos magníficos, surgido da independência do vice-reinado da Moldânia Inferior sob Filam de Chats. Tem defesas naturais (Palomares, Gironde, Keiss, Denégrio). Hoje vive um período conturbado: o rei Mar II está recluso, o conselheiro Ludur governa de fato, a Seita reaparece e o reino se militariza e se expande, preocupando os vizinhos.",
+   "campos": {
+    "Capital": "Chats (a Cidade Branca)",
+    "Governo": "Monarquia feudal",
+    "Governante": "Rei Mar II (rainha Líliam, príncipe Argus; conselheiro Ludur)",
+    "Raças": [
+     "Humanos (camponeses em maioria)"
+    ],
+    "Religião": "Selimom (em declínio), Blator (em ascensão) e Sevides",
+    "Clima": "Subtropical, cada vez mais frio",
+    "Terreno": "Grandes planícies",
+    "Economia": "Pecuária (cavalos, bovinos, carneiros), laticínios, agricultura",
+    "Rumores": "Dizem que o conselheiro Ludur é um demônio disfarçado e quem governa de fato; a Seita tem seus maiores focos em Filanti. Os impostos variam de um terço a um quinto e são cobrados em dias secretos."
+   },
+   "paginas": [
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "nome": "Chats",
+   "tipo": "cidade",
+   "aliases": [
+    "Cidade Branca"
+   ],
+   "resumo": "Capital de Filanti desde Filam, sede dos Cavaleiros Brancos, conhecida como a Cidade Branca.",
+   "campos": {
+    "Reino": "Filanti",
+    "Conhecida por": "Capital, Cavaleiros Brancos"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Filam de Chats",
+   "tipo": "personagem",
+   "aliases": [
+    "Filam",
+    "rei Filam"
+   ],
+   "resumo": "Bravo guerreiro de Crizagom, herói da independência de Filanti. Revoltou-se em 830 D.C., foi coroado rei, resistiu 50 anos de guerra contra o Império Molda e fundou a Mesa de Prata. Morreu em 940 após reinar 58 anos.",
+   "campos": {
+    "Profissão": "Guerreiro",
+    "Cargo": "Primeiro rei da Moldânia Inferior (Filanti)",
+    "Onde está": "Falecido"
+   },
+   "paginas": [
+    132,
+    133
+   ]
+  },
+  {
+   "nome": "Fétor I",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filho de Filam, rei da Moldânia Inferior desde 940 D.C.; mudou o nome do reino para Filanti em homenagem ao pai.",
+   "campos": {
+    "Cargo": "Rei de Filanti"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Celto I",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Neto de Fétor I, rei que se casou com uma nobre de Runa, provocando a saída de seu primo Aza, perdeu a guerra contra ele e criou os Cavaleiros Brancos.",
+   "campos": {
+    "Cargo": "Rei de Filanti"
+   },
+   "paginas": [
+    133,
+    134
+   ]
+  },
+  {
+   "nome": "Aza",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Primo de Celto I e comandante da Mesa de Prata. Retirou o apoio ao rei, partiu ao norte com milhares de cavaleiros e fundou o reino de Azanti, cuja cidade de Zanta Celto não aceitou.",
+   "campos": {
+    "Cargo": "Comandante da Mesa de Prata; fundador de Azanti"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Mesa de Prata",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Ordem de cavaleiros criada por Filam para governar feudos, vilas e cidades junto ao monarca, unida por rigoroso código em defesa da monarquia, justiça e paz. Perdeu seus melhores quadros quando Aza partiu.",
+   "campos": {
+    "Sede": "Chats",
+    "Líder": "Aza (último comandante)",
+    "Objetivo": "Defender a monarquia, a justiça e a paz"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Cavaleiros Brancos",
+   "tipo": "organizacao",
+   "aliases": [
+    "Cavalaria Filantiana"
+   ],
+   "resumo": "Nobre e lendária cavalaria, elite do exército de Chats, criada por Celto I para defender o reino física e moralmente; reestruturada por Maeros III. Mantém as estradas perto da capital com a milícia.",
+   "campos": {
+    "Sede": "Chats",
+    "Líder": "Sir Malcom",
+    "Objetivo": "Defender a integridade do reino"
+   },
+   "paginas": [
+    132,
+    134
+   ]
+  },
+  {
+   "nome": "Mar II",
+   "tipo": "personagem",
+   "aliases": [
+    "rei Mar II"
+   ],
+   "resumo": "Atual rei de Filanti, cada vez mais recluso, que deixa as decisões para Ludur.",
+   "campos": {
+    "Cargo": "Rei de Filanti",
+    "Onde está": "Chats",
+    "Personalidade": "Recluso"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Líliam",
+   "tipo": "personagem",
+   "aliases": [
+    "rainha Líliam"
+   ],
+   "resumo": "Rainha de Filanti, esposa de Mar II.",
+   "campos": {
+    "Cargo": "Rainha de Filanti"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Argus",
+   "tipo": "personagem",
+   "aliases": [
+    "príncipe Argus"
+   ],
+   "resumo": "Primogênito de Mar II, príncipe de Filanti.",
+   "campos": {
+    "Cargo": "Príncipe herdeiro"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Ludur",
+   "tipo": "personagem",
+   "aliases": [
+    "Lorde Ludur",
+    "conselheiro Ludur",
+    "conselheiro real"
+   ],
+   "resumo": "Conselheiro real de Filanti, de enorme influência sobre o rei; dizem que governa de fato e que seria um demônio disfarçado, ligado à Seita.",
+   "campos": {
+    "Cargo": "Conselheiro real",
+    "Onde está": "Chats",
+    "Rumores": "Dizem que é um demônio disfarçado e ligado à Seita."
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Eldor, Marquês de Agrápia",
+   "tipo": "personagem",
+   "aliases": [
+    "Marquês de Agrápia"
+   ],
+   "resumo": "Nobre influente de Filanti.",
+   "campos": {
+    "Cargo": "Marquês de Agrápia"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Eldor, Conde de Fétor",
+   "tipo": "personagem",
+   "aliases": [
+    "Conde de Fétor"
+   ],
+   "resumo": "Nobre influente de Filanti, Conde de Fétor.",
+   "campos": {
+    "Cargo": "Conde de Fétor"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Lorak",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo Sacerdote de Blator em Filanti.",
+   "campos": {
+    "Cargo": "Sumo Sacerdote de Blator"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Sir Cristiam",
+   "tipo": "personagem",
+   "aliases": [
+    "Cristiam"
+   ],
+   "resumo": "Capitão da guarda real de Filanti.",
+   "campos": {
+    "Cargo": "Capitão da guarda real"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Sir Malcom",
+   "tipo": "personagem",
+   "aliases": [
+    "Malcom"
+   ],
+   "resumo": "Líder dos Cavaleiros Brancos.",
+   "campos": {
+    "Cargo": "Líder dos Cavaleiros Brancos"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Maeros III",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Rei de Filanti que, após a derrota da Seita em 1406, tornou Azanti protetorado (ducado), reconstruiu o reino e reestruturou os Cavaleiros Brancos.",
+   "campos": {
+    "Cargo": "Rei de Filanti"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Jonas II",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Rei de Filanti em 1360, autor de um lamento sobre a guerra da Seita.",
+   "campos": {
+    "Cargo": "Rei de Filanti (1360 D.C.)"
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Alvor XI",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Rei de Saravossa e líder da Aliança dos Povos, morto numa batalha nos campos de Filanti em 1390.",
+   "campos": {
+    "Cargo": "Rei de Saravossa",
+    "Onde está": "Morto"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Revolta de Filam",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Em 830 D.C., diante da imposição de religião única por Hermom, Filam de Chats se revoltou com apoio de fiéis de Blator e Palier, declarou o fim do vice-reinado e, após 50 anos de guerra, o Império Molda se esfacelou e a Moldânia Inferior foi aceita como independente.",
+   "campos": {
+    "Quando": "830 D.C. e 50 anos de guerra",
+    "Onde": "Moldânia Inferior",
+    "Consequências": "Independência de Filanti"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Guerra Filanti contra Azanti",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Guerra de Celto I contra Aza após a fundação de Zanta, que terminou com o reconhecimento da independência de Azanti.",
+   "campos": {
+    "Quando": "Cerca de 990 D.C.",
+    "Onde": "Filanti e Azanti",
+    "Consequências": "Independência de Azanti; criação dos Cavaleiros Brancos"
+   },
+   "paginas": [
+    133,
+    134
+   ]
+  },
+  {
+   "nome": "Guerra da Seita contra Filanti",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "A Seita ignorou Filanti por 50 anos; depois os 13 Príncipes do Inferno se voltaram contra ela, que se uniu à Aliança em 1290, resistiu cem anos e caiu em 1390, dominada por Bankdis e orcos até 1406.",
+   "campos": {
+    "Quando": "1290 a 1406 D.C.",
+    "Onde": "Filanti",
+    "Consequências": "Cidades controladas, povo morto ou escravizado; Azanti vira ducado de Filanti"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Montes Palomares",
+   "tipo": "regiao",
+   "aliases": [
+    "Palomares"
+   ],
+   "resumo": "Cadeia de montanhas quase intransponível que separa Filanti de Verrogar ao sul.",
+   "campos": {
+    "Terreno": "Cadeia de montanhas"
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Floresta de Gironde",
+   "tipo": "regiao",
+   "aliases": [
+    "Gironde"
+   ],
+   "resumo": "Floresta mal assombrada a sudeste de Filanti, que a separa de Marana e Luna; quem a atravessa quase nunca volta.",
+   "campos": {
+    "Perigos": "Valentes e desavisados desaparecem"
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Cordilheira de Keiss",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Cadeia de montanhas que separa Filanti de Portis e das Cidades-Estado, ao norte e nordeste; causa invernos frios e verão quente.",
+   "campos": {
+    "Terreno": "Montanhas"
+   },
+   "paginas": [
+    132,
+    133
+   ]
+  },
+  {
+   "nome": "Lago Denégrio",
+   "tipo": "regiao",
+   "aliases": [
+    "Filho de Ganis",
+    "Denégrio"
+   ],
+   "resumo": "Maior lago de Tagmar, chamado Filho de Ganis, que separa Filanti do resto do continente a oeste; navegável.",
+   "campos": {
+    "Terreno": "Lago"
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Azanti",
+   "tipo": "reino",
+   "aliases": [
+    "Ducado de Azanti"
+   ],
+   "resumo": "Reino fundado por Aza ao norte de Filanti, hoje ducado e protetorado de Filanti desde 1406.",
+   "campos": {
+    "Governo": "Ducado, protetorado de Filanti"
+   },
+   "paginas": [
+    133,
+    134
+   ]
+  },
+  {
+   "nome": "Zanta",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade criada por Aza no norte, motivo da guerra contra Celto I.",
+   "campos": {
+    "Reino": "Azanti"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Crizagom",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Terra natal do guerreiro Filam de Chats.",
+   "campos": {},
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Pacri",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Localidade de clima bom de Filanti, junto com Capela e Verda.",
+   "campos": {},
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Capela",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Localidade de clima bom de Filanti, junto com Pacri e Verda.",
+   "campos": {},
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Verda",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Localidade de clima bom de Filanti, junto com Pacri e Capela.",
+   "campos": {},
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Agrápia",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Marquesado de Filanti governado por Eldor.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Fétor",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de Filanti, condado de Eldor.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus da guerra, em ascensão em Filanti, onde seus sacerdotes arrebanham centenas de seguidores.",
+   "campos": {
+    "Domínios": "Guerra"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus cujo culto está em declínio em Filanti.",
+   "campos": {},
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Sevides",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus da agricultura, ainda bastante cultuado em Filanti; sua igreja não se envolve em querelas palacianas.",
+   "campos": {
+    "Domínios": "Agricultura"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "Bankdis"
+   ],
+   "resumo": "Movimento demonista que cresceu a partir de 1220 e domina Filanti em seu pior período; há indícios de seu reaparecimento com focos em Filanti.",
+   "campos": {},
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "13 Príncipes do Inferno",
+   "tipo": "organizacao",
+   "aliases": [
+    "13 Senhores do Inferno",
+    "Senhores Infernais"
+   ],
+   "resumo": "Treze poderosos demônios que lideram a Seita, que firmaram uma trégua em 1390 para destruir a aliança do norte.",
+   "campos": {
+    "Membros": "Inclui Morrigalti"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino belicoso ao sul de Filanti, com quem fez tratado de paz em 885 D.C.",
+   "campos": {},
+   "paginas": [
+    132,
+    133
+   ]
+  },
+  {
+   "nome": "Luna",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino reconhecido como independente por Filanti em 890 D.C.",
+   "campos": {},
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino pacífico a noroeste de Filanti, o cérebro de Tagmar.",
+   "campos": {},
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Conti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino pacífico a noroeste de Filanti, conhecido por seus vinhos.",
+   "campos": {},
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino mágico ao norte de Filanti.",
+   "campos": {},
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Marana",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino ao sudeste de Filanti, separado dela pela floresta de Gironde.",
+   "campos": {},
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Runa",
+   "tipo": "cidade",
+   "aliases": [
+    "Cidade-Estado de Runa"
+   ],
+   "resumo": "Cidade-estado de cuja nobre Celto I se casou.",
+   "campos": {},
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Hermom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote de Blator que assumiu o trono da Moldânia em 830 D.C. e impôs religião única.",
+   "campos": {},
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Saravossa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de onde vinham os burocratas do Império Molda e rei da Aliança dos Povos.",
+   "campos": {},
+   "paginas": [
+    133,
+    134
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Chats",
+   "para": "Filanti",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Chats",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Filanti",
+   "para": "Verrogar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Filanti",
+   "para": "Marana",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Filanti",
+   "para": "Luna",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Filanti",
+   "para": "Portis",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Filanti",
+   "para": "Azanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Filanti",
+   "para": "Calco",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Filanti",
+   "para": "Conti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Filanti",
+   "para": "Azanti",
+   "tipo": "governa"
+  },
+  {
+   "de": "Azanti",
+   "para": "Filanti",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Azanti",
+   "para": "Filanti",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Filanti",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Filanti",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Filanti",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Mar II",
+   "para": "Filanti",
+   "tipo": "governa"
+  },
+  {
+   "de": "Líliam",
+   "para": "Mar II",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Argus",
+   "para": "Mar II",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Ludur",
+   "para": "Filanti",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Ludur",
+   "para": "Mar II",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Ludur",
+   "para": "Seita",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Eldor, Marquês de Agrápia",
+   "para": "Agrápia",
+   "tipo": "governa"
+  },
+  {
+   "de": "Eldor, Conde de Fétor",
+   "para": "Fétor",
+   "tipo": "governa"
+  },
+  {
+   "de": "Fétor",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Agrápia",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lorak",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Lorak",
+   "para": "Filanti",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Sir Cristiam",
+   "para": "Filanti",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Sir Malcom",
+   "para": "Cavaleiros Brancos",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Cavaleiros Brancos",
+   "para": "Chats",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Mesa de Prata",
+   "para": "Chats",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Filam de Chats",
+   "para": "Filanti",
+   "tipo": "criou"
+  },
+  {
+   "de": "Filam de Chats",
+   "para": "Mesa de Prata",
+   "tipo": "criou"
+  },
+  {
+   "de": "Filam de Chats",
+   "para": "Crizagom",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Filam de Chats",
+   "para": "Revolta de Filam",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Revolta de Filam",
+   "para": "Filanti",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Hermom",
+   "para": "Filam de Chats",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Fétor I",
+   "para": "Filam de Chats",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Celto I",
+   "para": "Fétor I",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Celto I",
+   "para": "Aza",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Celto I",
+   "para": "Aza",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Celto I",
+   "para": "Cavaleiros Brancos",
+   "tipo": "criou"
+  },
+  {
+   "de": "Celto I",
+   "para": "Runa",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Aza",
+   "para": "Mesa de Prata",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Aza",
+   "para": "Azanti",
+   "tipo": "criou"
+  },
+  {
+   "de": "Zanta",
+   "para": "Azanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Guerra Filanti contra Azanti",
+   "para": "Azanti",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Celto I",
+   "para": "Guerra Filanti contra Azanti",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Aza",
+   "para": "Guerra Filanti contra Azanti",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Maeros III",
+   "para": "Azanti",
+   "tipo": "governa"
+  },
+  {
+   "de": "Maeros III",
+   "para": "Cavaleiros Brancos",
+   "tipo": "criou"
+  },
+  {
+   "de": "Alvor XI",
+   "para": "Saravossa",
+   "tipo": "governa"
+  },
+  {
+   "de": "Alvor XI",
+   "para": "Aliança dos Povos",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Filanti",
+   "para": "Aliança dos Povos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Guerra da Seita contra Filanti",
+   "para": "Filanti",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Seita",
+   "para": "Guerra da Seita contra Filanti",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "13 Príncipes do Inferno",
+   "para": "Seita",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Montes Palomares",
+   "para": "Filanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Montes Palomares",
+   "para": "Verrogar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Floresta de Gironde",
+   "para": "Filanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Cordilheira de Keiss",
+   "para": "Filanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Cordilheira de Keiss",
+   "para": "Portis",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Lago Denégrio",
+   "para": "Filanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Pacri",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Capela",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Verda",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Filanti",
+   "para": "Moldânia",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Jonas II",
+   "para": "Filanti",
+   "tipo": "governa"
+  }
+ ]
+}

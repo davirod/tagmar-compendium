@@ -1,0 +1,328 @@
+{
+  "livro": "021",
+  "paginas": [152, 170],
+  "entidades": [
+    {"nome": "Criaturas Místicas", "tipo": "criatura", "resumo": "Categoria do bestiário (capítulo 6.7) com bestas mágicas, seres lendários e criaturas de origem mística: águias gigantes, cronomantes, fênix, gênios, grifos, hipocampus, hipogrifos, lagartos do gelo, leviatã, mantícoras e pégasus.", "campos": {"Capítulo": "6.7"}, "paginas": [153]},
+    {
+      "nome": "Águia Gigante",
+      "tipo": "criatura",
+      "aliases": ["Águias Gigantes", "Águia Gigante Comum", "Águia Gigante Nobre", "Nobre Águia Gigante"],
+      "resumo": "Ave rara de beleza que pasma, penugem marrom e cabeça branca, olhos de inteligência profunda e capaz de falar com qualquer criatura racional. As lendas a descrevem como força invencível a serviço da justiça, que protege até o fim criaturas de alma pura. Estima-se uma dúzia no mundo conhecido, apenas duas nobres; respeitam os sacerdotes de Maira, Crizagom e Selimom.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Organização": "Solitário", "Habitat": "Montanhas",
+        "Comportamento": "Dizem ser servidoras dos Deuses do bem, que lhes deram inteligência e poderes contra o mal",
+        "Ataques": ["Bicada", "Garras", "Relâmpago (Nobre)"],
+        "Variantes": [
+          "Comum: estágio 13, EF 65, EH 260, defesa M2; 992 kg / 3 m / envergadura 7 m; Liderança(12), Navegação(17), Persuasão(17), Usar os Sentidos(32), Esquiva(15); magias Fanatismo 7, Medo 8, Resistência Elemental 10, Detecções 10, Controle Climático 7, Contatos Mentais 9",
+          "Nobre: estágio 18, EF 82, EH 378, defesa M4; 1521 kg / 4 m / envergadura 10 m; Esquiva(22); as mesmas magias mais Empatia 9 (3x/dia, respeito e admiração), Quebra de Encantos 9 (1x/dia), Apelo 7 (1x/semana), Empatia Animal 7 constante (só águias e falcões) e raio elétrico pela boca a cada 4 rodadas"
+        ],
+        "Atributos": "Comum: INT(2), AUR(3), CAR(2), FOR(3), FIS(3), AGI(2), PER(2). Nobre: INT(4), AUR(4), CAR(4), FOR(3), FIS(4), AGI(4), PER(3)",
+        "Velocidade": "10 andando, 85 voando (atribuído a ambas; leitura da tabela)",
+        "Nota": "Tabela de dano embaralhada."
+      },
+      "paginas": [153]
+    },
+    {
+      "nome": "Besta das Dunas",
+      "tipo": "criatura",
+      "aliases": ["Bestas das Dunas"],
+      "resumo": "Criatura de 3 a 4 m de diâmetro e 5 m de corpo mais 3 m de cauda, parecida com uma arraia gigante e magicamente adaptada à vida terrestre em desertos. Move-se sob a areia, salta até 10 m e tenta derrubar, agarrar e arrastar a vítima para baixo da areia, onde ela morre asfixiada em 3 rodadas. Rondam oásis e rotas comerciais, nunca cidades.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Estágio": "8", "EF": "57", "EH": "120", "Defesa": "M1", "Ataques": "Mordida",
+        "Organização": "Solitário", "Habitat": "Deserto (mais frequentemente em Blirga)",
+        "Comportamento": "Difícil de perceber (Observar difícil; guias do deserto têm -2 níveis de dificuldade). Machos têm espinhos no dorso; fêmeas, dorso liso.",
+        "Ataques especiais": "Após 2 rodadas em linha reta, salta até 10 m para morder e agarrar; vítima atingida no físico testa Força (a da besta é 2) ou cai; um segundo acerto exige Escapar (médio) ou é arrastada para baixo da areia; acertar o físico da besta a faz soltar",
+        "Habilidades": "Usar os Sentidos(9); Ataque Oportuno(9), Bote(8), Prender(médio)",
+        "Peso e altura": "800 kg / 1 a 1,5 m",
+        "Atributos": "INT(i), AUR(0), CAR(-1), FOR(2), FIS(1), AGI(1), PER(1)",
+        "Velocidade": "15 + especial"
+      },
+      "paginas": [154]
+    },
+    {
+      "nome": "Corcel de Fogo",
+      "tipo": "criatura",
+      "aliases": ["Corcéis de Fogo"],
+      "resumo": "Cavalo selvagem majestoso de pelagem quase escarlate e crina clara que deixa trilha de fogo e fumaça por onde passa. Segundo as lendas nômades, era a raça de cavalos reais que servia Maira em seus passeios matinais. Destemido e indomável, só aceita como montador homens de coração puro e defensores de uma causa justa, sem sela nem arreio. Existe uma única manada nas planícies do Mundo Conhecido.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Estágio": "6", "EF": "53", "EH": "54", "Defesa": "M2", "Ataques": ["Coice", "Mordida"],
+        "Organização": "Grupo Médio", "Habitat": "Vales e planícies",
+        "Comportamento": "Ligados por empatia telepática, que se estende ao cavaleiro se este for devoto fervoroso de Maira; o fogo apaga os rastros e cria um rastro falso, como Despistamento 4. Nenhum pode ser domesticado.",
+        "Pontos fortes": "Nada o assusta; resistência como a magia Infatigável (grandes distâncias por três dias e três noites); ataques de fogo causam 25% a menos de dano",
+        "Habilidades": "Corrida(14), Natação(10), Seguir Trilhas(10), Usar os Sentidos(10); Carga de Quadrúpede(8), Esquiva(8), Imprevisibilidade(8)",
+        "Magias e poderes especiais": "Constantes: Empatia Animal 7, Despistamento 4, Infatigável 11",
+        "Peso e altura": "675 kg / 1,7 a 1,8 m",
+        "Atributos": "INT(i), AUR(2), CAR(2), FOR(5), FIS(2), AGI(2), PER(2)",
+        "Velocidade": "40",
+        "Lenda": "Um rei do 2º ciclo cruzou seu garanhão com as éguas do haras real e criou os brazirim, cavalos mais velozes e robustos que permitem treino; treinadores nômades sonham em ter um corcel de fogo."
+      },
+      "paginas": [155, 156]
+    },
+    {
+      "nome": "Cronomante",
+      "tipo": "criatura",
+      "aliases": ["Cronomantes", "Cronomante Menor", "Portador do Fim"],
+      "resumo": "Ser antigo e misterioso criado como arma pelo Titã Cronus; só os mais esquivos sobreviveram à primeira era, refugiados no Éter, e viraram lenda. Corpo de energia temporal enegrecida, manto com capuz, flutua e se desloca por pequenos teleportes; alimenta-se roubando o tempo de vida dos seres vivos (um dia por rodada de contato; recupera 1 ponto de EF, EH e Karma a cada dez dias consumidos). Rumores dizem que místicos o estão evocando. Existe um Cronomante responsável pelas linhas temporais, o Portador do Fim.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Organização": "Solitário",
+        "Comportamento": "Comunica-se por telepatia ou vibrações sonoras, entende todas as línguas; prefere luta estratégica à distância, ou dois ataques de Toque. Ao morrer, desfaz-se em pó enegrecido e deixa o manto.",
+        "Pontos fortes": "Imune a efeitos de terceiros que alterem sua idade; atravessa matéria (só se move para onde enxerga); três esferas orbitando (lançadas contra até 3 alvos, fundíveis com +4 de dano por esfera, ou usadas para contrapor forças, ao custo de uma por alvo por rodada; duram 5 rodadas; cada nível de efeito dá +4 de dano e +10 m)",
+        "Variantes": [
+          "Menor: estágio 1, EF 23, EH 17, defesa L1, 100 kg / 1 m, Karma 35; Aprisionar 1, Negação Mística 1, Refletir 1",
+          "Tipo I: estágio 3, EF 27, EH 51, defesa M2, 150 kg / 1,5 m, Karma 45; Aprisionar 3, Bloqueio Místico 3, Negação Mística 3, Refletir 3, Proteção Mental 3",
+          "Tipo II: estágio 7, EF 33, EH 133, defesa M3, 200 kg / 2 m, Karma 55; Aprisionar 5, Bloqueio Místico 5, Encolhimento 5, Esquecimento 4, Negação Mística 5, Refletir 5, Proteção Mental 5",
+          "Tipo III: estágio 12, EF 36, EH 228, defesa P4, 250 kg / 2,5 m, Karma 65; Aprisionar 10, Bloqueio Místico 10, Encolhimento 9, Esquecimento 10, Negação Mística 10, Quebra de Encanto 12, Refletir 9, Proteção Mental 12, Transporte Dimensional 9",
+          "Tipo IV: estágio 25, EF 41, EH 525, defesa P5, 300 kg / 3 m, Karma 75; acrescenta Aprimoramento 20, Energia Primordial 20, Esfera Karmática 20, Quebra de Encanto 25, Proteção Mental 25",
+          "Tipo V: estágio 30, EF 51, EH 630, defesa P6, 500 kg / 3,5 m, Karma 85; acrescenta Forma Espectral 20, Transformação Coletiva 20, Quebra de Encanto 30, Proteção Mental 30"
+        ],
+        "Ataques": "Toque",
+        "Habilidades": "Ações Furtivas, Acrobacias, Corrida, Escapar, Etiqueta, Misticismo, Navegação, Persuasão, Religião, Seguir Trilhas, Usar os Sentidos (de 2 a 5 no Menor até 30 a 46 no Tipo V); Extrair Informação(30) no Tipo IV; Liderança(30) no Tipo V",
+        "Atributos": "Menor: INT(2), AUR(2), CAR(0), FOR(0), FIS(3), AGI(1), PER(1). Tipo V: INT(8), AUR(10), CAR(0), FOR(5), FIS(7), AGI(6), PER(6)",
+        "Nota": "Os encantos têm o mesmo nível do estágio. O campo Habitat ficou em branco no livro."
+      },
+      "paginas": [156, 157, 158]
+    },
+    {
+      "nome": "Fênix",
+      "tipo": "criatura",
+      "aliases": ["Fênix"],
+      "resumo": "Ave belíssima e raríssima de penas vermelhas brilhantes arroxeadas nas pontas e olhos negros, de canto emocionante e natureza benigna, símbolo de esperança e continuidade após a morte (reverenciada pelos elfos, respeitada pelos anões, usada na heráldica). Provavelmente só existe uma, com vida em torno de mil anos, que ressurge das cinzas; as cinzas ressuscitam um morto de no máximo 13 anos, como um elixir da vida.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Estágio": "11", "EF": "9", "EH": "209", "Defesa": "L3", "Ataques": "Bicada",
+        "Organização": "Solitário", "Habitat": "Qualquer um",
+        "Comportamento": "Comunica-se mentalmente com qualquer criatura racional; raramente luta corpo a corpo, usando Barreira Mística; ao sentir a morte, constrói uma pira de ramos de canela, consome-se e uma nova Fênix nasce das cinzas, que leva as cinzas da anterior a lugar desconhecido",
+        "Pontos fortes": "Regenera 4 EH por rodada e 1 EF por minuto; imune a fogo e calor; Empatia Animal 7 constante com aves",
+        "Habilidades": "Persuasão(12), Usar os Sentidos(17)",
+        "Magias e poderes especiais": "Piromanipulação 10, Barreira Mística 10, Bola de Fogo 9, Resistência Elemental 10, Curas Físicas 9, Canção do Ânimo 10, Telecinese 9 (move, arrasta e derruba 5 vezes mais)",
+        "Peso e altura": "15 kg / 0,8 a 1 m / envergadura 2 a 4 m",
+        "Atributos": "INT(4), AUR(5), CAR(1), FOR(1), FIS(2), AGI(3), PER(2)",
+        "Velocidade": "60 andando, 80 voando"
+      },
+      "paginas": [158, 159]
+    },
+    {
+      "nome": "Djim",
+      "tipo": "criatura",
+      "aliases": ["Djins", "Dijins", "Gênios", "Gênio"],
+      "resumo": "Gênio do ar: enorme criatura alada constituída de ar que pode assumir qualquer forma, vive no subsolo e frequenta ruínas. Armas comuns não o ferem, mas é suscetível a magia e pode virar escravo de quem domina as técnicas (histórias de gênios presos em lâmpadas mágicas que concedem desejos). Vive em sociedade tribal com reis, tribos e clãs, e tem disposição favorável aos humanos quando convém.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Estágio": "4", "EF": "0", "EH": "40", "Defesa": "L6", "Ataques": "Arma Elemental (energia do ar que some se solta)",
+        "Organização": "Solitário ou Grupo Pequeno", "Habitat": "Cavernas e Ruínas",
+        "Comportamento": "Bons ou maus, crentes e infiéis; pune humanos por atos nocivos e é responsabilizado por moléstias e acidentes; casa-se entre si ou com humanos; inferior aos demais gênios na hierarquia, mas forte e astucioso",
+        "Pontos fortes": "Armas comuns nada podem; livre de restrições físicas; só precisa tocar para causar dano; críticos usam a tabela de magia",
+        "Habilidades": "Escapar(16), Usar os Sentidos(8)",
+        "Magias e poderes especiais": "Aeroataque 5, Aeromanipulação 5, Invisibilidade 6, Azar 6 (cinco vezes por dia)",
+        "Peso e altura": "0 kg / 2 m",
+        "Atributos": "INT(2), AUR(3), CAR(0), FOR(0), FIS(0), AGI(6), PER(2)",
+        "Velocidade": "16",
+        "Nota": "O livro grafa 'Djim', 'Djins' e 'Dijins'."
+      },
+      "paginas": [160, 161]
+    },
+    {
+      "nome": "Ifrite",
+      "tipo": "criatura",
+      "aliases": ["Ifrites"],
+      "resumo": "Gênio do fogo: enorme criatura alada constituída de fogo que vive no subsolo e frequenta ruínas, tal como o Djim, imune a armas comuns e suscetível a magia. Em geral retratado como perverso e impiedoso; vive em sociedade tribal. Pouco se conhece de seus mundos de origem.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Estágio": "6", "EF": "7", "EH": "60", "Defesa": "L5", "Ataques": "Arma Elemental (energia do fogo)",
+        "Organização": "Solitário ou Grupo Pequeno", "Habitat": "Cavernas e Ruínas",
+        "Habilidades": "Escapar(16), Usar os Sentidos(12)",
+        "Magias e poderes especiais": "Piromanipulação 8, Bola de Fogo 5, Impotência 7 (três vezes por dia)",
+        "Peso e altura": "15 kg / 2 m",
+        "Atributos": "INT(1), AUR(4), CAR(0), FOR(0), FIS(0), AGI(5), PER(3)",
+        "Velocidade": "20"
+      },
+      "paginas": [160, 161]
+    },
+    {
+      "nome": "Grifo",
+      "tipo": "criatura",
+      "aliases": ["Grifos"],
+      "resumo": "Criatura provavelmente criada por magia, com metade dianteira de águia, traseira de leão e asas de grande envergadura. Carnívoro feroz que caça em bandos de 6 a 15 (1d10+5) e tem predileção por carne de cavalo; muito difícil de encontrar. Se defende o ninho, luta até a morte.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Estágio": "7", "EF": "53", "EH": "70", "Defesa": "L2", "Ataques": ["Bicada", "Garras"],
+        "Organização": "Grupo Pequeno", "Habitat": "Montanhas, planaltos, terrenos elevados em geral",
+        "Ataques especiais": "Combate melhor em voo; se a vítima pesa menos de 150 kg tenta içá-la com 75% de dano ou mais das garras, depois bica com +10 na Tabela de Resolução; em terra ou contra mais pesados exige 100% e dá +5. A vítima içada escapa só com Força Muito Difícil. Defendendo ninhos com filhotes: +9 colunas nos ataques, +20 na EH, luta até -10 na EF (e morre no fim).",
+        "Habilidades": "Usar os Sentidos(12); Ataque Oportuno(9), Carga Aérea(9), Carga de Arremesso(10), Esquiva(9), Imprevisibilidade(9)",
+        "Peso e altura": "650 kg / 1,5 m / envergadura 8 m",
+        "Atributos": "INT(i), AUR(0), CAR(-1), FOR(3), FIS(3), AGI(2), PER(2)",
+        "Velocidade": "18 em terra, 60 voando"
+      },
+      "paginas": [162]
+    },
+    {
+      "nome": "Hipocampus",
+      "tipo": "criatura",
+      "aliases": ["Hipocampus Comum", "Hipocampus Sentinela", "Hipocampo"],
+      "resumo": "Criatura como um grande cavalo coberto de escamas, com a parte posterior substituída por forte cauda de golfinho e dois sistemas respiratórios (água e ar). Segundo os sacerdotes de Ganis, os primeiros surgiram no início do Cataclisma como bênção para proteger os cavalos consagrados a Ganis, abrigando-os no mar. Vivem em grupos de até 50 no mar (até 10 em rios e lagos), liderados pela fêmea mais experiente, são pouco agressivos e nômades. Muito valorizados como montaria rara e pelas escamas.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Organização": "Grupo Médio", "Habitat": "Lagos, rios e oceanos",
+        "Comportamento": "Prefere submergir a lutar; ataca em grupo se preciso. Fêmeas prestes a parir ficam arredias e ganham Fúria(5) e Resistência à Dor(4). Capturados antes da maturidade podem ser treinados (nunca recuam, obedecem a um só dono que dá o nome); se o mestre morre, tornam-se ariscos e, se recapturados, morrem rápido. Vivem 60 a 100 anos; maturidade aos 10.",
+        "Variantes": [
+          "Comum: estágio 3, EF 46(47), EH 27, defesa M1, 500 kg / 1,8 a 1,9 m, cor clara entre verde e azul; Ações Furtivas(3), Corrida(7), Escapar(4), Navegação(5), Sobrevivência(6), Usar os Sentidos(6)",
+          "Sentinela: estágio 6, EF 50(51), EH 54, defesa M1, 600 kg / 2 a 2,2 m, listras avermelhadas, 2 a 6 por grupo, vigias que raramente fogem; Corrida(9), Navegação(9), Sobrevivência(8), Usar os Sentidos(8); Hidromanipulação 1x/dia",
+          "Fêmea Líder: Controle Climático 1x/dia"
+        ],
+        "Ataques": ["Cauda", "Mordida", "Cascos"],
+        "Atributos": "Comum: INT(i), AUR(0), CAR(1), FOR(4), FIS(2), AGI(1), PER(1). Sentinela: PER(2)",
+        "Valor": "Carne apreciada como iguaria; escamas leves, resistentes e antioxidantes valem altos preços e servem em joias"
+      },
+      "paginas": [163, 164]
+    },
+    {
+      "nome": "Hipogrifo",
+      "tipo": "criatura",
+      "aliases": ["Hipogrifos"],
+      "resumo": "Quadrúpede com frente de águia e traseira de cavalo, com asas de grande envergadura, provável produto de experiência mística. Rarissimo, vive em regiões isoladas; em voo é ágil e veloz, quase como o Pégasus. Carnívoro feroz que caça em grupos de 11 a 20 (1d10+10), ignora cavalos e pode ser domesticado se capturado nos 3 primeiros meses de vida.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Estágio": "5", "EF": "44", "EH": "45", "Defesa": "L3", "Ataques": ["Bicada", "Garras"],
+        "Organização": "Grupo Pequeno", "Habitat": "Montanhas, planaltos, terrenos elevados em geral",
+        "Comportamento": "Defendendo a ninhada: +7 colunas nos ataques, +15 EH, moral 20 e atacantes viram 'inimigo odiado'. Ninhos ficam juntos, sempre com ao menos 3 hipogrifos.",
+        "Habilidades": "Usar os Sentidos(12); Ataque Oportuno(7), Carga Aérea(8), Carga de Arremesso(7), Esquiva(8), Imprevisibilidade(7)",
+        "Peso e altura": "441 kg / 1,7 m / envergadura 8 m",
+        "Atributos": "INT(i), AUR(0), CAR(-1), FOR(2), FIS(2), AGI(3), PER(2)",
+        "Velocidade": "20 em terra, 80 voando",
+        "Valor": "Filhotes em idade de treino valem até 30 moedas de ouro"
+      },
+      "paginas": [165]
+    },
+    {
+      "nome": "Lagarto do Gelo",
+      "tipo": "criatura",
+      "aliases": ["Lagartos do Gelo"],
+      "resumo": "Grande e pesado réptil inteligente de escamas verdes brilhantes, com dois pequenos chifres de carneiro mágicos que armazenam Karma. Foi criado pelos deuses para combater a Fera Escarlate no plano mortal, e seu único objetivo é destruí-la. Vive em cavernas geladas nas geleiras de Tagmar e é muitas vezes confundido com um deus por povos primitivos.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Estágio": "10", "EF": "137", "EH": "210", "Defesa": "P1", "Ataques": ["Cauda", "Hálito Congelante", "Mordida", "Patada"],
+        "Organização": "Solitário", "Habitat": "Geleiras",
+        "Pontos fortes": "Pelos chifres sente a presença e a localização de uma Fera Escarlate; sopro de gelo (20 m) sai das narinas sem exigir concentração e pode ser acompanhado de uma magia na mesma rodada; hálito congelante a cada 2 minutos",
+        "Ataques especiais": "Sopro de Gelo: resistência à magia contra força 20; resistindo, sofre 10 de dano na EF; falhando, vira estátua de gelo eterna (quebra-se com uma pancada, mas a pessoa perde 10 EF). Contra a Fera Escarlate: se resistir perde toda a EH e 30 de EF; se falhar vira estátua e morre em 5 minutos.",
+        "Habilidades": "Seguir Trilhas(12), Usar os Sentidos(11); Ataque Oportuno(13)",
+        "Magias e poderes especiais": "Transporte Dimensional 10, Hidromanipulação 10, Dardos de Gelo 9, Aeroataque 10, Controle Climático 9, Piroproteção 10",
+        "Peso e altura": "4225 kg / 2,5 a 4 m",
+        "Atributos": "INT(1), AUR(10), CAR(-2), FOR(5), FIS(7), AGI(1), PER(3)",
+        "Karma": "100",
+        "Tesouro": "Nenhum"
+      },
+      "paginas": [166]
+    },
+    {
+      "nome": "Leviatã",
+      "tipo": "criatura",
+      "aliases": ["Leviathã"],
+      "resumo": "Criatura colossal (trezentas passadas de dorso expostas, boca capaz de abocanhar dois navios corsários) que a cada 13 anos deixa o covil em galerias abissais e cruza os mares de Tagmar, tornando a navegação quase impossível. Deixa centenas de baleias adultas como descendentes e, ao final, emerge sob a Grande Geleira liberando por 5 dias um esguicho titânico que gera nevascas de gelo salgado. Estudiosos o veem como remanescente das mazelas enviadas por Ganis no cataclismo.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Estágio": "50", "EF": "642", "EH": "1500", "Defesa": "P0", "Ataques": ["Cauda", "Mordida"],
+        "Organização": "Solitário", "Habitat": "Mar em regiões oceânicas profundas",
+        "Comportamento": "Fenômeno de 13 anos: águas revoltas, elevação ligeira do nível do mar, redemoinhos e naufrágios; depois da travessia some por 3 dias. Uma lenda diz que uma das crias vira o novo Leviatã.",
+        "Habilidades": "Seguir Trilhas(14), Usar os Sentidos(21); Ataque Oportuno(56), Carga(60), Desequilibrar(60), Força Interior(60), Fúria(56), Resistência à Dor(60)",
+        "Magias e poderes especiais": "Empatia Animal 10 (só criaturas marinhas), Hidromanipulação 10 (3x/dia)",
+        "Peso e altura": "100000 kg / 300 m de comprimento",
+        "Atributos": "INT(3), AUR(10), CAR(-2), FOR(10), FIS(10), AGI(0), PER(6)",
+        "Velocidade": "120 (nadando)"
+      },
+      "paginas": [167]
+    },
+    {
+      "nome": "Mantícora",
+      "tipo": "criatura",
+      "aliases": ["Mantícoras"],
+      "resumo": "Besta mágica rápida e mortal, parecida com pantera magra de cabeça gorda com traços horrendamente humanos, dentes como punhais, corpo amarelo escuro e vermelho e rabo escuro com espinhos ósseos. Territorial, carnívora, prefere carne humana e élfica; vive em florestas de Tambar a Finlaril, passando por Âmien, Kendel e Siltam. Foi criada pela Deusa Crezir durante a invasão demonista, mas era destrutiva demais, e Crezir desistiu delas.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Estágio": "12", "EF": "50", "EH": "192", "Defesa": "M5", "Ataques": ["Espinhos", "Garras", "Mordida"],
+        "Organização": "Solitário", "Habitat": "Florestas",
+        "Comportamento": "Fica na espreita e prefere ataques rápidos a pontos vitais; silenciosa e mais rápida que qualquer felino; entra em Fúria após uma ou duas rodadas. Cruza com companheiras cerca de uma vez por ano; ninhadas de uma ou duas. Não se interessa por tesouros.",
+        "Ataques especiais": "Ataque de Surpresa (5) no primeiro ataque (corrida e salto à garganta); rabo girado como clava espinhosa ou 12 espinhos disparados (até 10 m, raio de 2 m, a cada 4 rodadas, regeneram-se rápido)",
+        "Habilidades": "Ações Furtivas(17), Seguir Trilhas(11), Sobrevivência(13), Usar os Sentidos(18); Ataque Oportuno(15), Bote(12), Fúria(15)",
+        "Peso e altura": "600 kg / 1,5 m / 2,5 m de comprimento",
+        "Atributos": "INT(i), AUR(2), CAR(-1), FOR(4), FIS(2), AGI(5), PER(3)",
+        "Velocidade": "35",
+        "Valor": "Espinhos e dentes servem para armas e amuletos mágicos; a pele é símbolo de status em algumas regiões humanas"
+      },
+      "paginas": [168, 169]
+    },
+    {
+      "nome": "Pégasus",
+      "tipo": "criatura",
+      "aliases": ["Pégasus", "Pégaso"],
+      "resumo": "Criatura do porte de cavalo de guerra pesado com potentes asas, mais tímida e um pouco mais inteligente que cavalos comuns. Vive em bandos de um garanhão com várias éguas e filhotes (1d10 de cada), muito arisca e rara. Voa com extrema graça e agilidade e pode ser domesticado em cerca de um ano, tornando-se fiel ao treinador.",
+      "campos": {
+        "Categoria": "Criaturas Místicas",
+        "Estágio": "8", "EF": "51", "EH": "48", "Defesa": "L5", "Ataques": ["Cascos", "Mordida"],
+        "Organização": "Grupo Pequeno", "Habitat": "Montanhas, planaltos e planícies",
+        "Comportamento": "Evita o combate; no ar usa coices poderosos e é difícil de acertar; luta até poder bater em retirada",
+        "Habilidades": "Usar os Sentidos(10); Carga Aérea(13), Carga de Quadrúpede(9), Esquiva(13), Imprevisibilidade(10)",
+        "Peso e altura": "650 kg / 1,7 m / envergadura 8 m",
+        "Atributos": "INT(i), AUR(1), CAR(-2), FOR(3), FIS(1), AGI(5), PER(2)",
+        "Velocidade": "30 em terra, 80 voando"
+      },
+      "paginas": [170]
+    },
+    {"nome": "Crezir", "tipo": "divindade", "resumo": "Deusa que criou as mantícoras na invasão demonista, para expulsar os demônios do plano material, e depois desistiu delas.", "paginas": [168, 169]},
+    {"nome": "Crizagom", "tipo": "divindade", "resumo": "Divindade cujos sacerdotes são respeitados pelas Águias Gigantes.", "paginas": [153]},
+    {"nome": "Selimom", "tipo": "divindade", "resumo": "Divindade cujos sacerdotes são respeitados pelas Águias Gigantes.", "paginas": [153]},
+    {"nome": "Saravossa", "tipo": "cidade", "resumo": "Local da grande biblioteca citada entre os poucos registros históricos de avistamentos da Fênix.", "paginas": [158]},
+    {"nome": "Tambar", "tipo": "regiao", "resumo": "Região de florestas onde se encontram mantícoras, citada como um dos extremos da sua distribuição.", "paginas": [168]},
+    {"nome": "Finlaril", "tipo": "regiao", "resumo": "Região de florestas onde se encontram mantícoras, no outro extremo da sua distribuição.", "paginas": [168]},
+    {"nome": "Âmien", "tipo": "regiao", "resumo": "Região de florestas entre Tambar e Finlaril onde há mantícoras.", "paginas": [168]},
+    {"nome": "Kendel", "tipo": "regiao", "resumo": "Região de florestas entre Tambar e Finlaril onde há mantícoras.", "paginas": [168]},
+    {"nome": "Siltam", "tipo": "regiao", "resumo": "Região de florestas entre Tambar e Finlaril onde há mantícoras.", "paginas": [168]},
+    {"nome": "Grande Geleira", "tipo": "regiao", "resumo": "Imensidão branca sob a qual o Leviatã passa para emergir e soltar seu esguicho, gerando nevascas de gelo salgado.", "paginas": [167]},
+    {"nome": "Cataclismo", "tipo": "evento", "aliases": ["Cataclisma", "cataclismo"], "resumo": "Fúria dos deuses que castigou as raças inteligentes; ligado à origem do Leviatã e dos Hipocampus, e à perda da magia que criava as esfinges.", "paginas": [163, 167]}
+  ],
+  "relacoes": [
+    {"de": "Águia Gigante", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Besta das Dunas", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Corcel de Fogo", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Cronomante", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Fênix", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Djim", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Ifrite", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Grifo", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Hipocampus", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Hipogrifo", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Lagarto do Gelo", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Leviatã", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Mantícora", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Pégasus", "para": "Criaturas Místicas", "tipo": "tipo_de"},
+    {"de": "Águia Gigante", "para": "Maira", "tipo": "serve_a"},
+    {"de": "Águia Gigante", "para": "Crizagom", "tipo": "aliado_de"},
+    {"de": "Águia Gigante", "para": "Selimom", "tipo": "aliado_de"},
+    {"de": "Besta das Dunas", "para": "Deserto de Blirga", "tipo": "habita"},
+    {"de": "Corcel de Fogo", "para": "Maira", "tipo": "serve_a"},
+    {"de": "Cronus", "para": "Cronomante", "tipo": "criou"},
+    {"de": "Hipocampus", "para": "Ganis", "tipo": "serve_a"},
+    {"de": "Ganis", "para": "Hipocampus", "tipo": "patrono_de"},
+    {"de": "Ganis", "para": "Leviatã", "tipo": "criou"},
+    {"de": "Leviatã", "para": "Grande Geleira", "tipo": "ocorreu_em"},
+    {"de": "Leviatã", "para": "Cataclismo", "tipo": "originario_de"},
+    {"de": "Hipocampus", "para": "Cataclismo", "tipo": "originario_de"},
+    {"de": "Lagarto do Gelo", "para": "Geleiras", "tipo": "habita"},
+    {"de": "Lagarto do Gelo", "para": "Fera Escarlate", "tipo": "inimigo_de"},
+    {"de": "Fera Escarlate", "para": "Lagarto do Gelo", "tipo": "inimigo_de"},
+    {"de": "Crezir", "para": "Mantícora", "tipo": "criou"},
+    {"de": "Mantícora", "para": "Tambar", "tipo": "habita"},
+    {"de": "Mantícora", "para": "Finlaril", "tipo": "habita"},
+    {"de": "Mantícora", "para": "Âmien", "tipo": "habita"},
+    {"de": "Mantícora", "para": "Kendel", "tipo": "habita"},
+    {"de": "Mantícora", "para": "Siltam", "tipo": "habita"},
+    {"de": "Mantícora", "para": "Demônio Tipo II", "tipo": "inimigo_de"},
+    {"de": "Fênix", "para": "Saravossa", "tipo": "relacionado_a"},
+    {"de": "Hipogrifo", "para": "Pégasus", "tipo": "relacionado_a"},
+    {"de": "Hipogrifo", "para": "Grifo", "tipo": "relacionado_a"},
+    {"de": "Djim", "para": "Ifrite", "tipo": "relacionado_a"}
+  ]
+}

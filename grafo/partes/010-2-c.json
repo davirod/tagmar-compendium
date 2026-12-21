@@ -1,0 +1,972 @@
+{
+ "livro": "010",
+ "paginas": [
+  76,
+  89
+ ],
+ "entidades": [
+  {
+   "nome": "Guaimbar",
+   "tipo": "reino",
+   "aliases": [
+    "Novo Lar",
+    "Último Refúgio dos Elfos"
+   ],
+   "resumo": "Novo reino élfico estabelecido em Siltam após o Cataclismo, com Eldair como capital desde 7 D.C. Isolacionista e ressentido, foi destruído pelos orcos em 1112 D.C. Seus sobreviventes foram trazidos ao Antigo Lar.",
+   "campos": {
+    "Capital": "Eldair",
+    "Governo": "Conselho Élfico; rei Donatar (cerca de 900 D.C.)",
+    "Raças": "Elfos",
+    "Terreno": "Florestas de Siltam",
+    "Religião": [
+     "Palier",
+     "Maira"
+    ]
+   },
+   "paginas": [
+    75,
+    76,
+    77
+   ]
+  },
+  {
+   "nome": "Eldair",
+   "tipo": "cidade",
+   "aliases": [
+    "Cidade Desaparecida"
+   ],
+   "resumo": "Cidade élfica menos penalizada pelo Cataclismo, deslocada pelo terremoto. Capital de Guaimbar, foi cercada e destruída pelos orcos de Druai-Rir; palco da batalha das Três Bandeiras. Abandonada, hoje é uma lenda para os mais jovens.",
+   "campos": {
+    "Reino": "Guaimbar",
+    "Onde fica": "Floresta de Siltam",
+    "Governante": "Donatar, Filho da Luz"
+   },
+   "paginas": [
+    75,
+    76,
+    77
+   ]
+  },
+  {
+   "nome": "Siltam",
+   "tipo": "regiao",
+   "aliases": [
+    "Florestas de Siltam",
+    "floresta de Siltam"
+   ],
+   "resumo": "Floresta onde se estabeleceu Guaimbar, atual território de Ludgrim; \"O Último Refúgio dos Elfos\". Após 1116 D.C. a guarda ficou aos elfos sobreviventes.",
+   "campos": {
+    "Terreno": "Floresta"
+   },
+   "paginas": [
+    75,
+    76,
+    77
+   ]
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Ludgrim"
+   ],
+   "resumo": "Reino fundado em 1.116 D.C. por humanos e meio-elfos unidos sob uma só bandeira. Em 1.145 D.C. chegaram os primeiros Bankdis.",
+   "campos": {
+    "Raças": [
+     "Humanos",
+     "Meio-elfos"
+    ]
+   },
+   "paginas": [
+    76,
+    77
+   ]
+  },
+  {
+   "nome": "Âmien",
+   "tipo": "reino",
+   "aliases": [
+    "florestas de Âmien",
+    "Amien"
+   ],
+   "resumo": "Reino élfico distante nascido da união de Gáltilo e Enora, aos pés da Ponte Sagrada de Palier. Lar busca reaproximar-se dele há 43 anos.",
+   "campos": {
+    "Governante": "Descendentes de Gáltilo e Enora",
+    "Raças": "Elfos"
+   },
+   "paginas": [
+    75,
+    78
+   ]
+  },
+  {
+   "nome": "Donatar",
+   "tipo": "personagem",
+   "aliases": [
+    "Donatar, Filho da Luz"
+   ],
+   "resumo": "Rei de Guaimbar ungido pelo Conselho por volta de 900 D.C., senhor da última casa élfica de sangue real. Sábio e guerreiro hábil, venceu Druai-Rir em combate singular em Eldair e morreu por flecha envenenada.",
+   "campos": {
+    "Raça": "Elfo",
+    "Cargo": "Rei de Guaimbar"
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Druai-Rir",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Orco guerreiro que organizou as tribos orcos da Cadeia Morânica em 1090 D.C. e liderou a invasão contra Eldair. Derrotado por Donatar em combate singular.",
+   "campos": {
+    "Raça": "Orco",
+    "Cargo": "Líder das tribos orcos"
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Exército das Três Bandeiras",
+   "tipo": "organizacao",
+   "aliases": [
+    "Três Bandeiras"
+   ],
+   "resumo": "Aliança de elfos, homens e meio-elfos que cercou os orcos em Eldair em 1112 D.C.",
+   "campos": {
+    "Membros": [
+     "Elfos",
+     "Humanos",
+     "Meio-elfos"
+    ]
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Batalha de Eldair",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Batalha final entre o exército das Três Bandeiras e os orcos de Druai-Rir; Donatar venceu o líder orco, mas morreu.",
+   "campos": {
+    "Quando": "1112 D.C.",
+    "Onde": "Eldair"
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Bankdis",
+   "tipo": "povo",
+   "aliases": [
+    "Bankdi"
+   ],
+   "resumo": "Povo que chegou a Ludgrim em 1.145 D.C. e promoveu massacres em Âmien e outras nações. Segundo embaixadores de Lar, teria pacto com os Reis Sombrios de Caridrândia.",
+   "campos": {},
+   "paginas": [
+    77,
+    78
+   ]
+  },
+  {
+   "nome": "Caridrândia",
+   "tipo": "reino",
+   "aliases": [
+    "Reis Sombrios de Caridrândia"
+   ],
+   "resumo": "Reino dos Reis Sombrios (elfos sombrios), que teriam feito pacto com os Bankdis para impedir Lar de ajudar os povos livres.",
+   "campos": {
+    "Governante": "Reis Sombrios"
+   },
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "nome": "Mical",
+   "tipo": "personagem",
+   "aliases": [
+    "Mical, Senhor da Chuva"
+   ],
+   "resumo": "Elfo florestal valente de Siltam, primeiro estrangeiro a pisar no Antigo Lar em séculos; chegou a Mesolom e foi apresentado ao Conselho dos Nove.",
+   "campos": {
+    "Raça": "Elfo florestal"
+   },
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "nome": "Invasão dos Elfos Sombrios",
+   "tipo": "evento",
+   "aliases": [
+    "O regresso dos Irmãos Sombrios"
+   ],
+   "resumo": "Invasão de Lar por 10.000 elfos sombrios, bestas mágicas e mortos-vivos, vindos das Montanhas Morânicas, mil anos após a guerra da Primeira Cidade. Foi repelida pela força da floresta de Liên e pelo Velho de Lien.",
+   "campos": {
+    "Quando": "1.174 D.C.",
+    "Onde": "Lar"
+   },
+   "paginas": [
+    77,
+    78
+   ]
+  },
+  {
+   "nome": "Conselho dos Nove",
+   "tipo": "organizacao",
+   "aliases": [
+    "Conselho dos Nove de Lar"
+   ],
+   "resumo": "Conselho eleito após o Cataclismo entre os sábios vivos para coordenar o reino. O nome vem das nove cidades, não do número de membros: hoje são 28 permanentes e vitalícios e 13 beneméritos. Está acima das Regentes, controla as Escolas de Magia e distribui entre si funções ministeriais.",
+   "campos": {
+    "Membros": "28 cadeiras permanentes e 13 beneméritos",
+    "Objetivo": "Coordenar o reino e controlar a magia",
+    "Hierarquia": [
+     "Conselheiro das Armas",
+     "Conselheiro da Magia",
+     "Conselheiro de Infra-Estrutura",
+     "Conselheiro das Artes",
+     "Conselheiro aos Povos Incultos"
+    ]
+   },
+   "paginas": [
+    81,
+    82
+   ]
+  },
+  {
+   "nome": "Regente",
+   "tipo": "conceito",
+   "aliases": [
+    "Regentes",
+    "Regente de Lar"
+   ],
+   "resumo": "Cargo de governo de cada cidade de Lar: eleita pelas sacerdotisas de Palier, é a sacerdotisa mor, geralmente a primogênita da família real; guarda o trono para o Grande Rei profetizado.",
+   "campos": {
+    "Cargo": "Governante de cidade"
+   },
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Casa dos Lordes",
+   "tipo": "organizacao",
+   "aliases": [
+    "Conselho dos Lordes Élficos",
+    "Casas dos Lordes"
+   ],
+   "resumo": "Conselho dos chefes de todas as famílias nobres de Lar, que controla guildas e comércio. Palco de lutas e guerras particulares entre famílias.",
+   "campos": {
+    "Membros": "Chefes das famílias nobres",
+    "Objetivo": "Controlar comércio e economia"
+   },
+   "paginas": [
+    82,
+    87
+   ]
+  },
+  {
+   "nome": "Tribunos",
+   "tipo": "organizacao",
+   "aliases": [
+    "Tribuno"
+   ],
+   "resumo": "Juízes élficos que julgam casos de Lei e Castigo; temidos e severos. Eleitos pelo voto secreto dos magistrados e aceitos pela Regente e pelo Conselho dos Nove.",
+   "campos": {
+    "Objetivo": "Julgar"
+   },
+   "paginas": [
+    82
+   ]
+  },
+  {
+   "nome": "Magistrados",
+   "tipo": "organizacao",
+   "aliases": [
+    "Magistrado",
+    "Altos-Magistrados"
+   ],
+   "resumo": "Burocratas e executores da lei em Lar: escribas, coletores de impostos, bibliotecários, intendentes. Os Altos-Magistrados reportam ao Conselho dos Nove.",
+   "campos": {
+    "Objetivo": "Administrar as cidades"
+   },
+   "paginas": [
+    82
+   ]
+  },
+  {
+   "nome": "Exército de Lar",
+   "tipo": "organizacao",
+   "aliases": [
+    "Corpo de Guardas",
+    "Exército Élfico"
+   ],
+   "resumo": "Exército dividido em Batalhão de Guardas e Guarda Real, subordinado apenas aos Tribunos, à Regente e ao Conselho dos Nove, com o Conselheiro das Armas como comandante em chefe. Quem se alista renega a família; o serviço é vitalício ou até dispensa.",
+   "campos": {
+    "Líder": "Conselheiro das Armas",
+    "Hierarquia": [
+     "Capitão de Cinqüenta",
+     "Capitão de Cem",
+     "Capitão de Quinhentos",
+     "Capitão de Mil"
+    ]
+   },
+   "paginas": [
+    83
+   ]
+  },
+  {
+   "nome": "Guarda Real de Lar",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Corpo de elite do exército de Lar, que comanda o Batalhão de Guardas (um membro para cada 1.000 soldados) e protege Regentes, o Conselho dos Nove e Tribunos. Usa armadura prateada com manto branco bordado em verde, lança média e espada.",
+   "campos": {
+    "Membros": "Elfos e elfas experientes",
+    "Objetivo": "Comandar o Batalhão de Guardas e proteger a elite"
+   },
+   "paginas": [
+    83
+   ]
+  },
+  {
+   "nome": "Batalhão de Guardas",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Grupamento armado visível na comunidade élfica, com divisões de infantaria, assassinos, espiões, gladiadores, cavaleiros e arqueiros.",
+   "campos": {
+    "Membros": [
+     "Guarda da Cidade",
+     "Cavalaria",
+     "Assassinos e Espiões",
+     "Antanri",
+     "Arqueiros",
+     "Anfarquis"
+    ]
+   },
+   "paginas": [
+    83,
+    84
+   ]
+  },
+  {
+   "nome": "Guarda da Cidade",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guardas menos graduados que patrulham a cidade, atuam nas muralhas e torres e ajudam Magistrados na captura de criminosos.",
+   "campos": {},
+   "paginas": [
+    84
+   ]
+  },
+  {
+   "nome": "Cavalaria Élfica",
+   "tipo": "organizacao",
+   "aliases": [
+    "Cavaleiros"
+   ],
+   "resumo": "Corpo forte do Batalhão de Guardas, enviado a missões na fronteira e escolta de lordes. Exibem nos elmos joias que representam feitos de coragem; têm rixa amigável com a Guarda da Cidade.",
+   "campos": {},
+   "paginas": [
+    84
+   ]
+  },
+  {
+   "nome": "Assassinos e Espiões de Lar",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Grupos pequenos, chefiados por um membro da Guarda Real, treinados em segredo pelo exército élfico para missões duvidosas; incluem magos.",
+   "campos": {},
+   "paginas": [
+    84
+   ]
+  },
+  {
+   "nome": "Antanri",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guarda de elite que serve de forma leal a um senhor (Regente, Conselho ou Lorde). \"Antanri\" significa \"aquele que luta pelo seu senhor\". Treinados na Academia secreta; cada um recebe uma espada de mão e meia de lâmina ligeiramente curva, forjada em Rodos. Raramente mentem; muitos se matam com a morte do senhor.",
+   "campos": {
+    "Objetivo": "Servir ao senhor com total lealdade",
+    "Requisitos de ingresso": "Convite de um Antanri experiente à Academia secreta",
+    "Benefícios e restrições em jogo": "Espada Antanri ritual; ligação indissolúvel ao senhor"
+   },
+   "paginas": [
+    84,
+    85
+   ]
+  },
+  {
+   "nome": "Arqueiros Élficos",
+   "tipo": "organizacao",
+   "aliases": [
+    "Arqueiros"
+   ],
+   "resumo": "Arqueiros silenciosos e furtivos que atuam em guerrilha com no máximo vinte elfos e patrulham as fronteiras da floresta.",
+   "campos": {},
+   "paginas": [
+    85
+   ]
+  },
+  {
+   "nome": "Anfarquis",
+   "tipo": "organizacao",
+   "aliases": [
+    "Anfarqui"
+   ],
+   "resumo": "Corpo de elite dos arqueiros mais hábeis, que atua sozinho e em segredo por ordem da Regente ou do Conselho dos Nove; eliminam mensageiros, batedores e comandantes. Cavalgam disparando e usam uniforme que os camufla.",
+   "campos": {
+    "Objetivo": "Destruir mensageiros, batedores e comandantes inimigos"
+   },
+   "paginas": [
+    85
+   ]
+  },
+  {
+   "nome": "Orisuquis",
+   "tipo": "organizacao",
+   "aliases": [
+    "Orisuqui"
+   ],
+   "resumo": "Magos que servem diretamente ao Conselho dos Nove, os mais experientes e disciplinados de cada Colégio; olhos e ouvidos do Conselho. Mantêm um discípulo; presença crescente em Artar.",
+   "campos": {
+    "Objetivo": "Servir ao Conselho dos Nove"
+   },
+   "paginas": [
+    85,
+    86
+   ]
+  },
+  {
+   "nome": "Colégios Místicos de Lar",
+   "tipo": "organizacao",
+   "aliases": [
+    "Colégios Místicos",
+    "Escolas de Magia"
+   ],
+   "resumo": "Colégios dirigidos por membros do Conselho dos Nove, voltados ao estudo das formas antigas de magia e dos segredos da Segunda Era.",
+   "campos": {
+    "Líder": "Membro do Conselho dos Nove"
+   },
+   "paginas": [
+    85
+   ]
+  },
+  {
+   "nome": "Naturalistas",
+   "tipo": "organizacao",
+   "aliases": [
+    "Magos Naturalistas"
+   ],
+   "resumo": "Único Colégio de Magos de conhecimento público em Lar, de maior prestígio entre os elfos. Outros colégios, se existem, são secretos; o colégio necromântico é proibido sob pena de morte.",
+   "campos": {},
+   "paginas": [
+    88
+   ]
+  },
+  {
+   "nome": "Elfo Sombrio",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos Sombrios",
+    "Sombrios"
+   ],
+   "resumo": "Elfos amaldiçoados e ferozes, descendentes dos seguidores de Seret Analiom e do Conselho das Sombras. Pele negra que queima ao sol; vivem nas cordilheiras e geleiras, invadem Lar em 1.174 D.C. com bestas e mortos-vivos.",
+   "campos": {
+    "Aparência": "Pele negra; queima ao sol",
+    "Onde vive": "Cordilheiras/Geleiras de Tagmar; Caridrândia"
+   },
+   "paginas": [
+    73,
+    77
+   ]
+  },
+  {
+   "nome": "Montanhas Morânicas",
+   "tipo": "regiao",
+   "aliases": [
+    "Cadeia Morânica",
+    "Cordilheira Morânica",
+    "Morânicas"
+   ],
+   "resumo": "Cadeia montanhosa a Sudeste e Nordeste de Lar, onde nascem os rios Cortanim e Farnes. Abriga tribos orcs e foi rota de invasões de elfos sombrios. Tem galerias subterrâneas e rotas perigosas até as Estepes Vítreas.",
+   "campos": {
+    "Clima": "Frio; -5ºC nos contrafortes",
+    "Terreno": "Acidentado, com galerias e rios subterrâneos",
+    "Habitantes": [
+     "Orcos"
+    ],
+    "Perigos": [
+     "Terreno acidentado",
+     "Baixas temperaturas",
+     "Invasões bárbaras"
+    ]
+   },
+   "paginas": [
+    76,
+    78,
+    79
+   ]
+  },
+  {
+   "nome": "Baía de Liên",
+   "tipo": "regiao",
+   "aliases": [
+    "Baia de Liên",
+    "Baía de Lien"
+   ],
+   "resumo": "Baía sagrada para os elfos, a Noroeste de Lar, onde repousam as ruínas submersas das cidades élficas. Coberta por névoa fina pela manhã; abriga o peixe flecha-élfica e a águia real élfica.",
+   "campos": {
+    "Clima": "Cerca de 25ºC; névoa matinal",
+    "Perigos": [
+     "Arrecifes",
+     "Naufrágios",
+     "Espíritos élficos"
+    ],
+    "Habitantes": [
+     "Flecha-élfica",
+     "Águia real élfica"
+    ]
+   },
+   "paginas": [
+    78,
+    90
+   ]
+  },
+  {
+   "nome": "Planície de Cambuim",
+   "tipo": "regiao",
+   "aliases": [
+    "Cambuim"
+   ],
+   "resumo": "Grande planície sobre a qual repousa o reino de Lar, coberta por floresta temperada.",
+   "campos": {
+    "Terreno": "Planície com floresta temperada"
+   },
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Rio Cortanim",
+   "tipo": "regiao",
+   "aliases": [
+    "Cortanim"
+   ],
+   "resumo": "Rio veloz e rico em peixes que nasce nas Montanhas Morânicas e desce à Baía de Liên; não é navegável.",
+   "campos": {
+    "Terreno": "Rio não navegável"
+   },
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Rio Farnes",
+   "tipo": "regiao",
+   "aliases": [
+    "Farnes"
+   ],
+   "resumo": "Rio veloz e rico em peixes que nasce nas Montanhas Morânicas e desce à Baía de Liên; não é navegável.",
+   "campos": {
+    "Terreno": "Rio não navegável"
+   },
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Rio Odem",
+   "tipo": "regiao",
+   "aliases": [
+    "Odem"
+   ],
+   "resumo": "Rio por onde começa a rota pelas Montanhas Morânicas: cerca de 8 dias saindo de Timor, seguido de 5 a 7 dias ao sopé da montanha.",
+   "campos": {
+    "Terreno": "Rota fluvial"
+   },
+   "paginas": [
+    79
+   ]
+  },
+  {
+   "nome": "Timor",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Ponto de partida da rota pelo rio Odem rumo às Montanhas Morânicas.",
+   "campos": {},
+   "paginas": [
+    79
+   ]
+  },
+  {
+   "nome": "Grima",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Porto de partida da rota marítima até a Baía de Liên.",
+   "campos": {},
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Recife dos Afogados",
+   "tipo": "regiao",
+   "aliases": [
+    "recife dos afogados"
+   ],
+   "resumo": "Recife costeiro na rota marítima de Grima até a Baía de Liên.",
+   "campos": {
+    "Perigos": "Naufrágios"
+   },
+   "paginas": [
+    78
+   ]
+  },
+  {
+   "nome": "Floresta de Liên",
+   "tipo": "regiao",
+   "aliases": [
+    "floresta de Lien",
+    "Floresta de Lar",
+    "Liên"
+   ],
+   "resumo": "Floresta mágica de vida própria que cobre Lar, encantada pelo choque de retorno do Ritual da Noite Eterna (ou pela mão de Palier, segundo os elfos). Só elfos dourados andam sem se perder; outros andam em círculos, sem caça, plantas ou gravetos, e sentem-se observados.",
+   "campos": {
+    "Clima": "Temperado; neve no inverno",
+    "Terreno": "Floresta temperada com até quatro estratos; pinheiros, carvalhos, faias, castanheiros, abetos",
+    "Perigos": [
+     "Desorientação",
+     "Ausência de comida",
+     "Espíritos"
+    ],
+    "Habitantes": [
+     "Velho de Lien",
+     "Criaturas de Dartel",
+     "Javalis, linces, lobos, raposas, ursos, águias douradas"
+    ]
+   },
+   "paginas": [
+    79,
+    80
+   ]
+  },
+  {
+   "nome": "Velho de Lien",
+   "tipo": "personagem",
+   "aliases": [
+    "O Velho de Lien"
+   ],
+   "resumo": "Ente com aparência de castanheiro, a criatura mais velha da floresta e talvez da Tagmar. Sábio, justo e bom, amigo e conselheiro do regente de Aarom. Os elfos dizem que reina sobre as criaturas de Dartel, mas ele nega. Lutou bravamente na invasão de 1.174 D.C.",
+   "campos": {
+    "Raça": "Ente",
+    "Onde está": "Floresta de Liên"
+   },
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Dartel",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Origem de criaturas místicas (gnomos, silfos, ondinas) que têm contato crescente com os elfos de Lar.",
+   "campos": {
+    "Habitantes": [
+     "Gnomos",
+     "Silfos",
+     "Ondinas"
+    ]
+   },
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Estepes Vítreas",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região a leste de Lar, alcançada em 4 dias após cruzar as Montanhas Morânicas por trilhas orientais.",
+   "campos": {},
+   "paginas": [
+    79
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Guaimbar",
+   "para": "Eldair",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Eldair",
+   "para": "Siltam",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Guaimbar",
+   "para": "Siltam",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Siltam",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Donatar",
+   "para": "Guaimbar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Donatar",
+   "para": "Druai-Rir",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Druai-Rir",
+   "para": "Orco",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Batalha de Eldair",
+   "para": "Eldair",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Donatar",
+   "para": "Batalha de Eldair",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Druai-Rir",
+   "para": "Batalha de Eldair",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Exército das Três Bandeiras",
+   "para": "Batalha de Eldair",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Bankdis",
+   "para": "Ludgrim",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Bankdis",
+   "para": "Âmien",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Bankdis",
+   "para": "Caridrândia",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Caridrândia",
+   "tipo": "habita"
+  },
+  {
+   "de": "Mical",
+   "para": "Lar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Invasão dos Elfos Sombrios",
+   "para": "Lar",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Invasão dos Elfos Sombrios",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Velho de Lien",
+   "para": "Invasão dos Elfos Sombrios",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Velho de Lien",
+   "para": "Floresta de Liên",
+   "tipo": "habita"
+  },
+  {
+   "de": "Conselho dos Nove",
+   "para": "Lar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Regente",
+   "para": "Lar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Casa dos Lordes",
+   "para": "Lar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Tribunos",
+   "para": "Lar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Magistrados",
+   "para": "Tribunos",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Exército de Lar",
+   "para": "Lar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Guarda Real de Lar",
+   "para": "Exército de Lar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Batalhão de Guardas",
+   "para": "Exército de Lar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Guarda da Cidade",
+   "para": "Batalhão de Guardas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Cavalaria Élfica",
+   "para": "Batalhão de Guardas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Assassinos e Espiões de Lar",
+   "para": "Batalhão de Guardas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Antanri",
+   "para": "Batalhão de Guardas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Arqueiros Élficos",
+   "para": "Batalhão de Guardas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Anfarquis",
+   "para": "Arqueiros Élficos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Guarda Real de Lar",
+   "para": "Batalhão de Guardas",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Antanri",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Antanri",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Orisuquis",
+   "para": "Conselho dos Nove",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Colégios Místicos de Lar",
+   "para": "Conselho dos Nove",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Naturalistas",
+   "para": "Colégios Místicos de Lar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Montanhas Morânicas",
+   "para": "Lar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Baía de Liên",
+   "para": "Lar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Lar",
+   "para": "Planície de Cambuim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Cortanim",
+   "para": "Montanhas Morânicas",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Rio Farnes",
+   "para": "Montanhas Morânicas",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Rio Cortanim",
+   "para": "Baía de Liên",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Rio Farnes",
+   "para": "Baía de Liên",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Rio Odem",
+   "para": "Montanhas Morânicas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Timor",
+   "para": "Rio Odem",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Grima",
+   "para": "Baía de Liên",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Recife dos Afogados",
+   "para": "Baía de Liên",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Liên",
+   "para": "Lar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dartel",
+   "para": "Floresta de Liên",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Estepes Vítreas",
+   "para": "Montanhas Morânicas",
+   "tipo": "faz_fronteira_com"
+  }
+ ]
+}

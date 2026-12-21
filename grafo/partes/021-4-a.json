@@ -1,0 +1,584 @@
+{
+ "livro": "021",
+ "paginas": [
+  254,
+  266
+ ],
+ "entidades": [
+  {
+   "nome": "Mortos-Vivos",
+   "tipo": "criatura",
+   "aliases": [
+    "Mortos Vivos",
+    "Desmortos"
+   ],
+   "resumo": "Categoria do Livro de Criaturas que reúne espíritos, cadáveres animados e outros seres do pós-vida que assolam Tagmar, como aparições, assombrações, carniçais, cavaleiros estígeos e desalmados.",
+   "campos": {},
+   "paginas": [
+    254
+   ]
+  },
+  {
+   "nome": "Aparição",
+   "tipo": "criatura",
+   "aliases": [
+    "Aparições"
+   ],
+   "resumo": "Morto-vivo que persiste após o chamado Beijo e pode se projetar, invisível e intangível, a um local que conheça para espionar e vigiar suas vítimas, daí o nome. Muitas Aparições perdem o propósito após o Beijo e perambulam como zumbis pela Cidade Escura dos Mangues; as que realizam seus objetivos podem se tornar os terríveis Lordes Escuros. Necromânticos tentam criá-las diretamente, mas é preciso antes capturar um Fantasma, o que é praticamente impossível.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Organização": "Solitário ou Grupo Médio",
+    "Habitat": "Mangues",
+    "Estágio": "Menor (Recém-Nascido) 10; Média (50 a 150 anos) 16; Maior (151 anos ou +) 20",
+    "Energia física (EF)": "25",
+    "Energia heroica (EH)": "Menor 70; Média 112; Maior 140",
+    "Defesa": "Menor L5; Média L6; Maior L7",
+    "Ataques": "Toque",
+    "Habilidades": "Ações Furtivas(13), Persuasão(8), Usar os Sentidos(12)",
+    "Magias e poderes especiais": "Projeção: manifesta-se invisível e intangível em local conhecido por até 10 minutos; ao fim do tempo deixa de ser invisível mas continua intangível (vide texto)",
+    "Peso e altura": "100 Kg em todas as idades",
+    "Atributos": "Menor: INT(1), AUR(5), CAR(-2), FOR(5), FIS(0), AGI(5), PER(2); Média: INT(2), AUR(6), CAR(-2), FOR(6), FIS(0), AGI(6), PER(2); Maior: INT(3), AUR(7), CAR(-2), FOR(7), FIS(0), AGI(7), PER(2)",
+    "Pontos fortes": [
+     "Projeção invisível e intangível usada para espionar",
+     "Intangível, é impossível de afetar com a magia Controle"
+    ],
+    "Pontos fracos": "A projeção dura no máximo 10 minutos e perde a invisibilidade quando o tempo se esgota",
+    "Variantes": [
+     "Aparição Menor (Recém-Nascido)",
+     "Aparição Média (50 a 150 anos)",
+     "Aparição Maior (151 anos ou +)"
+    ]
+   },
+   "paginas": [
+    254
+   ]
+  },
+  {
+   "nome": "Assombração",
+   "tipo": "criatura",
+   "aliases": [
+    "Assombrações"
+   ],
+   "resumo": "Espírito de uma pessoa morta que tinha forte vínculo com um local ou objeto estimado, ou que morreu de forma violenta e sedenta por vingança, e por isso fica presa às imediações. Difere do fantasma por estar ligada a lugar, objeto ou pessoa, ser mais perigosa e mais velha, e porque sua presença causa sensações nos vivos. Com a idade torna-se mais agressiva: até 30 anos só ataca se temer por sua segurança, dos 31 aos 60 fere gravemente, e após os 60 torna-se incontrolável e insana. Permanece assim até conseguir vingança, ser expulsa ou o alvo de sua estima deixar de existir.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Organização": "Solitário",
+    "Habitat": "Qualquer um",
+    "Estágio": "Menor (até 30 anos) 10; Média (31 a 60 anos) 13; Maior (61 anos ou mais) 17",
+    "Energia física (EF)": "0",
+    "Energia heroica (EH)": "Menor 140; Média 182; Maior 238",
+    "Defesa": "Menor L5; Média L6; Maior L7",
+    "Ataques": "Arma Espectral, Toque Gélido",
+    "Habilidades": "Menor: Ações Furtivas(20), Persuasão(10), Usar os Sentidos(14); Média: Ações Furtivas(24), Persuasão(11), Usar os Sentidos(17); Maior: Ações Furtivas(31), Usar os Sentidos(21)",
+    "Magias e poderes especiais": "Intuição (sobre o paradeiro do assassino); Servidão (evocação 3 rodadas, toque, duração 1 ano e 1 dia); Arma Espectral; Toque Gélido. Magias — Menor: Alucinação 10, Contatos Mentais 5, Ilusões 1, Imagens 1, Medo 4, Possessão 10, Pseudoconsciência 1, Pseudomatéria 6; Média: Contatos Mentais 9, Ilusões 3, Medo 6, Pseudoconsciência 3, Pseudomatéria 8; Maior: Contatos Mentais 9, Ilusões 5, Medo 8, Pseudoconsciência 5, Pseudomatéria 10 (Alucinação 10, Imagens 1 e Possessão 10 em todas)",
+    "Peso e altura": "0 Kg",
+    "Atributos": "Menor: INT(1), AUR(4), CAR(0), FOR(0), FIS(0), AGI(5), PER(2); Média: INT(1), AUR(5), CAR(-1), FOR(0), FIS(0), AGI(6), PER(2); Maior: INT(1), AUR(6), CAR(-2), FOR(0), FIS(0), AGI(7), PER(2)",
+    "Pontos fortes": [
+     "Imune a armas normais e ataques naturais",
+     "Atravessa objetos sólidos e voa em qualquer direção",
+     "Invisível, sem corpo físico",
+     "Move pequenas coisas como a telecinese de primeiro nível"
+    ],
+    "Pontos fracos": [
+     "Só pode ser afetada por armas mágicas ou meios místicos",
+     "Presa ao local, objeto ou pessoa de sua estima ou vingança",
+     "É afastada ao ser expulsa ou quando o alvo de sua estima deixa de existir"
+    ],
+    "Variantes": [
+     "Assombração Menor (até 30 anos)",
+     "Assombração Média (31 a 60 anos)",
+     "Assombração Maior (61 anos ou mais)"
+    ]
+   },
+   "paginas": [
+    255,
+    256
+   ]
+  },
+  {
+   "nome": "Atormentado",
+   "tipo": "criatura",
+   "aliases": [
+    "Atormentados"
+   ],
+   "resumo": "Raríssimo morto-vivo incorpóreo que resta de um sacerdote que profanou seus votos de fé, usando-os para fins malignos. Parece um vulto etéreo humanoide de olhos verdes brilhantes, feições duras e tristes, com armadura completa gasta e arma de que se servia em vida, envolto em névoa cinza. Quando o sacerdote apóstata morre, sua divindade pede a Cruine que o amaldiçoe a vagar em agonia, geralmente em templos abandonados do deus; mesmo destruído, renasce em uma semana. Nunca ataca a menos que provocado e tenta antes dissuadir ou persuadir o oponente. Os sacerdotes de Cruine não o caçam, pois veem sua existência como advertência contra a quebra dos votos sagrados.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Organização": "Solitário",
+    "Habitat": "Templos abandonados",
+    "Estágio": "15",
+    "Energia física (EF)": "0",
+    "Energia heroica (EH)": "210",
+    "Defesa": "L5",
+    "Ataques": "Ataque Espectral",
+    "Habilidades": "Ações Furtivas(19), Persuasão(8); Ataque Oportuno(19), Contra-Ataque(20), Esquiva(20), Intimidar(12)",
+    "Magias e poderes especiais": "Aura Deflectiva (semelhante a Refletir 9); Insanidade (semelhante a Modificar Espírito 9, com teste de Resistência à Magia); Telecinese 7, três vezes por dia",
+    "Peso e altura": "0 Kg / 1,9 m",
+    "Atributos": "INT(2), AUR(5), CAR(-3), FOR(0), FIS(0), AGI(5), PER(4)",
+    "Pontos fortes": [
+     "Imune a danos por armas normais",
+     "Grande agilidade, com técnica de Esquiva",
+     "Aura Deflectiva",
+     "Renasce em uma semana mesmo se destruído"
+    ],
+    "Pontos fracos": [
+     "Só é afetado por armas mágicas ou magia",
+     "Só sai do templo para ato de contrição autorizado por seu deus",
+     "A maldição só se quebra cumprindo missão imposta pela divindade, via sacerdote que use Contatos 9"
+    ]
+   },
+   "paginas": [
+    257,
+    258
+   ]
+  },
+  {
+   "nome": "Carniçal Maior",
+   "tipo": "criatura",
+   "aliases": [
+    "Carniçais Maiores"
+   ],
+   "resumo": "Raríssima variação dos Carniçais, que surge quando um humano de grande perversidade é morto por um carniçal e se levanta 13 dias depois; só um em cada 100 casos gera um Carniçal Maior. Diferente dos parentes menores, é inteligente. As pessoas que mata tornam-se carniçais que o obedecem cegamente.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Qualquer um",
+    "Estágio": "8",
+    "Energia física (EF)": "28",
+    "Energia heroica (EH)": "64",
+    "Defesa": "M2",
+    "Ataques": "Garras, Mordida",
+    "Peso e altura": "121 Kg / 2 m",
+    "Atributos": "INT(0), AUR(0), CAR(-3), FOR(2), FIS(1), AGI(2), PER(0)",
+    "Pontos fortes": [
+     "Inteligente",
+     "Comanda os carniçais que cria, que o obedecem cegamente"
+    ]
+   },
+   "paginas": [
+    259
+   ]
+  },
+  {
+   "nome": "Carniçal Menor",
+   "tipo": "criatura",
+   "aliases": [
+    "Carniçal",
+    "Carniçais",
+    "Carniçais Menores"
+   ],
+   "resumo": "Ser deformado criado por necromancia a partir de corpos humanos, com maxilares enormes, dentes afiados, garras terríveis e enorme corcunda. Rápido e agressivo, caça em bandos de 5 a 10 quando não tem mestre, ataca com garras ou dentes sem nunca recuar e devora as vítimas mortas. Os mortos não devorados se levantam em treze dias como carniçais, a menos que passem em Resistência à Magia contra Força de Ataque 3.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Comportamento": "Caça em bandos de 5 a 10 indivíduos quando não tem mestre; nunca recua; devora os mortos",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Qualquer um",
+    "Estágio": "6",
+    "Energia física (EF)": "21",
+    "Energia heroica (EH)": "48",
+    "Defesa": "M1",
+    "Ataques": "Garras, Mordida",
+    "Peso e altura": "64 Kg / 1,6 a 1,9 m",
+    "Atributos": "INT(i) [valor ilegível no original], AUR(0), CAR(-2), FOR(0), FIS(1), AGI(1), PER(0)",
+    "Pontos fortes": [
+     "Rápido e agressivo",
+     "Quem morre e não é devorado vira carniçal em treze dias"
+    ],
+    "Pontos fracos": "A vítima que passa em Resistência à Magia contra Força de Ataque 3 não se torna carniçal"
+   },
+   "paginas": [
+    259
+   ]
+  },
+  {
+   "nome": "Carranca Fantasma",
+   "tipo": "criatura",
+   "aliases": [
+    "Carrancas Fantasmas",
+    "Carranca",
+    "Carrancas"
+   ],
+   "resumo": "Segundo as lendas, nasceu de espíritos de marujos que morreram em alto mar e, por covardia e medo da morte, vagam procurando quem tenha índole semelhante para sofrer o mesmo fim. Aparece como cabeça flutuante e pálida de feições aterrorizantes e grandes presas. Defende como território as proximidades do lugar onde morreu, prefere possuir marujos debilitados, causando-lhes sonhos com a própria morte e roubando sua vitalidade; as vítimas que morrem durante o sonho renascem como novas carrancas após 3 dias. Tem antipatia por sereias e não tolera outros espíritos em seu território.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Comportamento": "Ataca sem piedade quem invade seu território; método preferencial é possuir marujos com menos EH; as mais velhas expulsam ou destroem outros espíritos",
+    "Organização": "Grupo Médio",
+    "Habitat": "Alto Mar (locais de naufrágio e recifes)",
+    "Estágio": "Menor (0 a 25 anos) 2; Média (26 a 50 anos) 5; Maior (mais de 50 anos) 8",
+    "Energia física (EF)": "0",
+    "Energia heroica (EH)": "Menor 14; Média 35; Maior 56",
+    "Defesa": "Menor L4; Média L5; Maior L6",
+    "Ataques": "Jato (de água), Toque Gélido",
+    "Habilidades": "Ações Furtivas: Menor 12, Média 18, Maior 19",
+    "Magias e poderes especiais": "Menor: Alucinação 4, Covardia 2, Invisibilidade 4, Esconjuração 4, Possessão 4; Média: Alucinação 8, Covardia 5, Invisibilidade 6, Esconjuração 8, Possessão 8; Maior: Alucinação 10, Covardia 10, Invisibilidade 6, Esconjuração 10, Possessão 10",
+    "Peso e altura": "0 Kg; altura/largura/comprimento — Menor 0,5/0,3/0,2 m; Média 0,8/0,6/0,3 m; Maior 1,1/0,8/0,5 m",
+    "Atributos": "Menor: INT(0), AUR(2), CAR(-1), FOR(0), FIS(0), AGI(4), PER(2); Média: INT(-1), AUR(3), CAR(-2), FOR(0), FIS(0), AGI(5), PER(3); Maior: INT(-2), AUR(4), CAR(-2), FOR(0), FIS(0), AGI(6), PER(4)",
+    "Pontos fortes": [
+     "Possessão, alucinações e roubo de vitalidade como poderes livres, sem gasto de Karma",
+     "Sem corpo físico: só armas mágicas e magias a afetam"
+    ],
+    "Pontos fracos": [
+     "A melhor arma contra elas é a esconjuração, que funciona mesmo durante a possessão",
+     "Pode ser aprisionada em carranca de madeira por ritual considerado herético"
+    ],
+    "Variantes": [
+     "Carranca Fantasma Menor (0 a 25 anos)",
+     "Carranca Fantasma Média (26 a 50 anos)",
+     "Carranca Fantasma Maior (mais de 50 anos)"
+    ]
+   },
+   "paginas": [
+    260,
+    261
+   ]
+  },
+  {
+   "nome": "Cavaleiro Estígeo",
+   "tipo": "criatura",
+   "aliases": [
+    "Cavaleiros Estígeos"
+   ],
+   "resumo": "Poderoso morto-vivo guerreiro criado por ritual profano idealizado pelo bruxo-necromante bankdi Rishtar perto do fim da guerra contra a seita Bankdi. Mantém inteligência e volição mínimas para decidir em batalha, em geral um guerreiro de nível alto que aceitou voluntariamente a pós-vida. Tem feições ressecadas, pele acinzentada, corpo caquético e odor almiscarado; ganha +1 em todos os atributos básicos (exceto carisma, que cai a -3) e usa quaisquer armas e armaduras. Ao ser destruído, libera Karma infernal em explosão. Hoje aparece em tropas de elite dos remanescentes bankdis ou como guardião de necromantes poderosos.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Qualquer um",
+    "Estágio": "Comum 12; Campeão 14; Mestre de Armas 17; Lorde 20",
+    "Energia física (EF)": "27(49)",
+    "Energia heroica (EH)": "Comum 132; Campeão 154; Mestre de Armas 187; Lorde 220",
+    "Defesa": "P4",
+    "Ataques": "Espada, Maça de Armas, Montante, Toque (armas apenas exemplificativas)",
+    "Habilidades": "Comum: Ações Furtivas(12), Acrobacias(12), Usar os Sentidos(14) / Ataque Oportuno(14), Esquiva(16), Golpe Letal(17); Campeão: Ações Furtivas(14), Acrobacias(14), Escalar Superfícies(15), Usar os Sentidos(16) / Ataque Oportuno(16), Esquiva(18), Golpe Letal(19); Mestre de Armas: Ações Furtivas(17), Acrobacias(17), Escalar Superfícies(18), Usar os Sentidos(19) / Ataque Oportuno(19), Esquiva(21), Golpe Letal(22); Lorde: Ações Furtivas(20), Acrobacias(20), Escalar Superfícies(21), Usar os Sentidos(22) / Ataque Oportuno(22), Esquiva(24), Golpe Letal(25)",
+    "Magias e poderes especiais": "Aura de maldade e morte (como Medo 8 e Canção do Tormento 8); Toque Pirético (efeito de Doenças 7 e dreno: ganha 2 EF e 1 EH por toque); Energia Infernal 5 (2x/dia, Campeão), 7 (3x/dia, Mestre de Armas), 9 (4x/dia, Lorde); Paralisia 6 (1x/dia, Mestre de Armas), 7 (2x/dia, Lorde)",
+    "Peso e altura": "90 Kg / 2 m",
+    "Atributos": "INT(1), AUR(1), CAR(-3), FOR(5), FIS(4), AGI(4), PER(2)",
+    "Pontos fortes": [
+     "Guerreiro exímio que conserva as habilidades de quando foi transformado",
+     "Aura de medo, dreno de energia e doença no toque",
+     "Quem ele mata ressurge em 5 dias como Zumbi Consciente sob seu comando",
+     "Ao ser destruído explode, causando grande dano ao redor"
+    ],
+    "Pontos fracos": [
+     "Luz mágica (Manipulação de Luz 10) o incomoda: exige teste de resistência física contra força 10 ou foge",
+     "Sem óleo de preservação mensal (100 m.c. por dose) perde 2 de agilidade por mês acumulado, ficando paralisado em -2",
+     "Ressurreição de nível 4 ou maior impede o destino de zumbi consciente"
+    ],
+    "Tesouro": "Pode possuir armas, armaduras e itens mágicos que use",
+    "Variantes": [
+     "Cavaleiro Estígeo Comum (12)",
+     "Cavaleiro Estígeo Campeão (14)",
+     "Cavaleiro Estígeo Mestre de Armas (17)",
+     "Cavaleiro Estígeo Lorde (20)"
+    ]
+   },
+   "paginas": [
+    262,
+    263,
+    264
+   ]
+  },
+  {
+   "nome": "Cronoespectro",
+   "tipo": "criatura",
+   "aliases": [
+    "Cronoespectros"
+   ],
+   "resumo": "Espírito sem corpo de aparência espectral transparente, com feições de humano de meia idade, camisolão grosso e capuz cheio de inscrições místicas; conjectura-se que fossem magos de um experimento falho. Poucos o conhecem, e age sempre em Calco ou Plana. Caça à noite ou em subterrâneos escuros, atacando com o toque gélido e principalmente com a possessão, sugando a essência vital da vítima e envelhecendo-a cerca de um ano por dia.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Comportamento": "Caça à noite ou em subterrâneos escuros; dentro do hospedeiro tenta fugir dos companheiros dele",
+    "Organização": "Solitário",
+    "Habitat": "Qualquer um (age em Calco ou Plana)",
+    "Estágio": "12",
+    "Energia física (EF)": "0",
+    "Energia heroica (EH)": "168",
+    "Defesa": "L6",
+    "Ataques": "Toque Gélido, Possessão",
+    "Habilidades": "Ações Furtivas(16), Usar os Sentidos(13) / Ataque Oportuno(15), Esquiva(18), Luta às Cegas(15), Resistência à Dor(12)",
+    "Magias e poderes especiais": "Voa por 3 rodadas, depois fica 8 rodadas no solo; possessão (resistência à magia contra força 15) de criaturas racionais",
+    "Peso e altura": "0 Kg / 1,5 a 1,7 m",
+    "Atributos": "INT(3), AUR(4), CAR(-1), FOR(4), FIS(0), AGI(6), PER(3)",
+    "Pontos fortes": [
+     "Só armas mágicas o atingem",
+     "Possessão que envelhece e esgota a vítima"
+    ],
+    "Pontos fracos": [
+     "Luz do sol causa 1 ponto de dano por rodada de exposição direta, ou 1 por hora com hospedeiro",
+     "Pode ser expulso por Curas Espirituais 8, Esconjuração ou pela morte da vítima",
+     "Fora de hospedeiro sobrevive só tantos dias quanto passou dominando"
+    ]
+   },
+   "paginas": [
+    265
+   ]
+  },
+  {
+   "nome": "Sereia",
+   "tipo": "criatura",
+   "aliases": [
+    "Sereias"
+   ],
+   "resumo": "Criatura marinha citada como alvo da antipatia das carrancas fantasmas; suas lágrimas são ingrediente do ritual para aprisionar uma carranca.",
+   "campos": {},
+   "paginas": [
+    260
+   ]
+  },
+  {
+   "nome": "Cidade Escura dos Mangues",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de ruas sujas e enlameadas nos mangues, onde perambulam como zumbis as Aparições que não superaram o Beijo.",
+   "campos": {},
+   "paginas": [
+    254
+   ]
+  },
+  {
+   "nome": "Mangues",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Terreno de mangue, habitat das Aparições.",
+   "campos": {},
+   "paginas": [
+    254
+   ]
+  },
+  {
+   "nome": "Alto Mar",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "O mar aberto, onde as Carrancas Fantasmas vagam em locais de naufrágio e recifes.",
+   "campos": {},
+   "paginas": [
+    261
+   ]
+  },
+  {
+   "nome": "Porto Livre",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Região onde existe a lenda de um ritual para aprisionar Carrancas Fantasmas numa estátua de madeira na proa do navio.",
+   "campos": {},
+   "paginas": [
+    260
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Lugar onde agem os Cronoespectros e onde sábios e místicos conhecem sua fama.",
+   "campos": {},
+   "paginas": [
+    265
+   ]
+  },
+  {
+   "nome": "Plana",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Lugar onde agem os Cronoespectros e onde sábios e místicos conhecem sua fama.",
+   "campos": {},
+   "paginas": [
+    265
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus da morte, a quem as divindades pedem que amaldiçoe sacerdotes apóstatas como Atormentados, e em cujos reinos esses espíritos descansam se libertados.",
+   "campos": {
+    "Domínios": "Morte"
+   },
+   "paginas": [
+    257,
+    258
+   ]
+  },
+  {
+   "nome": "Ganis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cujos sacerdotes consideram herético e demoníaco o ritual de aprisionar Carrancas Fantasmas.",
+   "campos": {},
+   "paginas": [
+    260
+   ]
+  },
+  {
+   "nome": "Ordem de Cruine",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Ordem de estudiosos de Cruine, que afirmam que os Atormentados são o que resta de sacerdotes que profanaram seus votos.",
+   "campos": {},
+   "paginas": [
+    257
+   ]
+  },
+  {
+   "nome": "Seita Bankdi",
+   "tipo": "organizacao",
+   "aliases": [
+    "Bankdi",
+    "Bankdis"
+   ],
+   "resumo": "Seita demonista que assolou o Mundo Conhecido e foi combatida pelas nações de Tagmar; seus bruxos-necromantes criaram os Cavaleiros Estígeos. Restam remanescentes que usam esses cavaleiros como tropa de elite.",
+   "campos": {},
+   "paginas": [
+    262
+   ]
+  },
+  {
+   "nome": "Rishtar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Bruxo-necromante bankdi que desenvolveu o ritual de criação dos Cavaleiros Estígeos perto do fim da guerra contra a seita.",
+   "campos": {
+    "Profissão": "Bruxo-necromante",
+    "Cargo": "Membro da seita Bankdi"
+   },
+   "paginas": [
+    262
+   ]
+  },
+  {
+   "nome": "Tártaro",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Origem do Karma infernal que entra no corpo do candidato a Cavaleiro Estígeo durante o ritual.",
+   "campos": {},
+   "paginas": [
+    263
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Aparição",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Assombração",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Atormentado",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Carniçal Maior",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Carniçal Menor",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Carranca Fantasma",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Cavaleiro Estígeo",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Cronoespectro",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Aparição",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Aparição",
+   "para": "Cidade Escura dos Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Cidade Escura dos Mangues",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Carranca Fantasma",
+   "para": "Alto Mar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Carranca Fantasma",
+   "para": "Sereia",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cronoespectro",
+   "para": "Calco",
+   "tipo": "habita"
+  },
+  {
+   "de": "Cronoespectro",
+   "para": "Plana",
+   "tipo": "habita"
+  },
+  {
+   "de": "Atormentado",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Carniçal Maior",
+   "para": "Carniçal Menor",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Rishtar",
+   "para": "Cavaleiro Estígeo",
+   "tipo": "criou"
+  },
+  {
+   "de": "Rishtar",
+   "para": "Seita Bankdi",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Seita Bankdi",
+   "para": "Cavaleiro Estígeo",
+   "tipo": "criou"
+  },
+  {
+   "de": "Cavaleiro Estígeo",
+   "para": "Seita Bankdi",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Cavaleiro Estígeo",
+   "para": "Tártaro",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Cavaleiro Estígeo",
+   "para": "Zumbi Consciente",
+   "tipo": "criou"
+  },
+  {
+   "de": "Carranca Fantasma",
+   "para": "Porto Livre",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Cruine",
+   "para": "Cruine",
+   "tipo": "cultua"
+  }
+ ]
+}

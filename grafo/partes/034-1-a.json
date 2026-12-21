@@ -1,0 +1,1025 @@
+{
+ "livro": "034",
+ "paginas": [
+  4,
+  14
+ ],
+ "entidades": [
+  {
+   "nome": "A Fronteira",
+   "tipo": "obra",
+   "aliases": [
+    "Aventura Pronta – A Fronteira"
+   ],
+   "resumo": "Campanha curta de Tagmar (4ª aventura oficial, publicada pelo Projeto Tagmar 2 em 2006) formada por três aventuras jogáveis em sequência ou separadamente: Trilhas de Gironde, Perigo em Mutina e O Castelo de Ponte Alta. Passa-se na região de fronteira do sul de Filanti, entre Luna, Marana e Verrogar. Exige o Manual de Regras e permite o uso de miniaturas e do tabuleiro de encaixe.",
+   "campos": {
+    "Estágio recomendado": "2 a 5 (cresce ao longo das três aventuras), 4 a 6 personagens",
+    "Onde se passa": "Fronteira, Floresta de Gironde, Mutina, Montes Palomares",
+    "Sinopse": "O Visconde de Litória contrata o grupo para achar uma trilha segura na Floresta de Gironde e depois contatar o comerciante Vladimir Rudim em Mutina. Lá o grupo descobre que o patriarca Gliferom e o banqueiro Olaf Galbrat são demonistas, invade o casarão de Olaf e foge com as provas pelos Montes Palomares, passando pelo Castelo de Ponte Alta, até entregá-las ao Visconde.",
+    "Ganchos": [
+     "Convite do Visconde de Litória a aventureiros de fama",
+     "Indicação do sacerdote Solônius Primus após O Arado de Ouro",
+     "Continuação de A Ilha dos Corvos"
+    ],
+    "Fonte": "Livro 034, escrito por Leonardo Nahoum Pache de Faria e outros (1992), adaptado em 2006"
+   },
+   "paginas": [
+    4,
+    5,
+    36
+   ]
+  },
+  {
+   "nome": "Trilhas de Gironde",
+   "tipo": "obra",
+   "aliases": [],
+   "resumo": "Primeira aventura da campanha A Fronteira, para 4 a 6 personagens de estágios 2 ou 3. Os heróis são enviados pelo Visconde de Litória a abrir uma trilha pela Floresta de Gironde, tida como assombrada, onde encontram gnomos, duendes, ogros e gigantes.",
+   "campos": {
+    "Estágio recomendado": "2 ou 3 (soma por volta de 12)",
+    "Onde se passa": "Litória, Puzial, Floresta de Gironde, Montes Palomares",
+    "Sinopse": "A 'assombração' da floresta são os Gnomos, que usam alucinações para afastar intrusos. Os heróis salvam Turgadom, filho do chefe dos Gigantes da Colina, raptado por Duendes, e são levados à Ilha Sagrada dos Gnomos, onde defendem a estátua de Maira contra mais de trinta Ogros aliados dos Duendes até a chegada dos Gigantes. Depois negociam com Gnomos e Gigantes as condições da estrada; se não seguirem o Gnomo, a missão falha.",
+    "Ganchos": "Convite do Visconde de Litória, direto ou por Solônius Primus"
+   },
+   "paginas": [
+    6,
+    14
+   ]
+  },
+  {
+   "nome": "Perigo em Mutina",
+   "tipo": "obra",
+   "aliases": [],
+   "resumo": "Segunda aventura da campanha A Fronteira, para 4 a 6 personagens de estágios 3 ou 4. Uma noite de investigação e invasão na cidade de Mutina, dominada pelo medo.",
+   "campos": {
+    "Estágio recomendado": "3 ou 4 (soma por volta de 17)",
+    "Onde se passa": "Mutina",
+    "Sinopse": "Os heróis são atacados por assassinos tatuados ao chegar a Mutina e se aliam ao comerciante Vladimir Rudim. Descobrem que o patriarca Gliferom e o banqueiro Olaf Galbrat são servos do demônio Rikutatis, investigam a casa de Olaf e a invadem no dia da festa na catedral, quando há menos guardas, para obter o pacto, o contrato de servidão e salvar duas virgens destinadas ao sacrifício. Com as provas, a Igreja de Maira poderá depor o patriarca.",
+    "Ganchos": "Pedido do Visconde de Litória para investigar Mutina, ou continuação direta de Trilhas de Gironde"
+   },
+   "paginas": [
+    15,
+    23
+   ]
+  },
+  {
+   "nome": "O Castelo de Ponte Alta",
+   "tipo": "obra",
+   "aliases": [
+    "O Castelo da Ponte Alta"
+   ],
+   "resumo": "Terceira aventura da campanha A Fronteira, para 4 a 6 personagens de estágios 4 ou 5 (mais de 21 estágios somados). Fuga pelos Montes Palomares e teste final de coragem e combate num castelo cercado por mortos-vivos.",
+   "campos": {
+    "Estágio recomendado": "4 ou 5 (mais de 21 estágios somados)",
+    "Onde se passa": "Mutina, Montes Palomares, Castelo de Ponte Alta",
+    "Sinopse": "Perseguido pelo patriarca de Mutina, o grupo foge com Vladimir Rudim e, guiado por um mapa, cruza os Montes Palomares. Pode enfrentar carniçais na trilha e, no Castelo de Ponte Alta, encontra o guerreiro enlouquecido Arnil Espada Vermelha, que deseja uma última batalha, enquanto um exército de mortos-vivos assedia o castelo. Ao final os heróis entregam as provas ao Visconde de Litória.",
+    "Ganchos": "Fuga de Mutina após invadir a casa de Olaf, ou o pedido de Vladimir Rudim para entregar uma carta ao Visconde"
+   },
+   "paginas": [
+    25,
+    36
+   ]
+  },
+  {
+   "nome": "O Arado de Ouro",
+   "tipo": "obra",
+   "aliases": [],
+   "resumo": "Aventura pronta de Tagmar citada como possível antecessora de A Fronteira; após concluí-la o grupo recebe a visita do sacerdote Solônius Primus.",
+   "campos": {},
+   "paginas": [
+    6,
+    7
+   ]
+  },
+  {
+   "nome": "A Ilha dos Corvos",
+   "tipo": "obra",
+   "aliases": [],
+   "resumo": "Aventura pronta de Tagmar citada como possível antecessora de A Fronteira; em seu gancho os aventureiros já são convidados pelo Visconde de Litória.",
+   "campos": {},
+   "paginas": [
+    6
+   ]
+  },
+  {
+   "nome": "Fronteira",
+   "tipo": "regiao",
+   "aliases": [
+    "A Fronteira (região)"
+   ],
+   "resumo": "Região do sul de Filanti, entre os reinos de Luna, Marana e Verrogar, onde se encontram os territórios de Filanti, Verrogar, Marana, Luna e Portis. Foi palco de guerras por séculos, que se atenuaram com a chegada do Mais Sábio; hoje os países aceitam razoavelmente seus limites, embora Marana e Verrogar reforcem o patrulhamento. Abriga muitos perigos e mistérios, sobretudo nos Montes Palomares e na Floresta de Gironde.",
+   "campos": {
+    "Perigos": [
+     "Patrulhas de fronteira que exigem identificação e às vezes suborno",
+     "Mistérios dos Montes Palomares e da Floresta de Gironde"
+    ],
+    "Governo": "Dividida entre reinos vizinhos",
+    "Economia": "Próspera, mas sem riquezas que atraiam a cobiça dos governantes",
+    "Habitantes": "Humanos, elfos e pequeninos"
+   },
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Floresta de Gironde",
+   "tipo": "regiao",
+   "aliases": [
+    "Gironde"
+   ],
+   "resumo": "Floresta fechada e antiga na Fronteira, a oeste/leste dos Montes Palomares conforme o texto, tida como assombrada; as superstições impedem as pessoas de atravessá-la. É guardada há séculos pelos Gnomos e abriga Ferais, Duendes e, no seu entorno, Gigantes da Colina. Uma trilha pela floresta encurtaria o caminho de Litória a Mutina.",
+   "campos": {
+    "Terreno": "Floresta densa com trilhas antigas e abandonadas, rios e uma ilha sagrada",
+    "Perigos": [
+     "Alucinações dos Gnomos",
+     "Ferais",
+     "Duendes",
+     "Ogros"
+    ],
+    "Habitantes": [
+     "Gnomos",
+     "Duendes",
+     "Ferais",
+     "Gigantes da Colina"
+    ],
+    "Nota": "O texto diz 'próxima à Floresta de Gironde, a leste dos Montes Palomares' e também que a trilha segue a borda dos montes e que os lenhadores de Puzial a acessam; a posição exata é ambígua."
+   },
+   "paginas": [
+    5,
+    8,
+    9
+   ]
+  },
+  {
+   "nome": "Montes Palomares",
+   "tipo": "regiao",
+   "aliases": [
+    "montes Palomares"
+   ],
+   "resumo": "Cordilheira da Fronteira, lar dos Gigantes da Colina e cortada por velhas trilhas pouco conhecidas. Tem um grande abismo que só pode ser atravessado pela Ponte Alta, onde fica o Castelo de Ponte Alta. Está entre os lugares mais perigosos e misteriosos da região.",
+   "campos": {
+    "Terreno": "Montanhas com trilhas antigas e um grande abismo",
+    "Perigos": [
+     "Gigantes da Colina",
+     "Mortos-vivos",
+     "Carniçais nas trilhas",
+     "Soldados do patriarca de Mutina"
+    ],
+    "Habitantes": [
+     "Gigantes da Colina"
+    ]
+   },
+   "paginas": [
+    5,
+    26,
+    29
+   ]
+  },
+  {
+   "nome": "Litória",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade murada governada pelo Visconde Durandaus, que vive do comércio no rio Lara e, em menor escala, com cidades do lago Denégrio. Seu castelo se destaca por altos muros e torres bem guardadas. Mantém atrito com Magiara pelo controle do rio e está à beira de guerra com Marana por causa da mão-de-obra na Linha de Vigilância.",
+   "campos": {
+    "Reino": "Domínio de um Visconde, na Fronteira",
+    "Governante": "Durandaus de Litória",
+    "Conhecida por": "Comércio do rio Lara",
+    "Perigos": "Ameaça de invasão do Duque de Magiara"
+   },
+   "paginas": [
+    7,
+    37
+   ]
+  },
+  {
+   "nome": "Castelo de Litória",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Castelo do Visconde de Litória, com muros altos e torres bem guardadas; seu salão tem as paredes adornadas com escudos de heráldicas parecidas e uma grande mesa quadrada.",
+   "campos": {
+    "Onde fica": "Litória",
+    "Função": "Residência e sede do governo do Visconde"
+   },
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "nome": "Puzial",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Última vila antes da Floresta de Gironde, habitada por lenhadores, agricultores e carpinteiros, homens de fronteira simplórios. Cinco dias de viagem de Litória; os aldeões sabem de uma trilha antiga, dos Ferais e dos ogros.",
+   "campos": {
+    "Reino": "Fronteira",
+    "Conhecida por": "Ser a última vila antes das matas de Gironde",
+    "Rumores": [
+     "Trilha antiga que segue a borda dos Montes Palomares e acaba de repente",
+     "Ferais, lobos gigantes que temem o fogo",
+     "Cerca de 10 ogros entrando na floresta"
+    ]
+   },
+   "paginas": [
+    8,
+    9
+   ]
+  },
+  {
+   "nome": "Ilha Sagrada dos Gnomos",
+   "tipo": "local",
+   "aliases": [
+    "Ilha Sagrada da Grande Mãe"
+   ],
+   "resumo": "Pequena ilha num rio largo da Floresta de Gironde, alcançada por uma trilha irregular de pedras. Tem um templo com estátua de pedra da Deusa Maira em seus três aspectos, a Tríade, e é refúgio dos Gnomos onde nenhum Duende pode entrar.",
+   "campos": {
+    "Onde fica": "Floresta de Gironde",
+    "Função": "Templo e refúgio dos Gnomos",
+    "Segredo": "Se os Ogros destruírem a estátua de Maira, o refúgio acaba e os Gnomos tendem a desaparecer de Gironde."
+   },
+   "paginas": [
+    12,
+    13
+   ]
+  },
+  {
+   "nome": "Rio Lara",
+   "tipo": "regiao",
+   "aliases": [
+    "rio Lara"
+   ],
+   "resumo": "Grande rio da Fronteira, 'estrada' do comércio no nordeste de Tagmar, base da riqueza de Litória e cobiçado pelo Duque de Magiara. A Linha de Vigilância de Marana começa em sua margem, na divisa com Verrogar.",
+   "campos": {
+    "Terreno": "Rio navegável de grande comércio"
+   },
+   "paginas": [
+    5,
+    7,
+    37
+   ]
+  },
+  {
+   "nome": "Lago Denégrio",
+   "tipo": "regiao",
+   "aliases": [
+    "lago Denégrio"
+   ],
+   "resumo": "Lago com cidades costeiras com as quais Litória comercia; a rota comercial pela Floresta de Gironde ligaria Litória a elas.",
+   "campos": {},
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "nome": "Pacri",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade ao sul de um porto, no caminho de Litória a partir do lugar onde se passa O Arado de Ouro.",
+   "campos": {},
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino cujo sul abriga a região da Fronteira. A Sagrada Ordem Guerreira de Maira de Filanti atua contra o patriarca de Mutina.",
+   "campos": {},
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Luna",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino vizinho da Fronteira, de onde a Peste de Luna se espalha para o oeste.",
+   "campos": {},
+   "paginas": [
+    5,
+    7
+   ]
+  },
+  {
+   "nome": "Marana",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino vizinho da Fronteira que reforça sua divisa com torres de vigia (a Linha de Vigilância), usando mão-de-obra de Litória, Lubliana e vilas fronteiriças, o que quase causou guerra mais de três vezes.",
+   "campos": {},
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino vizinho da Fronteira, cujas patrulhas de fronteira causam brigas com viajantes. No passado teve um período expansionista com apoio da igreja de Crezir, que forjou as Espadas Vermelhas.",
+   "campos": {},
+   "paginas": [
+    5,
+    39
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino cujo território encontra a Fronteira; terra natal do mago alquimista Josar.",
+   "campos": {},
+   "paginas": [
+    5,
+    39
+   ]
+  },
+  {
+   "nome": "Magiara",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Domínio do Duque Berluze, que cobiça as terras de Litória por causa do rio Lara e mantém animosidade crescente com o Visconde.",
+   "campos": {
+    "Governante": "Duque Berluze"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Lubliana",
+   "tipo": "cidade",
+   "aliases": [
+    "Lublina"
+   ],
+   "resumo": "Local que, junto com Litória e vilas fronteiriças, fornece mão-de-obra à Linha de Vigilância de Marana.",
+   "campos": {},
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Linha de Vigilância",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Sequência de torres de vigia construída por Marana ao longo de cerca de cem quilômetros, do rio Lara na divisa com Verrogar para o sul, seguindo a fronteira. Causa interrupções frequentes de viajantes por soldados que pedem identificação.",
+   "campos": {
+    "Onde fica": "Fronteira de Marana, a partir do rio Lara",
+    "Perigos": "Patrulhas que exigem declaração de destino e, às vezes, suborno"
+   },
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Peste de Luna",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Doença sem cura conhecida que se espalha para o oeste a partir de Luna e ameaça cortar as rotas comerciais de Litória com o lago Denégrio.",
+   "campos": {},
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "nome": "Mais Sábio",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Figura cuja chegada à Fronteira fez os conflitos entre os reinos se atenuarem.",
+   "campos": {},
+   "paginas": [
+    5
+   ]
+  },
+  {
+   "nome": "Durandaus de Litória",
+   "tipo": "personagem",
+   "aliases": [
+    "Visconde Durandaus de Litória",
+    "Visconde de Litória",
+    "Darandaus",
+    "Visconde Darandaus"
+   ],
+   "resumo": "Visconde de Litória, nobre carismático de uma longa linhagem, de uns 35 anos, magro e baixo. Mestre da barganha, oratória e estratégia, governa com pleno apoio do povo e delega a guerra a seu irmão Dom Mataus. É contratante e aliado dos heróis.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Visconde de Litória",
+    "Onde está": "Castelo de Litória",
+    "Personalidade": "Educado, firme, generoso, justo e honesto",
+    "Objetivos": "Abrir uma rota comercial segura por Gironde até Mutina e afastá-la da Peste de Luna; fugir da ambição do Duque de Magiara",
+    "Nota": "O livro escreve o nome como 'Darandaus' no texto da aventura e 'Durandaus' na biografia e no resumo."
+   },
+   "paginas": [
+    7,
+    37
+   ]
+  },
+  {
+   "nome": "Dom Mataus",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Irmão mais novo do Visconde, de 25 anos, alto e atlético, herói de Litória que comanda suas forças. É extrovertido, vaidoso, sem egoísmo nem ganância, e foge de cargos de responsabilidade.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Cavaleiro",
+    "Cargo": "Comandante das forças de Litória",
+    "Onde está": "Litória"
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Molieno, o Cego",
+   "tipo": "personagem",
+   "aliases": [
+    "Molieno"
+   ],
+   "resumo": "Conselheiro principal, cego, do Visconde de Litória.",
+   "campos": {
+    "Cargo": "Conselheiro Principal",
+    "Onde está": "Castelo de Litória"
+   },
+   "paginas": [
+    7
+   ]
+  },
+  {
+   "nome": "Duque Berluze",
+   "tipo": "personagem",
+   "aliases": [
+    "Duque de Magiara"
+   ],
+   "resumo": "Governante de Magiara, deseja as terras de Litória pelo rio Lara.",
+   "campos": {
+    "Cargo": "Duque de Magiara"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Solônius Primus",
+   "tipo": "personagem",
+   "aliases": [
+    "Solônius"
+   ],
+   "resumo": "Sacerdote alegre e amigo do Visconde de Litória que indica os heróis para a missão ao final de O Arado de Ouro.",
+   "campos": {
+    "Profissão": "Sacerdote",
+    "Onde está": "Cidade da aventura O Arado de Ouro"
+   },
+   "paginas": [
+    6,
+    7
+   ]
+  },
+  {
+   "nome": "Turgadom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Criança gigante, filho do líder dos Gigantes da Colina, que fala de modo infantil. É a vítima dos Duendes na floresta.",
+   "campos": {
+    "Raça": "Gigante da Colina",
+    "Onde está": "Floresta de Gironde",
+    "Segredo": "Foi raptado perto de sua vila por Duendes que deixaram um bilhete pedindo resgate ao pai; os Duendes o maltratam para acordar outros duendes pela maldade."
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Karidum",
+   "tipo": "personagem",
+   "aliases": [
+    "Líder dos Gigantes da Colina"
+   ],
+   "resumo": "Líder dos Gigantes da Colina e pai de Turgadom. Orgulhoso, usa cota de malha parcial, elmo aberto e machado de guerra; fica em dívida com os heróis por salvar o filho.",
+   "campos": {
+    "Raça": "Gigante da Colina",
+    "Cargo": "Chefe dos Gigantes da Colina",
+    "Objetivos": "Quer objetos de metal, pois sua tribo não sabe trabalhá-lo",
+    "Segredo": "Aceita a estrada e a protegerá se lhe for oferecida compensação, pois nunca a pediria."
+   },
+   "paginas": [
+    13,
+    14
+   ]
+  },
+  {
+   "nome": "Gnomo",
+   "tipo": "criatura",
+   "aliases": [
+    "Gnomos"
+   ],
+   "resumo": "Pequenos seres da natureza, de uns 40 cm, rechonchudos, com barbas brancas e gorro vermelho, guardiões da Floresta de Gironde há séculos. Usam magias como Alucinação, Despistamento e Invisibilidade para assustar intrusos, comunicam-se com animais e curam com ervas encantadas. Cumprem o que prometem.",
+   "campos": {
+    "Categoria": "Seres da natureza",
+    "Aparência": "Anões minúsculos de 40 cm, rechonchudos, barbas brancas, gorro vermelho",
+    "Comportamento": "Simpáticos e prestativos com quem lhes ajuda; cumprem promessas por natureza",
+    "Habitat": "Floresta de Gironde",
+    "Pontos fortes": [
+     "Alucinação 4, Despistamento 8 e Invisibilidade",
+     "Elo Animal 10: sabem tudo o que acontece na floresta",
+     "Controlam cobras e pássaros mensageiros"
+    ],
+    "Pontos fracos": [
+     "Poucos combatentes e magias limitadas (cerca de 30 usos de Alucinação 4)",
+     "Ideias esdrúxulas em combate"
+    ],
+    "Magias e poderes especiais": [
+     "Alucinação 4",
+     "Despistamento 8",
+     "Invisibilidade",
+     "Elo Animal 10"
+    ],
+    "Ataques": "Magia, poucas armas"
+   },
+   "paginas": [
+    9,
+    11,
+    12
+   ]
+  },
+  {
+   "nome": "Duende",
+   "tipo": "criatura",
+   "aliases": [
+    "Duendes"
+   ],
+   "resumo": "Criaturas malignas de menos de um metro, feias e malformadas, de braços desproporcionais, olhos negros e pele marrom esverdeada, que saem de troncos de árvores mortas e portam lanças leves e retorcidas. São os 'irmãos renegados' dos Gnomos, acordados pela maldade e aliados dos Ogros; alguns montam Ferais.",
+   "campos": {
+    "Categoria": "Seres da floresta",
+    "Aparência": "Menos de 1 m, feios, braços desproporcionais, olhos negros, pele marrom esverdeada",
+    "Comportamento": "Cruéis e insanos, riem enquanto perseguem vítimas",
+    "Habitat": "Troncos de árvores mortas da Floresta de Gironde",
+    "Ataques": "Lança leve",
+    "Pontos fracos": "Fazem teste de moral e fogem quando metade morre",
+    "Estágio": "Combatentes comuns"
+   },
+   "paginas": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "nome": "Feral",
+   "tipo": "criatura",
+   "aliases": [
+    "Ferais"
+   ],
+   "resumo": "Lobos gigantescos de olhos vermelhos que caçam normalmente à noite na Floresta de Gironde e têm medo do fogo; Duendes os usam como montaria.",
+   "campos": {
+    "Categoria": "Animais gigantes",
+    "Habitat": "Floresta de Gironde",
+    "Comportamento": "Caçam à noite",
+    "Pontos fortes": "Mordida",
+    "Pontos fracos": "Medo do fogo",
+    "Ataques": "Mordida e garras"
+   },
+   "paginas": [
+    9,
+    10
+   ]
+  },
+  {
+   "nome": "Ogro",
+   "tipo": "criatura",
+   "aliases": [
+    "Ogros"
+   ],
+   "resumo": "Grandes humanoides brutais que invadiram a Floresta de Gironde e, com sua maldade, despertaram os Duendes e se aliaram a eles. Atacam em hordas, lideradas por um Ogro Líder armado de machado de guerra.",
+   "campos": {
+    "Categoria": "Humanoides brutais",
+    "Comportamento": "Agressivos e violentos; usam troncos para atravessar obstáculos",
+    "Habitat": "Floresta de Gironde (invasores)",
+    "Ataques": "Clava, machado de guerra",
+    "Pontos fracos": "Vulneráveis a Alucinação e à luta em trilhas estreitas, gigantes os massacram",
+    "Nota": "O texto fala em 10 ogros vistos pelo lenhador, 15 a 20 ao primeiro encontro, 18 pela magia dos Gnomos e 35 na batalha final."
+   },
+   "paginas": [
+    9,
+    11,
+    13
+   ]
+  },
+  {
+   "nome": "Gigante da Colina",
+   "tipo": "criatura",
+   "aliases": [
+    "Gigantes da Colina",
+    "gigantes da colina"
+   ],
+   "resumo": "Gigantes que vivem nos Montes Palomares em vilas e tribo, de feições agressivas, falam malês e outro idioma estranho e atiram pedras enormes. Não sabem trabalhar metal. São amigos dos Gnomos e salvam os heróis se estes ajudarem Turgadom.",
+   "campos": {
+    "Categoria": "Gigantes",
+    "Habitat": "Montes Palomares",
+    "Organização": "Tribo chefiada por Karidum, cerca de 12 guerreiros no combate",
+    "Comportamento": "Orgulhosos, não pedem favores, cumprem dívidas de honra",
+    "Ataques": "Porrete, arremesso de rochas",
+    "Tesouro": "Valorizam objetos de metal",
+    "Pontos fracos": "Não sabem trabalhar metal; vulneráveis ao Machado Dente de Pedra (+3)"
+   },
+   "paginas": [
+    12,
+    13,
+    14,
+    35
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [
+    "Grande Mãe",
+    "Tríade"
+   ],
+   "resumo": "Deusa venerada em três aspectos (a Tríade), chamada Grande Mãe pelos Gnomos, e cuja grande Catedral fica em Mutina.",
+   "campos": {
+    "Símbolo": "Estátua de pedra em três aspectos",
+    "Seguidores": [
+     "Gnomos",
+     "Sacerdotes de Mutina",
+     "Sagrada Ordem Guerreira de Maira de Filanti"
+    ]
+   },
+   "paginas": [
+    12,
+    16
+   ]
+  },
+  {
+   "nome": "Ervas dos Gnomos",
+   "tipo": "item",
+   "aliases": [
+    "Lozasdiel",
+    "Cagiel"
+   ],
+   "resumo": "Preparados mágicos dos Gnomos: Lozasdiel, chá de folhas e raízes que dá transe e recupera Karma, e Cagiel, pasta que relaxa os músculos e cura ferimentos.",
+   "campos": {
+    "Tipo": "Poções e ervas",
+    "Poderes": [
+     "Lozasdiel: durante duas horas o místico fica em transe, depois recupera 8 pontos de Karma",
+     "Cagiel: cura 10 pontos de EF e 20 de EH"
+    ],
+    "Nota": "No cenário do conselho os Gnomos curam 20 EH e 10 EF; como presente final dão dois frascos de poção que devolve 8 de Karma em uma rodada de transe, diferente da duração de duas horas do Lozasdiel."
+   },
+   "paginas": [
+    12,
+    14,
+    38
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Trilhas de Gironde",
+   "para": "A Fronteira",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Perigo em Mutina",
+   "para": "A Fronteira",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "O Castelo de Ponte Alta",
+   "para": "A Fronteira",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "A Fronteira",
+   "tipo": "se_passa_em",
+   "para": "Fronteira",
+   "de_tipo": "obra"
+  },
+  {
+   "de": "Trilhas de Gironde",
+   "para": "Floresta de Gironde",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Trilhas de Gironde",
+   "para": "Litória",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Trilhas de Gironde",
+   "para": "Puzial",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Trilhas de Gironde",
+   "para": "Ilha Sagrada dos Gnomos",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Trilhas de Gironde",
+   "para": "Montes Palomares",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "O Arado de Ouro",
+   "para": "Trilhas de Gironde",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "A Ilha dos Corvos",
+   "para": "Trilhas de Gironde",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fronteira",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Fronteira",
+   "para": "Luna",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Fronteira",
+   "para": "Marana",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Fronteira",
+   "para": "Verrogar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Fronteira",
+   "para": "Portis",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Floresta de Gironde",
+   "para": "Fronteira",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montes Palomares",
+   "para": "Fronteira",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Litória",
+   "para": "Fronteira",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Puzial",
+   "para": "Floresta de Gironde",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ilha Sagrada dos Gnomos",
+   "para": "Floresta de Gironde",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Castelo de Litória",
+   "para": "Litória",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Lara",
+   "para": "Fronteira",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Litória",
+   "para": "Rio Lara",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Litória",
+   "para": "Lago Denégrio",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Litória",
+   "para": "Magiara",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Marana",
+   "para": "Verrogar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Marana",
+   "para": "Linha de Vigilância",
+   "tipo": "criou"
+  },
+  {
+   "de": "Linha de Vigilância",
+   "para": "Rio Lara",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Peste de Luna",
+   "para": "Luna",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Mais Sábio",
+   "para": "Fronteira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Durandaus de Litória",
+   "para": "Litória",
+   "tipo": "governa"
+  },
+  {
+   "de": "Durandaus de Litória",
+   "para": "Castelo de Litória",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dom Mataus",
+   "para": "Durandaus de Litória",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Dom Mataus",
+   "para": "Litória",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Molieno, o Cego",
+   "para": "Durandaus de Litória",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Solônius Primus",
+   "para": "Durandaus de Litória",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Duque Berluze",
+   "para": "Magiara",
+   "tipo": "governa"
+  },
+  {
+   "de": "Duque Berluze",
+   "para": "Durandaus de Litória",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Durandaus de Litória",
+   "para": "A Fronteira",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Dom Mataus",
+   "para": "A Fronteira",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Molieno, o Cego",
+   "para": "A Fronteira",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Solônius Primus",
+   "para": "Trilhas de Gironde",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Turgadom",
+   "para": "Gigante da Colina",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Turgadom",
+   "para": "Karidum",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Karidum",
+   "para": "Gigante da Colina",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Turgadom",
+   "para": "Trilhas de Gironde",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Karidum",
+   "para": "Trilhas de Gironde",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Gigante da Colina",
+   "para": "Montes Palomares",
+   "tipo": "habita"
+  },
+  {
+   "de": "Gnomo",
+   "para": "Floresta de Gironde",
+   "tipo": "habita"
+  },
+  {
+   "de": "Duende",
+   "para": "Floresta de Gironde",
+   "tipo": "habita"
+  },
+  {
+   "de": "Feral",
+   "para": "Floresta de Gironde",
+   "tipo": "habita"
+  },
+  {
+   "de": "Ogro",
+   "para": "Floresta de Gironde",
+   "tipo": "habita"
+  },
+  {
+   "de": "Gnomo",
+   "para": "Duende",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Gnomo",
+   "para": "Ogro",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Duende",
+   "para": "Ogro",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Duende",
+   "para": "Feral",
+   "tipo": "usa"
+  },
+  {
+   "de": "Gnomo",
+   "para": "Gigante da Colina",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Gigante da Colina",
+   "para": "Duende",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Gnomo",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Maira",
+   "para": "Ilha Sagrada dos Gnomos",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Gnomo",
+   "para": "Ervas dos Gnomos",
+   "tipo": "criou"
+  },
+  {
+   "de": "Gnomo",
+   "para": "Trilhas de Gironde",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Duende",
+   "para": "Trilhas de Gironde",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Feral",
+   "para": "Trilhas de Gironde",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ogro",
+   "para": "Trilhas de Gironde",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Gigante da Colina",
+   "para": "Trilhas de Gironde",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ilha Sagrada dos Gnomos",
+   "para": "Trilhas de Gironde",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Puzial",
+   "para": "Trilhas de Gironde",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ervas dos Gnomos",
+   "para": "Trilhas de Gironde",
+   "tipo": "aparece_em"
+  }
+ ]
+}

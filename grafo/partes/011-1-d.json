@@ -1,0 +1,562 @@
+{
+ "livro": "011",
+ "paginas": [
+  49,
+  58
+ ],
+ "entidades": [
+  {
+   "nome": "Ordem de Cruine",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem da Noite Eterna",
+    "A Noite Eterna",
+    "Ordem Cruine",
+    "Vingadores Negros",
+    "Vingadores"
+   ],
+   "resumo": "Ordem Militar (e não Clerical) do deus da morte Cruine, formada por Vingadores Negros, braço armado do deus, criada para manter o 'Ciclo' natural: nascer, crescer, envelhecer e morrer. Todo ser que rompe o ciclo, como mortos-vivos, vampiros, zumbis, esqueletos, necroarcanos e até necromânticos, é visto como afronta a Cruine e deve ser destruído; o mesmo vale para demônios e seus adoradores. Seus membros vivem isolados do mundo e jamais tomam o partido de um reino, a menos que a guerra afete o ciclo.",
+   "campos": {
+    "Sede": "complexo subterrâneo escavado na Cordilheira da Navalha, em território de Luna",
+    "Líder": "Eltrom Maltus, o Grande Ceifador",
+    "Tipo": "Ordem Militar",
+    "Fundador": "Galana",
+    "Objetivo": "manter o Ciclo da vida e destruir os mortos-vivos e demais criaturas que o violam",
+    "Símbolo": "Sol sobreposto pela Lua, como num eclipse solar, com raios do sol só nas bordas da Lua",
+    "Hierarquia": "estrutura das Ordens Militares; líder máximo é o Grande Ceifador",
+    "Votos": [
+     "Reconhecerás a todos os Vingadores como irmãos em Cruine",
+     "Nunca, jamais, sob quaisquer circunstâncias, revelarás os segredos de nossa Ordem (um Vingador não se deixa aprisionar)",
+     "Não farás guerras ou combates que não sejam para a manutenção do ciclo",
+     "Perseguirás e destruirás todos aqueles que afrontarem o ciclo (inclui demonistas e demônios)",
+     "Viverás somente para a Ordem e seus princípios"
+    ],
+    "Saudação": "abraço dos dois lados do corpo, dizendo 'Que Cruine nos guarde em nossa passagem'",
+    "Indumentária": "couraça parcial negra com símbolo em alto-relevo, grande escudo negro, elmo fechado negro em forma de crânio, grande manto negro; cavalgam corcéis negros criados pela Ordem",
+    "Armas": "todas permitidas; obrigatórias aos clérigos as lanças Grilhões de Cruine e as espadas Vingadoras Sagradas",
+    "Juramento": "jejum de treze dias de pão, água e vegetais numa câmara de preparação; ritual fúnebre 'renascer' com purificação pela água sagrada, corpo inscrito na língua dos mortos e mortalha; êxtase catatônico por uma bebida; enterro vivo por três dias num caixão chamado Portal, durante o qual o candidato deve encontrar-se com Cruine e jurar lealdade; quem morre é cremado na cerimônia 'Pó a pó'",
+    "Benefícios e restrições em jogo": "ao sair em missão recebem medalhões mágicos que sentem a presença de criaturas malignas; passam longo tempo sob a terra e desenvolvem tolerância parcial à escuridão e leve aversão à luz forte (sem afetar suas missões); a Peste não afeta a Ordem, que parece imune",
+    "Recrutamento": "sacerdotes dedicados observados por anos, levados à sede para treino físico e espiritual; quem não compreende volta aos templos como sacerdote comum, quem não se enquadra retorna à vida anterior sem memória do que viu",
+    "Relíquias": "rumores de objetos místicos de detecção e destruição de criaturas sobrenaturais, e uma pedra oval negra que permite falar diretamente com Cruine"
+   },
+   "paginas": [
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "nome": "Galana",
+   "tipo": "personagem",
+   "aliases": [
+    "a Bruxa"
+   ],
+   "resumo": "Criatura milenar, chamada de 'a Bruxa' pelos aldeões, que vivia ao pé da Cordilheira da Navalha buscando redenção. Atendendo à aparição de Cruine, encontrou a caverna do santuário e em menos de uma década ergueu a Ordem da Noite Eterna. Rumores dizem que alcançou o perdão e partiu para o reino de Cruine.",
+   "campos": {
+    "Raça": "criatura milenar (não esclarecida no texto)",
+    "Cargo": "fundadora da Ordem de Cruine",
+    "Onde está": "falecida ou partida"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Eltrom Maltus",
+   "tipo": "personagem",
+   "aliases": [
+    "Grande Ceifador"
+   ],
+   "resumo": "Líder da Ordem de Cruine há ao menos 50 anos, humano de cerca de 80 anos, magro, macilento e de cabelos ralos e encanecidos, recrutado aos 15 anos; de olhar vivo e determinado. Rumores e maquinações sobre sua sucessão já se arrastam por mais de duas décadas.",
+   "campos": {
+    "Raça": "humano",
+    "Cargo": "Grande Ceifador, líder da Ordem de Cruine",
+    "Aparência": "idoso, magro, pele macilenta, cabelos ralos e brancos, olhos vivos"
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Cordilheira da Navalha",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Enorme cadeia de montanhas em território de Luna, em cujo interior fica a sede da Ordem de Cruine; ao pé dela vivia Galana.",
+   "campos": {
+    "Terreno": "montanhas com cavernas",
+    "Habitantes": "Ordem de Cruine"
+   },
+   "paginas": [
+    50,
+    51
+   ]
+  },
+  {
+   "nome": "Luna",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino em cujo território fica a Cordilheira da Navalha.",
+   "campos": {},
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Grilhões de Cruine",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Lanças abençoadas pela Ordem de Cruine com um milagre que imobiliza mortos-vivos ao contato; uso obrigatório entre os clérigos da Ordem.",
+   "campos": {
+    "Tipo": "lança sagrada",
+    "Poderes": "imobiliza mortos-vivos em contato",
+    "Requisitos": "uso obrigatório aos clérigos da Ordem"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Vingadora Sagrada",
+   "tipo": "item",
+   "aliases": [
+    "Vingadoras Sagradas"
+   ],
+   "resumo": "Espada sagrada da Ordem de Cruine, a mais popular entre os membros, feita com metal extraído da própria cordilheira, adornada com caveiras e com orações inscritas na língua dos mortos. As dos membros mais antigos são mágicas de grande poder; só a Ordem as fabrica e tenta recuperá-las se caírem em mãos externas.",
+   "campos": {
+    "Tipo": "espada",
+    "Poderes": "as dos mais antigos são itens mágicos de grande poder",
+    "Onde está": "com os Vingadores Negros"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Medalhão de Cruine",
+   "tipo": "item",
+   "aliases": [
+    "medalhões mágicos de Cruine"
+   ],
+   "resumo": "Medalhão mágico com o símbolo de Cruine, entregue aos Vingadores em missão, que permite sentir a presença e a aproximação de criaturas malignas; devolvido ao retornar. Se perdido, a Ordem tenta recuperá-lo de qualquer maneira.",
+   "campos": {
+    "Tipo": "medalhão",
+    "Poderes": "sentir a presença e a aproximação de criaturas malignas"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Pedra Negra de Cruine",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Pedra oval de negrume profundo que, segundo rumores, permite falar diretamente com o senhor dos mortos em seu reino; guardada nos subterrâneos da Ordem de Cruine.",
+   "campos": {
+    "Tipo": "pedra oval (rumor)",
+    "Poderes": "falar com Cruine diretamente",
+    "Onde está": "subterrâneos da Ordem de Cruine"
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Ciclo",
+   "tipo": "conceito",
+   "aliases": [
+    "O ciclo",
+    "ciclo de vida natural"
+   ],
+   "resumo": "Para a Ordem de Cruine, o ciclo natural de qualquer criatura de Tagmar: nascer, crescer, envelhecer e morrer. Após a morte, Cruine julga a alma e parte delas é posta em novos corpos para aprender com os erros passados ('A morte é apenas o começo'). Romper o ciclo, como fazem os mortos-vivos, é afronta a Cruine.",
+   "campos": {},
+   "paginas": [
+    49,
+    50,
+    51
+   ]
+  },
+  {
+   "nome": "Peste",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Flagelo citado de passagem; a Ordem de Cruine e seus membros parecem imunes a ela. O livro não a explica nesta parte.",
+   "campos": {},
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Ordem de Ganis",
+   "tipo": "organizacao",
+   "aliases": [
+    "A Grande Mãe",
+    "Sagrada Ordem de Ganis",
+    "Filhas e Filhos de Ganis",
+    "Filhas de Ganis",
+    "Ordem da Grande Mãe"
+   ],
+   "resumo": "Ordem Clerical da Deusa das Águas Ganis, composta quase só de sacerdotisas, de herança matriarcal, que leva ajuda aos necessitados e o 'aconchego materno'. É uma das poucas com localização pública e conhecida: a Catedral dos Mares, em Muli, Conti. Recentemente passou a aceitar sacerdotes homens e, diante das ameaças de Porto Livre, criou galeras e navios de guerra, o que pode levar a um cisma de gênero e a uma estrutura militar com um futuro 'Almirante'.",
+   "campos": {
+    "Sede": "Catedral dos Mares, Muli, reino de Conti",
+    "Líder": "Misandra, a Portadora da Vontade",
+    "Tipo": "Ordem Clerical",
+    "Objetivo": "levar a palavra de Ganis, ajudar os necessitados e conscientizar todas as raças do dom da vida concedido pelas águas",
+    "Símbolo": "figura feminina metade mulher, metade peixe, amamentando um recém-nascido",
+    "Hierarquia": "estrutura das Ordens Clericais; líder espiritual é a Portadora da Vontade (a Sumo Sacerdotisa, nunca houve Sumo Sacerdote); posto marcado por tiaras; a Sumo Sacerdotisa porta um cetro",
+    "Votos": [
+     "Amarás e respeitarás a Deusa das Águas e seu reino (pesca predatória é afronta)",
+     "Acolherás todos aqueles que buscarem aconchego da Deusa",
+     "Reconhecerás como teus inimigos todos aqueles que afrontarem a Deusa ou seu reino",
+     "Protegeis o que há de mais secreto e valioso, cedendo apenas àqueles merecedores"
+    ],
+    "Indumentária": "túnicas azul-piscina (mulheres) ou azul-marinho (homens), joias discretas de ouro, pérolas, corais e presas marinhas; mulheres ganham cordão de ouro com o símbolo, homens um medalhão de ferro; armaduras raras (precisam ser ágeis na água); armas preferidas: punhais, lanças e tridentes",
+    "Juramento": "não há juramento, e sim um rito de passagem 'renascimento': as videntes consultam as águas do Lago Sagrado da Deusa; se aprovado, o candidato passa um ciclo lunar isolado em purificação (só frutas e gêneros marinhos), nova consulta, banho em água perfumada, robe branco e bênção da Portadora da Vontade no Lago Sagrado; se rejeitado, nunca mais poderá pedir admissão",
+    "Benefícios e restrições em jogo": "tudo que usam deve resistir à água e permitir agilidade",
+    "Segredo": "boatos de uma segunda Ordem de Ganis em Porto Livre, controlada por homens, Ordem Militar Náutica que cultua uma faceta violenta da deusa (símbolo: sereia furiosa com tridente)"
+   },
+   "paginas": [
+    55,
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "nome": "Lina",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdotisa de Ganis do conto de abertura, que resgata e cura o jovem Volere e destrói orcos com um milagre de torrente de água.",
+   "campos": {
+    "Profissão": "sacerdotisa de Ganis",
+    "Personalidade": "maternal, odeia orcos"
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Volere",
+   "tipo": "personagem",
+   "aliases": [
+    "O Guerreiro da Espada Invisível"
+   ],
+   "resumo": "Rapaz franzino cuja irmã foi capturada por orcos; salvo por Lina, encontra depois uma espada única no fundo do lago e vira, segundo os bardos, caçador de orcos conhecido como O Guerreiro da Espada Invisível.",
+   "campos": {
+    "Raça": "humano",
+    "Objetivos": "resgatar a irmã de orcos"
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Misandra",
+   "tipo": "personagem",
+   "aliases": [
+    "Portadora da Vontade"
+   ],
+   "resumo": "Atual Portadora da Vontade da Ordem de Ganis, bela jovem de pouco mais de vinte anos que assumiu há três anos, nomeada por intervenção da deusa através das videntes ao suceder a tradicionalista Ilsa. Os sacerdotes vêem a renovação com bons olhos; as sacerdotisas mais velhas discutem os motivos.",
+   "campos": {
+    "Cargo": "Portadora da Vontade (Sumo Sacerdotisa) da Ordem de Ganis",
+    "Onde está": "Catedral dos Mares, Muli"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Ilsa",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Portadora da Vontade anterior da Ordem de Ganis, tradicionalista ferrenha que regeu a Ordem por 40 anos e morreu há cerca de três anos.",
+   "campos": {
+    "Cargo": "Portadora da Vontade (falecida)"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Liturga",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Anciã e Portadora da Vontade que fundou a Sagrada Ordem de Ganis sob tutela matriarcal onde hoje é Muli.",
+   "campos": {
+    "Cargo": "primeira Portadora da Vontade"
+   },
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Muli",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital do reino de Conti, onde surgiu o grande templo de Ganis e a Sagrada Ordem; ali fica a Catedral dos Mares, no extremo norte da capital.",
+   "campos": {
+    "Reino": "Conti",
+    "Conhecida por": "Catedral dos Mares"
+   },
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Catedral dos Mares",
+   "tipo": "local",
+   "aliases": [
+    "templo de Ganis em Muli"
+   ],
+   "resumo": "Templo da Ordem de Ganis sobre uma encosta voltada para o mar, de arquitetura azulada que lembra um pedaço do fundo do mar; o salão ritual subterrâneo tem um teto de cristais brutos em forma de clarabóia invertida, pelos quais se veem silhuetas de criaturas marinhas. Foi praticamente destruída na invasão bankdi e levou quase 50 anos para ser reconstruída.",
+   "campos": {
+    "Onde fica": "extremo norte de Muli, Conti",
+    "Função": "sede da Ordem de Ganis",
+    "Perigos": "localização pública, alvo na guerra contra a Seita"
+   },
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Lago Sagrado da Deusa",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Lago em cujas águas as videntes da Ordem de Ganis consultam a vontade da deusa nos ritos de admissão e onde a Portadora da Vontade abençoa os novos membros.",
+   "campos": {
+    "Função": "consulta da vontade de Ganis e rito de renascimento"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino que surgiu, junto com Conti, no fim do império da Moldânia.",
+   "campos": {},
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Porto Livre",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade cujos habitantes, os Portinenses, são inimigos declarados de Conti; rumores falam de uma Ordem de Ganis violenta e militar naval ali.",
+   "campos": {
+    "Perigos": "inimigos declarados de Conti"
+   },
+   "paginas": [
+    57,
+    58
+   ]
+  },
+  {
+   "nome": "Portinense",
+   "tipo": "povo",
+   "aliases": [
+    "Portinenses"
+   ],
+   "resumo": "Povo de Porto Livre, inimigo declarado de Conti.",
+   "campos": {
+    "Onde vive": "Porto Livre"
+   },
+   "paginas": [
+    57
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Ordem de Cruine",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Cruine",
+   "para": "Ordem de Cruine",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Cruine",
+   "para": "Ordem Militar",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ordem de Cruine",
+   "para": "Ordem Sacerdotal",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ordem de Cruine",
+   "para": "Cordilheira da Navalha",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Cordilheira da Navalha",
+   "para": "Luna",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Galana",
+   "para": "Ordem de Cruine",
+   "tipo": "criou"
+  },
+  {
+   "de": "Galana",
+   "para": "Cruine",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Galana",
+   "para": "Cordilheira da Navalha",
+   "tipo": "habita"
+  },
+  {
+   "de": "Eltrom Maltus",
+   "para": "Ordem de Cruine",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ordem de Cruine",
+   "para": "Sacerdote Negro",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Grilhões de Cruine",
+   "para": "Ordem de Cruine",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Vingadora Sagrada",
+   "para": "Ordem de Cruine",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Medalhão de Cruine",
+   "para": "Ordem de Cruine",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Pedra Negra de Cruine",
+   "para": "Ordem de Cruine",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Ordem de Cruine",
+   "para": "Ciclo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Ganis",
+   "para": "Ganis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ganis",
+   "para": "Ordem de Ganis",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Ganis",
+   "para": "Ordem Clerical",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ordem de Ganis",
+   "para": "Ordem Sacerdotal",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ordem de Ganis",
+   "para": "Catedral dos Mares",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Catedral dos Mares",
+   "para": "Muli",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Muli",
+   "para": "Conti",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Misandra",
+   "para": "Ordem de Ganis",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ilsa",
+   "para": "Ordem de Ganis",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Liturga",
+   "para": "Ordem de Ganis",
+   "tipo": "criou"
+  },
+  {
+   "de": "Lina",
+   "para": "Ordem de Ganis",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Lina",
+   "para": "Ganis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Lina",
+   "para": "Volere",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Lina",
+   "para": "Orco",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Volere",
+   "para": "Orco",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Lago Sagrado da Deusa",
+   "para": "Ordem de Ganis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Portinense",
+   "para": "Porto Livre",
+   "tipo": "habita"
+  },
+  {
+   "de": "Portinense",
+   "para": "Conti",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Porto Livre",
+   "para": "Conti",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ganis",
+   "para": "Maira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Ganis",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Conti",
+   "para": "Moldânia",
+   "tipo": "originario_de"
+  }
+ ]
+}

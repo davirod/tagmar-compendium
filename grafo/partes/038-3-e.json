@@ -1,0 +1,612 @@
+{
+ "livro": "038",
+ "paginas": [
+  157,
+  163
+ ],
+ "entidades": [
+  {
+   "nome": "Hamid Girlad",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da tribo Hassanim, chegou ao cargo pelo medo e por alianças. Sua família cavalga com grandes arcos e turbantes vermelhos entre o Lago Irant e o Mar Sul, reivindicando as terras de tundra, e cobra tributos de vilarejos imperiais afastados de Katna.",
+   "campos": {
+    "Cargo": "Líder da tribo Hassanim (família Girlad)"
+   },
+   "paginas": [
+    157
+   ]
+  },
+  {
+   "nome": "Ismarel Humzir",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da família Humzir, que explorou por anos a região entre os lagos Laut e Esperança e conhece seus perigos, sem revelar o que viu. Visto como arruaceiro sem objetivo que saqueia e volta à toca ao menor perigo; inimigos que o perseguiram pelo Planalto Vermelho nunca retornaram.",
+   "campos": {
+    "Cargo": "Líder da família Humzir (tribo Hassanim)"
+   },
+   "paginas": [
+    157
+   ]
+  },
+  {
+   "nome": "Humam Arkeel",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da tribo Hinraj e principal comerciante entre as cidades do Império Aktar. Sua família, não a mais rica, tem o maior prestígio nas cidades imperiais; mantém a união das famílias com sacrifício e vive agora em Kichi.",
+   "campos": {
+    "Cargo": "Líder da tribo Hinraj (família Arkeel)",
+    "Onde está": "Kichi"
+   },
+   "paginas": [
+    157
+   ]
+  },
+  {
+   "nome": "Irfzar Azizmir",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Talvez o maior comerciante da tribo Hinraj, vende quinquilharias, sempre achando comprador.",
+   "campos": {
+    "Cargo": "Comerciante (família Azizmir)"
+   },
+   "paginas": [
+    158
+   ]
+  },
+  {
+   "nome": "Jirrah Basmirar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Comerciante mesquinho e inescrupuloso da tribo Hinraj; barganhar com ele é quase impossível e costuma esquecer de incluir parte das mercadorias compradas.",
+   "campos": {
+    "Cargo": "Comerciante (família Basmirar)"
+   },
+   "paginas": [
+    158
+   ]
+  },
+  {
+   "nome": "El-ernir Farjied",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da tribo Lataib, com sangue de duas grandes famílias de homens santos; tradicional, inflexível e fanático, mas confiável: jamais volta atrás na palavra, e comerciantes permitem que pague depois da venda.",
+   "campos": {
+    "Cargo": "Líder da tribo Lataib (família Farjied)",
+    "Religião": "Tauram"
+   },
+   "paginas": [
+    158
+   ]
+  },
+  {
+   "nome": "Muraaz Hafeem",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Fanático líder da família Hafeem da tribo Lataib; pai de 12 filhos, vê na família um meio de propagar a palavra de Tauram.",
+   "campos": {
+    "Cargo": "Líder da família Hafeem",
+    "Religião": "Tauram"
+   },
+   "paginas": [
+    158
+   ]
+  },
+  {
+   "nome": "Raasid Jarna",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da tribo Najaram e mais próspero criador de cavalos do Deserto do Sul; sua tribo venceu sete das dez últimas Grandes Corridas dos Desertos. Apostador que busca quem arrisque fortuna e vida.",
+   "campos": {
+    "Cargo": "Líder da tribo Najaram (família Jarna)"
+   },
+   "paginas": [
+    158,
+    159
+   ]
+  },
+  {
+   "nome": "Osmir Hassanaar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Criador de cavalos de corrida com reputação entre comerciantes. Procurou em segredo as amazonas da Tribo da Lua para correr com seus cavalos, por intermediário que apostou alto; elas venceram e ele ganhou fortuna, mas o intermediário fugiu com o dinheiro.",
+   "campos": {
+    "Cargo": "Líder da família Hassanaar"
+   },
+   "paginas": [
+    159
+   ]
+  },
+  {
+   "nome": "Senarj Marjeend",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Criador de cavalos, camelos e burros para transporte, visto como sem escrúpulos; acredita-se, sem prova, ser o maior comprador e vendedor de animais roubados do deserto.",
+   "campos": {
+    "Cargo": "Líder da família Marjeend"
+   },
+   "paginas": [
+    159
+   ]
+  },
+  {
+   "nome": "Saáram Abdulmuied",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da tribo Rancham, considerado traidor pelas tribos Ahmad e Riadjar por aliar-se ao Império Aktar, vendo nele um futuro próspero. Frio e calculista, para quem matar por ouro é tão importante quanto sobreviver.",
+   "campos": {
+    "Cargo": "Líder da tribo Rancham (família Abdulmuied)"
+   },
+   "paginas": [
+    159
+   ]
+  },
+  {
+   "nome": "Musfasa Abuldacar",
+   "tipo": "personagem",
+   "aliases": [
+    "Musfasa Abulbacar"
+   ],
+   "resumo": "Da família Abulbacar da tribo Rancham, não compactua com Saáram, mas aceita que negar o império é ser engolido; pretende no futuro governar sua própria cidade e ter centenas de escravos.",
+   "campos": {
+    "Cargo": "Líder da família Abulbacar",
+    "Nota": "A família é grafada Abulbacar e o nome do personagem, Abuldacar."
+   },
+   "paginas": [
+    159
+   ]
+  },
+  {
+   "nome": "Al-Jahed Bichmir",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da tribo Riadjar, que vê sua tribo próxima da extinção; comanda um grande grupo de guerreiros fiéis, sombrio e calado.",
+   "campos": {
+    "Cargo": "Líder da tribo Riadjar (família Bichmir)"
+   },
+   "paginas": [
+    160
+   ]
+  },
+  {
+   "nome": "Sanfir Elidrajah",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Patriarca da família Elidrajah, que perdeu a família massacrada por tropas imperiais enquanto lutava perto dos Montes Kavancha. Busca vingança acima de tudo, com táticas quase suicidas, severo e amargurado, temido por ser inclemente com prisioneiros.",
+   "campos": {
+    "Cargo": "Patriarca da família Elidrajah (tribo Riadjar)"
+   },
+   "paginas": [
+    160
+   ]
+  },
+  {
+   "nome": "Narjee Ahmmad",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da tribo Tiharai, humilhada por outras tribos e pelo Império; tenta criar um grupo de guerreiros para frear as ações desonrosas das famílias Hachaim e Sadduim e reerguer o orgulho dos Tiharai.",
+   "campos": {
+    "Cargo": "Líder da tribo Tiharai (família Ahmmad)"
+   },
+   "paginas": [
+    160
+   ]
+  },
+  {
+   "nome": "Ozaim Hachaim",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Fanfarrão mais que líder da família Hachaim; seus homens são covardes que valem pelo número, fogem de quem resiste e se fazem passar pela família Girlad dos Hassanim nos ataques.",
+   "campos": {
+    "Cargo": "Líder da família Hachaim (tribo Tiharai)"
+   },
+   "paginas": [
+    160
+   ]
+  },
+  {
+   "nome": "Sajaid Sadduim",
+   "tipo": "personagem",
+   "aliases": [
+    "Rato das Dunas"
+   ],
+   "resumo": "Conhecido em todo o deserto como o Rato das Dunas; ataca locais já destruídos por outras tribos, foge se há resistência e prefere cercar e cansar as vítimas. Paciente e vingativo, jamais descansa até destruir o adversário.",
+   "campos": {
+    "Cargo": "Líder da família Sadduim (tribo Tiharai)"
+   },
+   "paginas": [
+    161
+   ]
+  },
+  {
+   "nome": "Obanir Ichalarat",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da tribo Iambul e um dos maiores criadores de ovelhas ao sul da cidade imperial de Eridu, fornecedor de lã. Calmo, paciente e justo, é considerado o líder ideal e modelo para as famílias, ainda de vida semi-nômade.",
+   "campos": {
+    "Cargo": "Líder da tribo Iambul (família Ichalarat)"
+   },
+   "paginas": [
+    161
+   ]
+  },
+  {
+   "nome": "Usfair Chabbar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Patriarca da família Chabbar da tribo Iambul, controla duas boas rotas comerciais, mas é jogador compulsivo e beberrão, endividado com comerciantes e nobres das cidades.",
+   "campos": {
+    "Cargo": "Patriarca da família Chabbar"
+   },
+   "paginas": [
+    161
+   ]
+  },
+  {
+   "nome": "Eridu",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade imperial ao norte da região de criação de ovelhas da tribo Iambul.",
+   "campos": {
+    "Reino": "Império Aktar"
+   },
+   "paginas": [
+    161
+   ]
+  },
+  {
+   "nome": "Kichi",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade onde reside Humam Arkeel, líder da tribo Hinraj.",
+   "campos": {},
+   "paginas": [
+    157
+   ]
+  },
+  {
+   "nome": "Montes Kavancha",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Montes onde Sanfir Elidrajah lutava contra exércitos do Império enquanto sua família era massacrada.",
+   "campos": {},
+   "paginas": [
+    160
+   ]
+  },
+  {
+   "nome": "Lago Esperança",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Lago citado na região explorada pela família Humzir, entre ele e o Lago Laut.",
+   "campos": {},
+   "paginas": [
+    157
+   ]
+  },
+  {
+   "nome": "Planalto de Vuldam",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Planalto onde Jinad Farheem destruiu uma pequena vila imperial que começava a se instalar.",
+   "campos": {},
+   "paginas": [
+    157
+   ]
+  },
+  {
+   "nome": "Reis Feiticeiros",
+   "tipo": "organizacao",
+   "aliases": [
+    "Rei Feiticeiro",
+    "reis feiticeiros"
+   ],
+   "resumo": "Reis de poder semidivino que arregimentaram fiéis e servos e buscaram conquistar o mundo. Foram expurgados pela ira dos deuses num cataclismo. Criaram os bestiais a partir de escravos e tropas, copiando os soldados tessaldarianos, e habitaram as grandes fortalezas de pedra-negra. Lendas dizem que sobreviventes ainda governam um povo escravo no mundo subterrâneo.",
+   "campos": {
+    "Líder": "Vários reis",
+    "Objetivo": "Conquistar todas as terras do mundo",
+    "Sede": "Fortalezas de Pedra-Negra"
+   },
+   "paginas": [
+    162,
+    165,
+    166
+   ]
+  },
+  {
+   "nome": "Fortalezas das Pedras Negras",
+   "tipo": "local",
+   "aliases": [
+    "Fortalezas de Pedra-Negra",
+    "mundo subterrâneo"
+   ],
+   "resumo": "Fortalezas de pedra-negra criadas por magia e trabalho escravo, que segundo a lenda estavam onde hoje é o Deserto do Norte e foram engolidas pelos deuses; cobertas centenas de metros sob a areia, teriam torres que sustentam o deserto, luzes bruxuleantes, experimentos proibidos e tesouros, e Reis Feiticeiros governando escravos. Dizem haver passagens por cavernas e poços.",
+   "campos": {
+    "Onde fica": "Sob o Deserto do Norte (lenda)",
+    "Perigos": "Reis Feiticeiros, experimentos proibidos",
+    "Rumores": "Lenda do mundo subterrâneo do Grande Deserto do Norte; o Povo do Deserto prefere não falar dela."
+   },
+   "paginas": [
+    162
+   ]
+  },
+  {
+   "nome": "Chadizar",
+   "tipo": "local",
+   "aliases": [
+    "Cidade de Chadizar"
+   ],
+   "resumo": "Lendária cidade dourada dos deuses, primeira cidade humana da terra, de onde os povos se espalharam; nela os patriarcas esperam o retorno dos filhos, sem morte, com jardins de frutos doces e água sagrada. Muitos exploradores morreram buscando a imortalidade.",
+   "campos": {
+    "Onde fica": "Muralha dos Deuses (lenda)",
+    "Rumores": "Muitos afirmam que no local há uma fortaleza milenar habitada por vampiros poderosos e sábios que se alimentam de povos selvagens e exploradores."
+   },
+   "paginas": [
+    162
+   ]
+  },
+  {
+   "nome": "Última Fortaleza Negra",
+   "tipo": "local",
+   "aliases": [
+    "Fortaleza Negra"
+   ],
+   "resumo": "Fortaleza de pedra-negra que, segundo uma ladra que voltou da Muralha dos Deuses, existe mais a oeste, com um grande rei-feiticeiro e vasto tesouro. Como prova ela trouxe uma adaga de cabo de ouro com joias e lâmina brilhante de Cristol; a moça e o item foram apreendidos por guardas do Império.",
+   "campos": {
+    "Onde fica": "Oeste da Muralha dos Deuses",
+    "Rumores": "A ladra afirma ser a única sobrevivente de seu grupo."
+   },
+   "paginas": [
+    162,
+    163
+   ]
+  },
+  {
+   "nome": "Terras além da Muralha dos Deuses",
+   "tipo": "regiao",
+   "aliases": [
+    "Reinos distantes"
+   ],
+   "resumo": "Terras do outro lado da Muralha segundo um sobrevivente de expedição real do Império Aktar: floresta vasta onde nunca parece parar de chover, sábios poderosos como magos, jovens e seminus, reis em cidades de pedras milenares e diamantes incrustados nas florestas, guerreiros em cavalos selvagens imensos, grandes como casas.",
+   "campos": {
+    "Clima": "Chuva constante",
+    "Terreno": "Floresta vasta",
+    "Habitantes": "Humanos, sábios, guerreiros de cavalos imensos"
+   },
+   "paginas": [
+    163
+   ]
+  },
+  {
+   "nome": "Tribos sub-humanas da Muralha",
+   "tipo": "povo",
+   "aliases": [
+    "tribos selvagens da montanha"
+   ],
+   "resumo": "Tribos sub-humanas e canibais, mais selvagens que bestiais, que segundo um sobrevivente resgatado por comerciantes da tribo Ahmad dizimam quem os encontra nas montanhas.",
+   "campos": {
+    "Onde vive": "Muralha dos Deuses (relato)"
+   },
+   "paginas": [
+    162
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Hamid Girlad",
+   "para": "Tribo Hassanim",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ismarel Humzir",
+   "para": "Tribo Hassanim",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Humam Arkeel",
+   "para": "Tribo Hinraj",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Humam Arkeel",
+   "para": "Kichi",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Irfzar Azizmir",
+   "para": "Tribo Hinraj",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Jirrah Basmirar",
+   "para": "Tribo Hinraj",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "El-ernir Farjied",
+   "para": "Tribo Lataib",
+   "tipo": "lidera"
+  },
+  {
+   "de": "El-ernir Farjied",
+   "para": "Tauram",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Muraaz Hafeem",
+   "para": "Tribo Lataib",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Muraaz Hafeem",
+   "para": "Tauram",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Raasid Jarna",
+   "para": "Tribo Najaram",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Osmir Hassanaar",
+   "para": "Tribo Najaram",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Osmir Hassanaar",
+   "para": "Tribo da Lua",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Senarj Marjeend",
+   "para": "Tribo Najaram",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Saáram Abdulmuied",
+   "para": "Tribo Rancham",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Saáram Abdulmuied",
+   "para": "Império Aktar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Musfasa Abuldacar",
+   "para": "Tribo Rancham",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Musfasa Abuldacar",
+   "para": "Saáram Abdulmuied",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Al-Jahed Bichmir",
+   "para": "Tribo Riadjar",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Sanfir Elidrajah",
+   "para": "Tribo Riadjar",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Sanfir Elidrajah",
+   "para": "Império Aktar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sanfir Elidrajah",
+   "para": "Montes Kavancha",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Narjee Ahmmad",
+   "para": "Tribo Tiharai",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ozaim Hachaim",
+   "para": "Tribo Tiharai",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ozaim Hachaim",
+   "para": "Tribo Hassanim",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sajaid Sadduim",
+   "para": "Tribo Tiharai",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Obanir Ichalarat",
+   "para": "Tribo Iambul",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Obanir Ichalarat",
+   "para": "Eridu",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Usfair Chabbar",
+   "para": "Tribo Iambul",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Eridu",
+   "para": "Império Aktar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Kichi",
+   "para": "Império Aktar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Montes Kavancha",
+   "para": "Deserto do Norte",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Jinad Farheem",
+   "para": "Planalto de Vuldam",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Jinad Farheem",
+   "para": "Império Aktar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Reis Feiticeiros",
+   "para": "Fortalezas das Pedras Negras",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Fortalezas das Pedras Negras",
+   "para": "Deserto do Norte",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Chadizar",
+   "para": "Muralha dos Deuses",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Última Fortaleza Negra",
+   "para": "Muralha dos Deuses",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Última Fortaleza Negra",
+   "para": "Reis Feiticeiros",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Terras além da Muralha dos Deuses",
+   "para": "Muralha dos Deuses",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Tribos sub-humanas da Muralha",
+   "para": "Muralha dos Deuses",
+   "tipo": "habita"
+  },
+  {
+   "de": "Reis Feiticeiros",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Reis Feiticeiros",
+   "para": "Planalto Vermelho",
+   "tipo": "habita"
+  }
+ ]
+}

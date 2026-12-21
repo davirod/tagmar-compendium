@@ -1,0 +1,784 @@
+{
+  "livro": "038",
+  "paginas": [
+    9,
+    14
+  ],
+  "entidades": [
+    {
+      "nome": "Blator",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus de Tagmar, conhecido no Império como Aktur. Ajudou Parom contra Tanis.",
+      "campos": {},
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "nome": "Crisagom",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus de Tagmar, conhecido no Império como Tauram. Ajudou Parom contra Tanis.",
+      "campos": {},
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "nome": "Sevides",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus de Tagmar, conhecido no Império como Bismaral.",
+      "campos": {},
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "nome": "Maira",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deusa de Tagmar, conhecida entre os dictíneos como Sarina.",
+      "campos": {},
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "nome": "Cataclismo",
+      "tipo": "evento",
+      "aliases": [
+        "Grande Cataclismo",
+        "D.C."
+      ],
+      "resumo": "Grandes cataclismas lançados pelos deuses para destruir os Reis Feiticeiros, que quebraram o mundo e o limitaram às Estepes Vítreas ao sul e à Muralha dos Deuses ao norte. Marca o ano 0 D.C. (Depois do Cataclismo), base da cronologia do Império.",
+      "campos": {
+        "Quando": "0 D.C.",
+        "Consequências": "Fim do reinado dos Reis Feiticeiros; mundo limitado pelas Estepes Vítreas e pela Muralha dos Deuses"
+      },
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "nome": "Império Híctio",
+      "tipo": "reino",
+      "aliases": [
+        "Hictios",
+        "Híctios",
+        "Hictia"
+      ],
+      "resumo": "Império unificador do norte, fundado em 500 D.C. por Anri Nadab, governador que unificou pela força as cidades-estado híctias. Tentou dominar os birsos em 580 D.C. e foi esmagado em 710 D.C. pelos Arcondi e seus vassalos Tessaldarianos. As cidades díctineas surgiram de suas ruínas.",
+      "campos": {
+        "Governante": "Anri Nadab",
+        "Quando": "500 D.C. a 710 D.C."
+      },
+      "paginas": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "nome": "Anri Nadab",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador que, com apoio dos radicais, unificou pela força as cidades-estado em 500 D.C., fundando o Império Híctio. Seu neto Anri Nadab III chefiou em 600 D.C. as tropas que escravizaram os bestiais nômades.",
+      "campos": {
+        "Cargo": "Fundador do Império Híctio"
+      },
+      "paginas": [
+        12,
+        13
+      ]
+    },
+    {
+      "nome": "Arcondi",
+      "tipo": "organizacao",
+      "aliases": [
+        "Reis Feiticeiros Arcondi"
+      ],
+      "resumo": "Sociedade secreta de Reis Feiticeiros iniciada em 546 D.C. nas cidades humanas do Império Híctio. Voltaram em 710 D.C. e subjugaram o Império Híctio, com os Tessaldarianos treldorcais; dominaram as cidades birsas em 750 D.C. até serem derrotados em 789 D.C. por Silzastrels e os paladinos. Seus segredos geraram a Magia Transmutadora.",
+      "campos": {
+        "Objetivo": "Dominar os povos; sociedade secreta",
+        "Quando": "546 D.C. a 789 D.C."
+      },
+      "paginas": [
+        11,
+        13
+      ]
+    },
+    {
+      "nome": "Silzastrels",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Líder que, com seus aliados humanos, os paladinos, pôs fim ao reinado dos Arcondi em 789 D.C.",
+      "campos": {
+        "Objetivos": "Derrotar os Arcondi"
+      },
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "nome": "Paladinos",
+      "tipo": "organizacao",
+      "aliases": [
+        "Paladino"
+      ],
+      "resumo": "Aliados humanos de Silzastrels que ajudaram a derrubar os Arcondi em 789 D.C.",
+      "campos": {},
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "nome": "Kumbhala",
+      "tipo": "personagem",
+      "aliases": [
+        "Rei-feiticeiro Kumbhala"
+      ],
+      "resumo": "Rei Feiticeiro que iniciou em 32 D.C. a construção da cidadela subterrânea Chadizar (finalizada em 468 D.C.) e criou em 75 D.C. os Chandiz.",
+      "campos": {
+        "Cargo": "Rei Feiticeiro"
+      },
+      "paginas": [
+        12
+      ]
+    },
+    {
+      "nome": "Chadizar",
+      "tipo": "local",
+      "aliases": [
+        "Cidadela Chadizar"
+      ],
+      "resumo": "Cidadela subterrânea dos Reis Feiticeiros, cuja construção foi iniciada por Kumbhala em 32 D.C. e finalizada em 468 D.C.",
+      "campos": {},
+      "paginas": [
+        12
+      ]
+    },
+    {
+      "nome": "Chandiz",
+      "tipo": "raca",
+      "aliases": [],
+      "resumo": "Raça de seres subterrâneos, servos dos Reis Feiticeiros, criada por Kumbhala em 75 D.C. a partir de humanos de tribos nômades.",
+      "campos": {
+        "Onde vive": "Subterrâneos"
+      },
+      "paginas": [
+        12
+      ]
+    },
+    {
+      "nome": "Danugou",
+      "tipo": "personagem",
+      "aliases": [
+        "Danugou, o corruptor"
+      ],
+      "resumo": "Rei Feiticeiro que em 625 D.C. propôs aliança ao Dercam do clã Treldorcais, seduzindo-o com sua magia.",
+      "campos": {
+        "Cargo": "Rei Feiticeiro"
+      },
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "nome": "Treldorcais",
+      "tipo": "povo",
+      "aliases": [
+        "Clã Treldorcais"
+      ],
+      "resumo": "Clã tessaldariano cujo Dercam se aliou ao rei-feiticeiro Danugou e depois aos Arcondi.",
+      "campos": {
+        "Raça": "Tessaldariano"
+      },
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "nome": "Conselho Dercam",
+      "tipo": "organizacao",
+      "aliases": [
+        "Conselho Dercans",
+        "Dercans",
+        "Dercam"
+      ],
+      "resumo": "Conselho criado em 301 D.C., composto pelos quatro Dercans, que governa os Tessaldarianos. Em 951 D.C. depôs os Fanáticos da Sagrada Aliança e reassumiu o poder.",
+      "campos": {
+        "Membros": "Quatro Dercans",
+        "Quando": "301 D.C."
+      },
+      "paginas": [
+        12,
+        14
+      ]
+    },
+    {
+      "nome": "Vaaloer",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade cuja construção começou em 111 D.C. e teve as últimas alas finalizadas em 173 D.C.",
+      "campos": {},
+      "paginas": [
+        12
+      ]
+    },
+    {
+      "nome": "Torres Rubras",
+      "tipo": "local",
+      "aliases": [
+        "Torres Rubras de Vrichem e Mechur"
+      ],
+      "resumo": "As torres de Vrichem e Mechur, recuperadas em 129 D.C. nos escombros das Muralhas dos Deuses.",
+      "campos": {},
+      "paginas": [
+        12
+      ]
+    },
+    {
+      "nome": "Luas Vermelhas",
+      "tipo": "divindade",
+      "aliases": [
+        "Adoradores das Luas Vermelhas"
+      ],
+      "resumo": "Culto surgido em 353 D.C.; em 407 D.C. cresceu e várias cidades passaram a ser governadas por servos do culto, com sacrifícios de humanos.",
+      "campos": {},
+      "paginas": [
+        12
+      ]
+    },
+    {
+      "nome": "Adoradores da Lua",
+      "tipo": "organizacao",
+      "aliases": [
+        "Aucham Enemor",
+        "Deusa da Lua"
+      ],
+      "resumo": "Religião tessaldariana da deusa da lua, levada às aldeias bestiais em 1242 D.C. por sacerdotes conhecidos como Aucham Enemor. Uma grande parte das tribos bestiais passou a integrá-los em 1250 D.C. Os três discos lunares foram redescobertos em 320 D.C. e roubados do templo da Lua em 949 D.C.",
+      "campos": {
+        "Líder": "Aucham Enemor (sacerdotes)"
+      },
+      "paginas": [
+        12,
+        14
+      ]
+    },
+    {
+      "nome": "Magia Transmutadora",
+      "tipo": "conceito",
+      "aliases": [
+        "Transmutadora"
+      ],
+      "resumo": "Magia descoberta em 921 D.C. a partir de segredos dos Arcondi, usada pelo Império para criar soldados transmutados e para fornecer mulheres Crinsom. Todo o seu estudo e uso é controlado pelo Estado.",
+      "campos": {
+        "Quando": "921 D.C."
+      },
+      "paginas": [
+        11,
+        13
+      ]
+    },
+    {
+      "nome": "Magia Magmática",
+      "tipo": "conceito",
+      "aliases": [
+        "Magmática"
+      ],
+      "resumo": "Magia dos Crinsom, dada ao Império pelo Grande Pacto, que dá poder sobre lava incandescente, gases da chama eterna e águas ferventes.",
+      "campos": {},
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "nome": "Edito Imperial",
+      "tipo": "conceito",
+      "aliases": [
+        "edito imperial"
+      ],
+      "resumo": "Lei criada por Senaquerib: toda magia deve ser estudada e exercida sob estrito controle do Estado. A pena por desobediência é a morte, por empalamento.",
+      "campos": {},
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "nome": "Soldados Transmutados",
+      "tipo": "criatura",
+      "aliases": [
+        "Soldado transmutado"
+      ],
+      "resumo": "Soldados criados pela magia transmutadora para lutar pelo Império, a partir de 923 D.C.",
+      "campos": {
+        "Categoria": "Construtos do Império"
+      },
+      "paginas": [
+        11,
+        13
+      ]
+    },
+    {
+      "nome": "Senaquerib",
+      "tipo": "personagem",
+      "aliases": [
+        "Rei Senaquerib"
+      ],
+      "resumo": "Jovem rei a quem Aktur apareceu em 920 D.C., dando-lhe gênio militar para conquistar as cidades e criar o Império. Criou o edito imperial e o Colégio Imperial de Magia, e selou o Grande Pacto com os Crinsom.",
+      "campos": {
+        "Cargo": "Primeiro imperador / fundador do Império Aktar"
+      },
+      "paginas": [
+        11,
+        13
+      ]
+    },
+    {
+      "nome": "Colégio Imperial de Magia",
+      "tipo": "organizacao",
+      "aliases": [
+        "Colégio Imperial"
+      ],
+      "resumo": "Colégio criado em 921 D.C. com a descoberta da magia transmutadora.",
+      "campos": {
+        "Quando": "921 D.C."
+      },
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "nome": "Colégio Díctineo de Magia",
+      "tipo": "organizacao",
+      "aliases": [
+        "Colégio Dictíneo"
+      ],
+      "resumo": "Colégio de magia das cidades díctineas, criado em 812 D.C.",
+      "campos": {
+        "Quando": "812 D.C."
+      },
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "nome": "Colégio Birso de Magia",
+      "tipo": "organizacao",
+      "aliases": [
+        "Colégio Birso"
+      ],
+      "resumo": "Colégio de magia dos birsos, fundado em 820 D.C.",
+      "campos": {
+        "Quando": "820 D.C."
+      },
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "nome": "Safdar",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Imperador aktar coroado em 951 D.C., que renovou o Grande Pacto com os Crinsom.",
+      "campos": {
+        "Cargo": "Imperador de Aktar"
+      },
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "nome": "Hanzalah",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Imperador aktar coroado em 959 D.C., que renovou o Grande Pacto com os Crinsom.",
+      "campos": {
+        "Cargo": "Imperador de Aktar"
+      },
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "nome": "Arsupnípal",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Imperador aktar coroado em 1291 D.C., que renovou o Grande Pacto com os Crinsom.",
+      "campos": {
+        "Cargo": "Imperador de Aktar"
+      },
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "nome": "Sarktom",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Imperador aktar coroado em 1478 D.C.; foi derrotado pelas cidades birsas do sul na Batalha de Oscamad (1485 D.C.) e assassinado em 1486 D.C. pelo filho Banípal. Pai de Assur.",
+      "campos": {
+        "Cargo": "Imperador de Aktar"
+      },
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "nome": "Banípal",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Filho de Sarktom e meio-irmão de Assur; assassinou o pai em 1486 D.C. e foi derrotado e esfolado por Assur em 1487 D.C.",
+      "campos": {},
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "nome": "Batalha de Oscamad",
+      "tipo": "evento",
+      "aliases": [],
+      "resumo": "Batalha de 1485 D.C. em que as cidades-estado birsas do sul derrotaram Sarktom, imperador de Aktar.",
+      "campos": {
+        "Quando": "1485 D.C."
+      },
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "nome": "Tiuz",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Filho de Assur, capturado por Asana na tentativa fracassada de invasão às cidades díctineas em 1498 D.C.",
+      "campos": {},
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "nome": "Asana",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Personagem das cidades-estado díctineas que capturou Tiuz, filho de Assur, em 1498 D.C.",
+      "campos": {},
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "nome": "Fanáticos da Sagrada Aliança",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Grupo que tomou o poder entre os tessaldarianos e foi deposto pelo Conselho Dercam em 951 D.C.",
+      "campos": {},
+      "paginas": [
+        14
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "Aktur",
+      "para": "Blator",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Tauram",
+      "para": "Crisagom",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Bismaral",
+      "para": "Sevides",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Sarina",
+      "para": "Maira",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Blator",
+      "para": "Parom",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Crisagom",
+      "para": "Parom",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Selimon",
+      "para": "Parom",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Cataclismo",
+      "para": "Reis Feiticeiros",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Anri Nadab",
+      "para": "Império Híctio",
+      "tipo": "governa"
+    },
+    {
+      "de": "Arcondi",
+      "para": "Império Híctio",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Arcondi",
+      "para": "Tessaldarianos",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Silzastrels",
+      "para": "Arcondi",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Paladinos",
+      "para": "Silzastrels",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Paladinos",
+      "para": "Arcondi",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Kumbhala",
+      "para": "Chadizar",
+      "tipo": "criou"
+    },
+    {
+      "de": "Kumbhala",
+      "para": "Chandiz",
+      "tipo": "criou"
+    },
+    {
+      "de": "Chandiz",
+      "para": "Reis Feiticeiros",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Kumbhala",
+      "para": "Reis Feiticeiros",
+      "tipo": "membro_de"
+    },
+    {
+      "de": "Danugou",
+      "para": "Reis Feiticeiros",
+      "tipo": "membro_de"
+    },
+    {
+      "de": "Danugou",
+      "para": "Treldorcais",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Treldorcais",
+      "para": "Tessaldarianos",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Conselho Dercam",
+      "para": "Tessaldarianos",
+      "tipo": "governa"
+    },
+    {
+      "de": "Conselho Dercam",
+      "para": "Fanáticos da Sagrada Aliança",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Chadizar",
+      "para": "Reis Feiticeiros",
+      "tipo": "pertence_a"
+    },
+    {
+      "de": "Torres Rubras",
+      "para": "Muralha dos Deuses",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Adoradores da Lua",
+      "para": "Bestiais",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Adoradores da Lua",
+      "para": "Tessaldarianos",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Senaquerib",
+      "para": "Império Aktar",
+      "tipo": "criou"
+    },
+    {
+      "de": "Senaquerib",
+      "para": "Edito Imperial",
+      "tipo": "criou"
+    },
+    {
+      "de": "Senaquerib",
+      "para": "Colégio Imperial de Magia",
+      "tipo": "criou"
+    },
+    {
+      "de": "Senaquerib",
+      "para": "Aktur",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Senaquerib",
+      "para": "Grande Pacto",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Edito Imperial",
+      "para": "Magia Transmutadora",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Colégio Imperial de Magia",
+      "para": "Magia Transmutadora",
+      "tipo": "usa"
+    },
+    {
+      "de": "Colégio Imperial de Magia",
+      "para": "Império Aktar",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Colégio Díctineo de Magia",
+      "para": "Cidades-Estado Dictíneas",
+      "tipo": "sede_em"
+    },
+    {
+      "de": "Colégio Birso de Magia",
+      "para": "Cidades-Estado Birsas",
+      "tipo": "sede_em"
+    },
+    {
+      "de": "Soldados Transmutados",
+      "para": "Magia Transmutadora",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Soldados Transmutados",
+      "para": "Império Aktar",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Magia Magmática",
+      "para": "Crinsom",
+      "tipo": "originario_de"
+    },
+    {
+      "de": "Safdar",
+      "para": "Grande Pacto",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Hanzalah",
+      "para": "Grande Pacto",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Arsupnípal",
+      "para": "Grande Pacto",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Sarktom",
+      "para": "Grande Pacto",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Assur",
+      "para": "Grande Pacto",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Safdar",
+      "para": "Império Aktar",
+      "tipo": "governa"
+    },
+    {
+      "de": "Hanzalah",
+      "para": "Império Aktar",
+      "tipo": "governa"
+    },
+    {
+      "de": "Arsupnípal",
+      "para": "Império Aktar",
+      "tipo": "governa"
+    },
+    {
+      "de": "Sarktom",
+      "para": "Império Aktar",
+      "tipo": "governa"
+    },
+    {
+      "de": "Banípal",
+      "para": "Sarktom",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Banípal",
+      "para": "Assur",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Assur",
+      "para": "Sarktom",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Tiuz",
+      "para": "Assur",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Asana",
+      "para": "Tiuz",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Asana",
+      "para": "Cidades-Estado Dictíneas",
+      "tipo": "membro_de"
+    },
+    {
+      "de": "Sarktom",
+      "para": "Batalha de Oscamad",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Batalha de Oscamad",
+      "para": "Cidades-Estado Birsas",
+      "tipo": "ocorreu_em"
+    },
+    {
+      "de": "Assur",
+      "para": "Banípal",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Império Híctio",
+      "para": "Cidades-Estado Birsas",
+      "tipo": "em_guerra_com"
+    },
+    {
+      "de": "Império Híctio",
+      "para": "Bestiais",
+      "tipo": "inimigo_de"
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+ "livro": "023",
+ "paginas": [
+  96,
+  103
+ ],
+ "entidades": [
+  {
+   "nome": "Líbano da Luz",
+   "tipo": "item",
+   "resumo": "Cajado de madeira com adornos de cristal prateado das Estepes Vítreas, réplica de uma magia que destrói mortos-vivos em grande área; foi roubado após a morte do criador.",
+   "campos": {
+    "Tipo": "Cajado",
+    "Origem": "Arcano",
+    "Raridade": "Único",
+    "Descrição": "Cajado de madeira adornado com cristal prateado raro encontrado só nas Estepes Vítreas",
+    "Poderes": [
+     "Onda de luz como a magia Esconjuração, mas não afeta demônios e com área bem maior; 20 pontos de Karma",
+     "Poder 1: expulsa 4 Estágios a até 50 m",
+     "Poder 2: 8 Estágios a 75 m",
+     "Poder 3: 12 Estágios a 100 m",
+     "Poder 4: 16 Estágios a 125 m",
+     "Poder 5: 20 Estágios a 150 m",
+     "Poder 6: 24 Estágios; criaturas de Estágio 1 ou menor são destruídas a 200 m; luz visível a quilômetros",
+     "Poder 7: 28 Estágios; Estágio 1 ou menor destruídas a 300 m",
+     "Poder 8: 32 Estágios; Estágio 2 ou menor destruídas a 400 m",
+     "Poder 9: 36 Estágios; Estágio 2 ou menor destruídas a 500 m",
+     "Poder 10: 40 Estágios; Estágio 3 ou menor destruídas a 1000 m"
+    ],
+    "Maldições": "Todos os mortos-vivos que veem o brilho sentem-se ameaçados e buscam destruir o usuário",
+    "História": "Criado pelo elfo dourado Líbano, caçador de mortos-vivos, que perdeu a visão nas Estepes Vítreas; sua magia seria a que destruiu o rei vampiro Edrom. Roubado do laboratório com os livros de fabricação; Líbano morreu de decepção dias depois, levando o segredo (notas em linguagem secreta).",
+    "Onde está": "Roubado por ladrões possivelmente contratados; paradeiro desconhecido",
+    "Nota": "O texto grafa 'Cajado'/'Cetro' de forma intercambiável."
+   },
+   "paginas": [
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "nome": "Líbano",
+   "tipo": "personagem",
+   "resumo": "Elfo dourado, sobrevivente de um massacre por mortos-vivos, criado por necromantes e tornado caçador de mortos-vivos; criou o Líbano da Luz.",
+   "campos": {
+    "Raça": "Elfo Dourado",
+    "Profissão": "Mago caçador de mortos-vivos"
+   },
+   "paginas": [
+    97,
+    98
+   ]
+  },
+  {
+   "nome": "Edrom",
+   "tipo": "personagem",
+   "resumo": "Poderoso rei vampiro, supostamente destruído pela magia que Líbano replicou.",
+   "campos": {
+    "Raça": "Vampiro"
+   },
+   "paginas": [
+    98
+   ]
+  },
+  {
+   "nome": "Estepes Vítreas",
+   "tipo": "regiao",
+   "resumo": "Região hostil que queima e cega, onde se encontra raro cristal prateado.",
+   "campos": {
+    "Perigos": "Queimaduras, cegueira e perda de sensibilidade",
+    "Terreno": "Estepes de cristal"
+   },
+   "paginas": [
+    97,
+    98
+   ]
+  },
+  {
+   "nome": "Lunctar, O Sorvedor de Mana",
+   "tipo": "item",
+   "resumo": "Cajado de cristal cor de sangue com orbe negro de faces em agonia, feito num ritual de tortura de 15 magos em Luna; absorve o Karma de alvos.",
+   "campos": {
+    "Tipo": "Cajado",
+    "Origem": "Demoníaca",
+    "Raridade": "Única",
+    "Descrição": "Cajado de cristal cor de sangue; no topo um orbe negro com inúmeras faces em agonia",
+    "Poderes": "Uma vez por semana absorve todo o Karma de um alvo sem EH, tocando-o e dizendo 'Sua magia é minha' em demoníaco; o alvo resiste com Resistência à Magia contra força de ataque 15",
+    "História": "Criado por 10 demonistas e um demônio na praça central de Luna, com 30 virgens sacrificadas e 15 magos capturados torturados até a morte, durante o governo da Seita.",
+    "Onde está": "Com os Príncipes Demoníacos, até onde se sabe"
+   },
+   "paginas": [
+    98,
+    99
+   ]
+  },
+  {
+   "nome": "Luna",
+   "tipo": "cidade",
+   "resumo": "Cidade cuja queda levou à captura de 15 magos, usados num ritual profano de demonistas.",
+   "paginas": [
+    99
+   ]
+  },
+  {
+   "nome": "Príncipes Demoníacos",
+   "tipo": "divindade",
+   "resumo": "Príncipes do Inferno em cuja homenagem foram sacrificadas 30 virgens; guardam o Lunctar.",
+   "aliases": [
+    "Príncipe Demoníaco"
+   ],
+   "paginas": [
+    99
+   ]
+  },
+  {
+   "nome": "Necroptrum",
+   "tipo": "item",
+   "resumo": "Cetro de ossos com miniatura de esqueleto humano preso por cordões, usado por um xamã orco para controlar mentes e mortos.",
+   "campos": {
+    "Tipo": "Cetro",
+    "Origem": "Profana",
+    "Raridade": "Única",
+    "Descrição": "Cetro de ossos com miniatura de esqueleto humano preso por cordões e empunhadura de couro humano tatuada com runas profanas",
+    "Poderes": [
+     "Uma vez por dia lança Domínio Mental (10), afetando até 5 criaturas com até 20 estágios somados",
+     "Uma vez por dia controla por 10 minutos até 30 esqueletos de humanoides mortos"
+    ],
+    "Maldições": "O portador adquire aparência decrépita e perde 1 ponto de Carisma e Agilidade enquanto o possuir",
+    "História": "Visto num velho xamã orco que usou o esqueleto como boneco para controlar Lothar e Telo contra seus companheiros."
+   },
+   "paginas": [
+    98
+   ]
+  },
+  {
+   "nome": "Lothar",
+   "tipo": "personagem",
+   "resumo": "Guerreiro controlado pelo Necroptrum durante combate contra orcos.",
+   "paginas": [
+    98
+   ]
+  },
+  {
+   "nome": "Telo",
+   "tipo": "personagem",
+   "resumo": "Jovem espadachim companheiro de Lothar, também controlado pelo xamã orco.",
+   "campos": {
+    "Profissão": "Espadachim"
+   },
+   "paginas": [
+    98
+   ]
+  },
+  {
+   "nome": "Orco",
+   "tipo": "raca",
+   "resumo": "Raça que luta em bandos e tem xamãs; um xamã orco idoso usava o Necroptrum.",
+   "paginas": [
+    98
+   ]
+  },
+  {
+   "nome": "Olhar de Parom",
+   "tipo": "item",
+   "resumo": "Cetro de madeira reluzente com gema de ouro em forma de olho, que só cegos podem usar; feito por Celim em sonho enviado por Parom.",
+   "campos": {
+    "Tipo": "Cetro",
+    "Origem": "Sagrada",
+    "Raridade": "Único",
+    "Descrição": "Cetro de cerca de 20 cm e 900 g, de madeira reluzente semelhante à prata com entalhes negros; gema de ouro em forma de olho com diamante pupila que brilha quando usado",
+    "Poderes": "Efeitos de Comunhão Natural (2) passiva sem Karma e capacidade de lançar Comunhão Natural (10); 20 pontos de Karma",
+    "Requisitos": "O usuário precisa ser cego",
+    "História": "Celim, artífice cego por um incêndio, recebeu de Parom sonhos que ensinavam a fazer o cetro; ao concluí-lo recuperou a visão por um instante.",
+    "Onde está": "Com um aprendiz de Celim, em uma oficina em algum lugar de Tagmar"
+   },
+   "paginas": [
+    99,
+    100
+   ]
+  },
+  {
+   "nome": "Celim",
+   "tipo": "personagem",
+   "resumo": "Jovem artífice seguidor de Parom, que perdeu a visão num incêndio e criou o Olhar de Parom; depois ensinou jovens artífices.",
+   "campos": {
+    "Profissão": "Artífice"
+   },
+   "paginas": [
+    100
+   ]
+  },
+  {
+   "nome": "Os Cetros dos Senhores do Céu",
+   "tipo": "item",
+   "resumo": "Coleção de treze cetros divinos feitos por Parom, cada um com um fragmento da alma do deus dono e poderes de milagre. Cópias menos poderosas são entregues por Enviados Celestiais a sacerdotes fiéis em missão.",
+   "campos": {
+    "Tipo": "Coleção de cetros",
+    "Origem": "Divina",
+    "Raridade": "Única",
+    "Poderes": [
+     "Cada cetro: 30 pontos de Karma",
+     "Sevides, Quiris e Liris (galhos trançados de videira, salgueiro e alerubra): Curas Espirituais 10, Curas Físicas 10, Curas Heróicas 10; pode se dividir em três cetros, cada um com uma magia e 10 Karma",
+     "Ganis (cristal com conchas e pérolas): Comunhão Natural 10 (aquática), Hidromanipulação 10, Hidrotolerância 10, só totalmente submerso em água natural",
+     "Blator (ferro com diamantes e rubis): milagres Bravura 10, Força Sagrada 10, Resistência à Fadiga 10",
+     "Crizagom (bronze polido): Bênção 10, Fanatismo 10, Convocação 10",
+     "Crezir (ferro, lâminas prateadas nas duas pontas): Ataque Impetuoso 10, Presença Intimidadora 10, Bravura 10, só empunhado como arma principal; arma Grupo Cl, Alcance 0, Altura Mínima 1m, Força Mínima 0, Def. L6 M4 P2, Dano 28/21/14/7; o sacerdote luta até um dos dois morrer",
+     "Maira (galho com dente e sílex): Auxílio Natural 10, Comunhão Natural 10, Unidade Natural 10; não usado em áreas urbanizadas ou devastadas",
+     "Selimom (salgueiro perfumado): Ressurreição 10, Aura de Paz 8, Serenidade 10",
+     "Lena (prata erótica, divisível em partes masculina e feminina): só a casais; Força Sentimental constante; Curas Físicas 10 só entre o casal",
+     "Plandis (vidro com entalhes tribais): Sorte 10, Azar 10, Auxílio Incerto 10",
+     "Cambu (ouro maciço liso): Empatia 10 permanente; combinar usos gasta Karma",
+     "Cruine (fêmur humanoide): Necroconhecimento 10, Necropotência 10, Ressurreição 10",
+     "Palier (anilien com runas): Quebra de Encantos 10 e Detecção de Magia 10 permanentes; um milagre da Lista de Sacerdotes escolhido, nível 10",
+     "Parom (ferro, bronze e ouro trançados como três serpentes): Avaliação 5 e Fabricação 5 permanentes; lança Avaliação 10 e Fabricação 10; pode se transformar uma vez em qualquer outro cetro"
+    ],
+    "Requisitos": "Sacerdote fiel e zeloso; o Mestre pode alterar o Karma ou os níveis",
+    "História": "Os originais foram feitos para enfrentar os Titãs e seus exércitos. Após o cataclismo, os Senhores do Céu entregaram cópias a sacerdotes fiéis; lenda diz que os originais foram roubados do cofre de Parom.",
+    "Onde está": "Cópias são entregues por um Enviado Celestial e retomadas ao fim da missão"
+   },
+   "paginas": [
+    100,
+    101,
+    102
+   ]
+  },
+  {
+   "nome": "Sevides",
+   "tipo": "divindade",
+   "resumo": "Divindade (ligada a Quiris e Liris) cujo cetro tem galhos trançados.",
+   "paginas": [
+    100,
+    101
+   ]
+  },
+  {
+   "nome": "Quiris",
+   "tipo": "divindade",
+   "resumo": "Divindade ligada a Sevides e Liris.",
+   "paginas": [
+    100,
+    101
+   ]
+  },
+  {
+   "nome": "Liris",
+   "tipo": "divindade",
+   "resumo": "Divindade ligada a Sevides e Quiris.",
+   "paginas": [
+    100,
+    101
+   ]
+  },
+  {
+   "nome": "Crizagom",
+   "tipo": "divindade",
+   "resumo": "Divindade cujos sacerdotes conheciam a fórmula do Elixir da Bravura; seu cetro é de bronze polido.",
+   "paginas": [
+    100,
+    101,
+    106
+   ]
+  },
+  {
+   "nome": "Cambu",
+   "tipo": "divindade",
+   "resumo": "Divindade cujo cetro é de ouro maciço e concede Empatia permanente.",
+   "paginas": [
+    100,
+    101
+   ]
+  },
+  {
+   "nome": "Senhores do Céu",
+   "tipo": "organizacao",
+   "resumo": "Os deuses de Tagmar, que receberam cetros de Parom para enfrentar os Titãs.",
+   "paginas": [
+    100,
+    101
+   ]
+  },
+  {
+   "nome": "Enviado Celestial",
+   "tipo": "criatura",
+   "resumo": "Mensageiro que entrega e retoma os Cetros dos Senhores do Céu.",
+   "paginas": [
+    101
+   ]
+  },
+  {
+   "nome": "Selo da Magia",
+   "tipo": "item",
+   "resumo": "Cajado de ferro que cria uma área móvel de Anulação Mística, criado pelo mago Arzam para enfrentar o dragão que matou sua família.",
+   "campos": {
+    "Tipo": "Cajado",
+    "Origem": "Arcana",
+    "Raridade": "Única",
+    "Descrição": "Cajado de ferro de cerca de 1 kg, bola de ferro no topo e anel circular de 5 cm na parte inferior",
+    "Poderes": "Cria ao redor uma área móvel de Anulação Mística como a magia (9), onde nenhum efeito místico pode ser invocado, sem afetar o portador; 10 pontos de Karma",
+    "História": "Criado por Arzam, que morreu com Condive nas garras do dragão; o cajado sumiu misteriosamente após a morte do mago.",
+    "Onde está": "Desconhecido"
+   },
+   "paginas": [
+    101,
+    102
+   ]
+  },
+  {
+   "nome": "Arzam",
+   "tipo": "personagem",
+   "resumo": "Mago do Conhecimento que perdeu mulher e filha num ataque de dragão e criou o Selo da Magia.",
+   "campos": {
+    "Profissão": "Mago do Conhecimento"
+   },
+   "paginas": [
+    102
+   ]
+  },
+  {
+   "nome": "Condive",
+   "tipo": "personagem",
+   "resumo": "Amigo e parceiro de aventuras de Arzam, morto com ele pelo dragão.",
+   "paginas": [
+    102
+   ]
+  },
+  {
+   "nome": "Suz, O Cetro do Pecador",
+   "tipo": "item",
+   "resumo": "Cetro cor de lodo com um peixe de pernas de sapo gravado, que permite falar com seres marinhos e trocar de ambiente; prende o dono.",
+   "campos": {
+    "Tipo": "Cetro",
+    "Origem": "Divina",
+    "Raridade": "Única",
+    "Descrição": "Cetro de 50 cm e 1,5 cm de espessura, cor de lodo, com um peixe de pernas de sapo gravado numa ponta",
+    "Poderes": "Conversar normalmente com seres marinhos e trocar permanentemente de ambiente (terrestre vira aquático e vice-versa); cada efeito uma vez por semana, por até 1 dia, interrompível pelo dono",
+    "Maldições": "O dono não consegue se desfazer do cetro; só se alguém o tomar por vontade própria",
+    "História": "Canções dos Gouras contam que Ganis deu o cetro ao tritão Suz para respirar fora d'água e o amaldiçoou a só falar com seres marinhos."
+   },
+   "paginas": [
+    102,
+    103
+   ]
+  },
+  {
+   "nome": "Suz",
+   "tipo": "personagem",
+   "resumo": "Tritão pescador que Ganis amaldiçoou por sua curiosidade sobre a terra firme; navega no Mar de Suz.",
+   "campos": {
+    "Raça": "Tritão"
+   },
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "nome": "Mar de Suz",
+   "tipo": "regiao",
+   "resumo": "Mar onde o pescador Suz navega, segundo canções dos Gouras.",
+   "paginas": [
+    103
+   ]
+  },
+  {
+   "nome": "Gouras",
+   "tipo": "povo",
+   "resumo": "Povo que guarda nas canções a história do pescador Suz, que mora nos mangues.",
+   "aliases": [
+    "Goura"
+   ],
+   "campos": {
+    "Onde vive": "Mangues"
+   },
+   "paginas": [
+    102,
+    103
+   ]
+  },
+  {
+   "nome": "Vloudi e Dorim, A Fraternidade Perdida",
+   "tipo": "item",
+   "resumo": "Par de cajados de madeira com chamas esculpidas, criados por Moriin e batizados com o nome de seus filhos gêmeos, que sumiram na disputa pelo cajado do outro.",
+   "campos": {
+    "Tipo": "Par de cajados",
+    "Origem": "Arcano",
+    "Raridade": "Único",
+    "Descrição": "Dois cajados de madeira envernizada com chama esculpida no topo; a de Vloudi é azulada e calma, a de Dorim vermelha e inquieta",
+    "Poderes": [
+     "Vloudi: Armadura Elemental 10 e Dardos de Gelo 8, com Karma do usuário ou do cetro (12 pontos)",
+     "Dorim: Armadura Elemental 10 e Feixes Incandescentes 7, com Karma do usuário ou do cetro (12 pontos)",
+     "União dos Cetros: dois magos, cada um com um cajado, dizem 'Unidos como Irmãos que somos'; magias com poder +25% e +10 Karma cada",
+     "Falha crítica (verde) durante a união descarrega os dois cajados e tira mais 10 Karma de cada portador"
+    ],
+    "História": "Criados por Moriin; os filhos lutaram pelo cajado um do outro e desapareceram com eles pelo contra-efeito do encantamento.",
+    "Onde está": "Desaparecidos"
+   },
+   "paginas": [
+    102,
+    103
+   ]
+  },
+  {
+   "nome": "Moriin",
+   "tipo": "personagem",
+   "resumo": "Renomado artífice e estudioso do Colégio dos Elementos, pai dos gêmeos Vloudi e Dorim e criador dos cajados de mesmo nome.",
+   "campos": {
+    "Profissão": "Artífice e estudioso"
+   },
+   "paginas": [
+    102
+   ]
+  },
+  {
+   "nome": "Vloudi",
+   "tipo": "personagem",
+   "resumo": "Filho gêmeo de Moriin, frio e metódico.",
+   "paginas": [
+    102
+   ]
+  },
+  {
+   "nome": "Dorim",
+   "tipo": "personagem",
+   "resumo": "Filho gêmeo de Moriin, explosivo e impetuoso.",
+   "paginas": [
+    102
+   ]
+  },
+  {
+   "nome": "Elfo Dourado",
+   "tipo": "raca",
+   "resumo": "Raça élfica à qual pertencia Líbano.",
+   "paginas": [
+    97
+   ]
+  },
+  {
+   "nome": "Colégio dos Elementos",
+   "tipo": "organizacao",
+   "resumo": "Colégio de magia ao qual pertencia Moriin.",
+   "paginas": [
+    102
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Líbano da Luz",
+   "para": "Líbano",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Líbano",
+   "para": "Líbano da Luz",
+   "tipo": "criou"
+  },
+  {
+   "de": "Líbano",
+   "para": "Elfo Dourado",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Líbano",
+   "para": "Edrom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Líbano da Luz",
+   "para": "Estepes Vítreas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lunctar, O Sorvedor de Mana",
+   "para": "Luna",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lunctar, O Sorvedor de Mana",
+   "para": "Príncipes Demoníacos",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Seita",
+   "para": "Luna",
+   "tipo": "governa"
+  },
+  {
+   "de": "Necroptrum",
+   "para": "Orco",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Telo",
+   "para": "Lothar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Lothar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Celim",
+   "para": "Olhar de Parom",
+   "tipo": "criou"
+  },
+  {
+   "de": "Celim",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Olhar de Parom",
+   "para": "Parom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Parom",
+   "para": "Os Cetros dos Senhores do Céu",
+   "tipo": "criou"
+  },
+  {
+   "de": "Os Cetros dos Senhores do Céu",
+   "para": "Senhores do Céu",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Os Cetros dos Senhores do Céu",
+   "para": "Titãs",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Enviado Celestial",
+   "para": "Os Cetros dos Senhores do Céu",
+   "tipo": "usa"
+  },
+  {
+   "de": "Sevides",
+   "para": "Quiris",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Quiris",
+   "para": "Liris",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Sevides",
+   "para": "Liris",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Sevides",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ganis",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Crizagom",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Maira",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Selimom",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Lena",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Plandis",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Cambu",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Palier",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Parom",
+   "para": "Senhores do Céu",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Selo da Magia",
+   "para": "Arzam",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Arzam",
+   "para": "Selo da Magia",
+   "tipo": "criou"
+  },
+  {
+   "de": "Condive",
+   "para": "Arzam",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Suz, O Cetro do Pecador",
+   "para": "Suz",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Ganis",
+   "para": "Suz",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Gouras",
+   "para": "Suz",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Mar de Suz",
+   "para": "Suz",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Moriin",
+   "para": "Vloudi e Dorim, A Fraternidade Perdida",
+   "tipo": "criou"
+  },
+  {
+   "de": "Moriin",
+   "para": "Colégio dos Elementos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Vloudi",
+   "para": "Moriin",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Dorim",
+   "para": "Moriin",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Vloudi",
+   "para": "Dorim",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Vloudi",
+   "para": "Dorim",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Vloudi e Dorim, A Fraternidade Perdida",
+   "para": "Vloudi",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Vloudi e Dorim, A Fraternidade Perdida",
+   "para": "Dorim",
+   "tipo": "pertence_a"
+  }
+ ]
+}

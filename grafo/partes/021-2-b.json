@@ -1,0 +1,358 @@
+{
+  "livro": "021",
+  "paginas": [97, 112],
+  "entidades": [
+    {"nome": "Criaturas Construídas", "tipo": "criatura", "aliases": ["Construtos"], "resumo": "Categoria do bestiário (capítulo 6.3) com criaturas artificiais criadas por magia ou alquimia: golens, estátuas animadas, gárgulas, esfinges, homúnculos e árvores animadas. Em geral recebem uma missão ao serem criadas e são imunes a ataques mentais.", "campos": {"Capítulo": "6.3"}, "paginas": [98]},
+    {
+      "nome": "Árvore Animada",
+      "tipo": "criatura",
+      "aliases": ["Arvores Animadas", "Árvores Animadas"],
+      "resumo": "Árvore animada magicamente para servir como escravo, com forma vagamente humanoide. Não tem mente e só segue os comandos de quem evocou a magia, até a duração do encanto terminar e ela voltar a ser árvore comum. Ataca com os punhos.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Aparência": "A da árvore animada, com forma vagamente humanoide",
+        "Comportamento": "Obedece ao invocador até o fim do encanto; não faz testes de Moral",
+        "Organização": "Não se Aplica",
+        "Habitat": "Florestas",
+        "Pontos fortes": "Completamente imune a ataques mentais",
+        "Pontos fracos": "Sem mente: só segue comandos, muito limitada; árvores fora de 2 a 7 m não podem ser animadas; volta a ser árvore comum quando o encanto acaba",
+        "Ataques": "Punhos",
+        "Variantes": [
+          "Menor (mínimo porte, 2 a 3 m): estágio 2, EF 60, defesa P1, 500 kg",
+          "Pequena (3 a 4 m): estágio 6, EF 84, defesa P2, 1000 kg",
+          "Média (4 a 5 m): estágio 10, EF 116, defesa P3, 2000 kg",
+          "Grande (5 a 7 m): estágio 16, EF 141, defesa P4, 3000 kg"
+        ],
+        "EH": "0",
+        "Atributos": "INT(i), AUR(1), CAR(0), FOR(4), FIS(5), AGI(0), PER(1); a Grande tem INT(0)",
+        "Nota": "A tabela L/M/P/100%... saiu embaralhada; o peso/altura da Média aparece como 0,6 m no texto, provável erro de grafia."
+      },
+      "paginas": [98, 97]
+    },
+    {
+      "nome": "Eetam",
+      "tipo": "criatura",
+      "aliases": ["Eetan", "Eetans", "Eetam-Anarom", "Eetans-Anarom", "Eetam-Basam", "Eetans-Basam"],
+      "resumo": "Golens guardiões dos elfos sombrios, animados com Karma infernal e dotados de intelecto rudimentar, a ponto de empunharem armas e poderem falar a língua dos elfos sombrios. Há os Anarom (golens de pedra, guardam florestas e vales que levam ao Reino Sombrio) e os Basam (golens de ferro, guardam os portões da cidade). Atacam até a morte qualquer um que não seja elfo sombrio, salvo quem conhece uma palavra secreta.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Aparência": "Anarom: pedra, praticamente indistinguível das rochas das cavernas, 3 a 5 m. Basam: ferro, cerca de 5 m, forma humanoide ou não, com garras, espadas ou machados pesados.",
+        "Comportamento": "Sociopata, similar ao dos elfos sombrios; não fazem prisioneiros. Uma palavra secreta, revelada aos elfos Zeiram, Raijim e a guerreiros sekbets ou orcos de comprovada fidelidade, 'desliga' o Eetam por 15 minutos, embora ainda possa se defender se atacado.",
+        "Organização": "Não se Aplica",
+        "Habitat": "Florestas e vales que levam ao Reino Sombrio; portões do Reino Sombrio",
+        "Pontos fortes": "Mais poderosos que os golens de ferro do mundo conhecido por serem maiores e animados com Karma infernal",
+        "Pontos fracos": "Obedecem a uma palavra secreta; estudiosos creem estar sob controle dos criadores e que a inteligência vem de almas roubadas de prisioneiros ou escravos",
+        "Habilidades": "Usar os Sentidos(26)",
+        "Magias e poderes especiais": [
+          "Anarom: Chamas Infernais, uma vez por dia, área de 15 m x 5 m",
+          "Basam: Chamas Infernais, uma vez por dia, área de 20 m x 5 m"
+        ],
+        "Peso e altura": "Anarom: 3500 kg / 3 a 5 m. Basam: 4300 kg / 4,5 a 5,5 m",
+        "Atributos": "Anarom: INT(-3), AUR(4), CAR(5), FOR(8), FIS(8), AGI(1), PER(3). Basam: INT(0), demais iguais",
+        "Variantes": [
+          "Eetam-Anarom (Golem de Pedra Guardião): estágio 14, EF 155(165), EH 252, defesa P3; ataques Punhos e Chamas Infernais",
+          "Eetam-Basam (Golem de Ferro Guardião): estágio 20, EF 171(191), EH 360, defesa P5; ataques Garras, Martelo de Guerra, Montante e Chamas Infernais"
+        ],
+        "Nota": "A tabela de ataque saiu embaralhada; só estágio, EF, EH e defesa foram associados com segurança."
+      },
+      "paginas": [99, 100]
+    },
+    {
+      "nome": "Esfinge",
+      "tipo": "criatura",
+      "aliases": ["Esfinges", "Esfinge Comum", "Esfinge Alada", "Esfinge Gigante", "Esfinge Gigante Alada", "Esfinge Real"],
+      "resumo": "Construto de arenito com corpo de leão e cabeça humana (em geral feminina), criado por magos para guardar tumbas, templos e outros lugares sagrados ou profanos. Recebeu parte do intelecto do mago e uma charada que repete a quem se aproxima: quem acerta passa, quem erra é atacado. Curiosa e sedenta de conhecimento, dialoga antes de lutar e pode negociar uma missão em troca da entrada.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Aparência": "Corpo de leão e cabeça humana; as comuns têm o tamanho de tigres, as maiores o de elefantes",
+        "Comportamento": "Só guarda um lugar e não pode se afastar dele nem receber outra tarefa até ser libertada; joga charadas com o tesouro dos invasores; devora os abatidos. A esfinge libertada cria covil e o guarda da mesma forma.",
+        "Organização": "Solitário",
+        "Habitat": "Tumbas, Templos e Masmorras",
+        "Pontos fortes": [
+          "Imune a ataques comuns ou mágicos elétricos ou de ar",
+          "Ataques de fogo ou frio causam 25% a menos de dano",
+          "Dois ataques de garras por rodada; grande agilidade",
+          "Fala qualquer idioma da região e um ou outro raro"
+        ],
+        "Pontos fracos": "Não é imune a ataques mentais (mas o evocador precisa vencer confronto de força contra o estágio da esfinge) nem a críticos; presa à sua missão; vulnerável a negociação e a charadas",
+        "Ataques": ["Garras", "Mordida", "Cabeçada (nas maiores)"],
+        "Magias e poderes especiais": "Rugido da Esfinge: dano (100%) em todos os oponentes num raio de 15 m, uma vez a cada 4 rodadas; animais e criaturas em raio de 500 m testam moral ou fogem. Real também usa Onda Psíquica (2) e Telecinese (9), 3 vezes por dia cada.",
+        "Variantes": [
+          "Comum: estágio 11, EF 73(83), EH 242, defesa P5; 750 kg; rugido 12 de dano, coluna 11",
+          "Alada: estágio 13, EF 75(95), EH 286, defesa P5; asas, voa; rugido 16 de dano, coluna 13",
+          "Gigante: estágio 15, EF 181(211), EH 330, defesa P3; 5000 kg, 4 a 5 m; rugido 20 de dano, coluna 15",
+          "Gigante Alada: estágio 17, EF 184(224), EH 391, defesa P5; rugido 24 de dano, raio 20 m e 1 km, coluna 17",
+          "Real: estágio 19, EF 184(234), EH 437, defesa P5; peito de águia, tiara dourada com cabeça de serpente e presas venenosas, orgulhosa, nunca foge; rugido 28 de dano, raio 25 m e 1 km, coluna 19"
+        ],
+        "Habilidades": "Comum: Misticismo(11), Negociação(7), Religião(11), Sabedoria(9), Usar os Sentidos(11); Real: Misticismo(25), Negociação(21), Religião(25), Sabedoria(23), Usar os Sentidos(23); técnica Ataques múltiplos(2)",
+        "Peso e altura": "Comum: 750 kg / 1,5 a 1,7 m / 3 m de comprimento; Real: 5100 kg / 5,5 a 6,5 m",
+        "Atributos": "Comum: INT(0), AUR(1), CAR(-2), FOR(3), FIS(5), AGI(5), PER(0). Real: INT(3), AUR(3), CAR(1), FOR(6), FIS(6), AGI(5), PER(2)",
+        "Tesouro": "Acumula espólios dos que tentaram entrar à força",
+        "Velocidade": "Comum 30; Alada 40 (andando) e 60 (voando); Real 42 e 65 (voando)",
+        "Nota": "As velocidades e os números de ataque da tabela saíram embaralhados; os valores de velocidade são a leitura mais provável. A magia que as criou foi perdida no cataclismo; hoje poucos magos, quase todos na região do Império, a conhecem."
+      },
+      "paginas": [101, 102, 103]
+    },
+    {
+      "nome": "Estátua Animada",
+      "tipo": "criatura",
+      "aliases": ["Estátuas Animadas"],
+      "resumo": "Estátua de aparência normal, humana em escala natural, criada por Alquimistas e dotada de uma missão de até 25 palavras. Luta até a morte pela missão e sempre ataca quem tentar destruí-la. Emana aura mágica se examinada.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Estágio": "5",
+        "EF": "57",
+        "EH": "0",
+        "Defesa": "P0",
+        "Ataques": "Arma de Pedra",
+        "Organização": "Solitário",
+        "Habitat": "Qualquer um",
+        "Pontos fortes": "Imune a magias que afetem a mente ou o espírito, incluindo ilusões, e aos efeitos adicionais dos críticos; excelente guardiã",
+        "Peso e altura": "519 kg / 1,5 a 1,9 m",
+        "Atributos": "INT(i), AUR(1), CAR(0), FOR(2), FIS(1), AGI(0), PER(0)"
+      },
+      "paginas": [104]
+    },
+    {
+      "nome": "Gárgula",
+      "tipo": "criatura",
+      "aliases": ["Gárgulas", "gárgula"],
+      "resumo": "Ser artificial criado para guardar um lugar, com aparência de estátua diabólica de chifres, garras e cauda, que se confunde com gárgulas comuns (que são apenas estátuas ornamentais). Não precisa respirar, comer nem beber, e recebe uma missão de até 20 palavras com condicionais. Sempre ataca quem tenta destruí-la.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Estágio": "5",
+        "EF": "74",
+        "EH": "0",
+        "Defesa": "P0",
+        "Ataques": ["Cauda", "Garras", "Queda"],
+        "Comportamento": "Um ataque por rodada com armas naturais (presas, garras, cauda ou chifre). Acima de 2 m de seus adversários, pode se deixar cair, causando dano máximo 24; se não obtiver ao menos 25% de dano, sofre 8 pontos de dano na EF.",
+        "Organização": "Não se Aplica",
+        "Habitat": "Qualquer um",
+        "Peso e altura": "870 kg / 1,2 m",
+        "Atributos": "INT(i), AUR(-1), CAR(-1), FOR(5), FIS(1), AGI(0), PER(0)",
+        "Nota": "Detecção de magia acusa fraca aura mágica. A tabela de ataque saiu embaralhada."
+      },
+      "paginas": [104, 105]
+    },
+    {
+      "nome": "Golem de Areia",
+      "tipo": "criatura",
+      "aliases": ["Golens de Areia"],
+      "resumo": "Construto humanoide de 2,5 a 3 m feito de areia misturada a ingredientes mágicos despejada em molde de barro, que deixa rastro de areia e emite sons guturais. Cumpre a missão recebida e ataca quem o atacar ou atrapalhar. Pode engolfar e sufocar oponentes.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Estágio": "10",
+        "EF": "74",
+        "EH": "0",
+        "Defesa": "M2",
+        "Ataques": ["Punhos", "Engolfar"],
+        "Organização": "Não se Aplica",
+        "Habitat": "Qualquer um (preferencialmente desertos arenosos)",
+        "Pontos fortes": "Armas de corte e perfuração não causam dano; esmagamento causa só 25% do dano; imune a críticos, magias de fogo, gelo, eletricidade, mentais e ilusões",
+        "Pontos fracos": "Aeroataque, Aeromanipulação e Hidromanipulação causam dano de 3 vezes a dificuldade (se falhar na resistência); Hidromanipulação nos membros inferiores reduz sua velocidade a 50%; Desintegração causa 4 vezes a dificuldade",
+        "Magias e poderes especiais": "Engolfar: com acerto direto na EF, 100% na EH ou crítico, arremessa a vítima para dentro; engolfada faz teste de resistência física contra força de ataque 18 (-1 por rodada) ou perde 2 pontos de EF; resgate exige disputa de Força; o dano sofrido pelo golem é dividido com a vítima; engolfa uma por vez",
+        "Peso e altura": "800 kg / 2,5 a 3 m",
+        "Atributos": "INT(i), AUR(1), CAR(-1), FOR(4), FIS(4), AGI(2), PER(1)"
+      },
+      "paginas": [105, 106]
+    },
+    {
+      "nome": "Golem de Argila",
+      "tipo": "criatura",
+      "aliases": ["Golens de Argila"],
+      "resumo": "Golem de argila de cerâmica, humanoide de feições mal definidas, lento e pesado, que luta apenas com os punhos. Resistente: a argila absorve parte dos golpes, e é imune a magias de fogo, frio e eletricidade.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Estágio": "8",
+        "EF": "72",
+        "EH": "0",
+        "Defesa": "P1",
+        "Ataques": "Punhos",
+        "Organização": "Não se Aplica",
+        "Habitat": "Qualquer um",
+        "Pontos fortes": "Perfuração causa 25%; corte 25% (amarelo/laranja), 50% (vermelho/azul), 75% (cinza); esmagamento 25%/50%/75%/100% por cor; imune a fogo, frio e eletricidade; sofre críticos como imaterial",
+        "Pontos fracos": "Geomanipulação causa 3 vezes a dificuldade na EF (se falhar na resistência); Desintegração 4 vezes; Geoproteção funciona contra ele",
+        "Peso e altura": "761 kg / 2,5 a 3 m",
+        "Atributos": "INT(i), AUR(1), CAR(-2), FOR(4), FIS(4), AGI(1), PER(1)"
+      },
+      "paginas": [106]
+    },
+    {
+      "nome": "Golem de Coral",
+      "tipo": "criatura",
+      "aliases": ["Golens de Coral"],
+      "resumo": "Golem de 4 a 5 m feito de fragmentos de coral, criado para guardar tesouros e fortalezas submarinas de arcanistas em ilhas e costas. Tem estrutura em grande parte oca e, no lugar da boca, 3 pares de tentáculos. Lança fragmentos de coral e jato de tinta, e se regenera perto de recifes.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Estágio": "12",
+        "EF": "94",
+        "EH": "0",
+        "Defesa": "P1",
+        "Ataques": ["Garras", "Punhos", "Tentáculos"],
+        "Organização": "Não se Aplica",
+        "Habitat": "Qualquer ambiente marítimo ou submarino ou próximo (ilhas, costas, penínsulas)",
+        "Pontos fortes": "Imune a mentais, ilusões e críticos; fogo, gelo e elétrico causam metade do dano; recupera 5 EF por rodada perto de recife; suprimento ilimitado de fragmentos",
+        "Pontos fracos": "Desintegração causa 4 vezes a dificuldade (se falhar na resistência)",
+        "Magias e poderes especiais": [
+          "Fragmentos de Coral: como Dardos de Gelo 3 com efeito duplicado; custa 1 EF; fragmentos ficam na vítima e causam 1 EF por dardo por rodada até serem removidos (Medicina média ou cura)",
+          "Jato de tinta (15 rodadas): escuridão total (Escuridão 4) por 2 rodadas e parcial (Escuridão 1) por 2 rodadas"
+        ],
+        "Peso e altura": "1300 kg / 4 a 5 m",
+        "Atributos": "INT(i), AUR(1), CAR(-1), FOR(5), FIS(4), AGI(1), PER(1)",
+        "Velocidade": "12 em terra firme, 10 no fundo do mar, 24 nadando",
+        "Nota": "Punhos acertando causam mais 25% de dano pelos cortes de coral."
+      },
+      "paginas": [107, 108]
+    },
+    {
+      "nome": "Golem de Ferro",
+      "tipo": "criatura",
+      "aliases": ["Golens de Ferro"],
+      "resumo": "O golem fisicamente mais poderoso: estátua humanoide de ferro, geralmente vestindo armadura, recebe uma missão como as Estátuas Animadas e tem as mesmas imunidades a críticos e magias mentais.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Estágio": "16",
+        "EF": "126",
+        "EH": "0",
+        "Defesa": "P1",
+        "Ataques": "Punhos",
+        "Organização": "Não se Aplica",
+        "Habitat": "Qualquer um",
+        "Peso e altura": "2342 kg / 2 a 3 m",
+        "Atributos": "INT(i), AUR(1), CAR(-1), FOR(8), FIS(6), AGI(1), PER(1)"
+      },
+      "paginas": [108]
+    },
+    {
+      "nome": "Golem de Gelo",
+      "tipo": "criatura",
+      "aliases": ["Golens de Gelo"],
+      "resumo": "Guerreiro armado esculpido em bloco de gelo branco-azulado, de 3 a 3,5 m, coberto de inscrições runicas; guarda fortalezas de arcanos em regiões glaciais. Anda por qualquer superfície gelada, inclusive paredes e tetos, e lança fragmentos de gelo.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Estágio": "11",
+        "EF": "79",
+        "EH": "0",
+        "Defesa": "P1",
+        "Ataques": "Punhos",
+        "Organização": "Não se Aplica",
+        "Habitat": "Qualquer área glacial (Geleira, terras selvagens, picos de neves eternas)",
+        "Pontos fortes": "Imune a gelo, mentais, ilusões e críticos; recupera 5 EF por rodada em cavernas ou solo gelado se ficar parado",
+        "Pontos fracos": "Fogo causa 25% a mais de dano; Desintegração 4 vezes a dificuldade",
+        "Magias e poderes especiais": "Fragmentos de Gelo: como Dardos de Gelo 3 com efeito duplicado, a cada 6 rodadas, custa 1 EF",
+        "Tesouro": "Criação exige componentes mágicos no valor de 8 m.o.",
+        "Peso e altura": "900 kg / 3 a 3,5 m",
+        "Atributos": "INT(i), AUR(1), CAR(-1), FOR(5), FIS(4), AGI(1), PER(1)"
+      },
+      "paginas": [109]
+    },
+    {
+      "nome": "Golem de Pedra",
+      "tipo": "criatura",
+      "aliases": ["Golens de Pedra"],
+      "resumo": "Enorme estátua de pedra humanoide de feições comuns, que emana magia forte. Recebe uma missão como as Estátuas Animadas e tem as mesmas imunidades.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Estágio": "11",
+        "EF": "85",
+        "EH": "0",
+        "Defesa": "P1",
+        "Ataques": "Punhos",
+        "Organização": "Não se Aplica",
+        "Habitat": "Qualquer um",
+        "Peso e altura": "1049 kg / 2 a 3 m",
+        "Atributos": "INT(i), AUR(1), CAR(-1), FOR(5), FIS(5), AGI(1), PER(1)"
+      },
+      "paginas": [110]
+    },
+    {
+      "nome": "Homúnculo",
+      "tipo": "criatura",
+      "aliases": ["Homúnculos"],
+      "resumo": "Homenzinho de 0,5 a 0,7 m, deformado, com asas de morcego, garras e cauda de serpente, ligado telepaticamente ao místico que o evocou. Tem inteligência humana e autonomia, mas obedece ao mestre com lealdade, age sorrateiramente e evita combates. Morre em até um dia se se afastar mais de 5 km do criador.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Estágio": "3",
+        "EF": "7",
+        "EH": "36",
+        "Defesa": "P2",
+        "Ataques": ["Garras", "Mordida"],
+        "Organização": "Solitário",
+        "Habitat": "Variável",
+        "Pontos fortes": "Imune a encantos mentais que não venham do seu místico; o místico pode usar os sentidos dele",
+        "Pontos fracos": "Voa com no máximo 5 kg, carrega 10 kg e ergue 15 kg; morre se ficar a mais de 5 km do criador; sua morte dá ao místico -2 níveis de dificuldade por 3 rodadas",
+        "Habilidades": "Ações Furtivas(5), Acrobacias(5), Corrida(3), Destravar Fechaduras(5), Escalar Superfícies(3), Escapar(5), Escrita(4), Furtar Objetos(5), Línguas(4), Misticismo(4), Sensitividade(4), Usar os Sentidos(4)",
+        "Magias e poderes especiais": "Permanência (1); Desintegração (2); Sono (3); Invisibilidade (4); Mutação (5); Escudo Místico (6); Transporte Dimensional (7). Ascensão: permite ao místico evocar uma magia ou poder com dois níveis a mais, uma vez por dia.",
+        "Peso e altura": "8 kg / 0,5 a 0,7 m",
+        "Atributos": "INT(1), AUR(1), CAR(0), FOR(0), FIS(0), AGI(2), PER(1)",
+        "Velocidade": "10 andando, 35 voando"
+      },
+      "paginas": [111]
+    },
+    {
+      "nome": "Monstro de Argila",
+      "tipo": "criatura",
+      "aliases": ["Monstros de Argila", "Construto de Argila", "Construtos de Argila"],
+      "resumo": "Resto deformado dos antigos Construtos de Argila, criados por um mago brilhante para serem versáteis e modificarem o corpo. Presos numa ruína com um cristal estranho, fundiram-se num corpo longo de centopeia com centenas de patas farpadas, asas deformadas e torso humanoide com fragmentos de cristal. Vasculha ruínas atrás de armas mágicas e, ao ter a EH zerada, vira fluido e foge, consumindo o item mágico.",
+      "campos": {
+        "Categoria": "Criaturas Construídas",
+        "Estágio": "15",
+        "EF": "80",
+        "EH": "255",
+        "Defesa": "M3",
+        "Ataques": ["Desarmado", "Patas Farpadas"],
+        "Comportamento": "Solitário; com EH zero, fluidifica-se (restaura metade da EH e efeitos de críticos), volta sólido após 1 hora e persegue por 1 dia a última pessoa que o feriu. Sem arma mágica, não pode fluidificar.",
+        "Organização": "Solitário",
+        "Habitat": "Masmorras",
+        "Pontos fortes": "Pele como a do Golem de Argila; Resistência à Dor(20)",
+        "Habilidades": "Ataques múltiplos(2), Luta às Cegas(16), Resistência à Dor(20)",
+        "Peso e altura": "900 kg / 5 m de altura / 3 m de comprimento",
+        "Atributos": "INT(-2), AUR(1), CAR(0), FOR(5), FIS(5), AGI(2), PER(1)",
+        "Velocidade": "30 andando; voando (valor ilegível)",
+        "Variantes": "Formas originais: montaria de centopeia, alada (mensageira), humanoide (serviçal), quadrúpede (proteção) e rastro fluido (espionagem e assassinato)"
+      },
+      "paginas": [112]
+    },
+    {"nome": "Elfo Sombrio", "tipo": "raca", "aliases": ["Elfos Sombrios", "elfos sombrios"], "resumo": "Raça de elfos de comportamento sociopata que habita o Reino Sombrio e cria os golens Eetam com Karma infernal.", "paginas": [99]},
+    {"nome": "Reino Sombrio", "tipo": "reino", "resumo": "Reino dos elfos sombrios, guardado por florestas e vales vigiados por Eetam-Anarom e por portões guardados por Eetam-Basam.", "paginas": [99]},
+    {"nome": "Zeiram", "tipo": "povo", "aliases": ["elfos Zeiram"], "resumo": "Elfos sombrios que conhecem a palavra secreta que desliga os Eetam.", "paginas": [99]},
+    {"nome": "Raijim", "tipo": "povo", "aliases": ["elfos Raijim"], "resumo": "Elfos sombrios que conhecem a palavra secreta que desliga os Eetam.", "paginas": [99]},
+    {"nome": "Sekbet", "tipo": "povo", "aliases": ["Sekbets", "guerreiros sekbets"], "resumo": "Guerreiros de fidelidade comprovada aos elfos sombrios, a quem é revelada a palavra secreta dos Eetam.", "paginas": [99]},
+    {"nome": "Orco", "tipo": "raca", "aliases": ["Orcos"], "resumo": "Raça cujos guerreiros fiéis aos elfos sombrios recebem a palavra secreta dos Eetam.", "paginas": [99]},
+    {"nome": "Místico", "tipo": "profissao", "aliases": ["místico"], "resumo": "Profissão cujo praticante pode evocar um Homúnculo e controlá-lo mentalmente.", "paginas": [111]},
+    {"nome": "Alquimista", "tipo": "profissao", "aliases": ["Alquimistas"], "resumo": "Profissão cujos praticantes criam Estátuas Animadas e golens.", "paginas": [104]},
+    {"nome": "Império", "tipo": "reino", "resumo": "Região onde ainda vivem quase todos os magos que conhecem a magia de criação das esfinges.", "paginas": [101]}
+  ],
+  "relacoes": [
+    {"de": "Árvore Animada", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Eetam", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Esfinge", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Estátua Animada", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Gárgula", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Golem de Areia", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Golem de Argila", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Golem de Coral", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Golem de Ferro", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Golem de Gelo", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Golem de Pedra", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Homúnculo", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Monstro de Argila", "para": "Criaturas Construídas", "tipo": "tipo_de"},
+    {"de": "Eetam", "para": "Elfo Sombrio", "tipo": "serve_a"},
+    {"de": "Elfo Sombrio", "para": "Eetam", "tipo": "criou"},
+    {"de": "Eetam", "para": "Reino Sombrio", "tipo": "habita"},
+    {"de": "Reino Sombrio", "para": "Elfo Sombrio", "tipo": "relacionado_a"},
+    {"de": "Zeiram", "para": "Elfo Sombrio", "tipo": "membro_de"},
+    {"de": "Raijim", "para": "Elfo Sombrio", "tipo": "membro_de"},
+    {"de": "Sekbet", "para": "Elfo Sombrio", "tipo": "serve_a"},
+    {"de": "Orco", "para": "Elfo Sombrio", "tipo": "serve_a"},
+    {"de": "Homúnculo", "para": "Místico", "tipo": "serve_a"},
+    {"de": "Alquimista", "para": "Estátua Animada", "tipo": "criou"},
+    {"de": "Alquimista", "para": "Golem de Ferro", "tipo": "criou"},
+    {"de": "Esfinge", "para": "Império", "tipo": "relacionado_a"},
+    {"de": "Golem de Gelo", "para": "Geleiras", "tipo": "habita"},
+    {"de": "Monstro de Argila", "para": "Golem de Argila", "tipo": "relacionado_a"},
+    {"de": "Golem de Ferro", "para": "Estátua Animada", "tipo": "relacionado_a"},
+    {"de": "Golem de Pedra", "para": "Estátua Animada", "tipo": "relacionado_a"},
+    {"de": "Eetam", "para": "Golem de Ferro", "tipo": "relacionado_a"}
+  ]
+}

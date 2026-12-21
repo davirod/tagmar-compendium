@@ -1,0 +1,765 @@
+{
+ "livro": "077",
+ "paginas": [
+  128,
+  140
+ ],
+ "entidades": [
+  {
+   "nome": "Escolta",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "O combatente escolhe até dois protegidos, que não podem se afastar mais de 2 metros dele (se se afastarem, os efeitos cessam e voltam se reaproximarem). Enquanto vigente, ele pode atacar, mas só usar técnicas defensivas; a defesa dos protegidos recebe bônus quando atacados, e o combatente pode se pôr à frente de um protegido e receber o ataque no lugar dele.",
+   "campos": {
+    "Duração": "1 combate",
+    "Mecânica": "Efeito de Nível",
+    "Restrição": "Ver texto",
+    "Valores": "Nível 1: protegidos +1 na defesa. Nível 3: +2. Nível 5: +3. Nível 7: +4. Nível 9: +5."
+   },
+   "paginas": [
+    128
+   ]
+  },
+  {
+   "nome": "Esquiva",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Posição extremamente defensiva: rola-se no início da rodada e o usuário soma a FA da técnica às colunas de defesa contra um número máximo de atacantes dado pela cor obtida. Em uso, impede sofrer Críticos (viram um ataque de dano máximo); em fuga, impede que os oponentes usem Ataque Oportuno. Qualquer condição que remova o bônus de defesa ativa impede o uso.",
+   "campos": {
+    "Atributo": "Agilidade",
+    "Duração": "Uma rodada",
+    "Mecânica": "Rolamento de Dados",
+    "Restrição": "Técnica de Defesa",
+    "Valores": "Verde: sem bônus. Branco: só contra o primeiro ataque. Amarelo: até 2 ataques. Laranja: até 6. Vermelho: até 10. Azul: como vermelho e ainda pode atacar com 25% de penalidade no dano. Cinza: como azul e vale contra todos os ataques da rodada."
+   },
+   "paginas": [
+    128
+   ]
+  },
+  {
+   "nome": "Estilhaçar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Cria fissuras em armas, armaduras, elmos e escudos para inutilizá-los (sem dano, absorção ou defesa) até serem reparados. Faz-se o ataque normal e, pela cor, cada efeito danifica um percentual do equipamento; ao chegar a 100% está danificado. Equipamentos mágicos só com 200%. O jogador não escolhe: primeiro o escudo, depois elmo e armadura (o Mestre sorteia), por último as armas. Armas e absorções naturais de criaturas não são afetadas. O dano ao oponente é resolvido normalmente.",
+   "campos": {
+    "Duração": "1 ataque",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: azul causa 25% no equipamento. Nível 2: vermelho e azul, 25%. Nível 4: laranja 25%; vermelho e azul 50%. Nível 6: amarelo e laranja 25%; vermelho e azul 50%. Nível 8: amarelo 25%; laranja e vermelho 50%; azul 75%. Nível 10: amarelo, laranja e vermelho 50%; azul 75%. Verde causa 25% na própria arma; branco, nada; cinza danifica automaticamente o equipamento escolhido."
+   },
+   "paginas": [
+    129
+   ]
+  },
+  {
+   "nome": "Expectativa",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Aprimora Contra-ataque: permite rolar o Contra-ataque contra vítimas ao alcance corpo a corpo mesmo que não ataquem o usuário, e interromper qualquer ação ofensiva ao alcance, inclusive magias de ataque indireto. Contra magia direta ou de evocação prolongada (uma rodada ou mais) o ataque é automático, e a interrupção segue a técnica Concentração.",
+   "campos": {
+    "Duração": "1 rodada",
+    "Mecânica": "Aprimoramento",
+    "Pré-requisito": "Contra-ataque"
+   },
+   "paginas": [
+    129
+   ]
+  },
+  {
+   "nome": "Explorar Fraqueza",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Melhora as chances contra um inimigo observado por alguns segundos. Só pode ser ativada a partir da segunda rodada em que usuário e inimigo escolhido estão no mesmo combate, com o inimigo tendo agido na rodada anterior. Só se explora um inimigo por vez; trocar de alvo perde os bônus anteriores. Companheiros não aproveitam a fraqueza. Enquanto ativa, ataque do alvo que erre ou não cause dano permite Ataque Oportuno na rodada seguinte.",
+   "campos": {
+    "Duração": "1 combate",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: +1 coluna de ataque. Nível 3: +3 colunas. Nível 5: +3 colunas e +2 de defesa contra o inimigo. Nível 7: +5 colunas e +2 de defesa. Nível 9: +5 colunas, +2 de defesa e pode usar a EH para absorver até metade do dano de um Crítico do inimigo, se tiver EH suficiente."
+   },
+   "paginas": [
+    130
+   ]
+  },
+  {
+   "nome": "Flechadas Múltiplas",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Aprimora Disparo Rápido: se o segundo disparo acertar, permite um terceiro com 2 níveis a menos no resultado. As flechas podem ir a um alvo ou a dois alvos à frente que não formem ângulo superior a 30º com o disparo.",
+   "campos": {
+    "Duração": "1 ataque",
+    "Mecânica": "Aprimoramento",
+    "Pré-requisito": "Disparo Rápido",
+    "Restrição": "Imperícia"
+   },
+   "paginas": [
+    130
+   ]
+  },
+  {
+   "nome": "Força Interior",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Amplifica o potencial físico: bônus no dano de ataques corpo a corpo ou nas colunas de testes de Habilidade com Força ou Físico. Na rodada seguinte o usuário sofre penalidade em colunas em todos os testes da Tabela de Resolução (por 2 horas nas Habilidades) e fica incapaz de corrida curta enquanto durar.",
+   "campos": {
+    "Duração": "1 ataque",
+    "Mecânica": "Efeito de Nível",
+    "Restrição": "Limite de um uso a cada 2 rodadas",
+    "Valores": "Nível 1: +4 dano, -1 colunas. Nível 2: +6, -1. Nível 4: +8, -2. Nível 6: +10, -3. Nível 8: +12, -4. Nível 10: +14, -5."
+   },
+   "paginas": [
+    130,
+    131
+   ]
+  },
+  {
+   "nome": "Fúria",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Entra em frenesi, ignorando emoções e buscando só matar. O jogador anuncia no início da rodada e, após breve pausa, perde a rolagem de iniciativa (age por último). O nível define contra quem se pode entrar em fúria. Benefícios: imunidade a medo, covardia e dor (inclusive mágicos), +3 colunas de ataque, continua lutando até -10 de EF e só então desmaia. Ao derrotar os alvos, precisa de teste Amarelo (Fácil) no total da técnica para sair do frenesi; se falhar, ataca qualquer um e repete o teste na rodada seguinte. Em fúria é obrigado a atacar toda rodada e não pode fugir.",
+   "campos": {
+    "Duração": "1 Combate",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: contra inimigos pessoais odiados. Nível 2: em batalha contra inimigos declarados (soldados de reino inimigo, clãs rivais, orcos). Nível 4: em batalha contra neutros ou desconhecidos (gladiadores, animais selvagens, assassinos calados) e fora de combate contra pessoas odiadas. Nível 6: fora de combate contra um completo desconhecido. Nível 8: contra pessoa querida (parentes, amigos, amantes). Nível 10: em qualquer situação."
+   },
+   "paginas": [
+    131
+   ]
+  },
+  {
+   "nome": "Golpe Duplo",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Rola dois ataques normalmente e reduz 2 níveis do segundo resultado. Só com armas corpo a corpo do Tipo Pesado usadas com as duas mãos.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Bônus Especial",
+    "Restrição": "Imperícia"
+   },
+   "paginas": [
+    131
+   ]
+  },
+  {
+   "nome": "Golpe Giratório",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Movimento horizontal circular para atacar múltiplos oponentes em corpo a corpo que cerquem o combatente (não se acertam mais de 2 em linha). Para cada oponente extra é preciso ter acertado o anterior.",
+   "campos": {
+    "Duração": "Um ataque",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: até 1 oponente extra. Nível 3: até 2. Nível 5: até 3. Nível 7: até 4. Nível 9: até 5."
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Golpe Letal",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Aprimora Dano Agravado, usado em conjunto: ao causar dano na EH, todo o dano que superar a EH atual do adversário é aplicado na EF. Só com armas corpo a corpo.",
+   "campos": {
+    "Duração": "Um ataque",
+    "Mecânica": "Aprimoramento",
+    "Pré-requisito": "Dano Agravado"
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Heroísmo",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "No início da rodada o jogador anuncia a técnica; ao final, se o combatente não atacou, não sofreu dano na EF nem 100% na EH e não se moveu mais que metade da velocidade, recupera EH perdida conforme o nível. EH perdida antes do combate não se recupera.",
+   "campos": {
+    "Duração": "1 uso por combate",
+    "Mecânica": "Efeito de Nível",
+    "Restrição": "Não pode atacar, receber dano na EF ou 100% de dano na EH, nem se mover mais que metade da velocidade",
+    "Valores": "Nível 1: recupera 10 EH perdida. Nível 2: 20. Nível 4: 30. Nível 6: 40. Nível 8: 50. Nível 10: 60."
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Imprevisibilidade",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Movimentos inconstantes dão vantagem contra os inimigos em fuga ou em combate; usada no início da rodada, adiciona pontos à Defesa Ativa.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: +2 na Defesa Ativa em fuga. Nível 2: +2 em combate ou fuga. Nível 4: +3 em fuga, +2 em combate. Nível 6: +3 em combate ou fuga. Nível 8: +4 em fuga, +3 em combate. Nível 10: +4 em combate ou fuga."
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Inibir Ataques",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Aprimora Contra-ataque: se o oponente tem múltiplos ataques na rodada e o primeiro é anulado pelo Contra-ataque, seus ataques seguintes são inibidos. Só inibe corpo a corpo e só os ataques múltiplos de um único oponente na mesma rodada.",
+   "campos": {
+    "Duração": "Um ataque",
+    "Mecânica": "Aprimoramento",
+    "Pré-requisito": "Contra-ataque",
+    "Restrição": "Só inibe ataques corpo a corpo"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Intimidar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "O guerreiro intimida os oponentes com palavras de agressão e desafio. Cada adversário que entra em corpo a corpo com ele faz Teste de Resistência (moral contra a FA); se falhar, perde EH igual à FA, fica receoso e com -4 de iniciativa durante o combate; se resistir, fica imune até o fim do combate. Não conta como ação, mas impede outra técnica na mesma rodada. Não vale contra oponentes sem mente ou imunes a medo ou covardia, nem contra personagens de jogadores (que não fazem teste de moral).",
+   "campos": {
+    "Atributo": "Carisma",
+    "Duração": "1 Combate",
+    "Mecânica": "Bônus de FA",
+    "Teste de resistência": "Moral do oponente contra FA da técnica"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Leitura da Batalha",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Permite antever o que os adversários farão e anular técnicas de combate corpo a corpo de oponentes que atacam diretamente o usuário. A cada início de rodada o jogador escolhe os alvos conforme o nível; só anula técnicas de nível igual ou menor ao desta e já usadas pelo oponente no combate.",
+   "campos": {
+    "Duração": "Variável",
+    "Mecânica": "Efeito de Nível",
+    "Restrição": "Só anula técnicas de nível igual ou menor e que o oponente já tenha usado no combate atual",
+    "Valores": "Nível 1: 1 rodada, anula uma técnica de 1 oponente. Nível 2: 1 rodada, 2 oponentes. Nível 4: 2 rodadas, 2 oponentes. Nível 6: 3 rodadas, 2 oponentes. Nível 8: 3 rodadas, 3 oponentes. Nível 10: 4 rodadas, 3 oponentes."
+   },
+   "paginas": [
+    133,
+    134
+   ]
+  },
+  {
+   "nome": "Luta às Cegas",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Permite lutar na escuridão ou contra inimigos invisíveis: a penalidade do combate às cegas é reduzida pela FA da técnica, até zerar. Não dá visão no escuro nem bônus em Habilidades ou testes que exijam visão.",
+   "campos": {
+    "Atributo": "Percepção",
+    "Duração": "Um combate",
+    "Mecânica": "Bônus de FA",
+    "Situações": "Escuridão Parcial, Escuridão Total e Inimigo Invisível."
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Mira",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Soma a FA da técnica às colunas de ataque do próximo disparo, de duas formas: Alvo Fixo (perde uma rodada mirando num alvo parado, como sentinela ou objeto) ou Alvo em Movimento (depois de disparar contra o alvo, prevê seu padrão de movimento na rodada seguinte). Mudar de alvo exige repetir o processo.",
+   "campos": {
+    "Atributo": "Percepção",
+    "Duração": "1 ataque",
+    "Mecânica": "Bônus de FA"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Posicionamento",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Usa a posição para impedir que múltiplos oponentes ataquem ao mesmo tempo. Anuncia-se no início da rodada; não se impedem todos os oponentes (ao menos um ataca normalmente) e os impedidos não podem ser atacados pelo combatente na rodada.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: impede 1 adversário corpo a corpo. Nível 2: 1 corpo a corpo ou à distância. Nível 4: 2 corpo a corpo ou 1 à distância. Nível 6: 2 corpo a corpo ou à distância. Nível 8: 3 corpo a corpo ou 2 à distância. Nível 10: 3 corpo a corpo ou à distância."
+   },
+   "paginas": [
+    135
+   ]
+  },
+  {
+   "nome": "Postura Defensiva",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Depois de ativada, todos os ataques físicos e mágicos indiretos contra o usuário sofrem 25% de penalidade no dano. Se um oponente tirar Falha crítica ao atacá-lo, o usuário pode forçar o efeito «Você se atrapalha e sofre 25% de dano em si mesmo».",
+   "campos": {
+    "Duração": "1 combate",
+    "Mecânica": "Bônus especiais",
+    "Restrição": "Imperícia"
+   },
+   "paginas": [
+    135
+   ]
+  },
+  {
+   "nome": "Postura Ofensiva",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Postura agressiva e arriscada anunciada no início da rodada: rolagens 19 contam como 20 (cinza, Crítico) e todo golpe que acerta recebe +25% de dano; em contrapartida, os ataques sofridos na rodada (inclusive magias de dano indireto) fazem 25% a mais de dano.",
+   "campos": {
+    "Duração": "1 rodada",
+    "Mecânica": "Bônus especiais",
+    "Restrição": "Imperícia"
+   },
+   "paginas": [
+    135
+   ]
+  },
+  {
+   "nome": "Pressionar o Oponente",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "O combatente segura adversários impedindo-os de avançar, força-os a recuar, bloqueia algumas técnicas e pode forçá-los a cometer falhas. Só em corpo a corpo.",
+   "campos": {
+    "Atributo": "Força",
+    "Duração": "Um ataque",
+    "Mecânica": "Efeito de Nível",
+    "Teste de resistência": "FA da técnica contra RF do oponente",
+    "Restrição": "Só em combates corpo a corpo",
+    "Valores": "Nível 1: impede o avanço de 1 oponente, que recua 2 m se falhar no teste. Nível 3: 2 oponentes; se um dos dois falhar os dois recuam 2 m; técnicas com mais de 1 ataque por rodada ficam bloqueadas. Nível 5: 3 oponentes; também ficam bloqueadas técnicas que deem bônus na coluna de ataque. Nível 7: como o anterior; se um falhar, rola-se uma Falha Crítica na coluna igual à FA, só para o primeiro que falhar. Nível 9: igual, mas a Falha Crítica afeta todos que falharem."
+   },
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "nome": "Provocar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Atrai a atenção de adversários a até 20 m: as vítimas que falharem no teste só se concentram no provocador e se sentem compelidas a atacá-lo até o fim da duração. Não funciona contra personagens de jogadores, que não fazem teste de moral.",
+   "campos": {
+    "Atributo": "Carisma",
+    "Duração": "Variável",
+    "Mecânica": "Efeito de Nível",
+    "Teste de resistência": "FA da técnica contra FD igual à moral do adversário",
+    "Restrição": "Um uso por combate, alcance 20 m, não vale contra personagens de jogadores",
+    "Valores": "Nível 1: 1 adversário por 2 rodadas. Nível 3: até 2 por 4 rodadas. Nível 5: até 3 por 6. Nível 7: até 4 por 8, sendo que um perde a concentração e fica uma rodada sem ação. Nível 9: até 5 por 10, sendo que dois ficam uma rodada sem ação."
+   },
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "nome": "Pugilato",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Usa o Grupo Combate Desarmado com mais eficiência, com bônus por nível. Não funciona contra defesa Pesada.",
+   "campos": {
+    "Atributo": "Agilidade",
+    "Duração": "1 rodada",
+    "Mecânica": "Efeito de Nível",
+    "Teste de resistência": "FA da técnica contra RF do adversário",
+    "Restrição": "Imperícia; não vale contra oponentes com defesa Pesada",
+    "Valores": "Nível 1: um golpe com 25% a mais de dano. Nível 3: dois golpes. Nível 5: dois golpes, o segundo com +25%. Nível 7: dois golpes com +25% cada; se o oponente falhar no teste de RF fica uma rodada sem atacar. Nível 9: três golpes, dois com +25%; se falhar no teste de RF, fica duas rodadas sem atacar."
+   },
+   "paginas": [
+    137
+   ]
+  },
+  {
+   "nome": "Remover Debilitações",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Ignora parte das penalidades de movimento por diversas condições, permitindo ser mais rápido em combate.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: -1 na penalidade de VB por visão. Nível 3: -1 por visão e/ou -1 por carga. Nível 5: também -1 por terreno. Nível 7: -2 por visão, -1 por carga e/ou -1 por terreno. Nível 9: -2 por visão, -2 por carga e/ou -1 por terreno; reduz em 1 uma penalidade especial."
+   },
+   "paginas": [
+    137
+   ]
+  },
+  {
+   "nome": "Resguardar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de defesa: o combatente anuncia os protegidos e não ataca na rodada. Quando alguém tenta atacar um protegido, ele faz um ataque para atrapalhar (antes do rolamento): não causa dano real, mas o dano que o agressor faria no protegido é subtraído do dano que ele faria contra o agressor. O nível define quantos ataques reduz e quantos protegidos.",
+   "campos": {
+    "Duração": "Uma Rodada",
+    "Mecânica": "Efeito de Nível",
+    "Restrição": "Técnica de Defesa",
+    "Valores": "Nível 1: atrapalha 1 ataque, 1 protegido. Nível 3: 2 ataques, 1 protegido. Nível 5: 2 ataques, 2 protegidos. Nível 7: 3 ataques, 2 protegidos. Nível 9: 3 ataques, 3 protegidos."
+   },
+   "paginas": [
+    137,
+    138
+   ]
+  },
+  {
+   "nome": "Resistência à Dor",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Permite continuar alerta e combatendo com EF abaixo de 0 pelo calor da batalha. A EF mínima suportada é -FA da técnica (FA 6, até EF -6). Abaixo disso aplicam-se os efeitos normais de EF negativa. Os efeitos da EF negativa surgem quando o combate termina e o combatente «esfria». Anuncia-se no início da rodada e dura até o fim do combate.",
+   "campos": {
+    "Atributo": "Físico",
+    "Duração": "Um combate",
+    "Mecânica": "Bônus de FA",
+    "Restrição": "Limite de um uso por combate"
+   },
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Resistência Extrema",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Quando o personagem falha num teste de Resistência à Magia com efeito nocivo, pode sacrificar parte da EF para que a magia não o afete, sofrendo dano igual a um terço da EF máxima, aplicado sobre a EF atual (pode levar abaixo de zero).",
+   "campos": {
+    "Atributo": "Aura",
+    "Duração": "Um combate",
+    "Mecânica": "Bônus de FA",
+    "Restrição": "Limite de 1 uso por dia; a FA da técnica deve ser maior ou igual à FA da magia"
+   },
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Retalhar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Aprimora Golpe Duplo: dois golpes ferozes simultâneos, sem redução do percentual de dano, com uma única rolagem (na prática dobra o dano), mas a defesa do usuário cai 5. Se o ataque for erro (branco), os oponentes podem usar Ataque Oportuno no próximo ataque. Só em corpo a corpo, com as duas mãos e armas do Grupo Pesado.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Aprimoramento",
+    "Pré-requisito": "Golpe Duplo",
+    "Restrição": "Imperícia; só corpo a corpo, duas mãos, armas do Grupo Pesado"
+   },
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Ricochetear",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Permite ao arqueiro acertar alvos encobertos, mas cuja posição aproximada conheça, ricocheteando flechas em superfícies a até 3 metros do alvo. Os ataques recebem 2 níveis a menos de dano. O Mestre julga se é possível.",
+   "campos": {
+    "Duração": "1 ataque",
+    "Mecânica": "Bônus Especiais",
+    "Restrição": "Imperícia"
+   },
+   "paginas": [
+    139
+   ]
+  },
+  {
+   "nome": "Sangramento",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Toda vez que causa dano à EF, aplica um sangramento: 1 de dano por rodada na EF sem contar a Absorção, com duração conforme o nível. Um novo sangramento durante outro aumenta o dano em +1 por rodada e reinicia a duração.",
+   "campos": {
+    "Duração": "Variável",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: 1 rodada. Nível 3: 2 rodadas. Nível 5: 3. Nível 7: 4. Nível 9: 5."
+   },
+   "paginas": [
+    139
+   ]
+  },
+  {
+   "nome": "Segundo Fôlego",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Breve pausa que recupera parte da EH perdida na rodada passada (nunca acima da EH máxima); faz o usuário perder a iniciativa (age por último). Não vale com EF danificada, EH zerada ou fora de combate. Pode ser usada com outras técnicas, desde que não recuperem EH.",
+   "campos": {
+    "Duração": "1 vez na rodada",
+    "Mecânica": "Efeito de Nível",
+    "Restrição": "Não pode ser usada com danos na EF, EH zerada ou fora de combate",
+    "Valores": "Nível 1: recupera 2 EH. Nível 3: 4. Nível 5: 6. Nível 7: 8. Nível 9: 10."
+   },
+   "paginas": [
+    139
+   ]
+  },
+  {
+   "nome": "Voz de Comando",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Antes da iniciativa, o combatente anuncia a técnica; o efeito do nível soma-se à iniciativa do grupo (máximo seis pessoas, contando o combatente). Não vale após ataque de surpresa.",
+   "campos": {
+    "Duração": "1 vez na rodada",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: +1 de iniciativa para o grupo. Nível 3: +2. Nível 5: +3. Nível 7: +4. Nível 9: +5."
+   },
+   "paginas": [
+    140
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Escolta",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Esquiva",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Esquiva",
+   "para": "Ataque Oportuno",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Estilhaçar",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Expectativa",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Expectativa",
+   "para": "Contra-ataque",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Expectativa",
+   "para": "Concentração",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Explorar Fraqueza",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Explorar Fraqueza",
+   "para": "Ataque Oportuno",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Flechadas Múltiplas",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Flechadas Múltiplas",
+   "para": "Disparo Rápido",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Força Interior",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Fúria",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Fúria",
+   "para": "Guerreiro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Golpe Duplo",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Golpe Giratório",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Golpe Letal",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Golpe Letal",
+   "para": "Dano Agravado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Heroísmo",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Heroísmo",
+   "para": "Energia Heroica",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Imprevisibilidade",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Inibir Ataques",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Inibir Ataques",
+   "para": "Contra-ataque",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Intimidar",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Intimidar",
+   "para": "Guerreiro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Leitura da Batalha",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Luta às Cegas",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Luta às Cegas",
+   "para": "Combate às Cegas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Mira",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Posicionamento",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Postura Defensiva",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Postura Ofensiva",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Pressionar o Oponente",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Provocar",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Pugilato",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Pugilato",
+   "para": "Combate Desarmado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Remover Debilitações",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Remover Debilitações",
+   "para": "Penalidades de Movimento",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Resguardar",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Resistência à Dor",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Resistência à Dor",
+   "para": "Energia Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Resistência Extrema",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Resistência Extrema",
+   "para": "Resistência à Magia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Retalhar",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Retalhar",
+   "para": "Golpe Duplo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Retalhar",
+   "para": "Ataque Oportuno",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ricochetear",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Sangramento",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Sangramento",
+   "para": "Energia Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Segundo Fôlego",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Segundo Fôlego",
+   "para": "Energia Heroica",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Voz de Comando",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Voz de Comando",
+   "para": "Iniciativa",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

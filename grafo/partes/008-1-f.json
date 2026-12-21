@@ -1,0 +1,1128 @@
+{
+ "livro": "008",
+ "paginas": [
+  55,
+  66
+ ],
+ "entidades": [
+  {
+   "nome": "Dantsem",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Dantsem",
+    "dantsenianos",
+    "Dantsemianos"
+   ],
+   "resumo": "Reino tropical do centro-leste de Tagmar, com vasto litoral e agricultura de trigo e cevada, fundado em 440 d.C. por Dante a partir de Léom. Em 1232 foi invadido por Verrogar; hoje, sob o rei Azuma Olives, resiste ao cerco verrogari com um exército recém-criado, mercenários e magia, e conta com a ajuda incerta de Âmiem. Perdeu acesso ao lago Denégrio e a faixa fértil onde se cria o rudião.",
+   "campos": {
+    "Capital": "Léom",
+    "Governo": "Monarquia com conselho de oito membros escolhidos pelo rei",
+    "Governante": "Rei Azuma Olives",
+    "Clima": "Tropical; verões secos e curtos, invernos frios e longos",
+    "Terreno": "Litoral extenso, planícies centrais, serras ao sul perto de Eredra, bosques espalhados, Montes Dourados",
+    "Raças": [
+     "Humanos (discreta maioria)",
+     "Meio-elfos",
+     "Pequeninos",
+     "Anões",
+     "Elfos"
+    ],
+    "Religião": [
+     "Maira",
+     "Sevides",
+     "Ganis (litoral)",
+     "Blator (militares)"
+    ],
+    "Economia": [
+     "Agricultura (sul e rio Aura)",
+     "Pesca e mergulho",
+     "Cobre dos Montes Dourados",
+     "Couro de rudião"
+    ],
+    "Perigos": [
+     "Guerra com Verrogar",
+     "Criaturas selvagens usadas como armas",
+     "Crimes por estrangeiros",
+     "Piratas de Porto Livre"
+    ],
+    "Magia": "Banalizada pela guerra; elfos relutam em ensiná-la",
+    "Exército": "Cerca de 11.000 homens, pelotões, companhias, Baterias Arcanas, Tropas Selvagens"
+   },
+   "paginas": [
+    56,
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "nome": "Léom",
+   "tipo": "cidade",
+   "aliases": [
+    "Leônio (vila)"
+   ],
+   "resumo": "Capital de Dantsem, fundada em 405 d.C. como a vila de Leônio na foz do rio Aura, e única cidade realmente grande do reino. O centro, com o Castelo da Bruma, fica a cerca de dez quilômetros do porto, que só perde em importância para o de Muli, em Conti. Resistiu a nove anos de cerco verrogari. Tem quatro grandes bibliotecas e o Forte do Recife, prisão oficial.",
+   "campos": {
+    "Reino": "Dantsem",
+    "Governante": "Rei Azuma Olives; prefeito Cedril Valtore",
+    "Conhecida por": [
+     "Grande porto",
+     "Castelo da Bruma",
+     "Sacra Escola de Guerra",
+     "Catedral de Maira"
+    ],
+    "Locais": [
+     "Castelo da Bruma",
+     "Praça do Enforcado",
+     "Forte do Recife",
+     "Biblioteca pública"
+    ],
+    "Rumores": "Segundo rumores, Verrogar pretende chegar a Léom e destronar Azuma."
+   },
+   "paginas": [
+    57,
+    62
+   ]
+  },
+  {
+   "nome": "Castelo da Bruma",
+   "tipo": "local",
+   "aliases": [
+    "Castelo das Brumas"
+   ],
+   "resumo": "Sede do governo de Dantsem em Léom, cercado das residências de nobres e grandes comerciantes. Sua biblioteca é também museu e galeria de arte, sob o curador Barão Felas Irlim.",
+   "campos": {
+    "Onde fica": "Centro de Léom",
+    "Função": "Sede do governo e biblioteca-museu"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Forte do Recife",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Prisão oficial de Dantsem, numa encosta íngreme perto do cais de Léom, com um alçapão nos fundos por onde prisioneiros são lançados aos recifes, trinta metros abaixo.",
+   "campos": {
+    "Onde fica": "Perto do cais principal de Léom",
+    "Função": "Prisão",
+    "Perigos": "Guardas cruéis"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Calinior",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade portuária do norte, bela, com praias límpidas, cais bem estruturado e plantações de árvores cujas sementes produzem tinta. Sob a Liga da Concha, que mantém milícia própria. Conquistada pela ofensiva verrogari; navios dantsenianos ficam ancorados perto.",
+   "campos": {
+    "Reino": "Dantsem",
+    "Governante": "Perizi Marcas",
+    "Conhecida por": [
+     "Praias",
+     "Porto do norte",
+     "Tinta vegetal"
+    ],
+    "Rumores": "Dizem que Perizi Marcas vende informações a Verrogar e abriga espiões verrogaris."
+   },
+   "paginas": [
+    62,
+    63,
+    64
+   ]
+  },
+  {
+   "nome": "Novini",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade agrícola no sul, perto das serras de Eredra, com grandes plantações de uva ao norte. O prefeito é o humano Irgum Foicero. Altos impostos causam revoltas. Nos bosques nasce, na primavera, uma flor azulada de cheiro de mel, procurada por magos para poções de levitação e telecinese.",
+   "campos": {
+    "Reino": "Dantsem",
+    "Governante": "Prefeito Irgum Foicero",
+    "Conhecida por": [
+     "Plantações de uva",
+     "Flor azulada rara"
+    ]
+   },
+   "paginas": [
+    63
+   ]
+  },
+  {
+   "nome": "Porteval",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Antigo entreposto fortificado a noroeste de Dantsem, perto de Verrogar e Treva, hoje ocupado por tropas. Attos II vê nela a chance de anexar mais território e se aproximar de Eredra.",
+   "campos": {
+    "Reino": "Dantsem",
+    "Conhecida por": "Fortificações e alfândega"
+   },
+   "paginas": [
+    63
+   ]
+  },
+  {
+   "nome": "Isalibel",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Única cidade de destaque do centro de Dantsem, grande produtora de cavalos e sede das principais forjas do reino, onde todo o metal é transformado em armas e armaduras. Meio-elfos criam cavalos e pôneis, e anões forjam; humanos são minoria.",
+   "campos": {
+    "Reino": "Dantsem",
+    "Conhecida por": [
+     "Cavalos",
+     "Forjas"
+    ]
+   },
+   "paginas": [
+    63
+   ]
+  },
+  {
+   "nome": "Rio Aura",
+   "tipo": "regiao",
+   "aliases": [
+    "rio Aura (aura de Ganis)"
+   ],
+   "resumo": "Rio de águas cristalinas e muitos peixes que Leônio batizou assim, por sua 'aura de Ganis', e em cuja foz fundou Léom. Margem de agricultura.",
+   "campos": {},
+   "paginas": [
+    56,
+    57
+   ]
+  },
+  {
+   "nome": "Montes Dourados",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Montes na Península do Mar de onde mineradores extraem cobre para utensílios, ligas e armas. Vilas e cidades crescem desordenadamente ao redor.",
+   "campos": {
+    "Terreno": "Montanhas",
+    "Habitantes": [
+     "Anões",
+     "Mineradores"
+    ]
+   },
+   "paginas": [
+    57,
+    58
+   ]
+  },
+  {
+   "nome": "Península do Mar",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Península em forma de 'bico' no mapa de Dantsem, onde ficam os Montes Dourados.",
+   "campos": {},
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Rudião",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Boi de pequeno porte, para o boi comum como o pônei para o cavalo, criado na faixa de terra hoje dominada por Verrogar. Seu couro, extremamente resistente e durável, é apreciado em toda Tagmar; a origem era mantida em segredo.",
+   "campos": {
+    "Categoria": "Animais",
+    "Habitat": "Faixa de terra entre Dantsem e Marana, hoje em Verrogar",
+    "Tesouro": "Couro valioso"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Perrita",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Bebida fermentada de arroz de alto teor alcoólico, segredo da família pequenina Cassir, vendida em odres de meio litro a duas moedas de ouro e apreciada por nobres.",
+   "campos": {
+    "Tipo": "Bebida",
+    "Onde está": "Dantsem; produzida pela família Cassir"
+   },
+   "paginas": [
+    60
+   ]
+  },
+  {
+   "nome": "Liga da Concha",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Associação dos comerciantes de Calinior sob Perizi Marcas, que mantém milícia própria e continua atividades à distância a partir de Léom.",
+   "campos": {
+    "Sede": "Calinior",
+    "Líder": "Perizi Marcas"
+   },
+   "paginas": [
+    62,
+    63
+   ]
+  },
+  {
+   "nome": "Sacra Escola de Guerra",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Maior escola de guerreiros de Dantsem, em Léom, reativada com a guerra e dirigida por Katrius Dejanim, sacerdote guerreiro de Blator.",
+   "campos": {
+    "Sede": "Léom",
+    "Líder": "Katrius Dejanim"
+   },
+   "paginas": [
+    59,
+    66
+   ]
+  },
+  {
+   "nome": "Ordem dos Três Poderes Naturais",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Ordem de Maira sediada numa catedral descomunal em Léom, ornada de joias e metais preciosos, chefiada pelo Sumo Sacerdote Eldem Eldinir.",
+   "campos": {
+    "Sede": "Léom",
+    "Líder": "Eldem Eldinir"
+   },
+   "paginas": [
+    61
+   ]
+  },
+  {
+   "nome": "Mão Acolhedora",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem Espiritual Mão Acolhedora"
+   ],
+   "resumo": "Ordem espiritual de Sevides cujos sacerdotes dirigem os templos do deus em Dantsem. A sede fica em Léom e o grão-mestre é Lidjnir Alpini.",
+   "campos": {
+    "Sede": "Léom",
+    "Líder": "Lidjnir Alpini"
+   },
+   "paginas": [
+    61
+   ]
+  },
+  {
+   "nome": "Conselho de Dantsem",
+   "tipo": "organizacao",
+   "aliases": [
+    "conselho de oito"
+   ],
+   "resumo": "Conselho de oito membros escolhidos pelo rei de Dantsem por conveniência, sem cargos vitalícios, que prestam contas só ao rei, que pode criar ou extinguir funções. Antes da guerra eram sete.",
+   "campos": {
+    "Sede": "Léom",
+    "Membros": [
+     "Alvari de Arnom",
+     "Barão Felas Irlim",
+     "Cedril Valtore",
+     "Aliel Miliaie",
+     "Visconde Dumberor Alto",
+     "Eldem Eldinir",
+     "Frido Alester",
+     "Kolich Dejanim"
+    ]
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Baterias Arcanas",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Unidades de quinze a vinte magos e rastreadores comandadas por um Mestre Capitão, formadas com o recrutamento de místicos iniciantes (existência apenas boatada).",
+   "campos": {
+    "Membros": "15 a 20 magos e rastreadores"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Tropas Selvagens",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Unidades do exército de Dantsem compostas por bestas capturadas e dominadas e por guerreiros bárbaros comandados por chefes tribais, desconfiados das Baterias Arcanas e pouco confiáveis.",
+   "campos": {
+    "Membros": "Bestas e bárbaros do sul"
+   },
+   "paginas": [
+    58,
+    59,
+    61
+   ]
+  },
+  {
+   "nome": "Cerco de Léom",
+   "tipo": "evento",
+   "aliases": [
+    "invasão de 1232"
+   ],
+   "resumo": "Em 1232 Verrogar invadiu Dantsem com dois exércitos, um ao norte e outro vindo por Eredra; tomou quase todo o reino, mas a capital resistiu a nove anos de cerco, até a rendição de 1241. Dantsem foi anexado como província e sofreu perseguição aos sacerdotes de Maira, Sevides e Ganis. Em 1290, com os demonistas no controle, os cultos foram banidos.",
+   "campos": {
+    "Quando": "1232-1241 d.C.",
+    "Onde": "Léom e Dantsem",
+    "Consequências": "Dantsem vira província de Verrogar; os Bankdis abandonam o reino em 1406"
+   },
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Azuma Olives",
+   "tipo": "personagem",
+   "aliases": [
+    "Rei Azuma",
+    "Zeanu Azuma",
+    "Azuma Olives I",
+    "O Rei da Esperança"
+   ],
+   "resumo": "Rei humano de 35 anos de Dantsem, criado entre elfos e humanos, sensato e justo; os elfos o chamam de 'Zeanu' (rei da esperança). Casado com a meia-elfa Mirna Tarama, sem herdeiros. Resiste a Verrogar e deposita esperança em Âmiem.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Rei de Dantsem",
+    "Onde está": "Léom",
+    "Segredo": "Uma comitiva de nobres de Âmiem, enviada pela rainha Enora, ofereceu-lhe ajuda mágica; Verrogar planeja eliminá-lo."
+   },
+   "paginas": [
+    58,
+    65
+   ]
+  },
+  {
+   "nome": "Mirna Tarama",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Meia-elfa de beleza e simpatia cativantes, esposa do rei Azuma.",
+   "campos": {
+    "Raça": "Meio-elfa",
+    "Cargo": "Rainha de Dantsem"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Kolich Dejanim",
+   "tipo": "personagem",
+   "aliases": [
+    "Kolichi Dejanim",
+    "Kolich",
+    "Kolich Dejanim, O Bravo"
+   ],
+   "resumo": "General máximo e conselheiro de guerra de Dantsem, de 39 anos, guerreiro excepcional de família militar, antes capitão. Mais novo conselheiro e hoje o mais importante; seu bravo desafio inspira as tropas. Irmão de Katrius.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "General dos exércitos e conselheiro da guerra",
+    "Onde está": "Léom"
+   },
+   "paginas": [
+    65,
+    58
+   ]
+  },
+  {
+   "nome": "Katrius Dejanim",
+   "tipo": "personagem",
+   "aliases": [
+    "Katrius Dejanim, O Senhor da Guerra"
+   ],
+   "resumo": "Irmão de Kolich, sacerdote guerreiro de Blator abençoado com milagres e líder da Sacra Escola de Guerra, que prepara guerreiros com urgência.",
+   "campos": {
+    "Profissão": "Sacerdote de Blator",
+    "Cargo": "Líder da Sacra Escola de Guerra",
+    "Onde está": "Léom"
+   },
+   "paginas": [
+    66,
+    59
+   ]
+  },
+  {
+   "nome": "Frido Alester",
+   "tipo": "personagem",
+   "aliases": [
+    "Frido Alester, O Tritão"
+   ],
+   "resumo": "Capitão da marinha real, humano de 40 anos, comerciante e lenda viva da marujada, conhecido por vencer piratas de Porto Livre. Conselheiro. Dizem ser um dos escolhidos de Ganis.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Capitão da marinha real; conselheiro"
+   },
+   "paginas": [
+    66,
+    58
+   ]
+  },
+  {
+   "nome": "Eldem Eldinir",
+   "tipo": "personagem",
+   "aliases": [
+    "Eldem Eldinir, O ponderado"
+   ],
+   "resumo": "Sumo Sacerdote de Maira e conselheiro religioso do rei, de 53 anos, que procura trazer calma ao rei. Amigo de Lidjnir Alpini.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Sumo Sacerdote de Maira; conselheiro religioso",
+    "Onde está": "Léom"
+   },
+   "paginas": [
+    66,
+    58,
+    61
+   ]
+  },
+  {
+   "nome": "Lidjnir Alpini",
+   "tipo": "personagem",
+   "aliases": [
+    "Lidjinir Alpini",
+    "Lidjinir",
+    "Lidjnir"
+   ],
+   "resumo": "Grão-mestre da Mão Acolhedora, sacerdote de Sevides e elfo florestal de cerca de duzentos anos, adorado pela população. Recusa convites do rei para ser conselheiro, preferindo ficar junto aos necessitados.",
+   "campos": {
+    "Raça": "Elfo florestal",
+    "Cargo": "Grão-mestre da Mão Acolhedora",
+    "Onde está": "Léom"
+   },
+   "paginas": [
+    61,
+    66
+   ]
+  },
+  {
+   "nome": "Alvari de Arnom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Conselheiro de Dantsem, meio-elfo de 103 anos, sacerdote de Sevides.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Cargo": "Conselheiro"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Felas Irlim",
+   "tipo": "personagem",
+   "aliases": [
+    "Barão Felas Irlim"
+   ],
+   "resumo": "Conselheiro de 52 anos, humano, barão e curador da biblioteca do Castelo da Bruma.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Conselheiro; curador"
+   },
+   "paginas": [
+    58,
+    62
+   ]
+  },
+  {
+   "nome": "Cedril Valtore",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Conselheiro, meio-elfo comerciante de 82 anos e prefeito de Léom, que instituiu uma taxa de cinco moedas de cobre na biblioteca pública.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Cargo": "Conselheiro; prefeito de Léom"
+   },
+   "paginas": [
+    58,
+    62
+   ]
+  },
+  {
+   "nome": "Aliel Miliaie",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Conselheiro de Dantsem, elfo dourado de muitos anos.",
+   "campos": {
+    "Raça": "Elfo dourado",
+    "Cargo": "Conselheiro"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Dumberor Alto",
+   "tipo": "personagem",
+   "aliases": [
+    "Visconde Dumberor"
+   ],
+   "resumo": "Visconde e conselheiro de 49 anos, humano, que enviou quatro representantes ao encontro em Treva. Rumores dizem que traiu Azuma em acordo com Idor Maximus em troca do trono.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Visconde; conselheiro",
+    "Segredo": "Boatos de acordo prévio com Idor Maximus e Attos II para entregar Azuma."
+   },
+   "paginas": [
+    58,
+    63,
+    64
+   ]
+  },
+  {
+   "nome": "Leônio de Alimarus",
+   "tipo": "personagem",
+   "aliases": [
+    "Leônio"
+   ],
+   "resumo": "Irmão mais novo de Crássio, aclamado patriarca durante a travessia dos Montes Solomor, que fundou a vila de Leônio (Léom) em 405 d.C. na foz do rio Aura. Morreu em 425 de febre, sem herdeiros.",
+   "campos": {
+    "Cargo": "Fundador de Léom"
+   },
+   "paginas": [
+    56,
+    57
+   ]
+  },
+  {
+   "nome": "Dante",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Jovem guerreiro e orador, filho de fazendeiros, que unificou as tribos em 440 d.C., aos 25 anos, e foi coroado rei supremo, criando o reino de Dantsem.",
+   "campos": {
+    "Cargo": "Primeiro rei de Dantsem"
+   },
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Avena Olives",
+   "tipo": "personagem",
+   "aliases": [
+    "rei Avena Olives"
+   ],
+   "resumo": "Rei que reassumiu a coroa de Dantsem em 1451, pai do atual rei Azuma.",
+   "campos": {
+    "Cargo": "Rei de Dantsem (1451)",
+    "Nota": "Mesmo nome da Sumo Sacerdotisa de Sevides em Eredra, outra personagem."
+   },
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Perizi Marcas",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da Liga da Concha e senhor de Calinior.",
+   "campos": {
+    "Cargo": "Líder da Liga da Concha",
+    "Onde está": "Calinior",
+    "Segredo": "Rumores o apontam como traidor, vendendo informações e abrigando espiões verrogaris."
+   },
+   "paginas": [
+    62,
+    64
+   ]
+  },
+  {
+   "nome": "Irgum Foicero",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Prefeito de Novini, humano agricultor de pouca fala e grande liderança.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Prefeito de Novini",
+    "Onde está": "Novini"
+   },
+   "paginas": [
+    63
+   ]
+  },
+  {
+   "nome": "Melkair",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Barão de Porto Livre, verrogari de nascimento fugido por crimes, que lideraria uma invasão pirata a Dantsem.",
+   "campos": {
+    "Cargo": "Barão de Porto Livre",
+    "Segredo": "Dizem que enviados de Verrogar com o selo da casa Máximus lhe prometeram indulto e carta de comércio."
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Ungor Voz de Trovão",
+   "tipo": "personagem",
+   "aliases": [
+    "Ungor"
+   ],
+   "resumo": "Líder tribal bárbaro das tropas de Dantsem que, segundo boatos, foi comprado por Verrogar por cem peças de ouro para entregar uma batalha.",
+   "campos": {
+    "Cargo": "Líder de selvagens",
+    "Segredo": "Teria aceitado suborno verrogari; só 30% foram pagos adiantados."
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Porto Livre",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Porto de piratas e bucaneiros, de onde viriam navios que atacam as costas de Dantsem; governado por barões como Melkair.",
+   "campos": {
+    "Perigos": "Piratas"
+   },
+   "paginas": [
+    64
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Dantsem",
+   "para": "Eredra",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Verrogar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Marana",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Léom",
+   "para": "Dantsem",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Léom",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Léom",
+   "para": "Rio Aura",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Castelo da Bruma",
+   "para": "Léom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Forte do Recife",
+   "para": "Léom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Calinior",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Novini",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Porteval",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Isalibel",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Aura",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montes Dourados",
+   "para": "Península do Mar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Península do Mar",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rudião",
+   "para": "Dantsem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Perrita",
+   "para": "Dantsem",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Liga da Concha",
+   "para": "Calinior",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Perizi Marcas",
+   "para": "Liga da Concha",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Perizi Marcas",
+   "para": "Calinior",
+   "tipo": "governa"
+  },
+  {
+   "de": "Perizi Marcas",
+   "para": "Verrogar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Sacra Escola de Guerra",
+   "para": "Léom",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Katrius Dejanim",
+   "para": "Sacra Escola de Guerra",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Katrius Dejanim",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Katrius Dejanim",
+   "para": "Kolich Dejanim",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Ordem dos Três Poderes Naturais",
+   "para": "Léom",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem dos Três Poderes Naturais",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Eldem Eldinir",
+   "para": "Ordem dos Três Poderes Naturais",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Mão Acolhedora",
+   "para": "Léom",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Mão Acolhedora",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Lidjnir Alpini",
+   "para": "Mão Acolhedora",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Lidjnir Alpini",
+   "para": "Eldem Eldinir",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Conselho de Dantsem",
+   "para": "Dantsem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Conselho de Dantsem",
+   "para": "Léom",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Alvari de Arnom",
+   "para": "Conselho de Dantsem",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Felas Irlim",
+   "para": "Conselho de Dantsem",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Cedril Valtore",
+   "para": "Conselho de Dantsem",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Aliel Miliaie",
+   "para": "Conselho de Dantsem",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Dumberor Alto",
+   "para": "Conselho de Dantsem",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Eldem Eldinir",
+   "para": "Conselho de Dantsem",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Frido Alester",
+   "para": "Conselho de Dantsem",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Kolich Dejanim",
+   "para": "Conselho de Dantsem",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Felas Irlim",
+   "para": "Castelo da Bruma",
+   "tipo": "governa"
+  },
+  {
+   "de": "Cedril Valtore",
+   "para": "Léom",
+   "tipo": "governa"
+  },
+  {
+   "de": "Baterias Arcanas",
+   "para": "Dantsem",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Tropas Selvagens",
+   "para": "Dantsem",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Tropas Selvagens",
+   "para": "Baterias Arcanas",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cerco de Léom",
+   "para": "Léom",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Cerco de Léom",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Cerco de Léom",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Azuma Olives",
+   "para": "Dantsem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Azuma Olives",
+   "para": "Léom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Azuma Olives",
+   "para": "Mirna Tarama",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Azuma Olives",
+   "para": "Avena Olives",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Azuma Olives",
+   "para": "Âmiem",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Azuma Olives",
+   "para": "Verrogar",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Azuma Olives",
+   "para": "Attos II",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Avena Olives",
+   "para": "Dantsem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Kolich Dejanim",
+   "para": "Dantsem",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Kolich Dejanim",
+   "para": "Azuma Olives",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Frido Alester",
+   "para": "Dantsem",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Frido Alester",
+   "para": "Ganis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Frido Alester",
+   "para": "Porto Livre",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Dumberor Alto",
+   "para": "Idor Maximus",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Leônio de Alimarus",
+   "para": "Léom",
+   "tipo": "criou"
+  },
+  {
+   "de": "Leônio de Alimarus",
+   "para": "Crássio de Alimarus",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Dante",
+   "para": "Dantsem",
+   "tipo": "criou"
+  },
+  {
+   "de": "Dante",
+   "para": "Dantsem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Irgum Foicero",
+   "para": "Novini",
+   "tipo": "governa"
+  },
+  {
+   "de": "Melkair",
+   "para": "Porto Livre",
+   "tipo": "governa"
+  },
+  {
+   "de": "Melkair",
+   "para": "Dantsem",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Melkair",
+   "para": "Verrogar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Ungor Voz de Trovão",
+   "para": "Tropas Selvagens",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ungor Voz de Trovão",
+   "para": "Verrogar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Âmiem",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Ganis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Porto Livre",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Eredra",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Marana",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Humano",
+   "para": "Dantsem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Meio-Elfo",
+   "para": "Dantsem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Pequenino",
+   "para": "Dantsem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Anão",
+   "para": "Montes Dourados",
+   "tipo": "habita"
+  },
+  {
+   "de": "Elfo",
+   "para": "Dantsem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Anão",
+   "para": "Isalibel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Meio-Elfo",
+   "para": "Isalibel",
+   "tipo": "habita"
+  }
+ ]
+}

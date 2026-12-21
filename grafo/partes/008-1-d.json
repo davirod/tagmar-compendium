@@ -1,0 +1,1254 @@
+{
+ "livro": "008",
+ "paginas": [
+  35,
+  42
+ ],
+ "entidades": [
+  {
+   "nome": "Eredra",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Eredra",
+    "eredris"
+   ],
+   "resumo": "A mais populosa nação de Tagmar, agrícola e ligada à terra, formada pela união de tribos e vilas contra bárbaros do sul. Teve governo teocrático desde Agidulfo (1020) e, depois de séculos de ocupação da Seita, vive hoje sob os Portentans Volins, enquanto o triunvirato de Sumos Sacerdotes manda apenas na capital sagrada. Cresce o boato de uma rebelião.",
+   "campos": {
+    "Capital": "Efrim (oficial e sagrada); Itéria é a capital de fato",
+    "Governo": "Oficialmente um triunvirato de Sumos Sacerdotes; de fato, ocupação dos Portentans Volins, com províncias governadas por Tu-Portentãs",
+    "Governante": "Portentã Veinor Dente Negro",
+    "Clima": "Verão agradável, primavera chuvosa, outono de colheita, inverno frio e longo com neve",
+    "Terreno": "Planícies dos grandes rios, montanhas ao redor de Efrim",
+    "Raças": [
+     "Eredris (humanos)",
+     "Volins",
+     "Anões em Diam"
+    ],
+    "Religião": [
+     "Sevides",
+     "Liris",
+     "Quiris"
+    ],
+    "Economia": "Agricultura de cereais; minério de Samor; caravanas rumo a norte, Dantsem e Ludgrim",
+    "Perigos": [
+     "Bandoleiros nas caravanas",
+     "Jogos mortais nas arenas",
+     "Criaturas do Pântano do Delta",
+     "Criaturas subterrâneas de Brual"
+    ],
+    "Magia": "Malvista, salvo a de sacerdotes ou para a safra; Brual tem muitos magos",
+    "Justiça": "Sacerdotes de Sevides, Quiris e Liris; pena máxima é ser escravo de Cruine",
+    "Exército": "Volins: cerca de 20.000 guerreiros; Ursos Selvagens: 600"
+   },
+   "paginas": [
+    36,
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Efrim",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital sagrada e proibida de Eredra, fundada em 1111 por Teodolinda, lar dos três Sumos Sacerdotes. Fica num vale de montanhas, com apenas uma entrada ao sul e outra ao norte, ambas defensáveis, e um lago central com o palácio administrativo numa ilha. É proibida a estrangeiros, magos e escravos de Cruine, sob pena de morte; nem Volins podem entrar. Tem um dos maiores templos de Sevides e é guardada por 1.500 eredris.",
+   "campos": {
+    "Reino": "Eredra",
+    "Governante": "Triunvirato de Sumos Sacerdotes",
+    "Conhecida por": [
+     "Templos de Sevides, Liris e Quiris",
+     "Acesso proibido"
+    ],
+    "Defesa": "Ordem de Cavalaria dos Templos Sagrados, 1.500 guerreiros",
+    "Rumores": "O general Rotario desejaria organizar a resistência à ocupação Volim, com o apoio de Ariberto."
+   },
+   "paginas": [
+    40,
+    36
+   ]
+  },
+  {
+   "nome": "Itéria",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital de fato de Eredra, a sudeste de Efrim, na margem esquerda do rio Sevides (antigo rio Itéria). Abriga o Palácio dos Portentans, antiga residência de verão dos sacerdotes, hoje do Portentã Veinor. Seu porto é pouco movimentado. Tem uma guilda de ladrões antiga, ameaçada pelos Sombras Mortais de Brual.",
+   "campos": {
+    "Reino": "Eredra",
+    "Governante": "Portentã Veinor Dente Negro",
+    "Conhecida por": [
+     "Palácio dos Portentans",
+     "Guilda de ladrões"
+    ],
+    "Rumores": "Uma princesa verrogari vive em Itéria por motivo desconhecido."
+   },
+   "paginas": [
+    40,
+    36
+   ]
+  },
+  {
+   "nome": "Brual",
+   "tipo": "cidade",
+   "aliases": [
+    "Cidade das Torres"
+   ],
+   "resumo": "Cidade comercial onde o rio Odem se divide em Quiris e Sevides, conhecida como a Cidade das Torres pelas torres de seus magos isolacionistas. Tem muitas companhias comerciais, em maioria planenses, e de lá partem caravanas de cereais para o Lago Denégrio. Enfrenta a guilda Sombras Mortais e criaturas subterrâneas soltas num experimento mágico.",
+   "campos": {
+    "Reino": "Eredra",
+    "Governante": "Tu-Portentã Eguiardo Barba Vermelha",
+    "Conhecida por": [
+     "Torres de magos",
+     "Companhias comerciais"
+    ],
+    "Perigos": [
+     "Guilda Sombras Mortais",
+     "Criaturas subterrâneas"
+    ]
+   },
+   "paginas": [
+    40,
+    39
+   ]
+  },
+  {
+   "nome": "Diam",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade pesqueira sobre um alto penhasco, na foz do rio Liris, com elevadores manobrados por anões para levar o pescado da praia à cidade. Foi o centro da resistência à Seita. O povo está descontente com a guarda Volim e o Pântano do Delta, infestado de monstros, ronda a cidade à noite.",
+   "campos": {
+    "Reino": "Eredra",
+    "Governante": "Administrador Dongur Queixo Azul",
+    "Conhecida por": [
+     "Pescados e frutos do mar",
+     "Elevadores de anões"
+    ],
+    "Perigos": [
+     "Monstros do Pântano do Delta, que romperam parte da muralha"
+    ]
+   },
+   "paginas": [
+    40,
+    41
+   ]
+  },
+  {
+   "nome": "Igara",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Importante cidade comercial ao norte de Eredra, passagem obrigatória das caravanas rumo ao lago Denégrio. Governada por Herigar Sem-Frio, que comanda 4.000 Volins, mergulha numa onda de crimes atribuída ao mago Tonodorico.",
+   "campos": {
+    "Reino": "Eredra",
+    "Governante": "Tu-Portentã Herigar Sem-Frio",
+    "Perigos": [
+     "Ondas de crime atribuídas ao mago Tonodorico"
+    ]
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Samor",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade comercial de tamanho médio, fortificada recentemente por causa da guerra entre Verrogar e Dantsem. De sua região sai quase todo o minério de Eredra. Seu governador negocia secretamente levar seus 1.000 guerreiros para a guerra em Dantsem.",
+   "campos": {
+    "Reino": "Eredra",
+    "Governante": "Tu-Portentã Egil Cabeça-de-Ferro",
+    "Conhecida por": "Minério"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Tanue",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade-fortaleza que protege a fronteira de Eredra com Ludgrim, ocupada por 200 Volins e suas famílias. O comandante recuou do torreão por supostas assombrações, e quem entrou lá não voltou.",
+   "campos": {
+    "Reino": "Eredra",
+    "Governante": "Vei-Portentã Naranco, o Navegador",
+    "Perigos": [
+     "Assombrações no torreão"
+    ]
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Rio Sevides",
+   "tipo": "regiao",
+   "aliases": [
+    "rio Itéria",
+    "Sevides (rio)"
+   ],
+   "resumo": "Rio de Eredra, antes chamado Itéria, rebatizado em homenagem ao deus Sevides. Passa por Itéria e Brual, mas não permite grandes calados.",
+   "campos": {},
+   "paginas": [
+    36,
+    37,
+    40
+   ]
+  },
+  {
+   "nome": "Rio Quiris",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio de Eredra; ao sul dele vivem os povos bárbaros e os clãs Volins. Divide-se do Odem em Brual.",
+   "campos": {},
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "nome": "Rio Odem",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio que se divide em Quiris e Sevides na cidade de Brual.",
+   "campos": {},
+   "paginas": [
+    36,
+    40
+   ]
+  },
+  {
+   "nome": "Rio Liris",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio de Eredra em cuja foz fica Diam. Entre ele e o Sevides fica o Pântano do Delta.",
+   "campos": {},
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Pântano do Delta",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Pântano entre os rios Sevides e Liris, infestado de monstros de vários tipos que rondam Diam à noite.",
+   "campos": {
+    "Terreno": "Pântano",
+    "Perigos": [
+     "Monstros diversos"
+    ]
+   },
+   "paginas": [
+    40,
+    41
+   ]
+  },
+  {
+   "nome": "Lago Denégrio",
+   "tipo": "regiao",
+   "aliases": [
+    "Denégrio"
+   ],
+   "resumo": "Grande lago ao norte de Eredra, destino das caravanas de cereais e disputado por Verrogar e Dantsem.",
+   "campos": {},
+   "paginas": [
+    40,
+    44,
+    51
+   ]
+  },
+  {
+   "nome": "Volins",
+   "tipo": "povo",
+   "aliases": [
+    "Volim",
+    "Volin",
+    "clãs Volins",
+    "Povos Selvagens",
+    "Bárbaros"
+   ],
+   "resumo": "Povos de clãs das Terras Selvagens, guerreiros, pastoris e nômades, que ocupam Eredra e controlam seu poder político e militar sob o título de Portentã. Rejeitam o rótulo de bárbaros. Apoiam jogos mortais nas arenas e têm justiça própria. Os atuais clãs ocupantes vieram expulsar outros clãs Volins que apoiavam os Bankdis.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": [
+     "Terras Selvagens",
+     "Eredra (ocupantes)"
+    ],
+    "Costumes": [
+     "Jogos mortais",
+     "Títulos militares",
+     "Honra"
+    ],
+    "Títulos": [
+     "Portentã (general e líder de clã)",
+     "Portentani (herdeiro de clã)",
+     "Pir-Portentã (general imediato)",
+     "Tu-Portentã (governador e general)",
+     "Vei-Portentã (capitão, até 200 homens)"
+    ]
+   },
+   "paginas": [
+    36,
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Ursos Selvagens",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Tropa de elite do Portentã de Eredra, de apenas 600 homens, páreo duro para qualquer tropa de Tagmar.",
+   "campos": {
+    "Líder": "Portentã Veinor Dente Negro",
+    "Membros": "600 homens"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Triunvirato de Eredra",
+   "tipo": "organizacao",
+   "aliases": [
+    "triunvirato",
+    "triunvirato de Sumos Sacerdotes"
+   ],
+   "resumo": "Governo oficial de Eredra, formado pelos Sumos Sacerdotes de Sevides, Liris e Quiris, com poder espiritual máximo mas político quase nulo fora de Efrim. Foi formado por Teodolinda em 1111 e restaurado por Rupelte em 1406. Hoje seus membros vivem como prisioneiros em sua própria capital.",
+   "campos": {
+    "Sede": "Efrim",
+    "Membros": [
+     "Columbano (Sevides)",
+     "Ariberto (Quiris)",
+     "Imiliatânis (Liris)"
+    ],
+    "Objetivo": "Autoridade espiritual sobre os eredris"
+   },
+   "paginas": [
+    36,
+    37,
+    39
+   ]
+  },
+  {
+   "nome": "Ordem de Cavalaria dos Templos Sagrados",
+   "tipo": "organizacao",
+   "aliases": [
+    "guarda de Efrim"
+   ],
+   "resumo": "Guarda de Efrim, com 1.500 guerreiros eredris bem treinados que protegem o triunvirato, guardam as entradas, patrulham e acompanham cobradores de impostos. É apoiada por sacerdotes da Ordem de Sevides e comandada pelo general Rotario.",
+   "campos": {
+    "Sede": "Efrim",
+    "Líder": "General Rotario",
+    "Membros": "1.500 guerreiros eredris"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Ordem de Sevides",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Ordem de sacerdotes de Sevides que apoia a guarda de Efrim na detecção de invasores.",
+   "campos": {
+    "Sede": "Efrim"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Sombras Mortais",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guilda de ladrões e assassinos de Brual, comandada por Teo, que cresce e invade o território da guilda de Itéria.",
+   "campos": {
+    "Sede": "Brual",
+    "Líder": "Teo"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Guilda de Ladrões de Itéria",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guilda de ladrões antiga como a cidade, firmemente estabelecida no bairro leste de Itéria e comandada por Isaurio, que busca um sucessor e enfrenta os Sombras Mortais.",
+   "campos": {
+    "Sede": "Itéria, bairro leste",
+    "Líder": "Isaurio"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Jogos Mortais",
+   "tipo": "conceito",
+   "aliases": [
+    "arenas"
+   ],
+   "resumo": "Combates de gladiadores, monstros, animais e criminosos nas arenas de Eredra, diversão sobretudo dos Volins; desagradar a eles é perigoso. Sustentam-se pelas entradas, e há companhias que treinam gladiadores e capturam monstros. Aventureiros do norte lutam ali por riqueza e fama.",
+   "campos": {},
+   "paginas": [
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Escravo de Cruine",
+   "tipo": "conceito",
+   "aliases": [
+    "escravos de Cruine"
+   ],
+   "resumo": "Pena máxima de escravidão eterna em Eredra, a única que exige confirmação dos três sacerdotes. Escravos de Cruine não podem entrar em Efrim.",
+   "campos": {},
+   "paginas": [
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "nome": "Quiris",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade eredri com festividades e Sumo Sacerdote (Ariberto) no triunvirato, que dá nome a um rio.",
+   "campos": {},
+   "paginas": [
+    36,
+    40
+   ]
+  },
+  {
+   "nome": "Liris",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade eredri com festividades e Sumo Sacerdotisa (Imiliatânis) no triunvirato, que dá nome a um rio.",
+   "campos": {},
+   "paginas": [
+    36,
+    40
+   ]
+  },
+  {
+   "nome": "Agidulfo",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Agricultor da lenda eredri que, em 1020 d.C., após um sonho em que Sevides mandava lançar as últimas sementes, pregou o tempo de plantio, escapou de assassinato e tornou-se o primeiro governante teocrata de Eredra, sacerdote de Sevides.",
+   "campos": {
+    "Cargo": "Primeiro governante teocrata de Eredra",
+    "Quando": "1020 d.C."
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Teodolinda",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdotisa de Sevides que fundou a cidade santa de Efrim em 1111 e formou o triunvirato de Sumos Sacerdotes.",
+   "campos": {
+    "Cargo": "Sacerdotisa de Sevides"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Rotario",
+   "tipo": "personagem",
+   "aliases": [
+    "General Rotario"
+   ],
+   "resumo": "Em 1157 Sumo Sacerdote de Sevides que escapou de Efrim e organizou a resistência; hoje é o general duro e cruel que comanda a Ordem de Cavalaria dos Templos Sagrados e organiza uma resistência armada contra os Volins, com apoio tácito de Columbano.",
+   "campos": {
+    "Cargo": "General da guarda de Efrim",
+    "Onde está": "Efrim",
+    "Objetivos": "Libertar Eredra dos Volins",
+    "Nota": "Texto chama Rotario de Sumo Sacerdote em 1157 e de general hoje; ambos o mesmo nome, mas a cronologia (mais de 250 anos) sugere homônimos ou erro."
+   },
+   "paginas": [
+    37,
+    40,
+    42
+   ]
+  },
+  {
+   "nome": "Rupelte",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Poderoso sacerdote de Sevides que, em 1401, recebeu do Mais Sábio uma carta lacrada. Em 1406, por magia, matou todos os altos dirigentes Bankdis. Foi aclamado governante, remontou o triunvirato e levou Eredra à união em 1407.",
+   "campos": {
+    "Cargo": "Governante de Eredra após a libertação",
+    "Profissão": "Sacerdote de Sevides"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Columbano",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo Sacerdote de Sevides, velho mas vigoroso, admirado pelos eredris. Governa Efrim com sabedoria, fortaleceu as forças armadas genuinamente eredri e acredita que o tempo da revolta ainda não chegou.",
+   "campos": {
+    "Cargo": "Sumo Sacerdote de Sevides",
+    "Onde está": "Efrim"
+   },
+   "paginas": [
+    40,
+    42
+   ]
+  },
+  {
+   "nome": "Ariberto",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo Sacerdote de Quiris, de meia idade, futuro membro mais influente do triunvirato. Defende a revolta imediata contra os invasores.",
+   "campos": {
+    "Cargo": "Sumo Sacerdote de Quiris",
+    "Onde está": "Efrim"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Imiliatânis",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo Sacerdotisa de Liris, meia-elfa bela e misteriosa, que desaparece de Efrim com frequência. Templos de Liris anunciam sua aparição miraculosa.",
+   "campos": {
+    "Raça": "Meio-elfa",
+    "Cargo": "Sumo Sacerdotisa de Liris",
+    "Onde está": "Efrim"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Avena",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo Sacerdotisa de Sevides que, em 1450, contratou clãs Volins para lutar por Eredra e declarou independência de Saravossa.",
+   "campos": {
+    "Cargo": "Sumo Sacerdotisa de Sevides (1450)"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Veinor Dente Negro",
+   "tipo": "personagem",
+   "aliases": [
+    "Portentã Veinor",
+    "Veinar"
+   ],
+   "resumo": "Portentã de Eredra e bisneto de Goguistá, que vive em Itéria. Homem rude e forte criado ao sul do rio Quiris, tem dificuldade com a burocracia e conta com o conselheiro eredri Emiriano. Prepara o filho mais velho para sucedê-lo.",
+   "campos": {
+    "Raça": "Humano (Volim)",
+    "Cargo": "Portentã",
+    "Onde está": "Itéria",
+    "Nota": "O livro também escreve o nome como 'Veinar'."
+   },
+   "paginas": [
+    37,
+    40,
+    42
+   ]
+  },
+  {
+   "nome": "Emiriano",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Conselheiro eredri de Veinor, de origem humilde e físico franzino, discreto, que aconselha ao ouvido e nunca em público. Considerado misterioso ou muito tímido.",
+   "campos": {
+    "Raça": "Eredri",
+    "Cargo": "Assessor de assuntos de estado",
+    "Onde está": "Itéria"
+   },
+   "paginas": [
+    37,
+    42
+   ]
+  },
+  {
+   "nome": "Goguistá",
+   "tipo": "personagem",
+   "aliases": [
+    "Portentã Goguistá",
+    "Volim Goguistá"
+   ],
+   "resumo": "Comandante dos Volins que, em 1451, declarou-se Protetor Perpétuo do triunvirato e tornou-se o governador de fato de Eredra. É o ancestral (bisavô) de Veinor.",
+   "campos": {
+    "Cargo": "Protetor Perpétuo do triunvirato (1451)",
+    "Nota": "O texto chama-o também de 'usurpador Volim Goguistá, o Conquistador'; menciona 'muralhas de Goguistá' ao sul."
+   },
+   "paginas": [
+    35,
+    38
+   ]
+  },
+  {
+   "nome": "Eguiardo Barba Vermelha",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Tu-Portentã de Brual, rude guerreiro deslocado na vida urbana, preocupado com a guilda Sombras Mortais, as criaturas subterrâneas e a ambição do subordinado Haraldo. Sua espada mágica Dente de Dragão foi roubada e ele contrata aventureiros estrangeiros para recuperá-la.",
+   "campos": {
+    "Cargo": "Tu-Portentã de Brual",
+    "Onde está": "Brual",
+    "Segredo": "Suspeita de todos acima de si pelo roubo da espada."
+   },
+   "paginas": [
+    40,
+    42
+   ]
+  },
+  {
+   "nome": "Dente de Dragão",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Espada mágica de Eguiardo, roubada recentemente em Brual.",
+   "campos": {
+    "Tipo": "Espada mágica",
+    "Onde está": "Roubada; paradeiro desconhecido"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Dongur Queixo Azul",
+   "tipo": "personagem",
+   "aliases": [
+    "Dongur"
+   ],
+   "resumo": "Velho anão administrador de Diam, que negociou a rendição da cidade com Goguistá e é amigo de Veinor, mas cada vez mais pressionado a aderir à resistência.",
+   "campos": {
+    "Raça": "Anão",
+    "Cargo": "Administrador de Diam",
+    "Onde está": "Diam"
+   },
+   "paginas": [
+    40,
+    42
+   ]
+  },
+  {
+   "nome": "Herigar Sem-Frio",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Tu-Portentã de Igara, comanda 4.000 Volins, a maior tropa do reino. Mais interessado em coletar impostos e separar sua parte.",
+   "campos": {
+    "Cargo": "Tu-Portentã de Igara",
+    "Onde está": "Igara"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Egil Cabeça-de-Ferro",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Tu-Portentã de Samor, nascido nas terras selvagens, saudoso da vida marcial. Negocia em segredo levar seus 1.000 guerreiros à guerra de Dantsem.",
+   "campos": {
+    "Cargo": "Tu-Portentã de Samor",
+    "Onde está": "Samor"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Naranco",
+   "tipo": "personagem",
+   "aliases": [
+    "Naranco, o Navegador"
+   ],
+   "resumo": "Vei-Portentã comandante de Tanue, que abandonou o torreão por assombrações.",
+   "campos": {
+    "Cargo": "Vei-Portentã de Tanue",
+    "Onde está": "Tanue"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Bremer Pé Errado",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Vei-Portentã que comanda a guarda Volim em Diam, cujos exageros descontentam a população.",
+   "campos": {
+    "Cargo": "Vei-Portentã",
+    "Onde está": "Diam"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Raumer",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago arrogante de Brual, supostamente responsável por libertar criaturas subterrâneas num acidente com um experimento.",
+   "campos": {
+    "Profissão": "Mago",
+    "Onde está": "Brual"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Tonodorico",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago misterioso a quem se atribui a onda de crimes em Igara.",
+   "campos": {
+    "Profissão": "Mago",
+    "Onde está": "Igara"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Teo",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da guilda de ladrões Sombras Mortais, em Brual.",
+   "campos": {
+    "Cargo": "Líder dos Sombras Mortais",
+    "Onde está": "Brual"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Isaurio",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Velho comandante da guilda de ladrões de Itéria, que busca um sucessor à altura.",
+   "campos": {
+    "Cargo": "Líder da guilda de ladrões",
+    "Onde está": "Itéria"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Haraldo Barba Bifurcada",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Subordinado de Eguiardo em Brual, com crescente interesse no cargo do chefe.",
+   "campos": {
+    "Cargo": "Subordinado do Tu-Portentã de Brual",
+    "Onde está": "Brual"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Grã-Portentã",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Título inédito de um poderoso Portentã do extremo sul, de identidade e clã desconhecidos, que une clãs Volins e os leva ao norte; ameaça as muralhas de Goguistá. Dizem ser um mago de Brual, o que é improvável.",
+   "campos": {
+    "Rumores": "Se atacar as muralhas de Goguistá, haverá guerra. Os Volins de Eredra também são ameaçados por boatos de um artefato mágico trazido das Terras Selvagens."
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Conti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino distante, onde instrumentos musicais de Ludgrim alcançam preços exorbitantes.",
+   "campos": {},
+   "paginas": [
+    28
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Eredra",
+   "para": "Verrogar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Eredra",
+   "para": "Dantsem",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Eredra",
+   "para": "Terras Selvagens",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Eredra",
+   "para": "Âmiem",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Eredra",
+   "para": "Ludgrim",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Efrim",
+   "para": "Eredra",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Efrim",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Itéria",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Itéria",
+   "para": "Rio Sevides",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Brual",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Brual",
+   "para": "Rio Odem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Diam",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Diam",
+   "para": "Rio Liris",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Igara",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Samor",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Tanue",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Sevides",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Quiris",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Odem",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Liris",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Pântano do Delta",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lago Denégrio",
+   "para": "Eredra",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Itéria",
+   "para": "Guilda de Ladrões de Itéria",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda de Ladrões de Itéria",
+   "para": "Itéria",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Sombras Mortais",
+   "para": "Brual",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Sombras Mortais",
+   "para": "Guilda de Ladrões de Itéria",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Teo",
+   "para": "Sombras Mortais",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Isaurio",
+   "para": "Guilda de Ladrões de Itéria",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Triunvirato de Eredra",
+   "para": "Efrim",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Triunvirato de Eredra",
+   "para": "Eredra",
+   "tipo": "governa"
+  },
+  {
+   "de": "Columbano",
+   "para": "Triunvirato de Eredra",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ariberto",
+   "para": "Triunvirato de Eredra",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Imiliatânis",
+   "para": "Triunvirato de Eredra",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Columbano",
+   "para": "Efrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ariberto",
+   "para": "Efrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Imiliatânis",
+   "para": "Efrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Columbano",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ariberto",
+   "para": "Quiris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Imiliatânis",
+   "para": "Liris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rotario",
+   "para": "Ordem de Cavalaria dos Templos Sagrados",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ordem de Cavalaria dos Templos Sagrados",
+   "para": "Efrim",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Cavalaria dos Templos Sagrados",
+   "para": "Triunvirato de Eredra",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Ordem de Sevides",
+   "para": "Efrim",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Sevides",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Agidulfo",
+   "para": "Eredra",
+   "tipo": "governa"
+  },
+  {
+   "de": "Agidulfo",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Teodolinda",
+   "para": "Efrim",
+   "tipo": "criou"
+  },
+  {
+   "de": "Teodolinda",
+   "para": "Triunvirato de Eredra",
+   "tipo": "criou"
+  },
+  {
+   "de": "Rupelte",
+   "para": "Eredra",
+   "tipo": "governa"
+  },
+  {
+   "de": "Rupelte",
+   "para": "Triunvirato de Eredra",
+   "tipo": "criou"
+  },
+  {
+   "de": "Rupelte",
+   "para": "Grande Sábio",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Rupelte",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Avena",
+   "para": "Efrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Avena",
+   "para": "Volins",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Avena",
+   "para": "Saravossa",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Veinor Dente Negro",
+   "para": "Eredra",
+   "tipo": "governa"
+  },
+  {
+   "de": "Veinor Dente Negro",
+   "para": "Itéria",
+   "tipo": "governa"
+  },
+  {
+   "de": "Veinor Dente Negro",
+   "para": "Volins",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Veinor Dente Negro",
+   "para": "Ursos Selvagens",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Veinor Dente Negro",
+   "para": "Goguistá",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Emiriano",
+   "para": "Veinor Dente Negro",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Emiriano",
+   "para": "Itéria",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Goguistá",
+   "para": "Volins",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Goguistá",
+   "para": "Eredra",
+   "tipo": "governa"
+  },
+  {
+   "de": "Eguiardo Barba Vermelha",
+   "para": "Brual",
+   "tipo": "governa"
+  },
+  {
+   "de": "Haraldo Barba Bifurcada",
+   "para": "Eguiardo Barba Vermelha",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Dente de Dragão",
+   "para": "Eguiardo Barba Vermelha",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Raumer",
+   "para": "Brual",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dongur Queixo Azul",
+   "para": "Diam",
+   "tipo": "governa"
+  },
+  {
+   "de": "Dongur Queixo Azul",
+   "para": "Anão",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Dongur Queixo Azul",
+   "para": "Veinor Dente Negro",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Bremer Pé Errado",
+   "para": "Diam",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Herigar Sem-Frio",
+   "para": "Igara",
+   "tipo": "governa"
+  },
+  {
+   "de": "Tonodorico",
+   "para": "Igara",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Egil Cabeça-de-Ferro",
+   "para": "Samor",
+   "tipo": "governa"
+  },
+  {
+   "de": "Egil Cabeça-de-Ferro",
+   "para": "Dantsem",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Naranco",
+   "para": "Tanue",
+   "tipo": "governa"
+  },
+  {
+   "de": "Grã-Portentã",
+   "para": "Volins",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Volins",
+   "para": "Eredra",
+   "tipo": "habita"
+  },
+  {
+   "de": "Volins",
+   "para": "Terras Selvagens",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Volins",
+   "para": "Eredra",
+   "tipo": "governa"
+  },
+  {
+   "de": "Volins",
+   "para": "Bankdi",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Volins",
+   "para": "Jogos Mortais",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Eredra",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Eredra",
+   "para": "Liris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Eredra",
+   "para": "Quiris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Eredra",
+   "para": "Verrogar",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Eredra",
+   "para": "Dantsem",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Eredra",
+   "para": "Jogos Mortais",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Eredra",
+   "para": "Escravo de Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Eredra",
+   "para": "Unificação",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Eredra",
+   "para": "A Fúria do Sul",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Anão",
+   "para": "Diam",
+   "tipo": "habita"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Efrim",
+   "tipo": "em_guerra_com"
+  }
+ ]
+}

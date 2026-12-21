@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compendium de Tagmar</title>
+  <meta name="description" content="Compendium do RPG Tagmar: pergunte sobre raças, criaturas, reinos, deuses, magias e regras e receba respostas estruturadas com fonte nos livros oficiais.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#/perguntar">
+      <span class="marca-selo" aria-hidden="true">T</span>
+      <span>
+        <strong>Compendium de Tagmar</strong>
+        <small>o saber dos livros, ligado em grafo</small>
+      </span>
+    </a>
+    <nav class="abas" aria-label="Seções">
+      <a href="#/perguntar" data-aba="perguntar">Perguntar</a>
+      <a href="#/explorar" data-aba="explorar">Explorar</a>
+      <a href="#/grafo" data-aba="grafo">Grafo</a>
+      <a href="#/sobre" data-aba="sobre">Sobre</a>
+    </nav>
+    <button id="btn-config" class="btn-fantasma" type="button" aria-haspopup="dialog">
+      <span id="status-ia" class="ponto" aria-hidden="true"></span> IA
+    </button>
+  </header>
+
+  <main>
+    <!-- PERGUNTAR -->
+    <section id="aba-perguntar" class="aba" hidden>
+      <div class="coluna">
+        <div class="modo" role="radiogroup" aria-label="Quem pergunta">
+          <button type="button" role="radio" data-modo="jogador" aria-checked="true">
+            <strong>Jogador</strong><small>tirar dúvidas sobre o mundo e as regras</small>
+          </button>
+          <button type="button" role="radio" data-modo="mestre" aria-checked="false">
+            <strong>Mestre</strong><small>ambientar aventuras, criaturas, NPCs e ganchos</small>
+          </button>
+        </div>
+
+        <div id="conversa" class="conversa" aria-live="polite"></div>
+
+        <div id="sugestoes" class="sugestoes"></div>
+
+        <form id="form-pergunta" class="pergunta">
+          <textarea id="campo-pergunta" rows="2" placeholder="Pergunte ao Compendium…" aria-label="Sua pergunta"></textarea>
+          <button type="submit" class="btn-primario" id="btn-enviar">Consultar</button>
+        </form>
+        <p class="nota" id="nota-pergunta"></p>
+      </div>
+    </section>
+
+    <!-- EXPLORAR -->
+    <section id="aba-explorar" class="aba" hidden>
+      <div class="explorar">
+        <aside class="lista-lateral">
+          <input id="busca-entidade" type="search" placeholder="Buscar verbete…" aria-label="Buscar verbete">
+          <div id="filtros-tipo" class="filtros"></div>
+          <p class="nota" id="contagem-entidades"></p>
+          <ul id="lista-entidades" class="lista-entidades"></ul>
+        </aside>
+        <article id="ficha" class="ficha">
+          <p class="vazio">Escolha um verbete à esquerda, ou busque pelo nome.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- GRAFO -->
+    <section id="aba-grafo" class="aba" hidden>
+      <div class="grafo-barra">
+        <div id="grafo-legenda" class="filtros"></div>
+        <span class="nota" id="grafo-info"></span>
+      </div>
+      <div id="grafo-area" class="grafo-area"></div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="aba-sobre" class="aba" hidden>
+      <div class="coluna prosa">
+        <h1>Sobre o Compendium</h1>
+        <p>O Compendium de Tagmar é um projeto de fã, sem fins lucrativos, que organiza o conteúdo dos livros oficiais do <a href="https://tagmar.com.br" target="_blank" rel="noopener">Projeto Tagmar</a> em um grafo de conhecimento e coloca um agente de IA em cima dele para responder a jogadores e mestres.</p>
+        <h2>Como funciona</h2>
+        <ol>
+          <li>Os livros são baixados do site oficial (a fonte da verdade) e transformados em texto, página a página.</li>
+          <li>Desse texto sai um grafo: verbetes (raças, criaturas, reinos, cidades, deuses, magias, regras…) e as ligações entre eles.</li>
+          <li>Quando você pergunta, o agente busca os verbetes e trechos relevantes, percorre as ligações e monta a resposta citando livro e página.</li>
+        </ol>
+        <p>O agente só deve afirmar o que está nos livros. Quando a resposta é sugestão criativa (ganchos de aventura, por exemplo), ela vem marcada como tal. Mesmo assim, IA erra: confira a fonte citada quando a regra importar.</p>
+        <h2>Livros usados</h2>
+        <div id="lista-livros"></div>
+        <h2>Créditos e licença</h2>
+        <p>Tagmar é uma obra aberta. Todo o conteúdo de jogo aqui vem dos livros do Projeto Tagmar, adaptados de “Tagmar – RPG de Aventura Medieval” © 1991 de Marcelo Rodrigues, Ygor Moraes Esteves da Silva, Julio Augusto Cezar Junior e Leonardo Nahoum Pache de Faria, e de seus muitos autores e colaboradores, creditados em cada livro.</p>
+        <p>O conteúdo é distribuído sob a licença <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/br/" target="_blank" rel="noopener">Creative Commons Atribuição-NãoComercial-CompartilhaIgual 3.0 Brasil</a>, a mesma dos livros. Este site não é oficial nem afiliado ao Projeto Tagmar.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONFIGURAÇÃO DA IA -->
+  <dialog id="dlg-config" class="dialogo">
+    <form method="dialog" class="dialogo-corpo">
+      <h2>Conectar a IA</h2>
+      <p>As respostas são geradas por um modelo de IA via <a href="https://openrouter.ai" target="_blank" rel="noopener">OpenRouter</a>. Você usa a sua própria conta; a chave fica guardada só neste navegador. Explorar verbetes e o grafo funciona sem conectar.</p>
+
+      <div id="config-desconectado">
+        <button type="button" class="btn-primario" id="btn-oauth">Entrar com OpenRouter</button>
+        <details>
+          <summary>Ou colar uma chave de API</summary>
+          <label>Chave do OpenRouter
+            <input id="campo-chave" type="password" autocomplete="off" placeholder="sk-or-…">
+          </label>
+          <button type="button" class="btn-secundario" id="btn-salvar-chave">Salvar chave</button>
+        </details>
+      </div>
+
+      <div id="config-conectado" hidden>
+        <p class="ok">Conectado ao OpenRouter.</p>
+        <button type="button" class="btn-secundario" id="btn-desconectar">Desconectar</button>
+      </div>
+
+      <label>Modelo
+        <select id="campo-modelo"></select>
+      </label>
+      <p class="nota" id="nota-modelo">Modelos marcados como “grátis” não gastam créditos, mas têm limite de uso diário.</p>
+
+      <div class="dialogo-acoes">
+        <button class="btn-secundario" value="fechar">Fechar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

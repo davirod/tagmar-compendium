@@ -1,0 +1,983 @@
+{
+  "livro": "038",
+  "paginas": [
+    39,
+    48
+  ],
+  "entidades": [
+    {
+      "nome": "Kaiseri",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Segunda cidade do Império, fundada ao sul de Aktar nas margens do lago Azul. Vive da pesca e da magia magmática da planície de Tânis, com um centro de estudo da magia chefiado por sacerdotes Crinsom de Tânis. Em decadência por má administração, tem nobres sem altivez e povo rude, de onde vêm os mais famosos gladiadores de Korsam. Tânis é cultuada de forma primitiva e sensual; seus festejos são conhecidos como carnaval e atraem turistas.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Religião": "Tanis",
+        "Conhecida por": "Gladiadores famosos, carnaval de Tânis, centro de magia magmática",
+        "Economia": "Pesca"
+      },
+      "paginas": [
+        39,
+        40
+      ]
+    },
+    {
+      "nome": "Aktar",
+      "tipo": "cidade",
+      "aliases": [
+        "Cidade de Aktar"
+      ],
+      "resumo": "Antiga capital do Império, primeira cidade aktariana e a que lhe deu o nome, até Senaquerib transferi-la para Korsam. É a segunda maior cidade do Império, com as famílias oligárquicas mais tradicionais e centro das intrigas contra o imperador. Vive da pesca, agricultura e pecuária, com intensa vida cultural, teatros, laboratórios de pesquisa transmutadora e centro de magia magmática dirigido por Crinsom.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Religião": "Bismaral, depois Tanis",
+        "Conhecida por": "Teatro, oligarquia tradicional, pista de corrida mais antiga, quarteirão de prostituição e mercado negro",
+        "Pista": "Arquibancada para 7 mil pessoas e estátua de Aktur de 12 m folheada a ouro",
+        "Rumores": "A oligarquia conspira contra o imperador nos bastidores das corridas."
+      },
+      "paginas": [
+        40,
+        41
+      ]
+    },
+    {
+      "nome": "Ravandiz",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade portuária entre o lago Cristol e o mar da Morte, de pescadores, com intenso comércio com Aktar pelo lago. Sorpions e piratas das montanhas atacam a cidade e os barcos. Os aktarianos desejam construir uma nau capaz de cruzar o mar dos sargaços e os recifes até as terras do leste.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Economia": "Pesca e comércio pelo lago",
+        "Perigos": "Sorpions e quadrilha de piratas das montanhas"
+      },
+      "paginas": [
+        41
+      ]
+    },
+    {
+      "nome": "Mar de Sargaços",
+      "tipo": "regiao",
+      "aliases": [
+        "mar dos sargaços"
+      ],
+      "resumo": "Continuação do mar da Morte a leste, com redemoinhos de origem desconhecida que nenhuma embarcação venceu.",
+      "campos": {
+        "Perigos": "Redemoinhos"
+      },
+      "paginas": [
+        41
+      ]
+    },
+    {
+      "nome": "Ilha de Marm",
+      "tipo": "regiao",
+      "aliases": [
+        "Ilha do Rei-Feiticeiro Marm"
+      ],
+      "resumo": "Ilha do Rei-Feiticeiro Marm, ao norte do mar da Morte.",
+      "campos": {
+        "Perigos": "Rei-Feiticeiro Marm"
+      },
+      "paginas": [
+        41
+      ]
+    },
+    {
+      "nome": "Marm",
+      "tipo": "personagem",
+      "aliases": [
+        "Rei-Feiticeiro Marm"
+      ],
+      "resumo": "Rei-Feiticeiro que possui uma ilha ao norte do mar da Morte.",
+      "campos": {
+        "Cargo": "Rei Feiticeiro",
+        "Onde está": "Ilha de Marm"
+      },
+      "paginas": [
+        41
+      ]
+    },
+    {
+      "nome": "Forte Malaz",
+      "tipo": "local",
+      "aliases": [
+        "forte Malaz"
+      ],
+      "resumo": "Poderosa base militar com porto de embarcações militares, construída para deter os Tessaldarianos, guardada por soldados transmutados. Há muito os Tessaldarianos não dão sinal de vida e nenhum espião enviado a Tessaldar voltou; sorpions atacam o forte pela montanha.",
+      "campos": {
+        "Função": "Defesa contra os Tessaldarianos",
+        "Perigos": "Silêncio dos Tessaldarianos; sorpions"
+      },
+      "paginas": [
+        42
+      ]
+    },
+    {
+      "nome": "Larsa",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade perto da região central, com Druk e Lagas ao sul e os montes Sorpiom a leste, rodeada pelo rio Estil. Exporta alimentos e pecuária, sofre ataques frequentes de sorpions e tem uma milícia grande. Bismaral é o deus mais cultuado; sua festa atrai devotos de todo o Império e alterna a cada ano com Ramas.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Religião": "Bismaral",
+        "Economia": "Agricultura e pecuária",
+        "Perigos": "Sorpions"
+      },
+      "paginas": [
+        42
+      ]
+    },
+    {
+      "nome": "Ramas",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade irmã de Larsa, do outro lado do rio Estil, ligada por uma ponte. Sofre ataques diários de sorpions e vive sob toque de recolher. Pedidos de ajuda à capital não foram respondidos.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Economia": "Pecuária e agricultura",
+        "Perigos": "Sorpions; desaparecimentos de moradores",
+        "Segredo": "Os governantes descobriram um grande veio de metais preciosos nos Montes Sorpiom; a notícia é secreta e contratam muitos mercenários para caçar sorpions."
+      },
+      "paginas": [
+        42
+      ]
+    },
+    {
+      "nome": "Upak",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade entre os lagos Sabri e Sabreem, portão de entrada das províncias centrais, nascida no fim do reinado de Senaquerib. Governada por Zelmir, diversificou sua economia (tabaco, vinho de palma, granito, mel medicinal), gerando confronto entre antigas e novas aristocracias. Abriga a Academia Imperial de Cavaleiros.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Zelmir",
+        "Conhecida por": "Academia Imperial de Cavaleiros, mel de Upak"
+      },
+      "paginas": [
+        42,
+        43
+      ]
+    },
+    {
+      "nome": "Zelmir",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Upak, administrador zeloso.",
+      "campos": {
+        "Cargo": "Governador de Upak",
+        "Onde está": "Upak"
+      },
+      "paginas": [
+        43
+      ]
+    },
+    {
+      "nome": "Academia Imperial de Cavaleiros",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Escola de montaria e combate montado em Upak, de onde saem os melhores cavaleiros do Império; aristocratas pagam pequenas fortunas para educar os filhos ali.",
+      "campos": {
+        "Sede": "Upak"
+      },
+      "paginas": [
+        43
+      ]
+    },
+    {
+      "nome": "Erla",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Conquista de Senaquerib em território do povo do deserto, às margens do lago Nisar. Cidade estagnada no tempo, de agricultura de subsistência, especiarias, carne defumada de camelo e cabra e as melhores cervejas do Império. A população diminui, pois jovens buscam outras oportunidades, muitos como caçadores de escravos.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Arclos",
+        "Conhecida por": "Cervejas, especiarias"
+      },
+      "paginas": [
+        43
+      ]
+    },
+    {
+      "nome": "Arclos",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Erla, preocupado com a perda de população.",
+      "campos": {
+        "Cargo": "Governador de Erla",
+        "Onde está": "Erla"
+      },
+      "paginas": [
+        43
+      ]
+    },
+    {
+      "nome": "Alalch",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade celeiro das províncias do oeste, na fronteira com a cidade birsa de Orim, banhada pelo rio Esperança. Sofreu ataques de Orim, o que levou à construção do forte Elbist. O governador Gioser é criticado pelos produtores por tarifas e por incentivar a cerâmica, que pertence à sua família.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Gioser",
+        "Conhecida por": "Celeiro do Oeste",
+        "Segredo": "A indústria de cerâmica é na verdade da família do governador Gioser."
+      },
+      "paginas": [
+        43
+      ]
+    },
+    {
+      "nome": "Gioser",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Alalch, criticado pelos grandes produtores.",
+      "campos": {
+        "Cargo": "Governador de Alalch",
+        "Onde está": "Alalch",
+        "Segredo": "Sua família é dona da indústria de cerâmica que ele incentiva."
+      },
+      "paginas": [
+        43
+      ]
+    },
+    {
+      "nome": "Orim",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade birsa que faz fronteira com Alalch e já a atacou.",
+      "campos": {
+        "Reino": "Cidades-Estado Birsas"
+      },
+      "paginas": [
+        43
+      ]
+    },
+    {
+      "nome": "Forte Elbist",
+      "tipo": "local",
+      "aliases": [
+        "forte Elbist"
+      ],
+      "resumo": "Forte junto ao lago da Esperança, construído para proteger a fronteira oeste de saqueadores, do povo do deserto e dos birsos. Perdeu poderio militar e a fronteira é assolada por saqueadores. O general Zilu tenta mudar a situação, mas os comandantes são apáticos.",
+      "campos": {
+        "Função": "Defesa da fronteira oeste",
+        "Líder": "General Zilu"
+      },
+      "paginas": [
+        43,
+        44
+      ]
+    },
+    {
+      "nome": "Zilu",
+      "tipo": "personagem",
+      "aliases": [
+        "General Zilu"
+      ],
+      "resumo": "General do forte Elbist, preocupado com o aumento das incursões do povo do deserto.",
+      "campos": {
+        "Cargo": "General",
+        "Onde está": "Forte Elbist"
+      },
+      "paginas": [
+        44
+      ]
+    },
+    {
+      "nome": "Escola de Gladiadores de Elbist",
+      "tipo": "organizacao",
+      "aliases": [
+        "Escola de Elbist"
+      ],
+      "resumo": "Uma das cinco mais prestigiadas escolas de gladiadores do Império, em Korsam, onde se formam os melhores gladiadores. Fundada por Selgas.",
+      "campos": {
+        "Sede": "Korsam"
+      },
+      "paginas": [
+        44
+      ]
+    },
+    {
+      "nome": "Selgas",
+      "tipo": "personagem",
+      "aliases": [
+        "Leão de Prata"
+      ],
+      "resumo": "Ex-escravo que conquistou a liberdade e a glória como gladiador e fundou a escola de Elbist. Conhecido como o Leão de Prata; seu busto está na entrada da arena de Korsam.",
+      "campos": {
+        "Cargo": "Fundador da Escola de Gladiadores de Elbist"
+      },
+      "paginas": [
+        44
+      ]
+    },
+    {
+      "nome": "Korsam",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Capital do Império desde 943 D.C., a maior e mais populosa cidade, dividida em cidade alta (palácio imperial, Zigurat, arena, hipódromo, colégio de magia transmutadora; só a oligarquia pode residir) e cidade baixa (comércio, prostituição, arenas). Estátua de Senaquerib de 9 m na entrada, duas muralhas com máquinas de guerra e soldados transmutados. Sede da Força Imperial.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Imperador Assur",
+        "Conhecida por": "Capital, arena para 50 mil, hipódromo de 12 mil, Zigurat, Palácio Imperial",
+        "Perigos": "Soldados transmutados, burocracia",
+        "Pista": "Hipódromo de mármore vermelho, 12 mil pagantes, 12 tribunas de cada lado, palanque central com ponte de três pernas, quatro colunas de mármore negro com nomes de vencedores"
+      },
+      "paginas": [
+        44,
+        45,
+        46
+      ]
+    },
+    {
+      "nome": "Zigurat de Korsam",
+      "tipo": "local",
+      "aliases": [
+        "Zigurat",
+        "Grande Templo"
+      ],
+      "resumo": "Templo piramidal no centro da cidade alta de Korsam, onde se cultuam os deuses do Império, se celebra o Grande Pacto e se coroam os imperadores. No altar apresenta-se a vítima do Grande Pacto, de onde sai a nova anã Crinsom para ser entregue ao seu povo.",
+      "campos": {
+        "Onde fica": "Korsam, cidade alta",
+        "Função": "Templo dos três deuses; coroação e Grande Pacto"
+      },
+      "paginas": [
+        44,
+        45
+      ]
+    },
+    {
+      "nome": "Palácio Imperial",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Palácio hexagonal no ponto mais alto de Korsam, com quatro alas: audiência (leste), residência imperial com jardim e salão mortuário com a sepultura de Senaquerib (oeste), burocracia (sul) e guarda pessoal, a Força Imperial (norte).",
+      "campos": {
+        "Onde fica": "Korsam, cidade alta"
+      },
+      "paginas": [
+        45
+      ]
+    },
+    {
+      "nome": "Força Imperial",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Guarda pessoal do Imperador e elite do exército aktariano, criada por Assur e seus generais. Ingresso exige participação em campanha vitoriosa e indicação; treina técnicas secretas e é a única tropa autorizada na cidade alta. Comandada por Assur, tendo como segundo o general Tiuz; oficiais comandam cem soldados, sargentos dez. Uniforme negro com capa vermelha; cada membro tem 3 meses de licença.",
+      "campos": {
+        "Sede": "Quartel atrás do Palácio Imperial, Korsam",
+        "Líder": "Imperador Assur; segundo no comando, general Tiuz",
+        "Objetivo": "Guarda do Imperador e defesa da cidade alta"
+      },
+      "paginas": [
+        45
+      ]
+    },
+    {
+      "nome": "Colégio de Magia Transmutadora",
+      "tipo": "organizacao",
+      "aliases": [
+        "Colégio Imperial de Magia"
+      ],
+      "resumo": "Colégio de acesso restrito ao Imperador e à elite dos magos, no oeste da cidade alta de Korsam. Abriga o quartel dos soldados transmutados.",
+      "campos": {
+        "Sede": "Korsam, cidade alta"
+      },
+      "paginas": [
+        45
+      ]
+    },
+    {
+      "nome": "Isim",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade das cores e dos tecidos, às margens do lago Mistar, ao norte de Upak. Exporta tecido, tem criações de ovelhas, plantação de algodão, sal gema e tabaco. Governador Sirpal enfrenta ladrões de ovelhas. Maior estrutura: Palácio dos Tecidos.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Sirpal",
+        "Conhecida por": "Tecidos"
+      },
+      "paginas": [
+        46
+      ]
+    },
+    {
+      "nome": "Sirpal",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Isim e irmão caçula de Assur.",
+      "campos": {
+        "Cargo": "Governador de Isim",
+        "Onde está": "Isim"
+      },
+      "paginas": [
+        46
+      ]
+    },
+    {
+      "nome": "Susa",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade aos pés dos montes Sorpiom, com Arafa ao norte e Sipar a oeste. Tem grande produção agrícola e a Escola de Bigas, que formou cinco campeões de Korsam em dez anos. O governador Ludiel construiu um hipódromo, e as dívidas se acumulam enquanto ataques de sorpions atrapalham a arrecadação.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Ludiel",
+        "Perigos": "Sorpions"
+      },
+      "paginas": [
+        46,
+        47
+      ]
+    },
+    {
+      "nome": "Ludiel",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Susa, construtor do hipódromo da cidade.",
+      "campos": {
+        "Cargo": "Governador de Susa",
+        "Onde está": "Susa"
+      },
+      "paginas": [
+        47
+      ]
+    },
+    {
+      "nome": "Sipar",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade satélite de Korsam, um pouco ao sul da capital, grande celeiro com café, especiarias, tâmaras e figos. Tem Isim ao sul e Susa a leste.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Economia": "Agricultura"
+      },
+      "paginas": [
+        47
+      ]
+    },
+    {
+      "nome": "Arbetes",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade celeiro ao norte de Korsam, aos pés dos montes Kavadiz, povoada por soldados aposentados leais ao Império. Tranquila, mas com ataques de sorpions; o governador Emat mantém a ordem.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Emat",
+        "Rumores": "Corre o boato de uma sociedade secreta de assassinos leais ao Imperador, os Majarudins; quando alguém da cidade viaja a ver um parente, altas autoridades morrem em acidentes."
+      },
+      "paginas": [
+        47
+      ]
+    },
+    {
+      "nome": "Emat",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Arbetes.",
+      "campos": {
+        "Cargo": "Governador de Arbetes",
+        "Onde está": "Arbetes"
+      },
+      "paginas": [
+        47
+      ]
+    },
+    {
+      "nome": "Majarudins",
+      "tipo": "organizacao",
+      "aliases": [
+        "assassinos das sombras"
+      ],
+      "resumo": "Suposta sociedade secreta de assassinos leais ao Imperador, em missões especiais.",
+      "campos": {
+        "Rumores": "Existência apenas boato; ligados a Arbetes."
+      },
+      "paginas": [
+        47
+      ]
+    },
+    {
+      "nome": "Kichi",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade satélite a oeste de Korsam, celeiro responsável por cerca de 70% do cereal comprado por outras cidades. Tem mel de figo, peixe seco, carne de caça e os melhores cavalos de carga. O governador Irnicius considera tudo em ordem.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Governador Irnicius"
+      },
+      "paginas": [
+        47,
+        48
+      ]
+    },
+    {
+      "nome": "Irnicius",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Kichi.",
+      "campos": {
+        "Cargo": "Governador de Kichi",
+        "Onde está": "Kichi"
+      },
+      "paginas": [
+        47
+      ]
+    },
+    {
+      "nome": "Miv",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade aos pés dos montes Kavadiz, com Nipor ao sul, a mais problemática do centro: ataques de sorpions à noite e tentativa de independência da oligarquia, esmagada por Assur há dois anos. Korsam recusa auxílio contra os sorpions em represália.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Economia": "Agricultura, pesca, camelos, cabras, ovelhas e madeira de Kavadiz",
+        "Perigos": "Sorpions"
+      },
+      "paginas": [
+        48
+      ]
+    },
+    {
+      "nome": "Nipor",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade entre Miv ao norte e Kichi ao sul. Especializou-se em vinho e em armas belas e de qualidade superior; por isso a oligarquia tentou a independência com Miv e Hancham. A produção de vinho e armas é hoje controlada por emissários de Assur. À noite todos se recolhem por causa dos perigos.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Conhecida por": "Vinho e armas ricamente adornadas",
+        "Perigos": "Perigos noturnos"
+      },
+      "paginas": [
+        48
+      ]
+    },
+    {
+      "nome": "Escola de Bigas de Susa",
+      "tipo": "organizacao",
+      "aliases": [
+        "Escola de Bigas"
+      ],
+      "resumo": "Escola de corredores de carros em Susa, de onde saíram cinco campeões das corridas de Korsam em dez anos.",
+      "campos": {
+        "Sede": "Susa"
+      },
+      "paginas": [
+        46
+      ]
+    },
+    {
+      "nome": "Tiuz",
+      "tipo": "personagem",
+      "aliases": [
+        "General Tiuz"
+      ],
+      "resumo": "General, filho de Assur e segundo no comando da Força Imperial; foi capturado pela rainha de Cânia.",
+      "campos": {
+        "Cargo": "General, segundo comandante da Força Imperial",
+        "Onde está": "Korsam"
+      },
+      "paginas": [
+        45
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "Kaiseri",
+      "para": "Lago Azul",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Kaiseri",
+      "para": "Aktar",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Kaiseri",
+      "para": "Tanis",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Aktar",
+      "para": "Lago Cristol",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Aktar",
+      "para": "Bismaral",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Aktar",
+      "para": "Tanis",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Aktar",
+      "para": "Planícies de Tanis e Islandi",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Aktar",
+      "para": "Korsam",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Ravandiz",
+      "para": "Lago Cristol",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Ravandiz",
+      "para": "Mar da Morte",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Ravandiz",
+      "para": "Aktar",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Mar de Sargaços",
+      "para": "Mar da Morte",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Ilha de Marm",
+      "para": "Mar da Morte",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Marm",
+      "para": "Ilha de Marm",
+      "tipo": "governa"
+    },
+    {
+      "de": "Marm",
+      "para": "Reis Feiticeiros",
+      "tipo": "membro_de"
+    },
+    {
+      "de": "Forte Malaz",
+      "para": "Tessaldarianos",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Forte Malaz",
+      "para": "Soldados Transmutados",
+      "tipo": "usa"
+    },
+    {
+      "de": "Forte Malaz",
+      "para": "Império Aktar",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Larsa",
+      "para": "Ramas",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Larsa",
+      "para": "Montes Sorpiom",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Larsa",
+      "para": "Druk",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Larsa",
+      "para": "Lagas",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Larsa",
+      "para": "Rio Estil",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Larsa",
+      "para": "Bismaral",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Ramas",
+      "para": "Rio Estil",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Ramas",
+      "para": "Montes Sorpiom",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Ramas",
+      "para": "Bismaral",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Sorpion",
+      "para": "Larsa",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Sorpion",
+      "para": "Ramas",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Sorpion",
+      "para": "Susa",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Upak",
+      "para": "Isim",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Upak",
+      "para": "Erla",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Upak",
+      "para": "Larsa",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Zelmir",
+      "para": "Upak",
+      "tipo": "governa"
+    },
+    {
+      "de": "Academia Imperial de Cavaleiros",
+      "para": "Upak",
+      "tipo": "sede_em"
+    },
+    {
+      "de": "Arclos",
+      "para": "Erla",
+      "tipo": "governa"
+    },
+    {
+      "de": "Alalch",
+      "para": "Orim",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Orim",
+      "para": "Cidades-Estado Birsas",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Gioser",
+      "para": "Alalch",
+      "tipo": "governa"
+    },
+    {
+      "de": "Forte Elbist",
+      "para": "Alalch",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Zilu",
+      "para": "Forte Elbist",
+      "tipo": "governa"
+    },
+    {
+      "de": "Selgas",
+      "para": "Escola de Gladiadores de Elbist",
+      "tipo": "criou"
+    },
+    {
+      "de": "Escola de Gladiadores de Elbist",
+      "para": "Korsam",
+      "tipo": "sede_em"
+    },
+    {
+      "de": "Korsam",
+      "para": "Império Aktar",
+      "tipo": "capital_de"
+    },
+    {
+      "de": "Assur",
+      "para": "Korsam",
+      "tipo": "governa"
+    },
+    {
+      "de": "Zigurat de Korsam",
+      "para": "Korsam",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Palácio Imperial",
+      "para": "Korsam",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Força Imperial",
+      "para": "Palácio Imperial",
+      "tipo": "sede_em"
+    },
+    {
+      "de": "Força Imperial",
+      "para": "Assur",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Assur",
+      "para": "Força Imperial",
+      "tipo": "criou"
+    },
+    {
+      "de": "Assur",
+      "para": "Força Imperial",
+      "tipo": "lidera"
+    },
+    {
+      "de": "Tiuz",
+      "para": "Força Imperial",
+      "tipo": "membro_de"
+    },
+    {
+      "de": "Colégio de Magia Transmutadora",
+      "para": "Korsam",
+      "tipo": "sede_em"
+    },
+    {
+      "de": "Isim",
+      "para": "Upak",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Sirpal",
+      "para": "Isim",
+      "tipo": "governa"
+    },
+    {
+      "de": "Sirpal",
+      "para": "Assur",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Susa",
+      "para": "Montes Sorpiom",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Susa",
+      "para": "Sipar",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Ludiel",
+      "para": "Susa",
+      "tipo": "governa"
+    },
+    {
+      "de": "Escola de Bigas de Susa",
+      "para": "Susa",
+      "tipo": "sede_em"
+    },
+    {
+      "de": "Sipar",
+      "para": "Korsam",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Sipar",
+      "para": "Isim",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Arbetes",
+      "para": "Korsam",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Arbetes",
+      "para": "Montes Kavadiz",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Emat",
+      "para": "Arbetes",
+      "tipo": "governa"
+    },
+    {
+      "de": "Majarudins",
+      "para": "Imperador",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Kichi",
+      "para": "Korsam",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Irnicius",
+      "para": "Kichi",
+      "tipo": "governa"
+    },
+    {
+      "de": "Miv",
+      "para": "Montes Kavadiz",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Miv",
+      "para": "Nipor",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Nipor",
+      "para": "Kichi",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Miv",
+      "para": "Assur",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Nipor",
+      "para": "Assur",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Hancham",
+      "para": "Assur",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Hancham",
+      "para": "Miv",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Hancham",
+      "para": "Nipor",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Zigurat de Korsam",
+      "para": "Grande Pacto",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Zigurat de Korsam",
+      "para": "Sumo-Sacerdote",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Selgas",
+      "para": "Korsam",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Sorpion",
+      "para": "Montes Kavadiz",
+      "tipo": "habita"
+    }
+  ]
+}

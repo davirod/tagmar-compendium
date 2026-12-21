@@ -1,0 +1,629 @@
+{
+ "livro": "021",
+ "paginas": [
+  266,
+  276
+ ],
+ "entidades": [
+  {
+   "nome": "Desalmado",
+   "tipo": "criatura",
+   "aliases": [
+    "Desalmados"
+   ],
+   "resumo": "Ser amaldiçoado que antes foi um herói cuja alma foi destruída por um Dragão Fantasma, condenado a viver num corpo mortal em busca da alma perdida. Para recriá-la, morde as têmporas de vítimas deixadas desacordadas e suga sangue, memórias e alma, gerando novos Desalmados que ganham a memória e as habilidades consumidas. Vê tudo que é invisível, inclusive espíritos, tem intelecto poderoso, não envelhece e suporta a luz solar, podendo viver anos como pessoa comum. A cada ciclo lunar, em geral na primeira noite de lua cheia, sente a angústia de atacar um mortal; a redenção vem apenas por graça divina.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Comportamento": "Escolhe a vítima depois de dias de observação; ataca uma vez por ciclo lunar; alguns matam as vítimas, outros temem condenar um inocente",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Qualquer um",
+    "Estágio": "Comum 12; Original 20",
+    "Energia física (EF)": "Comum 26; Original 29",
+    "Energia heroica (EH)": "Comum 132; Original 420",
+    "Defesa": "Comum L4; Original L7",
+    "Ataques": "Mordida",
+    "Habilidades": "Ataque Oportuno(16), Esquiva(15)",
+    "Magias e poderes especiais": "Visão sobrenatural, regeneração, sugar alma e memória. Comum — magias sugeridas: Amizade 10, Invisibilidade 10, Levitação 10, Medo 10, Maldições 10 (podem variar); Original — magias diversas",
+    "Peso e altura": "81 Kg / 1,75 m",
+    "Atributos": "Comum: INT(6), AUR(3), CAR(4), FOR(3), FIS(4), AGI(3), PER(4); Original: INT(7), AUR(5), CAR(7), FOR(5), FIS(7), AGI(5), PER(7)",
+    "Pontos fortes": [
+     "Visão sobrenatural que enxerga o invisível e espíritos",
+     "Regeneração",
+     "Intelecto poderoso e vastos conhecimentos, inclusive magias arcanas absorvidas",
+     "Não é afetado pela luz solar e não envelhece"
+    ],
+    "Pontos fracos": [
+     "Pavor de espelhos: perde a ação por uma rodada e foge",
+     "Água benta e Esconjuração o afetam como a qualquer morto-vivo",
+     "Decapitar e queimar, ou arrancar o coração, o destrói",
+     "Se for destruído até 7 dias após sugar uma alma, a vítima é redimida"
+    ],
+    "Variantes": [
+     "Desalmado Comum (12)",
+     "Desalmado Original (20)"
+    ]
+   },
+   "paginas": [
+    266,
+    267,
+    268
+   ]
+  },
+  {
+   "nome": "Dragão Fantasma",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragões Fantasmas",
+    "Dragão-Fantasma",
+    "Dragões-Fantasmas",
+    "dragão etéreo"
+   ],
+   "resumo": "Flagelo surgido na 1ª era durante a guerra entre Deuses e Titãs: dragões caídos em batalha que não perceberam a própria morte e continuam a guerra pelos planos Etéreos e Astrais. Quando grandes guerras entre mortais geram muitas baixas, o fluxo de almas atrai um deles ao plano material, invisível e capaz de atravessar a matéria. Sentindo-se abandonado, redireciona sua fúria contra todos os vivos. Manifesta-se como espectro translúcido de dragão do fogo robusto e coberto de cortes. Pode possuir coletivamente com auras de medo e fúria, e como vingança suprema tenta possuir um mortal, despedaçando-lhe a alma e originando um Desalmado.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Aparência": "Espectro transparente de dragão do fogo, robusto e selvagem, com muitos cortes e ferimentos no corpo e nas asas",
+    "Comportamento": "Aparece quando grandes guerras geram muitas baixas; fúria redirecionada contra os vivos; se provocado em seu orgulho tenta possuir o mortal como vingança suprema",
+    "Organização": "Solitário",
+    "Habitat": "Arredores de áreas de batalha, de cemitérios e de áreas urbanizadas em geral; prefere esconderijos em Campo Branco",
+    "Estágio": "24",
+    "Energia física (EF)": "0",
+    "Energia heroica (EH)": "336",
+    "Defesa": "L6",
+    "Ataques": "Hálito Etéreo (dano só na EH, a cada quatro rodadas), Hálito Flamejante (uma vez ao dia)",
+    "Habilidades": "Usar os Sentidos(32) / Esquiva(30)",
+    "Magias e poderes especiais": "Sempre que quiser: atravessar matéria, ficar invisível/aparecer, aura de medo, aura de fúria (resistência à magia força 25, raio 1 km), possessão, Contatos Mentais 9 (efeito dobrado), Pesadelo 8, Telecinese 9 (efeito triplicado). Uma vez por dia: Assombração 10 (efeito dobrado), Controle 9 (efeito quintuplicado), Necroanimação 10. Cinco vezes por dia: Putrefação 9",
+    "Peso e altura": "0 Kg / 5,5 m de altura / 35 m de comprimento",
+    "Atributos": "INT(4), AUR(5), CAR(1), FOR(0), FIS(0), AGI(6), PER(4)",
+    "Pontos fortes": [
+     "Atravessa matéria e fica invisível",
+     "Auras de medo (-5 em todas as ações) e de fúria (+5 nos ataques, frenesi) em raio de 1 km",
+     "Voa a velocidade 50",
+     "Só magias ou armas mágicas o ferem"
+    ],
+    "Pontos fracos": [
+     "Todos os ferimentos vão para a EH; ao zerar a EH ou ser expulso ou banido retorna ao plano de origem",
+     "É caçado por Colégios Necromânticos e sacerdotes de Cruine"
+    ]
+   },
+   "paginas": [
+    268,
+    269
+   ]
+  },
+  {
+   "nome": "Espectro Maior",
+   "tipo": "criatura",
+   "aliases": [
+    "Espectros Maiores"
+   ],
+   "resumo": "Segundo se diz, 13 dos antigos líderes da Seita foram transformados nos primeiros espectros maiores ao morrer. Controlam os espectros menores e podem levantar um pequeno exército deles. Têm a aparência dos menores, porém mais altivos e com brilho dourado, preferindo formas assustadoras como corpos sem cabeça ou figuras demoníacas. Matam com toque gelado, mas preferem usar poderes místicos para enfraquecer adversários. Continuam gananciosos e ávidos por tesouros.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Aparência": "Idêntica à dos espectros menores, mais altivos e com brilho dourado; preferem formas assustadoras",
+    "Organização": "Solitário",
+    "Habitat": "Qualquer um",
+    "Estágio": "12",
+    "Energia física (EF)": "17",
+    "Energia heroica (EH)": "168",
+    "Defesa": "L6",
+    "Ataques": "Toque (gelado, capaz de matar qualquer criatura)",
+    "Habilidades": "Persuasão(10), Usar os Sentidos(15) / Ataque Oportuno(15)",
+    "Magias e poderes especiais": "Atravessa objetos sem aura, voa, assusta criaturas sem EH (força de ataque 12); medo em criaturas com EH (força 2, fuga por 10 minutos, uma vez por hora, raio de 10 m); Medo 8 até duas vezes por dia; conjura 3 a 21 (2d10+1) espectros menores uma vez por ano por até um mês",
+    "Peso e altura": "49 Kg / 1,4 a 2,3 m",
+    "Atributos": "INT(2), AUR(4), CAR(2), FOR(0), FIS(0), AGI(6), PER(3)",
+    "Pontos fortes": [
+     "Controla espectros menores e convoca um pequeno exército",
+     "Imune a armas normais",
+     "Quem ele mata volta em 4 dias como espectro menor, ou como espectro maior se for personagem de fama e alto estágio"
+    ],
+    "Pontos fracos": "A convocação exige um motivo forte, senão os espectros menores vão embora"
+   },
+   "paginas": [
+    270
+   ]
+  },
+  {
+   "nome": "Espectro Menor",
+   "tipo": "criatura",
+   "aliases": [
+    "Espectros Menores",
+    "Espectro",
+    "Espectros"
+   ],
+   "resumo": "Criatura temida: dizem que os primeiros espectros foram guerreiros a serviço de uma seita demoníaca que, ao morrer, viraram entidades imateriais que se alimentam de medo e de espíritos de raças racionais. Mantêm a aparência de vida, mas são transparentes e muito pálidos, com olhos vermelhos ou amarelos brilhantes; o que vestem e empunham é só projeção do corpo. Não possuem tesouros, pois tais coisas perderam o valor para eles.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Aparência": "Transparentes, muito pálidos, olhos vermelhos ou amarelos muito brilhantes; armaduras e armas são projeção do corpo",
+    "Organização": "Solitário",
+    "Habitat": "Qualquer um",
+    "Estágio": "8",
+    "Energia física (EF)": "2",
+    "Energia heroica (EH)": "112",
+    "Defesa": "L5",
+    "Ataques": "Toque",
+    "Habilidades": "Ações Furtivas(15) / Ataque Oportuno(10), Esquiva(13)",
+    "Magias e poderes especiais": "Atravessa objetos sem aura; assusta criaturas sem EH (resistência à magia força 8, fuga por 10 minutos, uma vez por dia); Medo 6 duas vezes por dia",
+    "Peso e altura": "1 Kg / 1,4 a 2,3 m",
+    "Atributos": "INT(0), AUR(4), CAR(-2), FOR(0), FIS(0), AGI(5), PER(2)",
+    "Pontos fortes": [
+     "Imune a armas normais",
+     "Atravessa objetos sem aura"
+    ],
+    "Pontos fracos": "Só magia ou objetos mágicos o afetam; não possui tesouros ou posses"
+   },
+   "paginas": [
+    271
+   ]
+  },
+  {
+   "nome": "Esqueleto",
+   "tipo": "criatura",
+   "aliases": [
+    "Esqueletos",
+    "Esqueleto Humano",
+    "Esqueleto Cavalo de Guerra"
+   ],
+   "resumo": "Ser outrora vivo, de raça civilizada ou não, reanimado por um necromante para cumprir tarefas vis. Sem carne e com a vitalidade diminuída, é mais ágil, leve e veloz; sua estrutura é coberta por ectoplasma denso e translúcido que lembra a imagem de quando vivo, com duas chamas bruxuleantes no lugar dos olhos. É comandado mentalmente pelo evocador, como marionete, seguindo ordens de até dez palavras, mas sua alma perturbada tenta distorcer ordens mal dadas. Ao cessar o controle cumpre a última instrução e entra em frenesi assassino contra qualquer criatura viva.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Comportamento": "Obedece ordens de até dez palavras; ao perder o controle ataca qualquer ser vivo até ser destruído, ou fica inerte se não houver nenhum",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Qualquer um",
+    "Habilidades": "Ações Furtivas(4), Acrobacias(4), Aplicar Esforço(3), Corrida(2), Escalar Superfícies(3), Escapar(4), Montar Animais(2), Usar os Sentidos(2)",
+    "Peso e altura": "Humano: 27 Kg / 1,6 a 1,94 m; Cavalo de Guerra: 166 Kg / 2,1 m",
+    "Atributos": "Humano: INT(0), AUR(4), CAR(-2), FOR(2), FIS(1), AGI(3), PER(1); Cavalo de Guerra: INT(i), AUR(4), CAR(-2), FOR(5), FIS(3), AGI(1), PER(1)",
+    "Ataques": "Humano: armas diversas (arco composto, espada, lança de cavalaria, montante, punhal) ou combate desarmado; Cavalo de Guerra: Coice, Patada, Mordida",
+    "Pontos fortes": [
+     "Imune a encantos que controlem a mente que não venham do evocador",
+     "Mais ágil, leve e veloz que em vida"
+    ],
+    "Pontos fracos": [
+     "Alma perturbada tenta distorcer ordens mal dadas",
+     "Não vem com armas, armaduras ou escudos; precisam ser adquiridos pelo PJ",
+     "Habilidades e técnicas não passam do seu estágio"
+    ],
+    "Variantes": [
+     "Esqueleto Humano",
+     "Esqueleto Humano com Couraça",
+     "Esqueleto Humano com Couraça e Escudo Grande",
+     "Esqueleto Cavalo de Guerra",
+     "Esqueleto Cavalo de Guerra com Couraça"
+    ]
+   },
+   "paginas": [
+    271,
+    272
+   ]
+  },
+  {
+   "nome": "Esqueleto Gigante",
+   "tipo": "criatura",
+   "aliases": [
+    "Esqueletos Gigantes"
+   ],
+   "resumo": "Criatura colossal criada pelos bankdis como arma para dominar Tagmar, a partir de experimentos com gigantes da colina das terras selvagens do norte. É versátil e agressiva em combate, mais perigosa com armas gigantes, e usa troncos, pedras e estruturas como armas improvisadas, em combate ou atiradas a até 10 metros. Pode agarrar vítimas do tamanho de um homem ou menores, usá-las como arma ou esmagá-las vivas. Pode ser controlado por seus criadores ou outras criaturas via magias de controle de mortos-vivos.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Locais amaldiçoados",
+    "Estágio": "9",
+    "Energia física (EF)": "37",
+    "Energia heroica (EH)": "27",
+    "Defesa": "P0",
+    "Ataques": "Clava, Punhos",
+    "Peso e altura": "270 Kg / 4,5 a 5,5 m",
+    "Atributos": "INT(i), AUR(0), CAR(-2), FOR(6), FIS(-4), AGI(0), PER(0)",
+    "Pontos fortes": [
+     "Força descomunal; arremessa objetos até 10 m",
+     "Agarra e esmaga vítimas (Resistência Física contra força 9; 8 de dano na EF, ou 2 se resistir)"
+    ],
+    "Pontos fracos": [
+     "Dano de arma média ou pesada com acerto de 75% ou maior desequilibra o gigante, que solta a vítima agarrada",
+     "Controlável por magias de controle de mortos-vivos"
+    ]
+   },
+   "paginas": [
+    273
+   ]
+  },
+  {
+   "nome": "Esqueleto Possuído",
+   "tipo": "criatura",
+   "aliases": [
+    "Esqueletos Possuídos"
+   ],
+   "resumo": "Esqueleto de olhos flamejantes, com brilho intenso no peito e energia luminosa azulada ou esverdeada. Surge quando um ou mais Fogos-Fátuos devoram a aura de um cadáver com pelo menos três dias de morte, fundindo-se à sua refeição. Vaga em locais com muitos cadáveres frescos, sozinho ou em bandos de dois a quatro, às vezes com Fogos-Fátuos. Vive cerca de dez dias, sem intelecto, é extremamente agressivo e ataca qualquer ser vivo.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Comportamento": "Extremamente agressivo; ataca qualquer ser vivo; alguns empunham armas e lutam de forma primitiva",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Pântanos, Cemitérios e locais com grande concentração de cadáveres",
+    "Estágio": "4",
+    "Energia física (EF)": "12",
+    "Energia heroica (EH)": "20",
+    "Defesa": "L2",
+    "Ataques": "Garras, Mordida",
+    "Habilidades": "Usar os Sentidos(4)",
+    "Magias e poderes especiais": "Imunidade a magias que afetem mente e sentidos e a armas comuns; Confusão (aura até 4 m, resistência à magia força 7, -3 em testes); Explosão ao ser destruído (luz ofuscante e gás venenoso em raio de 9 m)",
+    "Peso e altura": "35 Kg / 1 a 2 m",
+    "Atributos": "INT(i), AUR(3), CAR(-3), FOR(1), FIS(-2), AGI(2), PER(0)",
+    "Pontos fortes": [
+     "Imune a magias de mente e sentidos",
+     "Armas comuns não o ferem",
+     "Aura de confusão e explosão de gás venenoso ao morrer"
+    ],
+    "Pontos fracos": [
+     "Vive em média dez dias",
+     "Esconjuração arranca o Fogo-Fátuo sem causar a explosão"
+    ]
+   },
+   "paginas": [
+    274,
+    275
+   ]
+  },
+  {
+   "nome": "Fantasma",
+   "tipo": "criatura",
+   "aliases": [
+    "Fantasmas"
+   ],
+   "resumo": "Tipo muito raro de morto-vivo, surgido de pessoas que, por problema de consciência e questões não resolvidas, recusaram o chamado de Cruine; estudiosos também atribuem sua origem a maldições. Sem corpo físico, é sempre invisível e só tem EH, o que torna impossível combatê-lo ou dominá-lo com armas ou magia; foge atravessando paredes. Raramente ataca diretamente, preferindo seus poderes especiais.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Organização": "Solitário",
+    "Habitat": "Lugares escuros, casas abandonadas, cemitérios",
+    "Estágio": "9",
+    "Energia física (EF)": "0",
+    "Energia heroica (EH)": "126",
+    "Defesa": "L3",
+    "Ataques": "Toque",
+    "Magias e poderes especiais": "Possessão 6 (10 vezes por dia); Ilusão Especial duas vezes por dia, proporcional à idade: até 10 anos Pseudomatéria 4, Ilusões 3, Pseudoconsciência 4; 10 a 20 anos 6/5/6; 20 a 50 anos 8/7/8; mais de 50 anos 10/9/10",
+    "Peso e altura": "0 Kg",
+    "Atributos": "INT(2), AUR(3), CAR(-2), FOR(0), FIS(0), AGI(3), PER(1)",
+    "Pontos fortes": [
+     "Sempre invisível, sem corpo físico",
+     "Atravessa obstáculos sólidos ao fugir"
+    ],
+    "Pontos fracos": [
+     "Expulso de um possuído só por Esconjuração 3 ou Curas Espirituais 8, se falhar na Resistência à Magia",
+     "Para esconjurar definitivamente é preciso vê-lo, por exemplo com Detecções 3"
+    ]
+   },
+   "paginas": [
+    276
+   ]
+  },
+  {
+   "nome": "Faustus",
+   "tipo": "personagem",
+   "aliases": [
+    "Faustus, o Necromante"
+   ],
+   "resumo": "Necromante cuja ameaça de tortura e reanimação abre a descrição do Esqueleto.",
+   "campos": {
+    "Profissão": "Necromante"
+   },
+   "paginas": [
+    271
+   ]
+  },
+  {
+   "nome": "Colégios Necromânticos",
+   "tipo": "organizacao",
+   "aliases": [
+    "Colégio Necromântico"
+   ],
+   "resumo": "Colégios de necromancia de toda Tagmar, que dedicam grandes esforços a caçar e destruir os Dragões Fantasmas.",
+   "campos": {},
+   "paginas": [
+    269
+   ]
+  },
+  {
+   "nome": "Campo Branco",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Local onde o Dragão Fantasma prefere ter seus esconderijos.",
+   "campos": {},
+   "paginas": [
+    269
+   ]
+  },
+  {
+   "nome": "Guerra entre Deuses e Titãs",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Guerra dos tempos da 1ª era em que os dragões caídos em batalha tornaram-se os Dragões Fantasmas.",
+   "campos": {
+    "Quando": "1ª era"
+   },
+   "paginas": [
+    268
+   ]
+  },
+  {
+   "nome": "Baltim Tranças-Vermelhas",
+   "tipo": "personagem",
+   "aliases": [
+    "Baltim Tranças Vermelhas"
+   ],
+   "resumo": "O Gladiador Carrancudo, um dos oito heróis que enfrentaram o dragão fantasma e se tornaram os primeiros Desalmados.",
+   "campos": {
+    "Profissão": "Gladiador"
+   },
+   "paginas": [
+    267
+   ]
+  },
+  {
+   "nome": "Una",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos Cavaleiros Rubros, entre os oito heróis que enfrentaram o dragão fantasma e se tornaram os primeiros Desalmados; combateu ao lado de Ulno.",
+   "campos": {
+    "Profissão": "Cavaleiro Rubro"
+   },
+   "paginas": [
+    267
+   ]
+  },
+  {
+   "nome": "Ulno",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos Cavaleiros Rubros, entre os oito heróis que enfrentaram o dragão fantasma e se tornaram os primeiros Desalmados; combateu ao lado de Una.",
+   "campos": {
+    "Profissão": "Cavaleiro Rubro"
+   },
+   "paginas": [
+    267
+   ]
+  },
+  {
+   "nome": "Zafiro",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "O Assassino Invisível, um dos oito heróis que enfrentaram o dragão fantasma e se tornaram os primeiros Desalmados.",
+   "campos": {
+    "Profissão": "Assassino"
+   },
+   "paginas": [
+    267
+   ]
+  },
+  {
+   "nome": "Eloá",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "A Dançarina Sedutora, uma dos oito heróis que enfrentaram o dragão fantasma e se tornaram os primeiros Desalmados.",
+   "campos": {},
+   "paginas": [
+    267
+   ]
+  },
+  {
+   "nome": "Enidael",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "O Guardião Verde, um dos oito heróis que enfrentaram o dragão fantasma e se tornaram os primeiros Desalmados.",
+   "campos": {},
+   "paginas": [
+    267
+   ]
+  },
+  {
+   "nome": "Sihdam",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "O Mago Dourado, um dos oito heróis que enfrentaram o dragão fantasma e se tornaram os primeiros Desalmados.",
+   "campos": {
+    "Profissão": "Mago"
+   },
+   "paginas": [
+    267
+   ]
+  },
+  {
+   "nome": "Esdaim",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "O Sacerdote Lunático, um dos oito heróis que enfrentaram o dragão fantasma e se tornaram os primeiros Desalmados.",
+   "campos": {
+    "Profissão": "Sacerdote"
+   },
+   "paginas": [
+    267
+   ]
+  },
+  {
+   "nome": "Pântanos",
+   "tipo": "regiao",
+   "aliases": [
+    "Pântano"
+   ],
+   "resumo": "Terreno alagadiço, habitat do Esqueleto Possuído.",
+   "campos": {},
+   "paginas": [
+    275
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Desalmado",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dragão Fantasma",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Espectro Maior",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Espectro Menor",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Esqueleto",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Esqueleto Gigante",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Esqueleto Possuído",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Fantasma",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dragão Fantasma",
+   "para": "Desalmado",
+   "tipo": "criou"
+  },
+  {
+   "de": "Dragão Fantasma",
+   "para": "Campo Branco",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dragão Fantasma",
+   "para": "Guerra entre Deuses e Titãs",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Colégios Necromânticos",
+   "para": "Dragão Fantasma",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Espectro Maior",
+   "para": "Espectro Menor",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Seita Bankdi",
+   "para": "Esqueleto Gigante",
+   "tipo": "criou"
+  },
+  {
+   "de": "Esqueleto Gigante",
+   "para": "Gigante da Colina",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Esqueleto Possuído",
+   "para": "Fogo-Fátuo",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Esqueleto Possuído",
+   "para": "Pântanos",
+   "tipo": "habita"
+  },
+  {
+   "de": "Fantasma",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Faustus",
+   "para": "Esqueleto",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Baltim Tranças-Vermelhas",
+   "para": "Desalmado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Una",
+   "para": "Desalmado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ulno",
+   "para": "Desalmado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Zafiro",
+   "para": "Desalmado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Eloá",
+   "para": "Desalmado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Enidael",
+   "para": "Desalmado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Sihdam",
+   "para": "Desalmado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Esdaim",
+   "para": "Desalmado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Baltim Tranças-Vermelhas",
+   "para": "Seita Bankdi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Una",
+   "para": "Seita Bankdi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ulno",
+   "para": "Seita Bankdi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Zafiro",
+   "para": "Seita Bankdi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Eloá",
+   "para": "Seita Bankdi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Enidael",
+   "para": "Seita Bankdi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sihdam",
+   "para": "Seita Bankdi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Esdaim",
+   "para": "Seita Bankdi",
+   "tipo": "inimigo_de"
+  }
+ ]
+}

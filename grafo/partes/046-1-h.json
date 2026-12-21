@@ -1,0 +1,847 @@
+{
+ "livro": "046",
+ "paginas": [
+  42,
+  45
+ ],
+ "entidades": [
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Filanti"
+   ],
+   "resumo": "Grande reino a leste do Lago Denégrio, hoje conduzido por política paranoica sob influência do Conselheiro Ludur, que alguns dizem ser um demônio disfarçado. A mudança do rei Mar II coincide com o reaparecimento da Seita; mantém exército em expansão, contrata mercenários e vê o comércio declinar, cortando apoio à Igreja de Selimom. É alvo de eruditos que estudam a história anterior ao Grande Sábio.",
+   "campos": {
+    "Capital": "Chats",
+    "Governo": "Monarquia",
+    "Governante": "Rei Mar II",
+    "Raças": [
+     "Humanos altos e corpulentos de pele branca, cabelos loiros ou ruivos, olhos azuis ou verdes"
+    ],
+    "Religião": [
+     "Sevides",
+     "Selimom",
+     "Blator"
+    ],
+    "Economia": "Comércio em declínio; exército em expansão",
+    "Perigos": "Floresta de Gironde; reaparecimento da Seita"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Mar II",
+   "tipo": "personagem",
+   "aliases": [
+    "Rei Mar II"
+   ],
+   "resumo": "Rei de Filanti que mudou de atitude sob os conselhos de Ludur e adotou política paranoica e expansionista.",
+   "campos": {
+    "Cargo": "Rei de Filanti",
+    "Onde está": "Filanti"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Ludur",
+   "tipo": "personagem",
+   "aliases": [
+    "Conselheiro Ludur"
+   ],
+   "resumo": "Conselheiro do rei Mar II de Filanti, chamado por alguns de demônio disfarçado, responsável pela guinada política do reino.",
+   "campos": {
+    "Cargo": "Conselheiro do rei de Filanti",
+    "Segredo": "Rumores o dizem um demônio disfarçado."
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Mutina",
+   "tipo": "cidade",
+   "resumo": "Cidade de destaque de Filanti.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Capela",
+   "tipo": "cidade",
+   "resumo": "Cidade de destaque de Filanti.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Floresta de Gironde",
+   "tipo": "regiao",
+   "aliases": [
+    "Gironde"
+   ],
+   "resumo": "Floresta no interior de Filanti que abriga seres místicos e criaturas pavorosas.",
+   "campos": {
+    "Terreno": "Floresta",
+    "Perigos": "Seres místicos e criaturas pavorosas"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Filhos da Terra",
+   "tipo": "cidade",
+   "resumo": "Antigo povoado da Levânia, a leste do Campo Branco e afastado das grandes cidades, cujo deus patrono é Sevides. Cultiva a planta Edisselia.",
+   "campos": {
+    "Reino": "Levânia",
+    "Conhecida por": "Edisselia e a poção Vigor de Sevides"
+   },
+   "paginas": [
+    43,
+    44
+   ]
+  },
+  {
+   "nome": "Edisselia",
+   "tipo": "item",
+   "resumo": "Planta única cultivada em Filhos da Terra, usada como ingrediente da poção Vigor de Sevides.",
+   "campos": {
+    "Tipo": "Planta",
+    "Onde está": "Filhos da Terra"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Vigor de Sevides",
+   "tipo": "item",
+   "resumo": "Poção feita com Edisselia que dá o vigor necessário para suportar as intempéries do deserto e trabalhar no campo o suficiente para a subsistência.",
+   "campos": {
+    "Tipo": "Poção",
+    "Poderes": "Vigor contra as intempéries do deserto e para o trabalho no campo",
+    "Onde está": "Filhos da Terra"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Ludgrim"
+   ],
+   "resumo": "Um dos maiores reinos do Mundo Conhecido, no sul de Tagmar, com muitas florestas, vales e poucas comunidades nas fronteiras, em pleno desenvolvimento. Conduzido pelo sábio rei meio-elfo Darniar e seu conselho; tem liberdade incomum, respeita todas as religiões e acolhe estrangeiros e profissões.",
+   "campos": {
+    "Capital": "Donatar",
+    "Governo": "Monarquia com conselho",
+    "Governante": "Rei Darniar",
+    "Raças": [
+     "Humanos",
+     "Elfos",
+     "Pequeninos",
+     "Anões"
+    ],
+    "Terreno": "Florestas e vales",
+    "Perigos": "Expansionismo verrogari; colônias agrícolas que irritam os elfos"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Darniar",
+   "tipo": "personagem",
+   "aliases": [
+    "Rei Darniar"
+   ],
+   "resumo": "Rei meio-elfo de Ludgrim, conhecido em toda a região, monarca sábio que se apoia em um conselho para decisões como política externa e proteção de Âmiem.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Cargo": "Rei de Ludgrim",
+    "Onde está": "Donatar"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Donatar",
+   "tipo": "cidade",
+   "resumo": "Capital de Ludgrim, onde Kerdal Güindram escreveu seu texto em 1500 D.C.",
+   "campos": {
+    "Reino": "Ludgrim",
+    "Governante": "Rei Darniar"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Mar do Afogado",
+   "tipo": "regiao",
+   "resumo": "Mar a oeste de Ludgrim.",
+   "campos": {
+    "Terreno": "Mar"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Montanhas Morânicas",
+   "tipo": "regiao",
+   "aliases": [
+    "Morânicas"
+   ],
+   "resumo": "Montanhas ao sul de Ludgrim, onde há uma colônia anã afiliada ao reino na parte leste.",
+   "campos": {
+    "Terreno": "Montanhas"
+   },
+   "paginas": [
+    44,
+    47
+   ]
+  },
+  {
+   "nome": "Luna",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Luna"
+   ],
+   "resumo": "Reino com Filanti como fronteira ocidental e Portis ao norte, em momento tenso: monarquia esvaziada, ameaça de invasão e uma misteriosa praga espalhada pelo interior, que diminuiu sua população e exército. Sacerdotes e eruditos de Marana tentam decifrar a peste, que resiste aos mais fortes encantos curativos.",
+   "campos": {
+    "Capital": "Franges",
+    "Governo": "Monarquia enfraquecida",
+    "Perigos": "Peste misteriosa e risco de invasão"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Franges",
+   "tipo": "cidade",
+   "resumo": "Capital de Luna, completamente tomada pela moléstia mortal. Foi a morada do conselheiro Asvante Nordolerim.",
+   "campos": {
+    "Reino": "Luna",
+    "Conhecida por": "Peste"
+   },
+   "paginas": [
+    43,
+    46
+   ]
+  },
+  {
+   "nome": "Peste de Luna",
+   "tipo": "conceito",
+   "resumo": "Misteriosa praga que se espalhou pelas cidades do interior de Luna, diminuiu a população e o exército e resiste aos mais fortes encantos curativos.",
+   "campos": {
+    "Onde": "Luna",
+    "Perigos": "Mortal; Franges está tomada"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Marana",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Marana"
+   ],
+   "resumo": "Reino em militarização por causa da guerra Verrogar-Dantsem, da política agressiva de Filanti e da peste lunense, à beira da paranoia. É uma monarquia democrática de grande população, terra livre e não violenta com muitos não humanos, que cultua principalmente Selimom e Palier.",
+   "campos": {
+    "Governo": "Monarquia democrática",
+    "Raças": [
+     "Humanos de estatura média, tez branca a levemente morena, cabelos encaracolados castanhos a pretos",
+     "Elfos",
+     "Meio-elfos",
+     "Pequeninos"
+    ],
+    "Religião": [
+     "Selimom",
+     "Palier"
+    ],
+    "Economia": "Agricultura, pesca, comércio e manufaturas emergentes",
+    "Perigos": "Militarização e paranoia"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Plana",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Plana",
+    "União das Planícies"
+   ],
+   "resumo": "Reino de planícies entre Calco e Acordo, com humanos, anões, pequeninos e poucos elfos, muitas cidades e estradas de caravanas de comércio. Seus devotos de Cambu estão em toda parte; neutro nos conflitos, funciona como banco para quem teme perder seus valores na guerra e forma com Calco uma região de difusão de conhecimento.",
+   "campos": {
+    "Governo": "Reino com Conselho Maior",
+    "Raças": [
+     "Humanos",
+     "Anões",
+     "Pequeninos",
+     "Elfos"
+    ],
+    "Religião": "Cambu",
+    "Economia": "Comércio, caravanas, banco neutro",
+    "Terreno": "Planícies"
+   },
+   "paginas": [
+    43,
+    44
+   ]
+  },
+  {
+   "nome": "Conselho Maior",
+   "tipo": "organizacao",
+   "resumo": "Conselho político de Plana, no qual os anões participam ativamente.",
+   "campos": {
+    "Sede": "Plana"
+   },
+   "paginas": [
+    47
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Portis"
+   ],
+   "resumo": "Nação de enorme poder mágico, uma magocracia com pouco mais de trinta anos de existência, que louva Palier. Busca boas relações com todos, mesmo inimigos como Azanti; tem planos de exploração e pesquisa e firmou tratado de não agressão com Porto Livre, o que a torna vista com desconfiança.",
+   "campos": {
+    "Capital": "Runa",
+    "Governo": "Magocracia",
+    "Religião": "Palier",
+    "Perigos": "Lugar fascinante e perigoso"
+   },
+   "paginas": [
+    45
+   ]
+  },
+  {
+   "nome": "Runa",
+   "tipo": "cidade",
+   "aliases": [
+    "Cidade-Estado de Runa",
+    "Cidade de Runa"
+   ],
+   "resumo": "Capital de Portis e importante centro de estudos. Antiga cidade-estado, lar do Povo Antigo feiticeiro, fundada sobre ruínas ancestrais em 194 D.C.; a Moldânia lhe declarou guerra em 567 D.C. e ela foi enfraquecida na Guerra de Runa.",
+   "campos": {
+    "Reino": "Portis",
+    "Conhecida por": "Estudos mágicos; povo feiticeiro"
+   },
+   "paginas": [
+    17,
+    18,
+    43,
+    45
+   ]
+  },
+  {
+   "nome": "Runas",
+   "tipo": "povo",
+   "aliases": [
+    "Povo de Runa",
+    "Povo Antigo"
+   ],
+   "resumo": "Povo feiticeiro de Runa, chamado Povo Antigo, que recusou a ajuda e submissão da Moldânia e já vivia em Filanti muito antes da dominação molda.",
+   "campos": {
+    "Onde vive": "Runa, Filanti",
+    "Costumes": "Feitiçaria"
+   },
+   "paginas": [
+    17,
+    19
+   ]
+  },
+  {
+   "nome": "Porto Livre",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Porto Livre"
+   ],
+   "resumo": "Reduto de corsários e criminosos, dividido em baronatos pouco organizados, alvo da hostilidade dos países costeiros. Seu poder está numa grande frota e na aliança com os magos de Portis; é protegido por terra pela Cordilheira da Navalha e por mar por uma barreira de recifes.",
+   "campos": {
+    "Capital": "Quessedir",
+    "Governo": "Baronatos",
+    "Religião": [
+     "Blator",
+     "Ganis"
+    ],
+    "Economia": "Pirataria e porto franco",
+    "Terreno": "Cordilheira da Navalha e recifes"
+   },
+   "paginas": [
+    45
+   ]
+  },
+  {
+   "nome": "Quessedir",
+   "tipo": "cidade",
+   "resumo": "Maior cidade de Porto Livre, porto livre e zona franca onde tudo pode ser comercializado por qualquer um que pague as taxas.",
+   "campos": {
+    "Reino": "Porto Livre",
+    "Conhecida por": "Zona franca"
+   },
+   "paginas": [
+    45
+   ]
+  },
+  {
+   "nome": "Cordilheira da Navalha",
+   "tipo": "regiao",
+   "aliases": [
+    "Navalha"
+   ],
+   "resumo": "Cadeia de montanhas que atravessa Luna e Portis, protege Porto Livre por terra e tem anões imigrantes de Abadom nos sopés.",
+   "campos": {
+    "Terreno": "Cordilheira"
+   },
+   "paginas": [
+    45,
+    46
+   ]
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Verrogar",
+    "Verrogaris"
+   ],
+   "resumo": "Reino que hoje é um dos maiores flagelos, cuja Casa Nobre faz guerra em campanha que diz buscar caminho ao mar através de Dantsem. Seus habitantes são chamados em Âmiem de assassinos de elfos; adoram Blator e Crezir e têm suposto acordo de não agressão com Eredra, negado por esta.",
+   "campos": {
+    "Governo": "Casa Nobre",
+    "Religião": [
+     "Blator",
+     "Crezir"
+    ],
+    "Perigos": "Guerra contra Dantsem; Montes Palomares com piratas e seres de outro plano"
+   },
+   "paginas": [
+    45
+   ]
+  },
+  {
+   "nome": "Casa Nobre de Verrogar",
+   "tipo": "organizacao",
+   "resumo": "Casa nobre que governa Verrogar e conduz a guerra contra Dantsem.",
+   "campos": {
+    "Sede": "Verrogar",
+    "Objetivo": "Abrir caminho ao mar através de Dantsem"
+   },
+   "paginas": [
+    45
+   ]
+  },
+  {
+   "nome": "Montes Palomares",
+   "tipo": "regiao",
+   "aliases": [
+    "Palomares"
+   ],
+   "resumo": "Cadeia a nordeste de Verrogar que se estende por Verrogar e Marana e abriga a maioria dos piratas dos Reinos, além de seres místicos e criaturas de outro plano. Também tem colônias de anões imigrantes.",
+   "campos": {
+    "Terreno": "Montanhas",
+    "Perigos": "Piratas, seres místicos e criaturas de outro plano"
+   },
+   "paginas": [
+    45,
+    47
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Filanti",
+   "para": "Chats",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Chats",
+   "para": "Filanti",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Filanti",
+   "para": "Lago Denégrio",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Filanti",
+   "para": "Luna",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Filanti",
+   "para": "Azanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Filanti",
+   "para": "Conti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Filanti",
+   "para": "Marana",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Filanti",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Filanti",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Filanti",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Mar II",
+   "para": "Filanti",
+   "tipo": "governa"
+  },
+  {
+   "de": "Ludur",
+   "para": "Mar II",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Mutina",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Capela",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Gironde",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Filhos da Terra",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Filhos da Terra",
+   "para": "Campo Branco",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Filhos da Terra",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Edisselia",
+   "para": "Vigor de Sevides",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Edisselia",
+   "para": "Filhos da Terra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Vigor de Sevides",
+   "para": "Filhos da Terra",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Levânia",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Levânia",
+   "para": "Plana",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Levânia",
+   "para": "Ludgrim",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Levânia",
+   "para": "Dartel",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Levânia",
+   "para": "Âmiem",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Levânia",
+   "para": "Região dos Reinos",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Donatar",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Donatar",
+   "para": "Ludgrim",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Levânia",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Âmiem",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Eredra",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Mar do Afogado",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Região das Terras Selvagens",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Montanhas Morânicas",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Região dos Reinos",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Verrogar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Darniar",
+   "para": "Ludgrim",
+   "tipo": "governa"
+  },
+  {
+   "de": "Darniar",
+   "para": "Âmiem",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Luna",
+   "para": "Franges",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Franges",
+   "para": "Luna",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Luna",
+   "para": "Portis",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Luna",
+   "para": "Marana",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Peste de Luna",
+   "para": "Luna",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Marana",
+   "para": "Verrogar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Marana",
+   "para": "Dantsem",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Marana",
+   "para": "Luna",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Marana",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Marana",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Plana",
+   "para": "Calco",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Plana",
+   "para": "Acordo",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Plana",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Conselho Maior",
+   "para": "Plana",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Portis",
+   "para": "Runa",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Runa",
+   "para": "Portis",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Portis",
+   "para": "Porto Livre",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Portis",
+   "para": "Azanti",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Portis",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Portis",
+   "para": "Cidades-Estados",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Runas",
+   "para": "Runa",
+   "tipo": "habita"
+  },
+  {
+   "de": "Porto Livre",
+   "para": "Quessedir",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Quessedir",
+   "para": "Porto Livre",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Porto Livre",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Porto Livre",
+   "para": "Ganis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Cordilheira da Navalha",
+   "para": "Luna",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cordilheira da Navalha",
+   "para": "Portis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cordilheira da Navalha",
+   "para": "Porto Livre",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Casa Nobre de Verrogar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Casa Nobre de Verrogar",
+   "para": "Verrogar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Casa Nobre de Verrogar",
+   "para": "Dantsem",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Âmiem",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Montes Palomares",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montes Palomares",
+   "para": "Marana",
+   "tipo": "fica_em"
+  }
+ ]
+}

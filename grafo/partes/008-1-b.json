@@ -1,0 +1,1268 @@
+{
+ "livro": "008",
+ "paginas": [
+  20,
+  26
+ ],
+ "entidades": [
+  {
+   "nome": "Levânia",
+   "tipo": "reino",
+   "aliases": [
+    "Reino da Levânia",
+    "Reino Unificado da Levânia"
+   ],
+   "resumo": "Reino de clima árido e desértico no oeste do Mundo Conhecido, com sul e leste mais amenos. Seu povo se organiza em três grandes tribos, as Kaliafís, e tem cultura muito própria. Foi o berço da Seita Bankdi e, após a queda desta, voltou a suas fronteiras originais. Hoje tende à unificação das Kaliafís, com o ambicioso Baruk de Sika como provável sucessor do Grande Kaliaf.",
+   "campos": {
+    "Capital": "Sadom",
+    "Governo": "Monarquia tribal, com Grande Kaliaf, três Grandes Kaliafís, pequenas tribos e tribos nômades patriarcais",
+    "Governante": "Grande Kaliaf Moham",
+    "Clima": "Árido, semiárido e desértico; ameno com pradarias e savanas no sul e leste",
+    "Terreno": "Deserto de Blirga, Campo Branco, Montes Moncurianos, vale fértil do rio Aurim",
+    "Economia": [
+     "Comércio marítimo (Sadom, Ingru)",
+     "Artesanato de Ingru",
+     "Agropecuária de Beruni",
+     "Minérios dos Montes Moncurianos"
+    ],
+    "Raças": "Quase só humanos; pequena população não humana em Dameste",
+    "Idioma": "Malês, com o maior número de dialetos",
+    "Religião": [
+     "Ganis",
+     "Maira",
+     "Parom",
+     "Blator",
+     "Crezir",
+     "Sevides",
+     "Selimom",
+     "Lena"
+    ],
+    "Perigos": [
+     "Desertos",
+     "Campo Branco",
+     "Fanatismo racial e religioso de Sika"
+    ],
+    "Magia": "Malvista; só usada com autorização de um vizir",
+    "Fundação": "Sadom foi fundada em 180 d.C."
+   },
+   "paginas": [
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "nome": "Abadom",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino ao norte da Levânia, tomado pelos demonistas na expansão da Seita. Calamidades ali aumentaram o culto a Maira e Parom em Sadom. Rotas marítimas do leste e norte são consideradas perigosas por passarem perto dele.",
+   "campos": {},
+   "paginas": [
+    20,
+    21
+   ]
+  },
+  {
+   "nome": "Âmiem",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino élfico a leste da Levânia, ao norte de Ludgrim, a floresta dos 'nobres dourados'. Teve a rainha Enora como mediadora do acordo entre Ludgrim e os elfos de Siltam.",
+   "campos": {
+    "Raças": "Elfos dourados"
+   },
+   "paginas": [
+    22,
+    31
+   ]
+  },
+  {
+   "nome": "Moldânia",
+   "tipo": "reino",
+   "aliases": [
+    "Moldânia Superior",
+    "grande reino da Moldânia",
+    "Moldas"
+   ],
+   "resumo": "Grande reino/império ao norte de Tagmar, cujo povo (os Moldas) buscou contato com a Levânia a partir de 420 d.C. e foi rejeitado. Foi invadido pelos demonistas, que penetraram em seus domínios, a Moldânia Superior. Viveu época isolacionista por volta de 930 d.C.",
+   "campos": {},
+   "paginas": [
+    20,
+    21
+   ]
+  },
+  {
+   "nome": "Plana",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino cujos comerciantes ampliam o comércio com a Levânia, atrás do artesanato de Ingru, que lhes traz grande lucro.",
+   "campos": {},
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino onde foi inventada a 'prisão sem muros' e onde estudam nobres levanienses, como Moham. Mantém relações diplomáticas estreitas com Sadom.",
+   "campos": {},
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Acordo",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino com o qual Sadom tem uma relação privilegiada.",
+   "campos": {},
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino de magos que mantém embaixada em Rokor, para preparar expedições a Abadom e ao sul do mundo.",
+   "campos": {},
+   "paginas": [
+    22,
+    23
+   ]
+  },
+  {
+   "nome": "Saravossa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Sede da corte da Unificação dos reinos e, segundo o livro, a maior e mais evoluída cidade tagmariana. Após a morte do Mais Sábio (1450), os reinos se desligaram dela. Inspira a semelhança de Marana. Registros eredris de 930 d.C. foram achados lá.",
+   "campos": {
+    "Nota": "O texto da Levânia usa 'Saravossa' de modo obscuro ('Saravossa reanimada consegue impedir a vitória dos demônios')."
+   },
+   "paginas": [
+    21,
+    35
+   ]
+  },
+  {
+   "nome": "Unificação",
+   "tipo": "evento",
+   "aliases": [
+    "grande coalizão dos reinos",
+    "União"
+   ],
+   "resumo": "Projeto de coalizão dos reinos criado pelo Grande Sábio após a derrota da Seita. A Levânia integrou-se em 1408 d.C.; em 1450 d.C., com a morte de sua figura principal, o projeto perdeu continuidade e os reinos retomaram suas autonomias.",
+   "campos": {
+    "Quando": "1407-1450 d.C."
+   },
+   "paginas": [
+    21,
+    38
+   ]
+  },
+  {
+   "nome": "Pacto dos Bankdis",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Pacto convocado por Ras'Zoul em 1140 d.C., assinado por cerca de vinte mil levas ligados ao clã Bankdi, que venderam suas almas ao poder que os levou à vitória contra Sadom. Foi seguido do expurgo de divindades e sacerdotes, queimados vivos, e do surgimento da Seita.",
+   "campos": {
+    "Quando": "1140 d.C.",
+    "Onde": "Levânia"
+   },
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "nome": "A Fúria do Sul",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Período em que os Bankdis, controlando exércitos de monstros e bárbaros do Sul Selvagem, atacaram as populações do que hoje são Ludgrim e Eredra, que caíram na escravidão e na fome.",
+   "campos": {
+    "Onde": [
+     "Ludgrim",
+     "Eredra"
+    ]
+   },
+   "paginas": [
+    21,
+    34
+   ]
+  },
+  {
+   "nome": "Segundo Ciclo",
+   "tipo": "conceito",
+   "aliases": [
+    "Terceiro Ciclo"
+   ],
+   "resumo": "Era anterior ao cataclismo, em cujo fim teria surgido a cultura levaniense e apareceram adoradores de demônios. O Terceiro Ciclo começa depois.",
+   "campos": {},
+   "paginas": [
+    20,
+    23
+   ]
+  },
+  {
+   "nome": "Alevos",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder dos Bankdis que, em 1110 d.C., orou no deserto de Blirga ao deus da guerra e da fúria e voltou garantindo a vitória do clã. Pai de Ras'Zoul.",
+   "campos": {
+    "Cargo": "Líder dos Bankdis",
+    "Raça": "Humano"
+   },
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "nome": "Ras'Zoul",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filho de Alevos, tornou-se Imperador em 1140 d.C. e formou o clã central dos Bankdis. Convocou o Pacto dos Bankdis.",
+   "campos": {
+    "Cargo": "Imperador dos Bankdis"
+   },
+   "paginas": [
+    20
+   ]
+  },
+  {
+   "nome": "Kaliafí da Moncuria",
+   "tipo": "povo",
+   "aliases": [
+    "Tribo da Moncuria",
+    "Kaliafís da Moncuria",
+    "Moncuria"
+   ],
+   "resumo": "Grande tribo ao norte da Levânia, com capital em Sadom, que faz fronteira com Abadom ao norte e com o rio Brual ao sul.",
+   "campos": {
+    "Capital": "Sadom",
+    "Raça": "Humanos"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Kaliafí de Brual",
+   "tipo": "povo",
+   "aliases": [
+    "Tribo de Brual",
+    "Kaliafís de Brual"
+   ],
+   "resumo": "Grande tribo ao centro da Levânia, com capital em Ingru; limita-se ao norte pelo rio Brual e a leste com Verrogar e Dartel. Seu Kaliaf é Olamar.",
+   "campos": {
+    "Capital": "Ingru",
+    "Raça": "Humanos"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Kaliafí de Blirga",
+   "tipo": "povo",
+   "aliases": [
+    "Tribo de Blirga",
+    "Kaliafís de Blirga"
+   ],
+   "resumo": "Grande tribo ao sul da Levânia, com capital em Sika, às margens do rio Aurim; faz divisa com Verrogar, Ludgrim e Âmiem. É a mais ortodoxa e fanática das três.",
+   "campos": {
+    "Capital": "Sika",
+    "Raça": "Humanos",
+    "Costumes": "Penas violentas e fanatismo"
+   },
+   "paginas": [
+    21,
+    23
+   ]
+  },
+  {
+   "nome": "Sadom",
+   "tipo": "cidade",
+   "aliases": [
+    "povo de Sadom"
+   ],
+   "resumo": "Capital da Moncuria e da Levânia, uma das cidades mais antigas do Mundo Conhecido, fundada em 180 d.C. ('porto seguro' no idioma local). Tem o maior porto do reino e o maior templo de Maira Mon, e abriga o Grande Kaliaf, o Grão-vizir e uma grande biblioteca. Teme perder o posto para Sika se Baruk se tornar Grande Kaliaf.",
+   "campos": {
+    "Reino": "Levânia",
+    "População": "Levas",
+    "Governante": "Grande Kaliaf Moham",
+    "Conhecida por": [
+     "Maior porto",
+     "Comércio marítimo",
+     "Arte e beleza",
+     "Biblioteca central"
+    ],
+    "Deuses": [
+     "Ganis",
+     "Maira",
+     "Parom"
+    ],
+    "Justiça": "Penas mais justas; usa a prisão sem muros"
+   },
+   "paginas": [
+    20,
+    22,
+    23
+   ]
+  },
+  {
+   "nome": "Rokor",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade irmã de Sadom, ponto de partida de aventureiros rumo ao deserto, ao Campo Branco, a Dartel e a Abadom. Famosa por rastreadores e guias e por feiras com criaturas raras. Os magos de Portis mantêm ali uma embaixada.",
+   "campos": {
+    "Reino": "Levânia",
+    "Conhecida por": [
+     "Rastreadores e guias do deserto",
+     "Feiras de criaturas raras"
+    ]
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Ingru",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital da tribo de Brual, centro de manufatura e artesanato, com o segundo maior porto do reino. Cidade cosmopolita em contato com Plana e Portis, cujo artesanato é muito procurado. Seu porto está sendo ampliado. A justiça pune com multas e, no máximo, escravidão.",
+   "campos": {
+    "Reino": "Levânia",
+    "Governante": "Kaliaf Olamar",
+    "Deuses": [
+     "Sevides",
+     "Maira",
+     "Selimom"
+    ],
+    "Conhecida por": [
+     "Artesanato",
+     "Segundo maior porto"
+    ]
+   },
+   "paginas": [
+    21,
+    23
+   ]
+  },
+  {
+   "nome": "Dameste",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade irmã de Ingru, considerada cidade santa e neutra, paraíso para quem busca paz espiritual. Abriga a única porção da população não humana da Levânia e templos a vários deuses com quase mil anos.",
+   "campos": {
+    "Reino": "Levânia",
+    "Conhecida por": [
+     "Templos milenares",
+     "Neutralidade",
+     "População não humana"
+    ]
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Sika",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital da tribo de Blirga, às margens do Aurim, sob o punho de ferro do Kaliaf Baruk. Torna-se grande potência militar, com planos de aliança com Verrogar, nacionalismo e exclusão racial. Jovens se alistam aos 14 ou 15 anos e treinam de seis a sete anos. Aplica penas brutais (mutilação, tortura, empalamento).",
+   "campos": {
+    "Reino": "Levânia",
+    "Governante": "Kaliaf Baruk",
+    "Deuses": [
+     "Blator e seus filhos",
+     "Crezir (em ascensão)"
+    ],
+    "Justiça": "Decepação de mãos, ferro quente, tortura, chicotadas, enforcamentos, empalamentos"
+   },
+   "paginas": [
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "nome": "Beruni",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade irmã de Sika, maior centro agropecuário da Levânia (vegetais, grãos, ovelhas e cabras), na margem norte do rio Aurim, perto de uma floresta gigantesca. Influente nas decisões do reino; seu líder Meline é sogro de Baruk. Mantém boas relações com Âmiem e Ludgrim, o que irrita Sika.",
+   "campos": {
+    "Reino": "Levânia",
+    "Conhecida por": "Produção agropecuária"
+   },
+   "paginas": [
+    24,
+    22
+   ]
+  },
+  {
+   "nome": "Altarape",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade recém-descoberta, antes em ruínas, entre Sika e Beruni, perto do Campo Branco. Já foi a joia do deserto e a mais bela cidade levaniense. Está sob o vizir Sarrimede Daruim e é reconstruída com dinheiro de Sika. Dizem guardar pergaminhos de magia antiga e conhecimento de ervas milagrosas.",
+   "campos": {
+    "Reino": "Levânia",
+    "Governante": "Vizir Sarrimede Daruim",
+    "Rumores": "Reconstruída com o dinheiro de Sika, como parte do plano de Baruk de tomar a Levânia."
+   },
+   "paginas": [
+    24,
+    25
+   ]
+  },
+  {
+   "nome": "Montes Moncurianos",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Cadeia montanhosa de picos altos que vai do mar a oeste até a Cordilheira de Sotopor a leste, cortada pelo vale do rio Brual. Boa fonte de minérios explorados por Ingru, com demanda crescente de Sika.",
+   "campos": {
+    "Terreno": "Montanhas",
+    "Habitantes": "Não informado"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Cordilheira de Sotopor",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Cordilheira famosa, de picos altos, onde terminam a leste os Montes Moncurianos.",
+   "campos": {},
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Rio Aurim",
+   "tipo": "regiao",
+   "aliases": [
+    "Aurim"
+   ],
+   "resumo": "Rio que forma a fronteira natural entre Levânia e Ludgrim e banha o sul da Levânia, tornando fértil sua margem norte.",
+   "campos": {},
+   "paginas": [
+    20,
+    24
+   ]
+  },
+  {
+   "nome": "Rio Brual",
+   "tipo": "regiao",
+   "aliases": [
+    "vale do rio Brual"
+   ],
+   "resumo": "Rio que forma um grande vale que corta os Montes Moncurianos e separa as Kaliafís da Moncuria e de Brual.",
+   "campos": {},
+   "paginas": [
+    21,
+    24
+   ]
+  },
+  {
+   "nome": "Deserto de Blirga",
+   "tipo": "regiao",
+   "aliases": [
+    "Blirga"
+   ],
+   "resumo": "Deserto da Levânia que, segundo lendas, nasceu há uns mil anos (500 d.C.) de uma maldição de Maira ou de uma grande explosão numa batalha contra um antigo rei feiticeiro. Contém o Campo Branco. Há quem diga que sempre foi assim, ou que ali ficava a capital dos adoradores de demônios do fim do Segundo Ciclo.",
+   "campos": {
+    "Clima": "Desértico",
+    "Terreno": "Areia",
+    "Perigos": [
+     "Campo Branco"
+    ],
+    "Rumores": "Origem incerta: maldição de Maira, explosão de batalha ou cataclismo divino."
+   },
+   "paginas": [
+    24,
+    25
+   ]
+  },
+  {
+   "nome": "Campo Branco",
+   "tipo": "regiao",
+   "aliases": [
+    "deserto de ossos"
+   ],
+   "resumo": "Área de cerca de 50 km (norte-sul) por 30 km (leste-oeste) no interior do deserto de Blirga, coberta apenas de ossos de anões, elfos, humanos e outras raças, que não se deterioram com o tempo. Há relatos de escadarias que levam a labirintos subterrâneos. É tida como segura, mas temida por histórias de legiões de esqueletos que se levantam e lutam.",
+   "campos": {
+    "Clima": "Desértico",
+    "Terreno": "Ossos e areia",
+    "Perigos": [
+     "Esqueletos que se levantam (relatos)",
+     "Labirintos subterrâneos"
+    ],
+    "Rumores": "Seria uma grande cidade do Segundo Ciclo soterrada, com tesouros e magias poderosíssimas."
+   },
+   "paginas": [
+    25,
+    24
+   ]
+  },
+  {
+   "nome": "Dartel",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Território a leste da Kaliafí de Brual, citado como destino de aventureiros que partem de Rokor.",
+   "campos": {},
+   "paginas": [
+    21,
+    23
+   ]
+  },
+  {
+   "nome": "Kaliaf",
+   "tipo": "conceito",
+   "aliases": [
+    "Grande Kaliaf",
+    "Kaliafís"
+   ],
+   "resumo": "Título dos líderes tribais da Levânia. O Grande Kaliaf ('Líder de todas as Tribos') é o rei de toda a Levânia, escolhido entre os Kaliafs das três tribos maiores; seu poder efetivo pode se resumir à capital. Kaliafí também designa as tribos.",
+   "campos": {},
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Vizir",
+   "tipo": "conceito",
+   "aliases": [
+    "vizires",
+    "Grão-vizir"
+   ],
+   "resumo": "Nobres magos da Levânia, de linhagens de aprendizes, que controlam a magia: só quem tem autorização de um vizir pode usá-la, e o uso sem permissão é crime. O Grão-vizir, braço direito do Grande Kaliaf, fiscaliza a magia do reino todo. Vizires não interferem nas coisas divinas.",
+   "campos": {},
+   "paginas": [
+    22,
+    25
+   ]
+  },
+  {
+   "nome": "Prisão sem Muros",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Pena inventada em Calco em que o condenado trabalha normalmente, mas não pode se ausentar nem se afastar do reino e deve se apresentar à guarda da cidade. Usada em Sadom.",
+   "campos": {},
+   "paginas": [
+    22
+   ]
+  },
+  {
+   "nome": "Malês",
+   "tipo": "conceito",
+   "aliases": [
+    "Malês meridional"
+   ],
+   "resumo": "Língua principal dos reinos humanos; a Levânia tem o maior número de dialetos, alguns bem diferentes da raiz. Em Ludgrim predomina o Malês meridional.",
+   "campos": {
+    "Tipo": "Idioma"
+   },
+   "paginas": [
+    22,
+    31
+   ]
+  },
+  {
+   "nome": "Moham",
+   "tipo": "personagem",
+   "aliases": [
+    "Grande Kaliaf Moham",
+    "Moham, O Alto Iluminado e Grandioso"
+   ],
+   "resumo": "Grande Kaliaf da Levânia e Kaliaf de Sadom, o mais velho dos três líderes. Estudou em Calco, é justo e consciente dos riscos do fanatismo. Perdeu o filho Angrim e não tem herdeiros vivos. Casado com Amenasim, a Linda, filha do líder de Rokor.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Grande Kaliaf",
+    "Onde está": "Sadom",
+    "Rumores": "Dizem que o desaparecimento de Angrim seria uma farsa para protegê-lo."
+   },
+   "paginas": [
+    26,
+    22
+   ]
+  },
+  {
+   "nome": "Angrim",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filho de Moham, desapareceu criança num navio para Calco, onde estudaria.",
+   "campos": {
+    "Rumores": "Dizem que está vivo e voltará para liderar a Levânia unificada."
+   },
+   "paginas": [
+    25,
+    26
+   ]
+  },
+  {
+   "nome": "Mardeil Narmamuk",
+   "tipo": "personagem",
+   "aliases": [
+    "Grão-vizir Mardeil",
+    "Mardeil"
+   ],
+   "resumo": "Grão-vizir da Levânia, braço direito de Moham e articulador de sua ascensão. De estatura singela, barba grisalha, cuidou dos estudos de Moham em Calco. A perda de Angrim abalou a confiança do Grande Kaliaf nele.",
+   "campos": {
+    "Cargo": "Grão-vizir",
+    "Profissão": "Mago",
+    "Onde está": "Sadom"
+   },
+   "paginas": [
+    26,
+    23
+   ]
+  },
+  {
+   "nome": "Olamar",
+   "tipo": "personagem",
+   "aliases": [
+    "Kaliaf Olamar"
+   ],
+   "resumo": "Kaliaf de Ingru, chamado 'o velho', único vivo da época da escolha do Grande Kaliaf. Casado com Lilandi Almiscaris, de Dameste. Tido como líder relapso que delega ao Conselheiro da Justiça, embora sábio; mantém um templo de Lena em seu castelo. Sogro de Baruk.",
+   "campos": {
+    "Cargo": "Kaliaf de Ingru",
+    "Onde está": "Ingru"
+   },
+   "paginas": [
+    26,
+    22
+   ]
+  },
+  {
+   "nome": "Jalil Abemerim",
+   "tipo": "personagem",
+   "aliases": [
+    "Jalil"
+   ],
+   "resumo": "Conselheiro da Justiça de Ingru, casado com a irmã de Baruk. Homem duro e sem honra, capaz de atrocidades, contido apenas por Olamar. Pode ser o próximo Kaliaf de Ingru.",
+   "campos": {
+    "Cargo": "Conselheiro da Justiça de Ingru",
+    "Onde está": "Ingru"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Baruk",
+   "tipo": "personagem",
+   "aliases": [
+    "Kaliaf Baruk"
+   ],
+   "resumo": "Kaliaf de Sika e filho do antigo Grande Kaliaf Barukar. Guerreiro enérgico, formado em academia de Verrogar, forma um grande exército e acumula influência sobre Ingru, Beruni e Altarape. Casado com Meline, filha do líder de Beruni (e, segundo o texto, também filha de Olamar). Provável sucessor de Moham e perigo potencial para o mundo.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Kaliaf de Sika",
+    "Onde está": "Sika",
+    "Objetivos": "Unificar a Levânia sob seu comando; possível guerra contra Ludgrim",
+    "Nota": "O livro diz que Baruk é casado com a filha do líder de Beruni (Meline) e, noutro trecho, com a filha de Olamar; e que Jalil é casado com a irmã de Baruk."
+   },
+   "paginas": [
+    26,
+    22,
+    23
+   ]
+  },
+  {
+   "nome": "Sarrimede Daruim",
+   "tipo": "personagem",
+   "aliases": [
+    "Vizir Sarrimede"
+   ],
+   "resumo": "Vizir de Altarape, primo em segundo grau de Baruk e único de sua família com poderes arcanos. Primeiro vizir a governar uma cidade, por decreto de Baruk. Poucas palavras, muita influência, muito temido.",
+   "campos": {
+    "Cargo": "Vizir de Altarape",
+    "Profissão": "Mago",
+    "Onde está": "Altarape"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Barukar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Guerreiro e antigo Grande Kaliaf, pai de Baruk, morto de forma nebulosa pouco antes da eleição de Moham.",
+   "campos": {
+    "Cargo": "Antigo Grande Kaliaf"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Ganis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus cultuado em Sadom; em lenda levaniense quis matar os primeiros levanienses que chegaram pelo mar.",
+   "campos": {},
+   "paginas": [
+    23,
+    24
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [
+    "Maira Mon",
+    "Maira Vet"
+   ],
+   "resumo": "Divindade cultuada em Sadom (o maior templo de Maira Mon fica lá), Ingru e Ludgrim (Maira Vet, ligada às florestas). Lenda diz que o deserto de Blirga nasceu de uma maldição sua.",
+   "campos": {
+    "Aspectos": [
+     "Maira Mon",
+     "Maira Vet"
+    ]
+   },
+   "paginas": [
+    23,
+    31
+   ]
+  },
+  {
+   "nome": "Parom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus cultuado em Sadom, culto que cresceu após as calamidades em Abadom.",
+   "campos": {},
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus de guerreiros, com grandes templos em Sika, junto a seus filhos. Segundo lenda levaniense, salvou os primeiros levanienses do mar enviando-os a Sadom.",
+   "campos": {
+    "Seguidores": "Povo guerreiro de Sika"
+   },
+   "paginas": [
+    23,
+    24
+   ]
+  },
+  {
+   "nome": "Sevides",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus da agricultura e das colheitas, cultuado em Ingru, em Ludgrim (ajuda nas plantações) e principal divindade de Eredra.",
+   "campos": {
+    "Domínios": [
+     "Agricultura",
+     "Colheitas"
+    ]
+   },
+   "paginas": [
+    23,
+    35,
+    36
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus da Paz"
+   ],
+   "resumo": "Deus da Paz. É o deus mais popular de Ludgrim, onde há sua maior Ordem Sacerdotal, a Ordem do Alvorecer, e uma grande catedral em Donatar. Também cultuado em Ingru.",
+   "campos": {
+    "Domínios": [
+     "Paz"
+    ]
+   },
+   "paginas": [
+    23,
+    31
+   ]
+  },
+  {
+   "nome": "Lena",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade para a qual o Kaliaf Olamar mantém um templo em seu castelo, em Ingru.",
+   "campos": {},
+   "paginas": [
+    23
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Levânia",
+   "para": "Abadom",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Levânia",
+   "para": "Verrogar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Levânia",
+   "para": "Âmiem",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Levânia",
+   "para": "Ludgrim",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Sadom",
+   "para": "Levânia",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Sadom",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rokor",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ingru",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dameste",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Sika",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Beruni",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Altarape",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montes Moncurianos",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Deserto de Blirga",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Campo Branco",
+   "para": "Deserto de Blirga",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Campo Branco",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Aurim",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Brual",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dartel",
+   "para": "Kaliafí de Brual",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Kaliafí da Moncuria",
+   "para": "Levânia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Kaliafí de Brual",
+   "para": "Levânia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Kaliafí de Blirga",
+   "para": "Levânia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Kaliafí da Moncuria",
+   "para": "Sadom",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Kaliafí de Brual",
+   "para": "Ingru",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Kaliafí de Blirga",
+   "para": "Sika",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Kaliafí da Moncuria",
+   "para": "Kaliafí de Brual",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Kaliafí de Brual",
+   "para": "Kaliafí de Blirga",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Sadom",
+   "para": "Rokor",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Ingru",
+   "para": "Dameste",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Sika",
+   "para": "Beruni",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Sika",
+   "para": "Verrogar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Sadom",
+   "para": "Calco",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Sadom",
+   "para": "Acordo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ingru",
+   "para": "Plana",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Ingru",
+   "para": "Portis",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Levânia",
+   "para": "Plana",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Sika",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Portis",
+   "para": "Rokor",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Beruni",
+   "para": "Âmiem",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Beruni",
+   "para": "Ludgrim",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Moham",
+   "para": "Levânia",
+   "tipo": "governa"
+  },
+  {
+   "de": "Moham",
+   "para": "Sadom",
+   "tipo": "governa"
+  },
+  {
+   "de": "Mardeil Narmamuk",
+   "para": "Sadom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mardeil Narmamuk",
+   "para": "Moham",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Olamar",
+   "para": "Ingru",
+   "tipo": "governa"
+  },
+  {
+   "de": "Jalil Abemerim",
+   "para": "Ingru",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Jalil Abemerim",
+   "para": "Olamar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Jalil Abemerim",
+   "para": "Baruk",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Baruk",
+   "para": "Sika",
+   "tipo": "governa"
+  },
+  {
+   "de": "Baruk",
+   "para": "Olamar",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Baruk",
+   "para": "Barukar",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Baruk",
+   "para": "Altarape",
+   "tipo": "governa"
+  },
+  {
+   "de": "Sarrimede Daruim",
+   "para": "Altarape",
+   "tipo": "governa"
+  },
+  {
+   "de": "Sarrimede Daruim",
+   "para": "Baruk",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Sarrimede Daruim",
+   "para": "Baruk",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Angrim",
+   "para": "Moham",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Barukar",
+   "para": "Levânia",
+   "tipo": "governa"
+  },
+  {
+   "de": "Alevos",
+   "para": "Bankdi",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ras'Zoul",
+   "para": "Alevos",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Ras'Zoul",
+   "para": "Bankdi",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ras'Zoul",
+   "para": "Pacto dos Bankdis",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Pacto dos Bankdis",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Levânia",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Seita",
+   "para": "Levânia",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Seita",
+   "para": "Pacto dos Bankdis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Abadom",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Moldânia",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Sadom",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "A Fúria do Sul",
+   "para": "Ludgrim",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "A Fúria do Sul",
+   "para": "Eredra",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Bankdi",
+   "para": "A Fúria do Sul",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Grande Sábio",
+   "para": "Unificação",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Levânia",
+   "para": "Unificação",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Saravossa",
+   "para": "Unificação",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Moham",
+   "para": "Kaliaf",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Mardeil Narmamuk",
+   "para": "Vizir",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Sarrimede Daruim",
+   "para": "Vizir",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Levânia",
+   "para": "Malês",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Prisão sem Muros",
+   "para": "Calco",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Prisão sem Muros",
+   "para": "Sadom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Levânia",
+   "para": "Ganis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sadom",
+   "para": "Ganis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sadom",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sadom",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sika",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sika",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Crezir",
+   "para": "Blator",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Ingru",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ingru",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ingru",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Olamar",
+   "para": "Lena",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ganis",
+   "para": "Blator",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Deserto de Blirga",
+   "para": "Maira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Altarape",
+   "para": "Sika",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

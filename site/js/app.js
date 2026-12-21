@@ -1,0 +1,453 @@
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12.0.2/+esm";
+import DOMPurify from "https://cdn.jsdelivr.net/npm/dompurify@3.1.6/+esm";
+import {
+  estado,
+  carregarBase,
+  buscarEntidades,
+  vizinhos,
+  campoReservado,
+  tipoInfo,
+  tituloLivro,
+  grau,
+  lerPaginas,
+  rotuloTrecho,
+} from "./dados.js";
+import * as ia from "./ia.js";
+import { normalizar } from "./texto.js";
+
+const $ = (s, raiz = document) => raiz.querySelector(s);
+const $$ = (s, raiz = document) => [...raiz.querySelectorAll(s)];
+const el = (tag, attrs = {}, ...filhos) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") n.className = v;
+    else if (k === "html") n.innerHTML = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else if (v !== false && v != null) n.setAttribute(k, v === true ? "" : v);
+  }
+  for (const f of filhos.flat()) if (f != null) n.append(f);
+  return n;
+};
+const md = (texto) => DOMPurify.sanitize(marked.parse(texto, { gfm: true, breaks: false }));
+
+const chipEntidade = (e) =>
+  el("a", { class: "chip", href: `#/explorar/${encodeURIComponent(e.id)}`, style: `--cor:${tipoInfo(e.tipo).cor}`, title: tipoInfo(e.tipo).rotulo }, el("i"), e.nome);
+
+// ---------- navegação ----------
+
+const ABAS = ["perguntar", "explorar", "grafo", "sobre"];
+function rota() {
+  const [, aba = "perguntar", resto = ""] = location.hash.split("/");
+  const atual = ABAS.includes(aba) ? aba : "perguntar";
+  for (const a of ABAS) $(`#aba-${a}`).hidden = a !== atual;
+  for (const link of $$(".abas a")) {
+    if (link.dataset.aba === atual) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  }
+  if (atual === "explorar") mostrarExplorar(decodeURIComponent(resto));
+  if (atual === "grafo") mostrarGrafo();
+  if (atual === "sobre") mostrarSobre();
+}
+
+// ---------- perguntar ----------
+
+const SUGESTOES = {
+  jogador: ["O que é um orco?", "Quais são as raças jogáveis de Tagmar?", "Quem é Selimom e quem o cultua?", "Como funciona a magia para um mago?"],
+  mestre: [
+    "Quero ambientar uma aventura em uma cidade portuária cheia de intriga política",
+    "Preciso de uma região gelada e selvagem, com poucas cidades e criaturas perigosas",
+    "Uma aventura de investigação envolvendo um culto proibido: onde ambientar?",
+    "Descreva Marana para uma campanha: cidades, tensões e NPCs",
+  ],
+};
+let modo = localStorage.getItem("tagmar.modo") || "jogador";
+const historico = [];
+let ocupado = false;
+
+function atualizarModo() {
+  for (const b of $$(".modo button")) b.setAttribute("aria-checked", String(b.dataset.modo === modo));
+  $("#campo-pergunta").placeholder =
+    modo === "mestre" ? "Descreva o lugar ou a aventura que você quer ambientar…" : "Pergunte sobre o mundo, as raças, os deuses, as regras…";
+  const caixa = $("#sugestoes");
+  caixa.replaceChildren(
+    ...SUGESTOES[modo].map((s) =>
+      el("button", { type: "button", class: "chip", onclick: () => (($("#campo-pergunta").value = s), enviar()) }, s)
+    )
+  );
+}
+
+async function enviar() {
+  const campo = $("#campo-pergunta");
+  const pergunta = campo.value.trim();
+  if (!pergunta || ocupado) return;
+  if (!ia.chaveAtual()) {
+    abrirConfig();
+    return;
+  }
+  ocupado = true;
+  $("#btn-enviar").disabled = true;
+  campo.value = "";
+  $("#sugestoes").hidden = true;
+
+  const passos = el("ul", { class: "passos" });
+  const corpo = el("div", { class: "corpo" });
+  const cartao = el("div", { class: "msg-resposta" }, passos, corpo);
+  $("#conversa").append(el("div", { class: "msg-pergunta" }, pergunta), cartao);
+  cartao.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+  const aoPasso = (texto) => {
+    $$("li", passos).forEach((li) => li.classList.remove("ativo"));
+    passos.append(el("li", { class: "ativo" }, texto));
+  };
+
+  try {
+    const r = await ia.perguntar({ pergunta, modo, historico: historico.slice(-3), aoPasso });
+    passos.remove();
+    corpo.innerHTML = md(r.texto);
+    const textoNorm = normalizar(r.texto);
+    const citadas = r.entidades.filter((e) => e && textoNorm.includes(normalizar(e.nome)));
+    const rodape = el("div", { class: "rodape-resposta" });
+    if (citadas.length) rodape.append(el("h4", {}, "Verbetes relacionados"), el("div", { class: "fichas" }, citadas.slice(0, 14).map(chipEntidade)));
+    const livros = [...new Set(r.trechos.map((t) => t.livro))].map(tituloLivro);
+    if (livros.length) rodape.append(el("p", { class: "nota" }, `Consultado em: ${livros.join(" · ")}. Modelo: ${r.modelo}.`));
+    cartao.append(rodape);
+    historico.push({ pergunta, resposta: r.texto });
+  } catch (e) {
+    $$("li", passos).forEach((li) => li.classList.remove("ativo"));
+    corpo.append(el("p", { class: "erro" }, e.message || String(e)));
+  } finally {
+    ocupado = false;
+    $("#btn-enviar").disabled = false;
+  }
+}
+
+// ---------- explorar ----------
+
+let filtroTipo = null;
+let explorarPronto = false;
+
+function prepararExplorar() {
+  if (explorarPronto) return;
+  explorarPronto = true;
+  const contagem = {};
+  for (const e of estado.entidades) contagem[e.tipo] = (contagem[e.tipo] || 0) + 1;
+  const tipos = Object.keys(contagem).sort((a, b) => contagem[b] - contagem[a]);
+  $("#filtros-tipo").replaceChildren(
+    ...tipos.map((t) =>
+      el(
+        "button",
+        {
+          type: "button",
+          class: "chip",
+          style: `--cor:${tipoInfo(t).cor}`,
+          "aria-pressed": "false",
+          "data-tipo": t,
+          onclick: (ev) => {
+            filtroTipo = filtroTipo === t ? null : t;
+            $$("#filtros-tipo .chip").forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.tipo === filtroTipo)));
+            listarEntidades();
+            ev.currentTarget.blur();
+          },
+        },
+        el("i"),
+        `${tipoInfo(t).rotulo} ${contagem[t]}`
+      )
+    )
+  );
+  $("#busca-entidade").addEventListener("input", listarEntidades);
+  listarEntidades();
+}
+
+function listarEntidades() {
+  const q = $("#busca-entidade").value.trim();
+  let lista;
+  if (q) lista = buscarEntidades(q, { tipo: filtroTipo, limite: 200 });
+  else {
+    lista = estado.entidades.filter((e) => !filtroTipo || e.tipo === filtroTipo);
+    lista = [...lista].sort((a, b) => a.nome.localeCompare(b.nome, "pt"));
+  }
+  const total = lista.length;
+  const atual = decodeURIComponent(location.hash.split("/")[2] || "");
+  $("#lista-entidades").replaceChildren(
+    ...lista.slice(0, 400).map((e) =>
+      el("li", {}, el("a", { href: `#/explorar/${encodeURIComponent(e.id)}`, "aria-current": e.id === atual ? "true" : null }, el("span", {}, e.nome), el("small", {}, tipoInfo(e.tipo).rotulo)))
+    )
+  );
+  $("#contagem-entidades").textContent = total > 400 ? `${total} verbetes (mostrando 400; refine a busca)` : `${total} verbetes`;
+}
+
+function mostrarExplorar(id) {
+  prepararExplorar();
+  const ficha = $("#ficha");
+  $$("#lista-entidades a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#/explorar/${encodeURIComponent(id)}`));
+  const e = estado.porId.get(id);
+  if (!e) {
+    if (!id) return;
+    ficha.replaceChildren(el("p", { class: "vazio" }, "Verbete não encontrado."));
+    return;
+  }
+  const info = tipoInfo(e.tipo);
+  const todos = Object.entries(e.campos || {});
+  const campos = todos.filter(([k]) => !campoReservado(k));
+  const reservados = todos.filter(([k]) => campoReservado(k));
+  const grupos = new Map();
+  for (const v of vizinhos(e.id)) {
+    const rotulo = (v.sentido === "saida" ? "" : "← ") + v.tipo.replace(/_/g, " ");
+    if (!grupos.has(rotulo)) grupos.set(rotulo, []);
+    grupos.get(rotulo).push(v.outro);
+  }
+  const trechos = el("div", {}, el("p", { class: "nota" }, "Carregando trechos dos livros…"));
+  const valorCampo = (v) => (Array.isArray(v) ? (v.length > 3 || v.some((x) => String(x).length > 60) ? el("ul", {}, v.map((x) => el("li", {}, String(x)))) : v.join(", ")) : String(v));
+  const partes = [
+    el("div", { class: "tipo", style: `color:${info.cor}` }, info.rotulo),
+    el("h1", {}, e.nome),
+    e.aliases?.length ? el("p", { class: "nota" }, `Também: ${e.aliases.join(", ")}`) : null,
+    el("div", { html: md(e.resumo || "") }),
+    campos.length ? el("dl", {}, campos.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, valorCampo(v))])) : null,
+    reservados.length
+      ? el("details", { class: "reservado", ...(modo === "mestre" ? { open: "" } : {}) }, [
+          el("summary", {}, "Só para o mestre (pode estragar surpresas)"),
+          el("dl", {}, reservados.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, valorCampo(v))])),
+        ])
+      : null,
+    el(
+      "p",
+      {},
+      el(
+        "button",
+        {
+          type: "button",
+          class: "btn-secundario",
+          onclick: () => {
+            location.hash = "#/perguntar";
+            $("#campo-pergunta").value = modo === "mestre" ? `Quero usar ${e.nome} em uma aventura. O que os livros dizem?` : `O que é ${e.nome}?`;
+            enviar();
+          },
+        },
+        "Perguntar ao Compendium sobre isto"
+      )
+    ),
+    grupos.size ? el("h2", {}, "Ligações") : null,
+    grupos.size
+      ? el("ul", { class: "relacoes" }, [...grupos.entries()].map(([rel, outros]) => el("li", {}, el("span", { class: "rel" }, rel), el("span", { class: "fichas" }, outros.map(chipEntidade)))))
+      : null,
+    e.fontes?.length ? el("h2", {}, "Nos livros") : null,
+    e.fontes?.length ? trechos : null,
+  ];
+  ficha.replaceChildren(...partes.filter(Boolean));
+  ficha.scrollTop = 0;
+  if (e.fontes?.length) carregarTrechosDaFicha(e, trechos);
+}
+
+async function carregarTrechosDaFicha(e, alvo) {
+  try {
+    const blocos = [];
+    const nomes = [e.nome, ...(e.aliases || [])].map(normalizar);
+    for (const f of e.fontes.slice(0, 4)) {
+      const ts = await lerPaginas(f.l, f.p, f.p);
+      const melhor = ts.find((t) => nomes.some((n) => normalizar(t.t).includes(n))) || ts[0];
+      if (melhor && !blocos.includes(melhor)) blocos.push(melhor);
+    }
+    if (estado.porId.get(decodeURIComponent(location.hash.split("/")[2] || ""))?.id !== e.id) return;
+    alvo.replaceChildren(
+      ...blocos.map((t) => el("blockquote", { class: "trecho" }, el("cite", {}, rotuloTrecho(t)), el("p", {}, t.t))),
+      el("p", { class: "nota" }, `Fontes: ${e.fontes.map((f) => `${tituloLivro(f.l)}, p. ${f.p}`).join("; ")}`)
+    );
+  } catch (erro) {
+    alvo.replaceChildren(el("p", { class: "nota" }, `Fontes: ${e.fontes.map((f) => `${tituloLivro(f.l)}, p. ${f.p}`).join("; ")}`));
+  }
+}
+
+// ---------- grafo ----------
+
+let grafo = null;
+let limiteGrafo = 400;
+const ocultos = new Set();
+
+async function mostrarGrafo() {
+  const area = $("#grafo-area");
+  if (grafo) {
+    grafo.width(area.clientWidth).height(area.clientHeight);
+    return;
+  }
+  $("#grafo-info").textContent = "Montando o grafo…";
+  const { default: ForceGraph } = await import("https://cdn.jsdelivr.net/npm/force-graph@1.43.5/+esm");
+  const tinta = getComputedStyle(document.body).getPropertyValue("--tinta").trim();
+  const linha = getComputedStyle(document.body).getPropertyValue("--linha").trim();
+  const dados = () => {
+    const todos = estado.entidades.filter((e) => !ocultos.has(e.tipo) && grau(e.id) > 0).map((e) => ({ id: e.id, nome: e.nome, tipo: e.tipo, g: grau(e.id) }));
+    const nodes = todos.sort((a, b) => b.g - a.g).slice(0, limiteGrafo);
+    const ids = new Set(nodes.map((n) => n.id));
+    const links = estado.relacoes.filter((r) => ids.has(r.de) && ids.has(r.para)).map((r) => ({ source: r.de, target: r.para, tipo: r.tipo }));
+    $("#grafo-info").textContent = `${nodes.length} de ${todos.length} verbetes · ${links.length} ligações · clique em um nó para abrir`;
+    return { nodes, links };
+  };
+  grafo = ForceGraph()(area)
+    .width(area.clientWidth)
+    .height(area.clientHeight)
+    .graphData(dados())
+    .nodeId("id")
+    .nodeVal((n) => 1 + Math.sqrt(n.g))
+    .nodeLabel((n) => `${n.nome} (${tipoInfo(n.tipo).rotulo})`)
+    .nodeColor((n) => tipoInfo(n.tipo).cor)
+    .linkColor(() => linha)
+    .linkLabel((l) => l.tipo.replace(/_/g, " "))
+    .linkDirectionalArrowLength(2.5)
+    .linkDirectionalArrowRelPos(1)
+    .cooldownTime(9000)
+    .nodeCanvasObjectMode(() => "after")
+    .nodeCanvasObject((n, ctx, escala) => {
+      if (escala < 1.6 && n.g < 14) return;
+      if (escala < 3.5 && n.g < 5) return;
+      const tam = Math.max(10 / escala, 2.2);
+      ctx.font = `${tam}px system-ui, sans-serif`;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "top";
+      ctx.fillStyle = tinta;
+      ctx.fillText(n.nome, n.x, n.y + Math.sqrt(1 + Math.sqrt(n.g)) * 4 + 1);
+    })
+    .onNodeClick((n) => (location.hash = `#/explorar/${encodeURIComponent(n.id)}`));
+  window.addEventListener("resize", () => !$("#aba-grafo").hidden && grafo.width(area.clientWidth).height(area.clientHeight));
+
+  const contagem = {};
+  for (const e of estado.entidades) contagem[e.tipo] = (contagem[e.tipo] || 0) + 1;
+  const seletor = el(
+    "select",
+    { "aria-label": "Quantos verbetes mostrar", onchange: (ev) => ((limiteGrafo = Number(ev.currentTarget.value)), grafo.graphData(dados())) },
+    [
+      [400, "400 mais ligados"],
+      [1200, "1.200 mais ligados"],
+      [99999, "Todos (pesado)"],
+    ].map(([v, r]) => el("option", { value: v }, r))
+  );
+  $("#grafo-legenda").replaceChildren(
+    seletor,
+    ...Object.keys(contagem)
+      .sort((a, b) => contagem[b] - contagem[a])
+      .map((t) =>
+        el(
+          "button",
+          {
+            type: "button",
+            class: "chip",
+            style: `--cor:${tipoInfo(t).cor}`,
+            "aria-pressed": "true",
+            title: "Mostrar ou ocultar este tipo",
+            onclick: (ev) => {
+              ocultos.has(t) ? ocultos.delete(t) : ocultos.add(t);
+              ev.currentTarget.setAttribute("aria-pressed", String(!ocultos.has(t)));
+              grafo.graphData(dados());
+            },
+          },
+          el("i"),
+          tipoInfo(t).rotulo
+        )
+      )
+  );
+}
+
+// ---------- sobre ----------
+
+function mostrarSobre() {
+  const alvo = $("#lista-livros");
+  if (alvo.childElementCount) return;
+  alvo.append(
+    el(
+      "table",
+      { class: "tabela-livros" },
+      el("thead", {}, el("tr", {}, el("th", {}, "Livro"), el("th", {}, "Categoria"), el("th", {}, "Páginas"))),
+      el(
+        "tbody",
+        {},
+        estado.livros.map((l) =>
+          el("tr", {}, el("td", {}, l.url ? el("a", { href: l.url, target: "_blank", rel: "noopener" }, l.titulo) : l.titulo), el("td", {}, l.categoria + (l.canon === "oficial" ? "" : ` (${l.canon})`)), el("td", {}, String(l.paginas || "")))
+        )
+      )
+    ),
+    el("p", { class: "nota" }, `${estado.entidades.length} verbetes e ${estado.relacoes.length} ligações no grafo.`)
+  );
+}
+
+// ---------- configuração da IA ----------
+
+function atualizarStatus() {
+  const ligado = Boolean(ia.chaveAtual());
+  $("#status-ia").classList.toggle("ligado", ligado);
+  $("#config-desconectado").hidden = ligado;
+  $("#config-conectado").hidden = !ligado;
+  $("#nota-pergunta").textContent = ligado ? "" : "Para receber respostas, conecte uma conta OpenRouter em “IA”. Explorar e Grafo funcionam sem conectar.";
+}
+
+async function abrirConfig() {
+  atualizarStatus();
+  $("#dlg-config").showModal();
+  const sel = $("#campo-modelo");
+  if (sel.options.length) return;
+  try {
+    const modelos = await ia.listarModelos();
+    if (!ia.modeloAtual()) ia.salvarModelo(ia.modeloPadrao(modelos));
+    const grupo = (rotulo, lista) => el("optgroup", { label: rotulo }, lista.map((m) => el("option", { value: m.id }, m.nome)));
+    const porNome = (a, b) => a.nome.localeCompare(b.nome);
+    sel.replaceChildren(
+      el("option", { value: "openrouter/auto" }, "Automático (o OpenRouter escolhe; usa créditos)"),
+      grupo("Grátis", modelos.filter((m) => m.gratis && m.ferramentas).sort(porNome)),
+      grupo("Pagos (usam seus créditos)", modelos.filter((m) => !m.gratis && m.ferramentas).sort(porNome))
+    );
+    sel.value = ia.modeloAtual();
+    if (!sel.value) sel.value = "openrouter/auto";
+  } catch (e) {
+    $("#nota-modelo").textContent = e.message;
+  }
+}
+
+function prepararConfig() {
+  $("#btn-config").addEventListener("click", abrirConfig);
+  $("#btn-oauth").addEventListener("click", () => ia.iniciarLogin());
+  $("#btn-salvar-chave").addEventListener("click", () => {
+    const c = $("#campo-chave").value.trim();
+    if (!c) return;
+    ia.salvarChave(c);
+    $("#campo-chave").value = "";
+    atualizarStatus();
+  });
+  $("#btn-desconectar").addEventListener("click", () => (ia.esquecerChave(), atualizarStatus()));
+  $("#campo-modelo").addEventListener("change", (ev) => ia.salvarModelo(ev.target.value));
+}
+
+// ---------- início ----------
+
+async function iniciar() {
+  prepararConfig();
+  for (const b of $$(".modo button"))
+    b.addEventListener("click", () => {
+      modo = b.dataset.modo;
+      localStorage.setItem("tagmar.modo", modo);
+      atualizarModo();
+    });
+  $("#form-pergunta").addEventListener("submit", (ev) => (ev.preventDefault(), enviar()));
+  $("#campo-pergunta").addEventListener("keydown", (ev) => {
+    if (ev.key === "Enter" && !ev.shiftKey) ev.preventDefault(), enviar();
+  });
+  atualizarModo();
+
+  try {
+    if (await ia.concluirLogin()) {
+      const modelos = await ia.listarModelos().catch(() => []);
+      if (!ia.modeloAtual() && modelos.length) ia.salvarModelo(ia.modeloPadrao(modelos));
+    }
+  } catch (e) {
+    $("#nota-pergunta").textContent = e.message;
+  }
+  atualizarStatus();
+
+  try {
+    await carregarBase();
+  } catch (e) {
+    $("main").prepend(el("p", { class: "erro coluna" }, `Não consegui carregar a base do Compendium: ${e.message}`));
+    return;
+  }
+  window.addEventListener("hashchange", rota);
+  rota();
+}
+
+iniciar();

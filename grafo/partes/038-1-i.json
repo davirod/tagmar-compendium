@@ -1,0 +1,328 @@
+{
+  "livro": "038",
+  "paginas": [65, 70],
+  "entidades": [
+    {
+      "nome": "Dictíneos",
+      "tipo": "povo",
+      "aliases": ["Dictíneo", "Dictineos", "Díctineos", "Povo Dictíneo"],
+      "resumo": "Descendentes dos híctios que se reergueram depois do terror dos Arcondi, sob a liderança do sacerdote Dictos. Povo de doze cidades-estado independentes, com ampla igualdade entre homens e mulheres, que cultua Sarina, Tauram e Bismaral numa única igreja e se opõe ao Império Aktar.",
+      "campos": {
+        "Raça": "Humano",
+        "Onde vive": "Cidades-Estado Dictíneas",
+        "Religião": "Sarina, Tauram e Bismaral",
+        "Costumes": "Casamento sagrado anual; provas reais para escolher monarcas"
+      },
+      "paginas": [65, 70]
+    },
+    {
+      "nome": "Mirtos",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade dictínea ao norte, reconstruída por Dictos e batizada com o nome do nobre coordenador.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas"
+      },
+      "paginas": [67]
+    },
+    {
+      "nome": "Diate",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade dictínea ao norte; seus dirigentes foram depostos pelos Radicais e depois reempossados.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas"
+      },
+      "paginas": [67, 68]
+    },
+    {
+      "nome": "Gazi",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade dictínea ao norte; seus dirigentes foram depostos pelos Radicais e depois reempossados.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas"
+      },
+      "paginas": [67, 68]
+    },
+    {
+      "nome": "Zacro",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade dictínea a leste; seus dirigentes foram depostos pelos Radicais e depois reempossados.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas"
+      },
+      "paginas": [67, 68]
+    },
+    {
+      "nome": "Juktas",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade dictínea a leste, fundada por Dictos.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas"
+      },
+      "paginas": [67]
+    },
+    {
+      "nome": "Mirsim",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade dictínea a leste, batizada com o nome da esposa do nobre Salmanas. Governada nominalmente pelo rei Iurit, mas de fato pela sumo-sacerdotisa Hágia.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas",
+        "Governante": "Rei Iurit"
+      },
+      "paginas": [67, 70]
+    },
+    {
+      "nome": "Nidre",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade dictínea a leste, fundada por Dictos.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas"
+      },
+      "paginas": [67]
+    },
+    {
+      "nome": "Kamaris",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "A última cidade dictínea, a oeste dos Montes Tauram, batizada com o nome da esposa do nobre Chansi.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas"
+      },
+      "paginas": [67]
+    },
+    {
+      "nome": "Cânia",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "A primeira cidade dictínea, fundada por Dictos sob a coordenação de Zargos, que a batizou com o nome da esposa. Única cidade dictínea governada por uma rainha, Asana.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas",
+        "Governante": "Rainha Asana"
+      },
+      "paginas": [65, 67, 70]
+    },
+    {
+      "nome": "Montes Tauram",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Cadeia montanhosa a oeste das cidades dictíneas, com florestas de carvalhos, faias e cedros e clima ameno; nelas nascem os rios Trigom e Sufratis.",
+      "campos": {
+        "Clima": "Ameno",
+        "Terreno": "Montanhas com florestas"
+      },
+      "paginas": [68, 69]
+    },
+    {
+      "nome": "Rio Trigom",
+      "tipo": "regiao",
+      "aliases": ["Trigom"],
+      "resumo": "Rio ao norte das cidades dictíneas que corre para leste até o Mar do Mistério; nasce nos Montes Tauram.",
+      "campos": {},
+      "paginas": [68]
+    },
+    {
+      "nome": "Rio Sufratis",
+      "tipo": "regiao",
+      "aliases": ["Sufratis"],
+      "resumo": "Rio ao norte das cidades dictíneas que corre para oeste até o Mar Norte; nasce nos Montes Tauram.",
+      "campos": {},
+      "paginas": [68]
+    },
+    {
+      "nome": "Mar do Mistério",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Mar a leste, para onde corre o rio Trigom.",
+      "campos": {},
+      "paginas": [68]
+    },
+    {
+      "nome": "Mar Norte",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Mar a oeste, para onde corre o rio Sufratis.",
+      "campos": {},
+      "paginas": [68]
+    },
+    {
+      "nome": "Conselho da Lei",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Órgão legislativo de cada cidade dictínea, composto pelo rei, pela sumo-sacerdotisa e por um representante da nobreza eleito pelos nobres. Nomeia regentes em emergências. As leis seguem costumes e códigos de honra.",
+      "campos": {
+        "Membros": ["Rei ou rainha", "Sumo-sacerdotisa", "Representante da nobreza"]
+      },
+      "paginas": [70]
+    },
+    {
+      "nome": "Conselho de Guerra",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Reúne todos os Conselhos da Lei quando as cidades dictíneas entram em guerra contra nações externas.",
+      "campos": {},
+      "paginas": [70]
+    },
+    {
+      "nome": "Provas Reais",
+      "tipo": "conceito",
+      "aliases": ["provas reais"],
+      "resumo": "Provas que escolhem o rei ou rainha dictíneo entre qualquer nobre, homem ou mulher: sobreviver uma semana no deserto sem víveres, esgrima e arco, luta desarmada, corridas, jogos de inteligência, enigmas e simulações de batalha. Monarquia não-hereditária.",
+      "campos": {},
+      "paginas": [70]
+    },
+    {
+      "nome": "Magistrator",
+      "tipo": "conceito",
+      "aliases": ["magistrator"],
+      "resumo": "Conselheiro informal do rei ou rainha dictíneo, tradicionalmente um nobre sábio e idoso, sem privilégios especiais.",
+      "campos": {},
+      "paginas": [70]
+    },
+    {
+      "nome": "Sumo-Sacerdotisa Dictínea",
+      "tipo": "conceito",
+      "aliases": ["Sumo-sacerdotisa"],
+      "resumo": "Sacerdotisa de cada cidade dictínea, que participa do Conselho da Lei com grande peso. A igreja dictínea adora Sarina, Tauram e Bismaral juntas, com menos poder político que no Império.",
+      "campos": {},
+      "paginas": [70]
+    },
+    {
+      "nome": "Toroc",
+      "tipo": "criatura",
+      "aliases": ["Torocs"],
+      "resumo": "Ave semelhante a um avestruz de 0,8 a 1 m e até 35 kg, agressiva e territorialista; caça como um gavião, fiel ao par, topo da cadeia alimentar, de hábitos diurnos, até 3 filhotes.",
+      "campos": {
+        "Categoria": "Fauna diurna das Cidades-Estado Dictíneas",
+        "Habitat": "Região dictínea",
+        "Comportamento": "Agressivo, territorialista, ataques rápidos"
+      },
+      "paginas": [69]
+    },
+    {
+      "nome": "Balbar",
+      "tipo": "criatura",
+      "aliases": [],
+      "resumo": "Peixe pequeno e ágil de até 10 cm, de carne macia, muito comum nos rios dictíneos.",
+      "campos": {
+        "Categoria": "Fauna diurna das Cidades-Estado Dictíneas",
+        "Habitat": "Rios"
+      },
+      "paginas": [69]
+    },
+    {
+      "nome": "Caonar",
+      "tipo": "criatura",
+      "aliases": [],
+      "resumo": "Pequeno cão do deserto de 30 cm e 7 kg que vive perto dos oásis, só ou em matilhas de até cinco; pode ser domesticado quando filhote.",
+      "campos": {
+        "Categoria": "Fauna diurna das Cidades-Estado Dictíneas",
+        "Habitat": "Oásis",
+        "Organização": "Sozinho ou em matilhas de até 5"
+      },
+      "paginas": [69]
+    },
+    {
+      "nome": "Vespa do Deserto",
+      "tipo": "criatura",
+      "aliases": [],
+      "resumo": "Vespa solitária de até 8 cm dos oásis, agressiva só quando molestada.",
+      "campos": {
+        "Categoria": "Fauna diurna das Cidades-Estado Dictíneas",
+        "Habitat": "Oásis"
+      },
+      "paginas": [69]
+    },
+    {
+      "nome": "Tatu do Deserto",
+      "tipo": "criatura",
+      "aliases": [],
+      "resumo": "Animal noturno de até 50 cm e 10 kg, de carne muito apreciada pelos caçadores.",
+      "campos": {
+        "Categoria": "Fauna noturna das Cidades-Estado Dictíneas",
+        "Habitat": "Deserto"
+      },
+      "paginas": [69]
+    },
+    {
+      "nome": "Serpente Fantasma",
+      "tipo": "criatura",
+      "aliases": [],
+      "resumo": "Serpente noturna de 10 cm e 200 g, venenosa, difícil de ver pela cor da areia.",
+      "campos": {
+        "Categoria": "Fauna noturna das Cidades-Estado Dictíneas",
+        "Habitat": "Deserto",
+        "Ataques": "Picada venenosa"
+      },
+      "paginas": [69]
+    },
+    {
+      "nome": "Cumpina",
+      "tipo": "criatura",
+      "aliases": ["Cumpinas"],
+      "resumo": "Insetos rastejantes noturnos que \"nadam\" na areia, infectando as vítimas com larvas; agem em grupos de 20 a 30 ao redor de carcaças e são sensíveis ao calor.",
+      "campos": {
+        "Categoria": "Fauna noturna das Cidades-Estado Dictíneas",
+        "Habitat": "Deserto",
+        "Organização": "Grupos de 20 a 30",
+        "Pontos fracos": "Sensíveis ao calor"
+      },
+      "paginas": [69]
+    },
+    {
+      "nome": "Botom",
+      "tipo": "conceito",
+      "aliases": [],
+      "resumo": "Tubérculo da região dictínea, rico em água e açúcar, usado em pratos típicos; encontra-se em regiões profundas, trazido à superfície por um caule longo.",
+      "campos": {},
+      "paginas": [70]
+    }
+  ],
+  "relacoes": [
+    { "de": "Dictíneos", "para": "Cidades-Estado Dictíneas", "tipo": "habita" },
+    { "de": "Dictíneos", "para": "Híctios", "tipo": "originario_de" },
+    { "de": "Dictíneos", "para": "Aktares", "tipo": "parente_de" },
+    { "de": "Dictíneos", "para": "Tauram", "tipo": "cultua" },
+    { "de": "Dictíneos", "para": "Sarina", "tipo": "cultua" },
+    { "de": "Dictíneos", "para": "Bismaral", "tipo": "cultua" },
+    { "de": "Dictíneos", "para": "Império Aktar", "tipo": "inimigo_de" },
+    { "de": "Dictíneos", "para": "Povo do Deserto", "tipo": "aliado_de" },
+    { "de": "Mirtos", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Diate", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Gazi", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Zacro", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Juktas", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Mirsim", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Nidre", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Kamaris", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Kamaris", "para": "Montes Tauram", "tipo": "faz_fronteira_com" },
+    { "de": "Cânia", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Cidades-Estado Dictíneas", "para": "Montes Tauram", "tipo": "faz_fronteira_com" },
+    { "de": "Cidades-Estado Dictíneas", "para": "Grande Deserto do Norte", "tipo": "fica_em" },
+    { "de": "Cidades-Estado Dictíneas", "para": "Montes do Destino", "tipo": "faz_fronteira_com" },
+    { "de": "Cidades-Estado Dictíneas", "para": "Montes Kavadiz", "tipo": "faz_fronteira_com" },
+    { "de": "Cidades-Estado Dictíneas", "para": "Muralha dos Deuses", "tipo": "faz_fronteira_com" },
+    { "de": "Rio Trigom", "para": "Mar do Mistério", "tipo": "fica_em" },
+    { "de": "Rio Sufratis", "para": "Mar Norte", "tipo": "fica_em" },
+    { "de": "Rio Trigom", "para": "Montes Tauram", "tipo": "originario_de" },
+    { "de": "Rio Sufratis", "para": "Montes Tauram", "tipo": "originario_de" },
+    { "de": "Conselho da Lei", "para": "Cidades-Estado Dictíneas", "tipo": "governa" },
+    { "de": "Conselho de Guerra", "para": "Conselho da Lei", "tipo": "parte_de" },
+    { "de": "Provas Reais", "para": "Cidades-Estado Dictíneas", "tipo": "parte_de" },
+    { "de": "Magistrator", "para": "Cidades-Estado Dictíneas", "tipo": "parte_de" },
+    { "de": "Sumo-Sacerdotisa Dictínea", "para": "Conselho da Lei", "tipo": "membro_de" },
+    { "de": "Toroc", "para": "Cidades-Estado Dictíneas", "tipo": "habita" },
+    { "de": "Balbar", "para": "Cidades-Estado Dictíneas", "tipo": "habita" },
+    { "de": "Caonar", "para": "Cidades-Estado Dictíneas", "tipo": "habita" },
+    { "de": "Vespa do Deserto", "para": "Cidades-Estado Dictíneas", "tipo": "habita" },
+    { "de": "Tatu do Deserto", "para": "Cidades-Estado Dictíneas", "tipo": "habita" },
+    { "de": "Serpente Fantasma", "para": "Cidades-Estado Dictíneas", "tipo": "habita" },
+    { "de": "Cumpina", "para": "Cidades-Estado Dictíneas", "tipo": "habita" },
+    { "de": "Botom", "para": "Cidades-Estado Dictíneas", "tipo": "originario_de" }
+  ]
+}

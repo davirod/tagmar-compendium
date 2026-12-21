@@ -1,0 +1,684 @@
+{
+ "livro": "023",
+ "paginas": [
+  82,
+  87
+ ],
+ "entidades": [
+  {
+   "nome": "Crizar, A Couraça Sangrenta",
+   "tipo": "item",
+   "resumo": "Armadura completa de couro e escamas de dragão vermelho, troféu de Draku, que dá ao usuário aparência de dragão humanoide e aterroriza oponentes.",
+   "campos": {
+    "Tipo": "Couraça Metálica Completa +8 defesa, +25 absorção",
+    "Origem": "Sagrada",
+    "Raridade": "Única",
+    "Descrição": "Armadura de couro e escamas de dragão vermelho, cobre todo o corpo, aparência de dragão humanoide; inclui grevas, botas, coxeira e elmo",
+    "Poderes": "Aura medonha que a cada 3 turnos atinge os oponentes com efeito similar à magia Covardia (10)",
+    "Restrições": "Por ser completa, nenhuma capa, escudo ou elmo pode ser usado junto",
+    "História": "Obtida por Draku ao derrotar sozinho um dragão vermelho em seu ninho.",
+    "Onde está": "Na tumba mortuária de Draku, cuja localização só os mais graduados da Ordem dos Dragões Vermelhos conhecem"
+   },
+   "paginas": [
+    82
+   ]
+  },
+  {
+   "nome": "Draku",
+   "tipo": "personagem",
+   "resumo": "Encarnação da fúria e da matança, fundador da Ordem dos Dragões Vermelhos, sacerdotes de Crezir; derrotou um dragão vermelho e ficou com sua armadura.",
+   "campos": {
+    "Cargo": "Fundador da Ordem dos Dragões Vermelhos",
+    "Onde está": "Sua tumba mortuária é guardada em segredo pela Ordem"
+   },
+   "paginas": [
+    82
+   ]
+  },
+  {
+   "nome": "Ordem dos Dragões Vermelhos",
+   "tipo": "organizacao",
+   "resumo": "Ordem sacerdotal de Crezir fundada por Draku, com quartel-general construído com parte do tesouro do dragão vermelho.",
+   "campos": {
+    "Líder": "Fundador: Draku"
+   },
+   "paginas": [
+    82
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "resumo": "Divindade cultuada pela Ordem dos Dragões Vermelhos.",
+   "aliases": [
+    "Crezir"
+   ],
+   "paginas": [
+    82
+   ]
+  },
+  {
+   "nome": "Dragão Vermelho",
+   "tipo": "criatura",
+   "resumo": "Dragão de escamas vermelhas; um habitava perto de uma estrada abadrim e outro foi derrotado por Draku.",
+   "paginas": [
+    82,
+    83
+   ]
+  },
+  {
+   "nome": "Covardia",
+   "tipo": "magia",
+   "resumo": "Magia de nível 10 que provoca covardia; Crizar produz efeito similar.",
+   "campos": {
+    "Níveis": "10"
+   },
+   "paginas": [
+    82
+   ]
+  },
+  {
+   "nome": "Cruinar, Aquela que Vive Eternamente",
+   "tipo": "item",
+   "resumo": "Cota de malha de escamas de dragão negro, encantada por sacerdotes de Cruine, que concede vida eterna ao usuário após um ritual e só sai com a morte dele.",
+   "aliases": [
+    "Cruinar"
+   ],
+   "campos": {
+    "Tipo": "Cota de Malha Parcial +5 defesa, +8 absorção",
+    "Origem": "Sagrada",
+    "Raridade": "Única",
+    "Descrição": "Armadura de escamas de dragão negro cheia de runas escritas pela própria peça; símbolo da Ordem de Cruine nas costas",
+    "Poderes": "Imune a magia Profana e Demoníaca; o usuário não sofre os efeitos do tempo e nunca envelhece",
+    "Requisitos": "Ritual com 4 sacerdotes de Cruine e um pouco de sangue de dragão negro; o usuário declara seu objetivo e, se contrariar os preceitos de Cruine, é morto ali mesmo",
+    "Maldições": "Uma vez vestida, só pode ser retirada após a morte; a morte vem quando o portador cumpre o acordo com Cruine ou quando a solidão da imortalidade pesa demais",
+    "História": "Encantada por pequeno grupo de poderosos sacerdotes para combater a horda de mortos-vivos dos inimigos de seu deus."
+   },
+   "paginas": [
+    82,
+    83
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "resumo": "Deus do ciclo da vida e da morte, que combate a imortalidade e os mortos-vivos.",
+   "campos": {
+    "Domínios": "Ciclo da vida e morte"
+   },
+   "paginas": [
+    82,
+    83,
+    84,
+    85
+   ]
+  },
+  {
+   "nome": "Ordem de Cruine",
+   "tipo": "organizacao",
+   "resumo": "Ordem sacerdotal de Cruine, que usa o símbolo estampado em Cruinar.",
+   "paginas": [
+    82
+   ]
+  },
+  {
+   "nome": "Dragão Negro",
+   "tipo": "criatura",
+   "resumo": "Dragão de escamas negras, cujo sangue e escamas são usados no ritual de Cruinar.",
+   "paginas": [
+    82,
+    83
+   ]
+  },
+  {
+   "nome": "Dracus, A Mente Draconiana",
+   "tipo": "item",
+   "resumo": "Elmo de aço com detalhes em ouro, rubis e cauda de dragão em miniatura, que detecta dragões e antecipa seus movimentos; levado pelo príncipe abadrim Rodenar.",
+   "campos": {
+    "Tipo": "Elmo Fechado",
+    "Origem": "Arcana",
+    "Raridade": "Única",
+    "Descrição": "Elmo de aço com detalhes em ouro, 3 rubis na fronte e cauda de dragão em miniatura do topo até o meio das costas",
+    "Poderes": "Indica a posição e o tipo do dragão mais próximo; se o usuário já conhece a criatura, o Mestre faz teste de resistência do dragão contra força 40 e, se falhar, anuncia a ação planejada pelo dragão no turno dos jogadores",
+    "História": "Presente de casamento do mago da corte ao príncipe Rodenar Garra Forte; a noiva morreu num ataque de dragão vermelho. Rodenar o caçou por semanas e partiu levando o elmo.",
+    "Onde está": "Com Rodenar, cujo paradeiro após a caçada é desconhecido"
+   },
+   "paginas": [
+    83
+   ]
+  },
+  {
+   "nome": "Rodenar Garra Forte",
+   "tipo": "personagem",
+   "resumo": "Príncipe abadrim que perdeu a noiva para um dragão vermelho, matou-o com o elmo Dracus e partiu levando o elmo.",
+   "campos": {
+    "Raça": "Abadrim",
+    "Cargo": "Príncipe"
+   },
+   "paginas": [
+    83
+   ]
+  },
+  {
+   "nome": "Abadrim",
+   "tipo": "povo",
+   "resumo": "Povo com reino e príncipe, citado na história de Dracus.",
+   "aliases": [
+    "Abadrins"
+   ],
+   "paginas": [
+    83
+   ]
+  },
+  {
+   "nome": "Entropia",
+   "tipo": "item",
+   "resumo": "Couraça prateada sem runas, forjada pelo demônio Mesgior para corromper almas de servos dos deuses. Desintegra materiais não orgânicos que a toquem.",
+   "campos": {
+    "Tipo": "Couraça Metálica Parcial +4 defesa, +10 absorção",
+    "Origem": "Demoníaca",
+    "Raridade": "Única",
+    "Descrição": "Armadura prateada levemente brilhante, detalhes em preto e cobre, sem runas",
+    "Poderes": "Enquanto vestida por sacerdote ou servo de um deus, desintegra qualquer material não orgânico que a toque; arma que ataca o usuário causa dano normal e depois é destruída. Armas mágicas de Origem Divina são imunes; outras armas mágicas só são destruídas se o portador falhar em Resistência à Magia (força de ataque 10)",
+    "Maldições": "Quem morrer com ela tem a alma enviada direto ao inferno",
+    "História": "Forjada por Mesgior, o Caçador de Almas, com nome de um dos Titãs originais, para ser entregue a um servo dos deuses com alma digna de ser roubada."
+   },
+   "paginas": [
+    83,
+    84
+   ]
+  },
+  {
+   "nome": "Mesgior",
+   "tipo": "divindade",
+   "resumo": "Demônio conhecido como O Caçador de Almas, ferreiro de itens malignos e irmão mais velho de Isjur.",
+   "aliases": [
+    "Mesgior, O Caçador de Almas"
+   ],
+   "campos": {
+    "Domínios": "Caça de almas",
+    "Alinhamento": "Demoníaco"
+   },
+   "paginas": [
+    83,
+    85
+   ]
+  },
+  {
+   "nome": "Escama do Leviatã",
+   "tipo": "item",
+   "resumo": "Escudo azul enegrecido feito de uma escama do Leviatã, que protege embarcações das forças do tempo e do mar, ao custo de sacrificar um servo ou criatura de Ganis.",
+   "campos": {
+    "Tipo": "Escudo Grande +5 (defesa e absorção)",
+    "Origem": "Profana",
+    "Raridade": "Única",
+    "Descrição": "Escudo azul escuro com manchas quase negras, com o símbolo pessoal do antigo rei bankdi circundado por runas demoníacas",
+    "Poderes": "Protege embarcações dos efeitos do tempo e do mar, exceto os causados pelo Leviatã",
+    "Requisitos": "Sacrificar um servo ou criatura de Ganis para cada embarcação protegida",
+    "História": "Obtida por rastreadores de Ras'Zoul nas Geleiras, durante a migração do Leviatã (como a escama foi retirada é um mistério). O barco de Ras'Zoul nunca sofreu um arranhão nas tempestades."
+   },
+   "paginas": [
+    84
+   ]
+  },
+  {
+   "nome": "Leviatã",
+   "tipo": "criatura",
+   "resumo": "Criatura de Ganis que migra pelas Geleiras e, num ciclo final de cinco dias, libera enorme quantidade de água salgada na atmosfera.",
+   "campos": {
+    "Habitat": "Geleiras do sul",
+    "Comportamento": "Migração; fica 5 dias num ponto da região gélida"
+   },
+   "paginas": [
+    84
+   ]
+  },
+  {
+   "nome": "Geleiras",
+   "tipo": "regiao",
+   "resumo": "Região desolada e gélida ao sul de Tagmar, onde o Leviatã migra.",
+   "campos": {
+    "Clima": "Gélido"
+   },
+   "paginas": [
+    84
+   ]
+  },
+  {
+   "nome": "Isjur, O Defensor Silencioso",
+   "tipo": "item",
+   "resumo": "Bracelete cinza orgânico que vira escudo grande de couro negro em combate; contém a alma do demônio Isjur, que transfere para o usuário o dano sofrido por inocentes e guia-o contra demônios.",
+   "aliases": [
+    "Isjur"
+   ],
+   "campos": {
+    "Tipo": "Escudo Grande +3 defesa e absorção (bracelete fora de combate)",
+    "Origem": "Demoníaca",
+    "Raridade": "Única",
+    "Descrição": "Bracelete cinza escuro de massa orgânica; como escudo mantém a mesma cor e aparência, de couro negro",
+    "Poderes": "Se houver pessoa importante para o usuário ou inocente envolvido no combate, transfere para o usuário qualquer dano sofrido por um único desses alvos; guia o portador a demônios e seguidores; nunca protege seres malignos",
+    "História": "Isjur, Defensor Negro, traiu sua raça para proteger a escolhida de Lena, Niara; Mesgior o transformou em bracelete e Niara foi morta; a alma de Isjur possuiu o corpo dela para vingá-la."
+   },
+   "paginas": [
+    84,
+    85
+   ]
+  },
+  {
+   "nome": "Isjur",
+   "tipo": "personagem",
+   "resumo": "Defensor Negro, demônio caído que traiu sua raça por Niara, a quem jurou proteger; foi transformado em bracelete pelo irmão Mesgior.",
+   "aliases": [
+    "Guardião Silencioso"
+   ],
+   "campos": {
+    "Raça": "Demônio (Defensor Negro)",
+    "Objetivos": "Vingança contra Mesgior"
+   },
+   "paginas": [
+    84,
+    85
+   ]
+  },
+  {
+   "nome": "Niara",
+   "tipo": "personagem",
+   "resumo": "Jovem escolhida de Lena, salva por Isjur; foi morta após Mesgior transformar Isjur em bracelete.",
+   "campos": {
+    "Raça": "Humana"
+   },
+   "paginas": [
+    85
+   ]
+  },
+  {
+   "nome": "Lena",
+   "tipo": "divindade",
+   "resumo": "Divindade que tem escolhidas, entre elas Niara.",
+   "paginas": [
+    84
+   ]
+  },
+  {
+   "nome": "Defensor Negro",
+   "tipo": "criatura",
+   "resumo": "Guerreiro demoníaco dos planos infernais; Isjur foi o mais poderoso deles.",
+   "paginas": [
+    84,
+    85
+   ]
+  },
+  {
+   "nome": "Incubus",
+   "tipo": "criatura",
+   "resumo": "Demônio enviado ao plano Material para corromper Niara; falhou e foi morto por Isjur.",
+   "paginas": [
+    84,
+    85
+   ]
+  },
+  {
+   "nome": "Inferno",
+   "tipo": "local",
+   "resumo": "Plano infernal onde nascem os demônios e para onde vão as almas dos que morrem com a Entropia.",
+   "paginas": [
+    83,
+    84,
+    85
+   ]
+  },
+  {
+   "nome": "Jormar, A que Caminha entre os Mortos",
+   "tipo": "item",
+   "resumo": "Armadura negra com detalhes em prata, que faz mortos-vivos pouco inteligentes verem o usuário como aliado e esconde-o dos mais perspicazes.",
+   "campos": {
+    "Tipo": "Couraça Metálica Parcial",
+    "Origem": "Divina",
+    "Raridade": "Única",
+    "Descrição": "Armadura negra com detalhes em prata que parecem dançar em movimentos circulares",
+    "Poderes": "Mortos-vivos sem muita inteligência veem o usuário como aliado; os mais perspicazes (Intelecto maior que 2) não o veem, a menos que usem meios mágicos",
+    "História": "Obtida pelo sacerdote Jorel de Cruine, que a tirou do morto-vivo que o atacou na Cidade Escura, após visão enviada por Cruine."
+   },
+   "paginas": [
+    84,
+    85,
+    86
+   ]
+  },
+  {
+   "nome": "Jorel",
+   "tipo": "personagem",
+   "resumo": "Sacerdote de Cruine banido de Uno por tentativa de motim, que descobriu a Cidade Escura e escapou usando a armadura Jormar.",
+   "aliases": [
+    "Joel"
+   ],
+   "campos": {
+    "Profissão": "Sacerdote de Cruine"
+   },
+   "paginas": [
+    84,
+    85,
+    86
+   ]
+  },
+  {
+   "nome": "Uno",
+   "tipo": "cidade",
+   "resumo": "Cidade comandada pelo Capitão Edil Nargo, de onde Jorel foi banido ao pântano.",
+   "paginas": [
+    84,
+    86
+   ]
+  },
+  {
+   "nome": "Nargo",
+   "tipo": "personagem",
+   "resumo": "Capitão Edil de Uno, que bane amotinados ao pântano.",
+   "aliases": [
+    "Capitão Edil Nargo"
+   ],
+   "campos": {
+    "Cargo": "Capitão Edil de Uno"
+   },
+   "paginas": [
+    84,
+    86
+   ]
+  },
+  {
+   "nome": "Cidade Escura",
+   "tipo": "local",
+   "resumo": "Cidade dos mortos-vivos no pântano perto de Uno, governada pelo Rei Escuro, que desaparece ao nascer do sol.",
+   "campos": {
+    "Perigos": "Mortos-vivos falantes e pensantes; quem morre ali se junta a eles",
+    "Onde fica": "Pântano próximo a Uno"
+   },
+   "paginas": [
+    84,
+    86
+   ]
+  },
+  {
+   "nome": "Rei Escuro",
+   "tipo": "personagem",
+   "resumo": "Senhor da Cidade Escura, poder colossal sobre mortos-vivos.",
+   "paginas": [
+    86
+   ]
+  },
+  {
+   "nome": "Maximus, A Guarda de Blator",
+   "tipo": "item",
+   "resumo": "Couraça dourada com o símbolo de Blator, que ignora metade do dano físico; pertence a Rudor Maximus, Grande Líder dos Servos de Blator.",
+   "campos": {
+    "Tipo": "Couraça Metálica Parcial +5 com absorção mágica",
+    "Origem": "Sagrada",
+    "Raridade": "Única",
+    "Descrição": "Dourada, cor do sol, com símbolo de Blator no peitoral e símbolo pessoal de Maximus nas braçadeiras",
+    "Poderes": "Absorção mágica ignora sempre metade do dano físico causado; dano de origem mágica é sofrido normalmente",
+    "Onde está": "Com Rudor Maximus"
+   },
+   "paginas": [
+    86,
+    87
+   ]
+  },
+  {
+   "nome": "Rudor Maximus",
+   "tipo": "personagem",
+   "resumo": "Senhor da Guerra e Grande Líder dos Servos de Blator, honra os inimigos mortos e realiza ritos funerários.",
+   "campos": {
+    "Cargo": "Grande Líder dos Servos de Blator"
+   },
+   "paginas": [
+    86
+   ]
+  },
+  {
+   "nome": "Servos de Blator",
+   "tipo": "organizacao",
+   "resumo": "Servos de Blator liderados por Rudor Maximus.",
+   "campos": {
+    "Líder": "Rudor Maximus"
+   },
+   "paginas": [
+    86
+   ]
+  },
+  {
+   "nome": "Nebular",
+   "tipo": "item",
+   "resumo": "Armadura de seda prateada do Segundo Ciclo que transforma o usuário em fumaça, alvo de uma expedição do mago real Gildenor.",
+   "campos": {
+    "Tipo": "Couro Rígido (defesa e absorção de couro rígido)",
+    "Origem": "Arcana",
+    "Raridade": "Única",
+    "Descrição": "Feita no modelo de couro rígido mas tecida em seda prateada com traços brancos",
+    "Poderes": "Três vezes por semana o usuário vira fumaça, impossível de atingir fisicamente; só magias acima do nível 10 o afetam",
+    "História": "Gildenor, mago real, achou num tomo de ruína ao norte de Tagmar o relato da armadura do Segundo Ciclo e foi escolhido pelos conselheiros para recuperá-la numa missão em que perderia de qualquer forma."
+   },
+   "paginas": [
+    87
+   ]
+  },
+  {
+   "nome": "Gildenor",
+   "tipo": "personagem",
+   "resumo": "Mago real que descobriu a existência de Nebular e foi encarregado de recuperá-la numa missão armadilha política.",
+   "campos": {
+    "Profissão": "Mago",
+    "Cargo": "Mago real"
+   },
+   "paginas": [
+    87
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Crizar, A Couraça Sangrenta",
+   "para": "Draku",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Draku",
+   "para": "Ordem dos Dragões Vermelhos",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Draku",
+   "para": "Dragão Vermelho",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ordem dos Dragões Vermelhos",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Draku",
+   "para": "Ordem dos Dragões Vermelhos",
+   "tipo": "criou"
+  },
+  {
+   "de": "Crizar, A Couraça Sangrenta",
+   "para": "Covardia",
+   "tipo": "usa"
+  },
+  {
+   "de": "Cruinar, Aquela que Vive Eternamente",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Cruine",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Cruinar, Aquela que Vive Eternamente",
+   "para": "Ordem de Cruine",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Cruinar, Aquela que Vive Eternamente",
+   "para": "Dragão Negro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Dracus, A Mente Draconiana",
+   "para": "Rodenar Garra Forte",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Rodenar Garra Forte",
+   "para": "Abadrim",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Rodenar Garra Forte",
+   "para": "Dragão Vermelho",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Mesgior",
+   "para": "Entropia",
+   "tipo": "criou"
+  },
+  {
+   "de": "Entropia",
+   "para": "Inferno",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Escama do Leviatã",
+   "para": "Ras'Zoul",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Leviatã",
+   "para": "Ganis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Leviatã",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Escama do Leviatã",
+   "para": "Leviatã",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Isjur",
+   "para": "Isjur, O Defensor Silencioso",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Isjur",
+   "para": "Mesgior",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Mesgior",
+   "para": "Isjur",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Isjur",
+   "para": "Niara",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Niara",
+   "para": "Lena",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Isjur",
+   "para": "Defensor Negro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Incubus",
+   "para": "Niara",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Isjur",
+   "para": "Incubus",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Isjur",
+   "para": "Inferno",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Mesgior",
+   "para": "Isjur, O Defensor Silencioso",
+   "tipo": "criou"
+  },
+  {
+   "de": "Jormar, A que Caminha entre os Mortos",
+   "para": "Jorel",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Jorel",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Jorel",
+   "para": "Uno",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Cidade Escura",
+   "para": "Uno",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Nargo",
+   "para": "Uno",
+   "tipo": "governa"
+  },
+  {
+   "de": "Rei Escuro",
+   "para": "Cidade Escura",
+   "tipo": "governa"
+  },
+  {
+   "de": "Maximus, A Guarda de Blator",
+   "para": "Rudor Maximus",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Rudor Maximus",
+   "para": "Servos de Blator",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Servos de Blator",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Maximus, A Guarda de Blator",
+   "para": "Blator",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Nebular",
+   "para": "Gildenor",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Nebular",
+   "para": "Segundo Ciclo",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

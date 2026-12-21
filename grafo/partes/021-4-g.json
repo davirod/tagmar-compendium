@@ -1,0 +1,378 @@
+{
+ "livro": "021",
+ "paginas": [
+  314,
+  322
+ ],
+ "entidades": [
+  {
+   "nome": "Napól",
+   "tipo": "criatura",
+   "aliases": [
+    "Napóis",
+    "Napol"
+   ],
+   "resumo": "Criaturas de aspecto humanoide com parte do corpo coberta de penas, belo par de asas nas costas, olhos afiados e bico curvo de águia, com cores e cristas de penas variadas. Habitam os lugares mais altos, com maiores colônias na Cadeia Ergoniana, e mantêm rotas comerciais aéreas sobre o Mangue. Capital em Arboris, regida pela rainha Perse, a Alta Branca. Sociedade rígida em castas (Família Real, Mestres de Armas, Comerciantes e Livres), amantes de música e artes, com bardos honradíssimos e rastreadores falcoeiros. São necrófagos, em paz e comércio com quase todas as raças dos Mangues, exceto os Sekbets, em guerra acirrada.",
+   "campos": {
+    "Categoria": "Raças Selvagens",
+    "Comportamento": "Sociedade em castas; a rainha e suas filhas governam, incapazes de gerar machos, escolhidos só para reprodução; ao menos 4 Mestres de Armas, cada um com 10 comandantes e batalhões de 2 Campeões, 4 Capitães e 88 soldados; Comerciantes vendem plantas raras, couros e reagentes; prestativos a exploradores de Uno pelo preço certo",
+    "Organização": "Grupo Médio ou Grande",
+    "Habitat": "Mangues",
+    "Estágio": "Comum 1; Fêmea 1; Filhote 1; Sacerdote 1; Ladrão 3; Capitão 5; Bardo 6; Rastreador 6; Sumo Sacerdote 6; Comandante 7; Campeão 10; Mestre das Armas 10; Rainha 11",
+    "Energia física (EF)": "Comum 14(17); Fêmea 10; Filhote 6; Sacerdote 12(19); Ladrão 12(15); Capitão 17(22); Bardo 18(23); Rastreador 14(18); Sumo Sacerdote 12(22); Comandante 17(25); Campeão 21(30); Mestre das Armas 20(30); Rainha 20(33)",
+    "Energia heroica (EH)": "Comum 5; Fêmea 0; Filhote 0; Sacerdote 7; Ladrão 21; Capitão 40; Bardo 54; Rastreador 42; Sumo Sacerdote 42; Comandante 56; Campeão 100; Mestre das Armas 90; Rainha 99",
+    "Defesa": "Comum L1; Fêmea L1; Filhote L1; Sacerdote M1; Ladrão L3; Capitão M2; Bardo M2; Rastreador P1; Sumo Sacerdote M1; Comandante M3; Campeão P4; Mestre das Armas P3; Rainha P2",
+    "Ataques": "Lança leve, Punhal, Gládio, Espada, Machado, Arco simples, Cajado, Lança pesada, Montante, Espada de mão e meia, Mangual",
+    "Habilidades": "Comum: Usar os Sentidos(7); Bardo: Ações Furtivas(10), Arte(10), Etiqueta(10), Persuasão(10), Usar os Sentidos(12) / Ataque Oportuno(10), Esquiva(8), Imprevisibilidade(10); Rainha: Liderança(14), Negociação(14), Persuasão(14), Usar os Sentidos(17) (demais papéis têm perfis próprios)",
+    "Magias e poderes especiais": "Bardo: magias Básicas de Bardo (6 de nível 1, 2 de nível 3, 1 de nível 6); Rastreador: Básicas de Rastreador (6/2/1); Sumo Sacerdote: Básicas de Sacerdote (6 de nível 1, 3 de nível 3, 2 de nível 6)",
+    "Peso e altura": "Comum 49 Kg; Fêmea 25 Kg; Filhote 10 Kg; Bardo 64 Kg; Campeão e Mestre das Armas 81 Kg / 2,2 m; Rainha 81 Kg",
+    "Atributos": "Comum: INT(-1), AUR(0), CAR(0), FOR(0), FIS(0), AGI(1), PER(4); Rainha: INT(1), AUR(3), CAR(1), FOR(3), FIS(2), AGI(2), PER(4)",
+    "Pontos fortes": [
+     "Voam (velocidade 25 voando, 15 em terra firme)",
+     "Profundos conhecedores dos Mangues",
+     "Falcões treinados que parecem mágicos"
+    ],
+    "Pontos fracos": "Em guerra acirrada contra os Sekbets",
+    "Variantes": [
+     "Napól Comum",
+     "Napól Fêmea",
+     "Napól Filhote",
+     "Napól Sacerdote",
+     "Napól Ladrão",
+     "Napól Capitão",
+     "Napól Bardo",
+     "Napól Rastreador",
+     "Napól Sumo Sacerdote",
+     "Napól Comandante",
+     "Napól Campeão",
+     "Napól Mestre das Armas",
+     "Napól Rainha"
+    ]
+   },
+   "paginas": [
+    314,
+    315,
+    316
+   ]
+  },
+  {
+   "nome": "Ogro",
+   "tipo": "criatura",
+   "aliases": [
+    "Ogros"
+   ],
+   "resumo": "Humanoide de cerca de 2,5 m, extremamente forte e largo, com leve pelagem castanha e roupas de pele curtida grosseira equivalentes a armadura de couro rígido. Vive afastado dos humanos em clãs de 31 a 40 indivíduos, metade filhotes, liderados sempre pelo mais forte, com território de cerca de 3 km patrulhado por 3 a 6 adultos. Alguns saem em busca de aventuras e viram salteadores ou são recrutados por gente inescrupulosa. Isolacionistas, tratam intrusos capturados com hostilidade; a maioria é obtusa, mas alguns têm certa inteligência.",
+   "campos": {
+    "Categoria": "Raças Selvagens",
+    "Comportamento": "Isolacionistas; patrulhas expulsam ou atacam intrusos e chamam reforços; intrusos capturados são interrogados pelo chefe (Persuasão Muito Difícil) e podem ser executados ou escravizados; grupos de salteadores de 2 a 11 ogros",
+    "Organização": "Grupo Médio",
+    "Habitat": "Planícies, florestas, montanhas etc., longe das áreas humanas",
+    "Estágio": "Filhote 1; Fêmea 3; Comum 5; Líder 8",
+    "Energia física (EF)": "Filhote 14; Fêmea 22; Comum 25; Líder 29",
+    "Energia heroica (EH)": "Filhote 0; Fêmea 0; Comum 40; Líder 64",
+    "Defesa": "Filhote L0; Fêmea L0; Comum M0; Líder M1",
+    "Ataques": "Filhote: Mordida; Fêmea: Porrete; Comum: Clava; Líder: Lança pesada, Machado de Guerra (com uma mão)",
+    "Habilidades": "Comum: Ações Furtivas(2), Seguir Trilhas(5), Usar os Sentidos(2) / Ataque Oportuno(6); Líder: Ataque Oportuno(9), Imprevisibilidade(9), Voz de Comando(9)",
+    "Peso e altura": "Filhote 49 Kg / 1,9 m; Fêmea 121 Kg / 2,05 m; Comum 156 Kg / 2,2 m; Líder 196 Kg / 2,5 m",
+    "Atributos": "Filhote: INT(-3), AUR(0), CAR(0), FOR(2), FIS(0), AGI(0), PER(-1); Fêmea: INT(-1), AUR(0), CAR(0), FOR(3), FIS(0), AGI(0), PER(1); Comum: INT(-2), AUR(0), CAR(0), FOR(4), FIS(1), AGI(0), PER(1); Líder: INT(-1), AUR(0), CAR(0), FOR(5), FIS(1), AGI(1), PER(1)",
+    "Pontos fortes": [
+     "Extremamente fortes e largos",
+     "O líder usa armas e armaduras melhores, pilhadas de cavaleiros"
+    ],
+    "Pontos fracos": "Maioria extremamente obtusa, capaz só de táticas simples",
+    "Tesouro": "Acumulam vários tesouros em seus lares",
+    "Variantes": [
+     "Ogro Filhote (1)",
+     "Ogro Fêmea (3)",
+     "Ogro Comum (5)",
+     "Ogro Líder (8)"
+    ]
+   },
+   "paginas": [
+    318,
+    319
+   ]
+  },
+  {
+   "nome": "Orco",
+   "tipo": "criatura",
+   "aliases": [
+    "Orcos"
+   ],
+   "resumo": "Ser de aparência humana, incrivelmente feio, com braços grandes, corpo peludo, rosto deformado, caninos inferiores protuberantes e ligeiramente corcunda. Seus hábitos selvagens e brutais o tornam temido e odiado pela população civilizada de Tagmar. É inteligente para se organizar, elaborar táticas e evitar criaturas visivelmente mais poderosas; é a raça selvagem mais fraca fisicamente, mas a mais perigosa por sua inteligência e numerosidade. Cultua o massacre e a guerra, odeia quase todas as raças, com destaque para anões e elfos, e só tem 'boas' relações com ogros e trols. Vive em cidades subterrâneas em montanhas altas e cavernas, sob um rei supremo do clã.",
+   "campos": {
+    "Categoria": "Raças Selvagens",
+    "Comportamento": "Militaristas; o rei e seus conselheiros planejam saques e ataques ao longo do ano; cada tribo tem capitão a cada 30 orcos, comandante a cada 100, mestre-de-armas, campeão, 3 a 10 ladrões, 2 a 6 sacerdotes menores e um sumo sacerdote",
+    "Organização": "Grupo Médio",
+    "Habitat": "Planícies, florestas, montanhas etc.; prefere cidades subterrâneas em montanhas altas e cavernas",
+    "Estágio": "Comum 1; Fêmea 1; Filhote 1; Sacerdote 1; Arqueiro 2; Ladrão 3; Capitão 5; Sumo Sacerdote 6; Comandante 7; Campeão 10; Mestre de Armas 10; Rei 11",
+    "Energia física (EF)": "Comum 18; Fêmea 10; Filhote 6; Sacerdote 16; Arqueiro 17; Ladrão 16; Capitão 18; Sumo Sacerdote 17; Comandante 18; Campeão 21; Mestre de Armas 20; Rei 21",
+    "Energia heroica (EH)": "Comum 0; Fêmea 0; Filhote 0; Sacerdote 7; Arqueiro 14; Ladrão 21; Capitão 45; Sumo Sacerdote 42; Comandante 56; Campeão 100; Mestre de Armas 90; Rei 110",
+    "Defesa": "Comum L1; Fêmea L0; Filhote L0; Sacerdote M0; Arqueiro L2; Ladrão L2; Capitão M1; Sumo Sacerdote M0; Comandante M2; Campeão P3; Mestre de Armas P2; Rei P2",
+    "Ataques": "Lança leve, Punhal, Mordida, Hálito Sagrado (sacerdote), Lança pesada, Arco simples, Gládio, Espada, Machado, Cajado, Montante, Mangual",
+    "Habilidades": "Comum: Ações Furtivas(2), Escalar Superfícies(3), Usar os Sentidos(1); Rei: Ações Furtivas(9), Escalar Superfícies(9), Escrita(2), Liderança(12), Montar Animais(12), Usar os Sentidos(10) / Ataque Oportuno(12) (demais papéis têm perfis próprios)",
+    "Magias e poderes especiais": "Sacerdote: Curas Físicas 1, Covardia 1; Sumo Sacerdote: Curas Físicas 5, Curas Espirituais 4, Runas 3, Covardia 3, Esconjuração 3",
+    "Peso e altura": "Comum 70 Kg / 1,7 m; Fêmea 25 Kg; Filhote 9 Kg; Capitão 64 Kg / 1,8 m; Campeão 81 Kg / 1,9 m; Rei 81 Kg / 2,1 m",
+    "Atributos": "Comum: INT(-1), AUR(0), CAR(0), FOR(2), FIS(2), AGI(1), PER(0); Rei: INT(1), AUR(0), CAR(1), FOR(3), FIS(3), AGI(2), PER(1)",
+    "Pontos fortes": [
+     "Inteligentes e numerosos, com taxa de crescimento alarmante",
+     "Organização militar e táticas"
+    ],
+    "Pontos fracos": "É a raça selvagem mais fraca fisicamente",
+    "Tesouro": "Os clãs possuem vários tesouros; o rei dispõe dos objetos mágicos da tribo",
+    "Variantes": [
+     "Orco Comum",
+     "Orco Fêmea",
+     "Orco Filhote",
+     "Orco Sacerdote",
+     "Orco Arqueiro",
+     "Orco Ladrão",
+     "Orco Capitão",
+     "Orco Sumo Sacerdote",
+     "Orco Comandante",
+     "Orco Campeão",
+     "Orco Mestre de Armas",
+     "Orco Rei"
+    ]
+   },
+   "paginas": [
+    320,
+    321,
+    322
+   ]
+  },
+  {
+   "nome": "Arboris",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital dos Napóis, regida pela rainha Perse, a Alta Branca, e protegida por ao menos quatro Mestres de Armas, cada um responsável por um dos principais pontos de acesso.",
+   "campos": {
+    "Governante": "Rainha Perse, a Alta Branca",
+    "Conhecida por": "Capital dos Napóis"
+   },
+   "paginas": [
+    314
+   ]
+  },
+  {
+   "nome": "Perse",
+   "tipo": "personagem",
+   "aliases": [
+    "a Alta Branca",
+    "rainha Perse"
+   ],
+   "resumo": "Rainha atual dos Napóis, chamada a Alta Branca; suas decisões são seguidas à risca.",
+   "campos": {
+    "Raça": "Napól",
+    "Cargo": "Rainha de Arboris",
+    "Onde está": "Arboris"
+   },
+   "paginas": [
+    314
+   ]
+  },
+  {
+   "nome": "Cadeia Ergoniana",
+   "tipo": "regiao",
+   "aliases": [
+    "Cadeias Ergonianas"
+   ],
+   "resumo": "Cadeia de montanhas onde ficam as maiores colônias dos Napóis; no topo crescem plantas raras que eles comercializam.",
+   "campos": {
+    "Terreno": "Cadeia montanhosa"
+   },
+   "paginas": [
+    314
+   ]
+  },
+  {
+   "nome": "Uno",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Lugar de onde vêm exploradores que os Napóis auxiliam e onde havia um sacerdote de Cruine chamado Jorel.",
+   "campos": {},
+   "paginas": [
+    314,
+    315
+   ]
+  },
+  {
+   "nome": "Jorel",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote de Cruine em Uno, autor de um comentário sobre os Napóis que comem os mortos.",
+   "campos": {
+    "Profissão": "Sacerdote de Cruine",
+    "Onde está": "Uno"
+   },
+   "paginas": [
+    314
+   ]
+  },
+  {
+   "nome": "Lena",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa da Fertilidade, simbolizada por uma Cegonha; seus servos entre os Napóis são os Filhos da Vida, que cuidam dos enfermos e dos ovos e organizam festivais.",
+   "campos": {
+    "Domínios": "Fertilidade",
+    "Símbolo": "Cegonha"
+   },
+   "paginas": [
+    315
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [
+    "Grande Mãe"
+   ],
+   "resumo": "A Grande Mãe, simbolizada por uma Garça rosa e branca; seus sacerdotes entre os Napóis, as Asas Protetoras, cuidam do equilíbrio natural.",
+   "campos": {
+    "Símbolo": "Garça rosa e branca"
+   },
+   "paginas": [
+    315
+   ]
+  },
+  {
+   "nome": "Plandis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus das Profecias, simbolizado por uma Coruja negra; seus sacerdotes entre os Napóis, os Profetas, são guias espirituais.",
+   "campos": {
+    "Domínios": "Profecias",
+    "Símbolo": "Coruja negra"
+   },
+   "paginas": [
+    315
+   ]
+  },
+  {
+   "nome": "Crisagom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus da Ordem, simbolizado por um Falcão dourado e azul; seus servos entre os Napóis, os Espadas do Céu, ensinam cultura e disciplina aos jovens.",
+   "campos": {
+    "Domínios": "Ordem",
+    "Símbolo": "Falcão dourado e azul"
+   },
+   "paginas": [
+    315
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Napól",
+   "para": "Raças Selvagens",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ogro",
+   "para": "Raças Selvagens",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Raças Selvagens",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Napól",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Napól",
+   "para": "Cadeia Ergoniana",
+   "tipo": "habita"
+  },
+  {
+   "de": "Arboris",
+   "para": "Napól",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Perse",
+   "para": "Arboris",
+   "tipo": "governa"
+  },
+  {
+   "de": "Perse",
+   "para": "Napól",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Napól",
+   "para": "Lena",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napól",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napól",
+   "para": "Plandis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napól",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napól",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Napól",
+   "para": "Sekbet",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Napól",
+   "para": "Uno",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Jorel",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Jorel",
+   "para": "Uno",
+   "tipo": "habita"
+  },
+  {
+   "de": "Napól",
+   "para": "Mangues",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Orco",
+   "para": "Anão",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Elfo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Ogro",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Orco",
+   "para": "Trol",
+   "tipo": "aliado_de"
+  }
+ ]
+}

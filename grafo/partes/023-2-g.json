@@ -1,0 +1,655 @@
+{
+ "livro": "023",
+ "paginas": [
+  121,
+  126
+ ],
+ "entidades": [
+  {
+   "nome": "Arca de Lipse",
+   "tipo": "item",
+   "resumo": "Pequena arca élfica sem fundo, presente de casamento de Nalfen a sua filha Lipse, perdida num ataque de ladrões à caravana.",
+   "campos": {
+    "Tipo": "Caixa",
+    "Origem": "Arcana",
+    "Raridade": "Única",
+    "Descrição": "Arca de 50 cm de largura, 70 cm de comprimento e 60 cm de altura, de madeira nobre, adornada com safiras e turmalinas",
+    "Poderes": "Arca sem fundo que carrega diversos objetos pequenos e inanimados sem alterar o peso",
+    "História": "Pertencia à falecida esposa de Nalfen, que a encantou com um encanto perdido e perigoso como presente de casamento a Lipse; a caravana rumo a Caterim foi saqueada.",
+    "Onde está": "Desaparecida, com ladrões"
+   },
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "nome": "Lipse",
+   "tipo": "personagem",
+   "resumo": "Jovem elfa de grande beleza, filha do ilusionista Nalfen, que perdeu o presente de casamento.",
+   "campos": {
+    "Raça": "Elfa"
+   },
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "nome": "Nalfen",
+   "tipo": "personagem",
+   "resumo": "Ilusionista elfo, pai de Lipse, que encantou a Arca de Lipse.",
+   "campos": {
+    "Raça": "Elfo",
+    "Profissão": "Ilusionista"
+   },
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "nome": "Caterim",
+   "tipo": "cidade",
+   "resumo": "Cidade natal do noivo de Lipse, destino da caravana saqueada.",
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "nome": "Armadilha de Licafel",
+   "tipo": "item",
+   "resumo": "Pequena estátua de tentáculos negros com gema escarlate que torna extremamente agressivas todas as criaturas num raio de 100 m; foi usada por Sotet Felre.",
+   "campos": {
+    "Tipo": "Estatueta",
+    "Origem": "Profana",
+    "Raridade": "Única",
+    "Descrição": "Base de onde saem tentáculos negros entrelaçados verticalmente, terminando em gema escarlate oval",
+    "Poderes": "Num raio de 100 m, o estado moral de todas as criaturas torna-se Extremamente Agressivo, salvo Resistência à Magia contra força de ataque 18 (ver Estados Morais na magia Modificar Espírito)",
+    "História": "Sotet Felre, licantropo mau, matou o velho demonista que o encarregara de guardá-la e a testou numa floresta, causando um banho de sangue; sumiu com ela.",
+    "Onde está": "Desconhecido, com Sotet Felre"
+   },
+   "paginas": [
+    121,
+    122
+   ]
+  },
+  {
+   "nome": "Sotet Felre",
+   "tipo": "personagem",
+   "resumo": "Licantropo de má índole, dito Nuvem de Trevas, que matou o demonista que lhe ensinou magia e fugiu com a Armadilha de Licafel.",
+   "aliases": [
+    "Nuvem de Trevas"
+   ],
+   "campos": {
+    "Raça": "Licantropo",
+    "Profissão": "Mago"
+   },
+   "paginas": [
+    121,
+    122
+   ]
+  },
+  {
+   "nome": "Silzastrel",
+   "tipo": "povo",
+   "resumo": "Tribo de licantropos do Império, de cujos remanescentes vieram lendas como a de Sotet Felre.",
+   "aliases": [
+    "Silzastrels"
+   ],
+   "campos": {
+    "Raça": "Licantropo"
+   },
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "nome": "Domo de Arminus",
+   "tipo": "local",
+   "resumo": "Local perto do qual vivia Sotet Felre.",
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "nome": "Baú Darteliano",
+   "tipo": "item",
+   "resumo": "Baú escarlate com poesia em Lanta, criado por pequeninos como fuga de Dartel e hoje portal para o deserto de Blirga.",
+   "campos": {
+    "Tipo": "Baú",
+    "Origem": "Arcana",
+    "Raridade": "Única",
+    "Descrição": "Baú de 1 m³ em tons de vermelho vivo escuro, com runas e uma poesia em Lanta gravada na tampa",
+    "Poderes": "Ao ser aberto, abre portal para o mesmo ponto do deserto de Blirga (Levânia): quem está lá vê uma janela no ar a 3 m de altura. Se levado ao ponto e erguido até a janela, o baú pode implodir ou abrir portal para outro lugar de Tagmar, talvez Dartel",
+    "História": "Feito pelos pequeninos para fugir de Dartel a Tagmar; magos de Levânia mudaram o portal; usado por um circo de Ludgrim, roubado por ferais e depois por trols das sombras do gigante Glartis, onde um grupo de pequeninos e um meio-elfo o achou.",
+    "Onde está": "No covil do gigante Glartis, em caverna perto da nascente do rio Galatel e da floresta de Tambar"
+   },
+   "paginas": [
+    122,
+    123
+   ]
+  },
+  {
+   "nome": "Glartis",
+   "tipo": "criatura",
+   "resumo": "Gigante de duas cabeças, mais inteligente que o comum e inclinado ao mal, que dominava trols das sombras e aterrorizava a região do rio Galatel.",
+   "campos": {
+    "Categoria": "Gigante de duas cabeças"
+   },
+   "paginas": [
+    122,
+    123
+   ]
+  },
+  {
+   "nome": "Trol das Sombras",
+   "tipo": "criatura",
+   "resumo": "Trols amaldiçoados num pacto demoníaco e abandonados por seus senhores há séculos, hoje servos do gigante Glartis; expostos ao sol por uma armadilha.",
+   "campos": {
+    "Categoria": "Trols",
+    "Pontos fracos": "A luz do sol"
+   },
+   "paginas": [
+    122
+   ]
+  },
+  {
+   "nome": "Floresta de Tambar",
+   "tipo": "regiao",
+   "resumo": "Floresta perto de uma caverna na nascente do rio Galatel, onde ferais adoravam o Baú Darteliano.",
+   "campos": {
+    "Terreno": "Floresta"
+   },
+   "paginas": [
+    122,
+    123
+   ]
+  },
+  {
+   "nome": "Rio Galatel",
+   "tipo": "regiao",
+   "resumo": "Rio cuja nascente fica perto da caverna do gigante Glartis.",
+   "paginas": [
+    122
+   ]
+  },
+  {
+   "nome": "Pirlo",
+   "tipo": "personagem",
+   "resumo": "Pequenino do grupo que abriu o Baú Darteliano.",
+   "campos": {
+    "Raça": "Pequenino"
+   },
+   "paginas": [
+    123
+   ]
+  },
+  {
+   "nome": "Lino",
+   "tipo": "personagem",
+   "resumo": "Pequenino do grupo que encontrou o Baú Darteliano.",
+   "campos": {
+    "Raça": "Pequenino"
+   },
+   "paginas": [
+    123
+   ]
+  },
+  {
+   "nome": "Jarbo",
+   "tipo": "personagem",
+   "resumo": "Pequenino do grupo que encontrou o Baú Darteliano.",
+   "campos": {
+    "Raça": "Pequenino"
+   },
+   "paginas": [
+    123
+   ]
+  },
+  {
+   "nome": "Siltam",
+   "tipo": "personagem",
+   "resumo": "Membro (meio-elfo) do grupo que encontrou o Baú Darteliano.",
+   "campos": {
+    "Raça": "Meio-elfo"
+   },
+   "paginas": [
+    123
+   ]
+  },
+  {
+   "nome": "Dameste",
+   "tipo": "local",
+   "resumo": "Local cujos montes são vistos através do portal do Baú Darteliano.",
+   "paginas": [
+    123
+   ]
+  },
+  {
+   "nome": "Lanta",
+   "tipo": "conceito",
+   "resumo": "Língua dos pequeninos, em que está escrita a poesia do Baú Darteliano.",
+   "paginas": [
+    122
+   ]
+  },
+  {
+   "nome": "Bússola Astral",
+   "tipo": "item",
+   "resumo": "Pequena bússola dourada, de agulha flutuante, que indica o caminho a qualquer lugar conhecido; guardada pelo sacerdote Josmar de Plandis.",
+   "campos": {
+    "Tipo": "Bússola",
+    "Origem": "Sagrada",
+    "Raridade": "Única",
+    "Descrição": "Pequena caixa redonda dourada com poucas inscrições e tampa de vidro; agulha dourada que parece flutuar",
+    "Poderes": "Segurar com uma das mãos e pensar num ponto de referência conhecido: a agulha dá tantas voltas quanto os dias de caminhada; se o usuário não conhece o lugar, aponta para alguém que o conheça, sem dar a distância",
+    "História": "Guardada por Josmar, sacerdote de Plandis; a aldeia foi atacada e queimada, e o disfarçado Silas matou o filho Jacar tentando obter a bússola.",
+    "Onde está": "Possivelmente sob o altar do templo da aldeia queimada"
+   },
+   "paginas": [
+    123,
+    124
+   ]
+  },
+  {
+   "nome": "Jacar",
+   "tipo": "personagem",
+   "resumo": "Jovem filho do sacerdote Josmar, morto por Silas ao fugir de sua aldeia com a Bússola Astral.",
+   "paginas": [
+    123,
+    124
+   ]
+  },
+  {
+   "nome": "Josmar",
+   "tipo": "personagem",
+   "resumo": "Sacerdote de Plandis e pai de Jacar, guardião da Bússola Astral, talvez morto no ataque.",
+   "campos": {
+    "Profissão": "Sacerdote de Plandis"
+   },
+   "paginas": [
+    124
+   ]
+  },
+  {
+   "nome": "Silas",
+   "tipo": "personagem",
+   "resumo": "Aparente entregador, na verdade um ser poderoso que se transforma em corvo e comanda os atacantes da aldeia; matou Jacar.",
+   "campos": {
+    "Profissão": "Entregador (disfarce)",
+    "Segredo": "É líder dos atacantes e metamorfo (corvo)"
+   },
+   "paginas": [
+    124
+   ]
+  },
+  {
+   "nome": "Caixa de Miniaris",
+   "tipo": "item",
+   "resumo": "Caixa de madeira que, com argila comum deixada duas noites, a transforma em máscara que dá as feições de quem a usar.",
+   "campos": {
+    "Tipo": "Caixa",
+    "Origem": "Arcana",
+    "Raridade": "Único",
+    "Descrição": "Caixa de madeira de 22 x 16 x 12 cm com pequenos desenhos em alto relevo, interior simples",
+    "Poderes": "Argila deixada 2 noites na caixa dá, por 12 horas, as feições e a forma de qualquer pessoa (sem as habilidades dela)",
+    "História": "Criada pelo alquimista Miniaris para o ator Roberto vingar seus pais, mortos por bandoleiros."
+   },
+   "paginas": [
+    124,
+    125
+   ]
+  },
+  {
+   "nome": "Miniaris",
+   "tipo": "personagem",
+   "resumo": "Alquimista simples e habilidoso que criou a Caixa de Miniaris para Roberto.",
+   "campos": {
+    "Profissão": "Alquimista"
+   },
+   "paginas": [
+    125
+   ]
+  },
+  {
+   "nome": "Roberto",
+   "tipo": "personagem",
+   "resumo": "Jovem ator cujos pais foram mortos por bandoleiros e que usou a Caixa de Miniaris para se vingar.",
+   "campos": {
+    "Profissão": "Ator"
+   },
+   "paginas": [
+    125
+   ]
+  },
+  {
+   "nome": "Copa de Palier",
+   "tipo": "item",
+   "resumo": "Taça de ouro com a runa élfica de 'verdade' no fundo, que obriga quem bebe a dizer a verdade; usada pelo regente de Pino para desmascarar um traidor.",
+   "campos": {
+    "Tipo": "Taça",
+    "Origem": "Sagrada",
+    "Raridade": "Única",
+    "Descrição": "Taça de ouro com desenhos gravados e runa élfica 'verdade' no fundo",
+    "Poderes": "Obriga quem beber a dizer a verdade por 60 minutos, salvo Resistência à Magia contra força de ataque 20",
+    "História": "O regente de Pino pediu a taça a Palier, prometendo-lhe um templo, e descobriu o traidor Torbel; esquecida a promessa, a taça sumiu do tesouro.",
+    "Onde está": "Desaparecida do tesouro do regente de Pino"
+   },
+   "paginas": [
+    125
+   ]
+  },
+  {
+   "nome": "Pino",
+   "tipo": "cidade",
+   "resumo": "Cidade-membro de uma aliança de cidades, governada por um regente que usou a Copa de Palier.",
+   "paginas": [
+    125
+   ]
+  },
+  {
+   "nome": "Torbel",
+   "tipo": "personagem",
+   "resumo": "Comandante que traiu a aliança das cidades e foi desmascarado no banquete do regente de Pino.",
+   "campos": {
+    "Cargo": "Comandante destituído"
+   },
+   "paginas": [
+    125
+   ]
+  },
+  {
+   "nome": "Esferas Guardiãs",
+   "tipo": "item",
+   "resumo": "Três esferas (dourada, azul e branca), criadas por Palier, um mago e um sacerdote, que aprisionam uma criatura cada por até 200 anos; só elfos as usam.",
+   "campos": {
+    "Tipo": "Esferas (3, de 3 cm de raio)",
+    "Origem": "Divina/Sagrada/Arcana",
+    "Raridade": "Única",
+    "Descrição": "Três esferas de 3 cm de raio: dourada, azul e branca",
+    "Poderes": "Cada esfera aprisiona uma criatura por até 200 anos (Resistência à Magia contra força 15 no aprisionamento), podendo ser reaprisionada depois. Vazias, emitem luz azul como Manipulação da Luz (4), 2 vezes ao dia. As esferas são independentes",
+    "Requisitos": "Só elfos",
+    "História": "Conto do diário de Elionen: uma criada por Palier e duas por um grande mago e um grande sacerdote em homenagem ao Grande Pai; a casa nobre guardiã foi destruída no Cataclisma, perdendo-se as esferas.",
+    "Onde está": "Perdidas desde o Cataclisma"
+   },
+   "paginas": [
+    125,
+    126
+   ]
+  },
+  {
+   "nome": "Elionen",
+   "tipo": "personagem",
+   "resumo": "Bardo meio-elfo exilado de Lar, autor do diário que registra a lenda das Esferas Guardiãs.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Profissão": "Bardo"
+   },
+   "paginas": [
+    126
+   ]
+  },
+  {
+   "nome": "Esferas Solares",
+   "tipo": "item",
+   "resumo": "Esferas douradas de 5 cm gravadas com dois sóis, criadas por magos elementalistas no Segundo Ciclo para canalizar o poder do sol; funcionam como baterias de luz.",
+   "campos": {
+    "Tipo": "Esfera",
+    "Origem": "Arcana/Profana (escolha do Mestre)",
+    "Raridade": "Rara",
+    "Descrição": "Esfera dourada de 5 cm de diâmetro com dois sóis gravados",
+    "Poderes": "Acumulam energia usada de forma difusa (ilumina raio de 10 m por 24 horas) ou concentrada (raio que cega um oponente por 30 segundos ou 5 rodadas); carregada, serve 3 usos em qualquer combinação",
+    "História": "Muito usadas no Segundo Ciclo e desaparecidas após o Cataclisma; a Seita teve algumas e criou versões profanas que absorvem toda a luz do local.",
+    "Nota": "A versão profana é mais rara; o texto traz a autoria 'Por Marcos Faria'."
+   },
+   "paginas": [
+    126
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Arca de Lipse",
+   "para": "Nalfen",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Nalfen",
+   "para": "Arca de Lipse",
+   "tipo": "criou"
+  },
+  {
+   "de": "Lipse",
+   "para": "Nalfen",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Arca de Lipse",
+   "para": "Lipse",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Arca de Lipse",
+   "para": "Caterim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Nalfen",
+   "para": "Elfo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Lipse",
+   "para": "Elfo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Armadilha de Licafel",
+   "para": "Sotet Felre",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Sotet Felre",
+   "para": "Silzastrel",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Sotet Felre",
+   "para": "Domo de Arminus",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Baú Darteliano",
+   "para": "Dartel",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Baú Darteliano",
+   "para": "Pequenino",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Baú Darteliano",
+   "para": "Blirga",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Baú Darteliano",
+   "para": "Levânia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Blirga",
+   "para": "Levânia",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Baú Darteliano",
+   "para": "Glartis",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Trol das Sombras",
+   "para": "Glartis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Glartis",
+   "para": "Rio Galatel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Floresta de Tambar",
+   "para": "Rio Galatel",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Pirlo",
+   "para": "Pequenino",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Lino",
+   "para": "Pequenino",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Jarbo",
+   "para": "Pequenino",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Pirlo",
+   "para": "Lino",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Pirlo",
+   "para": "Jarbo",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Pirlo",
+   "para": "Siltam",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Dameste",
+   "para": "Baú Darteliano",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Baú Darteliano",
+   "para": "Lanta",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Pequenino",
+   "para": "Lanta",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Glartis",
+   "para": "Pirlo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Bússola Astral",
+   "para": "Josmar",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Josmar",
+   "para": "Plandis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Jacar",
+   "para": "Josmar",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Silas",
+   "para": "Jacar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Silas",
+   "para": "Josmar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Caixa de Miniaris",
+   "para": "Miniaris",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Miniaris",
+   "para": "Caixa de Miniaris",
+   "tipo": "criou"
+  },
+  {
+   "de": "Roberto",
+   "para": "Caixa de Miniaris",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Miniaris",
+   "para": "Roberto",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Copa de Palier",
+   "para": "Palier",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Copa de Palier",
+   "para": "Pino",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Torbel",
+   "para": "Pino",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Esferas Guardiãs",
+   "para": "Palier",
+   "tipo": "criou"
+  },
+  {
+   "de": "Esferas Guardiãs",
+   "para": "Elfo",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Elionen",
+   "para": "Lar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Esferas Guardiãs",
+   "para": "Cataclismo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elionen",
+   "para": "Esferas Guardiãs",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Esferas Solares",
+   "para": "Segundo Ciclo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Esferas Solares",
+   "para": "Cataclismo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Esferas Solares",
+   "para": "Seita",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

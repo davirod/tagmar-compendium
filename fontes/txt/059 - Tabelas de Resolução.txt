@@ -1,0 +1,715 @@
+===== página 1 =====
+Tabela de Resolução de Ações
+
+-7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 11 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 22 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 33 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 44 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 55 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 66 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 77 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 99 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 11 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 12 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 18 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+
+Tabela de Teste de Resistência Física / Resistência à Magia
+
+FORÇA DE ATAQUE
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+
+-2 14 15 15 16 16 17 17 18 18 19 19
+
+-1 13 14 15 15 16 16 17 17 18 18 19 19
+
+0 12 13 14 15 15 16 16 17 17 18 18 19 19
+
+1 11 12 13 14 15 15 16 16 17 17 18 18 19 19
+
+2 10 11 12 13 14 15 15 16 16 17 17 18 18 19 19
+
+F 3 9 10 11 12 13 14 15 15 16 16 17 17 18 18 19 19
+
+20
+
+O 4 8 9 10 11 12 13 14 15 15 16 16 17 17 18 18 19 19 R 5 7 8 9 10 11 12 13 14 15 15 16 16 17 17 18 18 19 19 Ç 6 7 7 8 9 10 11 12 13 14 15 15 16 16 17 17 18 18 19 A 7 6 7 7 8 9 10 11 12 13 14 15 15 16 16 17 17 18 18
+
+19 19 19
+
+8 6 6 7 7 8 9 10 11 12 13 14 15 15 16 16 17 17 18 D 9 5 6 6 7 7 8 9 10 11 12 13 14 15 15 16 16 17 17 E 10 5 5 6 6 7 7 8 9 10 11 12 13 14 15 15 16 16 17
+
+18 19 18 18 17 18
+
+11 4 5 5 6 6 7 7 8 9 10 11 12 13 14 15 15 16 16 17 17
+
+D 12 4 4 5 5 6 6 7 7 8 9 10 11 12 13 14 15 15 16
+
+16 17
+
+E 13 3 4 4 5 5 6 6 7 7 8 9 10 11 12 13 14 15 15
+
+F 14 3 3 4 4 5 5 6 6 7 7 8 9 10 11 12 13 14 15
+
+E 15
+
+3 3 4 4 5 5 6 6 7 7 8 9 10 11 12 13 14
+
+S 16
+
+3 3 4 4 5 5 6 6 7 7 8 9 10 11 12 13
+
+16 16 15 16 15 15 14 15
+
+A 17
+
+3 3 4 4 5 5 6 6 7 7 8 9 10 11 12 13 14
+
+18
+
+2
+
+19
+
+3 3 4 4 5 5 6 6 7 7 8 9 10 11 12 13 3 3 4 4 5 5 6 6 7 7 8 9 10 11 12
+
+20
+
+33445566778
+
+9
+
+10 11
+
+Tabela de Atenuação de Queda
+
+Cor
+
+Modificador
+
+Verde
+
++ 2 metros
+
+Branco
+
+Nada
+
+Amarelo
+
+- 2 metros
+
+Laranja
+
+- 4 metros
+
+Vermelho
+
+- 6 metros
+
+Azul
+
+- 8 metros
+
+Cinza
+
+- 10 metros
+
+Dano por queda 1 na EF a cada 2 metros -2 metros se a queda for intencional
+
+Tabela de Críticos de Quedas
+
+Tabela de Recuperação
+
+Altura <4 4–7
+8 – 11 12 – 15 16 – 19 20 – 24 25 – 29 30 – 34 35 – 39 40 – 50
+> 50
+
+Resultado Nenhum crítico é causado. Torção de um pé, faz mancar por dois dias.
+
+1 ponto por dia
+
+EF
+
+(caso EF > 0) se estiver descansando ou com esforços
+
+leves.
+
+Quebra um braço, sorteie qual. Cura em três semanas. Quebra uma perna, sorteie qual. Cura em um mês.
+
+2 pontos por hora (dormindo) EH 1 ponto por hora (descansando
+ou com esforço leve).
+
+Quebra as duas pernas. Fica um mês de cama.
+
+Com o Focus
+
+Quebra uma perna e um braço. Fica inconsciente por uma hora Hemorragia interna, cura por magia ou morre em um dia. Quebra da bacia, inconsciente por 3 dias. Cura em 6 meses. Ficou paraplégico. Ficou tetraplégico. Morte instantânea
+
+1 ponto a cada 4 horas ininterruptas de descanso. 100% com 8 horas de sono, Karma 50% com 4 horas de sono. Sem o Focus
+Ritual de Recuperação, de 12 horas ininterruptas, recupera 2 de Karma e causa 4 de dano na EF.
+
+Recuperação de outras quantidades ou EF <=0 apenas com habilidade Medicina ou magias de cura. Fazer esforço pesado impede recuperação de EF ou EH exceto com magia.
+
+===== página 2 =====
+Cor
+
+Corte
+
+O Oponente é decapitado
+
+Tabela de Críticos
+Esmagamento Afundamento torácico destrói os pulmões.
+
+Penetração Golpe perfura o coração.
+
+100%. Corte vaza o olho. A dor paralisa o adversário por duas rodadas
+100%. Corte grande no músculo inutiliza um braço por uma semana.
+75%. Corte mediano no músculo inutiliza um braço por 2 dias.
+75%. Corte na cabeça põe adversário em coma por 1 dia se ele não tiver usando elmo.
+50%. Com um belo golpe, não só atinge como desarma o inimigo.
+50%. Corte no ombro, impõe um ajuste de – 4 por 1 dia.
+25%. Corte leve no músculo do braço dá um ajuste de – 4 na próxima rodada.
+
+100%. Golpe no pulso destrói a articulação, obrigando a amputação em 2 dias. O inimigo é paralisado por duas rodadas.
+100%. Pancada na cabeça. Elmo se parte (caso não seja mágico). Se não tiver Elmo entra em coma por 2 dias.
+75%. Pancada na cabeça. Elmo se parte (caso não seja mágico). Se não tiver Elmo fica desacordado por 2 horas e incapacito por 2 dias.
+75%. Escudo do inimigo se quebra (caso não seja mágico). Na ausência deste o braço quebra (cura em um mês).
+50%. Golpe no tórax derruba o adversário, que deixa cair o que tiver segurando.
+
+100%. Estocada na mão, inutiliza permanentemente. A dor paralisa o inimigo por duas rodadas. 100%. Perfura o músculo do braço e o inutiliza por uma semana.
+75%. Perfura o músculo do braço e o inutiliza por 2 dias.
+75%. Golpe no tronco derruba o adversário se estiver usando escudo. Caso contrário incapacitao por 2 dias. 50% Estocada no peito paralisa o adversário nas próximas 2 rodadas.
+
+50%. Golpe duro no ombro, paralisa o oponente na próxima rodada
+25%. Golpe no ombro desequilibra o adversário na próxima rodada, dando um ajuste de – 4.
+
+50%. Penetração causa ajuste de – 4 por 2 dias. Se for flecha o ajuste é de - 6 até que a mesma seja retirada.
+25% Estocada na perna reduz o movimento à metade e causa um ajuste de – 2 por 1 hora.
+
+Cor
+
+Garras/Mordida
+
+Força do golpe rasga a carótida.
+
+Magia Impacto total da magia mata o adversário.
+
+Falha Um golpe ruim. Erra o adversário.
+
+100%. Ataque no olho arranca o globo ocular e paralisa o adversário por duas rodadas.
+
+100% Impacto no pé do adversário o destrói, e ele fica paralisado por duas rodadas.
+
+Descontrole dá um ajuste de – 3 nas próximas duas rodadas.
+
+100%. Ataque arranca uma orelha e paralisa o adversário por uma rodada.
+
+100%. O poder da magia leva o inimigo a inconsciência por um dia.
+
+Descontrole dá um ajuste de – 4 nas próximas 3 rodadas.
+
+75%. Ataque rasga o braço causando um ajuste de - 8 por 2 dias.
+
+75%. O poder da magia leva o inimigo a inconsciência por meia hora.
+
+Ataque precipitado causa 25 % de dano em si mesmo.
+
+75%. A ferocidade do golpe derruba o adversário 75%. O potente impacto paralisa o adversário,
+
+impedindo de atacar nas próximas 3 rodadas.
+
+impedindo de atacar nas próximas 3 rodadas.
+
+Ataque desastroso causa 50 % de dano em si mesmo.
+
+50%. Feroz ataque na mão desarma o inimigo.
+
+50%. A força da magia arremessa o adversário a Sua arma escapa da sua mão, caindo a 3 metros 2 metros de distância, e ele deixa cair sua arma. de distância.
+
+50%. Rasgo na mão impede o adversário de realizar seu próximo ataque.
+
+50%. O poder da magia atordoa o inimigo, impedindo de realizar seu próximo ataque.
+
+Tropeção o impede de realizar seu próximo ataque.
+
+25%. Ataque desequilibra o inimigo, levando-o a cair e perder uma rodada.
+
+25%. A magia foi evocada com maestria. Economizando 1 de karma OU causando +2 na FA.
+
+Faça um ataque no seu companheiro mais próximo.
+
+Cor
+
+10 a 50 vezes o peso do atacante
+
+Peso acima de 50 vezes
+
+Combate Desarmado
+
+100%. Golpe paralisa por uma rodada causando um ferimento fatal e impondo um ajuste de – 10, depois de 7 rodadas o oponente morre. 100%. Ferimento no oponente reduz o número de ataques pela metade (se for só 1, passa a ser um a cada duas rodadas). 100%. Golpe paralisa o oponente por duas rodadas e impõe um ajuste de – 5 por 10 rodadas.
+
+100%. Ferimento no oponente reduz o número de ataques pela metade (se for só 1, passa a ser um a cada duas rodadas). 100%. Golpe paralisa o oponente por uma rodada e impõe um ajuste de – 5 por 10 rodadas.
+100%. Ferimento desnorteia o oponente impedindo-o de atacar por uma rodada.
+
+100%. Nocaute, oponente fica desmaiado por 1 hora e incapacitado por 2 dias.
+100%. Nocaute, oponente fica desmaiado por meia hora.
+100%. Oponente tonto não ataca por duas rodadas.
+
+75%. Golpe paralisa o oponente por uma rodada 75%. Golpe reduz a velocidade base à metade e o 75%. Golpe desarma o oponente e o derruba, a
+
+e impõe um ajuste de – 5 por 10 rodadas.
+
+impede de realizar sua próxima ação.
+
+arma cai a 3m dele.
+
+75%. Ferimento desnorteia o oponente impedindo-o de atacar por duas rodadas.
+50%. Golpe faz com que o adversário se atrapalhe, impedindo-o de realizar sua próxima ação. 50%. Golpe reduz a velocidade base à metade e impõe ao adversário um ajuste de – 3 por 5 rodadas. 25%. Golpe impõe ao adversário um ajuste de - 3 por 5 rodadas.
+
+75%. Golpe reduz a velocidade base à metade e impõe ao adversário um ajuste de – 3 por 5 rodadas 50%. Golpe impõe ao adversário um ajuste de – 3 por 5 rodadas.
+50%. Golpe impõe ao adversário um ajuste de – 3 por 3 rodadas.
+25%. ataque preciso causa um ajuste de –5 no próximo ataque.
+
+75%. A dor ou falta de ar deixam o oponente grogue. Ajuste de - 5 por 4 rodadas.
+50%. Inchaço e sangramento facial atrapalham a visão. Ajuste de - 3 por 6 rodadas.
+50%. Golpe desarma o oponente, e a arma cai a 2 m dele.
+25%. Golpe no ouvido causa desorientação. Ajuste de -3 por 3 rodadas.
+
+===== página 3 =====
+Tabela de Críticos Opcionais (Corte)
+
+Cor
+
+Leve
+
+Médio
+
+Pesado
+
+100%. Corte na carótida. Morte em 2 turnos. Não existe Golpe certeiro no meio da testa causa morte
+
+magia ou milagre capaz de estancar o sangramento.
+
+instantânea.
+
+O oponente é cortado ao meio.
+
+100%. Corte vaza o olho. A dor paralisa o adversário por duas rodadas.
+
+100%. Corte inutiliza permanentemente uma das pernas do inimigo. A dor paralisa por 3 rodadas e não permite que ele se levante sem ajuda.
+
+100%. Corte profundo no abdômen. Morte em 1 hora se não for estabilizado. Caso o tratamento seja bem sucedido, a recuperação leva uma semana (ajuste de -2 em todas as ações físicas).
+
+100%. Estocada no abdômen. Coma por 2 horas se estiver usando armadura de couro ou nenhuma. Com armaduras metálicas paralisa por 2 rodadas e dá um ajuste de -2 nas seguintes.
+
+100%. Corte profundo na cintura. A dor paralisa o adversário por 3 rodadas e impõe ajuste de –6 por 12 horas. Morte em 1 dia se não for tratado.
+
+100%. Inutiliza permanentemente o braço com que o adversário segura a arma.
+
+75%. Corte no músculo do braço o inutiliza por um dia.
+
+75%. O oponente é levado à inconsciência por duas horas.
+
+75%. Corte na cabeça põe o adversário em coma por um dia se não estiver usando elmo.
+
+75%. Corte na mão desarma o inimigo e impõe um ajuste de -2 por uma hora.
+
+75%. Atinge a mão que empunha a arma, inutilizando-a por uma hora.
+
+75%. Escudo do inimigo se parte (caso não seja mágico). Na ausência deste, corte no braço paralisa por 3 rodadas.
+
+50%. Corte no rosto. Deixa uma cicatriz bem marcada. A dor paralisa o oponente durante uma rodada.
+
+50%. Estocada no abdômen. A dor dá um ajuste de -4 por um dia.
+
+50%. Caso o inimigo esteja lutando com uma arma leve ela se parte, a não ser que seja mágica.
+
+50%. Corte na mão desarma o inimigo. 25%. Corte no rosto deixa uma cicatriz leve.
+
+50%. Atinge a mão que empunha a arma, desarmando o oponente. A arma do inimigo cai a uma distância de 3 metros.
+25%. Corte no antebraço impõe um ajuste de – 2 por 1 dia.
+
+50%. Corte na perna derruba o adversário, que leva 2 rodadas para se levantar. Sua velocidade base é reduzida pela metade por uma semana.
+25%. Corte profundo no maxilar. Dor impõe ajuste de 2 por 1 dia.
+
+Tabela de Críticos Opcionais (Penetração)
+
+Cor
+
+Leve
+
+Médio
+
+Pesado
+
+Flechada certeira no coração. OU Flecha atravessa a garganta.
+
+Golpe perfura o coração. OU Golpe no olho alcança o cérebro.
+
+Arma empala (atravessa) o adversário, matando-o instantaneamente.
+
+100%. Flechada na cabeça deixa o oponente em coma por um dia caso esteja usando elmo. Em caso contrário provoca a morte em 3 dias se não for curado.
+
+100%. Estocada na mão a inutiliza permanentemente. A dor paralisa o inimigo por duas rodadas.
+
+100%. Perfuração no abdômen paralisa o adversário por um dia caso esteja usando armadura metálica. Caso não esteja, provoca a morte em 3 dias se não for curado.
+
+100%. A flecha atravessa a mão que empunha a arma. A dor impõe um ajuste de -6 até a flecha ser retirada. A mão ficará inutilizada por uma semana.
+
+100%. Perfura o ombro do adversário e inutiliza o mesmo por dois dias. Sangramento causa desmaio em 10 rodadas.
+
+100%. Golpe no tronco derruba o adversário se estiver usando escudo. Caso contrário incapacita–o por 2 dias.
+
+75%. Flechada na perna inutiliza a mesma por um dia.
+
+75%. Sangramento devido à perfuração causa perda de mais 1 ponto de EF por rodada durante 5 rodadas.
+
+75%. Arma fica presa na lateral do tórax, causando sérios danos durante a retirada. Causa ajuste de -6 até que seja tratado.
+
+75%. Flechada no ombro inutiliza um dos braços até que a flecha seja retirada.
+
+75%. Perfura a mão do adversário e a inutiliza por uma semana.
+
+75%. Perfuração no músculo da perna reduz o movimento pela metade e impõe um ajuste de –4 por uma semana.
+
+50%. Penetração causa ajuste de –6 até que a flecha seja 50%. Estocada no peito paralisa o adversário na próxima 50%. Penetração impede o uso de um dos braços em
+
+retirada.
+
+rodada.
+
+atividades pesadas por 2 dias.
+
+50%. Penetração causa ajuste de –4 até que a flecha seja retirada.
+
+50%. Estocada faz a arma do adversário voar a 3 metros de distância.
+
+50%. Penetração causa ajuste de – 4 por 2 dias
+
+25%. Penetração causa ajuste de –2 até que a flecha seja 25%. Estocada na perna reduz o movimento à metade e 25%. Estocada desequilibra o adversário, impondo
+
+retirada.
+
+causa um ajuste de – 2 por 1 hora.
+
+ajuste de -4 por 3 rodadas.
+
+Tabela de Críticos Opcionais (Esmagamento)
+
+Cor
+
+Leve
+
+Médio
+
+Pesado
+
+100%. Pancada na cabeça mata em duas rodadas. Não há cura possível.
+
+Parte o elmo, se existir, e causa afundamento craniano fatal.
+
+Afundamento torácico destrói a ossatura, matando imediatamente.
+
+100%. O golpe quebra a mandíbula do adversário (cura em um mês). A dor paralisa por 3 rodadas. Caso esteja usando um elmo fechado causa desequilíbrio que dura por duas rodadas.
+100%. Golpe direto no rosto leva o oponente a nocaute se não estiver usando elmo fechado. Caso contrário, apenas perde sua próxima rodada.
+75%. Acerta a lateral do joelho, que faz o oponente se ajoelhar e perder a próxima rodada se levantando. Além disso impõe ajuste de -3 por um dia.
+
+100%. Golpe no peito paralisa o inimigo por três rodadas. Na ausência de armadura desmaia o adversário.
+100%. Pancada na cabeça. Elmo se parte (caso não seja mágico). Se não tiver elmo entra em coma por 2 dias.
+75%. Golpe na nuca desnorteia o adversário, que deve fazer um ataque ao seu companheiro mais próximo, caso exista.
+
+75%. Acerta ambas as pernas fazendo o inimigo cair e perder 2 rodadas se levantando devido às dores.
+
+75%. Um dos braços é deslocado com o golpe, ficando inutilizado por 7 dias.
+
+50%. Pancada na cabeça deixa o oponente meio atordoado, impondo um ajuste de -4 nas próximas 5 rodadas. Caso ele esteja usando elmo o ajuste é de -2 por duas rodadas.
+50%. Golpe na mão que empunha a arma desarma o oponente. A dor impõe ajuste de -5 na próxima rodada caso use outra arma.
+25%. Golpe duro no antebraço causa um ajuste de -3 na próxima rodada.
+
+50%. Golpe forte no ombro do braço oposto ao da arma. A dor faz o que estiver nesse braço (escudo, por exemplo) cair a 1 metro de distância.
+50%. Golpe duro na coxa impede que o oponente ataque na próxima rodada.
+25%. Golpe no tórax desequilibra o adversário, dando um ajuste de -4 na próxima rodada.
+
+100%. Golpe no pulso destrói a articulação, obrigando a amputação em 2 dias. O inimigo é paralisado por duas rodadas.
+100%. Pancada na coluna. Dificuldade de movimento causa ajuste de –4 por 4 rodadas. Se não houver armadura fica paralisado por 2 dias. 75%. Pancada na cabeça. Elmo se parte (caso não seja mágico). Se não tiver elmo fica desacordado por 2 horas. 75%. Golpe na cabeça atordoa o adversário, que deve fazer um ataque a um de seus companheiros (-4 colunas de ajuste), caso haja algum próximo.
+50%. Golpe no joelho derruba o adversário e impede que se levante por 2 rodadas.
+50%. Golpe no tórax derruba o adversário, que deixa cair o que estiver segurando.
+25%. Golpe no ombro desequilibra o adversário, dando um ajuste de – 4 na próxima rodada.
+
+===== página 4 =====
+Penalidades na Movimentação
+
+Terreno
+
+Penalidade
+
+Piso inclinado 30º
+
+1
+
+Piso inclinado 45º
+
+2
+
+Piso inclinado 60º (Pode necessitar de apoio para
+
+3
+
+escalada).
+
+Piso inclinado 90º (Apenas com algum apoio para
+
+4
+
+escalada).
+
+Mata muito fechada, com vegetação que obstrua a visão
+
+1
+
+e arranhe o corpo.
+
+Obstáculo, teto na altura do ombro.
+
+1
+
+Obstáculo, teto na altura do abdômen.
+
+2
+
+Obstáculo, teto na altura da cintura.
+
+3
+
+Obstáculo, teto na altura da coxa.
+
+4
+
+Obstáculo, terreno irregular (buracos, superfície estreita, frágil, etc.)
+
+1 ou 2
+
+Líquido até os joelhos
+
+1
+
+Líquido até a cintura
+
+2
+
+Líquido até o peito (acima desse ponto é necessária a
+
+3
+
+habilidade natação)
+
+Areia solta ou neve.
+
+1
+
+Visão
+
+Penalidade
+
+Visibilidade baixa
+
+1
+
+Visibilidade muito baixa
+
+2
+
+Visibilidade nula
+
+4
+
+Carga
+
+Penalidade
+
+Medianamente Carregado
+
+1
+
+Muito Carregado
+
+2
+
+Totalmente Carregado
+
+3
+
+Situações Especiais
+
+Penalidade
+
+Movimentar e atacar (ou atacar e movimentar)
+
+1
+
+Movimentar e executar uma magia instantânea (ou fazer
+
+1
+
+a magia instantânea e movimentar)
+
+Movimentar e executar uma habilidade (ou atacar e
+
+1
+
+executar uma habilidade)
+
+Personagem caído e teve de se levantar para se
+
+1
+
+locomover
+
+Personagem caído e locomovendo-se sem levantar
+
+3
+
+Personagem ferido (a critério do mestre)
+
+1a3
+
+Personagem sob efeito de veneno ou magia específica
+
+1a3
+
+Área ocupada por personagem hostil
+
+2
+
+Piso escorregadio, a altas temperaturas, etc.
+
+1
+
+Correnteza, dependendo da intensidade.
+
+1 ou 2
+
+Vento, dependendo da intensidade e do tamanho e peso do personagem
+
+1 ou 2
+
+Condição extrema de temperatura
+
+1
+
+Líquido muito viscoso (uma pasta, como a lama)
+
+1
+
+Outras Situações
+
+Penalidade
+
+Correr em combate expõe a defesa, tornando fácil para Todos os atacantes
+
+seus adversários alvejá-lo.
+
+recebem +2 colunas de
+
+resolução
+
+Cruzar uma área ocupada por um personagem hostil
+
+Precisa ser bem-
+
+exige cuidado, o ocupante da área pode tentar impedir a sucedido em um teste
+
+passagem.
+
+médio de Acrobacias
+
+Largar, sacar ou guardar uma arma não afeta o movimento.
+
+O personagem deve abdicar da iniciativa
+
+Recuperar, na mesma rodada, uma arma caída próxima O personagem deve
+
+ao personagem (em quadrados adjacentes)
+
+abdicar da iniciativa
+
+Corridas x Penalidades
+
+Penalidade na Movimentação
+0 1 2 >2
+
+Corrida de Fundo
+X3 X2 X2 Não pode
+
+Corrida Curta
+X6 X3 Não pode Não pode
+
+Nível do Ferimento
+
+EF 0 a -5
+–6 a –10 -11 a –15
+Menor que -15
+
+Efeito Personagem está ferido e fora de combate, mas consciente Personagem está ferido, fora de combate e inconsciente Personagem está inconsciente e gravemente ferido e requer cuidados médicos ou morre Personagem morreu
+
+Saltar
+Força Comprimento (m) Altura (m)
+
+-2 -1 0 1 2 3 4 5 6 1 1,4 1,8 2,2 2,6 3 3,5 4 4,5 0,1 0,2 0,3 0,5 0,7 0,9 1,1 1,3 1,5
+
+Modificadores de Ataque
+
+Ataque a Distância Alvo andando Alvo em corrida de fundo Alvo em corrida curta Pouca cobertura (até 40%)
+
+Penalidade (colunas) 0 -4 -7 -2
+
+Mediana cobertura (até 75%)
+
+-4
+
+Muita cobertura (até 95%)
+
+-10
+
+Quase no limite do alcance (75% da distância
+
+-3
+
+máxima)
+
+No limite do alcance Terreno
+Plano e com pouca ou sem vegetação Plano com vegetação abundante Plano com vegetação densa
+
+-6 Penalidade (colunas)
+Não fornece modificadores Combatentes montados -2 Combatentes montados -4, ataques à distância -2.
+
+Irregular e com pouca ou sem vegetação Irregular e com vegetação abundante
+
+Combatentes montados -2
+Combatentes montados -4, ataques à distância -2
+
+Irregular com vegetação densa
+
+Combate montado impossível, ataques à distância -4.
+
+Pantanoso
+
+Impossível ataque de Carga ou montados.
+
+Desértico Navegando
+
+Combatentes Montados -2
+Combate montado impossível, combate à distância -2
+
+Dentro da água
+
+Combate a distância e montado impossíveis, corpo-a-corpo só possível com armas de
+
+Clima Vento forte Precipitação leve (chuva ou neve) Precipitação pesada (granizo)
+
+Penalidade (colunas) -2 para ataques à distância -2 para todos os combatentes -4 para todos os combatentes
+
+Precipitação com ventos fortes (Nevascas, tempestades)
+Situação Vantajosa
+
+Combate à distância impossível e -4 para todos
+Bônus (colunas)
+
+Atacante em posição acima, defensor em
+
++2
+
+terreno desvantajoso, ou outra situação
+
+vantajosa

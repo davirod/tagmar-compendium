@@ -1,0 +1,594 @@
+{
+ "livro": "021",
+ "paginas": [
+  55,
+  71
+ ],
+ "entidades": [
+  {
+   "nome": "Jaguatirica",
+   "tipo": "criatura",
+   "aliases": [
+    "Jaguatiricas"
+   ],
+   "resumo": "Felino carnívoro de 0,8 a 1 m de comprimento que não aguenta longos períodos sem comida e por isso não escolhe muito a caça, desde que seja carne viva e possa ser vencida. Apesar do pouco tamanho é muito feroz e costuma vencer animais maiores. Prefere campos e florestas, onde sobe em árvores altas ou corre em alta velocidade.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Solitário",
+    "Habitat": "Florestas tropicais",
+    "Estágio": "3",
+    "Energia física (EF)": "13",
+    "Energia heroica (EH)": "39",
+    "Defesa": "L5",
+    "Ataques": "Mordida, Patada",
+    "Habilidades": "Ações Furtivas(22), Escalar Superfícies(9), Natação(5), Seguir Trilhas(9), Usar os Sentidos(11)",
+    "Técnicas de Combate": "Ataque Oportuno(5), Bote(3)",
+    "Atributos": "INT(i), AUR(0), CAR(0), FOR(0), FIS(1), AGI(5), PER(2)",
+    "Peso e altura": "42 kg, 0,5 a 0,7 m, 0,8 a 1 m de comprimento",
+    "Valores": "VB 25",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Javali",
+   "tipo": "criatura",
+   "aliases": [
+    "Javalis"
+   ],
+   "resumo": "Animal de 1 a 1,5 m de comprimento, parente distante dos porcos, com quatro longos caninos curvos nas laterais da boca, usados para ataque e defesa. Tem olfato e audição muito aguçados e uma grossa camada de gordura que o protege até de picadas de serpentes venenosas. Anda em grupos de 2 a 12 liderados por uma fêmea adulta; em jejum prolongado torna-se violento, e a fêmea pode devorar a própria ninhada.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Florestas temperadas e tropicais",
+    "Estágio": "4",
+    "Energia física (EF)": "39",
+    "Energia heroica (EH)": "32",
+    "Defesa": "L2",
+    "Ataques": "Mordida",
+    "Habilidades": "Usar os Sentidos(6)",
+    "Técnicas de Combate": "Carga de Quadrúpede(7), Esquiva(6)",
+    "Atributos": "INT(i), AUR(0), CAR(-1), FOR(2), FIS(3), AGI(2), PER(1)",
+    "Peso e altura": "324 kg, 0,7 a 0,9 m",
+    "Valores": "L7 M6 P5, dano 14/11/8/5; RF 7, RM 4, Moral 6, VB 16 (leitura provável)"
+   },
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Leão",
+   "tipo": "criatura",
+   "aliases": [
+    "Leões",
+    "Leoa"
+   ],
+   "resumo": "Um dos maiores felinos que se conhece. Vive em grupos com 1 macho e cerca de 4 fêmeas e suas ninhadas; as fêmeas, únicas entre os felinos a caçar em grupo, trazem a caça enquanto o macho cuida dos filhotes. Os filhotes machos são obrigados pelo pai a deixar o grupo ao completar um ano.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Planícies e campos tropicais e temperados",
+    "Estágio": "7",
+    "Energia física (EF)": "35",
+    "Energia heroica (EH)": "56",
+    "Defesa": "L4",
+    "Ataques": "Mordida, Patada",
+    "Habilidades": "Ações Furtivas(14), Natação(5), Seguir Trilhas(8), Usar os Sentidos(10)",
+    "Técnicas de Combate": "Ataque Oportuno(8), Bote(7), Carga de Quadrúpede(8)",
+    "Atributos": "INT(i), AUR(0), CAR(-1), FOR(5), FIS(1), AGI(4), PER(1)",
+    "Peso e altura": "306 kg, 0,85 a 1,15 m",
+    "Valores": "VB 30",
+    "Pontos fracos": "Raramente ataca um búfalo sozinho, pois o respeita.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    56,
+    57
+   ]
+  },
+  {
+   "nome": "Lince",
+   "tipo": "criatura",
+   "aliases": [
+    "Linces"
+   ],
+   "resumo": "Felino das regiões geladas de Tagmar, de cerca de 1 m de comprimento, que se alimenta de roedores, aves e lebres. Muito rápido, ágil e de visão extremamente aguçada, protagonizou lendas; alguns povos achavam que enxergava através das paredes. Demarca seu território de caça de cerca de 10 km de diâmetro afiando as garras nos troncos, nada muito bem e é bem-sucedido em ataques de surpresa, mas não tem fôlego para perseguições longas em alta velocidade.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Solitário",
+    "Habitat": "Regiões frias e temperadas",
+    "Estágio": "3",
+    "Energia física (EF)": "13",
+    "Energia heroica (EH)": "39",
+    "Defesa": "L5",
+    "Ataques": "Mordida, Patada",
+    "Habilidades": "Ações Furtivas(23), Escalar Superfícies(5), Natação(3), Seguir Trilhas(9), Usar os Sentidos(11)",
+    "Técnicas de Combate": "Ataque Oportuno(5), Bote(3), Carga de Quadrúpede(4), Esquiva(8), Imprevisibilidade(5)",
+    "Atributos": "INT(i), AUR(0), CAR(0), FOR(0), FIS(1), AGI(5), PER(2)",
+    "Peso e altura": "42 kg, 0,6 a 0,8 m",
+    "Pontos fracos": "Pouco fôlego em perseguições longas.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Lobo",
+   "tipo": "criatura",
+   "aliases": [
+    "Lobos",
+    "Alcateia",
+    "Lobo Alfa",
+    "Lobo Beta",
+    "Lobo Jovem",
+    "Lobo Alduto"
+   ],
+   "resumo": "Caçador audacioso, inteligente e rápido, predador dominante de seus ecossistemas, que em geral evita o homem mas ataca se ameaçado. Alcateias percorreram até 200 km numa noite. Tem patas para qualquer terreno (digitígrado, com pele entre os dedos), audição e olfato apurados (Percepção, Usar os Sentidos e Seguir Trilhas com 2 níveis a menos de dificuldade) e a melhor visão noturna dos canídeos. A alcateia, de até 7 (raramente 30), é hierárquica: o casal Alfa lidera e só ele se reproduz, os Betas são o segundo casal, e os demais são Ômegas; lobos solitários são párias, antigos Alfas ou recém-maduros. O território de 200 a 1500 km² só os Alfas demarcam. Em combate cada lobo ganha +3 colunas se um aliado também combate o alvo; tem contra-ataque mortal e bote similar a carga.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Savanas, pântanos, florestas, desertos e regiões gélidas",
+    "Comportamento": "Vive em média 20 anos; ninhadas de cerca de 5 filhotes, amamentados nas primeiras 5 semanas; aos 6 meses são jovens, aos 10 meses caçam e, na maturidade (1 a 2 anos), muitos deixam a alcateia. Lobo adulto só é domesticado com Lidar com Animais Difícil (Vermelho); filhote, Fácil (Amarelo); o dono passa a ser o alfa.",
+    "Ataques": "Mordida",
+    "Variantes": [
+     "Lobo Jovem (Est 1, EF 13, EH 8, M1)",
+     "Lobo Alduto (Est 2, EF 15, EH 18, M2)",
+     "Lobo Beta (Est 2, EF 16, EH 18, M2)",
+     "Lobo Alfa (Est 3, EF 16, EH 27, M2)"
+    ],
+    "Habilidades": "Alfa: Ações Furtivas(7), Seguir Trilhas(7), Usar os Sentidos(7)",
+    "Técnicas de Combate": "Alfa: Ataque Oportuno(5), Bote(3), Carga de Quadrúpede(5), Conduzir o Oponente(5), Contra-Ataque(5), Esquiva(5), Explorar Fraqueza(5), Imprevisibilidade(5), Intimidar(3), Pressionar o Oponente(5), Voz de Comando(5)",
+    "Magias e poderes especiais": "Visão Noturna; testes em Percepção, Examinar e Seguir Trilhas com 2 níveis a menos de dificuldade.",
+    "Atributos": "Jovem INT(i) AUR(0) CAR(0) FOR(1) FIS(1) AGI(1) PER(2); Alduto FIS(2) AGI(2); Beta e Alfa FOR(2) FIS(2) AGI(2) PER(2)",
+    "Peso e altura": "Jovem 36 kg; Alduto 45 kg; Beta e Alfa 50 kg, 0,85 m, 1,5 m de comprimento",
+    "Valores": "VB 25 (jovem) e 30 (demais)",
+    "Pontos fortes": "Vantagem em grupo (+3 colunas), contra-ataque, visão noturna.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    58,
+    59,
+    60
+   ]
+  },
+  {
+   "nome": "Mamute",
+   "tipo": "criatura",
+   "aliases": [
+    "Mamutes"
+   ],
+   "resumo": "Mamífero de grande porte das regiões mais frias do sul de Tagmar, com manadas desde as Geleiras até as terras gélidas a leste do Domo de Arminus. Parecido com os elefantes, mas mais forte, com até 5,5 m de altura e 8.000 kg, crânio curto, alto e pontudo, pequenas orelhas e presas curvas de até 5 m, manto de pelos acinzentados sobre 8 cm de gordura. Tem memória privilegiada e não esquece agressores nem amigos. Vive em manadas de fêmeas e filhotes lideradas pela adulta mais velha; machos vivem sós. Ataca com carga devastadora (+10 na tabela de resolução), presas, chutes e pisoteio; a tromba agarra e arremessa a 6 m (3 de dano de queda) com ataque de 75% ou mais. Com filhotes e sem expulsar invasores em 5 rodadas, a manada entra em fúria grupal (+7 em ataques, +25 EH, +5 em moral). O marfim vale cerca de 10 m.o. por peça. Por volta dos 70 anos o idoso parte para uma 'última viagem' rumo às geleiras (povo Lazúli), e uma lenda dos azuis fala de um cemitério de mamutes no centro das geleiras, de localização desconhecida.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Solitário ou Grupo Grande",
+    "Habitat": "Geleiras e regiões de baixas temperaturas",
+    "Estágio": "10",
+    "Energia física (EF)": "180",
+    "Energia heroica (EH)": "90",
+    "Defesa": "P0",
+    "Ataques": "Patada, Presa, Tromba",
+    "Habilidades": "Natação(4), Seguir Trilhas(9), Usar os Sentidos(3)",
+    "Técnicas de Combate": "Carga de Quadrúpede(12)",
+    "Magias e poderes especiais": "Fúria Grupal (6) e Carga (10)",
+    "Atributos": "INT(1), AUR(0), CAR(-1), FOR(6), FIS(2), AGI(0), PER(0)",
+    "Peso e altura": "8000 kg, 5,5 m, 6,5 m de comprimento",
+    "Pontos fortes": "Carga de até 8 toneladas, presas, memória, fúria grupal.",
+    "Pontos fracos": "Dificilmente adestrado; filhotes têm alta mortalidade longe da manada.",
+    "Tesouro": "Marfim (joias, armas, instrumentos, esculturas) e manto de pelos contra o frio.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    60,
+    61
+   ]
+  },
+  {
+   "nome": "Mula",
+   "tipo": "criatura",
+   "aliases": [
+    "Mulas",
+    "Burro"
+   ],
+   "resumo": "Híbrido de cavalo e burro, incapaz de se reproduzir, valorizada pela capacidade de carga (proporcionalmente maior que a do cavalo) e pela frugalidade. Mulas e burros superam subidas e descidas impossíveis para cavalos, o que os torna indispensáveis para aventureiros. Teimosa, 'empaca' se está Pesadamente Carregada ou com condutor estranho (desempacar exige Montar Animais Médio) e não avança na direção de um perigo que perceba. Quem a irrita por trás leva um coice: se atinge a EF, a vítima voa 1 m por 5 pontos de dano.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Planícies e planaltos",
+    "Estágio": "2",
+    "Energia física (EF)": "25",
+    "Energia heroica (EH)": "0",
+    "Defesa": "L0",
+    "Ataques": "Coice, Mordida",
+    "Atributos": "INT(i), AUR(0), CAR(1), FOR(2), FIS(1), AGI(0), PER(0)",
+    "Peso e altura": "156 kg, 1,2 a 1,4 m",
+    "Valores": "VB 20",
+    "Pontos fracos": "Teimosia; empaca ao perceber perigo.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Onça Pintada",
+   "tipo": "criatura",
+   "aliases": [
+    "Onças Pintadas",
+    "Onça"
+   ],
+   "resumo": "Felino de florestas densas com áreas alagadas na região tropical de Tagmar: ágil, forte, silenciosa, astuta, de sentidos aguçados, sobe em árvores e nada muito bem. Embora um pouco menor que os outros grandes felinos, é bem mais ágil. Costuma evitar humanos e só ataca grupo deles se ameaçada ou muito faminta.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Solitário",
+    "Habitat": "Florestas",
+    "Estágio": "5",
+    "Energia física (EF)": "31",
+    "Energia heroica (EH)": "75",
+    "Defesa": "L5",
+    "Ataques": "Mordida, Patada",
+    "Habilidades": "Ações Furtivas(18), Escalar Superfícies(9), Natação(8), Seguir Trilhas(9)",
+    "Técnicas de Combate": "Ataque Oportuno(7), Bote(5), Esquiva(10), Imprevisibilidade(7)",
+    "Atributos": "INT(i), AUR(0), CAR(-1), FOR(2), FIS(1), AGI(5), PER(2)",
+    "Peso e altura": "240 kg, 0,7 a 0,9 m",
+    "Valores": "VB 32",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    63
+   ]
+  },
+  {
+   "nome": "Pombo",
+   "tipo": "criatura",
+   "aliases": [
+    "Pombos",
+    "Pombo-correio",
+    "Pombo Correio"
+   ],
+   "resumo": "Ave que pode ser treinada como pombo-correio para entregar mensagens amarradas à pata ou em pequenas mochilas. Percorre de 700 a 1.000 km num dia claro a mais de 90 km/h e volta ao local onde foi criado, por isso as comunicações entre dois lugares usam remessas de aves trocadas por carroça. O treino começa quando aprende a voar (30 a 45 dias) e exige semanalmente Lidar com Animais Difícil por 1 mês ou Médio por 2 meses. Em Arafa, no Império, pombos mantêm contato duas vezes ao dia com torres do litoral. Corvos, corujas e falcões também podem ser treinados, com um mês a mais ou dificuldade maior.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Grande",
+    "Habitat": "Brechas de rochas e lugares semiabertos",
+    "Ataques": "Não possui",
+    "Variantes": [
+     "Pombo Selvagem (Est 1, EF 1, EH 4, L4)",
+     "Pombo Correio (Est 2, EF 1, EH 0, L6)"
+    ],
+    "Habilidades": "Selvagem: Ações Furtivas(13), Navegação(11). Correio: Navegação(12), Sobrevivência(12), Usar os Sentidos(11)",
+    "Técnicas de Combate": "Selvagem: Esquiva(5), Imprevisibilidade(3). Correio: Esquiva(8), Imprevisibilidade(5)",
+    "Atributos": "Selvagem INT(i) AUR(0) CAR(1) FOR(-1) FIS(-1) AGI(4) PER(2); Correio AGI(6) PER(3)",
+    "Peso e altura": "1 kg (a ave pesa de 425 a 525 g)",
+    "Valores": "VB 50 voando (selvagem), 60 voando (correio)",
+    "Pontos fracos": "Predadores, doença ou treino insuficiente podem impedir a entrega.",
+    "Nota": "A tabela de ataque da ficha saiu quase ilegível; a ave não ataca."
+   },
+   "paginas": [
+    64,
+    65
+   ]
+  },
+  {
+   "nome": "Rinoceronte",
+   "tipo": "criatura",
+   "aliases": [
+    "Rinocerontes"
+   ],
+   "resumo": "Grande herbívoro de savanas e florestas tropicais, de pele acinzentada de até 7 cm (armadura natural cujo couro vira escudos e calçados), pequenas orelhas e chifres de até 1,5 m, que algumas tribos creem dar juventude eterna. Enxerga mal, mas tem ótima audição (-1 nível em escutar, +1 em observar) e olfato que capta estímulos num raio de 30 m. Excelente nadador, é territorialista, antissocial e agressivo. Ataca com carga devastadora (arremessa ao chão se atinge a EF ou 100% na EH) e depois pisoteia o caído (dois ataques por rodada). Se provocado sem estar atacando, recebe +7 colunas, +25 EH e +5 de moral.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Savana e florestas tropicais",
+    "Estágio": "7",
+    "Energia física (EF)": "140(148)",
+    "Energia heroica (EH)": "91",
+    "Defesa": "P3",
+    "Ataques": "Chifre, Mordida, Patada",
+    "Habilidades": "Corrida(14), Natação(19), Usar os Sentidos(11)",
+    "Técnicas de Combate": "Carga de Quadrúpede(13)",
+    "Atributos": "INT(i), AUR(0), CAR(-2), FOR(6), FIS(6), AGI(1), PER(2)",
+    "Peso e altura": "4500 kg, 1,8 m, 4,9 m de comprimento",
+    "Pontos fortes": "Pele grossa, carga e olfato aguçado; aventureiros podem usar o vento para evitar seu olfato.",
+    "Pontos fracos": "Visão fraca.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Tigre",
+   "tipo": "criatura",
+   "aliases": [
+    "Tigres"
+   ],
+   "resumo": "Felino solitário de pelo amarelo com listras pretas, com as mesmas dimensões do Leão e Habilidades muito parecidas. Habita florestas tropicais e subtropicais onde não ocorram outros felinos.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Solitário",
+    "Habitat": "Florestas tropicais e subtropicais",
+    "Estágio": "7",
+    "Energia física (EF)": "35",
+    "Energia heroica (EH)": "105",
+    "Defesa": "L4",
+    "Ataques": "Mordida, Patada",
+    "Habilidades": "Ações Furtivas(14), Natação(6), Seguir Trilhas(7), Usar os Sentidos(10)",
+    "Técnicas de Combate": "Ataque Oportuno(8), Bote(7), Carga de Quadrúpede(8)",
+    "Atributos": "INT(i), AUR(0), CAR(-1), FOR(5), FIS(1), AGI(4), PER(1)",
+    "Peso e altura": "306 kg, 0,9 a 1,2 m",
+    "Valores": "VB 30",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Touro",
+   "tipo": "criatura",
+   "aliases": [
+    "Touros",
+    "Búfalo doméstico"
+   ],
+   "resumo": "Título que abrange desde variedades domesticadas até as mais selvagens, como o búfalo doméstico. Gerações de criação retiraram o instinto agressivo, mas se provocados lutam com certa eficiência, usando a carga para obter o máximo efeito de seus ataques.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Grande",
+    "Habitat": "Planícies e planaltos",
+    "Estágio": "2",
+    "Energia física (EF)": "55",
+    "Energia heroica (EH)": "20",
+    "Defesa": "L0",
+    "Ataques": "Chifres",
+    "Técnicas de Combate": "Carga de Quadrúpede(5)",
+    "Atributos": "INT(i), AUR(0), CAR(1), FOR(4), FIS(3), AGI(0), PER(1)",
+    "Peso e altura": "702 kg, 1,5 a 1,8 m",
+    "Valores": "VB 20",
+    "Nota": "Búfalos domesticados seguem a ficha do Touro. Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    68
+   ]
+  },
+  {
+   "nome": "Tubarão",
+   "tipo": "criatura",
+   "aliases": [
+    "Tubarões",
+    "Cação",
+    "Megalodonte",
+    "Tubarão Branco Gigante"
+   ],
+   "resumo": "Predador audaz e agressivo, encontrado em mares, rios e oceanos em pequenas ou grandes profundidades, de corpo hidrodinâmico e pele áspera de escamas pontiagudas. Sente substâncias nocivas e a aproximação de grandes inimigos, vê perfeitamente até 3 m (até 15 m sem definição), ouve um peixe se debatendo a 600 m (bônus de 2 níveis além disso) e sente uma gota de sangue a 400 m. Salta até 4 m para fora da água e quase não se move em terra. Os pequenos chamam-se Cação (tão agressivos quanto os adultos); há tubarões grandes de até 15 m e o terrível Megalodonte (Tubarão Branco Gigante, 20 m e 50 toneladas, mordida que abre buraco de 2,5 x 3 m), cuja existência viva nunca foi comprovada. O último ataque registrado teria ocorrido há mais de 50 anos ao norte de Porto Livre, contra um comboio de navios.",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Grupo Pequeno",
+    "Habitat": "Rios, mares e oceanos",
+    "Ataques": "Mordida",
+    "Variantes": [
+     "Tubarão Cação (Est 5, EF 37, EH 50, L6)",
+     "Tubarão Comum (Est 7, EF 64, EH 77, M5)",
+     "Tubarão Grande (Est 14, EF 251, EH 336, P6)",
+     "Tubarão Branco Gigante / Megalodonte (Est 22, EF 455, EH 550, P7)"
+    ],
+    "Habilidades": "Cação: Ações Furtivas(21), Seguir Trilhas(19), Usar os Sentidos(19). Comum: Ações Furtivas(17), Acrobacias(17), Seguir Trilhas(23), Usar os Sentidos(25). Grande: Ações Furtivas(16), Seguir Trilhas(26), Usar os Sentidos(26). Branco Gigante: Ações Furtivas(11), Seguir Trilhas(26), Usar os Sentidos(26)",
+    "Técnicas de Combate": "Cação: Ataque Oportuno(9), Bote(5), Carga(8), Esquiva(11), Imprevisibilidade(9). Comum: (13), (7), (11), (12), (13). Grande: (20), (14), (21), (20), (20). Branco Gigante: (28), (22), (30), (28), (28)",
+    "Atributos": "Cação INT(i) AUR(0) CAR(0) FOR(5) FIS(3) AGI(6) PER(4); Comum FOR(6) FIS(4) AGI(5) PER(6); Grande FOR(8) FIS(7) AGI(6) PER(6); Branco Gigante CAR(1) FOR(10) FIS(8) AGI(6) PER(6)",
+    "Peso e altura": "Cação 300 kg, 0,5 a 1,5 m; Comum 900 kg, 5 a 10 m; Grande 15000 kg, 10 a 15 m; Branco Gigante 50000 kg, 13 a 20 m",
+    "Valores": "VB 37, 40, 50 e 70 nadando (Cação, Comum, Grande, Branco Gigante)",
+    "Pontos fracos": "Quase não se movem fora da água e não sobrevivem muito tempo nela.",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    69,
+    70
+   ]
+  },
+  {
+   "nome": "Urso",
+   "tipo": "criatura",
+   "aliases": [
+    "Ursos",
+    "Ursa"
+   ],
+   "resumo": "Um dos maiores carnívoros de Tagmar, em várias espécies adaptadas a habitats diferentes; os de regiões temperadas têm pelo castanho e os polares, branco. Pesa cerca de 700 kg e mede cerca de 2,5 m. Come peixes, frutas e roedores, mas também cavalos, focas e aventureiros. A pele vale até 15 moedas de prata (6 se danificada) e um filhote domesticado rende 2 moedas de ouro. A ursa que protege o filhote ganha +7 colunas de ataque, +25 EH e continua lutando até -10 de EF. Surpreendendo o adversário, morde na primeira rodada; depois fica ereto e ataca com as patas dianteiras, e se ambas atingem 100% ou mais agarra a vítima num abraço de urso (4 de dano na EF por rodada, mais ataque normal e mordida).",
+   "campos": {
+    "Categoria": "Animais",
+    "Organização": "Solitário",
+    "Habitat": "Florestas e campos temperados",
+    "Estágio": "9",
+    "Energia física (EF)": "51",
+    "Energia heroica (EH)": "135",
+    "Defesa": "L0",
+    "Ataques": "Mordida, Patada",
+    "Habilidades": "Ações Furtivas(1), Seguir Trilhas(6), Usar os Sentidos(6)",
+    "Técnicas de Combate": "Animosidade(10), Ataque Oportuno(10), Carga de Quadrúpede(10), Fúria(10), Imprevisibilidade(10), Prender(médio), Retalhar(9)",
+    "Atributos": "INT(i), AUR(0), CAR(-1), FOR(5), FIS(1), AGI(0), PER(1)",
+    "Peso e altura": "650 kg, 1,2 a 1,3 m",
+    "Valores": "VB 20",
+    "Tesouro": "Pele (15 moedas de prata em perfeito estado).",
+    "Nota": "Os números das colunas de ataque e dano saíram embaralhados na conversão da tabela; só os dados claros foram registrados."
+   },
+   "paginas": [
+    71
+   ]
+  },
+  {
+   "nome": "Arafa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade do Império onde pombos mantêm contato duas vezes ao dia com torres erguidas no litoral.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Porto Livre",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Porto ao norte do qual teria ocorrido, há mais de 50 anos, o último ataque registrado do Megalodonte a um comboio de navios.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Geleiras",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região fria do sul de Tagmar onde vivem mamutes e búfalos lanosos; no centro dela existiria o cemitério de mamutes da lenda dos azuis.",
+   "campos": {},
+   "paginas": []
+  },
+  {
+   "nome": "Lazúli",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Povo, os 'azuis', que chama de 'última viagem' a partida do mamute idoso rumo às geleiras e conta a lenda de um cemitério de mamutes no centro delas.",
+   "campos": {},
+   "paginas": []
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Jaguatirica",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Javali",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Leão",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Leão",
+   "para": "Búfalo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Lince",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Lobo",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Lobo",
+   "para": "Caracterização Alfa",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lobo",
+   "para": "Búfalo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Mamute",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Mamute",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Mamute",
+   "para": "Domo de Arminus",
+   "tipo": "habita"
+  },
+  {
+   "de": "Mamute",
+   "para": "Lazúli",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Mamute",
+   "para": "Elefante",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Mula",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Onça Pintada",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Onça Pintada",
+   "para": "Búfalo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Pombo",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Pombo",
+   "para": "Arafa",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Rinoceronte",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Tigre",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Tigre",
+   "para": "Leão",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Touro",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Touro",
+   "para": "Búfalo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tubarão",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Tubarão",
+   "para": "Porto Livre",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Urso",
+   "para": "Animais",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Arafa",
+   "para": "Império",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lazúli",
+   "para": "Geleiras",
+   "tipo": "habita"
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+  "livro": "033",
+  "paginas": [1, 34],
+  "entidades": [
+    {
+      "nome": "Solonius Primus",
+      "tipo": "personagem",
+      "aliases": ["Solônius Primus", "Solônius", "Solonius"],
+      "resumo": "Sacerdote amigo do Visconde de Litória, que indica o grupo para ajudá-lo no início da aventura, acordando-o um dia depois da festa de Tória.",
+      "campos": {
+        "Profissão": "Sacerdote",
+        "Onde está": "Tória (no início 'A indicação de Solônius')"
+      },
+      "paginas": [5]
+    },
+    {
+      "nome": "Visconde de Litória",
+      "tipo": "personagem",
+      "aliases": ["barão de Litória"],
+      "resumo": "Nobre amigo de Solonius Primus, rico e honesto, que pede ajuda de aventureiros e espera o grupo em Litória.",
+      "campos": {
+        "Cargo": "Visconde",
+        "Onde está": "Litória",
+        "Nota": "O texto o chama de visconde na maior parte e de 'barão' numa fala de Solonius."
+      },
+      "paginas": [5]
+    },
+    {
+      "nome": "Guilfo",
+      "tipo": "personagem",
+      "aliases": ["Capitão Guilfo"],
+      "resumo": "Velho capitão do Gaivota Azul, de aparência vistosa, fala rígida e olhos azuis profundos. Experiente e de palavra única a bordo, não tolera insubordinação. Cobra 1 moeda de ouro por passageiro e enfrenta sozinho o capitão pirata.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Guerreiro, capitão de barco",
+        "Cargo": "Capitão do Gaivota Azul",
+        "Onde está": "Gaivota Azul",
+        "Personalidade": "Rígido e sofisticado; fuma cachimbo; jura por Ganis",
+        "Habilidades": "Negociação 5",
+        "Idade": "52 anos, 1,78 m, 76 kg"
+      },
+      "paginas": [6, 7, 24]
+    },
+    {
+      "nome": "Martingram",
+      "tipo": "personagem",
+      "aliases": ["Barão Martingram", "barão pirata"],
+      "resumo": "Barão pirata que tomou a Ilha dos Corvos e a fortificou como reduto de piratas, irmão do meio de Ildrim e Cardigam. Casou-se com a meio-elfa Emili. Morreu no ataque à ilha.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Pirata",
+        "Cargo": "Barão da Ilha dos Corvos",
+        "Idade": "38 anos, 1,73 m, 79 kg",
+        "Segredo": "Foi traído por ciúmes do irmão mais novo, Cardigam. Seu esqueleto empunha cimitarra no quarto do barão e esconde o olho de vidro, chave da sala secreta."
+      },
+      "paginas": [17, 24]
+    },
+    {
+      "nome": "Cardigam",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Mago humano de 30 anos, o mais novo dos três irmãos da Ilha dos Corvos, pouco experiente mas de grandes aspirações, que fazia pesquisas de alquimia para transformar chumbo em ouro. Seu esqueleto está no laboratório secreto e seu zumbi consciente de manto roxo ataca no terraço.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Mago",
+        "Idade": "30 anos, 1,78 m, 72 kg",
+        "Onde está": "Laboratório Secreto da Fortaleza dos Corvos (esqueleto) e terraço (zumbi)",
+        "Magias": "Cataclisma, Escudo Místico, Explosão Mística, Geoanimação, Invisibilidade, Raio Elétrico, Telecinese (nível 4 cada, como zumbi)",
+        "Segredo": "Foi o verdadeiro traidor: apaixonado por Emili, deixou a ilha ser atacada pelo reino vizinho e escondeu o badalo do sino, mas o plano saiu errado e Emili morreu. Deixou uma carta cifrada confessando a traição e suicidou-se. Contra ele a espada Aristarco tem Resistência 9."
+      },
+      "paginas": [18, 20, 22, 25]
+    },
+    {
+      "nome": "Ildrim",
+      "tipo": "personagem",
+      "aliases": ["Sacerdote Ildrim"],
+      "resumo": "Sacerdote humano de Ganis, irmão mais velho de Martingram e Cardigam, devoto e sábio, que previu o desastre e lançou a maldição sobre a ilha ao morrer. Seu fantasma aparece na Sala do Sacerdote para contar a verdade.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Sacerdote de Ganis",
+        "Idade": "42 anos, 1,68 m, 74 kg",
+        "Onde está": "Fantasma na Sala do Sacerdote (Área Especial D); corpo nos pilares do santuário",
+        "Segredo": "Recebeu num sonho o aviso de Ganis de que 'a maré vermelha estava para chegar'. Registra o nome de quem quebra a maldição no Livro das Águas. Encontrou o Cajado dos Oceanos num navio mercante de Plana."
+      },
+      "paginas": [14, 21, 22, 25]
+    },
+    {
+      "nome": "Damiel",
+      "tipo": "personagem",
+      "aliases": ["fantasma do vigia"],
+      "resumo": "Jovem pirata de 23 anos, baixo e franzino, encarregado de vigiar a baía. Acusado injustamente de dormir em serviço, seu fantasma possui um dos personagens para provar sua inocência e quebrar a maldição.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Pirata (vigia)",
+        "Idade": "23 anos, 1,60 m, 62 kg",
+        "Onde está": "Preso na Ilha dos Corvos",
+        "Segredo": "Aparece em sonho dizendo 'sou inocente'. Possui um personagem: o Mestre o controla para abrir a passagem da caverna, pegar o badalo do sino e tocá-lo no terraço. Ao fim, deixa uma joia triangular."
+      },
+      "paginas": [9, 11, 21, 26]
+    },
+    {
+      "nome": "Emili Flor-de-Cedro",
+      "tipo": "personagem",
+      "aliases": ["Emili"],
+      "resumo": "Meio-elfa pirata, esposa do barão Martingram, loira de olhos verde-esmeralda. Impetuosa, tinha caso com o cunhado Cardigam, o que gerou a rivalidade dos irmãos. Morreu na noite do ataque.",
+      "campos": {
+        "Raça": "Meio-elfa",
+        "Profissão": "Pirata",
+        "Idade": "56 anos, 1,36 m, 45 kg",
+        "Onde está": "Esqueleto no seu quarto (área 19) da fortaleza",
+        "Segredo": "O esqueleto segura um frasco de veneno, sem ferimentos aparentes; Cardigam diz na carta que ela tirou a própria vida. Escondidas na penteadeira estão joias que valem 1 M.O."
+      },
+      "paginas": [15, 26]
+    },
+    {
+      "nome": "Maurim",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Jovem ajudante do mago Cardigam, que o auxiliava nas pesquisas de alquimia. Seu esqueleto, abatido a flechadas, está no quarto de estudo, segurando um frasco com um Elemental da Água Menor.",
+      "campos": {
+        "Profissão": "Ajudante de mago",
+        "Onde está": "Quarto de estudo (área 22) da fortaleza"
+      },
+      "paginas": [16, 17]
+    },
+    {
+      "nome": "Ganis",
+      "tipo": "divindade",
+      "aliases": ["a deusa Ganis", "senhora dos mares"],
+      "resumo": "Deusa dos mares, representada sentada sobre uma concha e simbolizada pelo Nautilus. É cultuada pelos marinheiros e por Ildrim.",
+      "campos": {
+        "Domínios": "Mar",
+        "Símbolo": "Nautilus (caracol marinho), concha",
+        "Seguidores": "Marinheiros, Ildrim",
+        "Nota": "Os marujos a invocam como 'Ganis' e dizem que ela julga insubordinados; o livro a chama de deusa."
+      },
+      "paginas": [6, 13, 15]
+    },
+    {
+      "nome": "Cruine",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus cuja congregação forjou punhais mágicos contra forças demoníacas. A carta de Cardigam diz que Selimon não perdoa quem se antecipa a Cruine (quem tira a própria vida).",
+      "campos": {},
+      "paginas": [18, 27]
+    },
+    {
+      "nome": "Selimon",
+      "tipo": "divindade",
+      "aliases": ["Selimom", "Selimon o Misericordioso"],
+      "resumo": "'O Misericordioso', que não perdoa aqueles que se antecipam a Cruine; dá nome à poção Perdão de Selimon.",
+      "campos": {
+        "Nota": "O livro escreve 'Selimon' no texto da carta e 'Selimom' no título da poção."
+      },
+      "paginas": [18, 27]
+    },
+    {
+      "nome": "Palier",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Deus que tem um volume na coleção de livros dos deuses da biblioteca; dizer 'Palier' em voz alta abre o livro que guarda a chave quadrangular.",
+      "campos": {},
+      "paginas": [13, 18]
+    },
+    {
+      "nome": "Piratas da Ilha dos Corvos",
+      "tipo": "organizacao",
+      "aliases": ["Piratas", "Armada pirata dos Corvos"],
+      "resumo": "Piratas que assolavam os mercadores do Lago Denégrio a partir da Ilha dos Corvos, comandados por três irmãos. Hoje são mortos-vivos que perseguem os culpados do ataque.",
+      "campos": {
+        "Sede": "Ilha dos Corvos",
+        "Líder": "Martingram",
+        "Membros": ["Martingram", "Cardigam", "Ildrim", "Damiel", "Emili Flor-de-Cedro", "Maurim"]
+      },
+      "paginas": [10, 24]
+    },
+    {
+      "nome": "Piratas do Lago Denégrio",
+      "tipo": "organizacao",
+      "aliases": ["navio pirata"],
+      "resumo": "Piratas que atacam o Gaivota Azul com um navio e uma catapulta: 15 piratas mais o capitão pirata, que Guilfo enfrenta sozinho. O baú do navio contém 300 m.c. e 20 m.p., protegido por armadilha de gás venenoso.",
+      "campos": {
+        "Membros": "15 piratas e 1 capitão",
+        "Segredo": "Baú com armadilha de veneno (detectar: Manusear Armadilhas Difícil; desarmar: Médio); gás afeta quem estiver até 3 m: Resistência Física força 5 ou desmaia 2 horas e perde 5 de EF por uma semana."
+      },
+      "paginas": [7, 8]
+    },
+    {
+      "nome": "Ordem da Noite Eterna",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Ordem de cavaleiros que, na guerra contra a seita, recebeu punhais mágicos forjados por uma congregação de Cruine. Exige a devolução dos punhais encontrados em mãos de quem não é da ordem.",
+      "campos": {},
+      "paginas": [27]
+    },
+    {
+      "nome": "Congregação de Cruine",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Congregação que forjou vários punhais mágicos para a Ordem da Noite Eterna.",
+      "campos": {},
+      "paginas": [27]
+    },
+    {
+      "nome": "Bankdis",
+      "tipo": "povo",
+      "aliases": [],
+      "resumo": "Invasores cuja invasão fez perderem-se ou serem destruídos os cajados abençoados por Ganis.",
+      "campos": {},
+      "paginas": [27]
+    },
+    {
+      "nome": "Meio-elfo",
+      "tipo": "raca",
+      "aliases": ["Meio-elfos", "Meio-Elfa", "mestiça"],
+      "resumo": "Raça mestiça de elfo e humano, tratada com preconceito pelos elfos xenófobos; Emili preferiu a companhia humana.",
+      "campos": {},
+      "paginas": [15, 26]
+    },
+    {
+      "nome": "Humano",
+      "tipo": "raca",
+      "aliases": ["Humanos"],
+      "resumo": "Raça da maioria dos PdMs desta aventura.",
+      "campos": {},
+      "paginas": [24]
+    },
+    {
+      "nome": "Elfo",
+      "tipo": "raca",
+      "aliases": ["Elfos"],
+      "resumo": "Raça xenófoba que não foi atrás de Emili, mestiça.",
+      "campos": {
+        "Temperamento": "Xenófobo"
+      },
+      "paginas": [26]
+    }
+  ],
+  "relacoes": [
+    { "de": "Solonius Primus", "para": "Visconde de Litória", "tipo": "aliado_de" },
+    { "de": "Solonius Primus", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Visconde de Litória", "para": "Litória", "tipo": "governa" },
+    { "de": "Visconde de Litória", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Guilfo", "para": "Gaivota Azul", "tipo": "governa" },
+    { "de": "Guilfo", "para": "Ganis", "tipo": "cultua" },
+    { "de": "Guilfo", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Guilfo", "para": "Piratas do Lago Denégrio", "tipo": "inimigo_de" },
+    { "de": "Martingram", "para": "Ilha dos Corvos", "tipo": "governa" },
+    { "de": "Martingram", "para": "Piratas da Ilha dos Corvos", "tipo": "lidera" },
+    { "de": "Martingram", "para": "Emili Flor-de-Cedro", "tipo": "parente_de" },
+    { "de": "Martingram", "para": "Cardigam", "tipo": "parente_de" },
+    { "de": "Martingram", "para": "Ildrim", "tipo": "parente_de" },
+    { "de": "Martingram", "para": "Fortaleza dos Corvos", "tipo": "criou" },
+    { "de": "Martingram", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Cardigam", "para": "Martingram", "tipo": "inimigo_de" },
+    { "de": "Cardigam", "para": "Maurim", "tipo": "aliado_de" },
+    { "de": "Cardigam", "para": "Fortaleza dos Corvos", "tipo": "habita" },
+    { "de": "Cardigam", "para": "Piratas da Ilha dos Corvos", "tipo": "membro_de" },
+    { "de": "Cardigam", "para": "Ataque à Ilha dos Corvos", "tipo": "participou_de" },
+    { "de": "Cardigam", "para": "Selimon", "tipo": "relacionado_a" },
+    { "de": "Cardigam", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Ildrim", "para": "Ganis", "tipo": "cultua" },
+    { "de": "Ildrim", "para": "Maldição da Ilha dos Corvos", "tipo": "criou" },
+    { "de": "Ildrim", "para": "Fortaleza dos Corvos", "tipo": "habita" },
+    { "de": "Ildrim", "para": "Piratas da Ilha dos Corvos", "tipo": "membro_de" },
+    { "de": "Ildrim", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Damiel", "para": "Ilha dos Corvos", "tipo": "habita" },
+    { "de": "Damiel", "para": "Piratas da Ilha dos Corvos", "tipo": "membro_de" },
+    { "de": "Damiel", "para": "Ataque à Ilha dos Corvos", "tipo": "participou_de" },
+    { "de": "Damiel", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Emili Flor-de-Cedro", "para": "Fortaleza dos Corvos", "tipo": "habita" },
+    { "de": "Emili Flor-de-Cedro", "para": "Meio-elfo", "tipo": "membro_de" },
+    { "de": "Emili Flor-de-Cedro", "para": "Piratas da Ilha dos Corvos", "tipo": "membro_de" },
+    { "de": "Emili Flor-de-Cedro", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Maurim", "para": "Fortaleza dos Corvos", "tipo": "habita" },
+    { "de": "Maurim", "para": "Cardigam", "tipo": "serve_a" },
+    { "de": "Maurim", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Ganis", "para": "Santuário de Ganis", "tipo": "patrono_de" },
+    { "de": "Ganis", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Cruine", "para": "Congregação de Cruine", "tipo": "patrono_de" },
+    { "de": "Cruine", "para": "Ordem da Noite Eterna", "tipo": "patrono_de" },
+    { "de": "Cruine", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Selimon", "para": "Cruine", "tipo": "relacionado_a" },
+    { "de": "Selimon", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Palier", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Piratas da Ilha dos Corvos", "para": "Ilha dos Corvos", "tipo": "sede_em" },
+    { "de": "Piratas da Ilha dos Corvos", "para": "Lago Denégrio", "tipo": "relacionado_a" },
+    { "de": "Piratas da Ilha dos Corvos", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Piratas do Lago Denégrio", "para": "Lago Denégrio", "tipo": "habita" },
+    { "de": "Piratas do Lago Denégrio", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Ordem da Noite Eterna", "para": "Congregação de Cruine", "tipo": "aliado_de" },
+    { "de": "Ordem da Noite Eterna", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Congregação de Cruine", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Bankdis", "para": "Invasão dos Bankdis", "tipo": "participou_de" },
+    { "de": "Bankdis", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Meio-elfo", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Humano", "para": "A Ilha dos Corvos", "tipo": "aparece_em" },
+    { "de": "Elfo", "para": "Meio-elfo", "tipo": "relacionado_a" },
+    { "de": "Elfo", "para": "A Ilha dos Corvos", "tipo": "aparece_em" }
+  ]
+}

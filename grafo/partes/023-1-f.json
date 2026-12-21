@@ -1,0 +1,824 @@
+{
+ "livro": "023",
+ "paginas": [
+  64,
+  76
+ ],
+ "entidades": [
+  {
+   "nome": "Hongor-Tun, A Maça das Tempestades",
+   "tipo": "item",
+   "aliases": [
+    "Hongor-Tun"
+   ],
+   "resumo": "Maça de armas com efeitos de prata na empunhadura e tira de seda com ouro bordado em volta da haste; a esfera traz os símbolos de Palier, Parom e Blator. Surgiu num altar após a batalha do Planalto de Hongor, quando os deuses enviaram uma tempestade que destruiu o exército mágico do clã Rurbom.",
+   "campos": {
+    "Tipo": "Maça de Armas (origem divina, raridade única)",
+    "Poderes": "Maça de armas +5 indestrutível. Invoca uma tempestade de ventos, chuvas e pequenos raios numa área específica, que impede qualquer magia (benéfica ou não) sob a chuva, como Anulação Mística, e concede o efeito equivalente à magia Bravura 10.",
+    "Requisitos": "Só pode ser empunhada por membros dos clãs Vurbom ou Turbom.",
+    "História": "Os anões do clã Rurbom tomaram o poder em Larcor com golens de pedra e guerreiros de terra-cota; 18 mil anões devotos se opuseram no Planalto de Hongor. A maça foi levada por Grullen, do Clã Vurbom, à batalha da Coalizão Magna contra os Demônios, onde ele morreu; Olber, do Clã Turbom, a enterrou com ele.",
+    "Onde está": "Na tumba secreta de Grullen, que segundo o testamento de Olber se revelará quando o povo anão precisar."
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Humillisel, Nascido da Humilhação",
+   "tipo": "item",
+   "aliases": [
+    "Humillisel"
+   ],
+   "resumo": "Chicote feito de três tranças douradas de elfo de 1,5 m, com pedras semipreciosas marcadas com runas, amarradas a um bastão vermelho de 30 cm coberto de runas. Criado pelo mago Efrael, escravizado em Verrogar, que cortou as próprias tranças.",
+   "campos": {
+    "Tipo": "Chicote (origem arcana, raridade único)",
+    "Poderes": "Evoca a magia Alucinação 4 contra até 5 alvos por vez, 3 vezes por semana. Como arma, cada vez que acerta a EF lança Alucinação 8: a vítima sente o corpo se rasgar em camadas e vermes entrando nas feridas.",
+    "História": "Efrael fez o chicote sob ameaça de morte para o militar Endus Hafild, e usou-o na fuga ao criar uma alucinação coletiva; ficou invisível com o pouco karma que lhe restava. Endus apanhou o chicote e o usa para punir escravos; outros militares invejam e tentam tomá-lo. Efrael passou a se chamar Humillisel.",
+    "Onde está": "Com Endus Hafild, em Verrogar."
+   },
+   "paginas": [
+    64,
+    65,
+    66
+   ]
+  },
+  {
+   "nome": "Lágrima Fria de Liris",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Mangual leve azul-gelo, de esfera cristalina em forma de gota levemente azul, encontrada pelo sacerdote Jersero no rio Liris e usada para achar água durante uma seca no interior de Eredra.",
+   "campos": {
+    "Tipo": "Mangual Leve (origem divina, raridade único)",
+    "Poderes": "+2 no ataque e +5 de dano por frio. Uma vez por semana, mediante prece a Liris, indica a fonte de água mais próxima, mesmo subterrânea, num raio de 5 km.",
+    "História": "Jersero levou abundância a seu povo e foi emboscado por uma tribo vizinha invejosa; antes de morrer jogou o mangual num poço que levava a uma fonte subterrânea.",
+    "Onde está": "Perdida num poço ligado a uma fonte subterrânea."
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Luz Divina",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Arma de qualquer tipo, envolta em luz branca fortíssima, comum aos enviados dos deuses; ocasionalmente a própria divindade a concede a um mortal digno para cumprir uma missão, e ela circula entre mortais enquanto serve à vontade do deus.",
+   "campos": {
+    "Tipo": "Qualquer arma (origem divina, raridade única)",
+    "Poderes": "Arma +6 de brilho pulsante que se intensifica com a necessidade do usuário. Perde 1 ponto de bônus a cada uso que contrarie a divindade que a enviou; chegando a zero, ou se usada contra um devoto do deus, desaparece para sempre. Em situações épicas os deuses podem conceder outros poderes.",
+    "História": "Relatos: a rainha Enora de Âmiem recebeu um cetro dourado de Maira e derrotou o príncipe infernal Morrigalti, expulsando os bankdis; a sacerdotisa Pétala, de Lena, recebeu um bastão dourado para caçar medusas, matou-se para não ser profanada e uma lágrima de Lena fez nascer um labirinto de roseiras no local."
+   },
+   "paginas": [
+    66,
+    67,
+    68
+   ]
+  },
+  {
+   "nome": "Mankdir, A Tecelã do Espaço",
+   "tipo": "item",
+   "aliases": [
+    "Mankdir"
+   ],
+   "resumo": "Punhal de ossos humanos enegrecidos, sem guarda ou adornos, com o qual um general demonista abria portais para invadir fortalezas.",
+   "campos": {
+    "Tipo": "Punhal (origem profana, raridade única)",
+    "Poderes": "Punhal +4 que duas vezes por mês abre um portal no espaço como Transporte Dimensional nível 9, com duração de 30 minutos.",
+    "História": "O general demonista dava ordens que ecoavam na mente de todos e, com o punhal, abria passagens para o interior de muralhas sitiadas, como na fortaleza de Eredra; ninguém soube como a fortaleza foi invadida."
+   },
+   "paginas": [
+    68,
+    69
+   ]
+  },
+  {
+   "nome": "Sagae, A Pacificadora",
+   "tipo": "item",
+   "aliases": [
+    "Sagae"
+   ],
+   "resumo": "Espada robusta, ornamentada com gemas de várias cores e runas, forjada em 321 DC pela arte da forjaria anã e com gemas mágicas dos elfos do norte; usada pelos moldas contra os exércitos orcos de Korumba. Seus efeitos hoje são desconhecidos, mas foi uma das armas mágicas mais poderosas da história.",
+   "campos": {
+    "Tipo": "Espada (origem arcana, raridade único)",
+    "Poderes": "Desconhecidos hoje; os registros afirmam que foi uma das armas mágicas mais poderosas de Tagmar.",
+    "História": "Dada ao general Sivom das tropas moldas, que liderou a Aliança de moldas, elfos, anões e pequeninos e cortou a cabeça de Korumba, o ceifador de Elfos, na conquista de Saravos. Achando-a poderosa demais, tentou destruí-la com nobres elfos e artífices anões.",
+    "Onde está": "Desconhecido desde a fundação de Conti: dizem que foi ao mar ou ao lago Denégrio, que foi partida em duas metades escondidas em terras élfica e anã, ou que está enterrada perto da cidade."
+   },
+   "paginas": [
+    69
+   ]
+  },
+  {
+   "nome": "Sopro Mortal da Enida",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Arco de guerra de madeira entrelaçada como os corpos das enidas, com fina corda verde, feito pelos magos elfos de Âmiem com madeira cedida voluntariamente pelas Enidas durante a guerra contra Verrogar.",
+   "campos": {
+    "Tipo": "Arco de Guerra (origem arcana, raridade única)",
+    "Poderes": "Arco feito para rastreadores elfos, com +4; para rastreadores humanos +3, para elfos +2 e demais raças +1. Inimigos da natureza que o usam recebem -4.",
+    "História": "As Enidas só ajudaram com a promessa de que os arcos seriam devolvidos após a guerra; todos foram, menos o de Corelian Galho-Veloz, achado morto sem o arco. Enidas e elfos o procuram e matarão se for preciso.",
+    "Onde está": "Desaparecido com a morte de Corelian."
+   },
+   "paginas": [
+    70
+   ]
+  },
+  {
+   "nome": "Ur",
+   "tipo": "item",
+   "aliases": [
+    "Ur (lança)"
+   ],
+   "resumo": "Lança pesada com a forma de um dragão de ouro detalhado, feita a partir do corpo de Ur, dragão que morreu protegendo um aliado na guerra contra os Titãs. Sua alma habita a lança e decide quais poderes liberar.",
+   "campos": {
+    "Tipo": "Lança Pesada (origem arcana, raridade única)",
+    "Poderes": "Os poderes são desconhecidos, pois é a alma de Ur que decide; no mínimo é uma Lança Pesada +3, indestrutível e de valor incalculável.",
+    "História": "Pacirnax, irmão de Ur e Grande Dragão Imperial Dourado, pediu aos deuses uma forma digna ao corpo do irmão; Cruine consentiu que a alma o habitasse e Blator lhe deu a forma de lança. Pacirnax a trocou por um quadro do pintor Delien, que a passou ao filho aventureiro, morto em local ignorado.",
+    "Onde está": "Desconhecido."
+   },
+   "paginas": [
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "nome": "Vampirus Escarlate",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Espada montante com face demoníaca de presas entalhada na empunhadura e lâmina vermelha como sangue que pulsa. Ligada a um conde vampiro morto por clérigos de Cruine, caçadores de mortos-vivos.",
+   "campos": {
+    "Tipo": "Espada Montante (origem demoníaca, raridade única)",
+    "Poderes": "Espada montante +3 que encanta humanos que julgue poderosos: quem derrotar o atual portador é sua nova vítima, com Resistência à Magia contra força 15. Se resistir, leva um choque mágico, larga a espada e ela some em fumaça carmesim; se não, fica amaldiçoado e após 2 meses começa a virar vampiro, o que se completa em um quarto lunar (uma semana).",
+    "História": "Um clérigo de Cruine foi visto com a espada, de olhos sem vida, dias depois da batalha no castelo do conde."
+   },
+   "paginas": [
+    70,
+    72
+   ]
+  },
+  {
+   "nome": "Vingadora Eterna",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Machado com símbolo ancestral dos sacerdotes de Blator gravado na lâmina e haste de madeira com cor de aço temperado, usado por Hattuma, a Encarnação da Guerra, no Segundo Ciclo.",
+   "campos": {
+    "Tipo": "Machado (origem sagrada, raridade única)",
+    "Poderes": "Machado +3, com +6 na Técnica de Combate Fúria (quem não tem Fúria conta-se como nível 6). O poder impede o usuário de sair do frenesi até não haver mais inimigos para atacar.",
+    "História": "Hattuma a recebeu após sua primeira batalha, por origem incerta: presente de um general inimigo, de Blator ou apenas lenda. Foi derrotado por um guerreiro mais jovem e arrogante."
+   },
+   "paginas": [
+    72
+   ]
+  },
+  {
+   "nome": "Albernatus, A Última Lagrima de Ódio",
+   "tipo": "item",
+   "aliases": [
+    "Albernatus"
+   ],
+   "resumo": "Cota de malha parcial negra, de detalhes retorcidos e um rosto em raiva e lágrimas no peitoral, obtida pelo demonista Alber em troca da alma enegrecida do guerreiro Heliadur.",
+   "campos": {
+    "Tipo": "Cota de Malha Parcial (origem profana, raridade única)",
+    "Poderes": "+3 de defesa, absorção normal. Dobra a EH de quem a usa, mas deixa a resistência mágica em -7. Um teste de Usar os Sentidos (médio) revela que a aparência retorcida indica origem maligna.",
+    "História": "Heliadur, ferreiro de Linidar, em Ludgrim, virou guerreiro e foi condenado por Alber, nobre demonista de Dantsem, por libertar uma caravana de escravos. Gernal incendiou o nobre e Febian e Gernal queimaram o castelo, como pira em homenagem ao amigo."
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "As Crias Amaldiçoadas de Canmax",
+   "tipo": "item",
+   "aliases": [
+    "Crias Amaldiçoadas de Canmax"
+   ],
+   "resumo": "Conjunto de couraça metálica parcial, escudo grande e elmo fechado de pulgur escuro, com runas e gemas receptáculo de magia, forjados nos fornos do Krokanon por Canmax. A couraça está em Arboris; escudo e elmo têm paradeiro desconhecido.",
+   "campos": {
+    "Tipo": "Couraça Metálica Parcial, Escudo Grande e Elmo Fechado (origem arcana/demoníaca, raridade única)",
+    "Poderes": "Couraça: +3 de defesa e +18 de absorção (metade devido ao pulgur); devolve metade do dano sofrido ao atacante. Escudo: +2 de defesa e +10 de absorção; por comando mental libera brilho que cega por 3 rodadas quem falhar em Resistência à Magia (força 15), alcance 10 m, 4 vezes por semana, sem afetar o portador. Elmo: +1 de defesa e +4 de absorção; absorve o Karma de qualquer magia lançada sobre o usuário e soma ao seu, mas o usuário sofre o efeito normal da magia, sem ultrapassar o máximo de Karma.",
+    "História": "Canmax marchou contra os reinos, mas os anões de Blur esgotaram seu karma. Entregou as peças para salvar a vida; um sacerdote de Blator percebeu a magia maligna e mandou executá-lo. As peças foram dadas aos Napóis como símbolo de amizade.",
+    "Onde está": "Couraça em Arboris; escudo e elmo desconhecidos."
+   },
+   "paginas": [
+    74,
+    75
+   ]
+  },
+  {
+   "nome": "Asas de Fênix",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Cota de malha parcial cinza com brilho vermelho pulsante e capa azul de penas, inspirada na fênix, feita por seguidores de Maira Nil com cinzas e penas de renascimentos de fênix.",
+   "campos": {
+    "Tipo": "Cota de Malha Parcial (origem divina, raridade única)",
+    "Poderes": "+3 de defesa e +7 de absorção; protege de qualquer dano de calor ou fogo, mágico ou não. A capa, que não se remove sem destruí-la, concede nova vida a quem tiver EF abaixo de -15, restaurando a EF totalmente; a armadura vira cinza e se regenera depois de alguns anos, em lugar distante. Pode virar asas escarlates de 6 m de envergadura em momento mortal.",
+    "História": "No Segundo Ciclo era usada pelo principal sacerdote encarregado de destruir os falsos cultos à natureza; após o retorno dos deuses tornou-se tão mítica quanto a fênix."
+   },
+   "paginas": [
+    75,
+    76
+   ]
+  },
+  {
+   "nome": "Aura Branca",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Cota de malha completa prateada, adornada de marfim de mamute, ouro branco e diamantes glaciais, achada nas Geleiras pelo bárbaro Arinor Olhos Frios, que não sentia mais frio nem adoecia.",
+   "campos": {
+    "Tipo": "Cota de Malha Completa (origem arcana, raridade única)",
+    "Poderes": "Cota com +6 de absorção e +2 de defesa, Escudo Térmico 7 permanente e Curas Físicas 3 uma vez ao dia, só para quem a veste.",
+    "História": "Arinor a achou numa câmara secreta no vale místico da encosta norte do Grande Branco, protegido pelo mago elfo Hectus Senhor das Neves. Morreu numa expedição atacado por dois Dragões do Gelo; só sua espada quebrada foi achada.",
+    "Onde está": "Perdida nas Geleiras desde a morte de Arinor."
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Balinar, O Escudo Orgulhoso",
+   "tipo": "item",
+   "aliases": [
+    "Balinar"
+   ],
+   "resumo": "Escudo grande triangular, cinza e branco, com lâminas embutidas no perímetro e um emblema nunca visto antes pintado na face.",
+   "campos": {
+    "Tipo": "Escudo Grande (origem sagrada, raridade única)",
+    "Nota": "O texto da fatia termina na descrição; história e efeito vêm nas páginas seguintes."
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Efrael",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago elfo dourado ilusionista de Âmiem, escravizado em Verrogar, criador do chicote Humillisel e depois consultor do príncipe Gáltilo II para assuntos militares.",
+   "campos": {
+    "Raça": "elfo dourado",
+    "Profissão": "mago ilusionista"
+   },
+   "paginas": [
+    64,
+    66
+   ]
+  },
+  {
+   "nome": "Endus Hafild",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Militar ambicioso de Verrogar, dono do chicote Humillisel.",
+   "campos": {
+    "Cargo": "militar"
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Enora",
+   "tipo": "personagem",
+   "aliases": [
+    "rainha Enora"
+   ],
+   "resumo": "Rainha de Âmiem, que recebeu um cetro dourado de Maira e derrotou o príncipe infernal Morrigalti.",
+   "campos": {
+    "Cargo": "rainha de Âmiem"
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Gáltilo II",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Príncipe para quem Efrael se tornou consultor em assuntos militares.",
+   "campos": {
+    "Cargo": "príncipe"
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Jersero",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote fervoroso de Liris que achou o mangual e levou água ao seu povo.",
+   "campos": {
+    "Profissão": "sacerdote de Liris"
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Pétala",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdotisa meio-elfa de Lena, uma das três irmãs dançarinas, que recebeu um bastão dourado de Luz Divina para caçar medusas e se matou ao ser emboscada.",
+   "campos": {
+    "Raça": "meio-elfa",
+    "Profissão": "sacerdotisa de Lena"
+   },
+   "paginas": [
+    67,
+    68
+   ]
+  },
+  {
+   "nome": "Pérsida",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Criança que sobreviveu ao ataque da medusa, acompanhou Pétala como acólita e foi a única sobrevivente da emboscada.",
+   "campos": {},
+   "paginas": [
+    67,
+    68
+   ]
+  },
+  {
+   "nome": "Morrigalti",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Príncipe infernal derrotado pela rainha Enora com o cetro dourado.",
+   "campos": {},
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Cairde Seta-Negra",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Oficial de campo de Verrogar sob um general demonista, presente na invasão com o punhal Mankdir.",
+   "campos": {
+    "Cargo": "oficial de campo"
+   },
+   "paginas": [
+    67,
+    68
+   ]
+  },
+  {
+   "nome": "Sivom",
+   "tipo": "personagem",
+   "aliases": [
+    "Silvon"
+   ],
+   "resumo": "General das tropas moldas, abençoado por sacerdotes de Blator e Selimom, que matou Korumba com Sagae.",
+   "campos": {
+    "Cargo": "general"
+   },
+   "paginas": [
+    69
+   ]
+  },
+  {
+   "nome": "Korumba",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Ceifador de Elfos, líder dos exércitos orcos, decapitado por Sivom; considerado depois um demônio ou criatura equivalente.",
+   "campos": {},
+   "paginas": [
+    69
+   ]
+  },
+  {
+   "nome": "Corelian Galho-Veloz",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfo a quem foi entregue o arco Sopro Mortal da Enida, achado morto sem a arma.",
+   "campos": {
+    "Raça": "elfo"
+   },
+   "paginas": [
+    70
+   ]
+  },
+  {
+   "nome": "Pacirnax",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Grande Dragão Imperial Dourado, irmão de Ur, que preferia negociar a pilhar e guardou a lança Ur por eras.",
+   "campos": {
+    "Categoria": "Dragão Imperial Dourado"
+   },
+   "paginas": [
+    70,
+    71
+   ]
+  },
+  {
+   "nome": "Delien",
+   "tipo": "personagem",
+   "aliases": [
+    "Delian"
+   ],
+   "resumo": "Mestre pintor das florestas de Âmiem, devoto de Palier, que trocou seu quadro da morte de Ur pela lança.",
+   "campos": {
+    "Profissão": "pintor"
+   },
+   "paginas": [
+    71
+   ]
+  },
+  {
+   "nome": "Hattuma",
+   "tipo": "personagem",
+   "aliases": [
+    "Encarnação da Guerra"
+   ],
+   "resumo": "Guerreiro devoto de Blator do Segundo Ciclo, de nome esquecido na história, conhecido como a Encarnação da Guerra.",
+   "campos": {
+    "Profissão": "guerreiro"
+   },
+   "paginas": [
+    72
+   ]
+  },
+  {
+   "nome": "Heliadur",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Ferreiro justo e tímido de Linidar, em Ludgrim, que virou guerreiro e teve sua alma enegrecida por Alber.",
+   "campos": {
+    "Profissão": "guerreiro (ex-ferreiro)",
+    "Onde está": "morto"
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Alber",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago da nobreza de Dantsem, demonista, que prendeu o grupo de Heliadur e foi queimado por Gernal.",
+   "campos": {
+    "Profissão": "demonista"
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Febian",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Bardo adolescente, companheiro de Heliadur.",
+   "campos": {
+    "Profissão": "bardo"
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Gernal",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago companheiro de Heliadur, que incendiou o corpo de Alber.",
+   "campos": {
+    "Profissão": "mago"
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Canmax",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Ser de pura ambição e profundo conhecedor de magia, que forjou as armaduras de pulgur no Krokanon e foi executado pelos anões.",
+   "campos": {},
+   "paginas": [
+    75
+   ]
+  },
+  {
+   "nome": "Arinor Olhos Frios",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Bárbaro, filho de um líder, que achou a Aura Branca e depois liderou a tribo.",
+   "campos": {
+    "Raça": "humano",
+    "Profissão": "guerreiro bárbaro"
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Hectus Senhor das Neves",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago elfo que protegeu Arinor nas Geleiras.",
+   "campos": {
+    "Raça": "elfo",
+    "Profissão": "mago"
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino belicoso e expansionista que fez guerra contra Âmiem e escravizou Efrael.",
+   "campos": {},
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Arboris",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Lugar onde está hoje a couraça das Crias de Canmax.",
+   "campos": {},
+   "paginas": [
+    75
+   ]
+  },
+  {
+   "nome": "Napóis",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Povo que recebeu as armaduras de Canmax como símbolo de amizade com os anões.",
+   "campos": {},
+   "paginas": [
+    75
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Hongor-Tun, A Maça das Tempestades",
+   "para": "Planalto de Hongor",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Hongor-Tun, A Maça das Tempestades",
+   "para": "Palier",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Hongor-Tun, A Maça das Tempestades",
+   "para": "Parom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Hongor-Tun, A Maça das Tempestades",
+   "para": "Blator",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Efrael",
+   "para": "Humillisel, Nascido da Humilhação",
+   "tipo": "criou"
+  },
+  {
+   "de": "Endus Hafild",
+   "para": "Humillisel, Nascido da Humilhação",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Endus Hafild",
+   "para": "Verrogar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Efrael",
+   "para": "Âmiem",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Efrael",
+   "para": "Gáltilo II",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Efrael",
+   "para": "Enora",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Enora",
+   "para": "Âmiem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Jersero",
+   "para": "Lágrima Fria de Liris",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Jersero",
+   "para": "Liris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Lágrima Fria de Liris",
+   "para": "Eredra",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Pétala",
+   "para": "Lena",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Pérsida",
+   "para": "Pétala",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Enora",
+   "para": "Morrigalti",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Luz Divina",
+   "para": "Enora",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Luz Divina",
+   "para": "Pétala",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cairde Seta-Negra",
+   "para": "Verrogar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Cairde Seta-Negra",
+   "para": "Mankdir, A Tecelã do Espaço",
+   "tipo": "usa"
+  },
+  {
+   "de": "Mankdir, A Tecelã do Espaço",
+   "para": "Eredra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Sivom",
+   "para": "Sagae, A Pacificadora",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Sivom",
+   "para": "Korumba",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sivom",
+   "para": "Império Molda",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Sagae, A Pacificadora",
+   "para": "Conti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Korumba",
+   "para": "Saravos",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sopro Mortal da Enida",
+   "para": "Enida",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Corelian Galho-Veloz",
+   "para": "Sopro Mortal da Enida",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Âmiem",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Pacirnax",
+   "para": "Ur",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Delien",
+   "para": "Ur",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Delien",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Delien",
+   "para": "Âmiem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ur",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ur",
+   "para": "Blator",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Hattuma",
+   "para": "Vingadora Eterna",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Hattuma",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Vampirus Escarlate",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Heliadur",
+   "para": "Albernatus, A Última Lagrima de Ódio",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Alber",
+   "para": "Albernatus, A Última Lagrima de Ódio",
+   "tipo": "criou"
+  },
+  {
+   "de": "Alber",
+   "para": "Dantsem",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Heliadur",
+   "para": "Febian",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Heliadur",
+   "para": "Gernal",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Gernal",
+   "para": "Alber",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Canmax",
+   "para": "As Crias Amaldiçoadas de Canmax",
+   "tipo": "criou"
+  },
+  {
+   "de": "As Crias Amaldiçoadas de Canmax",
+   "para": "Pulgur",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "As Crias Amaldiçoadas de Canmax",
+   "para": "Arboris",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "As Crias Amaldiçoadas de Canmax",
+   "para": "Napóis",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Canmax",
+   "para": "Blur",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Asas de Fênix",
+   "para": "Maira Nil",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Arinor Olhos Frios",
+   "para": "Aura Branca",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Hectus Senhor das Neves",
+   "para": "Arinor Olhos Frios",
+   "tipo": "aliado_de"
+  }
+ ]
+}

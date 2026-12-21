@@ -1,0 +1,356 @@
+{
+ "livro": "077",
+ "paginas": [
+  184,
+  197
+ ],
+ "entidades": [
+  {
+   "nome": "Negar Experiência",
+   "tipo": "regra",
+   "resumo": "Conselho do livro: evitar negar experiência a quem não participa. Em vez disso, conversar com o jogador e buscar um meio-termo, pois o jogo é para integrar todos e a negação pode causar brigas no grupo.",
+   "campos": {
+    "Valores": "Mínimo aconselhável: 2 pontos de experiência por cena a cada personagem de jogador presente na sessão. A distribuição é subjetiva, seguindo os objetivos e eventos delimitados pelo Mestre."
+   },
+   "paginas": [
+    184
+   ]
+  },
+  {
+   "nome": "Avanço Sem Experiência",
+   "tipo": "regra",
+   "resumo": "Regra opcional para o Mestre que prefere não controlar a experiência: ele aumenta o estágio dos personagens quando o grupo alcança um ponto importante da campanha, a critério do Mestre.",
+   "campos": {
+    "Exemplo": "Ao descobrir que a nascente do rio foi usada para espalhar uma poção de ira concentrada, o grupo vai ao estágio 2."
+   },
+   "paginas": [
+    184
+   ]
+  },
+  {
+   "nome": "Passando de Estágio",
+   "tipo": "regra",
+   "resumo": "Ao passar de estágio o jogador atualiza a ficha em quatro frentes: Atributos, Habilidades, Combate e Magia.",
+   "campos": {
+    "Como funciona": {
+     "Atributos": [
+      "Anotar o novo estágio e a especialização, se entrou em Academia, Guilda, Ordem, Colégio, Confraria ou Trilha.",
+      "Verificar pontos de Atributo (a cada 2 estágios depois do 1: estágios 3, 5, 7, 9…).",
+      "Aumentar a Energia Heroica.",
+      "Resistência Física = Estágio + Atributo Físico.",
+      "Resistência à Magia = Estágio + Atributo Aura."
+     ],
+     "Habilidades": [
+      "Receber os pontos de Habilidades da profissão.",
+      "Adquirir Habilidades ou aumentar o nível das existentes (custos no capítulo III).",
+      "Guardar os pontos que sobrarem.",
+      "Recalcular os Totais (total da habilidade + atributo associado).",
+      "Quem entrou numa Guilda escolhe as Habilidades Aperfeiçoadas."
+     ],
+     "Combate": [
+      "Receber pontos de combate e de Técnicas de Combate.",
+      "Adquirir Grupos de Armas ou subir os existentes (custos no capítulo IV).",
+      "Atualizar a tabela de armas e calcular o dano das armas novas.",
+      "Adquirir Técnicas de Combate ou subir as existentes."
+     ],
+     "Magia": [
+      "Karma = (Aura + 1) x (Estágio + 1).",
+      "Pontos de magia = 2 x atributo correlacionado + 7 (Sacerdote e Bardo: Carisma; Mago: Intelecto; Rastreador: Percepção).",
+      "Comprar magias novas ou melhorar as que possui."
+     ]
+    },
+    "Valores": {
+     "Pontos de Habilidades por Estágio": {
+      "Bardo": 16,
+      "Guerreiro": 14,
+      "Ladino": 22,
+      "Mago": 12,
+      "Rastreador": 14,
+      "Sacerdote": 12
+     },
+     "Grupo penalizado": {
+      "Bardo": "nenhum",
+      "Guerreiro": "Influência",
+      "Ladino": "nenhum",
+      "Mago": "Manobra",
+      "Rastreador": "Profissional",
+      "Sacerdote": "Subterfúgio"
+     },
+     "Habilidade aprimorada": {
+      "Bardo": "Arte",
+      "Guerreiro": "Aplicar Esforço",
+      "Ladino": "Ações Furtivas",
+      "Mago": "Misticismo",
+      "Rastreador": "Seguir Trilhas",
+      "Sacerdote": "Religião"
+     },
+     "Pontos para Grupos de Armas": {
+      "Bardo": 3,
+      "Guerreiro": 10,
+      "Ladino": 7,
+      "Mago": 1,
+      "Rastreador": 5,
+      "Sacerdote": 5
+     },
+     "Pontos para Técnicas de Combate": {
+      "Bardo": 6,
+      "Guerreiro": 12,
+      "Ladino": 12,
+      "Mago": 3,
+      "Rastreador": 9,
+      "Sacerdote": 9
+     }
+    },
+    "Nota": "A tabela de pontos de Habilidades chegou embaralhada; grupos penalizados e Habilidades aprimoradas foram associados por ordem de leitura (6 e 6 valores), de modo coerente."
+   },
+   "paginas": [
+    194,
+    195
+   ]
+  },
+  {
+   "nome": "Ganho de Energia Heroica por Estágio",
+   "tipo": "regra",
+   "resumo": "Ao passar de estágio, o personagem joga 1d10 e consulta a coluna da profissão; soma o resultado ao atributo Físico e à EH atual para obter a nova Energia Heroica.",
+   "aliases": [
+    "Energia Heroica por Estágio"
+   ],
+   "campos": {
+    "Como funciona": [
+     "Jogue 1d10 e veja o valor na linha da profissão.",
+     "Nova EH = EH atual + valor da tabela + atributo Físico.",
+     "Regra opcional: o Mestre pode dar bônus de Pontos de Heroísmo (bravura) ou redutores de Pontos de Covardia; passam a ser obrigatórios na passagem de Estágio, não acumulam e o que não é gasto se perde.",
+     "Cada ponto de Heroísmo elimina uma linha do sorteio a partir da 1ª (1 ponto: 1ª linha; 2: 1ª e 2ª; 3: 1ª, 2ª e 3ª). Cada ponto de Covardia elimina uma linha a partir da 4ª (1: 4ª; 2: 4ª e 3ª; 3: 4ª, 3ª e 2ª)."
+    ],
+    "Valores": {
+     "1d10 1-2": {
+      "Guerreiro": 6,
+      "Ladino": 4,
+      "Sacerdote": 4,
+      "Mago": 2,
+      "Rastreador": 5,
+      "Bardo": 3
+     },
+     "1d10 3-5": {
+      "Guerreiro": 7,
+      "Ladino": 5,
+      "Sacerdote": 5,
+      "Mago": 3,
+      "Rastreador": 6,
+      "Bardo": 4
+     },
+     "1d10 6-8": {
+      "Guerreiro": 8,
+      "Ladino": 6,
+      "Sacerdote": 6,
+      "Mago": 4,
+      "Rastreador": 7,
+      "Bardo": 5
+     },
+     "1d10 9-10": {
+      "Guerreiro": 9,
+      "Ladino": 7,
+      "Sacerdote": 7,
+      "Mago": 5,
+      "Rastreador": 8,
+      "Bardo": 6
+     }
+    }
+   },
+   "paginas": [
+    195,
+    196
+   ]
+  },
+  {
+   "nome": "Pontos Para Aumentar os Atributos",
+   "tipo": "regra",
+   "resumo": "Todo personagem ganha 1 ponto de Atributo a cada 2 estágios evoluídos, para aumentar os Atributos principais (Força, Físico, Agilidade, Carisma, Aura, Intelecto e Percepção) como na definição dos atributos iniciais.",
+   "campos": {
+    "Como funciona": [
+     "O custo cresce com o valor: de 0 para 1 custa 1 ponto; de 3 para 4 custa 4 pontos.",
+     "Os pontos podem ser gastos de imediato ou acumulados.",
+     "Não se pode ultrapassar o limite racial.",
+     "Um mesmo Atributo pode ser aumentado no máximo duas vezes.",
+     "Só se aumenta Atributo usado com frequência (a critério do Mestre).",
+     "É permitido amenizar ou anular Atributos negativos.",
+     "Vale tanto para personagens por pontos quanto por sorteio de atributos."
+    ]
+   },
+   "paginas": [
+    196
+   ]
+  },
+  {
+   "nome": "Evolução dos Arquétipos",
+   "tipo": "regra",
+   "resumo": "O arquétipo evolui como qualquer personagem, medido pelo Estágio, mas perde sua condição de padrão básico ao se personalizar.",
+   "campos": {
+    "Como funciona": "Na passagem do 1º para o 2º estágio, tira-se uma cópia da ficha nova e transcrevem-se as características da folha do arquétipo (básicas, raça, EH etc.). O nível de todas as Habilidades do arquétipo é 1, assim como o nível nos Grupos de Armas e nas magias que ele conhece."
+   },
+   "paginas": [
+    196
+   ]
+  },
+  {
+   "nome": "Evolução das Criaturas",
+   "tipo": "regra",
+   "resumo": "Regra opcional para companheiros animais e criaturas aliadas, que de outra forma ficariam para trás conforme o personagem evolui.",
+   "campos": {
+    "Como funciona": [
+     "O Mestre aplica se achar que o personagem tem verdadeiro afeto pelo animal; se o personagem trata o animal como arma (manda à frente investigar, enfrenta criaturas que o matam, chama-o pela raça sem dar nome, abandona-o ao fugir, não compra comida especial), a regra não vale.",
+     "Rastreadores que usaram um efeito permanente da magia Elo Animal sempre ganham o benefício; outros personagens só se demonstrarem afeto, mesmo sem magia.",
+     "O animal recebe pontos de experiência do Mestre como um personagem, partindo do mínimo do Estágio inicial; ganha menos que os heróis, exceto em combate.",
+     "A cada novo Estágio: um rolamento na tabela de ganho de EH como Ladrão; +1 em todas as Colunas de Ataque; +1 em Resistência Física e à Magia; +1 em Moral. Habilidades e Técnicas de Combate evoluem a critério do Mestre.",
+     "Criaturas aliadas por longo tempo (uma Ninfa apaixonada, o centauro Arctus Cascos de Aço) também devem receber experiência com a mesma regra, mas o Mestre as mantém em estágio abaixo dos heróis para não roubarem a cena."
+    ]
+   },
+   "paginas": [
+    197
+   ]
+  },
+  {
+   "nome": "Elo Animal",
+   "tipo": "magia",
+   "resumo": "Encantamento que liga o místico a um animal; seus efeitos de duração permanente dão ao Rastreador o benefício da Evolução das Criaturas.",
+   "campos": {
+    "Profissões": "Rastreador"
+   },
+   "paginas": [
+    197
+   ]
+  },
+  {
+   "nome": "Arctus Cascos de Aço",
+   "tipo": "personagem",
+   "resumo": "Guerreiro centauro citado como exemplo de criatura aliada que acaba virando personagem mais querido e desenvolvido que alguns membros do grupo.",
+   "campos": {
+    "Profissão": "Guerreiro",
+    "Raça": "centauro"
+   },
+   "paginas": [
+    197
+   ]
+  },
+  {
+   "nome": "Ludgrim",
+   "tipo": "regiao",
+   "resumo": "Região de florestas citada como cenário de campanha longa em que uma Ninfa pode seguir o personagem.",
+   "paginas": [
+    197
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Negar Experiência",
+   "para": "Como Distribuir Experiência",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Avanço Sem Experiência",
+   "para": "Evolução",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Passando de Estágio",
+   "para": "Evolução",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ganho de Energia Heroica por Estágio",
+   "para": "Passando de Estágio",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Pontos Para Aumentar os Atributos",
+   "para": "Passando de Estágio",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ganho de Energia Heroica por Estágio",
+   "para": "Energia Heroica",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Passando de Estágio",
+   "para": "Karma",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Passando de Estágio",
+   "para": "Resistência Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Passando de Estágio",
+   "para": "Resistência à Magia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Passando de Estágio",
+   "para": "Habilidades",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Passando de Estágio",
+   "para": "Técnicas de Combate",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Passando de Estágio",
+   "para": "Pontos para Adquirir Magias",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Passando de Estágio",
+   "para": "Estágio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Pontos Para Aumentar os Atributos",
+   "para": "Atributos Principais",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Evolução dos Arquétipos",
+   "para": "Evolução",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Evolução dos Arquétipos",
+   "para": "Arquétipo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Evolução das Criaturas",
+   "para": "Evolução",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Evolução das Criaturas",
+   "para": "Elo Animal",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elo Animal",
+   "para": "Rastreador",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Arctus Cascos de Aço",
+   "para": "Evolução das Criaturas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ludgrim",
+   "para": "Evolução das Criaturas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Passando de Estágio",
+   "para": "Especialização da Profissão",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

@@ -1,0 +1,839 @@
+{
+ "livro": "038",
+ "paginas": [
+  202,
+  222
+ ],
+ "entidades": [
+  {
+   "nome": "Tessaldar",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Tessaldar",
+    "Império Tessaldar",
+    "Reino Tessaldariano"
+   ],
+   "resumo": "República de povo místico que se transforma em animais-totem, ocupando a península de Tessaldar, a única região completamente florestal do continente imperial. Divide-se em províncias, quatro habitadas pelos clãs tessaldarianos e uma doada aos aliados bestiais. É governada por uma Casa dos Senadores de 100 membros e por Dercans militares, com forte tradição militar, e vê o Império Aktar com ódio por escravizar bestiais.",
+   "campos": {
+    "Capital": "Magaltam (sede política e religiosa)",
+    "Governo": "República: Casa dos Senadores (100 senadores) e Dercans das províncias",
+    "Raças": [
+     "Tessaldarianos",
+     "Bestiais"
+    ],
+    "Religião": "Culto à deusa Lua (representação de Maira) e aos deuses-totem",
+    "Idioma": "Língua semelhante à falada em Dartel; estudo de outras línguas é comum",
+    "Economia": "Excedente da produção enviado ao entreposto comercial ao norte das colônias, para comerciar com povos do deserto e a cidade dictínea de Mirsim; o dinheiro financia a viagem dos Garaijobais",
+    "Clima": "Ameno, quatro estações bem marcadas, 16 a 22 graus",
+    "Terreno": "Floresta, montanhas e mar",
+    "Perigos": "Rochedos, redemoinhos, correntezas e tubarões na costa; sumiço de uma aldeia zarctriz; rumores de criaturas místicas",
+    "Fauna e flora": "Maior diversidade de animais do Império; rumores de enidas, pégasos e unicórnios",
+    "Rumores": "Uma aldeia zarctriz inteira desapareceu sem vestígios; alguns dizem que chegaram aos deuses, outros que foram raptados."
+   },
+   "paginas": [
+    204,
+    206,
+    208,
+    215
+   ]
+  },
+  {
+   "nome": "Península de Tessaldar",
+   "tipo": "regiao",
+   "aliases": [
+    "península Tessaldar",
+    "Península Tessaldar",
+    "Península de Barnol"
+   ],
+   "resumo": "Península na parte leste do Império, com a baía de Tessaldar a oeste, o mar da morte e a ilha do rei-feiticeiro Marm a leste, o mar do mistério ao norte e o forte Imperial Malaz ao sul. Ao norte há uma cadeia de montanhas e mais ao norte as ilhas que formam as colônias de Tessaldar. Era chamada Península de Barnol, em homenagem ao rei Barnol.",
+   "campos": {
+    "Clima": "Ameno; 16 a 22 graus; quatro estações bem marcadas",
+    "Terreno": "Floresta, montanhas, costa de rochedos",
+    "Perigos": "Rochedos, redemoinhos, correntezas e tubarões no mar",
+    "Habitantes": [
+     "Tessaldarianos",
+     "Bestiais"
+    ]
+   },
+   "paginas": [
+    204,
+    206
+   ]
+  },
+  {
+   "nome": "Província Tirandinia",
+   "tipo": "regiao",
+   "aliases": [
+    "Tirandinia"
+   ],
+   "resumo": "Província do clã Saluztrans, na costa noroeste da península de Tessaldar, às margens da baía de Tessaldar e protegida pelas montanhas de Tessal. Seus habitantes vivem isolados, pescando e plantando em pequenas aldeias (a maior com até dois mil habitantes), e vigiam intensamente suas fronteiras: visitantes sem autorização são expulsos e, se insistem, mortos. O Dercam é Avali.",
+   "campos": {
+    "Clã": "Saluztrans",
+    "Governante": "Dercam Avali",
+    "Terreno": "Costa e montanhas",
+    "Economia": "Pesca e plantação"
+   },
+   "paginas": [
+    204,
+    205
+   ]
+  },
+  {
+   "nome": "Província Notaviana",
+   "tipo": "regiao",
+   "aliases": [
+    "Notaviana"
+   ],
+   "resumo": "Província do clã Luminar, na margem nordeste da península, às margens do mar da morte. Sua capital é Asbram, onde ficam os principais centros de estudos místicos, e seu clã vigia a ilha do rei-feiticeiro Marm. Os não místicos guardam fronteiras e trabalham no campo e na pesca, o que gera tensão entre as classes.",
+   "campos": {
+    "Clã": "Luminar",
+    "Capital": "Asbram",
+    "Governante": "Dercam Obol",
+    "Terreno": "Costa do mar da morte",
+    "Economia": "Campo e pesca (pelos não místicos)",
+    "Perigos": "Efeitos colaterais do karma entre os Luminars; as estelas místicas em Asbram"
+   },
+   "paginas": [
+    205
+   ]
+  },
+  {
+   "nome": "Província Hermiria",
+   "tipo": "regiao",
+   "aliases": [
+    "Hermiria",
+    "Reino Bestial",
+    "colônias de Tessaldar",
+    "colônia tessaldariana"
+   ],
+   "resumo": "Também chamada colônia tessaldariana ou Reino Bestial: as ilhas ao norte da península, na entrada da baía de Tessaldar. É o único reino de bestiais em todo o Império; seus senadores representam os bestiais junto ao senado e são considerados aliados. Sua capital, Chajura, fica na ilha central.",
+   "campos": {
+    "Capital": "Chajura",
+    "Raças": [
+     "Bestiais"
+    ],
+    "Governo": "Senadores eleitos representam os bestiais no senado"
+   },
+   "paginas": [
+    205,
+    219
+   ]
+  },
+  {
+   "nome": "Província Crendaria",
+   "tipo": "regiao",
+   "aliases": [
+    "Crendaria"
+   ],
+   "resumo": "Província do clã Zarctrizs, no topo das montanhas, dedicada ao culto dos deuses. Sua capital, Magaltam, abriga o Templo da Lua e é a capital política e religiosa de Tessaldar. Os senadores zarctrizs estão preocupados com o desaparecimento de todos os habitantes de uma de suas aldeias.",
+   "campos": {
+    "Clã": "Zarctrizs",
+    "Capital": "Magaltam",
+    "Governante": "Dercam Itgre",
+    "Terreno": "Montanhas",
+    "Perigos": "Desaparecimento de uma aldeia inteira",
+    "Rumores": "Alguns dizem que os aldeões acharam um caminho até os deuses, outros que foram raptados, por quem ninguém sabe."
+   },
+   "paginas": [
+    205,
+    218
+   ]
+  },
+  {
+   "nome": "Província Serneria",
+   "tipo": "regiao",
+   "aliases": [
+    "Serneria"
+   ],
+   "resumo": "Província do clã Sizaltrels, o mais numeroso, nas florestas ao sul das montanhas, vigiando a fronteira com o Império Aktar. Seus habitantes vivem em harmonia com a floresta e são a elite militar de Tessaldar. Sua capital é Vazda, a maior cidade dos tessaldarianos. O Dercam é Suro.",
+   "campos": {
+    "Clã": "Sizaltrels",
+    "Capital": "Vazda",
+    "Governante": "Dercam Suro",
+    "Terreno": "Floresta",
+    "Fronteira": "Império Aktar"
+   },
+   "paginas": [
+    205,
+    206
+   ]
+  },
+  {
+   "nome": "Saluztrans",
+   "tipo": "povo",
+   "aliases": [
+    "saluztrans"
+   ],
+   "resumo": "Clã tessaldariano da Província Tirandinia, quase isolado até dos irmãos tessaldarianos, que vive pacificamente e não se intromete em assuntos externos por temer nova traição de humanos ou de irmãos após a traição dos Treldorcais. Só os senadores eleitos e os Aucham Enemor têm contato com o exterior.",
+   "campos": {
+    "Raça": "Tessaldarianos",
+    "Onde vive": "Província Tirandinia"
+   },
+   "paginas": [
+    204,
+    205
+   ]
+  },
+  {
+   "nome": "Luminar",
+   "tipo": "povo",
+   "aliases": [
+    "Luminars",
+    "luminars",
+    "clã Luminar"
+   ],
+   "resumo": "Clã tessaldariano da Província Notaviana, encarregado de vigiar a ilha do rei-feiticeiro Marm. Estudaram magia para enfrentar o Círculo Hermético Arcondi, mas gastar karma impede a transformação em animal totem por 24 horas e as mulheres não têm mais de 2 filhos. Os não místicos são tratados como inferiores. Dele vem o Círculo da Natureza de Almiria e os xamãs.",
+   "campos": {
+    "Raça": "Tessaldarianos",
+    "Onde vive": "Província Notaviana",
+    "Costumes": "Filhos nascem com capacidades místicas herdadas; sem poderes viram guardas de fronteira, camponeses e pescadores"
+   },
+   "paginas": [
+    205,
+    212
+   ]
+  },
+  {
+   "nome": "Zarctrizs",
+   "tipo": "povo",
+   "aliases": [
+    "zarctrizs"
+   ],
+   "resumo": "Clã tessaldariano da Província Crendaria, dedicado inteiramente ao culto dos deuses, contemplativo e pouco combativo. Dele saem a maioria dos sacerdotes tessaldarianos, os Aucham Enemor. O deus mais buscado por eles é o Tigre (Palier).",
+   "campos": {
+    "Raça": "Tessaldarianos",
+    "Onde vive": "Província Crendaria"
+   },
+   "paginas": [
+    205
+   ]
+  },
+  {
+   "nome": "Sizaltrels",
+   "tipo": "povo",
+   "aliases": [
+    "sizaltrels",
+    "Silzastrels",
+    "Sizaltreis",
+    "Sizaldreis"
+   ],
+   "resumo": "Clã tessaldariano mais numeroso, da Província Serneria, habilidosos guerreiros em harmonia com a floresta. Perseguem os irmãos traidores Treldorcais e elegem 50 dos senadores; pregam a igualdade entre transformados e não-transformados e acolhem a maioria dos não-transformados.",
+   "campos": {
+    "Raça": "Tessaldarianos",
+    "Onde vive": "Província Serneria",
+    "Nota": "O livro grafa o nome como Sizaltrels, Silzastrels, Sizaltreis e Sizaldreis."
+   },
+   "paginas": [
+    205,
+    206,
+    209
+   ]
+  },
+  {
+   "nome": "Treldorcais",
+   "tipo": "povo",
+   "aliases": [
+    "Treldorcais",
+    "Treoldocais",
+    "Treldorcais",
+    "clã Treldorcais"
+   ],
+   "resumo": "Tessaldarianos que aderiram à causa dos Reis Feiticeiros Arcondi e foram considerados traidores; os Sizaltrels e os Garaijobais os caçam. Vocro prega o retorno do clã ao reino. Alguns cruzaram o Muro e estão nas terras do leste.",
+   "campos": {
+    "Raça": "Tessaldarianos",
+    "Nota": "Grafias do livro: Treldorcais, Treoldocais."
+   },
+   "paginas": [
+    206,
+    216,
+    220
+   ]
+  },
+  {
+   "nome": "Garaijobais",
+   "tipo": "organizacao",
+   "aliases": [
+    "Garaijobals",
+    "Garijobais",
+    "Garijobals",
+    "Garaijobal"
+   ],
+   "resumo": "Elite de guerreiros tessaldarianos treinada em lugar secreto das florestas que se espalha pelo mundo caçando os traidores Treldorcais. Ser Garaijobal é bênção e maldição, pois muitos nunca voltam a ver Tessaldar. São venerados como heróis e podem eleger 10 senadores; o dinheiro do comércio financia suas viagens.",
+   "campos": {
+    "Sede": "Floresta secreta de Serneria",
+    "Objetivo": "Caçar os traidores Treldorcais e evitar nova ascensão dos Reis Feiticeiros",
+    "Membros": "Nobres ou assassinos tessaldarianos espalhados pelo mundo",
+    "Nota": "Grafias do livro: Garaijobais, Garaijobals, Garijobais, Garijobals."
+   },
+   "paginas": [
+    206,
+    216
+   ]
+  },
+  {
+   "nome": "Tessaldariano",
+   "tipo": "povo",
+   "aliases": [
+    "Tessaldarianos",
+    "tessaldarianos",
+    "Tessaldorianos",
+    "Tessaldarino"
+   ],
+   "resumo": "Povo místico de aparência humana cujo espírito ligado à natureza permite transformar-se em instantes no animal-símbolo (totem). Divide-se em quatro clãs (Saluztrans, Luminar, Zarctrizs e Sizaltrels), tem mais de 80% de transformados e vive na península de Tessaldar. Não se mistura com outras raças e mantém segredo sobre a origem quando em missão em cidades humanas.",
+   "campos": {
+    "Raça": "Povo místico transformável",
+    "Onde vive": "Península de Tessaldar",
+    "Costumes": "Adotam a forma humanoide do totem desde 407 d.C.; mulheres e homens têm os mesmos direitos; cidades verticais com até 50 metros; olimpíadas a cada 3 anos",
+    "Língua": "Semelhante à de Dartel",
+    "Animais-símbolo": [
+     "Javali",
+     "Lobo",
+     "Rato",
+     "Leão",
+     "Tigre",
+     "Urso"
+    ],
+    "Animais-símbolo menores": [
+     "Falcão",
+     "Corvo",
+     "Gato",
+     "Lince",
+     "Águia",
+     "Coruja"
+    ],
+    "Temperamento": "Disciplinado, guerreiro e culto"
+   },
+   "paginas": [
+    202,
+    215,
+    216
+   ]
+  },
+  {
+   "nome": "Magaltam",
+   "tipo": "cidade",
+   "aliases": [
+    "Cidade de Magaltam"
+   ],
+   "resumo": "Cidade mais importante e bela de Tessaldar, capital da Província Crendaria e sede do poder político e religioso. Abriga o Templo da Lua, a Casa dos Senadores e a Praça dos Guerreiros.",
+   "campos": {
+    "Reino": "Tessaldar",
+    "Governante": "Prefeito e tribunos",
+    "Conhecida por": "Templo da Lua, Casa dos Senadores e Praça dos Guerreiros"
+   },
+   "paginas": [
+    210,
+    218
+   ]
+  },
+  {
+   "nome": "Asbram",
+   "tipo": "cidade",
+   "aliases": [
+    "Cidade de Asbram"
+   ],
+   "resumo": "Capital da Província Notaviana e principal centro místico, com um grande observatório de astrônomos e místicos. Muitos não místicos a evitam por seu ar sobrenatural, e desde a chegada das Estrelas, pedras místicas ligadas aos Reis Feiticeiros, vem sendo evitada por vários tessaldarianos.",
+   "campos": {
+    "Reino": "Tessaldar",
+    "Conhecida por": "Observatório e centros de estudos místicos",
+    "Rumores": "Estrelas (pedras místicas recolhidas clandestinamente pelo mundo) chegam à cidade; dizem ter pertencido aos Reis Feiticeiros e ser a chave do poder deles. Dois dos doze conselheiros que as estudam morreram inesperadamente."
+   },
+   "paginas": [
+    205,
+    218,
+    221
+   ]
+  },
+  {
+   "nome": "Vasda",
+   "tipo": "cidade",
+   "aliases": [
+    "Nova cidade de Vasda",
+    "nova cidade de Vasda",
+    "Vazda"
+   ],
+   "resumo": "Nova cidade de Vasda, na Província Serneria, é a maior cidade dos tessaldarianos e capital da província. Sua arquitetura em harmonia com a floresta resgata os jardins suspensos, a Cachoeira dos Dizeres e o Templo das Estrelas da cidade antiga.",
+   "campos": {
+    "Reino": "Tessaldar",
+    "Conhecida por": "Jardins suspensos, Cachoeira dos Dizeres e Templo das Estrelas",
+    "Nota": "O livro grafa também Vazda e Vasda."
+   },
+   "paginas": [
+    206,
+    219
+   ]
+  },
+  {
+   "nome": "Antiga cidade de Vasda",
+   "tipo": "local",
+   "aliases": [
+    "Ruínas da antiga cidade de Vasda",
+    "Vasda antiga"
+   ],
+   "resumo": "Ruínas aos pés da montanha Tessal, ao norte da nova Vasda, destruídas na batalha contra os Reis Feiticeiros e os Treldorcais e cobertas pela floresta. Os Garaijobais a consideram sagrada e a vigiam em segredo, expulsando exploradores e fazendo sumir caçadores de tesouros.",
+   "campos": {
+    "Onde fica": "Aos pés da montanha Tessal, ao norte da nova Vasda",
+    "Perigos": "Vigilância secreta dos Garaijobais; caçadores de tesouros somem",
+    "Rumores": "Dizem que é amaldiçoada e que seus subterrâneos levam ao esconderijo dos Garaijobais."
+   },
+   "paginas": [
+    219
+   ]
+  },
+  {
+   "nome": "Alessar",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital do reino de Tessaldar durante o governo do Conselho dos Cinco, onde no 459º ano de governo se construiu em 40 anos um gigantesco complexo de templos e palácios, que a tornou o centro político e religioso da península.",
+   "campos": {
+    "Reino": "Tessaldar",
+    "Nota": "O livro cita Alessar como capital histórica, mas hoje a capital é Magaltam; não explica a mudança."
+   },
+   "paginas": [
+    208
+   ]
+  },
+  {
+   "nome": "Almiria",
+   "tipo": "local",
+   "aliases": [
+    "ilha de Almiria"
+   ],
+   "resumo": "Ilha na Baía de Tessaldar, sede do Círculo da Natureza e santuário dos xamãs luminars. Tem cerca de 600 m², fica a 5 km da costa e é coberta por rochas, com blocos de 5 metros dispostos em círculo ao redor de uma mesa de pedra. Ali se realizam as cerimônias de transformação (Dartel) e dos votos sagrados.",
+   "campos": {
+    "Onde fica": "Baía de Tessaldar, a 5 km da costa",
+    "Função": "Santuário e centro de estudo do Círculo da Natureza",
+    "Reino": "Tessaldar"
+   },
+   "paginas": [
+    212,
+    213
+   ]
+  },
+  {
+   "nome": "Templo da Lua",
+   "tipo": "local",
+   "aliases": [
+    "templo da Lua",
+    "templo da lua"
+   ],
+   "resumo": "Principal local de cerimônias religiosas de Tessaldar, em Magaltam. Pirâmide de degraus com dezesseis metros, tem no topo o altar da deusa (onde se sacrificavam escravos no passado) e estátuas dos totens nos degraus. Guarda as réplicas dos Discos Lunares e é o templo de maior influência.",
+   "campos": {
+    "Onde fica": "Magaltam",
+    "Função": "Culto à deusa Lua",
+    "Altura": "16 metros"
+   },
+   "paginas": [
+    218,
+    217
+   ]
+  },
+  {
+   "nome": "Praça dos Guerreiros",
+   "tipo": "local",
+   "aliases": [
+    "praça dos guerreiros"
+   ],
+   "resumo": "Anfiteatro para mais de dois mil indivíduos em Magaltam, símbolo da resistência tessaldariana, com estátuas de antigos reis e heróis. Ali ocorrem as grandes reuniões em períodos de guerra e se mostra o brilho dos discos à população.",
+   "campos": {
+    "Onde fica": "Magaltam",
+    "Função": "Reuniões de guerra e festas"
+   },
+   "paginas": [
+    218
+   ]
+  },
+  {
+   "nome": "Cachoeira dos Dizeres",
+   "tipo": "local",
+   "aliases": [
+    "Cachoeiras de Dizeres",
+    "Cachoeira dos Dizeres"
+   ],
+   "resumo": "Cachoeira artificial construída pelos primeiros governantes de Vasda; dizia-se que suas águas curavam e recém-casados banhavam amuletos nela. Ainda é meta de peregrinação.",
+   "campos": {
+    "Onde fica": "Vasda"
+   },
+   "paginas": [
+    219
+   ]
+  },
+  {
+   "nome": "Templo das Estrelas",
+   "tipo": "local",
+   "aliases": [
+    "templo das estrelas"
+   ],
+   "resumo": "Grande templo de pedra em Vasda, de colunas de seis metros, com uma lagoa artificial de 30 cm de profundidade e dezenas de pedras dispostas como constelações. Os sacerdotes veem o futuro ou resolvem enigmas do passado para quem quer.",
+   "campos": {
+    "Onde fica": "Vasda",
+    "Função": "Adivinhação",
+    "Rumores": "Parte do lago traz constelações nunca vistas; um sacerdote antigo diz serem constelações vistas do outro lado do Muro, com criaturas e reinos magníficos, sem dizer quem lhe contou."
+   },
+   "paginas": [
+    219,
+    221
+   ]
+  },
+  {
+   "nome": "Montanhas de Tessal",
+   "tipo": "regiao",
+   "aliases": [
+    "cadeia montanhosa de Tessal",
+    "montanha Tessal",
+    "Tessal"
+   ],
+   "resumo": "Cadeia de montanhas ao norte da península que protege e isola a costa de Tirandinia. Aos seus pés ficam as ruínas da antiga Vasda; nos topos vive o clã zarctriz.",
+   "campos": {
+    "Terreno": "Montanhoso"
+   },
+   "paginas": [
+    204
+   ]
+  },
+  {
+   "nome": "Ilha do Rei-Feiticeiro Marm",
+   "tipo": "local",
+   "aliases": [
+    "ilha do rei-feiticeiro Marm",
+    "Ilha de Marm"
+   ],
+   "resumo": "Ilha a leste da península, outrora lar dos Reis Feiticeiros, vigiada pelos Luminars e xamãs de torres de vigilância ao longo da costa para alertar caso eles voltem. Tem duas grandes montanhas centrais, clima de 28 °C com muita chuva, floresta densa, fauna única (tigres brancos, capivaras), barreira de coral e uma torre rubra imensa; só um velho saiu vivo, com um mapa.",
+   "campos": {
+    "Onde fica": "A leste da península de Tessaldar, no mar da morte",
+    "Clima": "Média de 28 °C, longos períodos de chuva",
+    "Perigos": "Criaturas à espreita, barreira de coral; exército de criaturas desconhecidas"
+   },
+   "paginas": [
+    204,
+    205,
+    214
+   ]
+  },
+  {
+   "nome": "Marm",
+   "tipo": "personagem",
+   "aliases": [
+    "Rei Feiticeiro Marm"
+   ],
+   "resumo": "Rei-Feiticeiro Arcondi alquimista, símbolo da Grande Serpente (também forma de hidra de sete cabeças), criador dos Bestiais e da Caixa dos Sete Elementos. Retirou-se após o Cataclismo para a ilha na saída da Baía de Tessaldar, de onde odeia os tessaldarianos; gosta de transformar inimigos em feras.",
+   "campos": {
+    "Cargo": "Rei-Feiticeiro Arcondi",
+    "Símbolo": "Grande Serpente",
+    "Onde está": "Ilha do Rei-Feiticeiro Marm (incerto)"
+   },
+   "paginas": [
+    204
+   ]
+  },
+  {
+   "nome": "Mar da Morte",
+   "tipo": "regiao",
+   "aliases": [
+    "mar da morte"
+   ],
+   "resumo": "Mar a leste da península de Tessaldar, onde fica a ilha do rei-feiticeiro Marm.",
+   "campos": {},
+   "paginas": [
+    204
+   ]
+  },
+  {
+   "nome": "Mar do Mistério",
+   "tipo": "regiao",
+   "aliases": [
+    "mar do mistério"
+   ],
+   "resumo": "Mar ao norte da península de Tessaldar.",
+   "campos": {},
+   "paginas": [
+    204
+   ]
+  },
+  {
+   "nome": "Forte Imperial Malaz",
+   "tipo": "local",
+   "aliases": [
+    "Malaz"
+   ],
+   "resumo": "Forte imperial ao sul da península de Tessaldar.",
+   "campos": {},
+   "paginas": [
+    204
+   ]
+  },
+  {
+   "nome": "Entreposto comercial de Tessaldar",
+   "tipo": "cidade",
+   "aliases": [
+    "entreposto comercial"
+   ],
+   "resumo": "Porto no continente, ao norte das colônias tessaldarianas, usado como entreposto comercial e militar, no comércio com dictíneos, birsos e povos do deserto. Os tessaldarianos vendem ali o excedente de produção.",
+   "campos": {
+    "Função": "Comércio e posto militar"
+   },
+   "paginas": [
+    204,
+    213
+   ]
+  },
+  {
+   "nome": "Mirsim",
+   "tipo": "cidade",
+   "aliases": [
+    "Mirsin"
+   ],
+   "resumo": "Cidade-estado dictínea que comercia com os tessaldarianos no entreposto; ali foi fundada a Escola de Magia de Mirsim, primeira academia dictínea. O livro grafa também Mirsin.",
+   "campos": {
+    "Reino": "Cidades-Estado Dictíneas"
+   },
+   "paginas": [
+    213,
+    230,
+    231
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Tessaldar",
+   "para": "Península de Tessaldar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Península de Tessaldar",
+   "para": "Baía de Tessaldar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Península de Tessaldar",
+   "para": "Mar da Morte",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Península de Tessaldar",
+   "para": "Mar do Mistério",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Península de Tessaldar",
+   "para": "Forte Imperial Malaz",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ilha do Rei-Feiticeiro Marm",
+   "para": "Mar da Morte",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Marm",
+   "para": "Ilha do Rei-Feiticeiro Marm",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Marm",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Província Tirandinia",
+   "para": "Tessaldar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Província Notaviana",
+   "para": "Tessaldar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Província Hermiria",
+   "para": "Tessaldar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Província Crendaria",
+   "para": "Tessaldar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Província Serneria",
+   "para": "Tessaldar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Província Serneria",
+   "para": "Império Aktar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Província Tirandinia",
+   "para": "Montanhas de Tessal",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Província Serneria",
+   "para": "Província Crendaria",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Saluztrans",
+   "para": "Província Tirandinia",
+   "tipo": "habita"
+  },
+  {
+   "de": "Luminar",
+   "para": "Província Notaviana",
+   "tipo": "habita"
+  },
+  {
+   "de": "Zarctrizs",
+   "para": "Província Crendaria",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sizaltrels",
+   "para": "Província Serneria",
+   "tipo": "habita"
+  },
+  {
+   "de": "Bestial",
+   "para": "Província Hermiria",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tessaldariano",
+   "para": "Península de Tessaldar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Saluztrans",
+   "para": "Tessaldariano",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Luminar",
+   "para": "Tessaldariano",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Zarctrizs",
+   "para": "Tessaldariano",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Sizaltrels",
+   "para": "Tessaldariano",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Treldorcais",
+   "para": "Tessaldariano",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Sizaltrels",
+   "para": "Treldorcais",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Garaijobais",
+   "para": "Treldorcais",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Garaijobais",
+   "para": "Sizaltrels",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Treldorcais",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Luminar",
+   "para": "Ilha do Rei-Feiticeiro Marm",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Magaltam",
+   "para": "Província Crendaria",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Magaltam",
+   "para": "Tessaldar",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Asbram",
+   "para": "Província Notaviana",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Chajura",
+   "para": "Província Hermiria",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Vasda",
+   "para": "Província Serneria",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Alessar",
+   "para": "Tessaldar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Antiga cidade de Vasda",
+   "para": "Montanhas de Tessal",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Antiga cidade de Vasda",
+   "para": "Vasda",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Hatusa",
+   "para": "Tessaldar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Almiria",
+   "para": "Baía de Tessaldar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo da Lua",
+   "para": "Magaltam",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Praça dos Guerreiros",
+   "para": "Magaltam",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cachoeira dos Dizeres",
+   "para": "Vasda",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo das Estrelas",
+   "para": "Vasda",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Entreposto comercial de Tessaldar",
+   "para": "Tessaldar",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Tessaldar",
+   "para": "Mirsim",
+   "tipo": "comercia_com"
+  }
+ ]
+}

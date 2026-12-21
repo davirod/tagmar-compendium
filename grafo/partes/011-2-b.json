@@ -1,0 +1,1061 @@
+{
+ "livro": "011",
+ "paginas": [
+  66,
+  77
+ ],
+ "entidades": [
+  {
+   "nome": "Ordem de Maira",
+   "tipo": "organizacao",
+   "aliases": [
+    "Mestres de Maira",
+    "Os Runcaim"
+   ],
+   "resumo": "Ordem sacerdotal e guerreira da deusa Maira, fundada em 685, formada majoritariamente por elfos de Âmiem. Seus Mestres patrulham as fronteiras, protegem as obras da deusa e levam justiça e paz; montam grifos chamados por cornetas prateadas. Guarda em segredo a prisão do príncipe demônio Morrigalti e combate a Seita.",
+   "campos": {
+    "Sede": "Capital de Âmiem, na Floresta de Brindel",
+    "Líder": "Enora, regente de Âmiem (líder da Ordem); Mulinarti Grindaim, Senhor dos Runcaim (segundo líder)",
+    "Hierarquia": [
+     "Runcaim (20 Mestres com cornetas prateadas, o posto mais alto)",
+     "Mestres da Ordem de Maira (treinam cinco aprendizes e escolhem um Pupilo; andam em grupos de 5 a 7)",
+     "Pupilo",
+     "Aprendiz",
+     "Protetores de Maira (cargo vitalício e hereditário, guardam a prisão)",
+     "Alquimistas (magos aliados, não sacerdotes)"
+    ],
+    "Objetivo": "Levar a palavra de Maira aos povos e proteger as belezas de Tagmar; aprisionar e, se possível, destruir os príncipes demoníacos, em especial Morrigalti; combater a Seita em todas as suas formas.",
+    "Símbolo": "Cabeça de grifo no escudo e estandarte dos Mestres; árvore dourada nas armaduras, escudos ou espadas dos Protetores e demais Mestres.",
+    "Doutrina": [
+     "Defesa da vida: só usar a força quando estritamente necessário",
+     "Luta contra o mal: contra a Seita e seus membros só a morte",
+     "Silêncio: jamais revelar a existência ou a localização de Morrigalti (Protetores)"
+    ],
+    "Juramento": [
+     "Aprendiz, antes de ser Pupilo: \"Juro proteger e zelar pela Deusa Maira e suas obras\"",
+     "Ao se tornar Runcaim: \"Juro jamais permitir o mal e honrar a deusa até o fim dos meus dias\"; toca pela primeira vez a corneta prateada sob a Grande Árvore Dourada e conhece seu grifo"
+    ],
+    "Saudação": "Aperto de mão e as palavras \"Salve irmão da Ordem de Maira\".",
+    "Benefícios e restrições em jogo": [
+     "Runcaim: armadura prateada, espada, arco longo, capa verde, animal de estimação, corneta prateada e anel de Josar",
+     "Mestres mais fortes e destemidos podem usar o anel de Josar",
+     "Aprendizes usam armadura simples, espada e escudo com o símbolo"
+    ],
+    "Peculiaridades": "Runcaim mortos são trazidos pelos seus grifos, com a corneta, à Floresta de Lauris para serem cremados. Após a guerra contra a Seita, muitos partiram para fundar novos templos pelo continente.",
+    "Relíquias": [
+     "Árvore da Vida na floresta de Edelnur (sementes replantam a floresta; boato de elixir da vida eterna)",
+     "Cetro Dourado de Maira (poderes um dos segredos mais bem guardados de Tagmar)"
+    ]
+   },
+   "paginas": [
+    67,
+    68,
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [
+    "Deusa mãe"
+   ],
+   "resumo": "Deusa das florestas e das belezas do mundo, de três faces (representadas pelas três pontas do colar do Senhor dos Runcaim). Sua árvore sagrada é a árvore dourada, considerada a \"mãe\" de todas as árvores.",
+   "campos": {
+    "Símbolo": "Árvore dourada; cabeça de grifo",
+    "Seguidores": "Elfos majoritariamente, outras raças também"
+   },
+   "paginas": [
+    67,
+    68
+   ]
+  },
+  {
+   "nome": "Gáltilo",
+   "tipo": "personagem",
+   "aliases": [
+    "Gáltico I",
+    "Rei Gáltico I"
+   ],
+   "resumo": "Nobre rei élfico que, em 685, foi chamado por uma voz suave de Maira na Floresta de Lauris e se tornou o fundador da Ordem de Maira. Marido de Enora.",
+   "campos": {
+    "Raça": "Elfo",
+    "Cargo": "Rei de Âmiem; fundador da Ordem de Maira",
+    "Nota": "O texto escreve \"Gáltilo\" na história e \"Gáltico I\" no trecho sobre Enora; tratado aqui como a mesma pessoa, mas pode ser grafia diferente ou descendente."
+   },
+   "paginas": [
+    67,
+    70
+   ]
+  },
+  {
+   "nome": "Gáltico II",
+   "tipo": "personagem",
+   "aliases": [
+    "Príncipe Gáltico II",
+    "Galtico"
+   ],
+   "resumo": "Príncipe de Âmiem, filho de Enora, a quem coube o cargo de Guardião da Ponte após ela assumir a liderança da Ordem. Cita-se longevidade excessiva dele e de Enora.",
+   "campos": {
+    "Cargo": "Guardião da Ponte",
+    "Onde está": "Âmiem"
+   },
+   "paginas": [
+    70,
+    71
+   ]
+  },
+  {
+   "nome": "Enora",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Regente de Âmiem e atual líder da Ordem de Maira, manifestação dos princípios da Ordem. Assumiu o posto do marido com a morte do Rei Gáltico I, ao receber o Cetro Dourado de Maira. Sua longevidade excessiva é atribuída por boatos a um elixir feito da Árvore da Vida.",
+   "campos": {
+    "Cargo": "Regente de Âmiem; líder da Ordem de Maira",
+    "Onde está": "Âmiem"
+   },
+   "paginas": [
+    70,
+    71
+   ]
+  },
+  {
+   "nome": "Mulinarti Grindaim",
+   "tipo": "personagem",
+   "aliases": [
+    "Mulinarti",
+    "Senhor dos Runcaim"
+   ],
+   "resumo": "Senhor dos Runcaim, presidente do Conselho dos Runcaim e segundo líder da Ordem de Maira. Usa um colar de ouro com um triângulo e três diamantes, representando as três faces de Maira.",
+   "campos": {
+    "Cargo": "Senhor dos Runcaim",
+    "Onde está": "Âmiem"
+   },
+   "paginas": [
+    68,
+    71
+   ]
+  },
+  {
+   "nome": "Marcos Callisto",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Responsável pelo controle dos Protetores de Maira e dos Alquimistas; reporta-se apenas a Mulinarti Grindaim.",
+   "campos": {
+    "Cargo": "Controlador dos Protetores de Maira e dos Alquimistas"
+   },
+   "paginas": [
+    71
+   ]
+  },
+  {
+   "nome": "Josar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Grande alquimista da Ordem de Maira, exilado das terras do reino de Runa e criador dos anéis de Josar, que presenteia aos Mestres. Fala pouco sobre os efeitos colaterais do anel.",
+   "campos": {
+    "Profissão": "Alquimista",
+    "Raça": "Humano (provavelmente)",
+    "Nota": "O texto menciona também um jovem alquimista humano que não envelhece e que chegou a Âmiem em busca de asilo; não diz claramente se é Josar."
+   },
+   "paginas": [
+    68,
+    70
+   ]
+  },
+  {
+   "nome": "Anel de Josar",
+   "tipo": "item",
+   "aliases": [
+    "Anéis de Josar"
+   ],
+   "resumo": "Anel mágico criado por Josar, dado a Mestres da Ordem de Maira. Dá ao portador a resistência de uma estátua de bronze: resiste a ferimentos e calor e dispensa respirar. O efeito dura no máximo 24 horas; o uso indiscriminado pode tornar o portador violento e, depois, louco (não comprovado). Após a morte do dono vira um anel comum.",
+   "campos": {
+    "Tipo": "Anel",
+    "Poderes": "Resistência de estátua de bronze por até 24 horas; ferimentos, calor e respiração",
+    "Maldições": "Uso indiscriminado pode levar a violência e loucura (não comprovado)",
+    "Requisitos": "Usado apenas pelo dono"
+   },
+   "paginas": [
+    68,
+    70
+   ]
+  },
+  {
+   "nome": "Corneta Prateada",
+   "tipo": "item",
+   "aliases": [
+    "Cornetas prateadas"
+   ],
+   "resumo": "Corneta usada pelos vinte Runcaim para convocar os grifos que servem de montaria. Existem vinte exemplares e réplicas usadas pelos treinadores dos grifos.",
+   "campos": {
+    "Tipo": "Instrumento mágico",
+    "Poderes": "Convoca um grifo da Ordem"
+   },
+   "paginas": [
+    67,
+    68,
+    70
+   ]
+  },
+  {
+   "nome": "Cetro Dourado de Maira",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Relíquia da Ordem de Maira cujos poderes são um dos segredos mais bem guardados de Tagmar. É entregue por O Mais Sábio ao líder da Ordem.",
+   "campos": {
+    "Tipo": "Cetro",
+    "Onde está": "Com a líder da Ordem de Maira, Enora"
+   },
+   "paginas": [
+    70,
+    71
+   ]
+  },
+  {
+   "nome": "Árvore da Vida",
+   "tipo": "item",
+   "aliases": [
+    "Árvores da Vida",
+    "árvore dourada",
+    "Grande Árvore Dourada"
+   ],
+   "resumo": "Árvores sagradas de Maira, de caule e folhas douradas, consideradas as \"mães\" de todas as árvores. Restam três; a que a Ordem cuida está em Edelnur e dá sementes para replantar a floresta destruída pela Seita. Uma árvore dourada também está na clareira da Floresta de Lauris, onde os grifos a guardam.",
+   "campos": {
+    "Onde está": "Floresta de Edelnur; clareira na Floresta de Lauris",
+    "Poderes": "Boato de elixir da vida eterna feito de sementes e raízes"
+   },
+   "paginas": [
+    67,
+    70,
+    71
+   ]
+  },
+  {
+   "nome": "Morrigalti",
+   "tipo": "divindade",
+   "aliases": [
+    "príncipe demônio Morrigalti"
+   ],
+   "resumo": "Príncipe demônio aprisionado pela Ordem de Maira em 1402 D.C. em um cristal no centro da prisão escavada na montanha Xarar. Responsável pela destruição da floresta e pela tentativa de escravizar os povos livres. Sua aura demoníaca contamina a região de Edelnur.",
+   "campos": {
+    "Domínios": "Demônio",
+    "Alinhamento": "Mal",
+    "Onde está": "Preso no cristal da Prisão de Morrigalti"
+   },
+   "paginas": [
+    67,
+    68
+   ]
+  },
+  {
+   "nome": "Prisão de Morrigalti",
+   "tipo": "local",
+   "aliases": [
+    "prisão de Morrigalti"
+   ],
+   "resumo": "Prisão secreta escavada em quatro anos na base da montanha Xarar, com ajuda de mestres anões de Acordo. Descida de 2.000 metros por três antecâmaras até uma câmara de 180 m² a 720 m de profundidade, com runas de proteção e nove plataformas para carcereiros em turnos de seis horas. A entrada é guarnecida pelos Protetores, ilusões e camuflagens.",
+   "campos": {
+    "Onde fica": "Base da Montanha Xarar (montanha Maira)",
+    "Função": "Prisão do demônio Morrigalti",
+    "Perigos": "Influência demoníaca; ilusões e guardas"
+   },
+   "paginas": [
+    67,
+    68
+   ]
+  },
+  {
+   "nome": "Montanhas Xarar",
+   "tipo": "regiao",
+   "aliases": [
+    "Xarar",
+    "montanha Maira"
+   ],
+   "resumo": "Montanhas em Âmiem onde fica a prisão de Morrigalti; o texto também a chama de montanha Maira.",
+   "campos": {
+    "Perigos": "Aura demoníaca de Morrigalti; orcos e magos necromânticos atraídos"
+   },
+   "paginas": [
+    66,
+    68
+   ]
+  },
+  {
+   "nome": "Âmiem",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino élfico dentro da Floresta de Brindel, sede da Ordem de Maira. Lamenta a morte de Ugrim, Fúria da Floresta, e fica atingido pela influência demoníaca em Edelnur.",
+   "campos": {
+    "Governante": "Enora (regente)",
+    "Capital": "Cidade na Floresta de Brindel (nome não dado)",
+    "Raças": [
+     "elfo"
+    ],
+    "Religião": "Maira"
+   },
+   "paginas": [
+    68
+   ]
+  },
+  {
+   "nome": "Floresta de Brindel",
+   "tipo": "regiao",
+   "aliases": [
+    "Brindel"
+   ],
+   "resumo": "Floresta onde fica a capital de Âmiem e a sede da Ordem de Maira.",
+   "campos": {},
+   "paginas": [
+    68
+   ]
+  },
+  {
+   "nome": "Floresta de Lauris",
+   "tipo": "regiao",
+   "aliases": [
+    "Lauris",
+    "Floresta de Laudis"
+   ],
+   "resumo": "Floresta sagrada de Âmiem onde fica a Grande Árvore Dourada, onde os Runcaim conhecem seus grifos e são cremados.",
+   "campos": {
+    "Nota": "O texto grafa também \"Laudis\", provável erro."
+   },
+   "paginas": [
+    67,
+    70
+   ]
+  },
+  {
+   "nome": "Floresta de Edelnur",
+   "tipo": "regiao",
+   "aliases": [
+    "Edelnur"
+   ],
+   "resumo": "Floresta destruída em parte pela Seita e hoje corrompida pela influência demoníaca de Morrigalti, atraindo orcos e magos necromânticos. Abriga uma Árvore da Vida.",
+   "campos": {
+    "Perigos": [
+     "orcos",
+     "magos necromânticos",
+     "Protetores de Maira dispensados e enlouquecidos"
+    ]
+   },
+   "paginas": [
+    68,
+    70
+   ]
+  },
+  {
+   "nome": "Conselho dos Runcaim",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Conselho dos Runcaim, presidido pelo Senhor dos Runcaim, que pode convocá-los a qualquer momento.",
+   "campos": {
+    "Líder": "Mulinarti Grindaim"
+   },
+   "paginas": [
+    68
+   ]
+  },
+  {
+   "nome": "Protetores de Maira",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Cargo vitalício e hereditário: o primogênito de cada uma das 1.500 famílias devotas de Maira escolhidas guarda a prisão de Morrigalti (restam pouco mais de 800). Usam escudo com a árvore dourada, grande martelo de guerra e arcos. A aura demoníaca os torna violentos e cruéis, e a \"Última Jornada\" os envia a Edelnur para caçar criaturas malignas.",
+   "campos": {
+    "Sede": "Prisão de Morrigalti",
+    "Objetivo": "Guardar a prisão de Morrigalti",
+    "Requisitos de ingresso": "Primogênito de família devota de Âmiem escolhido"
+   },
+   "paginas": [
+    67,
+    69,
+    70
+   ]
+  },
+  {
+   "nome": "Última Jornada",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Despedida do Protetor de Maira dispensado da função de carcereiro por estar dominado pela influência de Morrigalti; é enviado a Edelnur para lutar contra o mal.",
+   "campos": {},
+   "paginas": [
+    70
+   ]
+  },
+  {
+   "nome": "Grifo",
+   "tipo": "criatura",
+   "aliases": [
+    "Grifos"
+   ],
+   "resumo": "Montaria dos Runcaim, de asas douradas, bico longo e olhos sábios. Os grifos guardam a árvore dourada e são treinados desde novos para responder às cornetas prateadas.",
+   "campos": {
+    "Categoria": "Criaturas aliadas",
+    "Comportamento": "Servem de montaria e trazem o Runcaim morto para ser cremado"
+   },
+   "paginas": [
+    67,
+    70
+   ]
+  },
+  {
+   "nome": "Ugrim",
+   "tipo": "personagem",
+   "aliases": [
+    "Fúria da Floresta"
+   ],
+   "resumo": "Chamado Fúria da Floresta; sua morte deixou Âmiem em luto e motivou o chamado ao narrador do conto de abertura.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Acordo",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Pequeno reino ao norte do reino caído de Abadom, onde fica a cordilheira de Sotopor. Governado por pessoas ligadas à Ordem do Sacro Ofício; seus anões ajudaram a escavar a prisão de Morrigalti.",
+   "campos": {
+    "Raças": [
+     "anão"
+    ]
+   },
+   "paginas": [
+    67,
+    80
+   ]
+  },
+  {
+   "nome": "Runa",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Terra distante de onde veio, exilado, o alquimista Josar. Um trecho da Ordem de Palier cita também \"Runa, em Portis\".",
+   "campos": {
+    "Nota": "Ambíguo: Josar é de \"reino de Runa\"; a Ordem da Luz tem vigilantes em \"Runa, em Portis\" (talvez cidade)."
+   },
+   "paginas": [
+    68,
+    74
+   ]
+  },
+  {
+   "nome": "Guerra da Seita",
+   "tipo": "evento",
+   "aliases": [
+    "guerra contra a Seita"
+   ],
+   "resumo": "Guerra contra a Seita, que provocou a perda do líder e de muitos membros da Ordem de Maira, a destruição de florestas e depois levou à unificação de reinos.",
+   "campos": {},
+   "paginas": [
+    67,
+    74
+   ]
+  },
+  {
+   "nome": "Aprisionamento de Morrigalti",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Em 1402 D.C. a Ordem de Maira aprisionou o príncipe demônio Morrigalti, maior vitória da Ordem. Seguiram-se quatro anos de escavação da prisão.",
+   "campos": {
+    "Quando": "1402 D.C."
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Orco",
+   "tipo": "raca",
+   "aliases": [
+    "Orcos"
+   ],
+   "resumo": "Raça citada como inimiga das ordens e atraída pela aura de Morrigalti em Edelnur.",
+   "campos": {},
+   "paginas": [
+    66,
+    68
+   ]
+  },
+  {
+   "nome": "Ordem de Palier",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem da Luz",
+    "A Luz"
+   ],
+   "resumo": "Ordem sacerdotal secreta de Palier, dedicada a buscar, desvendar e divulgar a verdade e o conhecimento mais que a propagar a fé em público. Seus sábios ocultistas se infiltram em quase todos os aspectos da vida; rumores dizem que moldou a história de Calco. Fundação oficial em Calco por Ketalel e Silsanlam, depois da Guerra da Seita.",
+   "campos": {
+    "Sede": "Possivelmente Saravossa; Ilustríssimo Mestre reside ali; Vigilantes em Runa (Portis) e Efrim (Eredra)",
+    "Líder": "Martom Amaatri",
+    "Hierarquia": [
+     "Venerável Mestre, \"O Divino Guia\"",
+     "Ilustríssimo Mestre",
+     "Vigilantes (braço armado, em templos)",
+     "Sábios (sacerdotes comuns)",
+     "Colaboradores não sacerdotes, inclusive magos"
+    ],
+    "Objetivo": "Desvendar todas as verdades e mistérios do mundo e promover uma reforma geral dele; conservar segredos e impedir o conhecimento demoníaco.",
+    "Doutrina": [
+     "Reconhecer todos os sábios como irmãos e ajudá-los",
+     "Nunca revelar os segredos da Ordem (magias de bloqueio mental)",
+     "Buscar a verdade e torná-la conhecida pelos pares",
+     "Nunca permitir que o conhecimento e a magia dos demônios prosperem"
+    ],
+    "Símbolo": "Livro preto fechado com pentagrama de 7 pontas douradas",
+    "Juramento": "Lealdade eterna a Palier e à Ordem, sigilo e busca do conhecimento; quem quebrar o juramento seja privado do intelecto.",
+    "Saudação": "Mão esquerda espalmada tocando a testa e estendida à frente: \"Que a verdade esteja sempre com você(s)\".",
+    "Benefícios e restrições em jogo": "Sábios ganham anel de ouro com o símbolo; robe verde e dourado; palavras e códigos secretos. Vigilantes usam couraça parcial verde e dourada, escudo quadrado de corpo inteiro e elmo, com runas inscritas.",
+    "Relíquias": [
+     "Salas de itens mágicos poderosos nos subterrâneos (boato)",
+     "manuscritos originais da biblioteca de Saravossa (boato)"
+    ]
+   },
+   "paginas": [
+    74,
+    75,
+    76,
+    77
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus da sabedoria"
+   ],
+   "resumo": "Deus da sabedoria e do conhecimento. Criou os elfos a sua imagem e semelhança. Abomina a magia dos planos inferiores.",
+   "campos": {
+    "Domínios": [
+     "sabedoria",
+     "conhecimento"
+    ],
+    "Seguidores": "Sábios, ocultistas, elfos"
+   },
+   "paginas": [
+    74,
+    76,
+    80
+   ]
+  },
+  {
+   "nome": "Martom Amaatri",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfo dourado, líder atual da Ordem da Luz, vindo de Léom em Dantsem há muito tempo e possivelmente conhecedor de Ketalel e Silsanlam. Descrito como \"a mente\", de inteligência desumana, beleza e carisma; não é visto há mais de duas gerações e há quem o julgue morto ou em Portis.",
+   "campos": {
+    "Raça": "Elfo dourado",
+    "Profissão": "Sacerdote de Palier",
+    "Cargo": "Líder da Ordem de Palier",
+    "Onde está": "Desconhecido (talvez Portis)"
+   },
+   "paginas": [
+    76
+   ]
+  },
+  {
+   "nome": "Ketalel",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos dois elfos dourados idosos que fundaram a Ordem de Palier em Calco; talvez o maior sacerdote de Palier dentro da Ordem.",
+   "campos": {
+    "Raça": "Elfo dourado"
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Silsanlam",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos dois elfos dourados idosos que fundaram a Ordem de Palier em Calco.",
+   "campos": {
+    "Raça": "Elfo dourado"
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Saravossa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade magnífica, onde todas as ordens mantêm uma congregação. A Ordem da Luz supostamente tem sede ali, e sua biblioteca seria extensão visível da Ordem.",
+   "campos": {
+    "Conhecida por": "Biblioteca de manuscritos fantásticos"
+   },
+   "paginas": [
+    74,
+    75,
+    77
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "País onde foi fundada a Ordem da Luz, cuja história se acredita moldada por ela.",
+   "campos": {},
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Moldânia",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Antigos reinos fragmentados durante o \"Período dos Lordes\", cuja guerra civil teria sido obra da Ordem da Luz.",
+   "campos": {},
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Tomo de Arminus",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Tomo lendário de capa de metal, guardado em um sepulcro de mármore rubro em um labirinto mágico. No conto, Arallim o encontra, o mago Grindór tenta roubá-lo e o livro é levado ao Templo da Luz para restauro.",
+   "campos": {
+    "Tipo": "Livro",
+    "Onde está": "Labirinto mágico (conto)",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    73,
+    74
+   ]
+  },
+  {
+   "nome": "Arallim",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfa sacerdotisa de Palier do conto de abertura, que suspende armadilhas mágicas e frustra o mago Grindór.",
+   "campos": {
+    "Raça": "Elfa",
+    "Profissão": "Sacerdotisa de Palier",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    73,
+    74
+   ]
+  },
+  {
+   "nome": "Grindór",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago do conto, que tenta matar Arallim para ficar com o Tomo de Arminus e enlouquece.",
+   "campos": {
+    "Profissão": "Mago",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    73
+   ]
+  },
+  {
+   "nome": "Sagius",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Velho sábio, tradutor do mapa, companheiro de Arallim no conto; estudou ilusionismo na juventude.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    73
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "País onde supostamente se encontra Runa, com vigilantes da Ordem da Luz; Martom Amaatri teria ido para lá.",
+   "campos": {},
+   "paginas": [
+    74,
+    76
+   ]
+  },
+  {
+   "nome": "Eredra",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "País que abriga Efrim, onde residem Vigilantes da Ordem da Luz.",
+   "campos": {},
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Efrim",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade em Eredra onde residem Vigilantes da Ordem da Luz.",
+   "campos": {
+    "Reino": "Eredra"
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Dantsem",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "País de onde Martom Amaatri teria vindo, de Léom; também palco de embates sangrentos com Verrogar.",
+   "campos": {},
+   "paginas": [
+    76,
+    87
+   ]
+  },
+  {
+   "nome": "Léom",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de Dantsem de onde veio Martom Amaatri.",
+   "campos": {
+    "Reino": "Dantsem"
+   },
+   "paginas": [
+    76
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Maira",
+   "para": "Ordem de Maira",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Maira",
+   "para": "Âmiem",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Floresta de Brindel",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Lauris",
+   "para": "Âmiem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Edelnur",
+   "para": "Âmiem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montanhas Xarar",
+   "para": "Âmiem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Prisão de Morrigalti",
+   "para": "Montanhas Xarar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ordem de Maira",
+   "para": "Prisão de Morrigalti",
+   "tipo": "criou"
+  },
+  {
+   "de": "Enora",
+   "para": "Ordem de Maira",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Enora",
+   "para": "Âmiem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Mulinarti Grindaim",
+   "para": "Conselho dos Runcaim",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Mulinarti Grindaim",
+   "para": "Ordem de Maira",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Marcos Callisto",
+   "para": "Protetores de Maira",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Marcos Callisto",
+   "para": "Ordem de Maira",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Gáltilo",
+   "para": "Ordem de Maira",
+   "tipo": "criou"
+  },
+  {
+   "de": "Gáltilo",
+   "para": "Âmiem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Gáltilo",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Gáltico II",
+   "para": "Enora",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Gáltico II",
+   "para": "Gáltilo",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Josar",
+   "para": "Anel de Josar",
+   "tipo": "criou"
+  },
+  {
+   "de": "Josar",
+   "para": "Ordem de Maira",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Josar",
+   "para": "Runa",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Anel de Josar",
+   "para": "Ordem de Maira",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Corneta Prateada",
+   "para": "Ordem de Maira",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Cetro Dourado de Maira",
+   "para": "Ordem de Maira",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Árvore da Vida",
+   "para": "Maira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Árvore da Vida",
+   "para": "Floresta de Edelnur",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Árvore da Vida",
+   "para": "Ordem de Maira",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Conselho dos Runcaim",
+   "para": "Ordem de Maira",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Protetores de Maira",
+   "para": "Ordem de Maira",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Protetores de Maira",
+   "para": "Prisão de Morrigalti",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Maira",
+   "para": "Morrigalti",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ordem de Maira",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ordem de Maira",
+   "para": "Orco",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Aprisionamento de Morrigalti",
+   "para": "Prisão de Morrigalti",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Ordem de Maira",
+   "para": "Aprisionamento de Morrigalti",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Ordem de Maira",
+   "para": "Guerra da Seita",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Morrigalti",
+   "para": "Prisão de Morrigalti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Acordo",
+   "para": "Prisão de Morrigalti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Grifo",
+   "para": "Ordem de Maira",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Grifo",
+   "para": "Floresta de Lauris",
+   "tipo": "habita"
+  },
+  {
+   "de": "Orco",
+   "para": "Floresta de Edelnur",
+   "tipo": "habita"
+  },
+  {
+   "de": "Ugrim",
+   "para": "Âmiem",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Mulinarti Grindaim",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Enora",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Palier",
+   "para": "Ordem de Palier",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Palier",
+   "para": "Saravossa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Martom Amaatri",
+   "para": "Ordem de Palier",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Martom Amaatri",
+   "para": "Léom",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Léom",
+   "para": "Dantsem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Efrim",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Runa",
+   "para": "Portis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ketalel",
+   "para": "Ordem de Palier",
+   "tipo": "criou"
+  },
+  {
+   "de": "Silsanlam",
+   "para": "Ordem de Palier",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ketalel",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Silsanlam",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Palier",
+   "para": "Calco",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Palier",
+   "para": "Moldânia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Palier",
+   "para": "Efrim",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Palier",
+   "para": "Runa",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Arallim",
+   "para": "Ordem de Palier",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Arallim",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Grindór",
+   "para": "Arallim",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sagius",
+   "para": "Arallim",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Tomo de Arminus",
+   "para": "Ordem de Palier",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Ordem de Palier",
+   "para": "Guerra da Seita",
+   "tipo": "participou_de"
+  }
+ ]
+}

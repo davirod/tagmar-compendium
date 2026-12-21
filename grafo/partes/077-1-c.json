@@ -1,0 +1,219 @@
+{
+  "livro": "077",
+  "paginas": [36, 43],
+  "entidades": [
+    {
+      "nome": "Habilidades",
+      "tipo": "regra",
+      "aliases": ["Habilidade", "Uso de Habilidades", "Roteiro para Utilizar uma Habilidade"],
+      "resumo": "Habilidades são o que o personagem aprendeu ao longo da vida e definem seu perfil. Os Atributos influenciam o sucesso, principalmente nos Estágios iniciais; com a evolução, a experiência pesa mais que dotes físicos ou mentais. Combate e magia são Habilidades, mas têm capítulos e regras próprias. Só se pode usar uma Habilidade que tenha Total (mesmo negativo).",
+      "campos": {
+        "Como funciona": "1) Escolha a Habilidade (precisa ter Total, ainda que negativo; Habilidades marcadas sem Total em branco NÃO podem ser usadas). 2) Veja seu Total na Habilidade: ele é a Coluna de Resolução na Tabela de Resolução de Ações. 3) O Mestre diz o Nível de Dificuldade. 4) Role 1d20 na coluna: se o resultado for igual ou maior que o menor número da cor do Nível de Dificuldade, sucesso; menor, fracasso.",
+        "Valores": "Seis grupos: Profissional, Manobra, Conhecimento, Subterfúgio, Influência e Geral."
+      },
+      "paginas": [37, 38, 39]
+    },
+    {
+      "nome": "Total na Habilidade",
+      "tipo": "regra",
+      "aliases": ["Total"],
+      "resumo": "Representa a capacidade do personagem em uma Habilidade e define a Coluna de Resolução usada. Total maior que zero indica treinamento e boa proficiência; Total negativo indica falta de treinamento, mas ainda permite tentar com chance pequena. O Total é calculado na criação (nível, Atributo base e ajustes).",
+      "campos": {
+        "Como funciona": "Total = a Coluna de Resolução. Habilidades marcadas na ficha como sem teste sem nível ficam em branco se não houver nível e não podem ser usadas.",
+        "Exemplo": "Total 5 em Natação usa a Coluna de Resolução 5."
+      },
+      "paginas": [38, 39]
+    },
+    {
+      "nome": "Níveis de Dificuldade",
+      "tipo": "regra",
+      "aliases": ["Nível de Dificuldade", "Dificuldade"],
+      "resumo": "Escala de dificuldade fixada pelo Mestre conforme as circunstâncias, representada por cores da Tabela de Resolução de Ações: Falha (verde), Rotineiro (branco), Fácil (amarelo), Médio (laranja), Difícil (vermelho), Muito Difícil (azul), Absurdo (cinza); além de Impossível e Sucesso Automático.",
+      "campos": {
+        "Valores": "Falha (verde): sempre existe chance de falha, podendo ocorrer algo terrível. Rotineiro (branco): tão fácil que normalmente não exige teste. Fácil (amarelo): sem grande dificuldade, mas com esforço. Médio (laranja): a maior parte das ações sem circunstâncias de ajuda ou atrapalho. Difícil (vermelho): pouca chance, mas possível. Muito Difícil (azul): uma proeza; azul claro e azul escuro contam ambos como Muito Difícil em Habilidades. Absurdo (cinza): chance mínima, proeza notável. Impossível: não se rola, a ação fracassa. Sucesso Automático: ação comum com todas as condições (tempo, materiais, conhecimento).",
+        "Como funciona": "O Mestre escolhe o nível; o jogador rola 1d20 e compara com o menor número daquela cor na sua coluna."
+      },
+      "paginas": [38]
+    },
+    {
+      "nome": "Tabela de Resolução de Ações",
+      "tipo": "regra",
+      "aliases": ["Tabela de Resolução", "Coluna de Resolução"],
+      "resumo": "Tabela colorida (também no fim do livro) com 28 colunas (numeradas de -7 a +20) e 20 linhas (1 a 20). O Total na Habilidade indica a coluna; o d20 indica a linha; a cor do fundo mostra o Nível de Dificuldade alcançado. O conteúdo numérico desta tabela está ilegível na conversão do texto.",
+      "campos": {
+        "Como funciona": "Ache a coluna igual ao Total; para o Nível de Dificuldade pedido (cor), veja o menor número nessa cor; role 1d20 e obtenha esse número ou mais. Exemplo: Nível Fácil (amarelo) com Total 7 → menor número amarelo na coluna 7 é 6, logo é preciso 6 ou mais.",
+        "Valores": "Colunas -7 a +20; linhas 1 a 20."
+      },
+      "paginas": [39]
+    },
+    {
+      "nome": "Tentando de Novo",
+      "tipo": "regra",
+      "aliases": ["Nova tentativa"],
+      "resumo": "Após um fracasso o jogador pode tentar de novo, mas o Nível de Dificuldade sobe 2 níveis a cada nova tentativa (Fácil → Difícil), até o Impossível, se o Mestre permitir. Vale também se outro personagem tentar a mesma Habilidade com a mesma finalidade; não vale para objetivos diferentes (outra porta, outro muro).",
+      "campos": {
+        "Como funciona": "Nova tentativa: +2 no Nível de Dificuldade, sucessivamente. Não se aplica a objetivos distintos. A palavra do Mestre é final nos casos especiais."
+      },
+      "paginas": [40]
+    },
+    {
+      "nome": "Ação Conjunta",
+      "tipo": "regra",
+      "aliases": ["Ajudantes"],
+      "resumo": "Quando vários personagens tentam a mesma ação ao mesmo tempo, usa-se o maior Total na Habilidade entre eles e soma-se 1 para cada ajudante que tenha nível na Habilidade; o resultado é a Coluna de Resolução. O Mestre decide se é possível e o número máximo de ajudantes; ajudantes em excesso podem atrapalhar.",
+      "campos": {
+        "Valores": "Coluna = maior Total + 1 por ajudante com nível na Habilidade."
+      },
+      "paginas": [40]
+    },
+    {
+      "nome": "Ferramentas e Equipamentos",
+      "tipo": "regra",
+      "aliases": ["Estojos de ferramentas"],
+      "resumo": "Muitas Habilidades exigem ferramentas. Em geral os personagens não têm instalações completas, mas estojos portáteis com ferramentas simples permitem reparos e manufaturas pouco complexos, conforme o Nível de Dificuldade sugerido em cada Habilidade. Detalhes no capítulo Pertences & Afins.",
+      "campos": {},
+      "paginas": [40]
+    },
+    {
+      "nome": "Habilidades Acima da Coluna 20",
+      "tipo": "regra",
+      "aliases": ["Total acima de 20"],
+      "resumo": "Com Total acima de 20, subtrai-se 20 do Total quantas vezes for preciso até obter um valor entre 1 e 20; para cada subtração faz-se um rolamento extra na coluna 20, escolhendo o melhor resultado. Uma Falha (verde) invalida os rolamentos seguintes, mas não os anteriores.",
+      "campos": {
+        "Como funciona": "Total 23: rola na coluna 20 e na coluna 3 e fica com o melhor. Total 54: duas vezes na coluna 20 e uma na 14 (54-20-20). Role em sequência. Penalidades em níveis ou porcentagem valem para todos os resultados, inclusive os extras."
+      },
+      "paginas": [41]
+    },
+    {
+      "nome": "Penalidades por Carga, Armadura e Elmo",
+      "tipo": "regra",
+      "aliases": ["Penalidade de carga", "Penalidade de armadura", "Penalidade de elmo"],
+      "resumo": "Cada Habilidade indica se sofre penalidade por carga, armadura ou elmo. Aplica-se apenas o pior modificador, nunca todos. A penalidade aumenta o Nível de Dificuldade. O Mestre pode julgar que um equipamento específico não dê penalidade.",
+      "campos": {
+        "Valores": "Carga/armadura leve: sem penalidade. Média: +1 Nível de Dificuldade. Pesada: +2. Elmo aberto: +1. Elmo fechado: +2."
+      },
+      "paginas": [41]
+    },
+    {
+      "nome": "Quedas",
+      "tipo": "regra",
+      "aliases": ["Queda", "Tabela de Críticos de Quedas", "Tabela de Atenuação de Queda"],
+      "resumo": "Cada 2 metros de queda causam 1 ponto de dano na Energia Física (EF) e um crítico especial pela Tabela de Críticos de Quedas; a Energia Heroica não ajuda. Saltos intencionais contam 2 m a menos; queda na água intencional conta 8 m a menos. Acrobacias atenua a queda. Armaduras médias somam 1 de dano e pesadas 2 por cada 2 m (sem afetar o crítico).",
+      "campos": {
+        "Como funciona": "1) Calcule a altura (reduza 2 m se for salto intencional, 8 m se água, mais conforme superfície). 2) Role o Total em Acrobacias e use a Tabela de Atenuação para ajustar a altura. 3) Dano = 1 EF por 2 m (+ armadura média 1 ou pesada 2 por 2 m). 4) Role o crítico pela faixa de altura.",
+        "Valores": "Atenuação por cor: verde +2 m; branco nada; amarelo -2 m; laranja -4 m; vermelho -6 m; azul -8 m; cinza -10 m. Críticos por altura (faixas e resultados na mesma ordem; tabela embaralhada na conversão): <4 m nenhum; 4–7 torção de pé (manca 2 dias); 8–11 braço quebrado (3 semanas); 12–15 perna quebrada (1 mês); 16–19 duas pernas (1 mês de cama); 20–24 perna e braço, inconsciente 1 h; 25–29 hemorragia interna (cura por magia ou morre em 1 dia); 30–34 bacia quebrada (inconsciente 3 dias, cura em 6 meses); 35–39 paraplégico; 40–50 tetraplégico; >50 morte instantânea."
+      },
+      "paginas": [41, 42]
+    },
+    {
+      "nome": "Língua das Raças",
+      "tipo": "regra",
+      "aliases": ["Idiomas iniciais"],
+      "resumo": "A frase 'sabem falar o (a)...' no texto de raça significa que a raça recebe a Habilidade Língua em nível 1 (antes de ajustes). Todas as raças falam malês, em uma das três formas (setentrional, meridional ou central), mais sua língua de origem.",
+      "campos": {
+        "Valores": "Pequeninos: lanta. Anões: voz da pedra. Elfos dourados e florestais: élfico. Meio-elfos: língua de sua região de origem (as dos humanos) mais élfico. Humanos: língua da região de origem — Reinos: leva, lud, eredri, verrogari, dantseniano, maranês, lunês, runês, abadrim, planense, língua comum (das cidades-estados); Terras Selvagens: língua comum (dos mangues), rúbeo, lazúli, línguas bárbaras; Império: aktar, díctio, birso, língua dos povos do deserto."
+      },
+      "paginas": [42]
+    },
+    {
+      "nome": "Alfabetização",
+      "tipo": "regra",
+      "aliases": ["Alfabetização em Tagmar"],
+      "resumo": "Ler e escrever são mais comuns em Tagmar que na Idade Média real. Anões, elfos florestais, elfos dourados e meio-elfos são alfabetizados na língua da raça (recebem Escrita nível 1 grátis). Humanos e pequeninos Sacerdotes, Bardos ou Magos também sabem ler e escrever; membros da nobreza e grandes comerciantes são alfabetizados na língua racial.",
+      "campos": {
+        "Valores": "Escrita nível 1 gratuita para anões, elfos e meio-elfos; para humanos e pequeninos só Sacerdote, Bardo e Mago (ou nobres e grandes comerciantes)."
+      },
+      "paginas": [42]
+    },
+    {
+      "nome": "Área de Atuação",
+      "tipo": "regra",
+      "aliases": ["Área de atuação"],
+      "resumo": "Algumas Habilidades são tão amplas (Arte, Sabedoria) que o jogador escolhe uma área de atuação, que funciona como Habilidade separada: quem tem Arte (Música) não tem nível em Arte (Artes Visuais).",
+      "campos": {},
+      "paginas": [43]
+    },
+    {
+      "nome": "Ramo de Conhecimento",
+      "tipo": "regra",
+      "aliases": ["Ramos de conhecimento"],
+      "resumo": "Em Habilidades amplas cujos conceitos se relacionam, o jogador escolhe um ramo principal ao adquirir o primeiro nível; ramos secundários são testados com +1 Nível de Dificuldade. Idiomas são ramos de Língua e Escrita: um ramo secundário a cada 4 pontos de Total.",
+      "campos": {},
+      "paginas": [43, 56, 63]
+    },
+    {
+      "nome": "Grupo Profissional",
+      "tipo": "regra",
+      "aliases": ["Habilidades Profissionais"],
+      "resumo": "Grupo de Habilidades que representa as profissões liberais de Tagmar, ligadas aos artífices e que dependem mais de treinamento do que de características físicas.",
+      "campos": {},
+      "paginas": [43]
+    },
+    {
+      "nome": "Grupo Manobra",
+      "tipo": "regra",
+      "aliases": ["Habilidades de Manobra"],
+      "resumo": "Grupo de Habilidades que lidam com movimento ou ações físicas, como Montar Animais e Escalar Superfícies.",
+      "campos": {},
+      "paginas": [43]
+    },
+    {
+      "nome": "Grupo Conhecimento",
+      "tipo": "regra",
+      "aliases": ["Habilidades de Conhecimento"],
+      "resumo": "Grupo de Habilidades ligadas ao estudo e à aprendizagem.",
+      "campos": {},
+      "paginas": [43]
+    },
+    {
+      "nome": "Grupo Subterfúgio",
+      "tipo": "regra",
+      "aliases": ["Habilidades de Subterfúgio"],
+      "resumo": "Grupo de ações furtivas, às vezes covardes, às vezes dependentes de perícia e inteligência, quase sempre com potencial criminoso.",
+      "campos": {},
+      "paginas": [43]
+    },
+    {
+      "nome": "Grupo Influência",
+      "tipo": "regra",
+      "aliases": ["Habilidades de Influência"],
+      "resumo": "Grupo de Habilidades que representam treinamento apurado para manipular e entender outros indivíduos.",
+      "campos": {},
+      "paginas": [43]
+    },
+    {
+      "nome": "Grupo Geral",
+      "tipo": "regra",
+      "aliases": ["Habilidades Gerais"],
+      "resumo": "Grupo de categorias de conhecimento geral: às vezes um saber que exige longo estudo e treinamento, às vezes uma capacidade natural desenvolvida acima do normal.",
+      "campos": {},
+      "paginas": [43]
+    }
+  ],
+  "relacoes": [
+    { "de": "Total na Habilidade", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Níveis de Dificuldade", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Tabela de Resolução de Ações", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Tentando de Novo", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Ação Conjunta", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Ferramentas e Equipamentos", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Habilidades Acima da Coluna 20", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Penalidades por Carga, Armadura e Elmo", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Quedas", "para": "Habilidades", "tipo": "relacionado_a" },
+    { "de": "Quedas", "para": "Acrobacias", "tipo": "usa" },
+    { "de": "Língua das Raças", "para": "Língua", "tipo": "relacionado_a" },
+    { "de": "Alfabetização", "para": "Escrita", "tipo": "relacionado_a" },
+    { "de": "Área de Atuação", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Ramo de Conhecimento", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Grupo Profissional", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Grupo Manobra", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Grupo Conhecimento", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Grupo Subterfúgio", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Grupo Influência", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Grupo Geral", "para": "Habilidades", "tipo": "parte_de" },
+    { "de": "Habilidades", "para": "Tabela de Resolução de Ações", "tipo": "usa" },
+    { "de": "Habilidades", "para": "Níveis de Dificuldade", "tipo": "usa" },
+    { "de": "Níveis de Dificuldade", "para": "Tabela de Resolução de Ações", "tipo": "relacionado_a" },
+    { "de": "Quedas", "para": "Penalidades por Carga, Armadura e Elmo", "tipo": "relacionado_a" }
+  ]
+}

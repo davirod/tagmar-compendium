@@ -1,0 +1,877 @@
+{
+ "livro": "046",
+ "paginas": [
+  15,
+  17
+ ],
+ "entidades": [
+  {
+   "nome": "Moldas",
+   "tipo": "povo",
+   "aliases": [
+    "Povo Molda",
+    "Molda"
+   ],
+   "resumo": "Povo humano de origem incerta (talvez refugiados do Império Central ou do Império Híctio) que chegou ao Vale do Frefo em 205 D.C., em cerca de trinta tribos comandadas por sacerdotes e guerreiros. Tinha conhecimentos bélicos e de forjaria avançados, assimilou a magia com os elfos e deu origem ao reino da Moldânia.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Vale do Frefo, Lago Denégrio, Sivonti",
+    "Costumes": "Forte tradição guerreira, que aceitava o estudo da magia"
+   },
+   "paginas": [
+    15,
+    16
+   ]
+  },
+  {
+   "nome": "Moldânia",
+   "tipo": "reino",
+   "aliases": [
+    "Grande Moldânia",
+    "Império da Moldânia",
+    "Império dos Moldas"
+   ],
+   "resumo": "Reino fundado pelos moldas com capital em Saravossa, que passou de reino a império e foi dividido em Moldânia Superior e Moldânia Inferior, após a Guerra dos Cinquenta Anos. Foi governado por três dinastias e deu origem aos atuais Calco, Conti, Plana, Filanti e Azanti.",
+   "campos": {
+    "Capital": "Saravossa",
+    "Governo": "Monarquia (reino, depois império)",
+    "Governante": "Sivom, depois Calco, Saverios; Primeira Dinastia por 170 anos"
+   },
+   "paginas": [
+    15,
+    19
+   ]
+  },
+  {
+   "nome": "Vale do Frefo",
+   "tipo": "regiao",
+   "aliases": [
+    "Frefo",
+    "Grande Vale do Frefo"
+   ],
+   "resumo": "Grande vale onde chegaram os moldas por volta de 205 D.C., na época dominado por monstros e acampamentos orcos. Corresponde ao atual reino de Calco; seu rio é cercado por florestas élficas e cidades costeiras.",
+   "campos": {
+    "Perigos": "Monstros e orcos comandados por Korumba na época dos moldas"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Korumba",
+   "tipo": "personagem",
+   "aliases": [
+    "Korumba, o ceifador de elfos"
+   ],
+   "resumo": "Poderoso tirano orco que dominou o Vale do Frefo por quase duzentos anos a partir da fortaleza de Saravos, apelidado ceifador de elfos. Foi morto por Sivom, que lhe cortou a cabeça com a espada Sagae; muitos acreditam que fosse um demônio ou criatura de poder equivalente.",
+   "campos": {
+    "Raça": "Orco",
+    "Cargo": "Tirano dos orcos do Frefo",
+    "Onde está": "Fortaleza Saravos"
+   },
+   "paginas": [
+    15,
+    16
+   ]
+  },
+  {
+   "nome": "Saravos",
+   "tipo": "local",
+   "aliases": [
+    "Fortaleza Saravos",
+    "a pedra do norte"
+   ],
+   "resumo": "Fortaleza de pedra e madeira nobre, chamada pedra do norte em élfico, tomada dos elfos pelos orcos e usada como covil de monstros por Korumba. Foi conquistada pelos moldas após cinco anos de cerco e de suas ruínas nasceu Saravossa.",
+   "campos": {
+    "Onde fica": "Vale do Frefo",
+    "Função": "Fortaleza e covil dos orcos"
+   },
+   "paginas": [
+    15,
+    16
+   ]
+  },
+  {
+   "nome": "Moldazi",
+   "tipo": "cidade",
+   "aliases": [
+    "O Refúgio"
+   ],
+   "resumo": "Primeira cidade dos moldas, fundada à beira do Lago Denégrio, cujo nome significa dos Moldas. Cercada por muralhas feitas por artesãos anões, foi chamada O Refúgio. Tornou-se centro da Escola da Guerra e foi completamente destruída no fim da Segunda Dinastia.",
+   "campos": {
+    "Reino": "Moldânia",
+    "Conhecida por": "Escola da Guerra e exército púrpura"
+   },
+   "paginas": [
+    15,
+    16,
+    19
+   ]
+  },
+  {
+   "nome": "Lago Denégrio",
+   "tipo": "regiao",
+   "aliases": [
+    "Denégrio",
+    "Mar Doce",
+    "Filho de Ganis"
+   ],
+   "resumo": "Grande lago a leste do Vale do Frefo onde os moldas fundaram Moldazi; no presente suas margens abrigam os nômades de Abadom e a pesca de Conti.",
+   "campos": {
+    "Habitantes": "Moldas, nômades de Abadom, pescadores de Conti"
+   },
+   "paginas": [
+    15,
+    40
+   ]
+  },
+  {
+   "nome": "Sivom",
+   "tipo": "personagem",
+   "resumo": "Nascido por volta de 300 D.C. numa família nobre de Moldazi, foi nomeado Chefe de Guerra dos Moldas por sacerdotes de Blator e Selimom. Liderou a aliança que cercou e tomou Saravos, matou Korumba com a espada Sagae e tornou-se o primeiro rei da Moldânia, no trono da Sagasta. Reinou seis anos e morreu em 351 D.C.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Chefe de Guerra e primeiro rei da Moldânia",
+    "Onde está": "Sepultado sob os pés da Sagasta, em Saravossa"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Bazva",
+   "tipo": "personagem",
+   "resumo": "Poderoso guerreiro, tio de Sivom, que influenciou sua criação; pai de Balga.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Guerreiro"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Anaes",
+   "tipo": "personagem",
+   "resumo": "Tia de Sivom, descendente de meios-elfos e sacerdotisa de Selimom, que ajudou a criá-lo.",
+   "campos": {
+    "Profissão": "Sacerdotisa de Selimom"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Sagae",
+   "tipo": "item",
+   "aliases": [
+    "Sagae, a pacificadora"
+   ],
+   "resumo": "Espada de Sivom, símbolo da união das raças: forjada por anões, incrustada com gemas mágicas dadas pelos elfos do norte e abençoada com sangue pelos sacerdotes pequeninos. Com ela Sivom decapitou Korumba.",
+   "campos": {
+    "Tipo": "Espada",
+    "História": "Forjada por anões, gemas élficas, bênção de pequeninos",
+    "Onde está": "Pertenceu a Sivom"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Sivonti",
+   "tipo": "regiao",
+   "aliases": [
+    "Terra de Sivom"
+   ],
+   "resumo": "Região conquistada pelos moldas de Sivom na guerra contra os monstros do Frefo, batizada Terra de Sivom. O nome do reino de Conti é corrupção de Sivonti. Tem florestas ao sul (Melgundi), montanhas centrais cavadas por anões e clima quente na costa norte-central.",
+   "campos": {
+    "Clima": "Quente no centro-norte",
+    "Terreno": "Montanhas centrais, floresta de Melgundi ao sul"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Muli",
+   "tipo": "cidade",
+   "aliases": [
+    "Porto de Muli"
+   ],
+   "resumo": "Porto iniciado por volta de 340 D.C. pelos moldas para atacar Saravos por mar. Hoje é capital de Conti e centro portuário, e abriga a Catedral dos Mares, maior templo de Ganis. No império foi um dos lugares onde o povo da Moldânia Inferior era escravizado, e foi corrompida na invasão demoníaca.",
+   "campos": {
+    "Reino": "Conti",
+    "Conhecida por": "Porto e Catedral dos Mares"
+   },
+   "paginas": [
+    16,
+    18,
+    42
+   ]
+  },
+  {
+   "nome": "Lingolie",
+   "tipo": "conceito",
+   "resumo": "Madeira de lei resistente e adaptada ao clima quente do centro-norte de Sivonti, usada pelos moldas para construir navios de guerra leves e velozes.",
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Dozecórneo",
+   "tipo": "criatura",
+   "resumo": "Espécie de ovelha com doze pequenos chifres existente em Sivonti, cujo pelo fino e resistente foi usado para fazer velas dos navios moldas.",
+   "campos": {
+    "Categoria": "Animais",
+    "Habitat": "Sivonti"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Cerco de Saravos",
+   "tipo": "evento",
+   "aliases": [
+    "Conquista de Saravos"
+   ],
+   "resumo": "Cerco de cinco anos à fortaleza Saravos por uma aliança de moldas, anões, pequeninos e elfos, com ataque terrestre pelo sul e frota liderada por Sivom ao norte. Terminou com a morte de Korumba pela Sagae.",
+   "campos": {
+    "Quando": "Por volta de 340 a 345 D.C.",
+    "Onde": "Saravos, Vale do Frefo",
+    "Consequências": "Fim do domínio orco, nascimento de Saravossa e do reino da Moldânia"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Saravossa",
+   "tipo": "cidade",
+   "resumo": "Grandiosa capital dos moldas nascida das ruínas de Saravos, com os Jardins de Selimom no centro, o Palácio Real e os templos de Selimom, Blator e Palier. Hoje é capital de Calco, sede de seus centros de estudo e de sua Biblioteca Central.",
+   "campos": {
+    "Reino": "Calco",
+    "Governante": "Hemilannor",
+    "Conhecida por": "Escolas, Biblioteca Central, Sagasta"
+   },
+   "paginas": [
+    16,
+    41
+   ]
+  },
+  {
+   "nome": "Jardins de Selimom",
+   "tipo": "local",
+   "resumo": "Grande bosque central de Saravossa, ligado ao Palácio Real e aos três principais templos da cidade.",
+   "campos": {
+    "Onde fica": "Centro de Saravossa"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Sagasta",
+   "tipo": "item",
+   "aliases": [
+    "Trono da Aliança"
+   ],
+   "resumo": "Trono do rei da Moldânia em Saravossa, símbolo da aliança entre as raças. Sob seus pés foi enterrado Sivom; sua tomada em 562 D.C. marcou o fim da Primeira Dinastia.",
+   "campos": {
+    "Tipo": "Trono",
+    "Onde está": "Saravossa"
+   },
+   "paginas": [
+    16,
+    17
+   ]
+  },
+  {
+   "nome": "Balga",
+   "tipo": "personagem",
+   "resumo": "Filho de Bazva e primo de Sivom, apoiado pela Ordem de Blator como sucessor do trono. Derrotado pela aclamação popular de Calco, seus seguidores foram a Moldazi e fundaram a Escola da Guerra. Por prestigiar os elfos, evitou a cisão quando Saverios assumiu.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde está": "Moldazi"
+   },
+   "paginas": [
+    16,
+    17
+   ]
+  },
+  {
+   "nome": "Calco (rei)",
+   "tipo": "personagem",
+   "aliases": [
+    "Calco, filho de Sivom"
+   ],
+   "resumo": "Filho de Sivom, educado por elfos nas artes arcanas e guerreiras, apresentado pelas Ordens de Selimom e Palier e aclamado pelo povo. Governou de 353 a 391 D.C. com sabedoria, colonizou o Frefo, criou o primeiro espaço fechado de estudos de magia em Saravossa e fundou a Escola Filosófica de Calco. Morreu de moléstia mística.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Rei da Moldânia (353 a 391 D.C.)",
+    "Onde está": "Saravossa"
+   },
+   "paginas": [
+    16,
+    17
+   ]
+  },
+  {
+   "nome": "Escola Filosófica de Calco",
+   "tipo": "organizacao",
+   "resumo": "Corrente de princípios filosóficos e políticos sobre como governar, criada pelos seguidores de Calco. Aproximada de elfos, magia e diálogo, opôs-se à Escola da Guerra e dominou a Terceira Dinastia.",
+   "campos": {
+    "Sede": "Saravossa",
+    "Doutrina": "Governo pela sabedoria, diálogo e estudo arcano"
+   },
+   "paginas": [
+    17,
+    19
+   ]
+  },
+  {
+   "nome": "Escola da Guerra",
+   "tipo": "organizacao",
+   "resumo": "Corrente política e filosófica criada pelos seguidores de Balga, centrada em Moldazi, que defende a expansão pela guerra. Sustentou a Segunda Dinastia e a fase imperial.",
+   "campos": {
+    "Sede": "Moldazi",
+    "Doutrina": "Expansão e militarização"
+   },
+   "paginas": [
+    17,
+    18
+   ]
+  },
+  {
+   "nome": "Quebra da Aliança",
+   "tipo": "evento",
+   "resumo": "Conflito inicial entre os seguidores de Calco e os de Balga logo após a morte de Sivom, quando Calco foi aclamado. Marcou os rumos culturais do futuro Império e deu origem às duas escolas.",
+   "campos": {
+    "Quando": "Cerca de 353 D.C.",
+    "Onde": "Saravossa e Moldazi"
+   },
+   "paginas": [
+    16,
+    17
+   ]
+  },
+  {
+   "nome": "Saverios",
+   "tipo": "personagem",
+   "resumo": "Filho meio-elfo de Calco, assumiu o trono em 391 D.C., causando indignação na Escola da Guerra, mas não houve cisão graças a Balga.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Cargo": "Rei da Moldânia"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Primeira Dinastia",
+   "tipo": "evento",
+   "aliases": [
+    "A Primeira Dinastia"
+   ],
+   "resumo": "Período de 170 anos em que os descendentes diretos de Sivom governaram a Moldânia. Foi de relativa paz e crescimento, mas de militarização e primeiros contatos com Levânia, Abadom, Runa, Filanti, Cidades-Estados e Verrogar. Terminou com a morte sem herdeiros da rainha Tória.",
+   "campos": {
+    "Quando": "391 a 561 D.C.",
+    "Onde": "Moldânia"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Tória",
+   "tipo": "personagem",
+   "aliases": [
+    "Tória, a guardiã do Frefo"
+   ],
+   "resumo": "Rainha da Moldânia, chamada guardiã do Frefo, que morreu aos 25 anos em 561 D.C. sem deixar herdeiros, encerrando a Primeira Dinastia.",
+   "campos": {
+    "Cargo": "Rainha da Moldânia"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Tomada da Sagasta",
+   "tipo": "evento",
+   "resumo": "Conflito de um ano pela sucessão de Tória, entre Carom (de Moldazi, linhagem de Balga) e Guindam (elfo, regente de Lirati, primo de Calco, apoiado pelas Ordens de Selimom e Palier). Terminou quando o exército púrpura de Moldazi entronizou Carom.",
+   "campos": {
+    "Quando": "562 D.C.",
+    "Onde": "Saravossa",
+    "Consequências": "Início da Segunda Dinastia"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Carom",
+   "tipo": "personagem",
+   "resumo": "Descendente de Balga em Moldazi, entronizado em 562 D.C. pelo exército púrpura. Fundador da Segunda Dinastia, confrontou Plana criando o Marco de Plana, travou vinte anos de guerra contra Runa e foi coroado Imperador da Grande Moldânia pela Ordem de Blator.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Imperador da Grande Moldânia",
+    "Onde está": "Saravossa"
+   },
+   "paginas": [
+    17,
+    18
+   ]
+  },
+  {
+   "nome": "Guindam",
+   "tipo": "personagem",
+   "resumo": "Elfo, regente de Lirati e primo de Calco, apoiado pelas Ordens de Selimom e Palier como candidato ao trono em 562 D.C.",
+   "campos": {
+    "Raça": "Elfo",
+    "Cargo": "Regente de Lirati",
+    "Onde está": "Lirati"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Lirati",
+   "tipo": "regiao",
+   "aliases": [
+    "Vale de Lirati"
+   ],
+   "resumo": "Vale élfico no interior da grande floresta de Melgundi, ao sul de Sivonti, para onde os elfos se retiraram após a conquista de Saravos. Foi cercado por Carom e abrigou a Ordem de Palier banida.",
+   "campos": {
+    "Habitantes": "Elfos",
+    "Onde fica": "Floresta de Melgundi"
+   },
+   "paginas": [
+    16,
+    18
+   ]
+  },
+  {
+   "nome": "Floresta de Melgundi",
+   "tipo": "regiao",
+   "aliases": [
+    "Melgundi"
+   ],
+   "resumo": "Grande floresta ao sul de Sivonti, com o vale de Lirati em seu interior. Hoje separa as populações do norte e sul de Conti.",
+   "campos": {
+    "Terreno": "Floresta densa"
+   },
+   "paginas": [
+    16,
+    42
+   ]
+  },
+  {
+   "nome": "Abrasil",
+   "tipo": "cidade",
+   "resumo": "Cidade fundada bem mais tarde pelos pequeninos, que no início não aceitaram terras dos moldas, preferindo viver próximos ao Frefo ou aos humanos.",
+   "campos": {
+    "Habitantes": "Pequeninos"
+   },
+   "paginas": [
+    16
+   ]
+  },
+  {
+   "nome": "Império Central",
+   "tipo": "reino",
+   "resumo": "Lendário império destruído na Grande Falha, com local de origem nas Terras Selvagens, na atual Estepes Vítreas; alguns eruditos o apontam como origem dos moldas.",
+   "campos": {
+    "Onde fica": "Estepes Vítreas"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Estepes Vítreas",
+   "tipo": "regiao",
+   "resumo": "Região das Terras Selvagens ocupada onde ficava o lendário Império Central.",
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Império Híctio",
+   "tipo": "reino",
+   "resumo": "Império da região do Império que caiu após uma grande guerra; alguns eruditos o citam como possível origem dos moldas.",
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Robermar",
+   "tipo": "personagem",
+   "resumo": "Erudito que organizou a pesquisa sobre o período de assentamento molda no tomo Os Moldas, encontrado nas principais bibliotecas da Região dos Reinos.",
+   "campos": {
+    "Profissão": "Erudito"
+   },
+   "paginas": [
+    15
+   ]
+  },
+  {
+   "nome": "Ordem de Blator",
+   "tipo": "organizacao",
+   "resumo": "Ordem sacerdotal do deus Blator, popular entre os moldas. Apoiou Balga e a Escola da Guerra, e sua sede moldaziana coroou o imperador Carom.",
+   "campos": {
+    "Sede": "Moldazi",
+    "Líder": "Sacerdotes de Blator"
+   },
+   "paginas": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "nome": "Ordem de Selimom",
+   "tipo": "organizacao",
+   "resumo": "Ordem sacerdotal do deus Selimom, muito popular entre os moldas. Sempre contrária à corrida armamentista, apoiou Calco e Guindam, retirou-se de Saravossa no Cisma de 656 D.C. e passou a atuar no sul.",
+   "campos": {
+    "Sede": "Saravossa, depois o sul"
+   },
+   "paginas": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "nome": "Ordem de Palier",
+   "tipo": "organizacao",
+   "resumo": "Ordem sacerdotal de Palier, deus da magia, que cresceu em Saravossa junto com a aprendizagem arcana dos moldas. Primeiro apoiou Calco, depois a Ordem de Blator; foi banida em 678 D.C. e voltou gloriosa na Terceira Dinastia.",
+   "campos": {
+    "Sede": "Saravossa"
+   },
+   "paginas": [
+    16,
+    17,
+    18
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Moldas",
+   "para": "Vale do Frefo",
+   "tipo": "habita"
+  },
+  {
+   "de": "Moldas",
+   "para": "Lago Denégrio",
+   "tipo": "habita"
+  },
+  {
+   "de": "Moldas",
+   "para": "Moldânia",
+   "tipo": "criou"
+  },
+  {
+   "de": "Moldas",
+   "para": "Império Central",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Moldas",
+   "para": "Império Híctio",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Saravossa",
+   "para": "Moldânia",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Moldânia",
+   "para": "Vale do Frefo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Moldânia",
+   "para": "Orco",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Korumba",
+   "para": "Orco",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Korumba",
+   "para": "Saravos",
+   "tipo": "governa"
+  },
+  {
+   "de": "Orco",
+   "para": "Vale do Frefo",
+   "tipo": "habita"
+  },
+  {
+   "de": "Saravos",
+   "para": "Vale do Frefo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Sivom",
+   "para": "Korumba",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sivom",
+   "para": "Sagae",
+   "tipo": "criou"
+  },
+  {
+   "de": "Sagae",
+   "para": "Sivom",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Sivom",
+   "para": "Moldânia",
+   "tipo": "governa"
+  },
+  {
+   "de": "Sivom",
+   "para": "Moldazi",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Sivom",
+   "para": "Bazva",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Sivom",
+   "para": "Anaes",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Anaes",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Balga",
+   "para": "Bazva",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Balga",
+   "para": "Sivom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Calco (rei)",
+   "para": "Sivom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Saverios",
+   "para": "Calco (rei)",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Calco (rei)",
+   "para": "Escola Filosófica de Calco",
+   "tipo": "criou"
+  },
+  {
+   "de": "Balga",
+   "para": "Escola da Guerra",
+   "tipo": "criou"
+  },
+  {
+   "de": "Escola da Guerra",
+   "para": "Moldazi",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Escola Filosófica de Calco",
+   "para": "Saravossa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Escola Filosófica de Calco",
+   "para": "Escola da Guerra",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Moldazi",
+   "para": "Lago Denégrio",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Muli",
+   "para": "Conti",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Muli",
+   "para": "Sivonti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Saravossa",
+   "para": "Vale do Frefo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Jardins de Selimom",
+   "para": "Saravossa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Sagasta",
+   "para": "Saravossa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lirati",
+   "para": "Floresta de Melgundi",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Melgundi",
+   "para": "Sivonti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Elfo",
+   "para": "Lirati",
+   "tipo": "habita"
+  },
+  {
+   "de": "Pequenino",
+   "para": "Abrasil",
+   "tipo": "habita"
+  },
+  {
+   "de": "Abrasil",
+   "para": "Vale do Frefo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Estepes Vítreas",
+   "para": "Império Central",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Estepes Vítreas",
+   "para": "Região das Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cerco de Saravos",
+   "para": "Saravos",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Sivom",
+   "para": "Cerco de Saravos",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Quebra da Aliança",
+   "para": "Saravossa",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Tomada da Sagasta",
+   "para": "Saravossa",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Carom",
+   "para": "Tomada da Sagasta",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Guindam",
+   "para": "Tomada da Sagasta",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Guindam",
+   "para": "Lirati",
+   "tipo": "governa"
+  },
+  {
+   "de": "Guindam",
+   "para": "Ordem de Selimom",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Carom",
+   "para": "Ordem de Blator",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Selimom",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Palier",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Moldazi",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Selimom",
+   "para": "Saravossa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Palier",
+   "para": "Saravossa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Selimom",
+   "para": "Ordem de Blator",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Primeira Dinastia",
+   "para": "Moldânia",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Tória",
+   "para": "Primeira Dinastia",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Dozecórneo",
+   "para": "Sivonti",
+   "tipo": "habita"
+  },
+  {
+   "de": "Lingolie",
+   "para": "Sivonti",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Robermar",
+   "para": "Moldas",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

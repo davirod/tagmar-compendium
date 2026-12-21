@@ -1,0 +1,819 @@
+{
+ "livro": "038",
+ "paginas": [
+  132,
+  135
+ ],
+ "entidades": [
+  {
+   "nome": "Esmir",
+   "tipo": "reino",
+   "aliases": [
+    "cidade-estado de Esmir",
+    "cidade de Esmir"
+   ],
+   "resumo": "Cidade-estado birsa de população essencialmente urbana, de solo pedregoso e seco que só permite a exploração de minas e a manufatura do que delas sai. Mantém uma força naval forte e eficiente, odiada pelos piratas, que destruiu 67 navios piratas. É a cidade birsa com mais bêbados: há uma taberna em cada rua e esquina.",
+   "campos": {
+    "Governante": "Rei Acam",
+    "Economia": "Extração e produção de ferro e manufatura de armas, vendidas a Hazor; agricultura produz menos de 20% do que a cidade consome",
+    "Terreno": "Solo pedregoso e seco, minas",
+    "Povo": "Grande parte alfabetizada; passatempo local é beber cerveja quente",
+    "Rumores": "Dizem que Pormilos é o verdadeiro poder por trás do rei Acam e que controla a mente do rei ou os 'demônios' que o servem; todos temem desafiar Pormilos e somente Besculio é louco o bastante para fazê-lo."
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Guilda de Esmir",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guilda de Esmir que há cerca de 5 anos perde para a Guilda de Uliça o controle da comercialização de seus produtos, embora mantenha o controle da extração e produção de ferro. Um acordo recente com a guilda de Tapso elevou o preço da mercadoria e pode permitir avançar sobre a guilda de Uliça.",
+   "campos": {
+    "Sede": "Esmir",
+    "Objetivo": "Manter a produção de ferro e armas e retomar a comercialização",
+    "Aliados": "Guilda de Tapso",
+    "Rivais": "Guilda de Uliça"
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Guilda de Uliça",
+   "tipo": "organizacao",
+   "aliases": [
+    "guilda de Uliça"
+   ],
+   "resumo": "Guilda de Uliça, que assumiu o controle da comercialização dos produtos da guilda de Esmir. Há dez anos começou a se especializar em produtos finos e tentou descobrir o segredo dos tecidos de Nodis; fez uma investida contra o transporte de vinho para as cidades birsas e tomou rotas marítimas da guilda de Olb há 3 anos.",
+   "campos": {
+    "Sede": "Uliça"
+   },
+   "paginas": [
+    132,
+    136
+   ]
+  },
+  {
+   "nome": "Guilda de Tapso",
+   "tipo": "organizacao",
+   "aliases": [
+    "guilda de Tapso"
+   ],
+   "resumo": "Guilda da cidade de Tapso, aliada por acordo recente à guilda de Esmir.",
+   "campos": {
+    "Sede": "Tapso"
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Uliça",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade sede da Guilda de Uliça; é o fim do percurso da Corrida do Sul e ponto de passagem da Corrida dos Desertos.",
+   "campos": {},
+   "paginas": [
+    132,
+    151
+   ]
+  },
+  {
+   "nome": "Tapso",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade birsa, sede da guilda de Tapso. As tribos do deserto mantêm relações comerciais com Tapso.",
+   "campos": {},
+   "paginas": [
+    132,
+    146
+   ]
+  },
+  {
+   "nome": "Hazor",
+   "tipo": "reino",
+   "aliases": [
+    "cidade-estado de Hazor"
+   ],
+   "resumo": "Cidade-estado que compra armas da guilda de Esmir. Sua guilda tentou controlar o transporte da cerveja da guilda de Arad. Junto com Ascal e Ineg, prepara o levante para libertar Ugarit.",
+   "campos": {},
+   "paginas": [
+    132,
+    137,
+    138
+   ]
+  },
+  {
+   "nome": "Acam",
+   "tipo": "personagem",
+   "aliases": [
+    "rei Acam"
+   ],
+   "resumo": "Rei de Esmir. Rumores dizem que Pormilos exerce o verdadeiro poder atrás dele.",
+   "campos": {
+    "Cargo": "Rei",
+    "Onde está": "Esmir"
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Pormilos",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Figura temida em Esmir, tida como o verdadeiro poder por trás do rei Acam.",
+   "campos": {
+    "Onde está": "Esmir",
+    "Rumores": "Muitos acreditam que seu poder mantém o controle sobre a mente do rei ou os 'demônios' que o servem."
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Besculio",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Único em Esmir louco o bastante para desafiar Pormilos.",
+   "campos": {
+    "Onde está": "Esmir"
+   },
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Gati",
+   "tipo": "reino",
+   "aliases": [
+    "cidade-estado Gati",
+    "cidade-estado de Gati"
+   ],
+   "resumo": "Cidade-estado fundada na Ilha Paz como ponto de partida para a colonização de terras ao norte; cresceu até tomar a ilha toda, hoje uma imensa fortificação dividida em áreas de cultivo e urbanas. Esteve sob domínio parcial do Círculo Hermético Arcondi, que alterou sua arquitetura e planta, e é quase inexpugnável. A ilha vive encoberta por nuvens densas.",
+   "campos": {
+    "Governante": "Rei Macinio",
+    "Clima": "Ilha encoberta por densas nuvens e névoas ao amanhecer e entardecer; mares negros e revoltos",
+    "Terreno": "Ilha-fortaleza com áreas de cultivo e urbanas, dois reservatórios de água; centro administrativo no ponto mais alto, num palácio-fortaleza com dezenas de torres",
+    "Economia": "Hortas, pequena criação e vinhedos (o vinho não é vendido a estrangeiros)",
+    "Povo": "Desconfiados, evitam estranhos, educados e diretos; sempre parecem ocultar algo",
+    "Perigos": "Esquadra de Livius com 8 navios de guerra e exército de 9 mil soldados",
+    "Rumores": "Boatos de criaturas horripilantes pelas ruas; apareceu o corpo de um soldado da guarda; muitos falam de um monstro trazido de terras distantes."
+   },
+   "paginas": [
+    132,
+    133
+   ]
+  },
+  {
+   "nome": "Ilha Paz",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Ilha onde foi fundada a cidade-estado de Gati; hoje inteira ocupada por ela.",
+   "campos": {},
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Reis Feiticeiros Arcondi",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Autores da primeira conquista arcondi; Gati, então mero povoado distante, nada sofreu nela.",
+   "campos": {},
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Círculo Hermético Arcondi",
+   "tipo": "organizacao",
+   "aliases": [
+    "Circulo Hermético Arcondi"
+   ],
+   "resumo": "Responsável pela segunda dominação arcondi, durante a qual Gati teve importância estratégica e controle parcial pelos invasores. Mudou a 'alma' da cidade, sua arquitetura e planta, e o Templo foi destruído durante seu domínio.",
+   "campos": {},
+   "paginas": [
+    132
+   ]
+  },
+  {
+   "nome": "Templo de Gati",
+   "tipo": "local",
+   "aliases": [
+    "Templo"
+   ],
+   "resumo": "Templo de Gati, destruído durante o domínio do Círculo Hermético Arcondi e em meticulosa reconstrução; os cultos acontecem na praça diante dele. O sacerdote Brisnus financia a obra com doações de Rodreni.",
+   "campos": {
+    "Onde fica": "Gati"
+   },
+   "paginas": [
+    132,
+    133
+   ]
+  },
+  {
+   "nome": "Centro de Ensino de Magia de Gati",
+   "tipo": "organizacao",
+   "aliases": [
+    "Centro de Ensino de Magia"
+   ],
+   "resumo": "Centro de ensino de magia no centro de Gati, protegido pela guarda pessoal do rei. Sua grande biblioteca é famosa por exemplares raros e desconhecidos vindos de povos além-mar; poucos estrangeiros têm acesso, pagando altas somas. A ampliação da biblioteca é alvo de debate na corte.",
+   "campos": {
+    "Sede": "Gati",
+    "Líder": "Marcus, Grão-Mestre Acadêmico"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Macinio",
+   "tipo": "personagem",
+   "aliases": [
+    "rei Macinio"
+   ],
+   "resumo": "Rei de Gati, atormentado pela dúvida: Brisnus levantou suspeitas sobre a morte da rainha durante o parto.",
+   "campos": {
+    "Cargo": "Rei de Gati",
+    "Onde está": "Gati",
+    "Segredo": "O sacerdote Brisnus alega que a rainha foi amaldiçoada e que os magos locais queriam matar o rei para colocar seu primo, mais manipulável, no poder."
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Brisnus",
+   "tipo": "personagem",
+   "aliases": [
+    "sacerdote Brisnus"
+   ],
+   "resumo": "Sacerdote de Gati. Seus dois prazeres são ver o grande Templo reerguido, com as doações anuais de Rodreni, e destruir a influência de Marcus em Gati.",
+   "campos": {
+    "Profissão": "Sacerdote",
+    "Onde está": "Gati"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Petroniu",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da guilda de Gati; caça tesouros 'místicos' em terras desconhecidas e recebe grandes somas por suas descobertas.",
+   "campos": {
+    "Cargo": "Líder da Guilda de Gati",
+    "Onde está": "Gati"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Marcus",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Grão-Mestre Acadêmico do Centro de Ensino de Magia de Gati; homem sombrio e calado que controla com mão de ferro o centro e seus membros.",
+   "campos": {
+    "Cargo": "Grão-Mestre Acadêmico",
+    "Onde está": "Gati"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Rodreni",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da guilda da cidade-estado de Trial; faz doações anuais ao sacerdote Brisnus para a reconstrução do Templo de Gati.",
+   "campos": {
+    "Cargo": "Líder da guilda de Trial",
+    "Onde está": "Trial"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Trial",
+   "tipo": "reino",
+   "aliases": [
+    "cidade-estado de Trial"
+   ],
+   "resumo": "Cidade-estado cuja guilda é liderada por Rodreni. Nos primeiros anos enfrentou o desaparecimento de colonos, fenômeno que se repete até hoje.",
+   "campos": {
+    "Perigos": "Desaparecimentos misteriosos"
+   },
+   "paginas": [
+    133,
+    138,
+    139
+   ]
+  },
+  {
+   "nome": "Livius",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Comandante da esquadra de Gati, com 8 navios de guerra; junto com um exército de 9 mil soldados torna a cidade quase inexpugnável.",
+   "campos": {
+    "Cargo": "Comandante da esquadra",
+    "Onde está": "Gati"
+   },
+   "paginas": [
+    133
+   ]
+  },
+  {
+   "nome": "Guilda de Gati",
+   "tipo": "organizacao",
+   "aliases": [
+    "guilda de Gati"
+   ],
+   "resumo": "Guilda de Gati, voltada ao comércio de itens incomuns: mapas antigos, objetos desconhecidos ou místicos. Alguns acreditam que seus verdadeiros objetivos sejam a conquista a qualquer preço. Gati é a principal cidade que ainda comercia com Kamaris pelo rio do deserto do norte, e seu isolamento favorece a guilda.",
+   "campos": {
+    "Sede": "Gati",
+    "Líder": "Petroniu",
+    "Segredo": "Seus navegadores chegaram a um forte no litoral além da Muralha dos Deuses; a guilda mantém a história em segredo e pondera enviar nova expedição ou esperar a unificação das Guildas."
+   },
+   "paginas": [
+    133,
+    138
+   ]
+  },
+  {
+   "nome": "Kamaris",
+   "tipo": "reino",
+   "aliases": [
+    "cidade-estado de Kamaris",
+    "cidade de Kamaris"
+   ],
+   "resumo": "Cidade-estado dictínea que comercia com Gati por um rio que corta o deserto do norte. É ponto de referência das distâncias de oásis e passagem da Corrida do Norte.",
+   "campos": {},
+   "paginas": [
+    133,
+    151
+   ]
+  },
+  {
+   "nome": "Ol",
+   "tipo": "reino",
+   "aliases": [
+    "cidade-estado Ol",
+    "cidade-estado de Ol",
+    "cidade de Ol"
+   ],
+   "resumo": "Cidade-estado birsa caótica, atrás de muralhas e de um exército sempre pronto, espalhada por área bem maior que as demais cidades birsas e com vários guetos, em especial de artistas circenses. Construída em torno de três grandes mercados (produtos, escravos e informações). O povo é desconfiado, pois já teve filhos sequestrados à noite para serem vendidos; boa parte sabe escrever, o que faz de muitos escravos ideais para tarefas burocráticas.",
+   "campos": {
+    "Governante": "Rei Marcenio, décimo segundo da atual família real",
+    "Economia": "Comércio de produtos, escravos e informações; mercado de gladiadores para o Império Aktar",
+    "Perigos": "Revoltosos contra o mercado de escravos; seqüestros noturnos",
+    "Rumores": "Marcilio mantém um 'catálogo' atualizado de monstros e mistérios e fichas das vendas de seus concorrentes; os 'Mercadores da Liberdade' seriam patrocinados pelo sacerdote Ptolomir, com sede numa câmara secreta sob o templo onde escravos libertos aguardam ser levados para fora à noite."
+   },
+   "paginas": [
+    134,
+    135
+   ]
+  },
+  {
+   "nome": "Mercado de Produtos de Ol",
+   "tipo": "local",
+   "aliases": [
+    "primeiro mercado de Ol"
+   ],
+   "resumo": "Primeiro mercado de Ol, de produtos que podem ter sido roubados de guildas, grandes comerciantes ou incautos; nunca se pergunta a origem nem o comprador.",
+   "campos": {
+    "Onde fica": "Ol"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Mercado de Ozair",
+   "tipo": "local",
+   "aliases": [
+    "mercado de escravos de Ol"
+   ],
+   "resumo": "Segundo mercado de Ol, de escravos. Há pais que vendem filhos e prisioneiros de guerra; é onde grandes comerciantes do Império Aktar compram futuros gladiadores e criaturas de outras raças para os jogos. Um escravo vendido aqui pode estar em qualquer parte do mundo no mês seguinte.",
+   "campos": {
+    "Onde fica": "Ol"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Mercado de Boatos, Conspirações, Assassinatos e Traições",
+   "tipo": "local",
+   "aliases": [
+    "Mercado de Boatos"
+   ],
+   "resumo": "Terceiro mercado de Ol, de informações compráveis por um preço; muitas são falsas ou boatos de mentes desequilibradas, mas há dicas quentes e respostas a perguntas perigosas.",
+   "campos": {
+    "Onde fica": "Ol"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Marcenio",
+   "tipo": "personagem",
+   "aliases": [
+    "rei Marcenio"
+   ],
+   "resumo": "Décimo segundo rei da atual família real de Ol, que sucedeu a antiga família, extinta num jantar de gala com envenenamento. Como os antecessores, é paranóico.",
+   "campos": {
+    "Cargo": "Rei de Ol",
+    "Onde está": "Ol"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Marcilio",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder glutão, fanfarrão e debochado da guilda de Ol, especializado em informação com olhos e ouvidos em todas as cidades; oferece informações garantidas ou o dinheiro de volta e é bom ponto de partida para uma aventura. O lucro cresce com a venda de escravos, birsos ou não.",
+   "campos": {
+    "Cargo": "Líder da Guilda de Ol",
+    "Onde está": "Ol",
+    "Rumores": "Mantém um 'catálogo' de monstros e mistérios dos reinos e fichas das vendas de seus concorrentes."
+   },
+   "paginas": [
+    134,
+    135
+   ]
+  },
+  {
+   "nome": "Lasgura",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mestre externo que comanda o Escritório de Magia de Ol; burocrata que não desperta confiança nem ameaça, de vida de casado exemplar.",
+   "campos": {
+    "Cargo": "Mestre externo, Escritório de Magia",
+    "Onde está": "Ol"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Ptolomir",
+   "tipo": "personagem",
+   "aliases": [
+    "sacerdote Ptolomir"
+   ],
+   "resumo": "Sacerdote de Bursi em Ol, dividido entre o apoio do rei a recursos contra as diferenças sociais e a permanência do mercado de escravos, ao qual não se opõe abertamente.",
+   "campos": {
+    "Profissão": "Sacerdote de Bursi",
+    "Onde está": "Ol",
+    "Rumores": "Dizem que patrocina os Mercadores da Liberdade e abriga escravos libertos numa câmara secreta sob o templo."
+   },
+   "paginas": [
+    134,
+    135
+   ]
+  },
+  {
+   "nome": "Hinsis",
+   "tipo": "personagem",
+   "aliases": [
+    "capitão Hinsis"
+   ],
+   "resumo": "Capitão de Ol com exército de 4 mil soldados e esquadra de 20 navios de guerra; enfrenta com dificuldade um pequeno grupo de revoltosos que se opõe às ações dos escravos.",
+   "campos": {
+    "Cargo": "Capitão",
+    "Onde está": "Ol"
+   },
+   "paginas": [
+    134
+   ]
+  },
+  {
+   "nome": "Guilda de Ol",
+   "tipo": "organizacao",
+   "aliases": [
+    "guilda de Ol"
+   ],
+   "resumo": "A guilda birsa mais próxima do deserto e a mais comercial; tem ramificações entre os povos do deserto e as cidades dictíneas. Sua principal mercadoria é a informação e o escravo, com olhos e ouvidos por todo o mundo conhecido; o comércio de escravos cresce com as revoltas de cidades dominadas.",
+   "campos": {
+    "Sede": "Ol",
+    "Líder": "Marcilio"
+   },
+   "paginas": [
+    135
+   ]
+  },
+  {
+   "nome": "Mercadores da Liberdade",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Grupo de rebeldes que se opõe à venda de escravos em Ol.",
+   "campos": {
+    "Sede": "Câmara secreta sob o templo de Ol (boato)",
+    "Rumores": "Patrocinados pelo sacerdote Ptolomir."
+   },
+   "paginas": [
+    135
+   ]
+  },
+  {
+   "nome": "Império Aktar",
+   "tipo": "reino",
+   "aliases": [
+    "Império",
+    "império Aktar"
+   ],
+   "resumo": "Império que domina várias cidades-estado birsas, cobrando pesadas multas de suas guildas e compra gladiadores em Ol. Tem marinha fraca e realiza jogos em arenas. Impõe terror às tribos do deserto do norte, onde sua presença é forte.",
+   "campos": {
+    "Governante": "O Imperador"
+   },
+   "paginas": [
+    135,
+    145,
+    146
+   ]
+  },
+  {
+   "nome": "Bursi",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade com sacerdotes entre os birsos (Ptolomir, Junaid) e uma das mais cultuadas entre os povos do deserto.",
+   "campos": {},
+   "paginas": [
+    134,
+    137,
+    152
+   ]
+  },
+  {
+   "nome": "Birso",
+   "tipo": "povo",
+   "aliases": [
+    "Birsos",
+    "birsos",
+    "birsa"
+   ],
+   "resumo": "Povo das cidades-estado birsas, ligado por guildas comerciais e dominado em parte pelo Império Aktar; venera sobretudo Trina.",
+   "campos": {},
+   "paginas": [
+    135,
+    137
+   ]
+  },
+  {
+   "nome": "Dictíneo",
+   "tipo": "povo",
+   "aliases": [
+    "Dictíneos",
+    "díctineo",
+    "díctineos",
+    "dictineo"
+   ],
+   "resumo": "Povo das cidades-estado dictíneas, aliado há séculos das tribos do deserto do norte.",
+   "campos": {},
+   "paginas": [
+    145,
+    146
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Esmir",
+   "para": "Birso",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Guilda de Esmir",
+   "para": "Esmir",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda de Esmir",
+   "para": "Guilda de Tapso",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Guilda de Esmir",
+   "para": "Guilda de Uliça",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Guilda de Uliça",
+   "para": "Uliça",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda de Tapso",
+   "para": "Tapso",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Esmir",
+   "para": "Hazor",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Acam",
+   "para": "Esmir",
+   "tipo": "governa"
+  },
+  {
+   "de": "Pormilos",
+   "para": "Esmir",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Pormilos",
+   "para": "Acam",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Besculio",
+   "para": "Pormilos",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Besculio",
+   "para": "Esmir",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Gati",
+   "para": "Ilha Paz",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Gati",
+   "para": "Birso",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Círculo Hermético Arcondi",
+   "para": "Gati",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Reis Feiticeiros Arcondi",
+   "para": "Círculo Hermético Arcondi",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Templo de Gati",
+   "para": "Gati",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Centro de Ensino de Magia de Gati",
+   "para": "Gati",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Macinio",
+   "para": "Gati",
+   "tipo": "governa"
+  },
+  {
+   "de": "Brisnus",
+   "para": "Gati",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Brisnus",
+   "para": "Templo de Gati",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Brisnus",
+   "para": "Marcus",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Rodreni",
+   "para": "Brisnus",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Rodreni",
+   "para": "Trial",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Marcus",
+   "para": "Centro de Ensino de Magia de Gati",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Petroniu",
+   "para": "Guilda de Gati",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Petroniu",
+   "para": "Gati",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Livius",
+   "para": "Gati",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Guilda de Gati",
+   "para": "Gati",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Gati",
+   "para": "Kamaris",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Kamaris",
+   "para": "Dictíneo",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ol",
+   "para": "Birso",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Mercado de Produtos de Ol",
+   "para": "Ol",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mercado de Ozair",
+   "para": "Ol",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mercado de Boatos, Conspirações, Assassinatos e Traições",
+   "para": "Ol",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Império Aktar",
+   "para": "Mercado de Ozair",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Marcenio",
+   "para": "Ol",
+   "tipo": "governa"
+  },
+  {
+   "de": "Marcilio",
+   "para": "Guilda de Ol",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Marcilio",
+   "para": "Ol",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lasgura",
+   "para": "Ol",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ptolomir",
+   "para": "Bursi",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ptolomir",
+   "para": "Ol",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ptolomir",
+   "para": "Mercadores da Liberdade",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Hinsis",
+   "para": "Ol",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Guilda de Ol",
+   "para": "Ol",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Mercadores da Liberdade",
+   "para": "Ol",
+   "tipo": "sede_em"
+  }
+ ]
+}

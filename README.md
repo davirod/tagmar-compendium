@@ -1,0 +1,73 @@
+# Compendium de Tagmar
+
+Um compêndio do RPG [Tagmar](https://tagmar.com.br) que responde a jogadores e mestres com
+respostas estruturadas e com fonte.
+
+- **Jogador** pergunta "o que é um orco?" e recebe origem, características, pontos fortes e
+  fracos, onde é encontrado e relações, citando livro e página.
+- **Mestre** descreve a aventura que quer ambientar e recebe região, cidades próximas,
+  características, criaturas da área, NPCs e ganchos.
+
+Por baixo há um **grafo de conhecimento** extraído dos livros oficiais (verbetes e as ligações
+entre eles) e um **agente de IA** que percorre esse grafo e o texto dos livros antes de responder.
+
+## Como funciona
+
+```
+tagmar.com.br ──► PDFs ──► texto por página ──► trechos + índice de busca ─┐
+                                   │                                      ├─► site estático
+                                   └──► extração ──► grafo (verbetes+ligações) ┘      │
+                                                                                      ▼
+                                                        agente (OpenRouter) com ferramentas:
+                                                        buscar_verbetes · abrir_verbete
+                                                        buscar_trechos · ler_paginas
+```
+
+O site é 100% estático (GitHub Pages). A IA roda no navegador de quem usa, com a conta
+[OpenRouter](https://openrouter.ai) da própria pessoa (login ou chave colada, guardada só no
+navegador). Explorar os verbetes e o grafo funciona sem conta.
+
+## Estrutura
+
+| pasta | conteúdo |
+|---|---|
+| `site/` | o site publicado (HTML, CSS, JS e os dados em `site/data/`) |
+| `pipeline/` | scripts que baixam os livros e geram os dados |
+| `fontes/catalogo.json` | catálogo dos downloads oficiais |
+| `fontes/txt/` | texto dos livros, página a página |
+| `grafo/partes/` | extrações do grafo, uma por livro ou fatia de livro |
+
+Os PDFs ficam fora do repositório (`fontes/pdf/`, ignorado pelo git); o script os baixa de novo.
+
+## Rodando localmente
+
+Requisitos: Node 20+, Python 3.10+ e `pdftotext` (poppler; já vem com o Git for Windows).
+
+```bash
+npm install
+npm run servir          # http://localhost:4173
+```
+
+## Atualizando a base
+
+```bash
+npm run catalogar       # lê a página de downloads do site oficial
+npm run baixar          # baixa o que falta para fontes/pdf/
+npm run texto           # PDF -> fontes/txt/
+npm run dados           # trechos + índice + grafo -> site/data/
+```
+
+Para incluir um livro novo no grafo, extraia os verbetes dele seguindo
+[`pipeline/EXTRACAO.md`](pipeline/EXTRACAO.md), grave em `grafo/partes/` e rode `npm run grafo`.
+
+## Créditos e licença
+
+Tagmar é uma obra aberta do [Projeto Tagmar](https://tagmar.com.br). O conteúdo de jogo deste
+repositório vem dos livros oficiais, adaptados de "Tagmar – RPG de Aventura Medieval" © 1991 de
+Marcelo Rodrigues, Ygor Moraes Esteves da Silva, Julio Augusto Cezar Junior e Leonardo Nahoum
+Pache de Faria, e de seus muitos autores e colaboradores, creditados em cada livro.
+
+Conteúdo e código são distribuídos sob
+[Creative Commons Atribuição-NãoComercial-CompartilhaIgual 3.0 Brasil](https://creativecommons.org/licenses/by-nc-sa/3.0/br/),
+a mesma licença dos livros. Projeto de fã, sem fins lucrativos, não oficial e sem afiliação com o
+Projeto Tagmar.

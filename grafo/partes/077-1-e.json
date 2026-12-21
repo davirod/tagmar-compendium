@@ -1,0 +1,236 @@
+{
+  "livro": "077",
+  "paginas": [43, 54],
+  "entidades": [
+    {
+      "nome": "Ações Furtivas",
+      "tipo": "regra",
+      "aliases": ["Ação Furtiva"],
+      "resumo": "Habilidade de usar silêncio, camuflagem e sombras para passar despercebido, esconder-se ou deslocar-se sem vestígios, em movimento ou parado. É muito prejudicada por armaduras médias ou pesadas, muito peso ou equipamento barulhento.",
+      "campos": {
+        "Grupo": "Subterfúgio",
+        "Atributo base": "Agilidade",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Armadura",
+        "Como funciona": "Para ficar oculto de quem procura ativamente, faz-se Teste Resistido de Ações Furtivas (FD) contra Usar os Sentidos (FA) do procurador; imóvel ou escondendo objeto, empate já favorece o furtivo. Contra ameaça passiva, o Mestre fixa o Nível de Dificuldade pelo local; em testes resistidos aplica-se um modificador na FD.",
+        "Valores": "Rotineiro: mata muito fechada, interiores cheios de meandros, escuridão completa (+10 na FD). Fácil: mata fechada, becos, casas grandes, luz de lua cheia (+5). Médio: vegetação na cintura, ruas vazias, cavernas, crepúsculo (0). Difícil: desertos, salões, luz do sol (-5). Muito Difícil: sala com mobília pequena, jardim (-10). Absurdo: esconder-se na sombra ou nas costas de quem procura (-15). Impossível: sala vazia ou campo gramado sem árvores."
+      },
+      "paginas": [43, 44]
+    },
+    {
+      "nome": "Acrobacias",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade de executar movimentos corporais complexos e precisos: cambalhotas, equilíbrio, movimento durante queda, escorregar em corrimão, contorcer-se. Atenua os efeitos de quedas. Armadura e carga dão penalidade, mas o Mestre pode permitir tentativas sem penalidade para manter-se em pé em solo firme.",
+      "campos": {
+        "Grupo": "Manobra",
+        "Atributo base": "Agilidade",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Carga e Armadura",
+        "Valores": "Rotineiro: pequenos movimentos, equilibrismo ideal. Fácil: saltos e cambalhotas complexas em condições ideais. Médio: acrobacias simples em área afetada pelo clima. Difícil: acrobacias simples em combate ou complexas com clima, equilíbrio em arame sob ventania. Muito Difícil: acrobacias complexas em combate. Absurdo: obter benefício prático extra (desnortear o adversário, reconhecimento do público). Impossível: acumulação de fatores externos."
+      },
+      "paginas": [44, 45]
+    },
+    {
+      "nome": "Agricultura",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Conhecimento, técnica e prática de administração do meio rural. Praticamente toda a população de Tagmar é alimentada pelos camponeses, que oram a Sevides, Quiris e Liris; os sacerdotes dessa tríade são os grandes mestres da Habilidade.",
+      "campos": {
+        "Grupo": "Profissional",
+        "Atributo base": "Intelecto",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Serve para avaliar culturas e pragas, operar mecanismos rurais (moinho), prever clima por algumas dezenas de horas em ambiente aberto, avaliar fertilidade do solo e fontes de água, aplicar adubos e estimar o melhor momento de cultivo (plantação 1/3 melhor que a média).",
+        "Valores": "Rotineiro: reconhecer culturas. Fácil: prever o clima com 10 h de antecedência; identificar fontes de água. Médio: melhor momento de cultivo; operar sistema rural complexo. Difícil: detectar pragas sobrenaturais. Muito Difícil: prever clima com 48 h; diferenciar fontes contaminadas. Impossível: fazer planta crescer mais rápido; prever clima em ambiente fechado."
+      },
+      "paginas": [45]
+    },
+    {
+      "nome": "Aplicar Esforço",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade ativa de usar a musculatura para potencializar esforços: levantar peso, empurrar, torcer ou quebrar objetos, arrombar portas, saltar. Substitui o teste de arma ao danificar objetos com força bruta. Testada uma vez por tarefa, sem novas tentativas até a situação mudar. Seu uso não é discreto: testes para perceber quem a usa têm no mínimo 1 Nível de Dificuldade a menos.",
+      "campos": {
+        "Grupo": "Manobra",
+        "Atributo base": "Força",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Carga",
+        "Como funciona": "As distâncias de salto adicionais supõem corrida de ao menos 3 m; sem corrida, metade. Com apoio (vara, corda), soma-se metade do comprimento do apoio.",
+        "Valores": "Rotineiro: +0,5 m no salto horizontal. Fácil: +1 m horizontal e +15 cm vertical; +1 rodada prendendo a respiração. Médio: +2 m / +0,5 m; +2 rodadas; destruir objetos de madeira. Difícil: +3 m ou +1 m vertical; +3 rodadas; deformar metal. Muito Difícil: +4 m ou +1,5 m; +4 rodadas; arruinar pedra intacta. Absurdo: +4 m e +1,5 m; estrago improvável. Impossível: forçar energia; destruir objetos muito grandes."
+      },
+      "paginas": [46]
+    },
+    {
+      "nome": "Arte",
+      "tipo": "regra",
+      "aliases": ["Artes", "Arte (Música)", "Arte (Artes Visuais)", "Arte (Desenho)", "Arte (Literatura)"],
+      "resumo": "Habilidade ampla de expressão artística dividida em áreas de atuação adquiridas separadamente: Artes Visuais, Desenho, Literatura e Música. Todos os ramos são restritos à maior parte da população (ensinados a partir do grande comerciante), exceto Música, que qualquer um pode conhecer. Não pode ser testada sem nível.",
+      "campos": {
+        "Grupo": "Influência",
+        "Atributo base": "Carisma",
+        "Teste sem nível": "Parcial (não)",
+        "Restrita": "Parcial",
+        "Penalidades": "Nenhuma",
+        "Áreas de atuação": "Artes Visuais (Carisma): pintura, estátuas, reconhecer tintas, autor e materiais de obras; cria óleos e tintas. Desenho (Percepção): desenhar em papel ou pergaminho roupas, mapas, retratos, símbolos; combina com Trabalhos Manuais, Trabalho em Metal, Engenharia, Carpintaria ou Navegação para ofícios. Literatura (Carisma): compor textos, poesia, roteiros; mensagem subliminar de longo prazo; só em idioma que saiba escrever. Música (Carisma): dançar, cantar e tocar ao menos um tipo de instrumento (cordas, teclados, sopro, percussão) com maestria, aprender outro em poucas semanas; reconhecer e afinar instrumentos; arranjos.",
+        "Valores": "Rotineiro: modalidades simples (tintas comuns, desenhar o símbolo de qualquer um dos treze deuses, dançar músicas de salão). Fácil: moldar argila humanoide; poesia mediana; músicas folclóricas. Médio: ato simples inédito; mapa de região explorada; compor música simples. Difícil: retrato falado reconhecível; romance que mude parcialmente opiniões. Muito Difícil: grande pintura; mapa por relatos. Absurdo: obra-prima que inspira gerações."
+      },
+      "paginas": [47, 48]
+    },
+    {
+      "nome": "Carpintaria",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Permite reparar, manufaturar, conservar e melhorar objetos de madeira, de tábuas a embarcações, e reconhecer a origem de sua degradação. Exige ferramentas adequadas (estojo de carpintaria).",
+      "campos": {
+        "Grupo": "Profissional",
+        "Atributo base": "Agilidade",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Fabricar: o Mestre define o tempo e rola em segredo; sucesso = objeto pronto; fracasso = pronto mas com defeito inutilizável; Falha = utilizável mas quebra sob grande tensão (detectar exige teste Muito Difícil de outro personagem). Reparo: gasta 1/4 do custo em matéria-prima; fracasso mantém dano e permite nova tentativa com mais 1/4; Falha destrói; mínimo 1 hora. Melhorar: como reparo, mas Difícil (Muito Difícil para objetos delicados como flechas); sucesso dá mais resistência, velocidade ou alcance; Absurdo = obra-prima.",
+        "Valores": "Rotineiro: pequenos consertos. Fácil: fabricar cajados, setas ou lanças com instalações. Médio: reparos simples com ferramentas portáteis; construir um bote. Difícil: reparos complexos portáteis. Muito Difícil: construir um barco grande. Absurdo: obra-prima. Impossível: sem material, espaço ou tempo."
+      },
+      "paginas": [48, 49]
+    },
+    {
+      "nome": "Códigos",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade de decifrar e criar mensagens secretas, usada por sociedades secretas, exércitos e estudiosos. Quem não a possui, mesmo com a chave, leva o dobro do tempo para transcrever. Um personagem conhece tantas chaves quantas forem seu Total em Códigos.",
+      "campos": {
+        "Grupo": "Subterfúgio",
+        "Atributo base": "Intelecto",
+        "Teste sem nível": "Não",
+        "Restrita": "Sim",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Decifrar exige no mínimo 2 horas por página codificada antes do teste. Criar leva o mesmo tempo que decifrar; transcrever para código conhecido leva metade. Aperfeiçoar ou simplificar uma chave leva 1/4 do tempo de criar e é 1 nível mais difícil que construí-la (simples→complexa Difícil; complexa→simples Fácil). Falha: decifração errada, ou mensagem errada que só se conserta como Médio.",
+        "Valores": "Rotineiro: transcrever com chave conhecida. Fácil: chave simples. Médio: moderada. Difícil: complexa. Muito Difícil: extremamente complexa. Absurdo: na metade do tempo. Impossível: criptografia desconhecida."
+      },
+      "paginas": [49, 50]
+    },
+    {
+      "nome": "Corrida",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Técnicas para correr mais rápido ou por mais tempo com treinamento intensivo. O bônus do resultado soma-se à Velocidade Base em corridas curtas ou ao número de rodadas de corrida de fundo. Uma Falha causa contusão: perde metade da VB e impede corrida curta até tratamento (Rotineiro em Medicina ou 2 h de descanso).",
+      "campos": {
+        "Grupo": "Manobra",
+        "Atributo base": "Físico",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Carga",
+        "Valores": "Rotineiro: sem benefícios. Fácil: +6 VB (curta) ou +4 rodadas (fundo). Médio: +12 / +8. Difícil: +18 / +12. Muito Difícil: +24 / +16. Absurdo: +24 VB e +1 rodada na curta; +16 rodadas e +6 VB final na de fundo."
+      },
+      "paginas": [50]
+    },
+    {
+      "nome": "Destravar Fechaduras",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Permite abrir e fechar qualquer fechadura, tranca ou cadeado acessível e em condições normais (não derretida nem magicamente selada). Habilidade restrita, tipicamente de ladrões, que precisa de um mestre. Se houver armadilha acoplada não desarmada, o uso a dispara.",
+      "campos": {
+        "Grupo": "Subterfúgio",
+        "Atributo base": "Agilidade",
+        "Teste sem nível": "Não",
+        "Restrita": "Sim",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Descobrir o tipo de tranca é Rotineiro e leva 1 rodada. Tempo por tentativa: enfraquecida 1 rodada, comum 3, boa 5, segura 7, complexa 9. Pode-se ganhar tempo aumentando 1 nível por rodada economizada (mínimo 1). Até 5 trancas simples podem valer por uma mais difícil. Travar de novo leva metade do tempo com 1 nível a menos; em fracasso a fechadura vira 1 grau mais simples. Falha emperra: nova tentativa só após 1 hora. Sem equipamento adequado (gazuas), +1 nível.",
+        "Valores": "Rotineiro: enfraquecida. Fácil: comum. Médio: boa. Difícil: segura. Muito Difícil: complexa. Absurdo: na metade do tempo. Impossível: sem condições de funcionamento ou sem acesso."
+      },
+      "paginas": [51]
+    },
+    {
+      "nome": "Empatia",
+      "tipo": "regra",
+      "aliases": ["Sedução"],
+      "resumo": "Capacidade de reconhecer sentimentos alheios, supor intenções, sugerir sentimentos e controlar a própria linguagem corporal; também percebe mentiras (indica só se há mentira, nunca força a verdade) e permite seduzir. Comum a artistas, sacerdotes e espiões, e frequentemente testada contra Persuasão, Extrair Informação ou Enganação.",
+      "campos": {
+        "Grupo": "Influência",
+        "Atributo base": "Carisma",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Em teste resistido, diferença entre níveis obtidos: 0 = Rotineiro, 1 = Fácil, 2 = Médio, 3 = Difícil, 4 = Muito Difícil, 5 ou mais = Absurdo. Sedução bem-sucedida: testes com Carisma contra o seduzido têm 1 Nível de Dificuldade a menos.",
+        "Valores": "Rotineiro: perceber o humor numa conversa rápida; seduzir pessoa apaixonada. Fácil: transmitir sentimentos discretamente; seduzir quem o admira. Médio: perceber mentira em pessoa pouco conhecida; seduzir quem já simpatiza. Difícil: reconhecer traumas inconscientes; seduzir quem mal o conhece. Muito Difícil: perceber mentiras elaboradas; seduzir quem não gosta. Absurdo: distinguir verdades de exageros; seduzir quem o despreza. Impossível: descobrir verdade com quem não a conhece; ler golens ou mortos-vivos; seduzir um inimigo."
+      },
+      "paginas": [52]
+    },
+    {
+      "nome": "Enganação",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Conjunto de técnicas para ludibriar outros: disfarçar-se, mentir, imitar vozes e animais, falsificar objetos ou textos. Conhecida por espiões, assassinos, artistas, falsificadores e trambiqueiros. Para falsificar objeto é preciso saber construí-lo; para texto, saber ler o idioma (senão 2 níveis de penalidade).",
+      "campos": {
+        "Grupo": "Subterfúgio",
+        "Atributo base": "Percepção",
+        "Teste sem nível": "Não",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "O Mestre decide se a tentativa é possível. Preparo: assinatura simples 30 min, selo real meses; disfarce elaborado 10 min; imitar voz ou trejeitos exige observar 5 min. Sem kit de disfarces, +2 níveis ou impossível se de outro sexo ou raça.",
+        "Valores": "Rotineiro: passar-se por mais velho/novo; imitar gatos, cães, cavalos. Fácil: disfarce incluindo voz; imitar pássaros ou serpentes; assinatura sem exame. Médio: disfarçar-se de indivíduo qualquer de outra raça jogável ou sexo; falsificar carta ou pintura comum. Difícil: indivíduo específico da mesma raça e sexo, ou raça selvagem como orco; falsificar carta com assinatura. Muito Difícil: indivíduo específico de outra raça ou sexo; selo de baixa ou alta nobreza. Absurdo: disfarçar-se de indivíduo fora do convívio entre conhecidos dele. Impossível: pequenino de ogro enganando orcos."
+      },
+      "paginas": [53, 54]
+    },
+    {
+      "nome": "Engenharia",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Permite projetar edifícios, muralhas e máquinas de guerra, ou achar falhas em projetos alheios. Construir exige muito dinheiro e tempo. Habilidade restrita que exige tutor, encontrado em colégios de magia, confrarias, academias militares e círculos do alto comércio.",
+      "campos": {
+        "Grupo": "Profissional",
+        "Atributo base": "Intelecto",
+        "Teste sem nível": "Não",
+        "Restrita": "Sim",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Mestre e jogador definem tempo e dificuldade; o personagem esboça o projeto (só ele o entende, salvo com Arte (Desenho)); o Mestre rola em segredo na metade do tempo previsto. Fracasso: obra atrasa e custa mais. Falha: acidente catastrófico, perda de metade do material, possíveis mortes e reinício do tempo.",
+        "Valores": "Rotineiro: edificação em terreno ideal; aríete. Fácil: solo desfavorável; ponte de 5–10 m; torre de cerco. Médio: ponte de 10–40 m; catapulta de até 120 m. Difícil: ponte de 40–100 m; catapulta grande até 250 m. Muito Difícil: ponte acima de 100 m; castelo; catapulta de 400 m. Absurdo: tempo e custo 2/3 do previsto."
+      },
+      "paginas": [54]
+    }
+  ],
+  "relacoes": [
+    { "de": "Ações Furtivas", "para": "Grupo Subterfúgio", "tipo": "tipo_de" },
+    { "de": "Acrobacias", "para": "Grupo Manobra", "tipo": "tipo_de" },
+    { "de": "Agricultura", "para": "Grupo Profissional", "tipo": "tipo_de" },
+    { "de": "Aplicar Esforço", "para": "Grupo Manobra", "tipo": "tipo_de" },
+    { "de": "Arte", "para": "Grupo Influência", "tipo": "tipo_de" },
+    { "de": "Carpintaria", "para": "Grupo Profissional", "tipo": "tipo_de" },
+    { "de": "Códigos", "para": "Grupo Subterfúgio", "tipo": "tipo_de" },
+    { "de": "Corrida", "para": "Grupo Manobra", "tipo": "tipo_de" },
+    { "de": "Destravar Fechaduras", "para": "Grupo Subterfúgio", "tipo": "tipo_de" },
+    { "de": "Empatia", "para": "Grupo Influência", "tipo": "tipo_de" },
+    { "de": "Enganação", "para": "Grupo Subterfúgio", "tipo": "tipo_de" },
+    { "de": "Engenharia", "para": "Grupo Profissional", "tipo": "tipo_de" },
+    { "de": "Ações Furtivas", "para": "Agilidade", "tipo": "relacionado_a" },
+    { "de": "Acrobacias", "para": "Agilidade", "tipo": "relacionado_a" },
+    { "de": "Agricultura", "para": "Intelecto", "tipo": "relacionado_a" },
+    { "de": "Aplicar Esforço", "para": "Força", "tipo": "relacionado_a" },
+    { "de": "Arte", "para": "Carisma", "tipo": "relacionado_a" },
+    { "de": "Carpintaria", "para": "Agilidade", "tipo": "relacionado_a" },
+    { "de": "Códigos", "para": "Intelecto", "tipo": "relacionado_a" },
+    { "de": "Corrida", "para": "Físico", "tipo": "relacionado_a" },
+    { "de": "Corrida", "para": "Velocidade Base", "tipo": "relacionado_a" },
+    { "de": "Destravar Fechaduras", "para": "Agilidade", "tipo": "relacionado_a" },
+    { "de": "Empatia", "para": "Carisma", "tipo": "relacionado_a" },
+    { "de": "Enganação", "para": "Percepção", "tipo": "relacionado_a" },
+    { "de": "Engenharia", "para": "Intelecto", "tipo": "relacionado_a" },
+    { "de": "Ações Furtivas", "para": "Usar os Sentidos", "tipo": "relacionado_a" },
+    { "de": "Ações Furtivas", "para": "Teste de Resistência", "tipo": "usa" },
+    { "de": "Empatia", "para": "Persuasão", "tipo": "relacionado_a" },
+    { "de": "Empatia", "para": "Extrair Informação", "tipo": "relacionado_a" },
+    { "de": "Empatia", "para": "Enganação", "tipo": "relacionado_a" },
+    { "de": "Engenharia", "para": "Arte", "tipo": "relacionado_a" },
+    { "de": "Carpintaria", "para": "Arte", "tipo": "relacionado_a" },
+    { "de": "Agricultura", "para": "Sevides", "tipo": "relacionado_a" },
+    { "de": "Agricultura", "para": "Quiris", "tipo": "relacionado_a" },
+    { "de": "Agricultura", "para": "Liris", "tipo": "relacionado_a" },
+    { "de": "Bardo", "para": "Arte", "tipo": "usa" },
+    { "de": "Pequenino", "para": "Ações Furtivas", "tipo": "relacionado_a" },
+    { "de": "Pequenino", "para": "Acrobacias", "tipo": "relacionado_a" }
+  ]
+}

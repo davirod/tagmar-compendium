@@ -1,0 +1,347 @@
+{
+ "livro": "023",
+ "paginas": [
+  139,
+  144
+ ],
+ "entidades": [
+  {
+   "nome": "Epílogo (Livro dos Objetos Mágicos)",
+   "tipo": "obra",
+   "resumo": "Conto de encerramento do livro, narrado em primeira pessoa por Kerdal, paladino de Crizagom, após uma emboscada em que perdeu parte de seus 100 homens saídos de Fétor. Envolve um baú com um amuleto mágico levado ao rei de Chats e o Amuleto de Selimom que salva a vida do narrador.",
+   "campos": {
+    "Onde se passa": "Região entre Fétor, Povariana e Chats",
+    "Sinopse": "Kerdal manda o jovem Primio liderar os feridos até Povariana, persegue o traidor Dalmo, é trespassado por uma espada mas sobrevive graças ao Amuleto de Selimom dado por Morfans, mata Dalmo, prende os soldados e depois entrega o baú com o amuleto de Portis ao rei em Chats.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    139,
+    140,
+    141,
+    142,
+    143
+   ]
+  },
+  {
+   "nome": "Kerdal",
+   "tipo": "personagem",
+   "resumo": "Paladino da Ordem de Crizagom e narrador do epílogo; sobrevive a uma espadada por causa do Amuleto de Selimom.",
+   "campos": {
+    "Profissão": "Paladino de Crizagom",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    139,
+    141,
+    142
+   ]
+  },
+  {
+   "nome": "Morfans",
+   "tipo": "personagem",
+   "resumo": "Guia ferido de Kerdal que lhe empresta o Amuleto de Selimom.",
+   "campos": {
+    "Profissão": "Guia",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    139,
+    141,
+    143
+   ]
+  },
+  {
+   "nome": "Primio",
+   "tipo": "personagem",
+   "resumo": "Rapaz de dezoito anos, nascido em Azanti, a quem Kerdal confia a liderança dos feridos; é nomeado imediato.",
+   "campos": {
+    "Cargo": "Imediato",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    139,
+    141,
+    143
+   ]
+  },
+  {
+   "nome": "Dalmo",
+   "tipo": "personagem",
+   "resumo": "Soldado traidor sob o comando de Kerdal, morto por ele.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    140,
+    141,
+    142
+   ]
+  },
+  {
+   "nome": "Amuleto de Selimom",
+   "tipo": "item",
+   "resumo": "Amuleto mágico dado a Morfans por uma mulher; salva a vida de quem o usa uma vez e deve então ser passado a outra pessoa digna.",
+   "campos": {
+    "Tipo": "Amuleto",
+    "Poderes": "Salva a vida do portador numa ocasião (a ferida mortal se fecha)",
+    "Requisitos": "Depois de usado, deve ser entregue a outra pessoa digna de ser salva",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    141,
+    143,
+    144
+   ]
+  },
+  {
+   "nome": "Amuleto de Portis",
+   "tipo": "item",
+   "resumo": "Amuleto redondo com inscrições e imagem de um nariz torto sobre um olho aguçado, feito por magos de Portis, capaz de encontrar a Pedra Negra.",
+   "campos": {
+    "Tipo": "Amuleto",
+    "Poderes": "Seria capaz de encontrar a Pedra Negra",
+    "Onde está": "Entregue ao rei em Chats, num baú",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    143
+   ]
+  },
+  {
+   "nome": "Pedra Negra",
+   "tipo": "item",
+   "resumo": "Um dos artefatos mágicos mais poderosos do mundo conhecido, que o Amuleto de Portis poderia encontrar.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    143
+   ]
+  },
+  {
+   "nome": "Azanti",
+   "tipo": "reino",
+   "resumo": "Reino fundado por Aza, de cuja capital Zanta Primio é natural.",
+   "campos": {
+    "Capital": "Zanta",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    139
+   ]
+  },
+  {
+   "nome": "Aza",
+   "tipo": "personagem",
+   "resumo": "Grande guerreiro e seguidor de Crizagom que fundou Zanta, a capital de Azanti.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    139
+   ]
+  },
+  {
+   "nome": "Zanta",
+   "tipo": "cidade",
+   "resumo": "Capital de Azanti, fundada por Aza.",
+   "campos": {
+    "Reino": "Azanti",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    139
+   ]
+  },
+  {
+   "nome": "Fétor",
+   "tipo": "cidade",
+   "resumo": "Cidade de onde Kerdal partiu com 100 homens.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    139
+   ]
+  },
+  {
+   "nome": "Povariana",
+   "tipo": "cidade",
+   "resumo": "Cidade onde os feridos e Primio esperam Kerdal.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    139,
+    143
+   ]
+  },
+  {
+   "nome": "Chats",
+   "tipo": "cidade",
+   "resumo": "Cidade em alvoroço de guerreiros, sacerdotes e nobres, com um castelo onde o rei recebe o baú.",
+   "aliases": [
+    "Castelo de Chats"
+   ],
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    144
+   ]
+  },
+  {
+   "nome": "Ordem de Crizagom",
+   "tipo": "organizacao",
+   "resumo": "Ordem cujas leis julgam os prisioneiros de Kerdal e à qual ele pertence como paladino.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    142
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Kerdal",
+   "para": "Epílogo (Livro dos Objetos Mágicos)",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Morfans",
+   "para": "Epílogo (Livro dos Objetos Mágicos)",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Primio",
+   "para": "Epílogo (Livro dos Objetos Mágicos)",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Dalmo",
+   "para": "Epílogo (Livro dos Objetos Mágicos)",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Amuleto de Selimom",
+   "para": "Epílogo (Livro dos Objetos Mágicos)",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Amuleto de Portis",
+   "para": "Epílogo (Livro dos Objetos Mágicos)",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Epílogo (Livro dos Objetos Mágicos)",
+   "para": "Chats",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Epílogo (Livro dos Objetos Mágicos)",
+   "para": "Povariana",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Ordem de Crizagom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Primio",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Aza",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Primio",
+   "para": "Azanti",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Aza",
+   "para": "Zanta",
+   "tipo": "criou"
+  },
+  {
+   "de": "Zanta",
+   "para": "Azanti",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Zanta",
+   "para": "Azanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dalmo",
+   "para": "Kerdal",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Morfans",
+   "para": "Kerdal",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Primio",
+   "para": "Kerdal",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Morfans",
+   "para": "Kerdal",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Fétor",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Amuleto de Selimom",
+   "para": "Selimom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Amuleto de Selimom",
+   "para": "Morfans",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Amuleto de Selimom",
+   "para": "Kerdal",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Amuleto de Portis",
+   "para": "Portis",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Amuleto de Portis",
+   "para": "Pedra Negra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Amuleto de Portis",
+   "para": "Chats",
+   "tipo": "fica_em"
+  }
+ ]
+}

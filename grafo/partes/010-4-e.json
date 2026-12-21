@@ -1,0 +1,763 @@
+{
+ "livro": "010",
+ "paginas": [
+  215,
+  222
+ ],
+ "entidades": [
+  {
+   "nome": "Iilim",
+   "tipo": "povo",
+   "aliases": [
+    "Iilins",
+    "Iilin",
+    "nação iilin"
+   ],
+   "resumo": "Sanguinária nação bárbara dos altos Montes a nordeste das Terras Selvagens, fundada por Iiurnis a partir de uma dissidência volin expulsa de Eredra. Principal inimiga dos volins e a maior nação bárbara residente na região. Guerreiros de cabelos desgrenhados, tatuagens e cicatrizes, mantos de peles de grandes predadores. Seguem principalmente Crezir e aliam-se a orcos, trolls, ogros e gigantes.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Altos Montes a nordeste das Terras Selvagens; capital Iiurna",
+    "Cores": "Vermelho, laranja e amarelo-ouro",
+    "Armas": "Machados e maças pesadas",
+    "Religião": "Crezir",
+    "Inimigos": [
+     "Volin"
+    ],
+    "Aliados": [
+     "Orco",
+     "Troll",
+     "Ogro",
+     "Gigante"
+    ]
+   },
+   "paginas": [
+    215
+   ]
+  },
+  {
+   "nome": "Nieru",
+   "tipo": "povo",
+   "aliases": [
+    "Nierus",
+    "tribo dos Nierus"
+   ],
+   "resumo": "Nação bárbara pequena que há cerca de cinco anos recebeu uma nação inteira de orcos (os Ortoor) como membros, tornando-se forte e temida sob o comando de Valgule, o Sinistro. Os melhores rastreadores e caçadores das Terras Selvagens, lutam com armas envenenadas, fazem muito vinho (do chiim) e vivem em região de caça e castanheiras abundantes. Cada família recebe uma pepita de ouro por mês de Valgule, de origem desconhecida.",
+   "campos": {
+    "Raça": "Humano e orco",
+    "Capital": "Batel'mor",
+    "Governante": "Valgule, o Sinistro",
+    "Cores": "Azul turquesa e verde",
+    "Religião": "Principalmente Crisagom",
+    "Economia": "Vinho, castanhas, caça; ouro de Valgule",
+    "Rumores": "Valgule teria achado um veio de ouro; ninguém conseguiu desvendar o segredo dos rastreadores nierus."
+   },
+   "paginas": [
+    216
+   ]
+  },
+  {
+   "nome": "Ortoor",
+   "tipo": "povo",
+   "aliases": [
+    "Ortoor Maerquir (nação)",
+    "orcos Ortoor",
+    "nação de orcos Ortoor"
+   ],
+   "resumo": "Nação de orcos ao sul do rio Lágrima, destemidos, de poder militar bem organizado, mais cultos que os orcos do norte; mais peludos, robustos e barbados. Os machos são canibais e as fêmeas pouco vistas. Têm lugar garantido nos conselhos de guerra bárbaros e comerciam apenas com os nasinquis. Aliaram-se aos nierus. Podem ser os mesmos orcos que combatem os Lazúlis nas Geleiras.",
+   "campos": {
+    "Raça": "Orco",
+    "Onde vive": "Ortoor Maerquir, ao sul do rio Lágrima",
+    "Cores": "Verde e preto",
+    "Armas": "Machados médios e de arremesso, grandes escudos redondos, lanças",
+    "Rumores": "Lenda diz que seriam antigo clã bárbaro amaldiçoado por invadir fortaleza de grandes magos; podem invadir as Terras Selvagens, começando pelos zumis."
+   },
+   "paginas": [
+    217,
+    218
+   ]
+  },
+  {
+   "nome": "Ortoor Maerquir",
+   "tipo": "local",
+   "aliases": [
+    "Ortoor Maequir"
+   ],
+   "resumo": "Território e cidadela gigante dos orcos Ortoor, construída nas encostas de um canyon formado pelo rio Lágrima. Teria sido construída por uma raça de gigantes extinta, ou no local do castelo do Grande Rei Vermelho das lendas dos nômades das Geleiras. Sua extensão real, possivelmente até as Geleiras, é incerta.",
+   "campos": {
+    "Onde fica": "Sul do rio Lágrima",
+    "Perigos": "Orcos Ortoor organizados e numerosos"
+   },
+   "paginas": [
+    217,
+    218
+   ]
+  },
+  {
+   "nome": "Zumi",
+   "tipo": "povo",
+   "aliases": [
+    "Zumis",
+    "nação zumi"
+   ],
+   "resumo": "Nação da região mais fértil das Terras Selvagens, ao norte do rio Lágrima. Governo matriarcal por uma velha sacerdotisa de Blator; mulheres lutam e lideram como os homens. Têm escravos mais bem tratados que os nasinquis, aceitam magia (só feminina) e recebem aprendizes da Escola Naturalista. Maiores criadores de cavalos da região, com cavaleiros e amazonas. Capital: Elbrat. Possíveis alvos de invasão dos orcos Ortoor.",
+   "campos": {
+    "Raça": "Humano",
+    "Capital": "Elbrat",
+    "Governo": "Matriarcado; velha sacerdotisa de Blator",
+    "Cores": "Amarelo-ouro, vermelho e preto",
+    "Armas": "Espada de mão e meia, lanças montadas",
+    "Religião": "Blator",
+    "Economia": "Criação de cavalos, escravos domésticos"
+   },
+   "paginas": [
+    216,
+    217
+   ]
+  },
+  {
+   "nome": "Nasinqui",
+   "tipo": "povo",
+   "aliases": [
+    "Nasinquis",
+    "Narsinque",
+    "narsinquis"
+   ],
+   "resumo": "Nação bárbara mais rica do extremo oeste, comerciantes e escravagistas que valorizam conquista, dinheiro e destruição, negociando com todos, inclusive elfos sombrios. Caçadores de recompensas e escravos são oficiais. Têm rixa séria com os Rúbeos, com ataques de lado a lado. Administram a Arena de Cruine; vestem-se de modo macabro, em vermelho sangue e preto. Capital: Kathalor.",
+   "campos": {
+    "Raça": "Humano",
+    "Capital": "Kathalor",
+    "Onde vive": "Extremo oeste e vales na fronteira com as Geleiras",
+    "Cores": "Vermelho sangue e preto",
+    "Armas": "Chicotes, redes, lança com forquilha de estrangular",
+    "Economia": "Comércio e escravidão",
+    "Fortalezas": "Casa Forte (maior comércio de escravos)",
+    "Inimigos": [
+     "Rúbeo"
+    ]
+   },
+   "paginas": [
+    217
+   ]
+  },
+  {
+   "nome": "Casa Forte",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Fortaleza dos nasinquis que abriga seu maior comércio de escravos, construída num pacto secreto com anões habilidosos que coordenaram a obra.",
+   "campos": {
+    "Função": "Comércio de escravos"
+   },
+   "paginas": [
+    217
+   ]
+  },
+  {
+   "nome": "Elbrat",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital zumi num planalto nos montes acima do rio Lágrima; protegida por paliçada, tem templo de Blator no centro, uma represa de água dita curativa, arena de iniciantes administrada por sacerdotes de Blator, quartel-armazém, ferreiros, treinadores de cavalaria e sede da administração.",
+   "campos": {
+    "Reino": "Zumi",
+    "Governante": "Sacerdotisa de Blator",
+    "Conhecida por": "Água curativa e arena para iniciantes de gladiador"
+   },
+   "paginas": [
+    220
+   ]
+  },
+  {
+   "nome": "Kathalor",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital nasinqui e cidade bárbara mais rica, grande e repulsiva, cercada por paliçada, com cabeças de várias raças em lanças. Governada por um ditador instável, com golpes e assassinatos comuns; o recorde é de 8 anos, de Ilicius UnhaPodre. O exército é independente. Não há templos.",
+   "campos": {
+    "Reino": "Nasinqui",
+    "Governante": "Ditador",
+    "Conhecida por": "Costumes macabros e riqueza"
+   },
+   "paginas": [
+    220
+   ]
+  },
+  {
+   "nome": "Ilicius UnhaPodre",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Ditador de Kathalor que detém o recorde de governo: 8 anos.",
+   "campos": {
+    "Cargo": "Antigo ditador de Kathalor"
+   },
+   "paginas": [
+    220
+   ]
+  },
+  {
+   "nome": "Batel'mor",
+   "tipo": "cidade",
+   "aliases": [
+    "Batel’mor"
+   ],
+   "resumo": "Capital e primeira cidade nieru, em franco desenvolvimento num ponto rico em alimentos; protegida por paliçada e rastreadores em árvores que se comunicam por sons. Tem grande armazém, casas de câmbio e a Casa Real, onde Valgule administra a nação.",
+   "campos": {
+    "Reino": "Nieru",
+    "Governante": "Valgule, o Sinistro"
+   },
+   "paginas": [
+    220
+   ]
+  },
+  {
+   "nome": "Iiurna",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Principal cidade da nação iilin, primeiro clã da nação fundado por Iiurnis; onde o líder rege. Cidade grande e desorganizada, com alta paliçada, templo de Crezir (um dos poucos das Terras Bárbaras), lagoa, ferreiros, armeiros e tecelões.",
+   "campos": {
+    "Reino": "Iilim",
+    "Conhecida por": "Templo de Crezir"
+   },
+   "paginas": [
+    221
+   ]
+  },
+  {
+   "nome": "Gammar Tir",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Ruínas da principal cidade dos Tar Omon, em local de acesso difícil nas montanhas entre a Geleira e o Domo de Arminus. Clima quente, solo negro, céu vermelho sob nuvens negras, sem vida. Os corpos de armaduras desconhecidas, nas cores vermelho, preto e amarelo, não decaem. O mana é incontrolável, milagres e magia são inúteis, o corpo e a mente se esgotam e o tempo parece parado.",
+   "campos": {
+    "Onde fica": "Montanhas entre a Geleira e o Domo de Arminus",
+    "Perigos": "Exaustão mortal, anulação de magia e milagres, desânimo fatal",
+    "Função": "Antiga capital dos Tar Omon"
+   },
+   "paginas": [
+    221,
+    222
+   ]
+  },
+  {
+   "nome": "Domo de Arminus",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Local citado como referência perto das ruínas de Gammar Tir, a oeste das montanhas.",
+   "campos": {},
+   "paginas": [
+    221
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade mais cultuada pelos povos das Terras Selvagens, sobretudo pelos Iilins. Animais símbolo: tigre, carcaju, hiena, babuíno, texugo e gato selvagem.",
+   "campos": {
+    "Símbolo": "Tigre, carcaju, hiena, babuíno, texugo, gato selvagem"
+   },
+   "paginas": [
+    218
+   ]
+  },
+  {
+   "nome": "Crisagom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus tolerado nas Terras Selvagens, adorado principalmente pelos sacerdotes nierus. Animais símbolo: urso marrom, águia real, gorila, alce, crocodilo e coruja. Sacerdotes seus revezam com os de Blator a administração da arena do Lágrima.",
+   "campos": {
+    "Símbolo": "Urso marrom, águia real, gorila, alce, crocodilo, coruja"
+   },
+   "paginas": [
+    218,
+    219
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus mais cultuado pelos zumis, com templo em Elbrat. Animais símbolo: hipopótamo, lobo, rinoceronte, falcão, pantera e lince.",
+   "campos": {
+    "Símbolo": "Hipopótamo, lobo, rinoceronte, falcão, pantera, lince"
+   },
+   "paginas": [
+    216,
+    218,
+    219
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus tolerado nas Terras Selvagens, com templo magnífico na Arena de Cruine, o primeiro grande local de adoração aos deuses de Tagmar na região. Animais símbolo: cobra, rato, corvo, abutre, lontra e raposa.",
+   "campos": {
+    "Símbolo": "Cobra, rato, corvo, abutre, lontra, raposa"
+   },
+   "paginas": [
+    218,
+    222
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade que ocupa lugar importante entre os nômades das Terras Selvagens, associada a animais não predadores e às forças da natureza (raio, chuva, vento). Seus servos fazem milagres vistos como bênção.",
+   "campos": {
+    "Símbolo": "Qualquer animal natural não predador"
+   },
+   "paginas": [
+    218,
+    219
+   ]
+  },
+  {
+   "nome": "Sevides",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cujo sumo-sacerdote em Eredra foi Rupelte; segundo boatos, mantém um pequeno culto secreto entre os nasinquis.",
+   "campos": {},
+   "paginas": [
+    206,
+    218
+   ]
+  },
+  {
+   "nome": "Liris",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade que, segundo boatos, mantém pequeno culto secreto entre os nasinquis.",
+   "campos": {},
+   "paginas": [
+    218
+   ]
+  },
+  {
+   "nome": "Quiris",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade que, segundo boatos, mantém pequeno culto secreto entre os nasinquis.",
+   "campos": {},
+   "paginas": [
+    218
+   ]
+  },
+  {
+   "nome": "O Mais Sábio",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Entidade que, segundo lendas, enviou ao sumo-sacerdote Rupelte a mágica que matou os líderes bankdis.",
+   "campos": {},
+   "paginas": [
+    206
+   ]
+  },
+  {
+   "nome": "Escola Naturalista dos Montes Selvagens",
+   "tipo": "organizacao",
+   "aliases": [
+    "Escola Naturalista",
+    "Colégio dos Montes",
+    "Colégio Naturalista dos Montes"
+   ],
+   "resumo": "Única escola de magia conhecida das Terras Selvagens, cujos magos naturalistas são os únicos em quem os povos têm algum mínimo de confiança. Cada clã costuma ter um mago naturalista subordinado ao Tu-Portentã, com um aprendiz do clã. Envia anualmente um aprendiz aos clãs zumis.",
+   "campos": {
+    "Sede": "Montes Selvagens",
+    "Objetivo": "Servir os clãs com magia naturalista"
+   },
+   "paginas": [
+    217,
+    219,
+    220
+   ]
+  },
+  {
+   "nome": "Colégio Elemental",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Colégio de magia cujos magos, de poderes estranhos, alguns se estabeleceram isolados nas Terras Selvagens, onde são temidos e respeitados pelos nômades por controlarem as forças da natureza.",
+   "campos": {},
+   "paginas": [
+    219
+   ]
+  },
+  {
+   "nome": "Colégio Necromântico",
+   "tipo": "organizacao",
+   "aliases": [
+    "Colégio Necromante"
+   ],
+   "resumo": "Colégio cujos magos vivem isolados nas Terras Selvagens, respeitados por terem poder sobre a vida. Mantêm uma patrulha permanente por causa do poder negro das Geleiras e por supostos grigorii escondidos na região.",
+   "campos": {},
+   "paginas": [
+    219
+   ]
+  },
+  {
+   "nome": "Grigorii",
+   "tipo": "criatura",
+   "aliases": [
+    "grigorii"
+   ],
+   "resumo": "Seres que, segundo crença, estariam escondidos nas Terras Selvagens e dariam aos necromantes poder maior que o imaginado.",
+   "campos": {
+    "Categoria": "Rumor"
+   },
+   "paginas": [
+    219
+   ]
+  },
+  {
+   "nome": "Trol",
+   "tipo": "criatura",
+   "aliases": [
+    "Troll",
+    "trolls"
+   ],
+   "resumo": "Criatura citada nas montanhas das Terras Selvagens, onde formam tribos junto a orcos e ogros e podem sair no inverno para caçar humanos.",
+   "campos": {
+    "Habitat": "Montes e altas montanhas das Terras Selvagens"
+   },
+   "paginas": [
+    209,
+    211
+   ]
+  },
+  {
+   "nome": "Ogro",
+   "tipo": "criatura",
+   "aliases": [
+    "ogros"
+   ],
+   "resumo": "Criatura citada nas montanhas das Terras Selvagens, em tribos com trolls e orcos.",
+   "campos": {
+    "Habitat": "Montes das Terras Selvagens"
+   },
+   "paginas": [
+    209,
+    211
+   ]
+  },
+  {
+   "nome": "Montes das Terras Selvagens",
+   "tipo": "regiao",
+   "aliases": [
+    "Montes",
+    "Altos Montes"
+   ],
+   "resumo": "Montanhas baixas entre as duas grandes planícies, territórios dos clãs orcos e tribos de trolls e ogros; as altas montanhas ficam entre as Geleiras e as florestas élficas, com poucos recursos e muitos gigantes e trolls.",
+   "campos": {
+    "Perigos": "Orcos, trolls, ogros, gigantes, labirinto de túneis, avalanches"
+   },
+   "paginas": [
+    209,
+    211
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Iilim",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Iilim",
+   "para": "Montes das Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Iilim",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Iilim",
+   "para": "Iiurna",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Iiurna",
+   "para": "Iilim",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Iiurna",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Iilim",
+   "para": "Orco",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Iilim",
+   "para": "Trol",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Iilim",
+   "para": "Ogro",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Iilim",
+   "para": "Gigante de Gelo",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Iilim",
+   "para": "Bankdi",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Iilim",
+   "para": "Eredra",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Iilim",
+   "para": "Nieru",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Nieru",
+   "para": "Batel'mor",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Batel'mor",
+   "para": "Nieru",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Batel'mor",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Nieru",
+   "para": "Ortoor",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Nieru",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Nieru",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Ortoor",
+   "para": "Orco",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ortoor",
+   "para": "Ortoor Maerquir",
+   "tipo": "habita"
+  },
+  {
+   "de": "Ortoor Maerquir",
+   "para": "Rio Lágrima",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ortoor",
+   "para": "Zumi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ortoor",
+   "para": "Nasinqui",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Ortoor",
+   "para": "Lazúli",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Ortoor Maerquir",
+   "para": "Grande Rei",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Zumi",
+   "para": "Elbrat",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Elbrat",
+   "para": "Zumi",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Elbrat",
+   "para": "Rio Lágrima",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Zumi",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Zumi",
+   "para": "Escola Naturalista dos Montes Selvagens",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Zumi",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Kathalor",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Kathalor",
+   "para": "Nasinqui",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Kathalor",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ilicius UnhaPodre",
+   "para": "Kathalor",
+   "tipo": "governa"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Casa Forte",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Casa Forte",
+   "para": "Nasinqui",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Anão",
+   "para": "Casa Forte",
+   "tipo": "criou"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Rúbeo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Liris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Nasinqui",
+   "para": "Quiris",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Gammar Tir",
+   "para": "Tar Omon",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Gammar Tir",
+   "para": "Geleiras",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Gammar Tir",
+   "para": "Domo de Arminus",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Bárbaro",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Nômade",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Crezir",
+   "para": "Iilim",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Escola Naturalista dos Montes Selvagens",
+   "para": "Terras Selvagens",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Elemental",
+   "para": "Terras Selvagens",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Terras Selvagens",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Colégio Necromântico",
+   "para": "Geleiras",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Grigorii",
+   "para": "Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Trol",
+   "para": "Montes das Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Ogro",
+   "para": "Montes das Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Orco",
+   "para": "Montes das Terras Selvagens",
+   "tipo": "habita"
+  },
+  {
+   "de": "Montes das Terras Selvagens",
+   "para": "Terras Selvagens",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Valgule, o Sinistro",
+   "para": "Batel'mor",
+   "tipo": "governa"
+  },
+  {
+   "de": "Valgule, o Sinistro",
+   "para": "Ortoor",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Rupelte",
+   "para": "Sevides",
+   "tipo": "membro_de"
+  }
+ ]
+}

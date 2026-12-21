@@ -1,0 +1,305 @@
+{
+  "livro": "021",
+  "paginas": [135, 151],
+  "entidades": [
+    {"nome": "Criaturas Infernais", "tipo": "criatura", "resumo": "Categoria do bestiário (capítulo 6.6) com demônios de cinco tipos e criaturas dos planos infernais: corcéis e mastins demoníacos, diabretes, feras escarlates, quimeras e simbiontes. Todas as criaturas demoníacas são imunes a fogo e calor.", "campos": {"Capítulo": "6.6"}, "paginas": [136]},
+    {
+      "nome": "Corcel Demoníaco",
+      "tipo": "criatura",
+      "aliases": ["Corcéis Demoníacos"],
+      "resumo": "Cavalo de guerra vermelho de olhos brilhantes e farta crina alaranjada, surgido na mesma época do Mastim Infernal. Nunca é visto sozinho: é montado por um Demônio Tipo II, um morto-vivo de grande poder ou um humano servidor da seita, a quem obedece até a morte. Racional e sem medo de nada.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "6", "EF": "53", "EH": "60", "Defesa": "M1", "Ataques": "Coice",
+        "Organização": "Grupo Pequeno", "Habitat": "Qualquer um",
+        "Comportamento": "Dizem que uma das visões mais terríveis é um Demônio Tipo II (guardião) montado num Corcel liderando uma matilha de Mastins Infernais",
+        "Pontos fortes": "Corre muito mais que o normal (corrida curta 10 rodadas, de fundo 8 horas); voa por 4 rodadas a cada hora; salta até 2 m; sem medo",
+        "Habilidades": "Carga de Quadrúpede(9), Esquiva(7), Imprevisibilidade(9)",
+        "Peso e altura": "650 kg / 1,6 a 1,8 m / 2,7 a 3,5 m de comprimento",
+        "Atributos": "INT(0), AUR(1), CAR(-3), FOR(4), FIS(3), AGI(1), PER(3)",
+        "Velocidade": "40 em terra, 50 voando"
+      },
+      "paginas": [136]
+    },
+    {
+      "nome": "Demônio Menor",
+      "tipo": "criatura",
+      "aliases": ["Demônios Menores"],
+      "resumo": "Demônio pequeno e feio, com rosto de presas e pequenos chifres e asas diminutas. Assume forma de gato para se misturar aos humanos e de lobo em combate (perdendo então as capacidades mágicas). Voa veloz e silenciosamente e enxerga no escuro não mágico.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "1", "EF": "11", "EH": "11", "Defesa": "L1", "Ataques": "Mordida",
+        "Organização": "Grupo Médio", "Habitat": "Qualquer um",
+        "Habilidades": "Ações Furtivas(9), Furtar Objetos(6), Seguir Trilhas(2), Usar os Sentidos(3); Ataque Oportuno(2)",
+        "Magias e poderes especiais": "Escuridão 1 e Doenças 1, uma vez por dia cada; transforma-se em gato e em lobo",
+        "Peso e altura": "25 kg / 0,9 a 1,1 m",
+        "Atributos": "INT(0), AUR(1), CAR(-2), FOR(1), FIS(1), AGI(1), PER(1)",
+        "Tesouro": "Às vezes algum tesouro",
+        "Velocidade": "10 andando, 40 voando"
+      },
+      "paginas": [137]
+    },
+    {
+      "nome": "Demônio Tipo I",
+      "tipo": "criatura",
+      "resumo": "Demônio lutador de corpo largo e musculoso, cabeça vagamente humana com dois chifres, pernas de bode e garras compridas. Usa garras demoníacas e um hálito flamejante (uma vez por minuto) e amedronta criaturas sem Energia Heroica a 10 m ou menos (Resistência à Magia contra força de ataque 3 ou fogem). Totalmente imune a fogo e calor.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "3", "EF": "23", "EH": "33", "Defesa": "M0", "Ataques": ["Garras", "Hálito Flamejante"],
+        "Organização": "Grupo Pequeno", "Habitat": "Qualquer um",
+        "Peso e altura": "132 kg / 1,8 a 2,3 m",
+        "Atributos": "INT(0), AUR(1), CAR(-1), FOR(3), FIS(1), AGI(0), PER(0)",
+        "Tesouro": "Às vezes algum tesouro",
+        "Velocidade": "20"
+      },
+      "paginas": [138]
+    },
+    {
+      "nome": "Demônio Tipo II",
+      "tipo": "criatura",
+      "aliases": ["Íncubus", "Incubus", "Súcubus", "Sucubus"],
+      "resumo": "Íncubus (machos) e súcubus (fêmeas): seres humanos muito belos com pequenos chifres e asas de morcego, que assumem a forma de qualquer raça racional, normalmente bela e sensual. Sutis, gostam de intriga e manipulação; seduzem as vítimas para sugar sua energia vital durante as carícias.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "7", "EF": "27", "EH": "91", "Defesa": "M3", "Ataques": ["Chamas Infernais", "Toque"],
+        "Organização": "Grupo Pequeno", "Habitat": "Qualquer um",
+        "Pontos fortes": "Imunes a calor e fogo; voam",
+        "Ataques especiais": "Sucção de energia: a vítima resiste contra magia (força de ataque 7) a cada rodada ou perde 5 pontos de EH (depois EF); só percebe o feitiço com Percepção (Muito Difícil), e então se livra",
+        "Habilidades": "Ações Furtivas(12), Persuasão(10), Usar os Sentidos(8)",
+        "Magias e poderes especiais": "Amizade 1 (10x/dia), Empatia 5 (5x/dia), Sugestão 7 (2x/dia)",
+        "Peso e altura": "156 kg / 1,4 a 2 m",
+        "Atributos": "INT(3), AUR(3), CAR(-3), FOR(0), FIS(3), AGI(3), PER(3)",
+        "Tesouro": "Alguns, em joias e adornos de boa qualidade, não em moedas",
+        "Velocidade": "11 andando, 50 voando"
+      },
+      "paginas": [139]
+    },
+    {
+      "nome": "Demônio Tipo II (Guardião)",
+      "tipo": "criatura",
+      "aliases": ["Defensor Negro", "Defensores Negros", "Demônio Tipo II Guardião"],
+      "resumo": "Os Defensores Negros, guardiões ou guarda-costas de criaturas importantes e os mais poderosos lutadores entre os Demônios Tipo II. Parecem humanos fortes envoltos em chamas baixas, pele vermelha brilhante, olhos dourados, chifres e cota de malha parcial incandescente; empunham armas de energia infernal que somem se largadas.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "7", "EF": "28", "EH": "98", "Defesa": "M1", "Ataques": ["Chamas Infernais", "Garras", "Hálito Flamejante (1 vez a cada 3 rodadas)"],
+        "Organização": "Grupo Pequeno", "Habitat": "Qualquer um",
+        "Pontos fortes": "Imune a fogo e calor; transforma-se em gato (silencioso) ou corvo (enxerga no escuro); qualquer arma tem as mesmas estatísticas",
+        "Pontos fracos": "Após a morte, armas e armaduras viram pó",
+        "Habilidades": "Ações Furtivas(10), Acrobacias(6), Usar os Sentidos(10)",
+        "Magias e poderes especiais": "Bola de Fogo 7 (2x/dia), Contatos Mentais 5 (1x/dia), Invisibilidade 4 (2x/dia), Medo 2 (3x/dia), Medo 6 (1x/semana), Piromanipulação 6 (1x/dia)",
+        "Peso e altura": "156 kg / 1,7 a 1,9 m",
+        "Atributos": "INT(1), AUR(3), CAR(4), FOR(1), FIS(4), AGI(1), PER(3)"
+      },
+      "paginas": [140]
+    },
+    {
+      "nome": "Demônio Tipo III",
+      "tipo": "criatura",
+      "resumo": "Demônio gigantesco, de cabeça de bode ou de cavalo, tronco e braços humanos fortes com garras, asas enormes e pernas de garras; empunha fogo demoníaco. Arrogante e orgulhoso, serve só a indivíduos de grande fama ou poder e só aceita tarefas à sua altura. Imune a fogo, calor e armas não mágicas.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "12", "EF": "63", "EH": "264", "Defesa": "P2", "Ataques": ["Chamas Infernais", "Garras"],
+        "Organização": "Solitário", "Habitat": "Qualquer um",
+        "Pontos fortes": "Imune a fogo, calor e armas não mágicas; enxerga perfeitamente no escuro, mesmo mágico",
+        "Habilidades": "Liderança(11), Persuasão(8), Seguir Trilhas(12), Usar os Sentidos(17)",
+        "Magias e poderes especiais": "Covardia (10), Escuridão (10), Energia Infernal (10), Maldições (10), Piromanipulação (10), Degeneração Física (10)",
+        "Peso e altura": "870 kg / 3 a 5 m",
+        "Atributos": "INT(4), AUR(6), CAR(-2), FOR(0), FIS(5), AGI(2), PER(4)",
+        "Tesouro": "Vários tesouros",
+        "Velocidade": "36 andando, 50 voando"
+      },
+      "paginas": [141]
+    },
+    {
+      "nome": "Demônio Tipo III (Senhor do Caos)",
+      "tipo": "criatura",
+      "aliases": ["Senhor do Caos", "Senhores do Caos"],
+      "resumo": "Comandante das hordas do inferno, em geral humanoide de pés de bode, mãos de garras, chifres retorcidos e pele vermelha. Muito respeitado por outros demônios, orgulhoso e com desprezo por seres menos poderosos; recusa tarefas abaixo de seu nível. Pode conjurar demônios para servi-lo, mediante sacrifícios.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "12", "EF": "71", "EH": "288", "Defesa": "P3", "Ataques": ["Chamas Infernais", "Garras", "Hálito Flamejante"],
+        "Organização": "Solitário", "Habitat": "Qualquer um",
+        "Pontos fortes": "Imune a fogo, calor e à magia Energia Infernal",
+        "Ataques especiais": "Conjura até 20 Demônios Menores (sacrifício de um ser inteligente cada), 10 Demônios Tipo I (2 seres de raças civilizadas cada) e 5 Demônios Tipo II (uma virgem cada), em ritual de 6 horas à meia-noite da lua nova; a cota só é renovada anualmente",
+        "Habilidades": "Liderança(14), Persuasão(6), Usar os Sentidos(15)",
+        "Magias e poderes especiais": "Armadura Elemental 8 (1x/dia), Covardia 2 (2x/dia, afeta até 10 pessoas à vista), Energia Infernal 7 (3x/dia)",
+        "Peso e altura": "1056 kg / 1,9 a 2,2 m",
+        "Atributos": "INT(5), AUR(6), CAR(-2), FOR(0), FIS(7), AGI(3), PER(5)",
+        "Velocidade": "40 andando, valor de voo ilegível"
+      },
+      "paginas": [142]
+    },
+    {
+      "nome": "Demônio Tipo IV (Lorde do Caos)",
+      "tipo": "criatura",
+      "aliases": ["Lorde do Caos", "Lordes do Caos", "Demônio Tipo IV"],
+      "resumo": "General das hordas do inferno: gigante feito de ossos e carne de guerreiros mortos, com cabeça de dragão ou tigre, fogo demoníaco nos olhos e na boca, garras de metal avermelhado, asas enormes, cascos de cavalo, armadura negra e correntes vivas terminadas em crânios. Serve apenas a Demônios Tipo V e Príncipes Infernais. Pode transformar a alma de quem matou em Demônio Tipo I.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "25", "EF": "84", "EH": "600", "Defesa": "P3", "Ataques": ["Chamas Infernais", "Correntes", "Garras", "Hálito Flamejante"],
+        "Organização": "Solitário", "Habitat": "Qualquer um",
+        "Comportamento": "Arrogante e orgulhoso; coleciona as cabeças dos que se opõem à sua ordem e agrega os corpos ao seu",
+        "Pontos fortes": "Imune a fogo, calor, Energia Infernal e armas não mágicas; enxerga no escuro; 4 a 8 correntes atacam simultaneamente a até 5 m",
+        "Ataques especiais": "Correntes envolvem a vítima (atingem a EF; 3 de dano na EF por rodada; Escapar muito difícil). Transformação: quem foi morto por ele, se não for sacerdote nem devoto fervoroso, resiste contra magia (força 20) ou vira Demônio Tipo I fiel.",
+        "Habilidades": "Liderança(17), Persuasão(13), Usar os Sentidos(17)",
+        "Magias e poderes especiais": "Armadura Elemental 10 (3x/dia), Covardia 8 (2x/dia, até 20 pessoas), Energia Infernal 10 (6x/dia), Maldições 8 (1x/dia); mais 10 magias por dia entre Desintegração 10, Escuridão 10, Paralisia 6, Covardia 10 (raio 30 m) e Maldições 10",
+        "Peso e altura": "1500 kg / 5 a 8 m",
+        "Atributos": "INT(5), AUR(5), CAR(-3), FOR(7), FIS(7), AGI(3), PER(2)",
+        "Tesouro": "Nenhum, como todo demônio"
+      },
+      "paginas": [143, 144]
+    },
+    {
+      "nome": "Demônio Tipo V (Inquisidor da Dor)",
+      "tipo": "criatura",
+      "aliases": ["Inquisidor da Dor", "Inquisidores da Dor", "Demônio Tipo V"],
+      "resumo": "Conselheiro dos Príncipes Infernais, 'ministro infernal' que decide quais planos e quais demônios têm poder aumentado ou reduzido. Forma real: bola disforme flutuante com muitos olhos e bocas, 6 tentáculos espinhosos e dois pares de pequenas asas de abelha rasgadas. Serve apenas a Príncipes Infernais, é astuto, insaciável por sangue e tortura os mais fracos.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "30", "EF": "230", "EH": "720", "Defesa": "P3", "Ataques": ["Chamas Infernais", "Garras", "Hálito Flamejante", "Tentáculos (até 4 por rodada)"],
+        "Organização": "Solitário", "Habitat": "Planos infernais",
+        "Pontos fortes": "Imune a fogo, calor e Energia Infernal; só atingido por armas encantadas de grande poder (+3 ou mais); enxerga no escuro; teleporte instantâneo a cada 5 rodadas até 10 km no campo de visão, levando quem estiver preso nos tentáculos",
+        "Ataques especiais": "Tentáculos envolvem a vítima (atingem a EF; 5 de dano na EF por rodada; Escapar muito difícil). Ritual demorado: conjura 30 Demônios Menores, 15 Tipo I, 7 Tipo II (guardião) e 1 Tipo III; pode transformar um Tipo III em Tipo IV uma vez a cada 3 anos.",
+        "Habilidades": "Liderança(38), Persuasão(28), Usar os Sentidos(37)",
+        "Magias e poderes especiais": "15 magias por dia entre Desintegração 10, Escuridão 10, Paralisia 6, Refletir 7, Transformação 8, Telecinese 9, Armadura Elemental 10, Covardia 10 (raio 30 m), Energia Infernal 10, Maldições 10",
+        "Peso e altura": "12500 kg / 6 m",
+        "Atributos": "INT(5), AUR(5), CAR(-2), FOR(7), FIS(7), AGI(3), PER(2)",
+        "Velocidade": "60 andando, 80 voando"
+      },
+      "paginas": [144, 145]
+    },
+    {
+      "nome": "Diabrete",
+      "tipo": "criatura",
+      "aliases": ["Diabretes"],
+      "resumo": "Soldado raso dos planos infernais, pequeno e de aparência ridícula (olhos grandes negros ou vermelhos, pele em geral vermelha, presas, garras de três dedos, patas de bode e chifres). Segundo a lenda, foi criado por demônios poderosos, ou seria cultista que falhou em vida e foi punido. Nunca está sozinho: mais de seis seguem um líder, que é Demônio Tipo I, Tipo II guardião ou membro da seita. Covarde, ataca em grupo e agarra a vítima mordendo.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "2", "EF": "7", "EH": "16", "Defesa": "L2", "Ataques": ["Garras", "Mordida"],
+        "Organização": "Grupo Médio", "Habitat": "Qualquer um",
+        "Comportamento": "Dispersa quando a situação não é propícia; maligno, zomba e tortura inimigos",
+        "Pontos fortes": "Enxerga na escuridão não mágica; transforma-se em gato",
+        "Ataques especiais": "Ao acertar a EF (ou 100% da EH) agarra-se e morde: a vítima perde 1 EF por rodada e -2 em habilidades físicas por diabrete agarrado; livra-se acertando-o ou com Escapar (muito difícil)",
+        "Habilidades": "Ações Furtivas(11), Furtar Objetos(6), Seguir Trilhas(5), Usar os Sentidos(5); Ataque Oportuno(4), Esquiva(4), Imprevisibilidade(4)",
+        "Peso e altura": "10 kg / 0,7 m",
+        "Atributos": "INT(-1), AUR(1), CAR(-2), FOR(0), FIS(1), AGI(2), PER(2)",
+        "Tesouro": "Às vezes algum, tirado das vítimas e escondido do mestre",
+        "Velocidade": "12"
+      },
+      "paginas": [145]
+    },
+    {
+      "nome": "Fera Escarlate",
+      "tipo": "criatura",
+      "aliases": ["Feras Escarlates"],
+      "resumo": "Não é demônio, mas vive nos reinos infernais: corpo vermelho vivo com manchas pretas, como um leopardo maior, com 7 cabeças (4 com um chifre, 3 com dois) cujos chifres mágicos lançam feitiços. Poucos magos a conhecem; necromantes dizem tê-la evocado com sacrifícios humanos, sem meio de controlá-la. Imune a fogo e frágil ao frio.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "10", "EF": "106", "EH": "130", "Defesa": "L7", "Ataques": ["Mordida", "Patada"],
+        "Organização": "Grupo Pequeno", "Habitat": "Qualquer local bem quente",
+        "Comportamento": "Ataca com 3 das 7 cabeças enquanto as outras fazem magias, ou dá uma patada com todas as cabeças em magias; todas as cabeças são inteligentes e a central comanda e fala; ardendo como fogo, ganha +4 de dano na patada e +8 na mordida",
+        "Pontos fortes": "Imune a fogo, que recupera sua EH; usa até 10 feitiços por rodada com o Karma do corpo; só os encantos Pentagrama Místico e Círculo de Proteção funcionam contra demônios nela",
+        "Pontos fracos": "Frio intenso: -4 em tudo, perde 5 EH por rodada (depois 1 EF); ataques de gelo ou neve causam o dobro. Críticos: corte mata uma cabeça e o corpo em 5 minutos; esmagamento e penetração matam o corpo, as cabeças vivem 2 minutos; garras mata uma cabeça e o corpo em 5 minutos; crítico de magia mata tudo.",
+        "Habilidades": "Ações Furtivas(15), Persuasão(8), Seguir Trilhas(10), Usar os Sentidos(13); Ataque Oportuno(13), Ataques múltiplos(3)",
+        "Magias e poderes especiais": "Cabeça 1: Piromanipulação 8; 2: Meteoros 4; 3: Bola de Fogo 5; 4: Raio Elétrico 6; 5: Escuridão 8 e Visão Noturna 4; 6: Amizade 2 e Covardia 2; 7: Transporte Dimensional 10 e Energia Infernal 5",
+        "Peso e altura": "2500 kg / 0,95 a 1,35 m",
+        "Atributos": "INT(1), AUR(6), CAR(-2), FOR(4), FIS(6), AGI(7), PER(3)",
+        "Karma": "130",
+        "Tesouro": "Alguns; cada chifre funciona como focus +5 após a morte da criatura",
+        "Velocidade": "40"
+      },
+      "paginas": [146, 147]
+    },
+    {
+      "nome": "Mastim Infernal",
+      "tipo": "criatura",
+      "aliases": ["Mastins Infernais"],
+      "resumo": "Cão enorme e agressivo de pelo negro ou vermelho-escuro e olhos totalmente vermelhos, criado por uma experiência com forças malignas. Vive em matilhas de 4 a 10 conduzidas por um líder, em locais isolados, devorando tudo; também serve a Demônios Tipo II ou superiores, que os dominam e se comunicam com eles.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "3", "EF": "15", "EH": "24", "Defesa": "L2", "Ataques": ["Mordida", "Hálito Flamejante (atinge um oponente, 1 vez a cada 4 rodadas)"],
+        "Organização": "Grupo Pequeno", "Habitat": "Qualquer área quente",
+        "Comportamento": "Com mais de um líder, duelam até a morte ou um se retira",
+        "Pontos fortes": "Imune a fogo e calor",
+        "Habilidades": "Ações Furtivas(7), Seguir Trilhas(11), Usar os Sentidos(10); Ataque Oportuno(6), Bote(3), Carga de Quadrúpede(4), Esquiva(5)",
+        "Peso e altura": "56 kg / 1,2 a 1,5 m",
+        "Atributos": "INT(0), AUR(1), CAR(-1), FOR(1), FIS(1), AGI(2), PER(3)",
+        "Velocidade": "25"
+      },
+      "paginas": [147]
+    },
+    {
+      "nome": "Quimera",
+      "tipo": "criatura",
+      "aliases": ["Quimeras"],
+      "resumo": "Besta mágica de três cabeças (bode negro, leão e serpente verde) e corpo de leão gigante com asas negras de demônio, gerada nos planos demoníacos e banida ao plano mortal por sete súcubus, com a ajuda traída de um sacerdote de Cruine. Sua Carselia afasta qualquer criatura extraplanar a menos de 100 m, e é imune à magia Esconjuração. É solitária, territorial e amargurada.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Estágio": "18", "EF": "103", "EH": "360", "Defesa": "M2", "Ataques": ["Cauda", "Chifres", "Hálito Flamejante", "Jato de Ácido", "Mordida"],
+        "Organização": "Solitário", "Habitat": "Montanhas e cavernas; normalmente nas Terras Selvagens",
+        "Comportamento": "Até 3 ataques simultâneos, mesmo em alvos diferentes; inteligência de demônio e estratégias criativas; a cabeça de serpente comanda e, se cortada, a de leão assume e o monstro fica irracional. Junta tesouros como troféus. A cada 20 anos duas cabeças caem e geram duas novas quimeras em 3 dias.",
+        "Pontos fortes": "Carselia: nenhuma criatura nascida fora dos planos mortais (nem elementais ou enviados) chega a menos de 100 m sem sentir dor incapacitante; imune a Esconjuração",
+        "Ataques especiais": "Bode: chifradas, jato de ácido (6 m, a cada 8 rodadas; 4 de dano na EF por até 4 rodadas; inutiliza armaduras não mágicas), Ilusão Visual 7 (1x/dia). Leão: mordida e rugido atordoante 3x/dia (raio 12 m, Resistência a Magia contra força 22 ou paralisia por 3 rodadas). Serpente: mordidas, rabadas e jato de fogo a cada 8 rodadas.",
+        "Habilidades": "Ataques múltiplos(3)",
+        "Magias e poderes especiais": "Cabeça de serpente: Covardia 5 (3x/dia), Silêncio 5 (3x/dia), Sugestão 3 (1x/dia), Transporte Dimensional 7 (3x/dia)",
+        "Peso e altura": "2500 kg / 4 m de comprimento / 8 m de envergadura",
+        "Atributos": "INT(4), AUR(5), CAR(-3), FOR(3), FIS(3), AGI(2), PER(3)",
+        "Velocidade": "25 em terra, 50 voando (leitura mais provável)"
+      },
+      "paginas": [148, 149]
+    },
+    {
+      "nome": "Simbionte Infernal",
+      "tipo": "criatura",
+      "aliases": ["Simbiontes Infernais", "Devorador de Almas", "Corruptor de Almas", "Moldador de Almas"],
+      "resumo": "Criatura sem forma própria dos Planos Infernais que migra ao plano material quando a alma de um cultista demoníaco chega ao inferno, usa os restos do morto para formar uma casca como um ovo negro e cinza e espera uma vítima. Funde-se a um corpo mortal, criando um demônio nascido no plano material que não pode ser banido; magias contra demônios e mortos-vivos não funcionam, mas exorcismo o remove. Existem três tipos.",
+      "campos": {
+        "Categoria": "Criaturas Infernais",
+        "Organização": "Solitário", "Habitat": "Qualquer um",
+        "Comportamento": "Usa Domínio Mental para atrair a vítima à armadilha; sacerdotes queimam os restos de demonistas para evitar o ovo",
+        "Pontos fortes": "Não pode ser banido; imune a magias que afetam demônios e mortos-vivos",
+        "Pontos fracos": "Exorcismo forte o bastante o expulsa; sacerdotes possuídos ou não perdem a conexão com o Karma divino e não usam milagres",
+        "Mecânica de posse": "Vítima 3 estágios ou mais inferior: controlada, vira demônio completo (pele de brasas negras) e a experiência vai ao demônio. Vítima 3 estágios ou mais superior: o simbionte vira ferramenta e escravo, uma armadura escarlate e negra, sem evoluir. Intermediária (2 abaixo a 2 acima): 1 teste de Resistência a Magia por semana para retomar o controle, experiência dividida. Estágios adicionais: Tipo I +2, Tipo II +4, Tipo III +6; as estatísticas seguem o mortal possuído.",
+        "Variantes": [
+          "Tipo I, Devorador de Almas: estágio 4, EF 5, EH 52, defesa L0; Persuasão(11), Usar os Sentidos(8); Domínio Mental 2 (3x/dia); 5 kg / 0,3 m",
+          "Tipo II, Corruptor de Almas: estágio 8, EF 7, EH 112, defesa L0; Persuasão(15), Usar os Sentidos(12); Domínio Mental 5 (3x/dia); 8 kg / 0,3 m",
+          "Tipo III, Moldador de Almas: estágio 14, EF 7, EH 196, defesa L0; Persuasão(21), Usar os Sentidos(18); Domínio Mental 10 (4x/dia); 8 kg / 0,3 m, controla até sacerdotes poderosos"
+        ],
+        "Atributos": "Tipo I: INT(2), AUR(3), CAR(5), FOR(0), FIS(1), AGI(0), PER(2). Tipo III: AUR(4), FIS(2)",
+        "Nota": "A tabela de dano saiu embaralhada."
+      },
+      "paginas": [150, 151]
+    },
+    {"nome": "Príncipe Infernal", "tipo": "divindade", "aliases": ["Príncipes Infernais"], "resumo": "Soberano dos planos infernais a quem servem os Demônios Tipo IV e V.", "paginas": [143, 144]}
+  ],
+  "relacoes": [
+    {"de": "Corcel Demoníaco", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Demônio Menor", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Demônio Tipo I", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Demônio Tipo II", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Demônio Tipo II (Guardião)", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Demônio Tipo III", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Demônio Tipo III (Senhor do Caos)", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Demônio Tipo IV (Lorde do Caos)", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Demônio Tipo V (Inquisidor da Dor)", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Diabrete", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Fera Escarlate", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Mastim Infernal", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Quimera", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Simbionte Infernal", "para": "Criaturas Infernais", "tipo": "tipo_de"},
+    {"de": "Corcel Demoníaco", "para": "Demônio Tipo II", "tipo": "serve_a"},
+    {"de": "Corcel Demoníaco", "para": "Mastim Infernal", "tipo": "aliado_de"},
+    {"de": "Mastim Infernal", "para": "Demônio Tipo II", "tipo": "serve_a"},
+    {"de": "Diabrete", "para": "Demônio Tipo I", "tipo": "serve_a"},
+    {"de": "Diabrete", "para": "Demônio Tipo II (Guardião)", "tipo": "serve_a"},
+    {"de": "Demônio Tipo III (Senhor do Caos)", "para": "Demônio Menor", "tipo": "lidera"},
+    {"de": "Demônio Tipo III (Senhor do Caos)", "para": "Demônio Tipo I", "tipo": "lidera"},
+    {"de": "Demônio Tipo IV (Lorde do Caos)", "para": "Demônio Tipo I", "tipo": "criou"},
+    {"de": "Demônio Tipo IV (Lorde do Caos)", "para": "Príncipe Infernal", "tipo": "serve_a"},
+    {"de": "Demônio Tipo V (Inquisidor da Dor)", "para": "Príncipe Infernal", "tipo": "serve_a"},
+    {"de": "Demônio Tipo V (Inquisidor da Dor)", "para": "Demônio Tipo IV (Lorde do Caos)", "tipo": "lidera"},
+    {"de": "Quimera", "para": "Cruine", "tipo": "inimigo_de"},
+    {"de": "Quimera", "para": "Demônio Tipo II", "tipo": "originario_de"},
+    {"de": "Fera Escarlate", "para": "Demônio Tipo V (Inquisidor da Dor)", "tipo": "relacionado_a"}
+  ]
+}

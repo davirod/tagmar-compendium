@@ -1,0 +1,747 @@
+{
+ "livro": "038",
+ "paginas": [
+  198,
+  203
+ ],
+ "entidades": [
+  {
+   "nome": "Palátinus",
+   "tipo": "organizacao",
+   "aliases": [
+    "Companhia dos Palátinus",
+    "Palátinus (ordem)",
+    "Companhia"
+   ],
+   "resumo": "Ordem de guerreiros-mentalistas ('paladinos') fundada pelos híctios, que une treino de armas e domínio mental pelo Jaral. Caça os que colaboraram com os magos do Círculo Hermético de Arcondi e luta contra os Reis Feiticeiros. Após a batalha contra as forças do mal restam só algumas dezenas de Palátinus, que voltaram à obscuridade e recrutam poucos e com provas rígidas.",
+   "campos": {
+    "Sede": "Estrutura subterrânea secreta fora da cidade de Hatusa, na Baía de Tessaldar",
+    "Líder": "Os Doze Pares",
+    "Hierarquia": [
+     "Aprendiz",
+     "Cavaleiro",
+     "Palátinus",
+     "Cuprun",
+     "Argentun",
+     "Aurun"
+    ],
+    "Objetivo": "Destruir os Reis Feiticeiros Arcondi e seus servos e caçar quem colaborou com os magos",
+    "Símbolo": "Duas cimitarras erguidas (origem guerreira híctia), um livro aberto (conhecimento), uma coroa de doze pontas (nobreza e os doze senhores) e um grande olho abaixo da coroa (poder da mente)",
+    "Ingresso": "Convite de um membro e avaliação pelos Doze Pares; sete primeiros anos de treino físico e de armas",
+    "Situação atual": "Reduzida a algumas dezenas de membros; busca discípulos, mas as provas rígidas retardam o crescimento",
+    "Anéis": "Discreto anel com o símbolo da ordem: Auruns de ouro, Argentuns de prata, Cuprun (Cipruns) de cobre",
+    "Ética": [
+     "Nunca se associar aos Reis Feiticeiros e seguidores",
+     "Nunca usar objetos místicos",
+     "Não revelar a identidade a não iniciados e guardar os segredos mesmo com a vida"
+    ],
+    "Restrições": "Proibidos de aprender magia ou portar objetos místicos; traidores são raríssimos e caçados pelos Auruns",
+    "Ingresso (resumo posterior)": "Só por convite de um Palátinus; exige habilidade com armas, sabedoria, inteligência e repulsa aos Reis Feiticeiros",
+    "Nota": "O livro também diz que os Doze Pares são os Auruns, hoje doze, mas já houve mais ou menos."
+   },
+   "paginas": [
+    198,
+    199,
+    200
+   ]
+  },
+  {
+   "nome": "Doze Pares",
+   "tipo": "organizacao",
+   "aliases": [
+    "Os Doze",
+    "Doze Pares dos Palátinus"
+   ],
+   "resumo": "Conselho de doze Palátinus de grande poder e liderança que comanda a ordem dos Palátinus e seus irmãos de arma. Seus membros avaliam os candidatos a aprendiz e, ao assumir o cargo, conhecem a localização secreta do Templo Dourado. Hoje há quem diga que, por ampliarem suas capacidades mentais, vivem muito mais que seus antecessores.",
+   "campos": {
+    "Membros": [
+     "Mapab",
+     "Sunaraum",
+     "Inapiz",
+     "Hurmeli",
+     "Alchulia",
+     "Arhpati",
+     "Heranum",
+     "Liraiim",
+     "Pistusi",
+     "Tapina",
+     "Anati",
+     "Aperu"
+    ],
+    "Rumores": "Muitos Palátinus afirmam que o grupo atual se tornou virtualmente imortal, por ter ampliado tanto as capacidades mentais."
+   },
+   "paginas": [
+    200,
+    201,
+    202,
+    203
+   ]
+  },
+  {
+   "nome": "Jaral",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Nome dado à capacidade de distorcer a matéria, que o Palátinus expande com anos de estudo, dos pequenos feitos mentais até manipular a própria matéria e energia e, no auge, criar. O Jaral é determinado pela capacidade mental e física do indivíduo e se expande por treinamento com os mestres. Criar algo do nada destrói algo aleatório em outro ponto, rompendo a Teia da Ordem.",
+   "campos": {
+    "Como funciona": "Pequenas manipulações apenas perturbam a Teia da Ordem; grandes criações a rompem e causam a destruição de algo em outro lugar."
+   },
+   "paginas": [
+    198
+   ]
+  },
+  {
+   "nome": "Teia da Ordem",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Conceito criado pelos mais velhos e sábios dos Palátinus para a ordem natural do mundo: o cair da chuva, o curso do rio, o vento, o nascer do Sol. Tudo que existe faz parte dela, e o poder de criação do Jaral deve respeitar seu equilíbrio.",
+   "campos": {},
+   "paginas": [
+    198
+   ]
+  },
+  {
+   "nome": "Aurun",
+   "tipo": "conceito",
+   "aliases": [
+    "Auruns"
+   ],
+   "resumo": "Terceiro e último nível de um Palátinus: de cada 1000 que iniciam o treino, só 1 chega aqui. Têm a ampliação máxima do poder mental, realizam quase qualquer feito com um simples pensamento e podem retardar o envelhecimento do corpo, sem deixar de ser mortais.",
+   "campos": {
+    "Raridade": "1 em cada 1000 Palátinus"
+   },
+   "paginas": [
+    198
+   ]
+  },
+  {
+   "nome": "Argentun",
+   "tipo": "conceito",
+   "aliases": [
+    "Argentuns",
+    "Argentus"
+   ],
+   "resumo": "Segundo nível de ampliação das capacidades mentais de um Palátinus. Há aumento da capacidade destrutiva e da recuperação dos desgastes mentais produzidos pelos efeitos mentais.",
+   "campos": {},
+   "paginas": [
+    198
+   ]
+  },
+  {
+   "nome": "Cuprun",
+   "tipo": "conceito",
+   "aliases": [
+    "Cupruns"
+   ],
+   "resumo": "Primeiro nível de ampliação das capacidades mentais de um Palátinus: de cada 10 Palátinus, cinco chegam a Cuprun. A capacidade mental do guerreiro duplica após anos de treinamento.",
+   "campos": {
+    "Raridade": "5 em cada 10 Palátinus"
+   },
+   "paginas": [
+    199
+   ]
+  },
+  {
+   "nome": "Cavaleiro (Palátinus)",
+   "tipo": "conceito",
+   "aliases": [
+    "Cavaleiro dos Palátinus"
+   ],
+   "resumo": "Etapa após o treino com armas e a prova do cavaleiro (combate com o professor), em que se inicia o estudo das artes mentais; muitos não passam dela. Dura em média cinco a oito anos até a prova para Palátinus. Os que não se tornam Palátinus formam um braço armado e vigilante nas cidades, como colaboradores, auxiliares e espiões 'associados'.",
+   "campos": {
+    "Duração": "5 a 8 anos"
+   },
+   "paginas": [
+    199
+   ]
+  },
+  {
+   "nome": "Aprendiz (Palátinus)",
+   "tipo": "conceito",
+   "aliases": [
+    "Aprendiz dos Palátinus"
+   ],
+   "resumo": "Menor nível hierárquico dos Palátinus. É convidado por um membro e avaliado pelos Doze Pares. Nos sete primeiros anos passa por treino físico intenso, manuseio da arma e técnicas de luta.",
+   "campos": {
+    "Duração": "7 anos de treino inicial"
+   },
+   "paginas": [
+    199
+   ]
+  },
+  {
+   "nome": "Hatusa",
+   "tipo": "cidade",
+   "aliases": [
+    "Cidade de Hatusa"
+   ],
+   "resumo": "Cidade na Baía de Tessaldar, pouco maior que um vilarejo, de ar bucólico, com quase toda a população ligada aos Palátinus. Abrigou os que fugiam da perseguição nos anos sombrios. A sede secreta dos Palátinus fica fora de seus limites, numa estrutura subterrânea de 325 d.C.",
+   "campos": {
+    "Conhecida por": "Sede secreta dos Palátinus"
+   },
+   "paginas": [
+    199
+   ]
+  },
+  {
+   "nome": "Baía de Tessaldar",
+   "tipo": "regiao",
+   "aliases": [
+    "baía de Tessaldar"
+   ],
+   "resumo": "Baía a oeste da península de Tessaldar, onde ficam Hatusa, a ilha de Almiria e a entrada das ilhas da Província Hermiria. O mar de Tessaldar é navegável, mas as costas têm rochedos, redemoinhos e correntezas, e só os tessaldarianos conhecem as rotas seguras.",
+   "campos": {
+    "Perigos": "Rochedos, redemoinhos, correntezas e tubarões"
+   },
+   "paginas": [
+    204,
+    212
+   ]
+  },
+  {
+   "nome": "Templo dos Iniciados",
+   "tipo": "local",
+   "aliases": [
+    "templo dos Iniciados"
+   ],
+   "resumo": "Construção de 419 d.C. para os ritos de iniciação dos Palátinus. É uma estrutura circular de pedra com cerca de 250 metros de profundidade, ornamentada com blocos de mármore. Nela os jovens Palátinus enfrentam duras provas dos professores.",
+   "campos": {
+    "Função": "Ritos de iniciação"
+   },
+   "paginas": [
+    199
+   ]
+  },
+  {
+   "nome": "Templo Dourado",
+   "tipo": "local",
+   "aliases": [
+    "templo dourado"
+   ],
+   "resumo": "Lendário templo todo de ouro onde os Palátinus guardam moedas de ouro acumuladas por séculos para financiar a luta contra os Reis Feiticeiros Arcondi. Sua localização é secreta, passada só aos Doze Pares ao assumirem o cargo; dizem que está soterrado para proteção.",
+   "campos": {
+    "Função": "Tesouro dos Palátinus",
+    "Rumores": "Saqueadores e ladrões o buscam; muitos morreram na busca. Boatos falam de um mapa antigo que revelaria o local, que ninguém viu."
+   },
+   "paginas": [
+    199,
+    200,
+    203
+   ]
+  },
+  {
+   "nome": "Mapab",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos Doze Pares. Órfão criado e treinado por seu mestre, destacou-se pela abnegação e por um estilo considerado suicida; é exemplo de coragem. Calado e atento, é o último dos doze a se pronunciar.",
+   "campos": {
+    "Cargo": "Um dos Doze Pares",
+    "Personalidade": "Calado, atento, corajoso"
+   },
+   "paginas": [
+    200
+   ]
+  },
+  {
+   "nome": "Sunaraum",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos mais velhos entre os Doze Pares, aparenta ser um velho raquítico e indefeso. Move-o a vingança contra os servos dos Reis Feiticeiros desde 756 d.C., quando sua família foi morta num massacre de represália; usa seus poderes para perpetuar a vida e a vingança. Salvou e treinou Aperu.",
+   "campos": {
+    "Cargo": "Um dos Doze Pares",
+    "Objetivos": "Só morrerá quando o último Rei-Feiticeiro Arcondi for destruído",
+    "Personalidade": "Severo, enérgico, obsessivo"
+   },
+   "paginas": [
+    200
+   ]
+  },
+  {
+   "nome": "Inapiz",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "O membro mais novo dos Doze Pares, ganhou sua cadeira sobre os crânios de muitos crinsom. Tem grande afinidade com os Bestiais; a cicatriz no braço esquerdo marca a aliança, quando matou sozinho uma patrulha de nove crinsom caçadores de escravos bestiais. É querido pelos bestiais como irmão.",
+   "campos": {
+    "Cargo": "Um dos Doze Pares, o mais novo"
+   },
+   "paginas": [
+    200,
+    201
+   ]
+  },
+  {
+   "nome": "Hurmeli",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Grande estrategista dos Doze Pares, especialista em escaramuças e ataques rápidos, sob cujo comando houve grandes vitórias. Homem austero e metódico, de barba comprida e cabelos curtos.",
+   "campos": {
+    "Cargo": "Um dos Doze Pares; estrategista"
+   },
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Alchulia",
+   "tipo": "personagem",
+   "aliases": [
+    "Alxulia"
+   ],
+   "resumo": "Um dos Doze Pares, enfrentou o Rei-Feiticeiro Danugou e sobreviveu, fazendo-o fugir. Alegre, de voz estridente, gosta de vinho e de ensinar contando feitos de guerra, é vaidoso apesar da barriga. É amigo inseparável de Arhpati.",
+   "campos": {
+    "Cargo": "Um dos Doze Pares",
+    "Personalidade": "Alegre, espalhafatoso, beberrão"
+   },
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Arhpati",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos Doze Pares, oposto de Alchulia: discreto, quase imperceptível, com controle da respiração e de movimentos silenciosos. Dizem que vagou anos pelo Deserto do Sul, enfrentou grandes perigos e se aliou aos Ksaros, conhecendo os mistérios dos Planaltos Vermelhos.",
+   "campos": {
+    "Cargo": "Um dos Doze Pares"
+   },
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Heranum",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos Doze Pares, destaca-se pela habilidade política: costura alianças desgastadas e fortalece a Companhia. Sua rede de espiões e colaboradores informa o paradeiro de qualquer pessoa em qualquer cidade. Prefere os bastidores.",
+   "campos": {
+    "Cargo": "Um dos Doze Pares; diplomata e espião"
+   },
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Liraiim",
+   "tipo": "personagem",
+   "aliases": [
+    "Laraiim"
+   ],
+   "resumo": "Um dos Doze Pares, foi ladrão, mercenário, assassino e santo antes de ocupar a cadeira; chegou perto de morrer próximo à Torre Rubra, uma de suas fixações. É o mais inquieto dos Doze e quase nunca ocupa sua cadeira.",
+   "campos": {
+    "Cargo": "Um dos Doze Pares",
+    "Nota": "O texto grafa 'Liraiim' no verbete e 'Laraiim' na citação de Hurmeli."
+   },
+   "paginas": [
+    201,
+    202
+   ]
+  },
+  {
+   "nome": "Pistusi",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Membro dos Doze Pares que cuida dos bens, propriedades e rotas de comércio dos Palátinus e comanda os associados, que não sabem estar diante de um dos Doze. Aparenta um homem entrando na velhice, hábil comerciante impossível de enganar, e usa também seus poderes mentais.",
+   "campos": {
+    "Cargo": "Um dos Doze Pares; tesoureiro e comerciante"
+   },
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Tapina",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Guardião do Templo Dourado, responsável por sua segurança e manutenção. Ficou paralítico das pernas na batalha contra o Círculo Hermético Arcondi e recuperou o movimento com o Jaral, mas isso exige concentração, por isso os irmãos o deixam no templo. Aparenta meia-idade, com longos cabelos presos ao estilo élfico.",
+   "campos": {
+    "Cargo": "Um dos Doze Pares; guardião do Templo Dourado"
+   },
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Anati",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos Doze Pares, coordena o treinamento de aprendizes e cavaleiros com ajuda de alguns argentuns. É implacável, e muitos atribuem a ele o reduzido número de Palátinus. Alto, magro, de ar intelectual, idade aparente de 30 a 50 anos, carrega uma bengala que esconde uma espada fina.",
+   "campos": {
+    "Cargo": "Um dos Doze Pares; mestre de treinamento"
+   },
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Aperu",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Um dos Doze Pares. Foi de tribo do deserto, abandonado criança por suas aptidões mentais, e salvo e treinado por Sunaraum. Teve desempenho nunca superado no treino e foi o que mais rápido chegou a Aurun. Gigante de mais de dois metros, careca, hábil com um par de cimitarras e o melhor dos Doze em combate sem Jaral.",
+   "campos": {
+    "Cargo": "Um dos Doze Pares",
+    "Raça": "Humano (de tribo do deserto)"
+   },
+   "paginas": [
+    202
+   ]
+  },
+  {
+   "nome": "Danugou",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Rei-Feiticeiro Arcondi, o Corruptor: seu toque ou fala corrompe a alma e faz o alvo atacar quem ama. Percorreu as Terras do Norte no primeiro ciclo, nunca teve exército, enviou o orbe de Cristol ao Dercam dos Treldorcais e hoje habita a Torre Rubra de Vrichem. Última forma: ancião de cajado. Símbolo: Lobo. Alchulia diz tê-lo feito fugir.",
+   "campos": {
+    "Cargo": "Rei-Feiticeiro Arcondi",
+    "Símbolo": "Lobo",
+    "Onde está": "Torre Rubra de Vrichem"
+   },
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Reis Feiticeiros Arcondi",
+   "tipo": "organizacao",
+   "aliases": [
+    "Reis Feiticeiros",
+    "Reis-Feiticeiros",
+    "Arcondi",
+    "Reis-Feiticeiros Arcondi",
+    "Deuses-reis"
+   ],
+   "resumo": "Nove magos do segundo ciclo que, pela Cerimônia de Ascensão, transferiram a alma para esferas de metal em corpos artificiais mutáveis e se proclamaram Deuses-reis, absorvendo almas dos fiéis para tornar-se deuses. Dominaram o oeste via os Rindus até o Cataclismo, que destruiu quatro; os cinco sobreviventes (Mechur, Vrichem, Marm, Danugou e Kumbhala) se refugiaram na Muralha dos Deuses e depois voltaram a agir por meio do Círculo Hermético de Arcondi.",
+   "campos": {
+    "Governo": "Teocracia: cada rei-feiticeiro governa uma possessão como Deus-rei",
+    "Economia": "Moedas quadradas e furadas de liga de ferro com a imagem dos Reis Feiticeiros",
+    "Membros": [
+     "Mechur",
+     "Vrichem",
+     "Marm",
+     "Danugou",
+     "Kumbhala",
+     "Karhou",
+     "Simhara",
+     "Kaniári",
+     "Tulaniu"
+    ],
+    "Relação com humanos (Império Aktar, dictineos, birsos)": "Fonte de poder que deve servi-los e adorá-los como deuses",
+    "Relação com Crinsom": "Ameaça a ser detida a todo custo pela devoção fanática a Tânis",
+    "Relação com Bestiais": "Filhos ingratos, refugo a ser eliminado",
+    "Relação com Tessaldarianos": "Nobres guerreiros e inimigos respeitados; os Treldorcais são seus servos mais fiéis",
+    "Poder comum": "Sopro de Vida",
+    "Sede": "Torres Rubras na Muralha dos Deuses"
+   },
+   "paginas": [
+    198,
+    209,
+    224
+   ]
+  },
+  {
+   "nome": "Bestial",
+   "tipo": "criatura",
+   "aliases": [
+    "Bestiais"
+   ],
+   "resumo": "Seres criados pela magia dos Reis Feiticeiros a partir de humanos transmutados, inspirados nos tessaldarianos. Os primeiros eram feras selvagens; os sobreviventes recobraram sanidade, formaram comunidades e uma língua rudimentar. Hoje têm um reino na Província Hermiria e são vistos como irmãos pelos tessaldarianos.",
+   "campos": {
+    "Categoria": "Transmutados"
+   },
+   "paginas": [
+    209,
+    215,
+    216
+   ]
+  },
+  {
+   "nome": "Crinsom",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Anões devotos de Tânis; Inapiz massacrou uma patrulha de nove crinsom caçadores de escravos bestiais.",
+   "campos": {},
+   "paginas": [
+    200,
+    201
+   ]
+  },
+  {
+   "nome": "Chajura",
+   "tipo": "cidade",
+   "aliases": [
+    "Cidade de Chajura"
+   ],
+   "resumo": "Capital da Província Hermiria, na ilha central, morada dos Bestiais. Construída na horizontal, sem prédios acima de três andares, estende-se por quilômetros ao redor do monte central, com uma pequena fortaleza no topo que é o centro político, militar e religioso dos bestiais.",
+   "campos": {
+    "Reino": "Província Hermiria"
+   },
+   "paginas": [
+    205,
+    219
+   ]
+  },
+  {
+   "nome": "Ksaros",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Povo temido com quem Arhpati se aliou durante suas andanças pelo Deserto do Sul; vivem nos Planaltos Vermelhos.",
+   "campos": {},
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Planaltos Vermelhos",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Terra misteriosa para os humanos, ligada aos Ksaros, no Deserto do Sul.",
+   "campos": {},
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Deserto do Sul",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Deserto onde Arhpati vagou anos e enfrentou grandes perigos.",
+   "campos": {},
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Torre Rubra",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Local, objeto de fixação de Liraiim, perto do qual ele quase morreu.",
+   "campos": {},
+   "paginas": [
+    201
+   ]
+  },
+  {
+   "nome": "Híctios",
+   "tipo": "povo",
+   "aliases": [
+    "Hictios"
+   ],
+   "resumo": "Povo que fundou a Companhia dos Palátinus; o Império Hictio é lembrado como época em que os magos eram temidos e perseguidos.",
+   "campos": {},
+   "paginas": [
+    200,
+    230
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Doze Pares",
+   "para": "Palátinus",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Doze Pares",
+   "para": "Palátinus",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Hatusa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Hatusa",
+   "para": "Baía de Tessaldar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo dos Iniciados",
+   "para": "Palátinus",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Templo Dourado",
+   "para": "Palátinus",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Tapina",
+   "para": "Templo Dourado",
+   "tipo": "governa"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Híctios",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Jaral",
+   "para": "Palátinus",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Jaral",
+   "para": "Teia da Ordem",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Aurun",
+   "para": "Palátinus",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Argentun",
+   "para": "Palátinus",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Cuprun",
+   "para": "Palátinus",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Cavaleiro (Palátinus)",
+   "para": "Palátinus",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Aprendiz (Palátinus)",
+   "para": "Palátinus",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Mapab",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Sunaraum",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Inapiz",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Hurmeli",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Alchulia",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Arhpati",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Heranum",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Liraiim",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Pistusi",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Tapina",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Anati",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Aperu",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Sunaraum",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sunaraum",
+   "para": "Aperu",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Inapiz",
+   "para": "Bestial",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Inapiz",
+   "para": "Crinsom",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Crinsom",
+   "para": "Bestial",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Alchulia",
+   "para": "Danugou",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Danugou",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Alchulia",
+   "para": "Arhpati",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Arhpati",
+   "para": "Ksaros",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Ksaros",
+   "para": "Planaltos Vermelhos",
+   "tipo": "habita"
+  },
+  {
+   "de": "Planaltos Vermelhos",
+   "para": "Deserto do Sul",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Liraiim",
+   "para": "Torre Rubra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Bestial",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Chajura",
+   "para": "Bestial",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

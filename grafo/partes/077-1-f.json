@@ -1,0 +1,235 @@
+{
+  "livro": "077",
+  "paginas": [55, 67],
+  "entidades": [
+    {
+      "nome": "Escalar Superfícies",
+      "tipo": "regra",
+      "aliases": ["Escalar Superfície"],
+      "resumo": "Permite escalar superfícies verticais ou quase verticais, naturais ou artificiais, e mover-se horizontalmente apoiado só nos braços. O Nível de Dificuldade depende de pontos de apoio e de equipamentos (pítons, ganchos, cordas).",
+      "campos": {
+        "Grupo": "Manobra",
+        "Atributo base": "Força",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Carga",
+        "Como funciona": "Velocidade de escalada = metade da VB; cada rolamento vale até percorrer a VB. Subir mais rápido: +1 nível por meia VB extra. Quem sofre dano de EF escalando precisa de novo teste Fácil ou cai; com EF 0 ou menos cai automaticamente.",
+        "Valores": "Rotineiro: inúmeros pontos de apoio. Fácil: muitos (base de montanha). Médio: bom número (muro de cidade, corda com nós). Difícil: poucos e espaçados (pico, muro de castelo). Muito Difícil: pouquíssimos (muro liso de prisão, corda lisa). Absurdo: percorrer a VB em uma rodada; abrir trilha. Impossível: superfície totalmente lisa sem equipamento."
+      },
+      "paginas": [55]
+    },
+    {
+      "nome": "Escapar",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Capacidade de libertar-se de amarras, algemas, agarrões e outras restrições sem força bruta, passar por lugares apertados e fazer nós eficientes. Também serve como reação imediata a uma tentativa de agarrão.",
+      "campos": {
+        "Grupo": "Subterfúgio",
+        "Atributo base": "Agilidade",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Armadura",
+        "Como funciona": "Cada tentativa contra amarras leva ao menos 1 rodada. Contra amarra de escapista talentoso, Teste Resistido; empate mantém amarrado mas permite tentar na rodada seguinte; fracasso aperta o nó e a próxima tentativa leva 1 minuto, dobrando a cada novo fracasso. Como reação a agarrão não gasta tempo.",
+        "Valores": "Rotineiro: torção de braço. Fácil: passagem um pouco estreita. Médio: nó normal de cordas. Difícil: imobilização de metade do corpo (lama, gosma); rede que não acertou em cheio. Muito Difícil: algemas justas; cavalete; escapar dos dedos de um gigante. Absurdo: imobilização total (rede, lodo, elemental da água). Impossível: abertura menor que o corpo; compartimento sem aberturas."
+      },
+      "paginas": [55, 56]
+    },
+    {
+      "nome": "Escrita",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade de ler e escrever documentos no idioma aprendido, reconhecer alfabetos e caligrafias e traduzir entre idiomas conhecidos. Não se confunde com o talento de escrever (Arte (Literatura)). Idiomas são ramos de conhecimento; só se escreve em idiomas que se saiba falar.",
+      "campos": {
+        "Grupo": "Conhecimento",
+        "Atributo base": "Intelecto",
+        "Teste sem nível": "Não",
+        "Restrita": "Sim",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "O ramo principal é escolhido ao comprar o primeiro nível (normalmente o idioma nativo); 1 ramo secundário extra a cada 4 pontos de Total; ramos adicionais têm +1 nível de dificuldade.",
+        "Valores": "Rotineiro: ler letra ruim; carta sofisticada. Fácil: texto arcaico. Médio: dialeto aparentado simples; reconhecer caligrafia. Difícil: texto complexo em dialeto aparentado. Muito Difícil: texto antigo em outro dialeto. Absurdo: reconhecer caligrafia única; compreender texto lacunar. Impossível: língua totalmente desconhecida."
+      },
+      "paginas": [56, 57]
+    },
+    {
+      "nome": "Etiqueta",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Conhecimento, por educação formal, das regras de conduta em sociedade e de seus símbolos e representantes (heráldica, nobreza). Permite portar-se bem, causar boa impressão e aprender rapidamente novos costumes por observação. Depende de interpretação do jogador: má interpretação pode aumentar o Nível de Dificuldade.",
+      "campos": {
+        "Grupo": "Influência",
+        "Atributo base": "Carisma",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Valores": "Rotineiro: aprender comportamento informal após 5 min de observação; falar com capitão da guarda ou cavaleiro; brasão de família real. Fácil: situação formal após 30 min; brasão de duques. Médio: autoridade de médio poder (duque, marquês); formal após 10 min. Difícil: rei ou imperador, baile de gala; formal após 5 min; brasão de conde. Muito Difícil: formal após 2 min; brasão de barão ou menos. Absurdo: agir naturalmente e agradar. Impossível: símbolo de família sem título; nome de escudeiros."
+      },
+      "paginas": [57, 58]
+    },
+    {
+      "nome": "Extrair Informação",
+      "tipo": "regra",
+      "aliases": ["Interrogatório", "Tortura"],
+      "resumo": "Habilidade de fazer alguém revelar o que não devia, por intimidação, interrogatório ou tortura. Exige concentração total e vantagem sobre o alvo; a vítima precisa ter a informação. Uma Falha entrega informação falsa tida como verdadeira.",
+      "campos": {
+        "Grupo": "Influência",
+        "Atributo base": "Percepção",
+        "Teste sem nível": "Sim",
+        "Restrita": "Sim",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Intimidação: 1 rodada; resultado numa frase curta. Interrogatório: sem dano físico, mínimo 5 min por interrogado; interrogar só uma pessoa dá -1 nível; 4 ou mais interrogados com conhecimento dá +1 nível. Tortura: 30 s por tentativa; teste como ataque contra defesa (RF). Alvo ainda com Energia Heroica só cede em resultado Absurdo. Falha na tortura causa 5 de dano de EF e desmaio por 10 min.",
+        "Valores": "Dano da tortura por resultado: Rotineiro 4 EF (sem obrigação de informar); Fácil 3 EF + 5 EH; Médio 2 EF + 10 EH; Difícil 1 EF + 20 EH; Muito Difícil 30 EH; Absurdo 40 EH e vítima obrigada a falar mesmo com EH. Evitar dano físico reduz o efeito em 1 nível."
+      },
+      "paginas": [58, 59]
+    },
+    {
+      "nome": "Furtar Objetos",
+      "tipo": "regra",
+      "aliases": ["Furto"],
+      "resumo": "Retirar ou colocar objetos no corpo ou roupas de alguém, ou tirar objetos de locais acessíveis, sem ser percebido. Cada tentativa leva 1 rodada. Quem está atento ao ladrão faz Teste Resistido de Usar os Sentidos contra Furtar Objetos; empate permite ao ladrão desistir; fracasso do ladrão = pego.",
+      "campos": {
+        "Grupo": "Subterfúgio",
+        "Atributo base": "Agilidade",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Elmo",
+        "Valores": "Rotineiro: vítima dormindo ou embriagada. Fácil: sóbria, mas desatenta. Médio: atenta como guarda em serviço. Difícil: consciente de ladrões por perto. Muito Difícil: portando o objeto e consciente de ladrões. Absurdo: objeto barulhento sem fazer barulho. Impossível: vítima identifica ladrão e intenção."
+      },
+      "paginas": [60]
+    },
+    {
+      "nome": "Jogatina",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Jogar cartas e jogos de tabuleiro, apostar com segurança, estimar probabilidades e trapacear. Jogos puramente de azar (dados, roleta) não recebem ajuda, a não ser trapaça. Trapacear é arriscado: uma Falha denuncia o trapaceiro e pode levar a violência e proibição de voltar ao local.",
+      "campos": {
+        "Grupo": "Subterfúgio",
+        "Atributo base": "Percepção",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Elmo",
+        "Como funciona": "Azar puro: o Mestre usa d20 ou d10 (roleta no d20; par ou ímpar no d10 ou d20). Dado viciado: preparo prévio, teste Médio secreto; marcar cartas durante o jogo: Difícil. Quem fiscaliza testa Jogatina resistido para detectar. Em jogo competitivo pode haver Teste Resistido entre jogadores (empate eleva apostas; cada tentativa leva 20 min, desempate +10 min).",
+        "Valores": "Rotineiro: cartas casuais sem apostas. Fácil: tabuleiro casual; trapacear amadores apostando. Médio: trapacear jogadores ruins; vencer oponente treinado. Difícil: trapacear treinados valendo aposta; marcar cartas; vencer oponente habilidoso. Muito Difícil: trapacear profissionais; vencer campeão. Absurdo: trapaça despercebida contra vários profissionais. Impossível: trapacear com fiscal ou em puro azar."
+      },
+      "paginas": [61, 62]
+    },
+    {
+      "nome": "Lidar com Animais",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Todo tipo de interação com animais: conhecer suas características, portar-se diante deles e treiná-los para truques simples (pegar objeto, atacar sob comando, dar a pata, fingir de morto). Também pode ser usada com outras criaturas irracionais.",
+      "campos": {
+        "Grupo": "Geral",
+        "Atributo base": "Percepção",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Um animal aprende sem grande dificuldade até 3 truques; cada truque leva 4 semanas e exige sucesso Fácil (ajustado pelo tipo de criatura), testado ao final. Falha: o animal nunca aprenderá com aquele treinador. Do 4º ao 6º truque cada um é 1 nível mais difícil (máximo Muito Difícil); depois só com resultado Absurdo. Animal criado em cativeiro é mais fácil que capturado adulto; herbívoro < onívoro < carnívoro; animais místicos +1 nível.",
+        "Valores": "Rotineiro: ordenhar vaca, tosar ovelha. Fácil: herbívoro criado em cativeiro; tornar amistoso um cão neutro. Médio: auxiliar parto de vaca; carnívoro capturado adulto. Difícil: conhecimento de animais selvagens; acalmar animal hostil não treinado. Muito Difícil: domar cavalo selvagem adulto; acalmar animal hostil treinado. Absurdo: acalmar carnívoro hostil faminto. Impossível: criaturas que não são animais (unicórnio, dragão, minotauro, demônio)."
+      },
+      "paginas": [62]
+    },
+    {
+      "nome": "Liderança",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade de impor respeito, confiança e eloquência a subordinados e plateias, treinável e aprendida sobretudo por soldados, bardos e sacerdotes. Serve para discursos, distrair guardas, motivar e comandar tropas e transmitir ordens por hierarquias de comando.",
+      "campos": {
+        "Grupo": "Influência",
+        "Atributo base": "Carisma",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Eloquência: conversa com início, meio e fim entre 1 minuto e 1 hora; sucesso cativa e a plateia sofre +2 níveis em testes para detectar ameaças não imediatas. Discurso interrompido: Teste Resistido de Liderança; empate começa a dispersar; novo empate 1 min depois dispersa. Hierarquia: Rotineiro para o escalão imediatamente abaixo e +1 nível por camada; leva 1 hora por camada (general com 4 camadas: Difícil). Moral e combate em massa estão no Livro de Criaturas.",
+        "Valores": "Rotineiro: atrair pequena multidão; soldados em batalha fácil. Fácil: distrair uma pessoa; soldados leais em batalha difícil. Médio: tornar assunto desinteressante agradável; soldados leais em batalha mortal. Difícil: grandes multidões com discurso interessante; conscritos em batalha difícil; manobra complexa. Muito Difícil: grandes multidões com assunto banal; conscritos em batalha mortal. Absurdo: encantar quase hipnoticamente. Impossível: atenção incondicional de todos; distrair irracionais."
+      },
+      "paginas": [63, 64]
+    },
+    {
+      "nome": "Língua",
+      "tipo": "regra",
+      "aliases": ["Idiomas"],
+      "resumo": "Conhecimento dos idiomas de Tagmar e da habilidade de compreendê-los ou reconhecê-los (dicção prejudicada, conversa na multidão, disfarçar sotaque, leitura labial a até 10 m). Não serve para perceber que alguém fala, mas para entender o que diz. Idiomas são ramos de conhecimento; o nativo é o principal.",
+      "campos": {
+        "Grupo": "Conhecimento",
+        "Atributo base": "Intelecto",
+        "Teste sem nível": "Não",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "1 ramo secundário extra a cada 4 pontos de Total (só o idioma de maior nível concede). Línguas secundárias são testadas com +1 nível. Todo nativo percebe sotaque; comprar a Língua de novo (nível 1) faz perder o sotaque, e o idioma passa a ter Coluna própria. O malês sempre carrega o sotaque da língua mãe. Disfarçar sotaque: teste Médio; fracasso é constrangedor, Falha causa mal-entendido.",
+        "Exemplo": "Humano com Intelecto 3 que gasta 1 ponto em élfico tem Total 4 e ganha 1 língua secundária; elfa com élfico nativo 1 e Intelecto 4 tem Total 5; ambos ganham outra secundária ao chegar a Total 8.",
+        "Valores": "Rotineiro: discurso rápido ou gírias. Fácil: discurso ritualístico; cochicho a poucos metros. Médio: encantamento complexo; leitura labial do tema. Difícil: dialeto aparentado ou arcaico; ouvir por parede; reconhecer sotaque; traduzir simultaneamente entre idiomas primários. Muito Difícil: falar dialeto aparentado sem errar; leitura labial exata. Absurdo: dialeto com poucas palavras conhecidas. Impossível: dialeto só pela entonação."
+      },
+      "paginas": [64, 65]
+    },
+    {
+      "nome": "Malabarismo",
+      "tipo": "regra",
+      "aliases": ["Prestidigitação"],
+      "resumo": "Grande destreza com mãos e pés para truques de prestidigitação, malabares e pegar objetos. Contrasta com Acrobacias (destreza corporal sem objetos). Em combate serve para movimentos exuberantes com a arma (puramente visuais, sem efeito prático) ou para pegar um objeto arremessado que não seja projétil de arma.",
+      "campos": {
+        "Grupo": "Manobra",
+        "Atributo base": "Agilidade",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Carga e Elmo",
+        "Como funciona": "Movimento exuberante: teste durante o turno, antes de qualquer ataque; Falha = 25% de dano em si, perde o ataque e dá Ataque Oportuno ao oponente. Pegar objeto arremessado: Médio (aerodinâmico) ou Muito Difícil (pesado); Falha = atingido nas mãos, dano direto na EF (25% se o ataque deu resultado Rotineiro) e -2 Colunas em ações com as mãos até tratamento Rotineiro de Medicina.",
+        "Valores": "Rotineiro: truques simples; pegar objeto arremessado. Fácil: malabares com facas ou tochas. Médio: pegar objeto em queda; coreografia; cuspir fogo. Difícil: malabares com machados ou martelos. Muito Difícil: segurar flecha lançada; manobras com armas de duas mãos. Absurdo: vantagem social (ovação). Impossível: agarrar arma pesada arremessada em combate."
+      },
+      "paginas": [65, 66]
+    },
+    {
+      "nome": "Manusear Armadilhas",
+      "tipo": "regra",
+      "aliases": ["Armadilhas"],
+      "resumo": "Localizar, criar, desarmar, modificar e rearmar armadilhas e passagens secretas. Só se desarma o que foi localizado. O Mestre rola em segredo: o jogador sempre acha que teve sucesso, mesmo no fracasso. Cada armadilha exige uma tentativa de localização.",
+      "campos": {
+        "Grupo": "Geral",
+        "Atributo base": "Percepção",
+        "Teste sem nível": "Não",
+        "Restrita": "Não",
+        "Penalidades": "Elmo",
+        "Como funciona": "Níveis valem para condições ideais; ajuste por pressa, pressão externa e acesso aos mecanismos. Construir armadilha complexa exige dias de trabalho, instalações e Carpintaria, Trabalhos Manuais e/ou Trabalho em Metal.",
+        "Valores": "Rotineiro: fundo falso amador. Fácil: armadilhas óbvias (poços camuflados, laços, redes). Médio: mecanismos complexos e passagens secretas. Difícil: intrincadas e bem camufladas. Muito Difícil: construir armadilha extremamente complexa; desativar uma em operação. Absurdo: múltiplas sequenciais ou paralelas. Impossível: armadilhas únicas e inusitadas (movimento, peso, luz, som, cheiro)."
+      },
+      "paginas": [65, 67]
+    }
+  ],
+  "relacoes": [
+    { "de": "Escalar Superfícies", "para": "Grupo Manobra", "tipo": "tipo_de" },
+    { "de": "Escapar", "para": "Grupo Subterfúgio", "tipo": "tipo_de" },
+    { "de": "Escrita", "para": "Grupo Conhecimento", "tipo": "tipo_de" },
+    { "de": "Etiqueta", "para": "Grupo Influência", "tipo": "tipo_de" },
+    { "de": "Extrair Informação", "para": "Grupo Influência", "tipo": "tipo_de" },
+    { "de": "Furtar Objetos", "para": "Grupo Subterfúgio", "tipo": "tipo_de" },
+    { "de": "Jogatina", "para": "Grupo Subterfúgio", "tipo": "tipo_de" },
+    { "de": "Lidar com Animais", "para": "Grupo Geral", "tipo": "tipo_de" },
+    { "de": "Liderança", "para": "Grupo Influência", "tipo": "tipo_de" },
+    { "de": "Língua", "para": "Grupo Conhecimento", "tipo": "tipo_de" },
+    { "de": "Malabarismo", "para": "Grupo Manobra", "tipo": "tipo_de" },
+    { "de": "Manusear Armadilhas", "para": "Grupo Geral", "tipo": "tipo_de" },
+    { "de": "Escalar Superfícies", "para": "Força", "tipo": "relacionado_a" },
+    { "de": "Escapar", "para": "Agilidade", "tipo": "relacionado_a" },
+    { "de": "Escrita", "para": "Intelecto", "tipo": "relacionado_a" },
+    { "de": "Etiqueta", "para": "Carisma", "tipo": "relacionado_a" },
+    { "de": "Extrair Informação", "para": "Percepção", "tipo": "relacionado_a" },
+    { "de": "Furtar Objetos", "para": "Agilidade", "tipo": "relacionado_a" },
+    { "de": "Jogatina", "para": "Percepção", "tipo": "relacionado_a" },
+    { "de": "Lidar com Animais", "para": "Percepção", "tipo": "relacionado_a" },
+    { "de": "Liderança", "para": "Carisma", "tipo": "relacionado_a" },
+    { "de": "Língua", "para": "Intelecto", "tipo": "relacionado_a" },
+    { "de": "Malabarismo", "para": "Agilidade", "tipo": "relacionado_a" },
+    { "de": "Manusear Armadilhas", "para": "Percepção", "tipo": "relacionado_a" },
+    { "de": "Escrita", "para": "Língua", "tipo": "relacionado_a" },
+    { "de": "Escrita", "para": "Arte", "tipo": "relacionado_a" },
+    { "de": "Furtar Objetos", "para": "Usar os Sentidos", "tipo": "relacionado_a" },
+    { "de": "Escapar", "para": "Teste de Resistência", "tipo": "usa" },
+    { "de": "Malabarismo", "para": "Acrobacias", "tipo": "relacionado_a" },
+    { "de": "Manusear Armadilhas", "para": "Carpintaria", "tipo": "relacionado_a" },
+    { "de": "Extrair Informação", "para": "Resistência Física", "tipo": "usa" },
+    { "de": "Liderança", "para": "Persuasão", "tipo": "relacionado_a" },
+    { "de": "Língua", "para": "Língua das Raças", "tipo": "relacionado_a" },
+    { "de": "Liderança", "para": "Bardo", "tipo": "relacionado_a" },
+    { "de": "Liderança", "para": "Sacerdote", "tipo": "relacionado_a" },
+    { "de": "Destravar Fechaduras", "para": "Manusear Armadilhas", "tipo": "relacionado_a" }
+  ]
+}

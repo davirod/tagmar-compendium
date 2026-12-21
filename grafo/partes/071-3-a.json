@@ -1,0 +1,949 @@
+{
+ "livro": "071",
+ "paginas": [
+  147,
+  170
+ ],
+ "entidades": [
+  {
+   "nome": "Imperecer",
+   "tipo": "magia",
+   "resumo": "Ritual de toque que faz o corpo do místico entrar em estado reverso de entropia, prendendo sua essência a uma rara gema. Mesmo ferido além do limite de inconsciência ou morte, o corpo fica inerte mas se regenera (reconstituição em no máximo 7 dias). A gema é o ponto fraco: se destruída ou atingida por Quebra de Encantos, o místico morre.",
+   "campos": {
+    "Evocação": "Ritual",
+    "Alcance": "Toque",
+    "Duração": "Variável",
+    "Custo": "10 moedas de ouro por nível de dificuldade em materiais, mais 100 moedas de ouro pela gema (à parte)",
+    "Níveis": [
+     "1: 6 meses",
+     "2: 1 ano",
+     "4: 4 anos",
+     "6: 7 anos",
+     "8: 10 anos",
+     "10: 13 anos"
+    ],
+    "Regras": "O ritual pode ser refeito antes do término, somando o tempo. Se o corpo é desintegrado ou fica inviável, memórias e magias ficam retidas na gema; se um ser de raça civilizada a toca, faz teste de RM x FA e, se falhar, troca de lugar com o místico (Intelecto, Aura e Carisma do místico; EF e demais atributos da vítima).",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    147
+   ]
+  },
+  {
+   "nome": "Incorporar",
+   "tipo": "magia",
+   "resumo": "Encanto poderosíssimo que reencarna uma alma presa em uma gema em um corpo sem alma de raça civilizada. A alma aprisionada não tem teste de RM. A alma mantém Intelecto, Aura e Carisma, e usa EF e demais atributos do novo corpo.",
+   "campos": {
+    "Evocação": "Variável",
+    "Alcance": "Toque",
+    "Duração": "Variável",
+    "Custo": "15 M.P. por nível de efeito",
+    "Níveis": [
+     "1: alvo até estágio 3, 1 dia",
+     "2: até estágio 5, 1 semana",
+     "4: até estágio 7, 1 mês",
+     "6: até estágio 9, 3 meses",
+     "8: até estágio 11, 6 meses",
+     "10: até estágio 13, 1 ano e 1 dia"
+    ],
+    "Regras": "Pode ser evocado de novo antes do término para prolongar; se o prazo expira, a alma é destruída. Combate, EH, Habilidades, Magias e Técnicas são os da alma, com o modificador racial do novo corpo.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    147,
+    148
+   ]
+  },
+  {
+   "nome": "Intensificar",
+   "tipo": "magia",
+   "resumo": "Feitiço usado em conjunto com outro (ou ao ingerir uma poção) para ampliar seu poder. Cada nível libera um tipo de bônus; o último permite acumular dois.",
+   "campos": {
+    "Evocação": "Variável",
+    "Alcance": "Pessoal",
+    "Duração": "uso",
+    "Níveis": [
+     "1: Prolongar (+Aura na duração)",
+     "3: Aperfeiçoar (+colunas de acerto indireto iguais à Aura)",
+     "5: Potencializar (+Aura no dano, cura e bônus de EF, EH e Absorção)",
+     "7: Estender (+metade do alcance; toque e pessoal não mudam)",
+     "9: escolher 2 bônus"
+    ],
+    "Regras": "Poções criadas com Intensificar não podem ser melhoradas na ingestão.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    148
+   ]
+  },
+  {
+   "nome": "Intuição",
+   "tipo": "magia",
+   "resumo": "Dá ao místico um sentido sobrenatural de alerta a perigos em raio de 15 metros, informando de ataques e de quem se aproxima furtivamente. Impede surpresa parcial ou completa e permite contra-atacar com a técnica Ataque Oportuno.",
+   "campos": {
+    "Evocação": "1 rodada",
+    "Alcance": "Pessoal",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: 30 min, imune a surpresa parcial, Ataque Oportuno +1",
+     "3: 1 hora, +2",
+     "5: 2 horas, imune a surpresa completa, +4",
+     "7: 4 horas, Ataque Oportuno ou Esquiva +6",
+     "9: 8 horas, Ataque Oportuno, Esquiva ou Desviar +8"
+    ],
+    "Regras": "Não concede conhecimento das técnicas de combate; os bônus valem para 1 uso contra só um dos alvos detectados.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    148,
+    149
+   ]
+  },
+  {
+   "nome": "Invisibilidade",
+   "tipo": "magia",
+   "resumo": "Torna o alvo (objeto ou criatura) opticamente indetectável, mas não incorpóreo: ainda pode ser achado por odor, barulho e marcas. Atacar, usar magia ou técnica de combate torna o alvo visível. Não garante surpresa completa.",
+   "campos": {
+    "Evocação": "Instantânea",
+    "Alcance": "Toque",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: objeto até 50 cm de lado, 10 min",
+     "2: objeto até 1 m ou criatura parada, 15 min",
+     "4: objeto até 1,5 m ou criatura sem movimentos rápidos, 30 min",
+     "6: objeto até 2 m ou criatura que corre e salta, ou 2 pessoas andando, 1 hora",
+     "8: objeto até 3 m, ou 3 pessoas, 2 horas",
+     "10: objeto até 5 m, ou 4 pessoas, 3 horas"
+    ],
+    "Regras": "Quem tenta perceber um invisível que evita barulho (Ações Furtivas) sofre penalidade de 2 níveis em Usar os Sentidos. Em grupo, a ação de qualquer um quebra a invisibilidade de todos, e os alvos devem ficar a menos de 20 m do evocador.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    149,
+    150
+   ]
+  },
+  {
+   "nome": "Invocar Espíritos",
+   "tipo": "magia",
+   "resumo": "O evocador convoca espíritos da natureza que atrapalham e retêm seus oponentes numa área centrada nele, impondo penalidades de coluna e podendo confinar alvos, que ficam sem agir. Místicos adversários na área precisam de teste de Concentração Difícil para evocar ou manter magias.",
+   "campos": {
+    "Evocação": "1 rodada",
+    "Alcance": "Variável",
+    "Duração": "10 rodadas",
+    "Níveis": [
+     "1: raio 2 m, -2 coluna",
+     "2: confina 1 alvo",
+     "4: raio 3 m, -3",
+     "6: confina até 2 alvos",
+     "8: raio 4 m, -4",
+     "10: confina até 3 alvos"
+    ],
+    "Regras": "Alvos confinados falham em RM contra a FA da magia, só têm Defesa Passiva (podem usar EH se atacados). Alvos de até 2 m de altura e 200 kg.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    150
+   ]
+  },
+  {
+   "nome": "Lâmina de Mana",
+   "tipo": "magia",
+   "resumo": "Cria ou encanta armas com mana, de modo que seus ataques afetam criaturas imunes a armas não mágicas. As armas criadas são sólidas, assumem a forma de qualquer arma das tabelas e não podem deixar as mãos do místico.",
+   "campos": {
+    "Evocação": "Instantânea",
+    "Alcance": "toque",
+    "Duração": "15 rodadas",
+    "Níveis": [
+     "1: encanta arma +1 dano ou coluna; cria arma 20(100%) ou duas 12(100%)",
+     "3: +2; arma 24(100%) ou duas 16(100%)",
+     "5: duas armas +3; arma 28(100%) ou duas 20(100%)",
+     "7: três armas +4",
+     "9: quatro armas +5"
+    ],
+    "Regras": "A coluna de ataque é o total no rito; dano conforme o nível mais Aura. Impede ataques à distância com arremessáveis. Permite bloquear ataques mágicos com técnicas de combate.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    150,
+    151
+   ]
+  },
+  {
+   "nome": "Lança Elemental",
+   "tipo": "magia",
+   "resumo": "Concentra energia elemental (fogo, água, terra, ar) ou paraelemental (gelo, eletricidade) numa lança de 1 metro arremessada no alvo. Vulnerável ao elemento sofre 1 nível de dano a mais; resistente, 1 a menos.",
+   "campos": {
+    "Evocação": "Instantânea",
+    "Alcance": "50 metros",
+    "Duração": "Instantânea",
+    "Níveis": [
+     "1: 20/15/10/5 de dano",
+     "2: 24/18/12/6",
+     "4: 28/21/14/7",
+     "6: 32/24/16/8",
+     "8: 36/27/18/9",
+     "10: 40/30/20/10"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    151
+   ]
+  },
+  {
+   "nome": "Legião de Almas",
+   "tipo": "magia",
+   "resumo": "Feitiço de ataque que invoca espíritos (reproduções da aura do evocador, sem consciência) para destruir a mente de um ou mais alvos, causando fadiga, tontura, desmaio, morte ou até loucura. Não afeta criaturas sem mente, como alguns construtos e mortos-vivos.",
+   "campos": {
+    "Evocação": "Instantânea",
+    "Alcance": "Variável",
+    "Duração": "Instantânea",
+    "Níveis": [
+     "1: 4 de dano em 2 alvos a até 20 m",
+     "2: 8 em 2 alvos a 25 m",
+     "4: 12 em 3 alvos a 30 m",
+     "6: 16 em 3 alvos a 35 m (+1 alvo por vítima que sofra dano na EF ou 100% da EH)",
+     "8: 20 em 4 alvos a 40 m",
+     "10: 24 em 4 alvos a 50 m"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    151,
+    152
+   ]
+  },
+  {
+   "nome": "Leitura",
+   "tipo": "magia",
+   "resumo": "Ao tocar um livro ou texto, o evocador sente a intenção do autor e conhece o conteúdo sem ler as palavras. Até o nível 7 não compreende escritura mágica; a partir do 7 decora o que lê (teste de Intelecto Médio para lembrar) e pode completar obras inacabadas (até 30% faltando).",
+   "campos": {
+    "Evocação": "Instantânea",
+    "Alcance": "Toque",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: 1 segundo por página em língua que domina, 10 rodadas",
+     "3: qualquer língua de raças civilizadas e selvagens, aponta códigos",
+     "5: compreende tudo ao toque, reduz 1 nível de dificuldade em Códigos",
+     "7: qualquer língua atual do plano material, -2 níveis em Códigos, completa obra inacabada",
+     "9: línguas atuais ou mortas do plano material e infernal, inclusive escritura mágica, -3 níveis em Códigos"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    152
+   ]
+  },
+  {
+   "nome": "Lenda Vívida",
+   "tipo": "magia",
+   "resumo": "Ritual que reaviva a lenda de um local: um objeto encantado, posto à vista de todos, faz quem tem conhecimento da lenda crer que ela será renovada e fazer os outros (que falhem em RM) partilharem da crença, creditando acontecimentos à lenda. Pode servir a lendas positivas ou negativas.",
+   "campos": {
+    "Evocação": "Ritual",
+    "Alcance": "Variável",
+    "Duração": "Variável",
+    "Custo": "de 1 a 48 M.O. conforme o nível",
+    "Níveis": [
+     "1: aldeia por 1 dia (1 M.O.)",
+     "2: aldeia, 1 semana (3 M.O.)",
+     "4: aldeia ou vila, 1 mês (6 M.O.)",
+     "6: aldeia ou vila, 3 meses (12 M.O.)",
+     "8: aldeia, vila ou cidade, 6 meses (24 M.O.)",
+     "10: aldeia, vila ou cidade, 1 ano e 1 dia (48 M.O.)"
+    ],
+    "Regras": "O objeto tem até 2 m³. Destruí-lo exige teste com FA igual ao total usado; se falhar, a pessoa teme ser amaldiçoada. Profecias da lenda começam a ocorrer em prazo estipulado pelo mestre.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    152,
+    153
+   ]
+  },
+  {
+   "nome": "Lendas",
+   "tipo": "magia",
+   "resumo": "Permite descobrir fatos relevantes sobre uma lenda, ouvindo alguém contá-la ou tocando objeto, local ou pessoa. Se não há lenda associada, nada é revelado e o karma é gasto. Só dá conhecimentos gerais; a decisão entre lenda e simples história cabe ao Mestre.",
+   "campos": {
+    "Evocação": "3 rodadas",
+    "Alcance": "Variável (audição ou toque)",
+    "Duração": "1 uso",
+    "Níveis": [
+     "1: discerne se a lenda existe ou se algo é lendário",
+     "2: epígrafe da lenda ou impressão mais forte",
+     "4: nome do local de onde surgiu a lenda",
+     "6: ao ouvir 3 pessoas, 1 fato relevante",
+     "8: ao ouvir 5 pessoas, 2 fatos relevantes",
+     "10: ritual de 10 moedas de ouro insere uma lenda (até 25 palavras) em objeto ou local; só Quebra de Encantos desfaz"
+    ],
+    "Regras": "A evocação é discreta; só um teste de Misticismo Muito difícil a detecta. Cada interlocutor deve acrescentar algo novo.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    153,
+    154
+   ]
+  },
+  {
+   "nome": "Libertação",
+   "tipo": "magia",
+   "resumo": "Liberta uma criatura animada, criada pelo próprio evocador, da função de guardiã para cumprir uma missão (até 25 palavras, sem critérios subjetivos). Ao fim do efeito a criatura vira apenas uma estátua; para reanimá-la usa-se o mesmo nível de Geoanimação.",
+   "campos": {
+    "Evocação": "10 minutos",
+    "Alcance": "5m",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: estátua animada, 2 dias",
+     "2: gárgula ou mais fraco, 4 dias",
+     "4: Golem de Argila ou mais fraco, 6 dias",
+     "6: Golem de Pedra ou mais fraco, 8 dias",
+     "8: Golem de Ferro ou mais fraco, 10 dias",
+     "10: qualquer das anteriores, uma por vez, duração permanente, missão mutável"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    154,
+    155
+   ]
+  },
+  {
+   "nome": "Linguagem",
+   "tipo": "magia",
+   "resumo": "Permite ao evocador compreender, falar, ler e escrever qualquer língua oral, escrita ou gestual. Línguas cujos sons ou gestos o evocador não consegue produzir (como as dos Goura e dos Napóis) só podem ser faladas a partir do efeito 7. Línguas mortas só no nível mais alto.",
+   "campos": {
+    "Evocação": "1 rodada",
+    "Alcance": "Pessoal",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: ler ou escrever uma língua comum da região, 1 hora",
+     "3: também compreender e falar, 3 horas",
+     "5: qualquer língua usada em Tagmar, várias por evocação, 6 horas",
+     "7: línguas de outros planos (ex.: Linguagem Demoníaca), sem limite de sons, 12 horas",
+     "9: língua morta, 1 dia"
+    ],
+    "Regras": "O uso artístico da escrita depende da habilidade Arte: Literatura.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Lugar de Honra",
+   "tipo": "magia",
+   "resumo": "Rito em que o herdeiro estabelece vínculo sobrenatural entre um povoado, uma pessoa ligada a ele e uma arma. O portador tem premonições de ataques ou tragédias no lugar e pode invocar o poder da honra do lugar para ganhar bônus temporários de atributos.",
+   "campos": {
+    "Evocação": "ritual",
+    "Alcance": "variável",
+    "Duração": "variado (vínculo dura 1 mês)",
+    "Custo": "1 mo por nível do efeito, mais uma arma encravada com o selo do lugar",
+    "Níveis": [
+     "1: 1x/dia, +1 Força por 5 rodadas",
+     "3: +1 Força e +1 Físico, 10 rodadas",
+     "5: +1 Força, Físico e Agilidade, 10 rodadas, 2x ao dia",
+     "7: também aumenta 10% de tamanho, EF e EH, até 15 rodadas",
+     "9: a transformação também afeta uma montaria"
+    ],
+    "Regras": "O ritual ocorre em lugar importante do povoado. Se sentir premonição, o portador deve voltar urgentemente ou perde o vínculo. Só um vínculo por pessoa com um povoado e uma arma.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    156
+   ]
+  },
+  {
+   "nome": "Maldição de Sangue",
+   "tipo": "magia",
+   "resumo": "O evocador usa o próprio sangue (sacrifica 1 ponto de EF a cada evocação) para encantar armas, que passam a contar como mágicas contra imunidade a danos não mágicos e impõem penalidade ao adversário atingido (100% de dano na EH ou qualquer dano na EF).",
+   "campos": {
+    "Evocação": "Instantânea",
+    "Alcance": "Toque",
+    "Duração": "1 hora",
+    "Níveis": [
+     "1: uma arma, -2 colunas por 2 rodadas",
+     "3: -4 colunas",
+     "5: até 2 armas",
+     "7: -5 colunas",
+     "9: -6 colunas e penalidade de 50% na VB, 3 rodadas"
+    ],
+    "Regras": "Penalidades não se acumulam, apenas renovam a duração. Testes de RF e RM não sofrem a penalidade.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    157
+   ]
+  },
+  {
+   "nome": "Maldições",
+   "tipo": "magia",
+   "resumo": "Encantamento temido e simples que aplica a uma vítima, local ou objeto uma condição prejudicial, de pequenos infortúnios a quase-morte, movido pelos sentimentos ruins do místico. Exige ligação com forças malignas ou favor direto de um deus. Sempre deixa uma marca profana; o nível 10 exige uma condição de quebra pronunciada no ritual.",
+   "campos": {
+    "Evocação": "variável (1 rodada nos níveis 1 a 6, 4 rodadas no 8, ritual no 10)",
+    "Alcance": "10 metros (exceto nível 10, 10 km)",
+    "Duração": "Permanente",
+    "Níveis": [
+     "1: marca/símbolo permanente que identifica o amaldiçoado",
+     "2: marca com aura ruim; pessoas evitam a vítima; área de 10 m de raio em locais e objetos",
+     "4: problema físico ou mental, até -3 em tarefa ou ataque",
+     "6: efeitos de -6, dificuldades médio a muito difícil",
+     "8: incapacidade total de uma tarefa; local com emoção forte (RM contra FA), modificadores de até -8",
+     "10: mal sobrenatural (torpor, loucura, mudança de personalidade); locais até uma cidade com penalidades de até -10; objetos com motivação, revelação e fixação (Paranoia)"
+    ],
+    "Regras": "Quebra com Quebra de Encantos de nível igual (exige saber que é maldição; teste Muito difícil de Misticismo). Quebra de Encantos em nível maior causa efeito rebote (teste de RM contra a FA do próprio desencanto, senão o místico é amaldiçoado ou ganha a loucura Dupla Personalidade). A maldição não se quebra com a morte do místico, mas se ele não era sacerdote ela fica sem condição específica. Maldição sobre a alma gera morto-vivo após a morte da vítima; Cruine nunca autoriza seus sacerdotes a usá-la assim.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    157,
+    158,
+    159,
+    160
+   ]
+  },
+  {
+   "nome": "Manipulação de Luz",
+   "tipo": "magia",
+   "resumo": "Cria luz ou escuridão em volume esférico, sobre uma área ou vinculado a uma criatura que falhe na RM. Luz tênue ilumina como tocha; Luz Forte prejudica e cega; Escuridão Parcial ou Total impõe ajustes de cegueira, mesmo a quem enxerga no escuro, como anões e orcos.",
+   "campos": {
+    "Evocação": "Instantânea",
+    "Alcance": "30 metros",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: foco tênue 4 m por 10 min, ou raio 1 m de Luz Forte/Escuridão Parcial por 5 rodadas (-2 colunas)",
+     "2: 8 m por 30 min, ou raio 3 m por 10 rodadas (-3)",
+     "4: dois focos, 12 m por 1 hora, ou raio 1 m Luz Forte/Escuridão Total por 15 rodadas (perde a ação, cego 2 rodadas, -4)",
+     "6: dois focos 16 m por 2 horas, ou raio 3 m por 20 rodadas (cego 4, -5)",
+     "8: três focos 20 m por 4 horas, ou raio 10 m por 25 rodadas (cego 10, -6)",
+     "10: três focos 30 m por 8 horas, ou raio 30 m por 30 rodadas (cego 20, -7; luz de dia claro, afasta certos mortos-vivos por 10 rodadas)"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    160,
+    161
+   ]
+  },
+  {
+   "nome": "Manipular Códigos",
+   "tipo": "magia",
+   "resumo": "Permite analisar a presença de mensagens secretas (e quebrá-las conforme o efeito) em pergaminhos, livros, pinturas e outras obras, ou criar mensagens secretas com tinta permanentemente invisível. Também extrai mensagens ocultadas por outras magias, como Criptograma Místico.",
+   "campos": {
+    "Evocação": "Variável (análise 1 minuto; criação 1 hora, 1 m.p. em tinta)",
+    "Alcance": "Toque",
+    "Duração": "Variável (análise 1 uso; criação permanente)",
+    "Níveis": [
+     "1: revela presença, origem e chave simples; cria mensagem até 20x30 cm",
+     "3: dicas sobre autor, chave moderada; até 40x60 cm",
+     "5: data e autor (se já leu algo dele); até 80x120 cm",
+     "7: revela o autor; até 160x240 cm",
+     "9: permite alterar a mensagem e reocultá-la; até 320x480 cm"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    161,
+    162
+   ]
+  },
+  {
+   "nome": "Manipular Materiais",
+   "tipo": "magia",
+   "resumo": "Rito de berserker que extrai e refina matéria-prima direto da fonte sem ferramentas (extrair minério, curtir couro, secar madeira, fundir ligas). Usado junto com Artifício, dispensa ferramentas na criação e reparo de objetos e dobra a velocidade; ossos viram armas, elmos, escudos e armaduras leves de durabilidade equivalente à do metal.",
+   "campos": {
+    "Evocação": "Variável (10 minutos, 40 rodadas)",
+    "Alcance": "Toque",
+    "Duração": "Permanente",
+    "Níveis": [
+     "1: até 30 cm cúbicos",
+     "2: 45 cm cúbicos",
+     "4: 60 cm cúbicos",
+     "6: 90 cm cúbicos",
+     "8: 1,2 m cúbicos",
+     "10: 1,5 m cúbicos"
+    ],
+    "Regras": "Não pode ser anulado por quebra de encantos. Objetos menos rústicos exigem ao menos uma faca. Reparo exige material para substituir partes faltantes e restaura toda a durabilidade.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    162
+   ]
+  },
+  {
+   "nome": "Mão do Destino",
+   "tipo": "magia",
+   "resumo": "Evocada ao mesmo tempo em que o místico usa uma habilidade, faz o místico encontrar por sensações a melhor forma de executá-la, limitando o pior resultado possível do teste.",
+   "campos": {
+    "Evocação": "Instantânea",
+    "Alcance": "Pessoal",
+    "Duração": "Uso",
+    "Níveis": [
+     "1: resultado verde (falha) vira branco (Rotineiro)",
+     "2: pior resultado amarelo (Fácil)",
+     "4: laranja (Média)",
+     "6: vermelho (Difícil)",
+     "8: azul (Muito Difícil)",
+     "10: tarefa Absurda vira Muito Difícil e Impossível vira Absurda"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    162,
+    163
+   ]
+  },
+  {
+   "nome": "Marca Antimagia",
+   "tipo": "magia",
+   "resumo": "O místico pinta o corpo com corantes (sangue, extrato de insetos ou ervas, solo) para aumentar muito sua resistência a magia e a efeitos que afetam a mente. As pinturas seguem tradições familiares ou criação própria.",
+   "campos": {
+    "Evocação": "10 minutos",
+    "Alcance": "Pessoal",
+    "Duração": "12 Horas",
+    "Níveis": [
+     "1: dano mágico reduzido em 3 + Aura",
+     "3: reduz 6 + Aura; magias nocivas à mente de total inferior não surtem efeito",
+     "5: reduz 9 + Aura; imune a efeitos nocivos à mente de total igual ou inferior",
+     "7: reduz 12 + Aura; soma Aura novamente na RM",
+     "9: reduz 15 + Aura; ao falhar a primeira RM pode rolar de novo"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    163
+   ]
+  },
+  {
+   "nome": "Marca da Vitalidade",
+   "tipo": "magia",
+   "resumo": "O evocador sacrifica 1 ponto de EF e usa o próprio sangue para marcar rosto e tronco, estimulando vitalidade e tenacidade. Não pode usar armadura, elmo nem escudo, ou o rito perde o efeito. Junto com Fúria de Sangue dá imunidade a efeitos críticos (exceto morte instantânea).",
+   "campos": {
+    "Evocação": "10 minutos",
+    "Alcance": "Pessoal",
+    "Duração": "12 horas",
+    "Níveis": [
+     "1: +8 EF",
+     "3: +16 EF e +1 defesa",
+     "5: +24 EF e +2 defesa",
+     "7: +32 EF e +3 defesa",
+     "9: +40 EF e +4 defesa"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    163,
+    164
+   ]
+  },
+  {
+   "nome": "Marca de Aço",
+   "tipo": "magia",
+   "resumo": "O evocador pinta corpo, armadura ou elmo, tornando vontade e corpo fortes como o aço. Armadura e elmo pintados não podem ser removidos sem encerrar o efeito.",
+   "campos": {
+    "Evocação": "10 minutos",
+    "Alcance": "Pessoal",
+    "Duração": "12 Horas",
+    "Níveis": [
+     "1: defesa +1 e M, imunidade a dor, bônus em colunas contra cair inconsciente",
+     "3: imune a medo e covardia de FA igual ou menor ao total",
+     "5: defesa P e +2, continua lutando até -10 de EF",
+     "7: lutando até -15 EF, imune a efeitos que afetam a mente de FA igual ou menor",
+     "9: reduz o dano recebido em 1 nível (25%)"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    164
+   ]
+  },
+  {
+   "nome": "Marca de Guerra",
+   "tipo": "magia",
+   "aliases": [
+    "Marca Heroica"
+   ],
+   "resumo": "Rito de berserker: pintura no pescoço e rosto com ervas e óleos raros. Em combate real, o grito de guerra ativa a marca por 5 rodadas, uma vez por combate, restaurando ou concedendo EH temporária. Os efeitos são listados como Marca Heroica.",
+   "campos": {
+    "Evocação": "10 min",
+    "Alcance": "Pessoal",
+    "Duração": "12 h",
+    "Níveis": [
+     "1: grito durante as ações, +1 EH por rodada por 5 rodadas",
+     "3: rodada inteira bradando; aliados em 15 m ganham 3 EH por rodada por 3 rodadas",
+     "5: +5 EH por rodada por 5 rodadas e imunidade a medo",
+     "7: aliados em 15 m ganham 5 EH por rodada por 5 rodadas e imunidade a medo",
+     "9: oponentes em 15 m fazem RM para não fugir amedrontados"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    164,
+    165
+   ]
+  },
+  {
+   "nome": "Marcas de Batalha",
+   "tipo": "magia",
+   "resumo": "Rito de marca comum a praticamente todos os berserkeres: pintam o rosto com tintas escuras de insetos ou ervas, em desenhos herdados da família, para ficar mais rápidos e ferozes. Todos os níveis são cumulativos.",
+   "campos": {
+    "Evocação": "5 minutos",
+    "Alcance": "Pessoal",
+    "Duração": "8 horas",
+    "Níveis": [
+     "1: Veloz, +2 defesa ativa",
+     "3: Diligente, +2 em dano e ataques com armas físicas",
+     "5: Duro, 1 nível de bônus para não cair inconsciente",
+     "7: Audaz, +2 no dano (total +4) e imunidade a medo de FA menor ou igual",
+     "9: Obstinado, 50 pontos de EH temporária e +1 de dano (total +5)"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    165
+   ]
+  },
+  {
+   "nome": "Marionetes Místicas",
+   "tipo": "magia",
+   "resumo": "Ritual que encanta marionetes de madeira humanoides com energia do evocador e depois as anima como cópias dele (mesmos atributos, EH e capacidades físicas), mas com apenas 7 EF, sem mente, sem karma e sem magias. O místico controla uma, duas (nível 5) ou três (nível 9) ao mesmo tempo sem perder a ação.",
+   "campos": {
+    "Evocação": "Variável",
+    "Alcance": "Variável",
+    "Duração": "Variável",
+    "Custo": "Marionete 2 M.O. (simples) a 5 M.O. (realística); conectores 5 M.O.",
+    "Níveis": [
+     "1: distância 10 m ou controla 1 marionete por 10 rodadas",
+     "3: 20 m, 20 rodadas",
+     "5: 30 m, 30 rodadas",
+     "7: 40 m, 40 rodadas",
+     "9: 50 m, 50 rodadas; pode conjurar magia saindo da marionete"
+    ],
+    "Regras": "Encantos diretos sofridos pela marionete são redirecionados ao místico (teste de RM por alvo). Dano na EF quebra o controle; a -16 EF o ritual colapsa. Fazer a marionete exige carpintaria Média ou Muito Difícil.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    165,
+    166
+   ]
+  },
+  {
+   "nome": "Materializar",
+   "tipo": "magia",
+   "resumo": "Gera uma réplica exata de um objeto, com as mesmas capacidades, mas instável: pode colapsar durante o uso (1 em 1D10 a cada uso). A evocação exige doar EF (um quinto da EF atual, instantânea, ou 1 EF em 20 rodadas), que não se recupera enquanto o encanto durar. Objetos com aura têm direito a RM.",
+   "campos": {
+    "Evocação": "Variável",
+    "Alcance": "Toque",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: 1 propriedade, até 3 kg, 1 hora",
+     "2: 2 propriedades, 6 kg, 2 horas",
+     "4: 3 propriedades, 12 kg, 4 horas",
+     "6: 4 propriedades, 24 kg, 8 horas",
+     "8: 5 propriedades, 48 kg, 16 horas",
+     "10: todas as propriedades, até 96 kg, 32 horas"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    166,
+    167
+   ]
+  },
+  {
+   "nome": "Medo",
+   "tipo": "magia",
+   "resumo": "Traz à tona os medos irracionais da vítima, que, se falhar na RM, foge apavorada durante o encanto. Se não puder se afastar, tenta ficar o mais longe possível do evocador.",
+   "campos": {
+    "Evocação": "Instantânea",
+    "Alcance": "Variável",
+    "Duração": "10 rodadas",
+    "Níveis": [
+     "1: 1 pessoa a até 1 m",
+     "2: 1 pessoa a 10 m",
+     "4: até 2 pessoas a 10 m",
+     "6: até 3 pessoas a 10 m",
+     "8: até 4 pessoas a 15 m"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    167
+   ]
+  },
+  {
+   "nome": "Memória Assimilada",
+   "tipo": "magia",
+   "resumo": "Após uma rodada concentrado numa plateia de mais de 5 pessoas em raio de 30 m, o evocador absorve algo das memórias e do inconsciente coletivo delas, ganhando bônus de nível em habilidades, técnicas ou grupos de armas.",
+   "campos": {
+    "Evocação": "1 rodada",
+    "Alcance": "30 m",
+    "Duração": "variável",
+    "Níveis": [
+     "1: percebe sentimentos entre os presentes; +1 nível em habilidades do grupo Influência por 30 min",
+     "3: +1 nível em 3 habilidades do grupo Profissional por 4 horas",
+     "5: +1 nível em 2 Profissional, 2 Conhecimento e 1 técnica de combate por 8 horas",
+     "7: +1 nível em 5 características (habilidades, técnicas, grupos de armas) por 12 horas",
+     "9: bônus de 2 níveis"
+    ],
+    "Regras": "Nos efeitos 7 e 9, ao assimilar grupo de armas o bônus é em colunas iguais ao nível do efeito.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    167,
+    168
+   ]
+  },
+  {
+   "nome": "Mensagem dos Sonhos",
+   "tipo": "magia",
+   "resumo": "Permite ao sonhador enviar mensagens a pessoas que conhece, que as recebem em qualquer distância na próxima vez que dormirem, com o sonhador aparecendo no sonho. O evocador deve se manter concentrado pela duração.",
+   "campos": {
+    "Evocação": "1 minuto",
+    "Alcance": "-",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: mensagem de 1 minuto para 1 pessoa",
+     "2: 1 minuto para até 3 pessoas",
+     "4: até 5 minutos para até 3 pessoas",
+     "6: conversa telepática de até 1 minuto com 1 pessoa",
+     "8: conversa de até 5 minutos",
+     "10: até 5 pessoas entram numa sala de reunião onírica por até 10 minutos e podem conversar"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    168
+   ]
+  },
+  {
+   "nome": "Mesmerizar",
+   "tipo": "magia",
+   "resumo": "Usa a música para acelerar a recuperação de criaturas debilitadas que estejam descansando. Ao fim, quem recuperou energia sente-se completamente descansado. Só uma vez por dia; interrompida antes da metade não restaura nada, depois da metade restaura metade. Não recupera karma do evocador.",
+   "campos": {
+    "Evocação": "6 horas",
+    "Alcance": "5 metros de raio",
+    "Duração": "Permanente",
+    "Níveis": [
+     "1: 2 EF e 10 EH",
+     "3: 4 EF, 10 EH e 5 karma",
+     "5: 4 EF, 10 EH e todo o karma",
+     "7: 4 EF e toda a EH e karma",
+     "9: recupera totalmente EF, EH e Karma"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    168,
+    169
+   ]
+  },
+  {
+   "nome": "Mestre das Feras",
+   "tipo": "magia",
+   "resumo": "O místico emana presença dominadora sobre uma criatura mística irracional que, se falhar na RM, o aceita como líder. Pode ser temporário (instantâneo) ou permanente (ritual, só em ambiente natural, até a morte de um dos dois). Trair o animal é ofensa gravíssima: se a criatura morrer por culpa do evocador, ele fica atordoado por 3 horas e perde seus poderes até cumprir uma missão de redenção.",
+   "campos": {
+    "Evocação": "Variável",
+    "Alcance": "10 metros",
+    "Duração": "Variável",
+    "Custo": "ritual de 1 M.O. por nível",
+    "Níveis": [
+     "1: um favor, criatura de Estágio 3 ou menos",
+     "3: 1 dia, Estágio 7 ou menos",
+     "5: 2 dias, Estágio 11 ou menos",
+     "7: 4 dias, Estágio 15 ou menos",
+     "9: 7 dias, até o dobro do Estágio do evocador"
+    ],
+    "Regras": "No máximo 3 criaturas temporárias e 1 permanente. O místico só compreende a criatura afetada, não a espécie. A criatura é tratada como animal.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    169,
+    170
+   ]
+  },
+  {
+   "nome": "Mestre de Armas",
+   "tipo": "magia",
+   "resumo": "Ao tocar uma arma, o evocador a manuseia com extensão total de suas capacidades: soma o nível do rito ao grupo de armas (limitado ao estágio do místico). Também permite usar objeto comum como arma, com resistência, dano e modificadores equivalentes.",
+   "campos": {
+    "Evocação": "Instantânea",
+    "Alcance": "Toque",
+    "Duração": "12 horas",
+    "Níveis": [
+     "1: armas leves ou improvisada leve, dano 12(100%)",
+     "2: armas médias, dano 16(100%)",
+     "4: armas pesadas, dano 20(100%)",
+     "6: dano 24(100%)",
+     "8: dano 28(100%)",
+     "10: dano 32(100%)"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    170
+   ]
+  },
+  {
+   "nome": "Metamorfose",
+   "tipo": "magia",
+   "resumo": "O místico assume a forma de um animal de sua escolha (precisa de parte do corpo do animal), adotando EF, Atributos, Defesa e VB do animal, mas mantendo Intelecto e Aura. Itens carregados se transformam junto. Nos níveis altos pode ganhar as caracterizações Alpha, Gigante e Mini.",
+   "campos": {
+    "Evocação": "Instantânea",
+    "Alcance": "Pessoal",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: animal pequeno (pássaro, lobo), 1 hora",
+     "2: médio (tigre, leão), 3 horas",
+     "4: grande (rinoceronte, búfalo, urso) ou gigante, usa feitiços não rituais, 6 horas",
+     "6: pode falar; caracterização Alpha, 12 horas",
+     "8: Alpha, Gigante ou Mini, 1 dia",
+     "10: pode trocar de forma enquanto ativa; ataques mágicos, 1 dia"
+    ],
+    "Regras": "EH é a do usuário mais metade da do animal. Habilidades, técnicas, colunas de ataque, RM e RF do animal são reajustados ao nível do usuário.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    170,
+    171
+   ]
+  },
+  {
+   "nome": "Fúria de Sangue",
+   "tipo": "magia",
+   "resumo": "Magia citada como complementar de Marca da Vitalidade; seus detalhes não são descritos neste trecho.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   }
+  },
+  {
+   "nome": "Armadura Espectral",
+   "tipo": "magia",
+   "resumo": "Rito citado em Lâmina de Mana; sua duração limita a das armas criadas; detalhes não descritos neste trecho.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   }
+  },
+  {
+   "nome": "Imbuir Espírito",
+   "tipo": "magia",
+   "resumo": "Rito citado em Mestre de Armas; detalhes não descritos neste trecho.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   }
+  },
+  {
+   "nome": "Artifício",
+   "tipo": "magia",
+   "resumo": "Rito de criação e reparo de objetos, usado em conjunto com Manipular Materiais; detalhes não descritos neste trecho.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   }
+  },
+  {
+   "nome": "Geoanimação",
+   "tipo": "magia",
+   "resumo": "Magia que cria criaturas animadas de pedra e similares (estátuas, gárgulas, golens); citada em Libertação.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   }
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "resumo": "Divindade citada em Maldições: jamais autoriza seus sacerdotes a lançar Maldições sobre a alma da vítima.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   }
+  },
+  {
+   "nome": "Berserker",
+   "tipo": "profissao",
+   "resumo": "Profissão cujos ritos de marcas (Marcas de Batalha, Marca de Guerra, Manipular Materiais) aparecem nesta seção.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   }
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Imperecer",
+   "para": "Quebra de Encantos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Incorporar",
+   "para": "Imperecer",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Libertação",
+   "para": "Geoanimação",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lendas",
+   "para": "Lenda Vívida",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lendas",
+   "para": "Quebra de Encantos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Maldições",
+   "para": "Quebra de Encantos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Maldições",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Maldição de Sangue",
+   "para": "Maldições",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lâmina de Mana",
+   "para": "Armadura Espectral",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Manipular Materiais",
+   "para": "Artifício",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Manipular Códigos",
+   "para": "Leitura",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Marca da Vitalidade",
+   "para": "Fúria de Sangue",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Mestre de Armas",
+   "para": "Imbuir Espírito",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Berserker",
+   "para": "Manipular Materiais",
+   "tipo": "usa"
+  },
+  {
+   "de": "Berserker",
+   "para": "Marcas de Batalha",
+   "tipo": "usa"
+  },
+  {
+   "de": "Berserker",
+   "para": "Marca de Guerra",
+   "tipo": "usa"
+  }
+ ]
+}

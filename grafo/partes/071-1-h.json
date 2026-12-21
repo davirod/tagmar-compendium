@@ -1,0 +1,406 @@
+{
+ "livro": "071",
+ "paginas": [
+  77,
+  83
+ ],
+ "entidades": [
+  {
+   "nome": "Agilidade Felina",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Rito que imbui no corpo do evocador a agilidade e os instintos aguçados dos felinos, com reflexos que dificultam surpresas e favorecem emboscadas.",
+   "campos": {
+    "Profissões": "Berserker (Tradição da Fera)",
+    "Evocação": "Instantânea",
+    "Alcance": "Pessoal",
+    "Duração": "10 rodadas",
+    "Níveis": [
+     "1: +1 em Agilidade",
+     "3: idem, e pode usar a técnica Desviar no total da FA da magia sem perder a ação",
+     "5: idem, mas +2 em Agilidade",
+     "7: idem, e pode usar Defletir Ataque no total da FA da magia sem perder a ação",
+     "9: idem, mas +3 em Agilidade"
+    ],
+    "Como funciona": "Um nível de dificuldade a menos para evitar surpresa (e a surpresa falha vira parcial); quem é emboscado tem um nível a mais de dificuldade para perceber o evocador.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    77
+   ]
+  },
+  {
+   "nome": "Alucinação",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Feitiço discreto, não perceptível normalmente, que afeta um ou mais sentidos de uma pessoa e a faz perceber apenas o que o evocador deseja, se falhar na Resistência à Magia.",
+   "campos": {
+    "Profissões": "Bardo (Confraria dos Encantadores)",
+    "Evocação": "Instantânea",
+    "Alcance": "20 metros",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: 1 sentido por 3 rodadas",
+     "2: 1 sentido por 5 rodadas",
+     "4: 2 sentidos por 3 rodadas",
+     "5: 2 sentidos por 5 rodadas",
+     "6: 3 sentidos por 3 rodadas",
+     "7: 3 sentidos por 5 rodadas",
+     "8: 4 sentidos por 5 rodadas",
+     "9: 4 sentidos por 8 rodadas",
+     "10: 5 sentidos por 5 rodadas"
+    ],
+    "Como funciona": "O evocador pode mudar o que a vítima percebe enquanto ela estiver no alcance e no seu campo de visão; se se afastar, a vítima continua percebendo o que foi determinado até o fim da duração. Só a vítima percebe a alucinação. Às vezes ela pode tentar Percepção difícil para notar que algo não é normal, mas continua sob o efeito.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    77,
+    78
+   ]
+  },
+  {
+   "nome": "Amigo Imaginário",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Feitiço ritual do Caminho dos Sonhos que extrai material do Éter para criar uma entidade, o Amigo Imaginário, que acompanha o Sonhador no mundo dos sonhos e pode ser convocada ao Plano Material.",
+   "campos": {
+    "Profissões": "Feiticeiro (Caminho dos Sonhos)",
+    "Evocação": "Variável",
+    "Alcance": "5 m",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: cria ou evoca um Amigo Imaginário Menor",
+     "3: Tipo I",
+     "5: Tipo II",
+     "7: Tipo III",
+     "9: Tipo IV"
+    ],
+    "Como funciona": [
+     "Criação por evocação ritual, custo de 1 mo por nível; o jogador escolhe a personalidade e monta a ficha com base na criatura Amigo Imaginário",
+     "Convocação breve: 1 rodada para evocar, estadia de 20 rodadas",
+     "Convocação longa: 1 minuto, permanece até o Sonhador precisar dormir",
+     "Aparece a até 5 m do Sonhador",
+     "Volta ao mundo dos sonhos se o Sonhador dorme ou fica inconsciente, se o amigo se afasta mais de 100 m, ou se sua EH chega a zero",
+     "Só um amigo por dia em convocação longa; convocações breves para até tantos amigos quanto o atributo Aura do Sonhador",
+     "Amigos de convocação longa que passam muito tempo com o Sonhador podem evoluir pela regra de evolução de criaturas, a critério do Mestre"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    78,
+    79
+   ]
+  },
+  {
+   "nome": "Amizade",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Encanto que torna a vítima mais receptiva às ideias do evocador, caso ela falhe na Resistência à Magia, até anular a personalidade nos níveis altos, sempre limitada pela sua índole.",
+   "campos": {
+    "Profissões": "Feiticeiro (Caminho do Destino)",
+    "Evocação": "Instantânea",
+    "Alcance": "20 metros",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: criatura inteligente mais simpática; um pequeno favor razoável; dura até o favor ser feito",
+     "2: considera o evocador um bom amigo e atende desejos que não contrariem sua índole, deveres ou a prejudiquem muito; 1 hora",
+     "4: pode fazer algo que a prejudique (não a mate)",
+     "6: idem, dura uma semana",
+     "8: despreza deveres para ajudar o evocador",
+     "10: idem, dura um mês"
+    ],
+    "Como funciona": "A vítima se lembra de tudo ao fim do efeito e pode perceber que foi enfeitiçada com teste de percepção de dificuldade a critério do Mestre; quanto mais incomum o comportamento, mais fácil o teste. Nada contra a índole é atendido.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    79
+   ]
+  },
+  {
+   "nome": "Amplificar",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Encanto que condensa energia primordial numa pequena esfera que, enquanto o místico a possui, amplifica outros encantos que ele evoca. Só pode haver uma esfera por vez.",
+   "campos": {
+    "Profissões": "Mago (Colégio Cronomântico)",
+    "Evocação": "10 rodadas",
+    "Alcance": "Variável",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: escolhe um bônus, 2 usos",
+     "3: dois bônus, 4 usos",
+     "5: três bônus, 6 usos",
+     "7: quatro bônus, 8 usos",
+     "9: cinco bônus, 10 usos"
+    ],
+    "Como funciona": "Bônus possíveis a outro encanto: +6 rodadas de duração, +5 em qualquer número escrito num nível, +4 no dano base, +3 colunas (magias indiretas) ou +1 coluna (diretas), alcance +50% do alcance final, ou -1 de karma gasto (sem anular o gasto). Evocar de novo ou gastar o último uso colapsa a esfera.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    79,
+    80
+   ]
+  },
+  {
+   "nome": "Amuleto Protetor",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Ritual que usa sangue de uma criatura para imbuir 1 ponto de EF em um objeto rústico com a aparência do doador (no mínimo 4 cm de diâmetro), concedendo proteção ao próprio doador, que perde dano antes da EF.",
+   "campos": {
+    "Profissões": "Feiticeiro (Caminho do Destino)",
+    "Evocação": "Ritual",
+    "Alcance": "Toque",
+    "Duração": "1 semana",
+    "Níveis": [
+     "1: proteção 5",
+     "2: proteção 7",
+     "4: proteção 9",
+     "6: proteção 11",
+     "8: proteção 13",
+     "10: proteção 15"
+    ],
+    "Como funciona": [
+     "Custo do ritual: 7 M.P. por nível",
+     "Dano na EF é aplicado primeiro ao amuleto, de forma permanente; a EF doada se recupera normalmente",
+     "Só o doador recebe a proteção, com o amuleto dentro do alcance da sua aura",
+     "Número máximo de amuletos igual à Aura do místico, e só um por indivíduo; excedido, os mais antigos perdem o efeito"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Analisar",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Rito do Berserker ferreiro que permite analisar objetos, estruturas ou materiais, descobrindo composição, funcionamento e valor.",
+   "campos": {
+    "Profissões": "Berserker (Tradição do Ferro)",
+    "Evocação": "Instantânea",
+    "Alcance": "Toque",
+    "Duração": "Uso",
+    "Níveis": [
+     "1: avalia valor e integridade de um objeto ou propriedades de um material não mágico",
+     "3: idem, e estruturas pequenas (casas, pontes, torres, barcos pesqueiros), materiais e funcionamento",
+     "5: idem, e diz se é mágico, sua função, propriedade e como ativar",
+     "7: idem, e alvos grandes como castelos e caravelas",
+     "9: idem, e como foi fabricado"
+    ],
+    "Como funciona": "No nível 9 descobre o método de fabricação, mas ainda precisa das habilidades e magias necessárias para fabricar.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    80,
+    81
+   ]
+  },
+  {
+   "nome": "Ancestralidade",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Rito em que o berserker clama aos espíritos dos ancestrais, que se comunicam pela natureza, e recebe na mesma rodada informações sobre um ancestral de alguém presente: nome, posição ou profissão, feitos gloriosos e vergonhosos.",
+   "campos": {
+    "Profissões": "Berserker (Tradição da Herança)",
+    "Evocação": "1 rodada",
+    "Alcance": "10 m",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: feitos vergonhosos tiram um oponente de concentração (-3 colunas por 3 rodadas) ou motivam um aliado (+3 colunas); a história completa dá +3 colunas em testes sociais com a pessoa por 3 rodadas",
+     "3: em combate, os bônus concedem ou retiram um nível de resultado; socialmente, um nível a mais na interação",
+     "5: bônus ou penalidades de 5 por 5 rodadas",
+     "7: dura 8 rodadas",
+     "9: bônus ou penalidades de 2 níveis por 10 rodadas"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Animalidade",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Rito da Tradição da Fera: após ritual de 10 minutos com pinturas e marcas, o evocador ganha pelagem, articulações e sentidos mais animalescos, sem mudar tamanho ou peso, com bônus em habilidades físicas em ambientes naturais e defesa maior.",
+   "campos": {
+    "Profissões": "Berserker (Tradição da Fera)",
+    "Evocação": "1 rodada (ritual breve de 10 minutos)",
+    "Alcance": "Pessoal",
+    "Duração": "6 horas",
+    "Níveis": [
+     "1: +2 colunas nas Habilidades e +1 na Defesa Ativa",
+     "3: idem, e usa as Habilidades de Manobra como se tivesse nível 1",
+     "5: +4 colunas; Manobra e Subterfúgio como nível 3; +2 na Defesa Ativa",
+     "7: idem, e Manobra, Subterfúgio e Geral como nível 5",
+     "9: bônus de +6, redução de 1 nível de dificuldade em Manobra, Subterfúgio e Geral e +3 na Defesa Ativa"
+    ],
+    "Como funciona": "Afeta só habilidades de Subterfúgio, Manobra e Geral que dependem de aspectos físicos (Ações Furtivas, Usar Sentidos, Escalar, Natação, Seguir Trilhas), não Profissionais, de Influência ou Conhecimento. Habilidades Restritas só são bonificadas se o evocador já tem ao menos 1 nível. Vale o nível mais alto, depois aplica-se o bônus.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    81,
+    82
+   ]
+  },
+  {
+   "nome": "Aprimoramento Corporal",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Rito que aprimora o corpo de duas formas: bruto (força e resistência, músculos inchados) ou flexível (agilidade e destreza, músculos definidos), sem mudanças a ponto de afetar roupas e armaduras.",
+   "campos": {
+    "Profissões": "Berserker (Tradições do Misticismo e do Sangue)",
+    "Evocação": "10 rodadas",
+    "Alcance": "Pessoal",
+    "Duração": "1 dia",
+    "Níveis": [
+     "1: bruto +1 Força e reduz 1 nível de faixa de peso carregado; flexível +1 Agilidade e ganha metade da VB da raça (arredondada para baixo)",
+     "3: bruto segura armas de duas mãos com uma e usa armas que não poderia com duas; flexível usa armas com a mão inábil e faz um ataque extra com ela",
+     "5: bruto usa Força em vez de outros atributos nas colunas de ataque de armas leves, médias e à distância; flexível soma Agilidade no dano em vez de Força, e armas leves recebem o dobro de Agilidade na coluna e no dano",
+     "7: bruto +2 Força, flexível +2 Agilidade",
+     "9: bônus de 1 nível em rolagens relacionadas a Força (bruto) ou Agilidade (flexível), exceto no ataque"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    82,
+    83
+   ]
+  },
+  {
+   "nome": "Aprimorar Habilidades",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Encanto em que o místico escolhe até 3 habilidades (mais 5 ao entrar numa especialização) cujos níveis de dificuldade são reduzidos, com usos limitados. Só vale para habilidades em que ele tenha nível.",
+   "campos": {
+    "Profissões": "Rastreador (Trilha da Noite)",
+    "Evocação": "Instantânea",
+    "Alcance": "Pessoal",
+    "Duração": "Uso(s) ou 12 horas",
+    "Níveis": [
+     "1: bônus ou redução de 1 nível em um rolamento, 1 uso",
+     "3: redução de 2 níveis, 1 uso",
+     "5: 2 níveis, 2 usos",
+     "7: 2 níveis, 3 usos",
+     "9: idem, e um dos usos transforma rolamento Impossível em Absurdo (Cinza), 3 usos"
+    ],
+    "Como funciona": [
+     "Habilidades escolhíveis: Acrobacias, Ações Furtivas, Aplicar Esforço, Carpintaria, Corrida, Escalar Superfícies, Escapar, Lidar com Animais, Manusear Armadilhas, Medicina, Montar Animais, Natação, Navegação, Seguir Trilhas, Sobrevivência, Trabalhos Manuais, Usar Sentidos e Venefício; uma vez escolhida não se troca",
+     "Pode ser evocado junto ao uso da habilidade sem gastar a ação, gastando 1 uso",
+     "Colapsa ao gastar todos os usos, atingir a duração máxima ou ser evocado de novo",
+     "Exceto no efeito 9, não reduz dificuldade Impossível"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    83
+   ]
+  },
+  {
+   "nome": "Aprisionar",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Encanto que aprisiona uma vítima por vez numa escuridão densa e sólida lançada das mãos do místico, transformando-a numa estátua negra com a face de pavor, se ela falhar na Resistência à Magia. A vítima não sente fome, sede nem sono e não envelhece; segundo boatos, nunca dorme e pode enlouquecer com o tempo.",
+   "campos": {
+    "Profissões": "Mago (Colégio Cronomântico e Colégio Sombrio)",
+    "Evocação": "Instantânea",
+    "Alcance": "30 metros",
+    "Duração": "Variável",
+    "Como funciona": "As vítimas passam a ter EF e peso extras e uma nova defesa dadas pelo encanto. Para libertá-la é preciso atacar a prisão até quebrá-la; se o dano excede a EF da prisão, o excedente atinge a vítima.",
+    "Nota": "A descrição é cortada ao fim da fatia (a lista de níveis não aparece).",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    83
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Agilidade Felina",
+   "para": "Lista da Tradição da Fera",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Alucinação",
+   "para": "Lista da Confraria dos Encantadores",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Amigo Imaginário",
+   "para": "Lista do Caminho dos Sonhos",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Amizade",
+   "para": "Lista do Caminho do Destino",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Amplificar",
+   "para": "Lista do Colégio Cronomântico",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Amuleto Protetor",
+   "para": "Lista do Caminho do Destino",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Analisar",
+   "para": "Lista da Tradição do Ferro",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Ancestralidade",
+   "para": "Lista da Tradição da Herança",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Animalidade",
+   "para": "Lista da Tradição da Fera",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Aprimoramento Corporal",
+   "para": "Lista da Tradição do Misticismo",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Aprimoramento Corporal",
+   "para": "Lista da Tradição do Sangue",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Aprimorar Habilidades",
+   "para": "Lista da Trilha da Noite",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Aprisionar",
+   "para": "Lista do Colégio Cronomântico",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Aprisionar",
+   "para": "Lista do Colégio Sombrio Aaroim",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Aprisionar",
+   "para": "Lista do Colégio Sombrio Naari",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Agilidade Felina",
+   "para": "Desviar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Agilidade Felina",
+   "para": "Defletir Ataque",
+   "tipo": "usa"
+  }
+ ]
+}

@@ -1,0 +1,737 @@
+{
+  "livro": "038",
+  "paginas": [
+    32,
+    39
+  ],
+  "entidades": [
+    {
+      "nome": "Províncias do Sudeste",
+      "tipo": "regiao",
+      "aliases": [
+        "Sudeste do Império"
+      ],
+      "resumo": "Terras do sudeste do Império: deserto semi-árido e frio, em que a agricultura e a pecuária dependem da irrigação e dos dutos termais da magia magmática. Vivem da exportação de minério de ferro e cobre, são as cidades mais pobres e sofrem ataques constantes de bárbaros humanos e bestiais do Sul.",
+      "campos": {
+        "Clima": "Semi-árido e frio",
+        "Terreno": "Deserto",
+        "Economia": "Exportação de ferro e cobre",
+        "Perigos": "Ataques de bárbaros humanos e bestiais do Sul",
+        "Cidades": [
+          "Eridu",
+          "Haram",
+          "Lagas",
+          "Forte Aktar",
+          "Forte Tânis"
+        ]
+      },
+      "paginas": [
+        35
+      ]
+    },
+    {
+      "nome": "Províncias do Sudoeste",
+      "tipo": "regiao",
+      "aliases": [
+        "Sudoeste do Império"
+      ],
+      "resumo": "Terras do sudoeste do Império, mais diversificadas, com cidades como Druk, Katna e Sarnal.",
+      "campos": {
+        "Cidades": [
+          "Druk",
+          "Katna",
+          "Sarnal"
+        ]
+      },
+      "paginas": [
+        37,
+        38
+      ]
+    },
+    {
+      "nome": "Províncias do Leste",
+      "tipo": "regiao",
+      "aliases": [
+        "Leste do Império"
+      ],
+      "resumo": "Terras áridas e frias do leste, amenizadas pelos lagos Azul e Cristol e pela energia magmática das planícies vulcânicas de Tanis e Islandi. Pesca, agricultura e pecuária são importantes. Abrigam as cidades originais do povo aktar.",
+      "campos": {
+        "Clima": "Árido e frio, amenizado pelos lagos",
+        "Economia": "Pesca, agricultura e pecuária",
+        "Cidades": [
+          "Astam",
+          "Kaiseri",
+          "Aktar"
+        ]
+      },
+      "paginas": [
+        39
+      ]
+    },
+    {
+      "nome": "Eridu",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade fundada na expansão de Senaquerib após a chegada dos Crinsom, à margem do rio Nix. Vive da pesca (famosa pela culinária) e das minas de ferro e cobre a nordeste, e depende totalmente da magia magmática para manter o clima. Sofre ataques de tribos nômades do deserto do sul e de bestiais. Seu exército é o que mais forneceu soldados à Força Imperial.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Governante": "Família Muhanad (oligarcas)",
+        "Conhecida por": "Pesca, culinária marítima, minas de cobre e ferro, o melhor exército",
+        "Economia": "Pesca e mineração",
+        "Rumores": "Boatos de diamantes numa das minas; as autoridades querem saber quem os espalhou e por quê. Em 1494 D.C. houve um levante causado pelos excessos dos Crinsom."
+      },
+      "paginas": [
+        35,
+        36
+      ]
+    },
+    {
+      "nome": "Família Muhanad",
+      "tipo": "organizacao",
+      "aliases": [
+        "Muhanad"
+      ],
+      "resumo": "Família tradicional de oligarcas naturais de Eridu, que controla a cidade. Hábeis estrategistas e guerreiros, treinam o exército de Eridu, o melhor do Império.",
+      "campos": {
+        "Sede": "Eridu"
+      },
+      "paginas": [
+        35
+      ]
+    },
+    {
+      "nome": "Haram",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade ao sul de Eridu, entre os rios Estil e Nix, fundada por habitantes de Eridu. O lado sul, ameno e com praias controladas, é dos oligarcas e ricos; o lado norte, árido e montanhoso, depende da magia magmática, tem minas de cobre e ferro e maioria de Crinsom que abusam da população. Sofre constantes investidas de bestiais, escravizados pelos Crinsom nas minas.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Economia": "Comércio de minério de cobre e ferro",
+        "Perigos": "Ataques de bestiais; abusos dos Crinsom",
+        "Rumores": "O governador recebe muitas queixas contra os Crinsom."
+      },
+      "paginas": [
+        36
+      ]
+    },
+    {
+      "nome": "Lagas",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Uma das cidades originais do Império, fundada por clãs menores às margens do rio Nix, ao norte de Eridu e sob os montes Sorpiom. É um entreposto comercial, com o maior número de representantes das guildas birsas do Império; os produtos de Eridu seguem dali para Korsam. Combatendo os sorpions, formou um povo guerreiro, com o maior regimento de jovens soldados e muitas mulheres guerreiras; aventureiros são contratados constantemente para escoltas.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Conhecida por": "Comércio, guildas birsas, escoltas de carga",
+        "Clima": "Semi-árido, longas secas",
+        "Perigos": "Invasões de sorpions dos montes Sorpiom"
+      },
+      "paginas": [
+        36
+      ]
+    },
+    {
+      "nome": "Forte Aktar",
+      "tipo": "local",
+      "aliases": [
+        "forte Aktar"
+      ],
+      "resumo": "Forte construído pelos imperadores para encontrar uma trilha segura pelo Muro até as terras a leste e para defender o Império de bestiais que se estabeleceram ao pé do Muro. Expedições nunca tiveram sucesso. Aldeias de pescadores ao redor sofrem abusos dos soldados.",
+      "campos": {
+        "Onde fica": "Perto do rio Estil e do Muro, ao sul de Astam",
+        "Função": "Defesa e expedições para além do Muro",
+        "Cargo": "Capitão Ferozkham"
+      },
+      "paginas": [
+        37
+      ]
+    },
+    {
+      "nome": "Ferozkham",
+      "tipo": "personagem",
+      "aliases": [
+        "Capitão Ferozkham"
+      ],
+      "resumo": "Atual capitão do forte Aktar, com dificuldade de conter seus homens; planeja nova expedição ao Muro ou um ataque às tribos de bestiais.",
+      "campos": {
+        "Cargo": "Capitão do forte Aktar",
+        "Onde está": "Forte Aktar",
+        "Objetivos": "Expedição até o Muro ou ataque aos bestiais"
+      },
+      "paginas": [
+        37
+      ]
+    },
+    {
+      "nome": "Forte Tânis",
+      "tipo": "local",
+      "aliases": [
+        "Forte Tanis",
+        "forte Tânis"
+      ],
+      "resumo": "Forte às margens do rio Meare, que deságua no lago Meare, junto ao Muro. De lá partem expedições através da tundra até as Estepes Vítreas, atravessando área de dragões de gelo e bestiais de pelo branco; nenhuma expedição voltou. O caminho mais seguro é pelo rio Meare e rente ao Muro, mas os perigos ocultos no Muro mataram as expedições.",
+      "campos": {
+        "Onde fica": "Rio Meare, junto ao Muro",
+        "Função": "Base de expedições às Estepes Vítreas",
+        "Perigos": "Tundra com -28ºC a -34ºC; dragões de gelo; bestiais de pelo branco"
+      },
+      "paginas": [
+        37
+      ]
+    },
+    {
+      "nome": "Rio Meare",
+      "tipo": "regiao",
+      "aliases": [
+        "Lago Meare"
+      ],
+      "resumo": "Rio que deságua no lago Meare, nas bordas do Muro; caminho mais seguro para as Estepes Vítreas.",
+      "campos": {},
+      "paginas": [
+        37
+      ]
+    },
+    {
+      "nome": "Tundra do Forte Tânis",
+      "tipo": "regiao",
+      "aliases": [
+        "Tundra"
+      ],
+      "resumo": "Tundra ao sul do forte Tânis, com invernos muito longos, dias curtos, temperaturas médias entre -28ºC e -34ºC e verão em que o solo descongela formando charcos, com explosão de vida vegetal. Há lobos e corujas-das-neves.",
+      "campos": {
+        "Clima": "Invernos longos, -28ºC a -34ºC; verão até 10ºC",
+        "Perigos": "Dragões de gelo e bestiais de pelo branco"
+      },
+      "paginas": [
+        37
+      ]
+    },
+    {
+      "nome": "Dragão de Gelo",
+      "tipo": "criatura",
+      "aliases": [
+        "Dragões de gelo"
+      ],
+      "resumo": "Dragões ferozes que assolam a área entre o forte Tânis e as Estepes Vítreas.",
+      "campos": {
+        "Habitat": "Tundra"
+      },
+      "paginas": [
+        37
+      ]
+    },
+    {
+      "nome": "Rio Nix",
+      "tipo": "regiao",
+      "aliases": [
+        "Nix"
+      ],
+      "resumo": "Rio, afluente do Estil, que passa por Eridu e Lagas e desemboca nos corredores de pedra dos montes Sorpiom. Seu uso irriga Eridu e transporta o minério até Lagas.",
+      "campos": {},
+      "paginas": [
+        35,
+        36
+      ]
+    },
+    {
+      "nome": "Rio Estil",
+      "tipo": "regiao",
+      "aliases": [
+        "Estil"
+      ],
+      "resumo": "Rio que passa por Haram; o minério desce por ele até Susa. Pesca nas aldeias perto do forte Aktar.",
+      "campos": {},
+      "paginas": [
+        35,
+        36
+      ]
+    },
+    {
+      "nome": "Montes Sorpiom",
+      "tipo": "regiao",
+      "aliases": [
+        "montes Sorpiom"
+      ],
+      "resumo": "Montanhas ao norte de Lagas, berço dos sorpions, de onde descem invasões sobre Lagas, Larsa e Susa.",
+      "campos": {
+        "Habitantes": [
+          "Sorpion"
+        ],
+        "Perigos": "Invasões de sorpions"
+      },
+      "paginas": [
+        36
+      ]
+    },
+    {
+      "nome": "Druk",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade semi-árida próxima aos rios Estil e Nix, com Larsa ao norte e Lagas a leste. Construída depois da chegada dos Crinsom, que cavam túneis com lava para levar gases e água, tornando a terra fértil; a agricultura move a economia e Bismaral é o deus mais cultuado. Há muitos Crinsom e queixas de abusos; fala-se de uma rebelião para expulsá-los, contida pela dependência da magia magmática.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Economia": "Agricultura",
+        "Religião": "Bismaral",
+        "Rumores": "Fala-se em rebelião para expulsar os Crinsom; ataques de bárbaros e gigantes do deserto estão menos frequentes."
+      },
+      "paginas": [
+        37,
+        38
+      ]
+    },
+    {
+      "nome": "Katna",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-balneário fundada pelo Império depois da chegada dos Crinsom, entre as montanhas Atlam e o Mar Irant, num vale fértil. Tem mansões e praias particulares, os impostos mais caros do Império; o Imperador e o sumo-sacerdote Jéu têm mansões ali. A pista de corridas copia a de Korsam, com até 8 mil pagantes. Sofre com pazuzus e bestiais nas montanhas, e os caminhos têm tribos nômades inimigas, bestiais e gigantes do deserto.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Conhecida por": "Balneário dos ricos; corridas de carros",
+        "Economia": "Pesca e exportação de madeira",
+        "Perigos": "Pazuzus, bestiais, gigantes do deserto, tribos nômades inimigas",
+        "Rumores": "O sumo-sacerdote Jéu não aparece em sua mansão há tempos, e isso gera comentários."
+      },
+      "paginas": [
+        38
+      ]
+    },
+    {
+      "nome": "Montanhas Atlam",
+      "tipo": "regiao",
+      "aliases": [
+        "Atlam"
+      ],
+      "resumo": "Cordilheira que protege Katna dos ventos do deserto e fornece madeira.",
+      "campos": {},
+      "paginas": [
+        38
+      ]
+    },
+    {
+      "nome": "Jéu",
+      "tipo": "personagem",
+      "aliases": [
+        "Sumo-sacerdote Jéu"
+      ],
+      "resumo": "Sumo-sacerdote do Império, com mansão em Katna, onde há tempos não aparece, o que gera comentários.",
+      "campos": {
+        "Cargo": "Sumo-sacerdote",
+        "Onde está": "Korsam (mansão em Katna)"
+      },
+      "paginas": [
+        38
+      ]
+    },
+    {
+      "nome": "Pazuzu",
+      "tipo": "criatura",
+      "aliases": [
+        "Pazuzus"
+      ],
+      "resumo": "Criaturas que atormentam Katna junto aos bestiais nas montanhas.",
+      "campos": {},
+      "paginas": [
+        38
+      ]
+    },
+    {
+      "nome": "Sarnal",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade desértica à margem da planície vulcânica de Vulcam, criada para canalizar energia magmática, água e lava dos gêiseres por dutos termais até Druk, Lagas, Eridu e Haram. Vive de importações, com pobreza e fome; é a cidade de maior devoção a Tânis, com estátua de pedra de cerca de 8 m. Rebeliões frequentes mantêm um batalhão da Força Imperial na cidade.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Religião": "Tanis",
+        "Perigos": "Rebeliões e revoltas; pobreza e fome"
+      },
+      "paginas": [
+        38,
+        39
+      ]
+    },
+    {
+      "nome": "Planície de Vulcam",
+      "tipo": "regiao",
+      "aliases": [
+        "Vulcam"
+      ],
+      "resumo": "Planície vulcânica onde jorram lava e gêiseres; Sarnal canaliza sua energia.",
+      "campos": {},
+      "paginas": [
+        38
+      ]
+    },
+    {
+      "nome": "Planícies de Tanis e Islandi",
+      "tipo": "regiao",
+      "aliases": [
+        "Planície Islandi",
+        "Planície de Tanis",
+        "Islandi"
+      ],
+      "resumo": "Planícies vulcânicas do leste onde a lava esguicha por fendas e há gêiseres de até 100ºC. A energia magmática ameniza as províncias do leste.",
+      "campos": {
+        "Perigos": "Calor dos gêiseres"
+      },
+      "paginas": [
+        39
+      ]
+    },
+    {
+      "nome": "Astam",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade original do Império, a mais privilegiada do sudeste, protegida ao sul pelo forte Aktar e a leste pelos gêiseres, entre o lago Azul e os rios Chariz e Jinam. É a mais agrícola, com o maior culto a Bismaral e a Basílica de Bismaral; seus cavalos e cavaleiros são os melhores do Império. Centro de estudo da magia magmática.",
+      "campos": {
+        "Reino": "Império Aktar",
+        "Conhecida por": "Agricultura, cavalos, Basílica de Bismaral, estudo de magia magmática",
+        "Religião": "Bismaral"
+      },
+      "paginas": [
+        39
+      ]
+    },
+    {
+      "nome": "Basílica de Bismaral",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Belíssima basílica em Astam; as festas da colheita recebem às vezes a visita do imperador ou do sumo-sacerdote.",
+      "campos": {
+        "Onde fica": "Astam"
+      },
+      "paginas": [
+        39
+      ]
+    },
+    {
+      "nome": "Força Imperial",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Força famosa do Império; o exército de Eridu forneceu a maioria de seus membros e um batalhão foi enviado a Sarnal.",
+      "campos": {},
+      "paginas": [
+        35,
+        39
+      ]
+    },
+    {
+      "nome": "Bestiais de Pelo Branco",
+      "tipo": "povo",
+      "aliases": [],
+      "resumo": "Tribos de bestiais de pelo branco que vivem na tundra ao sul do forte Tânis.",
+      "campos": {
+        "Raça": "Bestial",
+        "Onde vive": "Tundra"
+      },
+      "paginas": [
+        37
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "Eridu",
+      "para": "Rio Nix",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Eridu",
+      "para": "Haram",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Eridu",
+      "para": "Lagas",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Haram",
+      "para": "Rio Estil",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Lagas",
+      "para": "Montes Sorpiom",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Lagas",
+      "para": "Druk",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Rio Nix",
+      "para": "Rio Estil",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Eridu",
+      "para": "Províncias do Sudeste",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Haram",
+      "para": "Províncias do Sudeste",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Lagas",
+      "para": "Províncias do Sudeste",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Forte Aktar",
+      "para": "Províncias do Sudeste",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Forte Tânis",
+      "para": "Províncias do Sudeste",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Druk",
+      "para": "Províncias do Sudoeste",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Katna",
+      "para": "Províncias do Sudoeste",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Sarnal",
+      "para": "Províncias do Sudoeste",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Astam",
+      "para": "Províncias do Leste",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Províncias do Sudeste",
+      "para": "Império Aktar",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Províncias do Sudoeste",
+      "para": "Império Aktar",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Províncias do Leste",
+      "para": "Império Aktar",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Forte Tânis",
+      "para": "Rio Meare",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Forte Tânis",
+      "para": "Muro",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Tundra do Forte Tânis",
+      "para": "Forte Tânis",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Dragão de Gelo",
+      "para": "Tundra do Forte Tânis",
+      "tipo": "habita"
+    },
+    {
+      "de": "Bestiais de Pelo Branco",
+      "para": "Tundra do Forte Tânis",
+      "tipo": "habita"
+    },
+    {
+      "de": "Bestiais de Pelo Branco",
+      "para": "Bestiais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Forte Aktar",
+      "para": "Astam",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Ferozkham",
+      "para": "Forte Aktar",
+      "tipo": "governa"
+    },
+    {
+      "de": "Ferozkham",
+      "para": "Império Aktar",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Família Muhanad",
+      "para": "Eridu",
+      "tipo": "governa"
+    },
+    {
+      "de": "Crinsom",
+      "para": "Haram",
+      "tipo": "habita"
+    },
+    {
+      "de": "Crinsom",
+      "para": "Druk",
+      "tipo": "habita"
+    },
+    {
+      "de": "Crinsom",
+      "para": "Kaiseri",
+      "tipo": "habita"
+    },
+    {
+      "de": "Sorpion",
+      "para": "Montes Sorpiom",
+      "tipo": "habita"
+    },
+    {
+      "de": "Montes Sorpiom",
+      "para": "Império Aktar",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Haram",
+      "para": "Bestiais",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Druk",
+      "para": "Bismaral",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Astam",
+      "para": "Bismaral",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Sarnal",
+      "para": "Tanis",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Basílica de Bismaral",
+      "para": "Astam",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Katna",
+      "para": "Montanhas Atlam",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Katna",
+      "para": "Mar Irant",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Pazuzu",
+      "para": "Katna",
+      "tipo": "habita"
+    },
+    {
+      "de": "Jéu",
+      "para": "Katna",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Sarnal",
+      "para": "Planície de Vulcam",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Sarnal",
+      "para": "Druk",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Sarnal",
+      "para": "Lagas",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Sarnal",
+      "para": "Eridu",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Sarnal",
+      "para": "Haram",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Lagas",
+      "para": "Eridu",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Lagas",
+      "para": "Cidades-Estado Birsas",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Astam",
+      "para": "Lago Azul",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Astam",
+      "para": "Planícies de Tanis e Islandi",
+      "tipo": "faz_fronteira_com"
+    },
+    {
+      "de": "Astam",
+      "para": "Forte Tânis",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Astam",
+      "para": "Forte Aktar",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Lagas",
+      "para": "Forte Aktar",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Lagas",
+      "para": "Forte Tânis",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Lagas",
+      "para": "Korsam",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Eridu",
+      "para": "Korsam",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Eridu",
+      "para": "Haram",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Força Imperial",
+      "para": "Império Aktar",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Jéu",
+      "para": "Imperador",
+      "tipo": "serve_a"
+    }
+  ]
+}

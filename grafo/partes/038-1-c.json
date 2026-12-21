@@ -1,0 +1,404 @@
+{
+  "livro": "038",
+  "paginas": [15, 31],
+  "entidades": [
+    {
+      "nome": "Esagila",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Nobre que liderou os Radicais para recriar o Império Híctio depois da queda dos Arcondi. Derrotado por Zargos de Cânia, foi exilado em 800 D.C. e jurou vingança, partindo para o sul com seus seguidores.",
+      "campos": {
+        "Cargo": "Líder dos Radicais",
+        "Objetivos": "Recriar o Império Híctio; vingança contra Cânia"
+      },
+      "paginas": [17]
+    },
+    {
+      "nome": "Zargos",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Líder da cidade-estado de Cânia, abençoado pelos deuses, que derrotou Esagila e os Radicais em 800 D.C.",
+      "campos": {
+        "Cargo": "Líder da cidade-estado de Cânia",
+        "Onde está": "Cânia"
+      },
+      "paginas": [17]
+    },
+    {
+      "nome": "Radicais",
+      "tipo": "organizacao",
+      "aliases": ["Radicais híctios"],
+      "resumo": "Facção híctia que queria recriar o Império Híctio. Exilados em 800 D.C., atravessaram desertos por 50 anos até fundarem as cidades que originaram o Império Aktar, próximo ao mar da morte e ao lago Cristol.",
+      "campos": {
+        "Líder": "Esagila",
+        "Objetivo": "Recriar o Império Híctio"
+      },
+      "paginas": [13, 17]
+    },
+    {
+      "nome": "Cânia",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado díctinea governada por uma rainha. Seu líder Zargos derrotou os Radicais em 800 D.C.; participou da coligação que derrotou Assur e capturou seu filho Tiuz.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas",
+        "Governante": "Rainha (a que capturou Tiuz)"
+      },
+      "paginas": [17, 21]
+    },
+    {
+      "nome": "Sanom",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado díctinea que Assur tentou conquistar e que derrotou o Império em coligação com Tiraki, Cânia e Tilissos.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas"
+      },
+      "paginas": [21]
+    },
+    {
+      "nome": "Tiraki",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado díctinea que Assur tentou conquistar, aliada a Sanom, Cânia e Tilissos na derrota do Império.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas"
+      },
+      "paginas": [21]
+    },
+    {
+      "nome": "Tilissos",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade-estado díctinea da coligação que derrotou Assur.",
+      "campos": {
+        "Reino": "Cidades-Estado Dictíneas"
+      },
+      "paginas": [21]
+    },
+    {
+      "nome": "Montes do Destino",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Montanhas que delimitam o Império ao norte, junto aos Montes Kavadiz. Caravanas comerciais que passam entre Kavadiz e os Montes do Destino são saqueadas por tribos do Grande Deserto do Norte.",
+      "campos": {
+        "Perigos": "Tribos saqueadoras de caravanas"
+      },
+      "paginas": [19, 27]
+    },
+    {
+      "nome": "Montes Kavadiz",
+      "tipo": "regiao",
+      "aliases": ["Kavadiz", "Monte Kavadiz"],
+      "resumo": "Montanhas ao norte do Império; Assur estava em campanha em Kavadiz em 1487 D.C. Tribos de sorpions descem das montanhas e atacam vilas.",
+      "campos": {},
+      "paginas": [19, 21]
+    },
+    {
+      "nome": "Planalto Vermelho",
+      "tipo": "regiao",
+      "aliases": ["planalto vermelho"],
+      "resumo": "Planalto que delimita o Império a oeste.",
+      "campos": {},
+      "paginas": [19]
+    },
+    {
+      "nome": "Lago Cristol",
+      "tipo": "regiao",
+      "aliases": ["lago Cristol"],
+      "resumo": "Lago que, com o lago Azul, ameniza o clima das cidades do leste do Império, as cidades originais, e torna possível a agricultura. Fica perto do local onde os Radicais se estabeleceram.",
+      "campos": {},
+      "paginas": [17, 20]
+    },
+    {
+      "nome": "Lago Azul",
+      "tipo": "regiao",
+      "aliases": ["lago Azul"],
+      "resumo": "Lago que ameniza o clima das cidades do leste do Império.",
+      "campos": {},
+      "paginas": [17, 20]
+    },
+    {
+      "nome": "Mar da Morte",
+      "tipo": "regiao",
+      "aliases": ["mar da morte"],
+      "resumo": "Mar próximo ao qual os Radicais se estabeleceram após 50 anos de caminhada.",
+      "campos": {},
+      "paginas": [17]
+    },
+    {
+      "nome": "Mar Irant",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Mar a que a cidade de Katna concedeu livre acesso às tribos do Povo do Deserto do Sul.",
+      "campos": {},
+      "paginas": [27]
+    },
+    {
+      "nome": "Grande Deserto do Norte",
+      "tipo": "regiao",
+      "aliases": ["Deserto do Norte"],
+      "resumo": "Deserto ao norte do Império, onde há tribos do Povo do Deserto conflituosas com o Império; algumas querem conquistar Hisar e Tepes, outras saqueiam caravanas.",
+      "campos": {
+        "Habitantes": ["Tribos do Povo do Deserto"],
+        "Perigos": "Tribos hostis; saque de caravanas"
+      },
+      "paginas": [27]
+    },
+    {
+      "nome": "Deserto do Sul",
+      "tipo": "regiao",
+      "aliases": ["Deserto do sul"],
+      "resumo": "Deserto pouco explorado ao sul do Império, habitado por tribos nômades e pacíficas do Povo do Deserto. Tempestades de areia castigam as cidades do sudeste, que dependem da magia magmática.",
+      "campos": {
+        "Perigos": "Tempestades de areia"
+      },
+      "paginas": [20, 27]
+    },
+    {
+      "nome": "Oligarquia",
+      "tipo": "organizacao",
+      "aliases": ["Oligarcas", "Oligarca"],
+      "resumo": "Classe dominante do Império: minoria que detém o poder político-militar e a maioria das terras. Imperador, governadores, comandantes e altos cargos da burocracia e da igreja saem dela. Disputa poder com o Imperador e os sacerdotes e frequentemente apoia golpes.",
+      "campos": {
+        "Objetivo": "Manter poder e terras; negociar cargos com o Imperador"
+      },
+      "paginas": [17, 18, 20, 29]
+    },
+    {
+      "nome": "Governador",
+      "tipo": "conceito",
+      "aliases": ["Governadores", "Governador de província"],
+      "resumo": "O Império se divide em trinta províncias, cada uma governada por um oligarca escolhido pelo Imperador, com mandato de um a dez anos. Responde só ao Imperador, cobra impostos (dois terços vão ao Imperador), mantém a ordem, as rotas de comércio e obras públicas, julga cidadãos aktares e realiza o sacrifício anual aos deuses em nome do Imperador. Tem exército para manter os reis vassalos na linha.",
+      "campos": {
+        "Mandato": "De 1 a 10 anos",
+        "Impostos": "Dois terços ao Imperador"
+      },
+      "paginas": [20, 21, 22]
+    },
+    {
+      "nome": "Imperador",
+      "tipo": "conceito",
+      "aliases": ["Imperador Aktar"],
+      "resumo": "Em teoria autoridade absoluta: comandante supremo, legislador e juiz máximo, único a oficiar o sacrifício anual. É o representante de Aktur e Tanis e só tem direito ao trono enquanto for favorito deles; derrotas militares e maus presságios podem levar a sua queda. Qualquer membro da oligarquia pode ser erguido imperador com apoio sacerdotal de peso.",
+      "campos": {
+        "Sucessão": "Qualquer oligarca competente com apoio sacerdotal; raramente tranquila"
+      },
+      "paginas": [19, 20]
+    },
+    {
+      "nome": "Sumo-Sacerdote",
+      "tipo": "personagem",
+      "aliases": ["Sumo sacerdote", "Sumo-sacerdote"],
+      "resumo": "Eleito pelo conselho sacerdotal, é responsável pelo Grande Templo no zigurat da capital. Exerce grande poder sobre o povo, a oligarquia e o Imperador.",
+      "campos": {
+        "Cargo": "Chefe da hierarquia eclesiástica",
+        "Onde está": "Grande Templo, no zigurat de Korsam"
+      },
+      "paginas": [22]
+    },
+    {
+      "nome": "Conselho Sacerdotal",
+      "tipo": "organizacao",
+      "aliases": ["Sacerdotes do conselho"],
+      "resumo": "Conselho formado por três membros da igreja de Aktur, dois da igreja de Tanis e dois da igreja de Bismaral, que elege o sumo-sacerdote. Várias vezes foi o verdadeiro poder do Império.",
+      "campos": {
+        "Membros": ["3 da Igreja de Aktur", "2 da Igreja de Tanis", "2 da Igreja de Bismaral"]
+      },
+      "paginas": [22]
+    },
+    {
+      "nome": "Igreja de Aktur",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Igreja do deus nacional Aktur. Hierarquia: noviços, sacerdotes (que podem virar errantes), sacerdotes-mór, sacerdotes astrólogos (oráculos) e sacerdotes do conselho.",
+      "campos": {
+        "Hierarquia": ["Noviços", "Sacerdotes", "Sacerdotes-mór", "Sacerdote astrólogo", "Sacerdotes do conselho"]
+      },
+      "paginas": [22]
+    },
+    {
+      "nome": "Igreja de Tanis",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Igreja da deusa Tanis, com a mesma hierarquia das demais igrejas do Império.",
+      "campos": {},
+      "paginas": [22]
+    },
+    {
+      "nome": "Igreja de Bismaral",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Igreja do deus Bismaral, com a mesma hierarquia das demais igrejas do Império.",
+      "campos": {},
+      "paginas": [22]
+    },
+    {
+      "nome": "Exército Aktariano",
+      "tipo": "organizacao",
+      "aliases": ["Exército Aktar", "Exército do Império"],
+      "resumo": "Exército profissional e organizado do Império, com soldados fixos, considerado a mais poderosa tropa do mundo conhecido. Organiza-se em corpos de informações (mensagens e espionagem), suprimentos (alimentos e equipamentos), guarda (quartéis, oficiais, transporte), construtores (cerco e transporte) e combate.",
+      "campos": {
+        "Hierarquia": ["General", "Comandante da divisão (cinco por cidade)", "Oficial de campo", "Soldado de comando", "Soldado"],
+        "Composição": "Infantaria 40%, arqueiros 20%, cavalaria 20%",
+        "Infantaria leve": "Escudo pequeno, punhal e lança leve; couro leve com placas de ferro no peito",
+        "Infantaria pesada": "Escudo grande, sapara e punhal; armadura lamelar, grevas e brafoneiras",
+        "Arqueiros": "Punhal, arco simples e flechas; armadura de couro",
+        "Cavalaria leve": "Sapara, lança leve, laço ou rede; couro rígido",
+        "Cavalaria pesada": "Espada de mão e meia, lança pesada, escudo pequeno e punhal; armadura de escamas",
+        "Carros de guerra leves": "Condutor e arqueiro, dois cavalos; mortais a mais de 100 m",
+        "Carros de guerra pesados": "Condutor e dois lanceiros, três cavalos, às vezes com lâminas nos eixos",
+        "Máquinas de guerra": ["Catapulta", "Balistas", "Aríetes", "Torres de sítio", "Aríetes-torres"]
+      },
+      "paginas": [22, 23, 24, 25, 26]
+    },
+    {
+      "nome": "Aktares",
+      "tipo": "povo",
+      "aliases": ["Aktar", "Aktarianos", "Povo do Império"],
+      "resumo": "Povo humano do Império, do mesmo tronco étnico dos dictíneos, com língua própria que se afastou da original por influência dos sacerdotes de Aktur. As cidades imperiais são heterogêneas pela dispersão dos povos conquistados; estrangeiros têm os mesmos direitos, exceto os bestiais, discriminados. Adultos aos 16 anos.",
+      "campos": {
+        "Raça": "Humano",
+        "Onde vive": "Império Aktar",
+        "Costumes": "Gladiadores, corridas de carros de guerra, caçadas de leões, quatro grandes festas religiosas",
+        "Língua": "Língua aktar, semelhante à dictínea",
+        "Classes sociais": ["Escravos", "Povo", "Oligarquia"]
+      },
+      "paginas": [28, 29]
+    },
+    {
+      "nome": "Língua Aktar",
+      "tipo": "conceito",
+      "aliases": ["Língua dos aktares"],
+      "resumo": "Língua dos aktares, derivada da dictínea, mas afastada dela por palavras novas criadas com participação dos sacerdotes de Aktur. Aktares e dictíneos se entendem com dificuldade e se esforçam para se distanciar.",
+      "campos": {},
+      "paginas": [28]
+    },
+    {
+      "nome": "Escravos",
+      "tipo": "conceito",
+      "aliases": ["Escravidão"],
+      "resumo": "Classe social muito numerosa, às vezes maioria em cidades. Por guerra, nascimento, crime ou dívidas; não têm direitos, são propriedade. Os das minas sofrem os piores tratos; os domésticos podem ser libertados.",
+      "campos": {},
+      "paginas": [28]
+    },
+    {
+      "nome": "Jogos de Gladiadores",
+      "tipo": "conceito",
+      "aliases": ["Gladiadores", "Arenas"],
+      "resumo": "Combates de gladiadores, homens e mulheres, escravos, criminosos e voluntários, muitas vezes até a morte, em arenas presentes em todas as cidades. A maior fica em Korsam (50 mil espectadores, quatro níveis, cinco escolas de gladiadores subterrâneas). Assur já lutou nelas.",
+      "campos": {
+        "Origem": "Combates entre escravos para divertir os líderes de clã",
+        "Maior arena": "Korsam, 50 mil espectadores"
+      },
+      "paginas": [30, 31]
+    },
+    {
+      "nome": "Corridas de Carros de Guerra",
+      "tipo": "conceito",
+      "aliases": ["Corridas"],
+      "resumo": "Principal diversão do povo: carros de quatro cavalos em cinco voltas numa pista oval, em quatro times por cor (vermelho/verão, verde/primavera, azul/inverno, amarelo/outono), com apostas altíssimas e trapaças. As principais pistas ficam em Korsam, Aktar e Katna.",
+      "campos": {
+        "Times": ["Vermelho", "Verde", "Azul", "Amarelo"],
+        "Rumores": "Competidores em que o imperador aposta e que perdem somem misteriosamente; em Aktar a oligarquia conspira nos bastidores; em Katna um corredor de vermelho nunca perde e dizem que seus cavalos não são normais."
+      },
+      "paginas": [30]
+    },
+    {
+      "nome": "Festas Religiosas do Império",
+      "tipo": "conceito",
+      "aliases": ["Festas religiosas"],
+      "resumo": "Quatro grandes festas por ano: semeadura (Bismaral), estiagem (Aktur), chuvas (Tanis) e colheita (festa dos três deuses, com o sacrifício do Imperador no Grande Templo).",
+      "campos": {
+        "Semeadura": "Bismaral",
+        "Estiagem": "Aktur",
+        "Chuvas": "Tanis",
+        "Colheita": "Os três deuses; sacrifício sagrado do Imperador"
+      },
+      "paginas": [29, 30]
+    },
+    {
+      "nome": "Período do Terror",
+      "tipo": "evento",
+      "aliases": ["Ciclo de Arcondi"],
+      "resumo": "Domínio dos Arcondi com os Treldorcais sobre o Império Híctio e o reino birso, de 750 a 789 D.C.",
+      "campos": {
+        "Quando": "750 a 789 D.C."
+      },
+      "paginas": [17]
+    },
+    {
+      "nome": "Unificação do Império Aktar",
+      "tipo": "evento",
+      "aliases": [],
+      "resumo": "Em 940 D.C., após o Grande Pacto, Senaquerib derrubou os últimos focos de resistência e uniu as cinco cidades originais, fundando o Império Aktar. A expansão seguinte fundou novas cidades e levou a capital para Korsam em 943 D.C.",
+      "campos": {
+        "Quando": "940 D.C."
+      },
+      "paginas": [18]
+    },
+    {
+      "nome": "Derrota de Assur em Sanom e Tiraki",
+      "tipo": "evento",
+      "aliases": ["Coligação Dictínea"],
+      "resumo": "Em 1498 D.C. Assur tentou conquistar Sanom e Tiraki e foi derrotado pela coligação de Sanom, Tiraki, Cânia e Tilissos; seu filho Tiuz foi capturado pela rainha de Cânia e Assur pagou grande resgate. Isso inspirou levantes birsos e conspirações de oligarcas em Hancham, Miv e Nipor.",
+      "campos": {
+        "Quando": "1498 D.C.",
+        "Consequências": "Revoltas birsas do sul; conspiração no norte; tentativa de independência de oligarcas de Hancham, Miv e Nipor"
+      },
+      "paginas": [21]
+    }
+  ],
+  "relacoes": [
+    { "de": "Esagila", "para": "Radicais", "tipo": "lidera" },
+    { "de": "Zargos", "para": "Cânia", "tipo": "governa" },
+    { "de": "Zargos", "para": "Esagila", "tipo": "inimigo_de" },
+    { "de": "Cânia", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Sanom", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Tiraki", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Tilissos", "para": "Cidades-Estado Dictíneas", "tipo": "fica_em" },
+    { "de": "Cânia", "para": "Sanom", "tipo": "aliado_de" },
+    { "de": "Cânia", "para": "Tiraki", "tipo": "aliado_de" },
+    { "de": "Cânia", "para": "Tilissos", "tipo": "aliado_de" },
+    { "de": "Sanom", "para": "Tiraki", "tipo": "aliado_de" },
+    { "de": "Radicais", "para": "Império Aktar", "tipo": "originario_de" },
+    { "de": "Montes do Destino", "para": "Império Aktar", "tipo": "faz_fronteira_com" },
+    { "de": "Montes Kavadiz", "para": "Império Aktar", "tipo": "faz_fronteira_com" },
+    { "de": "Planalto Vermelho", "para": "Império Aktar", "tipo": "faz_fronteira_com" },
+    { "de": "Muro", "para": "Império Aktar", "tipo": "faz_fronteira_com" },
+    { "de": "Lago Cristol", "para": "Império Aktar", "tipo": "fica_em" },
+    { "de": "Lago Azul", "para": "Império Aktar", "tipo": "fica_em" },
+    { "de": "Grande Deserto do Norte", "para": "Império Aktar", "tipo": "faz_fronteira_com" },
+    { "de": "Deserto do Sul", "para": "Império Aktar", "tipo": "faz_fronteira_com" },
+    { "de": "Povo do Deserto", "para": "Grande Deserto do Norte", "tipo": "habita" },
+    { "de": "Povo do Deserto", "para": "Deserto do Sul", "tipo": "habita" },
+    { "de": "Povo do Deserto", "para": "Cidades-Estado Dictíneas", "tipo": "aliado_de" },
+    { "de": "Povo do Deserto", "para": "Império Aktar", "tipo": "inimigo_de" },
+    { "de": "Oligarquia", "para": "Império Aktar", "tipo": "governa" },
+    { "de": "Governador", "para": "Oligarquia", "tipo": "parte_de" },
+    { "de": "Sumo-Sacerdote", "para": "Conselho Sacerdotal", "tipo": "lidera" },
+    { "de": "Conselho Sacerdotal", "para": "Igreja de Aktur", "tipo": "parte_de" },
+    { "de": "Conselho Sacerdotal", "para": "Igreja de Tanis", "tipo": "parte_de" },
+    { "de": "Conselho Sacerdotal", "para": "Igreja de Bismaral", "tipo": "parte_de" },
+    { "de": "Igreja de Aktur", "para": "Aktur", "tipo": "cultua" },
+    { "de": "Igreja de Tanis", "para": "Tanis", "tipo": "cultua" },
+    { "de": "Igreja de Bismaral", "para": "Bismaral", "tipo": "cultua" },
+    { "de": "Exército Aktariano", "para": "Império Aktar", "tipo": "serve_a" },
+    { "de": "Aktares", "para": "Império Aktar", "tipo": "habita" },
+    { "de": "Aktares", "para": "Cidades-Estado Dictíneas", "tipo": "inimigo_de" },
+    { "de": "Aktares", "para": "Língua Aktar", "tipo": "usa" },
+    { "de": "Aktares", "para": "Bestiais", "tipo": "inimigo_de" },
+    { "de": "Imperador", "para": "Império Aktar", "tipo": "governa" },
+    { "de": "Assur", "para": "Derrota de Assur em Sanom e Tiraki", "tipo": "participou_de" },
+    { "de": "Tiuz", "para": "Derrota de Assur em Sanom e Tiraki", "tipo": "participou_de" },
+    { "de": "Derrota de Assur em Sanom e Tiraki", "para": "Cidades-Estado Dictíneas", "tipo": "ocorreu_em" },
+    { "de": "Arcondi", "para": "Período do Terror", "tipo": "participou_de" },
+    { "de": "Treldorcais", "para": "Período do Terror", "tipo": "participou_de" },
+    { "de": "Senaquerib", "para": "Unificação do Império Aktar", "tipo": "participou_de" },
+    { "de": "Jogos de Gladiadores", "para": "Aktares", "tipo": "parte_de" },
+    { "de": "Corridas de Carros de Guerra", "para": "Aktares", "tipo": "parte_de" },
+    { "de": "Festas Religiosas do Império", "para": "Aktares", "tipo": "parte_de" },
+    { "de": "Escravos", "para": "Aktares", "tipo": "parte_de" },
+    { "de": "Assur", "para": "Oligarquia", "tipo": "membro_de" }
+  ]
+}

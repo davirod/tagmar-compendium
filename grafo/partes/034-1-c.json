@@ -1,0 +1,698 @@
+{
+ "livro": "034",
+ "paginas": [
+  25,
+  40
+ ],
+ "entidades": [
+  {
+   "nome": "Castelo de Ponte Alta",
+   "tipo": "local",
+   "aliases": [
+    "Castelo da Ponte Alta"
+   ],
+   "resumo": "Velho castelo fortificado que protege a Ponte Alta e uma pequena ponte quebrada sobre um grande abismo nos Montes Palomares. Tem torres, murada, torre principal e estábulos, e está sob cerco noturno de um exército de mortos-vivos. Atualmente é refúgio de Arnil Espada Vermelha e de mortos-vivos que o servem.",
+   "campos": {
+    "Onde fica": "Montes Palomares, ao lado da Ponte Alta",
+    "Função": "Fortaleza antiga, hoje covil de necromante e refúgio de Arnil",
+    "Perigos": [
+     "Esqueletos, zumbis e carniçais",
+     "Espectros Menores",
+     "Armadilha de gás venenoso",
+     "Maldição sobre o tesouro"
+    ],
+    "Segredo": "A Área 19 guarda o cadáver mumificado do necromante com 300 moedas de prata, joias de 40 moedas de ouro e um cristal; quem tira o tesouro sofre Resistência à Magia contra FA 12 ou Maldições 8 (um braço inútil e uma perna manca, velocidade pela metade). Na Área 4 uma garrafa contém um Demônio Tipo I preso. Passagens secretas ligam as áreas 4 e 15 ao tesouro dos aventureiros, onde estão o Machado Dente de Pedra e o Escudo Vermelho. O castelo é atacado toda noite pelo Espectro Maior que manda mortos-vivos, mas teme Arnil."
+   },
+   "paginas": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "nome": "Ponte Alta",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Majestosa ponte, o único local para atravessar o grande abismo nos Montes Palomares, protegida pelo castelo. Depois dela uma trilha leva diretamente à Floresta de Gironde.",
+   "campos": {
+    "Onde fica": "Montes Palomares",
+    "Função": "Travessia do abismo"
+   },
+   "paginas": [
+    27,
+    29
+   ]
+  },
+  {
+   "nome": "Capela",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade para onde Vladimir Rudim e a filha fogem, a única das vizinhas de Mutina que não sofre a influência do patriarca corrupto.",
+   "campos": {
+    "Reino": "Fronteira"
+   },
+   "paginas": [
+    26,
+    26
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade onde Vladimir Rudim obteve, em barganha com um anão, o velho mapa das trilhas dos Montes Palomares.",
+   "campos": {},
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Arnil Espada Vermelha",
+   "tipo": "personagem",
+   "aliases": [
+    "Arnil",
+    "Arnil Vermelha Espada"
+   ],
+   "resumo": "Guerreiro enlouquecido, de 42 anos, cabelos vermelhos longos, cota de malha parcial e elmo estranho, senhor do Castelo de Ponte Alta e mestre dos mortos-vivos que o habitam. Anseia por uma última batalha digna e empunha a Espada Vermelha.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Guerreiro mercenário",
+    "Cargo": "Senhor do Castelo de Ponte Alta",
+    "Onde está": "Castelo de Ponte Alta, sala de audiências (Área 18)",
+    "Personalidade": "Psicopata desde criança, indiferente à morte e à dor alheia, cansado da vida entre mortos-vivos",
+    "Objetivos": "Uma batalha contra um grupo forte o bastante para diverti-lo; prefere uma morte heróica",
+    "Segredo": "Foi mercenário aos 14 anos e conheceu o velho necromante Lamorac, com quem achou a espada vermelha; Lamorac o levou ao castelo e morreu há cerca de 20 anos. Arnil facilita a entrada dos heróis enquanto os enfraquece e lutará até o fim; antes pode conversar, contando sobre o Espectro Maior que ataca o castelo todas as noites e que teme sua arma mágica."
+   },
+   "paginas": [
+    28,
+    32,
+    33,
+    38
+   ]
+  },
+  {
+   "nome": "Lamorac",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Velho mago e necromante que aventurou-se com Arnil, transformou o Castelo de Ponte Alta em refúgio e morreu cerca de 20 anos antes da aventura.",
+   "campos": {
+    "Profissão": "Necromante",
+    "Onde está": "Morto; seu cadáver mumificado guarda o tesouro do castelo"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Espectro Maior",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Poderoso espectro que domina os montes ao redor e manda toda noite um exército de mortos-vivos para tomar o Castelo de Ponte Alta, sem nunca ir pessoalmente por medo de Arnil.",
+   "campos": {
+    "Onde está": "Montes Palomares",
+    "Segredo": "Pode tornar-se o novo senhor do castelo e preparar um exército para aterrorizar a região (gancho de continuação)."
+   },
+   "paginas": [
+    32,
+    33,
+    36
+   ]
+  },
+  {
+   "nome": "Mortos-Vivos",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Categoria de criaturas do bestiário que reúne esqueletos, zumbis, carniçais e espectros, abundantes nos Montes Palomares.",
+   "campos": {},
+   "paginas": [
+    29
+   ]
+  },
+  {
+   "nome": "Esqueleto",
+   "tipo": "criatura",
+   "aliases": [
+    "Esqueletos"
+   ],
+   "resumo": "Morto-vivo ósseo; no Castelo de Ponte Alta servem Arnil defendendo muralhas e salas com lanças, ou compõem o exército invasor do Espectro Maior. Os defensores só reagem se atacados ou se invadirem seu posto.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Comportamento": "Seguem ordens do necromante e de Arnil; defensores não reagem a visitantes salvo em áreas específicas",
+    "Ataques": "Lança, gládio"
+   },
+   "paginas": [
+    29,
+    31,
+    40
+   ]
+  },
+  {
+   "nome": "Zumbi",
+   "tipo": "criatura",
+   "aliases": [
+    "Zumbis",
+    "Zumbi comum"
+   ],
+   "resumo": "Morto-vivo comum que atira pedras e lanças nas muralhas do castelo ou compõe o exército invasor; existe uma variante consciente que guarda o mestre.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Variantes": [
+     "Zumbi comum",
+     "Zumbi consciente (guarda de Arnil, com armadura quebrada e espada)"
+    ],
+    "Ataques": "Pancada, espada (o consciente)"
+   },
+   "paginas": [
+    29,
+    31,
+    32,
+    40
+   ]
+  },
+  {
+   "nome": "Carniçal",
+   "tipo": "criatura",
+   "aliases": [
+    "Carniçais"
+   ],
+   "resumo": "Morto-vivo devorador de carne que ataca viajantes nas trilhas dos Montes Palomares e no Castelo de Ponte Alta, onde também o Carniçal Maior pretende fundar seu próprio grupo.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Comportamento": "Continuam atacando inimigos caídos até matá-los; um deles busca sacerdotes e magos",
+    "Ataques": "Garras",
+    "Habitat": "Trilhas e cavernas dos Montes Palomares",
+    "Variantes": [
+     "Carniçal comum",
+     "Carniçal Maior (habita uma caverna, 'caça' viajantes e quer criar seu grupo; possui saco com 6 moedas de prata, 3 de ouro e um anel de visão noturna 2)"
+    ]
+   },
+   "paginas": [
+    27,
+    28,
+    33,
+    40
+   ]
+  },
+  {
+   "nome": "Espectro",
+   "tipo": "criatura",
+   "aliases": [
+    "Espectro Menor",
+    "Espectros Menores"
+   ],
+   "resumo": "Alma atormentada transformada em morto-vivo fantasmagórico. Os Espectros Menores do castelo eram dois aventureiros derrotados por um necromante e defendem seu local de morte e seus bens usando a magia Medo antes de atacar.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Variantes": [
+     "Espectro Menor",
+     "Espectro Maior (senhor dos montes ao redor)"
+    ],
+    "Magias e poderes especiais": "Medo",
+    "Ataques": "Toque",
+    "Comportamento": "Não perseguem quem sai da sala; fecham a porta"
+   },
+   "paginas": [
+    30,
+    40
+   ]
+  },
+  {
+   "nome": "Espada Vermelha",
+   "tipo": "item",
+   "aliases": [
+    "Espadas Vermelhas",
+    "a espada vermelha"
+   ],
+   "resumo": "Espada de mão-e-meia +2 de origem desconhecida e mais de 200 anos de fama, de metal vermelho, rubi no pomo e cabo de couro avermelhado. Muitos heróis, vilões e assassinos a empunharam, recebendo o epíteto de Espada Vermelha. Arnil a possui atualmente.",
+   "campos": {
+    "Tipo": "Espada de mão-e-meia +2",
+    "Poderes": [
+     "Piroproteção 2, duas vezes por dia",
+     "Luz 1, três vezes por dia (luz avermelhada)",
+     "Incandescente uma vez por dia: o dono grita o nome de Crezir; após uma rodada causa +2 de dano por 10 rodadas, exceto contra imunes a fogo"
+    ],
+    "Onde está": "Com Arnil Espada Vermelha"
+   },
+   "paginas": [
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Escudo Vermelho",
+   "tipo": "item",
+   "aliases": [
+    "Escudos vermelhos"
+   ],
+   "resumo": "Escudo mágico criado em Filanti por devotos de Selimon e Crisagom, com tinta feita de pó de escamas de dragão vermelho, para resistir ao fogo; concede +1 na defesa e na absorção e reduz em 2 o dano de fogo. Poucos restam, quase todos dados a guerreiros de Crisagom que querem destruir as Espadas Vermelhas.",
+   "campos": {
+    "Tipo": "Escudo mágico",
+    "Poderes": "+1 na defesa e na absorção; reduz em 2 o dano de fogo de armas mágicas, magias e fontes naturais",
+    "História": "Surgiu no período expansionista de Verrogar com apoio da igreja de Crezir, que forjou as Espadas Vermelhas",
+    "Onde está": "Tesouro dos aventureiros mortos no Castelo de Ponte Alta (passagem secreta da Área 4)"
+   },
+   "paginas": [
+    30,
+    39
+   ]
+  },
+  {
+   "nome": "Machado Dente de Pedra",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Machado mágico criado por anões do Clã Punho de Pedra para o maior guerreiro do clã combater gigantes; clã e machado foram esquecidos. Dá +1 no ataque e dano, e +3 contra Gigantes.",
+   "campos": {
+    "Tipo": "Machado mágico",
+    "Poderes": "+1 ataque e dano; +3 contra Gigantes",
+    "Onde está": "Tesouro dos aventureiros mortos (Castelo de Ponte Alta, passagem secreta da Área 4); pode ser oferecido pelo Visconde em vez de lá"
+   },
+   "paginas": [
+    7,
+    30,
+    39
+   ]
+  },
+  {
+   "nome": "Anel Místico de Josar",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Anel criado pelo mago alquimista Josar de Portis, hoje nas mãos do Visconde de Litória. Guarda por até uma semana uma magia de nível até 8 conjurada em seu poder, sem gastar Karma na ativação, mas não guarda magias de Ritual.",
+   "campos": {
+    "Tipo": "Anel mágico",
+    "Poderes": "Armazena uma magia de efeito máximo nível 8 por até uma semana; alcance, duração e tempo de evocação são os da magia armazenada",
+    "Onde está": "Com o Visconde de Litória; é a recompensa da aventura"
+   },
+   "paginas": [
+    7,
+    39
+   ]
+  },
+  {
+   "nome": "Josar de Portis",
+   "tipo": "personagem",
+   "aliases": [
+    "Josar"
+   ],
+   "resumo": "Prodigioso mago alquimista de Portis, criador do Anel Místico de Josar, que sofreu infortúnios antes de o anel chegar ao Visconde.",
+   "campos": {
+    "Profissão": "Mago alquimista",
+    "Onde está": "Portis (origem)"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Clã Punho de Pedra",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Clã de anões que criou o Machado Dente de Pedra para combater gigantes; desapareceu e foi esquecido, sem lenda amplamente reconhecida sobre seu fim.",
+   "campos": {
+    "Membros": "Anões"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa dos combates e da fúria; seu nome faz a Espada Vermelha ficar incandescente, e sua igreja apoiou a expansão de Verrogar forjando as Espadas Vermelhas.",
+   "campos": {
+    "Domínios": "Combates e fúria"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Selimon",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cujos devotos, com os de Crisagom, criaram os Escudos Vermelhos em Filanti.",
+   "campos": {},
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Crisagom",
+   "tipo": "divindade",
+   "aliases": [
+    "Crizagom"
+   ],
+   "resumo": "Divindade cujos guerreiros buscam destruir as Espadas Vermelhas e recebem os Escudos Vermelhos.",
+   "campos": {},
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Malês",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Língua usada em rótulos de ingredientes mágicos no castelo de Ponte Alta e falada, misturada a outra língua estranha, pelos Gigantes da Colina.",
+   "campos": {},
+   "paginas": [
+    30,
+    35
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Castelo de Ponte Alta",
+   "para": "Montes Palomares",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ponte Alta",
+   "para": "Montes Palomares",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Castelo de Ponte Alta",
+   "para": "Ponte Alta",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Capela",
+   "para": "Fronteira",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "O Castelo de Ponte Alta",
+   "para": "Castelo de Ponte Alta",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "O Castelo de Ponte Alta",
+   "para": "Montes Palomares",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "O Castelo de Ponte Alta",
+   "para": "Mutina",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Castelo de Ponte Alta",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ponte Alta",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Capela",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Calco",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Arnil Espada Vermelha",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Lamorac",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Espectro Maior",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Esqueleto",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Zumbi",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Carniçal",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Espectro",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Demônio Tipo I",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Espada Vermelha",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Escudo Vermelho",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Machado Dente de Pedra",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Anel Místico de Josar",
+   "para": "A Fronteira",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Anel Místico de Josar",
+   "para": "Trilhas de Gironde",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Arnil Espada Vermelha",
+   "para": "Castelo de Ponte Alta",
+   "tipo": "governa"
+  },
+  {
+   "de": "Arnil Espada Vermelha",
+   "para": "Espada Vermelha",
+   "tipo": "usa"
+  },
+  {
+   "de": "Arnil Espada Vermelha",
+   "para": "Lamorac",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Arnil Espada Vermelha",
+   "para": "Espectro Maior",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Espada Vermelha",
+   "para": "Arnil Espada Vermelha",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Lamorac",
+   "para": "Castelo de Ponte Alta",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Espectro Maior",
+   "para": "Mortos-Vivos",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Espectro Maior",
+   "para": "Montes Palomares",
+   "tipo": "habita"
+  },
+  {
+   "de": "Espectro Maior",
+   "para": "Castelo de Ponte Alta",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Esqueleto",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Zumbi",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Carniçal",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Espectro",
+   "para": "Mortos-Vivos",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Esqueleto",
+   "para": "Arnil Espada Vermelha",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Zumbi",
+   "para": "Arnil Espada Vermelha",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Carniçal",
+   "para": "Arnil Espada Vermelha",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Carniçal",
+   "para": "Montes Palomares",
+   "tipo": "habita"
+  },
+  {
+   "de": "Esqueleto",
+   "para": "Castelo de Ponte Alta",
+   "tipo": "habita"
+  },
+  {
+   "de": "Espectro",
+   "para": "Castelo de Ponte Alta",
+   "tipo": "habita"
+  },
+  {
+   "de": "Demônio Tipo I",
+   "para": "Castelo de Ponte Alta",
+   "tipo": "habita"
+  },
+  {
+   "de": "Escudo Vermelho",
+   "para": "Selimon",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Escudo Vermelho",
+   "para": "Crisagom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Escudo Vermelho",
+   "para": "Filanti",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Escudo Vermelho",
+   "para": "Castelo de Ponte Alta",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Machado Dente de Pedra",
+   "para": "Clã Punho de Pedra",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Clã Punho de Pedra",
+   "para": "Machado Dente de Pedra",
+   "tipo": "criou"
+  },
+  {
+   "de": "Machado Dente de Pedra",
+   "para": "Gigante da Colina",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Machado Dente de Pedra",
+   "para": "Castelo de Ponte Alta",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Josar de Portis",
+   "para": "Anel Místico de Josar",
+   "tipo": "criou"
+  },
+  {
+   "de": "Josar de Portis",
+   "para": "Portis",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Anel Místico de Josar",
+   "para": "Durandaus de Litória",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Espada Vermelha",
+   "para": "Crezir",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Espada Vermelha",
+   "para": "Verrogar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Verrogar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Crisagom",
+   "para": "Espada Vermelha",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Gigante da Colina",
+   "para": "Malês",
+   "tipo": "usa"
+  },
+  {
+   "de": "Vladimir Rudim",
+   "para": "Calco",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Vladimir Rudim",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Durandaus de Litória",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Teófilo",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Gliferom",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Guarda do Patriarca de Mutina",
+   "para": "O Castelo de Ponte Alta",
+   "tipo": "aparece_em"
+  }
+ ]
+}

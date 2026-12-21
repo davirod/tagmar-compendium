@@ -1,0 +1,933 @@
+{
+ "livro": "011",
+ "paginas": [
+  23,
+  34
+ ],
+ "entidades": [
+  {
+   "nome": "Ordem de Blator",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem Blator",
+    "Ordem dos Destemidos Senhores da Guerra",
+    "Destemidos Senhores da Guerra",
+    "Senhores da Guerra"
+   ],
+   "resumo": "Ordem Militar do deus da guerra Blator, formada por muitos dos maiores combatentes e generais do Mundo Conhecido. Para seus membros a guerra é uma arte complexa e bela, não uma manifestação bestial. Surgiu de um Conselho de Guerra que reunia generais de todos os povos, e tem como traço marcante a heterogeneidade de nacionalidades, o que a mantém neutra diante dos reinos. Seu templo principal fica nos Montes Palomares.",
+   "campos": {
+    "Sede": "Templo Principal nos Montes Palomares, entre Filanti e Verrogar",
+    "Líder": "Rudor Maximus, o Grande Senhor da Guerra",
+    "Tipo": "Ordem Militar",
+    "Fundador": "Ardor d'Ieron",
+    "Objetivo": "levar a fé em Blator e o culto à guerra a todo o Mundo Conhecido",
+    "Símbolo": "espada cruzada com um machado, com um escudo redondo ao fundo, ricamente adornados como armas de coleção",
+    "Hierarquia": "estrutura das Ordens Militares; o líder máximo é o Grande Senhor da Guerra",
+    "Votos": [
+     "A Guerra é uma arte e não a farás como um bárbaro (clemência para com generais considerados iguais)",
+     "Não te furtarás à morte digna de um guerreiro (ser capturado não é vergonha, mas evitam humilhações e mortes indignas)",
+     "Honrará seus irmãos de Ordem ainda que as circunstâncias lhes coloquem em campos opostos (o vencedor honra os restos do vencido; o moribundo pode pedir morte rápida dizendo a saudação)",
+     "Devotarás parte de tuas conquistas para a grandeza da Ordem"
+    ],
+    "Saudação": "punho direito cerrado projetado como um soco, dizendo 'Por Blator, na Força e na Guerra'",
+    "Indumentária": "couraça parcial dourada ornada com temas militares, escudo grande redondo dourado, elmo fechado dourado, capa vermelha presa por presilhas com o símbolo; braçadeira no braço esquerdo abaixo do ombro marca a patente; ao ordenar, o membro recebe uma brafoneira dourada para o braço esquerdo",
+    "Juramento": "proferido em cerimônia conduzida pelo líder local; jura lealdade eterna a Blator e à Ordem, honrar superiores e iguais, abraçar a morte com dignidade, guerrear contra os inimigos da Ordem e de Blator, nunca revelar os segredos, ser implacável porém clemente, e aceitar ser justiçado pelos irmãos se faltar às forças para manter o juramento",
+    "Benefícios e restrições em jogo": "treino militar de elite; ingresso entre os mais complexos e rigorosos de todas as Ordens, após o episódio dos dissidentes",
+    "Relíquias": "reza a lenda que possui a maior coleção de armas, armaduras e objetos bélicos mágicos de Tagmar; diz-se que Rudor tem uma couraça dourada indestrutível e uma espada capaz de matar um Dragão"
+   },
+   "paginas": [
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "nome": "Ardor d'Ieron",
+   "tipo": "personagem",
+   "aliases": [
+    "Ardor d´Ieron",
+    "Ardor"
+   ],
+   "resumo": "Grande general e Sacerdote de Blator que, após uma visão do deus da guerra, guiou a construção da Ordem e a governou em seus primeiros anos, batizando-a de Ordem dos Destemidos Senhores da Guerra.",
+   "campos": {
+    "Profissão": "general e sacerdote de Blator",
+    "Cargo": "fundador e primeiro líder da Ordem de Blator"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Rudor Maximus",
+   "tipo": "personagem",
+   "aliases": [
+    "Grande Senhor da Guerra"
+   ],
+   "resumo": "Líder atual da Ordem de Blator há cerca de 30 anos, verrogari branco de olhos escuros e cabelos curtos, de porte avantajado e 62 anos mas com vigor de jovem, considerado um gênio militar e venerado como lenda viva. Abriu mão da nacionalidade para liderar a Ordem, o que azedou a relação com o irmão caçula Idor. É amigo pessoal de Rens Alicante.",
+   "campos": {
+    "Raça": "humano (verrogari)",
+    "Profissão": "sacerdote e general",
+    "Cargo": "líder máximo da Ordem de Blator",
+    "Objetivos": "manter as glórias da Ordem e de Blator",
+    "Segredo": "rumores dizem que possui uma couraça dourada indestrutível e uma espada capaz de matar um Dragão; relação estremecida com Idor, o que pode ser ruim para Verrogar e seu rei"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Idor Maximus",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "General absoluto do reino de Verrogar e irmão caçula de Rudor Maximus; aparentemente não aceitou a decisão do irmão de abrir mão da nacionalidade para liderar a Ordem de Blator. A relação entre os dois está muito estremecida.",
+   "campos": {
+    "Raça": "humano (verrogari)",
+    "Cargo": "general absoluto de Verrogar"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Rens Alicante",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Membro mais velho da Mesa de Aço e amigo pessoal de Rudor Maximus.",
+   "campos": {
+    "Cargo": "membro mais velho da Mesa de Aço"
+   },
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Mesa de Aço",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Grupo citado apenas como aquele a que pertence Rens Alicante, o membro mais velho; o texto não o explica.",
+   "campos": {},
+   "paginas": [
+    26
+   ]
+  },
+  {
+   "nome": "Conselho de Guerra",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Conselho onde os maiores generais de todos os povos se reuniam em tempos de paz para trocar glórias. Teve a primeira manifestação física por volta de 830 DC, na Moldânia, e mudava de local a cada 50 anos, deslocando-se para o sudeste ao longo do Denégrio (Filanti e depois Verrogar). Dele nasceu a Ordem de Blator.",
+   "campos": {
+    "Quando": "cerca de 830 DC",
+    "Sede": "itinerante, mudava de local a cada 50 anos"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Montes Palomares",
+   "tipo": "regiao",
+   "aliases": [
+    "Cordilheira dos Destemidos"
+   ],
+   "resumo": "Imensa cadeia de montanhas entre os reinos de Filanti e Verrogar, com muitas trilhas pouco conhecidas que servem de defesa natural. Abriga o templo principal da Ordem de Blator, por isso seus membros a chamam Cordilheira dos Destemidos.",
+   "campos": {
+    "Terreno": "cadeia de montanhas com trilhas pouco conhecidas",
+    "Habitantes": "Ordem de Blator"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Templo Principal da Ordem de Blator",
+   "tipo": "local",
+   "aliases": [
+    "Templo Principal dos Montes Palomares"
+   ],
+   "resumo": "Edificação da Ordem de Blator no meio dos Montes Palomares, sede da qual dependem, em situações complexas, as congregações da Ordem, localizadas em capitais de reinos belicosos e em Saravossa.",
+   "campos": {
+    "Onde fica": "Montes Palomares",
+    "Função": "sede da Ordem de Blator"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Libertação dos reinos do sul",
+   "tipo": "evento",
+   "aliases": [
+    "libertação dos reinos do sul sob a Seita"
+   ],
+   "resumo": "Episódio em que a Ordem de Blator ajudou a libertar os reinos do sul que estavam sob o domínio da Seita; foi a última vez que a Ordem defendeu o brasão de um reino e fez crescer muito o número de seguidores.",
+   "campos": {
+    "Quando": "1407 DC",
+    "Consequências": "crescimento e enriquecimento da Ordem de Blator"
+   },
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Dissidência dos Senhores da Guerra",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Soldados treinados pela Ordem de Blator a pedido de líderes de exércitos, obrigados a se converter, que se retiraram após aprender o bastante. A Ordem tentou puni-los num banho de sangue de ambos os lados; os grupos dissidentes espalharam o conhecimento, depois adotado pelas Academias de Combate, e a Ordem endureceu as exigências de ordenação.",
+   "campos": {
+    "Consequências": "ingresso na Ordem tornou-se um dos mais rigorosos"
+   },
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Academias de Combate",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Instituições que adotaram conhecimentos da Ordem de Blator trazidos pelos dissidentes.",
+   "campos": {},
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Império Molda",
+   "tipo": "reino",
+   "aliases": [
+    "Grande Império Molda"
+   ],
+   "resumo": "Grande império citado nos primeiros pactos de paz com os demais reinos, após as primeiras guerras posteriores ao cataclismo.",
+   "campos": {},
+   "paginas": [
+    24
+   ]
+  },
+  {
+   "nome": "Cataclismo",
+   "tipo": "evento",
+   "aliases": [
+    "grande cataclismo"
+   ],
+   "resumo": "Grande cataclismo após o qual as tribos se uniram para resistir a outros povos e defender os territórios que se tornariam os reinos atuais.",
+   "campos": {},
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Levânia",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino cujos heróis comparecem às reuniões Magnas da Ordem de Blator.",
+   "campos": {},
+   "paginas": [
+    25
+   ]
+  },
+  {
+   "nome": "Acordo",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino que faz divisa com a região dos contrafortes da Cordilheira do Sotopor, onde fica a Cidade Dourada.",
+   "campos": {},
+   "paginas": [
+    25,
+    30
+   ]
+  },
+  {
+   "nome": "Harvorael",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfo arqueiro que sobrevive à batalha do conto de abertura da Ordem de Blator e passa a respeitar o narrador, um sacerdote bárbaro de Blator.",
+   "campos": {
+    "Raça": "elfo"
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Borark",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "General que no conto de abertura manda jogar os corpos inimigos aos corvos e é repreendido por um sacerdote de Blator por desonrar adversários valorosos.",
+   "campos": {
+    "Profissão": "general",
+    "Personalidade": "sem honra, mas prudente diante de sacerdotes de Blator"
+   },
+   "paginas": [
+    23
+   ]
+  },
+  {
+   "nome": "Ordem de Cambu",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem da Divina Prosperidade",
+    "A Divina Prosperidade"
+   ],
+   "resumo": "Ordem do deus do comércio e da diplomacia, ligada ao nascimento de Plana como nação independente. De estrutura peculiar, mistura elementos clericais, administrativos e militares sob a condução do Conselho Maior e do Conselho Menor. Voltada ao estímulo da paz e do entendimento entre os povos pelo intercâmbio comercial; tem presença marcante em todos os reinos humanos, onde a maioria dos templos de Cambu está subordinada ou associada a ela. Durante a Guerra da Seita atuou como rede de espiões e guerrilha.",
+   "campos": {
+    "Sede": "Cidade Dourada, nos contrafortes da Cordilheira do Sotopor (antes, Caleonir)",
+    "Líder": "Grão-Mestre Jorehu Hafoli, o Divino Negociante",
+    "Tipo": "mista (clerical, administrativa e militar)",
+    "Objetivo": "paz e entendimento entre os povos pelo comércio, diplomacia e dom da palavra",
+    "Símbolo": "Rosa dos Ventos sobreposta por uma moeda",
+    "Hierarquia": [
+     "Grão-Mestre (presidente do Conselho Maior)",
+     "Ministros Regionais (oito, um por região/ponto cardeal e colateral; anel de ouro com turmalina rosa clara; mínimo 40 anos humanos)",
+     "Conselheiros da Ordem (um por cidade principal; anel prateado com duas turmalinas; mínimo 30 anos humanos)",
+     "Sacerdotes",
+     "Noviços (escolhem depois entre braço religioso/diplomático, administrativo ou armado)"
+    ],
+    "Votos": [
+     "Tudo o que possuis não é teu, é de Cambu (membros vivem sem posses; a Ordem provê tudo)",
+     "Sempre buscarás as palavras antes das armas",
+     "Buscarás a paz entre os povos",
+     "Sempre retribuirás o que receber",
+     "Buscarás sempre o preço mais justo"
+    ],
+    "Ramos": [
+     "Economistas",
+     "Arautos da Negociação",
+     "Penas Douradas",
+     "Penas Prateadas",
+     "Guardiões da Cidade Dourada",
+     "Administradores"
+    ],
+    "Saudação": "aperto de mãos com as duas mãos, trocando uma moeda de cobre e dizendo 'Que Cambu lhe traga prosperidade'",
+    "Juramento": "feito na Cidade Dourada, com as mãos sobre o símbolo da Ordem envolto por moedas de ouro; jura fidelidade a Cambu, espalhar a riqueza, buscar a conciliação das raças pela palavra, justiça nas negociações e ajuda aos irmãos",
+    "Indumentária": "Economistas e Arautos usam túnicas clericais douradas com o símbolo; Penas usam cota de malha parcial dourada/prateada e elmo aberto",
+    "Fontes de renda": [
+     "serviços diplomáticos",
+     "donativos dos fiéis",
+     "impostos sobre conhecimentos comerciais",
+     "Guilda de Comércio do Oeste (10% de juros ou 50% do lucro)",
+     "escolas de diplomatas e navegadores",
+     "estalagens e postos de abastecimento",
+     "5% de dízimos dos comerciantes de cada cidade de Plana"
+    ],
+    "Segredo": "rumores dizem que membros do Conselho Maior que governa Plana integram a Ordem; a localização da Cidade Dourada só é conhecida pelos mais altos membros"
+   },
+   "paginas": [
+    30,
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "nome": "Cambu",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus do comércio e da diplomacia, protetor de viajantes e comerciantes, dono do dom da palavra capaz de unir e aproximar povos. Inspira quem busca prosperar sem ganância, quem prefere o diálogo à força bruta, e é o deus das relações inter-raciais. Segundo textos da Ordem, apareceu em 800 DC a dois jovens sacerdotes às margens do Rio Frefo.",
+   "campos": {
+    "Domínios": [
+     "comércio",
+     "diplomacia",
+     "viajantes",
+     "palavra"
+    ],
+    "Símbolo": "Rosa dos Ventos sobreposta por uma moeda",
+    "Seguidores": "comerciantes, diplomatas, viajantes"
+   },
+   "paginas": [
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Címero",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Jovem sacerdote de Cambu que, com Rizaio, recebeu do deus em 800 DC a missão de propagar a fé e organizar os rudimentos da Ordem da Divina Prosperidade.",
+   "campos": {
+    "Profissão": "sacerdote",
+    "Onde está": "margens do Rio Frefo (800 DC)"
+   },
+   "paginas": [
+    30
+   ]
+  },
+  {
+   "nome": "Rizaio",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Jovem sacerdote de Cambu que, com Címero, recebeu do deus a missão de propagar a fé e organizar a Ordem da Divina Prosperidade.",
+   "campos": {
+    "Profissão": "sacerdote"
+   },
+   "paginas": [
+    30
+   ]
+  },
+  {
+   "nome": "Jorehu Hafoli",
+   "tipo": "personagem",
+   "aliases": [
+    "O Divino Negociante"
+   ],
+   "resumo": "Atual Grão-Mestre da Ordem de Cambu, humano de cerca de sessenta anos e vigor invejável, com mente acurada e visão comercial. Pretende estender a Ordem às regiões mais ao sul de Tagmar, financiando expedições às geleiras, ao Domo de Arminus e aos Mangues, e consolidar os empreendimentos onde há templos.",
+   "campos": {
+    "Raça": "humano",
+    "Cargo": "Grão-Mestre da Ordem de Cambu",
+    "Objetivos": "expandir a Ordem ao sul (geleiras, Domo de Arminus, Mangues)"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Cidade Dourada",
+   "tipo": "local",
+   "aliases": [
+    "cidadela dos viajantes"
+   ],
+   "resumo": "Fortaleza construída com auxílio de anões fiéis nos contrafortes da Cordilheira do Sotopor, a sudeste de Plana, próxima à divisa com Acordo, para abrigar os manuscritos, o tesouro e a nova sede da Ordem de Cambu. Localização secretíssima, nunca revelada nem na dominação bankdi. Rumores falam de ruas calçadas de ouro, colunas com joias, centenas de baús de moedas e estátua dourada de Cambu com mais de 20 metros. Abriga a biblioteca com os textos originais da Ordem.",
+   "campos": {
+    "Onde fica": "contrafortes da Cordilheira do Sotopor, perto de Acordo",
+    "Função": "sede da Ordem de Cambu",
+    "Perigos": "difícil acesso, trilhas secretas patrulhadas pelos Guardiões"
+   },
+   "paginas": [
+    30,
+    31
+   ]
+  },
+  {
+   "nome": "Caleonir",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital de Plana e primeira sede da Ordem de Cambu, onde foi erguido o primeiro templo do deus. Tem porto.",
+   "campos": {
+    "Reino": "Plana",
+    "Conhecida por": "grande templo central de Cambu"
+   },
+   "paginas": [
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Rio Frefo",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio às cujas margens viveram Címero e Rizaio, os primeiros sacerdotes da Ordem de Cambu; sua foz fica perto de Tória.",
+   "campos": {},
+   "paginas": [
+    30
+   ]
+  },
+  {
+   "nome": "Conselho Maior de Plana",
+   "tipo": "organizacao",
+   "aliases": [
+    "Conselho Maior que governa Plana"
+   ],
+   "resumo": "Conselho que governa o reino de Plana; rumores dizem que alguns de seus membros são devotos integrantes da Ordem de Cambu. Os conselhos da Ordem de Cambu têm os mesmos nomes (Maior e Menor).",
+   "campos": {},
+   "paginas": [
+    30,
+    32
+   ]
+  },
+  {
+   "nome": "Guilda de Comércio do Oeste",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Principal força administrativa da Ordem de Cambu, financia grandes expedições comerciais em toda Tagmar, dos comerciantes de Plana e de outros reinos; cobra 10% de juros sobre empréstimos ou 50% do lucro quando participa.",
+   "campos": {
+    "Objetivo": "financiar expedições comerciais"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Porto Velho",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade onde fica o estaleiro da Ordem de Cambu, de onde saem os navios (comerciais ou de defesa) e parte das tripulações; os navios levam a marca de Cambu discreta no mastro e no casco.",
+   "campos": {
+    "Conhecida por": "estaleiro da Ordem de Cambu"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Economistas",
+   "tipo": "organizacao",
+   "aliases": [
+    "Os Economistas"
+   ],
+   "resumo": "Grande ramo da Ordem de Cambu dedicado ao estudo e à prática do comércio entre os povos, versado em compra, venda, empréstimos e financiamentos. Defende que o comércio beneficia ambas as partes e rejeita que toda troca implique exploração. Seguem o voto do preço mais justo com extremo rigor.",
+   "campos": {
+    "Objetivo": "desenvolver o comércio entre os povos"
+   },
+   "paginas": [
+    31
+   ]
+  },
+  {
+   "nome": "Arautos da Negociação",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Ramo da Ordem de Cambu de mestres da linguagem e do diálogo, que negociam entre países em litígio e são respeitados pelos governantes por sua imparcialidade.",
+   "campos": {
+    "Objetivo": "negociar acordos entre Estados"
+   },
+   "paginas": [
+    31
+   ]
+  },
+  {
+   "nome": "Penas Douradas",
+   "tipo": "organizacao",
+   "aliases": [
+    "Penas Douradas/Penas Prateadas"
+   ],
+   "resumo": "Tropa de elite de arqueiros da Ordem de Cambu, usada só para defesa dos interesses da Ordem. Servem aos Ministros da Ordem (cerca de cem arqueiros para cada), escoltando caravanas e comitivas. Usam cota de malha parcial dourada, elmo aberto, arco composto ou de guerra e maça.",
+   "campos": {
+    "Líder": "Ministros da Ordem",
+    "Objetivo": "escolta e missões para os Ministros"
+   },
+   "paginas": [
+    31,
+    32
+   ]
+  },
+  {
+   "nome": "Penas Prateadas",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Tropa de elite de arqueiros da Ordem de Cambu que serve aos Conselheiros da Ordem (cerca de cem arqueiros para cada), normalmente como guardiões de lugares sagrados.",
+   "campos": {
+    "Líder": "Conselheiros da Ordem",
+    "Objetivo": "guarda de lugares sagrados"
+   },
+   "paginas": [
+    31,
+    32
+   ]
+  },
+  {
+   "nome": "Guardiões da Cidade Dourada",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Sacerdotes devotados à Ordem de Cambu e treinados em armas, que patrulham as muralhas da Cidade Dourada e suas trilhas secretas e escoltam o carregamento mensal de ouro enviado à fortaleza.",
+   "campos": {
+    "Objetivo": "segurança da Cidade Dourada"
+   },
+   "paginas": [
+    31,
+    32
+   ]
+  },
+  {
+   "nome": "Oráculo de Cambu",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Orbe que, segundo rumores, permite prever eventos futuros e conversar pessoalmente com Cambu.",
+   "campos": {
+    "Tipo": "orbe",
+    "Poderes": "prever eventos futuros e conhecer os desígnios de Cambu conversando com ele",
+    "Onde está": "salões subterrâneos da Cidade Dourada",
+    "Requisitos": "só o Grão-Mestre conhece o ritual para invocá-lo"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Chave de pedra",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Única chave que dá acesso às câmaras ocultas da Cidade Dourada; o Grão-Mestre de Cambu a recebe de seu sucessor.",
+   "campos": {
+    "Onde está": "com o Grão-Mestre da Ordem de Cambu"
+   },
+   "paginas": [
+    32
+   ]
+  },
+  {
+   "nome": "Dominação da Seita em Plana",
+   "tipo": "evento",
+   "aliases": [
+    "invasão bankdi de Plana"
+   ],
+   "resumo": "Os exércitos bankdis marcharam sobre Plana em 1390 DC (após uma primeira invasão em 1347) e a derrotaram em um ano; cidades foram dominadas, a população escravizada, o culto proibido e a Ordem de Cambu lançada na clandestinidade. A Ordem se transferiu para a Cordilheira do Sotopor e, três anos depois, voltou a agir em Caleonir.",
+   "campos": {
+    "Quando": "1347 e 1390 DC",
+    "Onde": "Plana",
+    "Consequências": "templos destruídos, sacerdotes queimados; resistência clandestina da Ordem de Cambu"
+   },
+   "paginas": [
+    29,
+    30
+   ]
+  },
+  {
+   "nome": "Domo de Arminus",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região inóspita ao sul de Tagmar que a Ordem de Cambu pretende alcançar com expedições.",
+   "campos": {},
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Anão",
+   "tipo": "raca",
+   "aliases": [
+    "Anões"
+   ],
+   "resumo": "Raça citada: anões fiéis à Ordem de Cambu ajudaram a construir a Cidade Dourada.",
+   "campos": {},
+   "paginas": [
+    30
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Ordem de Blator",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Blator",
+   "para": "Ordem de Blator",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Templo Principal da Ordem de Blator",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Templo Principal da Ordem de Blator",
+   "para": "Montes Palomares",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montes Palomares",
+   "para": "Filanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Montes Palomares",
+   "para": "Verrogar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Ordem Militar",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ardor d'Ieron",
+   "para": "Ordem de Blator",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ardor d'Ieron",
+   "para": "Ordem de Blator",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ardor d'Ieron",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rudor Maximus",
+   "para": "Ordem de Blator",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Rudor Maximus",
+   "para": "Verrogar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Rudor Maximus",
+   "para": "Idor Maximus",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Rudor Maximus",
+   "para": "Idor Maximus",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Idor Maximus",
+   "para": "Verrogar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Rens Alicante",
+   "para": "Rudor Maximus",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Rens Alicante",
+   "para": "Mesa de Aço",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Conselho de Guerra",
+   "para": "Ordem de Blator",
+   "tipo": "criou"
+  },
+  {
+   "de": "Conselho de Guerra",
+   "para": "Moldânia",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Libertação dos reinos do sul",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Dissidência dos Senhores da Guerra",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Dissidência dos Senhores da Guerra",
+   "para": "Academias de Combate",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Saravossa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Verrogar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Filanti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Levânia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Marana",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Ludgrim",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Dantsem",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Acordo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Harvorael",
+   "para": "Borark",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Borark",
+   "para": "Blator",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Ordem de Cambu",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Cambu",
+   "para": "Ordem de Cambu",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Cambu",
+   "para": "Cidade Dourada",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Cambu",
+   "para": "Caleonir",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Cidade Dourada",
+   "para": "Cordilheira do Sotopor",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cidade Dourada",
+   "para": "Acordo",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Caleonir",
+   "para": "Plana",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Jorehu Hafoli",
+   "para": "Ordem de Cambu",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Címero",
+   "para": "Ordem de Cambu",
+   "tipo": "criou"
+  },
+  {
+   "de": "Rizaio",
+   "para": "Ordem de Cambu",
+   "tipo": "criou"
+  },
+  {
+   "de": "Címero",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rizaio",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Címero",
+   "para": "Rio Frefo",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Rizaio",
+   "para": "Rio Frefo",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Economistas",
+   "para": "Ordem de Cambu",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Arautos da Negociação",
+   "para": "Ordem de Cambu",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Penas Douradas",
+   "para": "Ordem de Cambu",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Penas Prateadas",
+   "para": "Ordem de Cambu",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Guardiões da Cidade Dourada",
+   "para": "Ordem de Cambu",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Guardiões da Cidade Dourada",
+   "para": "Cidade Dourada",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Guilda de Comércio do Oeste",
+   "para": "Ordem de Cambu",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Oráculo de Cambu",
+   "para": "Cidade Dourada",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Oráculo de Cambu",
+   "para": "Ordem de Cambu",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Chave de pedra",
+   "para": "Cidade Dourada",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Conselho Maior de Plana",
+   "para": "Plana",
+   "tipo": "governa"
+  },
+  {
+   "de": "Ordem de Cambu",
+   "para": "Conselho Maior de Plana",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Cambu",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ordem de Cambu",
+   "para": "Dominação da Seita em Plana",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Dominação da Seita em Plana",
+   "para": "Plana",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Seita",
+   "para": "Plana",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Ordem de Cambu",
+   "para": "Domo de Arminus",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Cambu",
+   "para": "Ordem Sacerdotal",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ordem de Blator",
+   "para": "Ordem Sacerdotal",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Anão",
+   "para": "Ordem de Cambu",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Ordem de Cambu",
+   "para": "Porto Velho",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

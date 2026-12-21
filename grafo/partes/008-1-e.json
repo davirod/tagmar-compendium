@@ -1,0 +1,1361 @@
+{
+ "livro": "008",
+ "paginas": [
+  44,
+  54
+ ],
+ "entidades": [
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Verrogar",
+    "verrogaris",
+    "Verrogari"
+   ],
+   "resumo": "Reino militarista no centro do Mundo Conhecido ('o coração de Tagmar'), um dos maiores em território, fundado por Crássio de Alimarus por volta de 400 d.C. a partir da cidade de Treva. Expandiu-se pela guerra e pela escravidão, foi dominado pela Seita e hoje, sob Attos II e o general Idor Maximus, cerca Dantsem e sonha em invadir Âmiem. Sustenta-se do 'comércio de guerra', mas já importa alimentos.",
+   "campos": {
+    "Capital": "Treva",
+    "Governo": "Monarquia absoluta e hereditária, com a Mesa de Aço de cinco conselheiros",
+    "Governante": "Rei Attos II",
+    "Clima": "Quente e seco, chuvas curtas e fortes; neve nos Palomares",
+    "Terreno": "Vastas planícies, Montes Palomares e Crássios, Floresta Vermelha",
+    "Raças": [
+     "Humanos (maioria)",
+     "Pequeninos",
+     "Anões",
+     "Meio-elfos (em declínio)"
+    ],
+    "Idioma": [
+     "Verrogari",
+     "Malês Central"
+    ],
+    "Religião": [
+     "Crezir",
+     "Blator",
+     "Sevides (perto do Denégrio)",
+     "Parom (anões)"
+    ],
+    "Economia": "Comércio de guerra, artífices, minérios dos Palomares, bronze de Crássia; importa alimentos de Eredra",
+    "Perigos": [
+     "Regime militar",
+     "Escravidão",
+     "Ataques nômades pelo oeste"
+    ],
+    "Magia": "Vista com desconfiança; magos mercenários renegados de Portis são recrutados",
+    "Exército": "Muito organizado; infantaria disciplinada, Leões-Rubros e sacerdotes de Crezir e Blator"
+   },
+   "paginas": [
+    44,
+    45,
+    46,
+    48
+   ]
+  },
+  {
+   "nome": "Treva",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital de Verrogar, a leste do país, funcionando como um enorme quartel, com muralha sempre reforçada, patrulhas e rotinas marcadas por toques de clarim. Foi fundada por Crássio no vale entre montanhas que dá pouca luz de dia, daí o nome. Abriga o castelo A Casa Real, as masmorras, o Ateneu de Prata, o templo de Crezir e a sede das ordens de Crezir e Blator.",
+   "campos": {
+    "Reino": "Verrogar",
+    "Governante": "Rei Attos II",
+    "Conhecida por": [
+     "Rotina militar",
+     "Castelo de mármore e marfim",
+     "Masmorras",
+     "Biblioteca Ateneu de Prata"
+    ],
+    "Locais": [
+     "Largo de Filtor",
+     "A Casa Real",
+     "Masmorras de Treva",
+     "Ateneu de Prata",
+     "Casa medicinal"
+    ]
+   },
+   "paginas": [
+    44,
+    45,
+    49
+   ]
+  },
+  {
+   "nome": "A Casa Real",
+   "tipo": "local",
+   "aliases": [
+    "castelo de Attos II"
+   ],
+   "resumo": "Castelo de Attos II em Treva, ornado em mármore e marfim da Levânia, com biblioteca restrita e câmara onde os reis são enterrados. Attos II patrocina artistas e sábios em seus jardins, mas no subsolo ficam as masmorras.",
+   "campos": {
+    "Onde fica": "Treva",
+    "Função": "Castelo real e sepulcro dos reis"
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Masmorras de Treva",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Masmorras no subsolo da Casa Real onde escravos, prisioneiros de guerra e inimigos capturados quebram pedra, extraem sal e sofrem torturas. Dirigida pelo Barão Vassili Aldebaram.",
+   "campos": {
+    "Onde fica": "Subsolo da Casa Real, Treva",
+    "Perigos": "Tortura e execuções"
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Ateneu de Prata",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Biblioteca pública de Treva, administrada há dezoito anos por Luizi Gritz, antes assessor do elfo dourado Iliadril Alirond.",
+   "campos": {
+    "Onde fica": "Largo de Filtor, Treva"
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Fontenova",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade da região dos Palomares, atrai viajantes pelas histórias do velho mago Tusto Malfi. A região é a base da mineração que abastece o exército.",
+   "campos": {
+    "Reino": "Verrogar",
+    "Conhecida por": "Tusto Malfi; mineração"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Sula",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade às margens do Lago Denégrio, conhecida por licor de frutas e por fumo produzido por pequeninos Brocaterra e Cintasolta, vendido ao prefeito Pário Dentão.",
+   "campos": {
+    "Reino": "Verrogar",
+    "Governante": "Prefeito Pário Dentão",
+    "Conhecida por": [
+     "Licor de frutas",
+     "Fumo"
+    ]
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Lutrúcia",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade responsável pela frota de guerra de Verrogar, ao sul dos Montes Palomares perto da foz do rio Belra. Instável desde que o capitão Sifrad Elério partiu, sofre ataques de piratas, possivelmente de Capela, em Filanti.",
+   "campos": {
+    "Reino": "Verrogar",
+    "Conhecida por": "Marinha de guerra",
+    "Perigos": "Piratas e navios sem bandeira"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Crássia",
+   "tipo": "cidade",
+   "aliases": [
+    "Crassia"
+   ],
+   "resumo": "Vila nova e em rápido crescimento, nascida do bronze encontrado nos Montes Crássios, que abastece armas e armaduras do exército. Para ela um corcel trouxe o corpo de um tenente crivado de flechas élficas.",
+   "campos": {
+    "Reino": "Verrogar",
+    "Conhecida por": "Bronze"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Seviala",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Centro da vida política de Verrogar, onde os governantes se encontram com delegados de outros reinos, desde o incidente com Dantsem. Tem prédio permanente para delegações de Eredra e milícia ostensiva.",
+   "campos": {
+    "Reino": "Verrogar",
+    "Conhecida por": "Encontros diplomáticos"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Aberdim",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Principal forte verrogari no leste, a poucos dias do rio Corbei, centro do conflito. Cresce com o comércio de guerra e abriga o efetivo do exército fora de campanha.",
+   "campos": {
+    "Reino": "Verrogar",
+    "Conhecida por": [
+     "Comércio de guerra",
+     "Forte principal do leste"
+    ]
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Floresta Finlaril",
+   "tipo": "regiao",
+   "aliases": [
+    "Floresta Vermelha",
+    "Floresta do Arqueiro"
+   ],
+   "resumo": "Imenso corpo florestal chamado oficialmente de Floresta Vermelha pela Casa Real de Treva, e Finlaril ('Floresta do Arqueiro') pelos elfos. Antes era uma só massa com as florestas de Âmiem. Verrogaris temem que abrigue um posto avançado de Âmiem; um destacamento enviado não voltou.",
+   "campos": {
+    "Terreno": "Floresta",
+    "Perigos": "Arqueiros élficos"
+   },
+   "paginas": [
+    44,
+    50
+   ]
+  },
+  {
+   "nome": "Montes Palomares",
+   "tipo": "regiao",
+   "aliases": [
+    "Região Palomar"
+   ],
+   "resumo": "Cadeia montanhosa no norte de Verrogar, com neve no inverno, fonte de minérios para o exército, explorada por humanos e anões. Verrogar ficou com ela ao devolver parte de Marana.",
+   "campos": {
+    "Terreno": "Montanhas",
+    "Habitantes": [
+     "Humanos",
+     "Anões"
+    ]
+   },
+   "paginas": [
+    44,
+    45,
+    50
+   ]
+  },
+  {
+   "nome": "Montes Crássios",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Montanhas de Verrogar ricas em bronze, onde fica a vila de Crássia.",
+   "campos": {
+    "Terreno": "Montanhas"
+   },
+   "paginas": [
+    44,
+    50
+   ]
+  },
+  {
+   "nome": "Montes de Solomor",
+   "tipo": "regiao",
+   "aliases": [
+    "Montes Solomor"
+   ],
+   "resumo": "Montanhas ao norte das quais vivia a família guerreira que originou Verrogar e Dantsem. Aventureiros falam de acontecimentos bizarros ali, talvez obra de magos.",
+   "campos": {
+    "Terreno": "Montanhas"
+   },
+   "paginas": [
+    44,
+    46
+   ]
+  },
+  {
+   "nome": "Floresta de Gironde",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Floresta na fronteira de Verrogar; rumores dizem que Attos II quer invadi-la para chegar a Filanti.",
+   "campos": {
+    "Terreno": "Floresta"
+   },
+   "paginas": [
+    44,
+    51
+   ]
+  },
+  {
+   "nome": "Rio Corbei",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio no leste de Verrogar, centro do conflito com Dantsem.",
+   "campos": {},
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Rio Belra",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Rio cuja foz fica perto de Lutrúcia.",
+   "campos": {},
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Leões-Rubros",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Tropa de elite de Verrogar, formada na Academia Real das Armas. A Seita infiltrou-a em 1197 para estimular o expansionismo.",
+   "campos": {
+    "Sede": "Academia Real das Armas",
+    "Líder": "Endus Hafild"
+   },
+   "paginas": [
+    45,
+    46
+   ]
+  },
+  {
+   "nome": "Academia Real das Armas",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Principal escola de guerreiros do reino, formação dos Leões-Rubros. Recruta jovens aos doze anos, treina até os vinte e leva muitos inaptos à morte; aceita adolescentes de qualquer idade com treino mais duro.",
+   "campos": {
+    "Sede": "Verrogar",
+    "Líder": "Endus Hafild"
+   },
+   "paginas": [
+    45,
+    46
+   ]
+  },
+  {
+   "nome": "Mesa de Aço",
+   "tipo": "organizacao",
+   "aliases": [
+    "A Mesa"
+   ],
+   "resumo": "Assembleia de cinco conselheiros do rei de Verrogar: os quatro Generais e um sábio, que é o conselheiro real de fato. Designou o rei como Marechal das tropas.",
+   "campos": {
+    "Membros": [
+     "Idor Maximus",
+     "Paltus Valom",
+     "Verdigius Avios",
+     "Arquiduquesa Maraila",
+     "Rens Alicante"
+    ]
+   },
+   "paginas": [
+    44,
+    46,
+    52
+   ]
+  },
+  {
+   "nome": "Sagrada Ordem de Crezir",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Ordem de Crezir sediada em Treva, numa catedral de quatro torres de aspecto de forte, com salões de treino e alojamentos. Seu grão-mestre, Dimitri Turrim, forma acólitos e guerreiros.",
+   "campos": {
+    "Sede": "Treva",
+    "Líder": "Dimitri Turrim"
+   },
+   "paginas": [
+    48
+   ]
+  },
+  {
+   "nome": "Congregação dos Guerreiros do Punho de Ferro de Blator",
+   "tipo": "organizacao",
+   "aliases": [
+    "Punho de Ferro de Blator"
+   ],
+   "resumo": "Sociedade dedicada a Blator, sediada em igreja de Treva, chefiada pelo Sumo Sacerdote Mahad Saturk.",
+   "campos": {
+    "Sede": "Treva",
+    "Líder": "Mahad Saturk"
+   },
+   "paginas": [
+    48,
+    49
+   ]
+  },
+  {
+   "nome": "Guerra de Verrogar contra Dantsem",
+   "tipo": "evento",
+   "aliases": [
+    "guerra de Dantsem"
+   ],
+   "resumo": "Guerra iniciada em 1232 (primeira invasão) e retomada em 1495 após a morte do príncipe Ramum. Verrogar tomou grande parte do reino, o litoral e a ligação com Marana, mas não conseguiu tomar Léom. Hoje dura cerca de cinco anos de investidas.",
+   "campos": {
+    "Quando": "1232-1241 e desde 1495",
+    "Onde": "Dantsem"
+   },
+   "paginas": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "nome": "Morte do Príncipe Ramum",
+   "tipo": "evento",
+   "aliases": [
+    "incidente de Treva"
+   ],
+   "resumo": "Em 1495, numa reunião em Treva com supostos representantes de Dantsem, na verdade impostores, Idor Maximus atacou e o príncipe Ramum morreu. Foi armado pelos generais Idor, Paltus e Verdigius para levar Attos I à guerra. Attos I morreu um mês depois.",
+   "campos": {
+    "Quando": "Primavera de 1495",
+    "Onde": "Treva",
+    "Segredo": "Foi armação de Idor Maximus, Paltus Valom e Verdigius Avios; os dantsenianos reais foram interceptados e mortos."
+   },
+   "paginas": [
+    47
+   ]
+  },
+  {
+   "nome": "Attos II",
+   "tipo": "personagem",
+   "aliases": [
+    "Rei Attos II",
+    "Attos II, O Destemido"
+   ],
+   "resumo": "Jovem rei arrogante e impetuoso de Verrogar, filho de Attos I, que se vê como grande conquistador e é dominado pelo general Idor Maximus. Antes devoto de Blator, segue Crezir. Quer conquistar Dantsem e invadir Âmiem. Ama secretamente a prima Maraila. Casado com Pérola, tem Attos III e Melina.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Rei de Verrogar",
+    "Onde está": "Treva",
+    "Objetivos": "Chegar a Léom, conquistar Dantsem, invadir Âmiem",
+    "Rumores": "Idor trama derrubá-lo; rumores de invasão a Filanti, Abadom ou Marana."
+   },
+   "paginas": [
+    51,
+    52,
+    44
+   ]
+  },
+  {
+   "nome": "Attos I",
+   "tipo": "personagem",
+   "aliases": [
+    "rei Attos I"
+   ],
+   "resumo": "Pai de Attos II, rei hábil na diplomacia e na guerra, seguidor de Blator, que buscava acordo amigável com Dantsem. Morreu em 1495 de desgosto após a morte do filho Ramum.",
+   "campos": {
+    "Cargo": "Rei de Verrogar (falecido)"
+   },
+   "paginas": [
+    45,
+    47
+   ]
+  },
+  {
+   "nome": "Ramum",
+   "tipo": "personagem",
+   "aliases": [
+    "príncipe Ramum"
+   ],
+   "resumo": "Filho caçula de Attos I, sereno e estudioso, educado por Rens. Morreu em 1495 no incidente de Treva.",
+   "campos": {
+    "Cargo": "Príncipe (falecido)"
+   },
+   "paginas": [
+    47
+   ]
+  },
+  {
+   "nome": "Pérola",
+   "tipo": "personagem",
+   "aliases": [
+    "Rainha Pérola",
+    "Pérola, A Bela"
+   ],
+   "resumo": "Rainha de Verrogar, filha de um marquês de Marana, submissa e dedicada aos filhos, longe das intrigas políticas. Uma das últimas pessoas de bom coração do reino.",
+   "campos": {
+    "Cargo": "Rainha",
+    "Onde está": "Treva"
+   },
+   "paginas": [
+    44,
+    51
+   ]
+  },
+  {
+   "nome": "Idor Maximus",
+   "tipo": "personagem",
+   "aliases": [
+    "Idor",
+    "Idor Maximus, O Grande"
+   ],
+   "resumo": "Primeiro General das tropas verrogaris, tratado como semideus pelo povo e mentor de Attos II. Devoto fanático de Crezir, urdiu a armação que levou à guerra contra Dantsem e tem ambições ao trono.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "1º General; conselheiro pessoal do rei",
+    "Onde está": "Treva",
+    "Segredo": "Planejou o incidente que matou o príncipe Ramum; trama livrar-se de Attos II, Maraila e Rens para ascender ao trono."
+   },
+   "paginas": [
+    52,
+    53
+   ]
+  },
+  {
+   "nome": "Paltus Valom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Segundo General, estrategista sóbrio e estudioso, de família de sábios. Escreve 'A Arte da Guerra – por Paltus Valom'. Cúmplice de Idor na conspiração.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "2º General",
+    "Segredo": "Planejou com Idor o incidente de Treva."
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Verdigius Avios",
+   "tipo": "personagem",
+   "aliases": [
+    "Vergidius Avius"
+   ],
+   "resumo": "Terceiro General, soldado verrogari típico: reservado, impiedoso, forte guerreiro e fraco em política. Seu cargo é cobiçado por Endus Hafild.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "3º General",
+    "Nota": "Grafias do nome variam no livro: Verdigius Avios / Vergidius Avius."
+   },
+   "paginas": [
+    53,
+    52
+   ]
+  },
+  {
+   "nome": "Maraila",
+   "tipo": "personagem",
+   "aliases": [
+    "Arquiduquesa Maraila",
+    "A Donzela de Aço"
+   ],
+   "resumo": "Arquiduquesa, prima do rei e quarta general, filha de Filtor, adorada pelas tropas como amuleto de sorte. Forte, inacessível, tem relacionamento secreto com Mahad Saturk e é amada em segredo pelo rei.",
+   "campos": {
+    "Raça": "Humana",
+    "Cargo": "4ª General; Arquiduquesa",
+    "Onde está": "Treva",
+    "Segredo": "Amante de Mahad Saturk."
+   },
+   "paginas": [
+    54,
+    52
+   ]
+  },
+  {
+   "nome": "Rens Alicante",
+   "tipo": "personagem",
+   "aliases": [
+    "Rens",
+    "Rens de Alicante"
+   ],
+   "resumo": "Sábio e historiador de 69 anos, ex-mestre de Attos I e conselheiro real, mestre em política e intrigas, hoje sem poder. Considera Idor um câncer para Verrogar.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Conselheiro real (sábio da Mesa de Aço)",
+    "Onde está": "Treva"
+   },
+   "paginas": [
+    54,
+    46
+   ]
+  },
+  {
+   "nome": "Endus Hafild",
+   "tipo": "personagem",
+   "aliases": [
+    "Endus",
+    "Endus Hafild, O Brusco"
+   ],
+   "resumo": "Capitão devoto de Blator e diretor dos Leões-Rubros, protegido de Idor, de família de tradição militar. Cobiça o cargo de 3º General.",
+   "campos": {
+    "Cargo": "Capitão; diretor dos Leões-Rubros",
+    "Objetivos": "Tornar-se o primeiro General da família Hafild"
+   },
+   "paginas": [
+    54,
+    45,
+    46
+   ]
+  },
+  {
+   "nome": "Crássio de Alimarus",
+   "tipo": "personagem",
+   "aliases": [
+    "Crássio"
+   ],
+   "resumo": "Patriarca vitorioso da disputa de sucessão que, por volta de 400 d.C., levou seu povo ao sul e fundou Treva, origem de Verrogar. Seu irmão Leônio fundou Dantsem.",
+   "campos": {
+    "Cargo": "Primeiro patriarca e fundador de Verrogar"
+   },
+   "paginas": [
+    44,
+    45
+   ]
+  },
+  {
+   "nome": "Filtor",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Príncipe, irmão de Attos I, pai de Maraila, morto em batalha contra Filanti, na qual Verrogar estabeleceu seus limites ao norte. Homenageado no Largo de Filtor.",
+   "campos": {
+    "Cargo": "Príncipe (falecido)"
+   },
+   "paginas": [
+    46,
+    49
+   ]
+  },
+  {
+   "nome": "Mahad Saturk",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo Sacerdote de Blator em Treva, colosso guerreiro de origem lévano-verrogari e amante secreto de Maraila.",
+   "campos": {
+    "Cargo": "Sumo Sacerdote de Blator",
+    "Onde está": "Treva",
+    "Segredo": "Relacionamento amoroso com Maraila."
+   },
+   "paginas": [
+    48,
+    49
+   ]
+  },
+  {
+   "nome": "Dimitri Turrim",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote grão-mestre da Sagrada Ordem de Crezir, ex-soldado de Attos I, que forma acólitos e guerreiros. Cúmplice de Idor para eliminar Mahad.",
+   "campos": {
+    "Cargo": "Grão-mestre da Sagrada Ordem de Crezir",
+    "Onde está": "Treva"
+   },
+   "paginas": [
+    48,
+    52
+   ]
+  },
+  {
+   "nome": "Vassili Aldebaram",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Barão primo distante do rei, de maneiras refinadas, que dirige com mão de ferro as masmorras de Treva e participa de execuções.",
+   "campos": {
+    "Cargo": "Diretor das Masmorras de Treva",
+    "Onde está": "Treva"
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Luizi Gritz",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Administrador do Ateneu de Prata há dezoito anos, antes assessor do elfo dourado Iliadril Alirond.",
+   "campos": {
+    "Cargo": "Administrador da biblioteca",
+    "Onde está": "Treva"
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Iliadril Alirond",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfo dourado que dirigiu o Ateneu de Prata e saiu às pressas de Treva após desentendimentos com a corte.",
+   "campos": {
+    "Raça": "Elfo dourado"
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Pário Dentão",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Prefeito de Sula, meio-elfo sem escrúpulos e ganancioso, que compra o fumo dos pequeninos.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Cargo": "Prefeito de Sula",
+    "Onde está": "Sula"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Sifrad Elério",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Experiente capitão do mar que deixou Lutrúcia, deixando a marinha instável.",
+   "campos": {
+    "Profissão": "Capitão do mar"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Tusto Malfi",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Velho mago que vive em Fontenova, atraindo viajantes.",
+   "campos": {
+    "Profissão": "Mago",
+    "Onde está": "Fontenova"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Crezir",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade da guerra (chamada de deus e de deusa no texto), favorita da Casa Real e de Idor Maximus em Verrogar, filho de Blator. Tem catedral-forte em Treva.",
+   "campos": {
+    "Domínios": [
+     "Guerra"
+    ],
+    "Nota": "O livro trata Crezir ora como deus, ora como deusa."
+   },
+   "paginas": [
+    48,
+    52
+   ]
+  },
+  {
+   "nome": "Verrogari",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Povo de Verrogar, de sangue quente e passional, que crê em reis de origem quase divina e na predestinação de dominar as demais nações.",
+   "campos": {
+    "Raça": "Humanos",
+    "Língua": "Verrogari",
+    "Onde vive": "Verrogar",
+    "Costumes": [
+     "Escravidão de guerra",
+     "Culto militar"
+    ]
+   },
+   "paginas": [
+    48
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino ao norte de Verrogar, atacado pelos verrogaris com a Seita e inimigo antigo em que Filtor morreu. Atribui-se a seus piratas de Capela ataques a Verrogar.",
+   "campos": {},
+   "paginas": [
+    44,
+    45
+   ]
+  },
+  {
+   "nome": "Luna",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino oriental ligado aos Runas, atacado por Verrogar sob a Seita.",
+   "campos": {},
+   "paginas": [
+    45
+   ]
+  },
+  {
+   "nome": "Runa",
+   "tipo": "cidade",
+   "aliases": [
+    "Cidade-Estado de Runa"
+   ],
+   "resumo": "Cidade-Estado cujos estudiosos situam a fundação de Verrogar e Dantsem por volta de 400 d.C.",
+   "campos": {},
+   "paginas": [
+    44,
+    45
+   ]
+  },
+  {
+   "nome": "Capela",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de Filanti da qual se suspeita vir piratas contra Verrogar.",
+   "campos": {
+    "Reino": "Filanti"
+   },
+   "paginas": [
+    50,
+    51
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Verrogar",
+   "para": "Filanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Levânia",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Abadom",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Dartel",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Marana",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Dantsem",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Eredra",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Âmiem",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Lago Denégrio",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Floresta de Gironde",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Montes Palomares",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Treva",
+   "para": "Verrogar",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Treva",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "A Casa Real",
+   "para": "Treva",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Masmorras de Treva",
+   "para": "A Casa Real",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ateneu de Prata",
+   "para": "Treva",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Fontenova",
+   "para": "Montes Palomares",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Fontenova",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Sula",
+   "para": "Lago Denégrio",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Sula",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lutrúcia",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lutrúcia",
+   "para": "Rio Belra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Crássia",
+   "para": "Montes Crássios",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Crássia",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Seviala",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Aberdim",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta Finlaril",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta Finlaril",
+   "para": "Âmiem",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Montes Palomares",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montes Crássios",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Montes de Solomor",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Corbei",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Capela",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Leões-Rubros",
+   "para": "Academia Real das Armas",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Academia Real das Armas",
+   "para": "Verrogar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Endus Hafild",
+   "para": "Leões-Rubros",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Endus Hafild",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Mesa de Aço",
+   "para": "Verrogar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Idor Maximus",
+   "para": "Mesa de Aço",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Paltus Valom",
+   "para": "Mesa de Aço",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Verdigius Avios",
+   "para": "Mesa de Aço",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Maraila",
+   "para": "Mesa de Aço",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Rens Alicante",
+   "para": "Mesa de Aço",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Sagrada Ordem de Crezir",
+   "para": "Treva",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Sagrada Ordem de Crezir",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dimitri Turrim",
+   "para": "Sagrada Ordem de Crezir",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Congregação dos Guerreiros do Punho de Ferro de Blator",
+   "para": "Treva",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Congregação dos Guerreiros do Punho de Ferro de Blator",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Mahad Saturk",
+   "para": "Congregação dos Guerreiros do Punho de Ferro de Blator",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Mahad Saturk",
+   "para": "Maraila",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Dimitri Turrim",
+   "para": "Mahad Saturk",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Dimitri Turrim",
+   "para": "Idor Maximus",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Attos II",
+   "para": "Verrogar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Attos II",
+   "para": "Treva",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Attos II",
+   "para": "Attos I",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Attos II",
+   "para": "Maraila",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Attos II",
+   "para": "Pérola",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Attos II",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Attos II",
+   "para": "Idor Maximus",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Attos I",
+   "para": "Verrogar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Attos I",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ramum",
+   "para": "Attos I",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Ramum",
+   "para": "Morte do Príncipe Ramum",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Morte do Príncipe Ramum",
+   "para": "Treva",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Idor Maximus",
+   "para": "Morte do Príncipe Ramum",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Paltus Valom",
+   "para": "Morte do Príncipe Ramum",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Verdigius Avios",
+   "para": "Morte do Príncipe Ramum",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Morte do Príncipe Ramum",
+   "para": "Guerra de Verrogar contra Dantsem",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Guerra de Verrogar contra Dantsem",
+   "para": "Dantsem",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Dantsem",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Idor Maximus",
+   "para": "Treva",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Idor Maximus",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Idor Maximus",
+   "para": "Rens Alicante",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Idor Maximus",
+   "para": "Maraila",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Paltus Valom",
+   "para": "Idor Maximus",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Verdigius Avios",
+   "para": "Idor Maximus",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Maraila",
+   "para": "Filtor",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Maraila",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Rens Alicante",
+   "para": "Maraila",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Filtor",
+   "para": "Attos I",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Crássio de Alimarus",
+   "para": "Treva",
+   "tipo": "criou"
+  },
+  {
+   "de": "Crássio de Alimarus",
+   "para": "Verrogar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Vassili Aldebaram",
+   "para": "Masmorras de Treva",
+   "tipo": "governa"
+  },
+  {
+   "de": "Luizi Gritz",
+   "para": "Ateneu de Prata",
+   "tipo": "governa"
+  },
+  {
+   "de": "Iliadril Alirond",
+   "para": "Ateneu de Prata",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Pário Dentão",
+   "para": "Sula",
+   "tipo": "governa"
+  },
+  {
+   "de": "Sifrad Elério",
+   "para": "Lutrúcia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tusto Malfi",
+   "para": "Fontenova",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Pérola",
+   "para": "Marana",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Pérola",
+   "para": "Treva",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Verrogari",
+   "para": "Verrogar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Crezir",
+   "para": "Blator",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Crezir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Sevides",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Eredra",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Âmiem",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Filanti",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Marana",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Seita",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Leões-Rubros",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Luna",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Runa",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Runa",
+   "para": "Verrogar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Anão",
+   "para": "Verrogar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Pequenino",
+   "para": "Verrogar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Humano",
+   "para": "Verrogar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Meio-Elfo",
+   "para": "Verrogar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Verrogari",
+   "para": "Verrogar",
+   "tipo": "originario_de"
+  }
+ ]
+}

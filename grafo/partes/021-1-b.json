@@ -1,0 +1,363 @@
+{
+  "livro": "021",
+  "paginas": [24, 30],
+  "entidades": [
+    {
+      "nome": "Criação de Criaturas",
+      "tipo": "regra",
+      "aliases": ["Regras para criação de criaturas", "Como criar uma criatura"],
+      "resumo": "Roteiro em passos para o Mestre criar novas criaturas para Tagmar seguindo padrões pré-estabelecidos. Os passos são: descrever a criatura, definir Estágio, Atributos, Altura e Peso, Habitat e Organização, Velocidade Base, Defesa, EF, EH, tipos de ataque (colunas e dano), RM e RF, Moral, e por fim Habilidades, Técnicas e Magias. O livro acompanha o roteiro com o exemplo de uma Mantícora.",
+      "campos": {
+        "Como funciona": "Descrever → Estágio → Atributos → Altura e Peso → Habitat e Organização → Velocidade Base → Defesa → EF → EH → Ataques e Dano → RM e RF → Moral → Habilidades, Técnicas e Magias.",
+        "Exemplo": "Mantícora: Estágio 12; FOR 4, AGI 5, FIS 2, AUR 2, PER 3, CAR -1, INT irracional; cerca de 2,5 m e 600 kg; florestas, solitária; VB 35; Defesa M5; EF 50; RM 14, RF 14; Moral 24."
+      },
+      "paginas": [24, 25, 26, 27, 28]
+    },
+    {
+      "nome": "Descrição de Criatura na Criação",
+      "tipo": "regra",
+      "aliases": ["Descrição das Criaturas"],
+      "resumo": "Primeiro passo da criação: o Mestre descreve a criatura de modo a facilitar a definição dos atributos, indicando onde pode ser encontrada, hábitos alimentares e outras informações que ajudem a descrevê-la e a explicar seu comportamento.",
+      "campos": {},
+      "paginas": [24]
+    },
+    {
+      "nome": "Estágio na Criação de Criaturas",
+      "tipo": "regra",
+      "aliases": ["Estágio (criação de criaturas)"],
+      "resumo": "O Mestre define primeiro o estágio da criatura, que diz o quão poderosa ela é. Animais não costumam ter muitos estágios, pois não aprimoram técnicas: já nascem como são. Criaturas mágicas e racionais costumam ter estágios maiores.",
+      "campos": {
+        "Exemplo": "A Mantícora, poderosa e mágica, recebe Estágio 12."
+      },
+      "paginas": [24]
+    },
+    {
+      "nome": "Atributos de Criatura",
+      "tipo": "regra",
+      "aliases": ["Atributos (criação de criaturas)"],
+      "resumo": "Definido o estágio, escolhem-se os atributos (Força, Físico, Agilidade, Intelecto, Aura, Percepção, Carisma), preferindo comparar com outras criaturas. O referência é o humano mediano, com valor 0. O valor 4 é o máximo dos atributos humanos e 10 é o máximo para criaturas do plano material. Os valores são exponenciais e não devem passar de 10: um 10 vale muito mais que 10 vezes um 1. Criaturas irracionais não têm Intelecto, escreve-se apenas irracional.",
+      "campos": {
+        "Valores": "Humano mediano = 0; máximo humano = 4; máximo para criaturas do plano material = 10.",
+        "Exemplo": "Mantícora: FOR 4, AGI 5, FIS 2, AUR 2, PER 3, CAR -1, INT irracional."
+      },
+      "paginas": [25]
+    },
+    {
+      "nome": "Altura e Peso na Criação de Criaturas",
+      "tipo": "regra",
+      "aliases": ["Altura e Peso (criação de criaturas)"],
+      "resumo": "O Mestre compara a criatura com outras já existentes e com criaturas reais, para não ficar grande, pesada ou pequena demais. Os valores adotados são médias de um adulto da espécie, que podem variar um pouco no jogo.",
+      "campos": {
+        "Exemplo": "Mantícora: cerca de 2,5 m de comprimento e 600 kg. A mantícora de Tagmar não precisa ser igual à da mitologia."
+      },
+      "paginas": [25]
+    },
+    {
+      "nome": "Habitat e Organização na Criação de Criaturas",
+      "tipo": "regra",
+      "aliases": ["Habitat & Organização"],
+      "resumo": "Registra-se de forma resumida o habitat da criatura e a organização do grupo, mesmo já descritos no texto.",
+      "campos": {
+        "Exemplo": "Mantícora: vive em florestas, organização solitária (dificilmente aparecem duas juntas)."
+      },
+      "paginas": [25]
+    },
+    {
+      "nome": "Velocidade Base de Criatura",
+      "tipo": "regra",
+      "aliases": ["Velocidade Base (criação)", "VB de criatura"],
+      "resumo": "A velocidade em Tagmar é dada em metros por rodada de 15 segundos no deslocamento normal. Aconselha-se tomar outras criaturas como base. Para converter de km/h usa-se a fórmula Velocidade Básica = 25 x velocidade em km/h / 6.",
+      "campos": {
+        "Como funciona": "VB = 25 x km/h / 6.",
+        "Exemplo": "Mantícora a 8,4 km/h: 25 x 8,4 / 6 = 35, VB 35."
+      },
+      "paginas": [25]
+    },
+    {
+      "nome": "Defesa na Criação de Criaturas",
+      "tipo": "regra",
+      "aliases": ["Defesa (criação de criaturas)"],
+      "resumo": "A defesa depende do Tipo de Defesa: peles finas são L; pele grossa, couro ou escamas são M; escamas grossas, carapaças ou peles muito grossas são P. Dica: comparar o que a pele defenderia com as armaduras. A Defesa Base é calculada aplicando um bônus de armadura natural de 0 a +3 e somando a Agilidade.",
+      "campos": {
+        "Como funciona": "Escolhe-se o tipo (L, M ou P); soma-se bônus de armadura natural (0 a +3) e a Agilidade; o resultado é a defesa da criatura.",
+        "Valores": "L = pele fina; M = pele grossa, couro ou escamas; P = escamas grossas, carapaças ou pele muito grossa.",
+        "Exemplo": "Mantícora: pele grossa, tipo M, base 5 (Agilidade 5 + 0), defesa M5."
+      },
+      "paginas": [25]
+    },
+    {
+      "nome": "Cálculo da EF de Criatura",
+      "tipo": "regra",
+      "aliases": ["Energia Física (EF) na criação"],
+      "resumo": "A EF da criatura é calculada com a raiz do peso: EF = 2 x raiz quadrada do Peso. Para criaturas construídas, como Golens e estátuas animadas, usa-se EF = 2,5 x raiz do Peso. O resultado é arredondado para baixo e depois soma-se o Físico. O cálculo não é linear, porque assim seria impossível combater criaturas muito pesadas.",
+      "campos": {
+        "Como funciona": "EF = 2 x raiz(Peso), arredondada para baixo, mais Físico. Construídas: 2,5 x raiz(Peso).",
+        "Exemplo": "Mantícora de 600 kg: 2 x raiz(600) = 48,98, arredonda para 48; com Físico 2, EF 50."
+      },
+      "paginas": [25]
+    },
+    {
+      "nome": "Combatividade",
+      "tipo": "regra",
+      "aliases": ["Combatividade de criatura"],
+      "resumo": "Parâmetro de quanto a criatura é apta ao combate, dividido em cinco categorias: Não combativa, Baixa, Média, Alta e Extrema. Define a EH Base da criatura.",
+      "campos": {
+        "Valores": {
+          "Não combativa": "só ataca se agredida diretamente, age em grupos muito grandes ou não tem mente própria; adequada a animais, presas fáceis e à maioria das criaturas artificiais.",
+          "Baixa": "combate só se provocada ou com forte razão (fome, defesa da prole); adequada a muitos animais, criaturas vegetais, criaturas de Dartel e Licantropos.",
+          "Média": "combate com motivo razoável (ameaça aos pares, comida com o alvo) ou se naturalmente feroz; comum na maioria dos grupos.",
+          "Alta": "ataca sem aviso ou razão óbvia, ou é especializada em combate; comum entre criaturas divinas, infernais, titânicas, hidras, mortos-vivos e gigantes.",
+          "Extrema": "nasceu para o combate e não precisa de motivo; rara na maioria dos grupos, mas todos os dragões, e algumas hidras e monstros, se encaixam."
+        }
+      },
+      "paginas": [26]
+    },
+    {
+      "nome": "Cálculo da EH de Criatura",
+      "tipo": "regra",
+      "aliases": ["Energia Heroica (EH) na criação", "EH Base"],
+      "resumo": "A EH varia conforme a Combatividade (que dá a EH Base), o atributo somado e o Estágio. Soma-se o Físico à EH Base de criaturas corpóreas, ou a Aura no caso de incorpóreas, e multiplica-se o resultado pelo Estágio. Criaturas não combativas sempre têm EH 0. Criaturas solitárias ganham bônus na EH Base, mas só as de organização normal solitária, não as desgarradas.",
+      "campos": {
+        "Como funciona": "EH final = (EH Base + Físico, ou Aura se incorpórea) x Estágio. Raças Civilizadas e Selvagens sem treinamento de combate são não combativas; com treinamento comum, combatividade baixa. Para espécimes excepcionais (soldado talentoso, líder bestial) usa-se a EH da profissão mais próxima.",
+        "Valores": "EH Base por estágio: Não combativa 0; Baixa 5; Média 7; Alta 10; Extrema 13; bônus de Solitária +7. A tabela chegou embaralhada, mas confere com os exemplos.",
+        "Exemplos": "Vaca: não combativa, EH 0. Verme Carniceiro: baixa 5 + solitário 7 + Físico 2 = 14, Estágio 3, EH 42. Licantropo Urso: média 7 + Físico 3 = 10, Estágio 13, EH 130. Gigante do Fogo: alta 10 + solitário 7 + Físico 4 = 21, Estágio 17, EH 357. Dragão de Areia: extrema 13 + solitário 7 + Físico 4 = 24, Estágio 21, EH 504."
+      },
+      "paginas": [26]
+    },
+    {
+      "nome": "Colunas de Ataque de Criatura",
+      "tipo": "regra",
+      "aliases": ["Tipos de Ataque, Colunas de Resolução e Dano", "Ataques Naturais de Criaturas"],
+      "resumo": "Cálculo das colunas de ataque de criaturas. Para ataques com armas, usa-se a regra normal de personagens, com total na arma igual ou menor que o Estágio da criatura, somando os atributos no ataque e no dano. Para ataques naturais, consulta-se a tabela de colunas base para armaduras Leve, Média e Pesada, soma-se a Agilidade (ou a Aura em ataques mágicos como Hálitos encantados e Toques) e a Proficiência, que não pode passar do Estágio.",
+      "campos": {
+        "Como funciona": "Coluna de ataque = valor da tabela (L, M ou P) + Agilidade (Aura nos ataques mágicos) + Proficiência no ataque (no máximo o Estágio).",
+        "Valores": "Colunas base L / M / P: Mordida 1 / 0 / -1; Garras 3 / 0 / -3; Patadas 3 / 0 / -4; Coice 2 / -1 / -5; Cauda 0 / 1 / -2; Hálito Encantado 1 / 1 / 1. Chifres, Punhos e Bicada chegaram embaralhados (valores legíveis: 1 / -1 / -5, -1 / 1 / 2 e 1 / -1 / -5).",
+        "Exemplo": "Mantícora (Agilidade 5, Estágio 12, proficiência em garras 12): L0 = 12 + 5 + 3 = 20; M0 = 17; P0 = 14.",
+        "Nota": "A atribuição dos valores de Chifres, Punhos e Bicada na tabela não pôde ser conferida; os de Mordida, Garras, Patadas, Coice, Cauda e Hálito seguem a ordem das linhas."
+      },
+      "paginas": [27]
+    },
+    {
+      "nome": "Dano Natural de Criatura",
+      "tipo": "regra",
+      "aliases": ["Cálculo do Dano para Ataques Naturais de Criaturas"],
+      "resumo": "O dano natural é proporcional ao peso. Consulta-se a tabela de dano base por faixa de peso e o Mestre escolhe um valor dentro da faixa com bom senso (garras minúsculas fazem menos dano que dentes enormes). Obtido o 100%, dividem-se os danos de 75%, 50% e 25% em múltiplos de 4 e soma-se a Força a todos.",
+      "campos": {
+        "Como funciona": "Dano base (100%) dentro da faixa do peso; 75%, 50% e 25% em passos de um quarto do 100%; soma-se a Força.",
+        "Valores": "Peso (kg) → dano base: 2 a 20 → 0 a 4; 21 a 50 → 4 a 8; 51 a 100 → 8 a 16; 101 a 200 → 12 a 20; 201 a 350 → 12 a 24; 351 a 500 → 12 a 28; 501 a 1000 → 16 a 28; 1001 a 2000 → 16 a 32; 2001 a 3000 → 20 a 32; 3001 a 4500 → 20 a 36; 4501 a 6500 → 24 a 40; 6501 a 9500 → 24 a 44.",
+        "Exemplo": "Mantícora (Força 4): mordida 20 base dá 24 / 19 / 14 / 9; garras 16 base dá 20 / 16 / 12 / 8.",
+        "Nota": "O exemplo do livro cita faixa de 12 a 28 para os 600 kg da Mantícora, mas a tabela traz 16 a 28 para 501 a 1000 kg; o livro se contradiz. A associação de faixas seguiu a ordem das duas listas da tabela."
+      },
+      "paginas": [27]
+    },
+    {
+      "nome": "Dano de Armas de Criaturas Grandes",
+      "tipo": "regra",
+      "aliases": ["Armas de criaturas maiores que humanos"],
+      "resumo": "Criaturas maiores que a média humana tendem a usar armas em proporções maiores, de dano básico maior. O modificador depende da altura da criatura e é somado ao dano básico da arma, sem esquecer o modificador da Força.",
+      "campos": {
+        "Valores": "2,51 a 3,50 m: +4; 3,51 a 4,50 m: +8; 4,51 a 5,50 m: +12; 5,51 a 6,50 m: +16.",
+        "Exemplo": "Criatura de 3 m com clava de dano básico 16 passa a 20 (16 + 4)."
+      },
+      "paginas": [27, 28]
+    },
+    {
+      "nome": "RM e RF na Criação de Criaturas",
+      "tipo": "regra",
+      "aliases": ["Resistência à Magia e Resistência Física (criação)"],
+      "resumo": "Obtidas como as dos personagens. A Aura depende da natureza mística da criatura, e o Físico depende da capacidade de resistência da própria constituição, não do peso. RM = Estágio + Aura; RF = Estágio + Físico.",
+      "campos": {
+        "Como funciona": "RM = Estágio + Aura. RF = Estágio + Físico.",
+        "Exemplo": "Mantícora (Estágio 12, Aura 2, Físico 2): RM 14 e RF 14."
+      },
+      "paginas": [28]
+    },
+    {
+      "nome": "Moral na Criação de Criaturas",
+      "tipo": "regra",
+      "aliases": ["Moral (criação de criaturas)"],
+      "resumo": "O Moral indica a tendência da criatura a fugir ou se render quando o combate fica desfavorável. Normalmente é igual ao Estágio, podendo variar até +50% para as mais destemidas e até -50% para as mais covardes. Criaturas sem mente e mortos-vivos não têm moral. Criaturas mágicas podem chegar a 100% do estágio.",
+      "campos": {
+        "Valores": "Moral = Estágio, variando de -50% a +50% (até +100% para mágicas).",
+        "Exemplo": "Mantícora: Estágio 12, mágica e destemida, Moral 24."
+      },
+      "paginas": [28]
+    },
+    {
+      "nome": "Habilidades, Técnicas e Magias de Criatura",
+      "tipo": "regra",
+      "aliases": ["Habilidade, Técnicas de Combate e Magias (criação)"],
+      "resumo": "O Mestre é livre, mas recomenda-se bom senso. Criaturas têm habilidades ligadas a características de nascença e não a aprendizado, por isso podem ultrapassar o estágio. Para criaturas com dons naturais, recomenda-se predefinir as magias e quantas vezes por dia as fazem, em vez de definir Karma; Karma só é recomendado para criaturas muito inteligentes que aprenderam suas magias.",
+      "campos": {},
+      "paginas": [28]
+    },
+    {
+      "nome": "Caracterização de Criaturas",
+      "tipo": "regra",
+      "aliases": ["Caracterizações"],
+      "resumo": "Lista de palavras-chave que aplicam uma modificação a uma criatura, apenas sob circunstâncias predeterminadas. Os efeitos seguem o modelo de cada caracterização (aumento de estágio, habilidade especial, treinamento etc.) e são aplicados à ficha; a criatura modificada recebe em seu nome o título da caracterização. As caracterizações do livro são Alfa, Celestial, De Guerra, Esqueleto, Gigantes, Infernal, Mini, Zumbis e Nobre.",
+      "campos": {
+        "Itens": ["Alfa", "Celestial", "De Guerra", "Esqueleto", "Gigantes", "Infernal", "Mini", "Zumbis", "Nobre"]
+      },
+      "paginas": [28, 29, 30]
+    },
+    {
+      "nome": "Caracterização Alfa",
+      "tipo": "regra",
+      "aliases": ["Alfa", "Alpha"],
+      "resumo": "Criaturas que atingiram o topo de sua hierarquia e receberam algum benefício por isso, com o respeito dos hierarquicamente subsequentes.",
+      "campos": {
+        "Como funciona": "Ganham +5 habilidades dos grupos manobras, subterfúgio e/ou geral e +5 técnicas (lista básica, restrita e/ou avançada), com +3 níveis. Habilidades e técnicas permanecem mesmo após deixarem o grupo.",
+        "Valores": "+5 habilidades; +5 técnicas; +3 níveis.",
+        "Exemplos": "Habilidades comuns: Ações Furtivas, Corrida, Escapar, Examinar, Natação, Seguir Trilhas, Sobrevivência. Técnicas: Ataque Oportuno, Carga, Contra-Ataque, Imprevisibilidade, Resistência à Dor."
+      },
+      "paginas": [29]
+    },
+    {
+      "nome": "Caracterização Celestial",
+      "tipo": "regra",
+      "aliases": ["Celestial"],
+      "resumo": "Criaturas oriundas dos planos Celestiais ou agraciadas por um ou mais Deuses. Ao chegar a EF 0, não morrem, e voltam por teleporte a seus planos.",
+      "campos": {
+        "Como funciona": "Quando a EF chega a 0 teleportam-se de volta ao plano, a menos que haja crítico ou bloqueio místico e sofram novo ataque, caso em que morrem. +1 em Aura. Imunes a envenenamento e luz. Veem seres incorpóreos e/ou através da luz, mágica ou não. Têm 5 níveis a mais que as versões normais.",
+        "Valores": "+1 Aura; +5 níveis."
+      },
+      "paginas": [28, 29]
+    },
+    {
+      "nome": "Caracterização De Guerra",
+      "tipo": "regra",
+      "aliases": ["De Guerra", "Criaturas de Guerra"],
+      "resumo": "Criaturas treinadas para a guerra, extremamente agressivas em combate, que não recuam ante dificuldades e não deixam ser tocadas por quem não detém sua confiança.",
+      "campos": {
+        "Como funciona": "Recebem o último grau de moral, Fanático (+5).",
+        "Valores": "Moral Fanático (+5)."
+      },
+      "paginas": [29]
+    },
+    {
+      "nome": "Caracterização Esqueleto",
+      "tipo": "regra",
+      "aliases": ["Esqueleto (caracterização)"],
+      "resumo": "Esqueletos são criaturas que foram seres vivos de raças civilizadas ou não e foram submetidas à necromancia. A regra permite criar esqueletos diferentes do Esqueleto Humano do livro.",
+      "campos": {
+        "Como funciona": "Regra geral: EH de morto-vivo relativa à máxima que um guerreiro teria no mesmo estágio do ser reanimado; VB e EF finais aumentados e diminuídos em cinco pontos, respectivamente (o texto diz VB aumentada e EF diminuída). Raças civilizadas: parte-se do Esqueleto Humano e aplicam-se os modificadores raciais sobre os atributos finais. Raças não civilizadas: conservam ataques, atributos, defesa, habilidades, estágio e técnicas de combate que tinham em vida.",
+        "Valores": "VB +5; EF -5 (leitura do texto: aumentadas e diminuídas, respectivamente)."
+      },
+      "paginas": [29]
+    },
+    {
+      "nome": "Caracterização Gigantes",
+      "tipo": "regra",
+      "aliases": ["Gigantes (caracterização)"],
+      "resumo": "Criaturas que têm versão padrão no livro e são consideradas gigantes em comparação com ela.",
+      "campos": {
+        "Como funciona": "Para cada 1 metro a mais de altura: +1 Força e +1 Físico; +8 de dano; +60 kg e +10 EF.",
+        "Valores": "+1 m: +1 FOR, +1 FIS, +8 dano, +60 kg, +10 EF."
+      },
+      "paginas": [29]
+    },
+    {
+      "nome": "Caracterização Infernal",
+      "tipo": "regra",
+      "aliases": ["Infernal (caracterização)"],
+      "resumo": "Criaturas oriundas dos planos infernais ou que foram corrompidas por algum motivo. Ao chegar a EF 0 não morrem, e voltam por teleporte ao seu plano.",
+      "campos": {
+        "Como funciona": "Quando a EF chega a 0 teleportam-se ao plano, a menos que haja crítico ou bloqueio místico e sofram novo ataque, caso em que morrem. +1 em Aura. Imunes a energia infernal, fogo (mágico ou não) e envenenamento. Veem seres incorpóreos e/ou através da escuridão. Podem ser esconjurados de volta ao plano natal. Têm cinco estágios a mais que as versões mundanas.",
+        "Valores": "+1 Aura; +5 estágios."
+      },
+      "paginas": [29]
+    },
+    {
+      "nome": "Caracterização Mini",
+      "tipo": "regra",
+      "aliases": ["Mini", "Criaturas Mini"],
+      "resumo": "Criaturas que têm versão padrão no livro e são consideradas miniaturas em comparação com ela. Têm reduções de características, mas ganham bônus de defesa e velocidade.",
+      "campos": {
+        "Como funciona": "Malefícios, para cada 1 metro menor: -1 Força e -1 Físico; -8 de dano; -60 kg e -10 EF. Benefícios, para cada metro menor: +1 Defesa Base e +5 VB.",
+        "Valores": "-1 m: -1 FOR, -1 FIS, -8 dano, -60 kg, -10 EF; +1 Defesa Base; +5 VB."
+      },
+      "paginas": [29]
+    },
+    {
+      "nome": "Caracterização Zumbis",
+      "tipo": "regra",
+      "aliases": ["Zumbis (caracterização)"],
+      "resumo": "Criaturas reanimadas por um necromante, por meio de um extenso e soturno ritual, para servi-lo após a morte. Podem vir de qualquer criatura irracional, de corvos a hidras, e lembram a aparência em vida, salvo pela decomposição fétida.",
+      "campos": {
+        "Como funciona": "Mantêm habilidades e técnicas que tinham (voar, farejar, garras, dentes), não recebem os efeitos especiais de críticos, não comem, não bebem, não dormem e não se cansam. São totalmente imunes a todas as formas de controle e acatam apenas o mestre. Têm metade da EF que tinham em vida e não aprendem novas habilidades. Se têm Intelecto, ele recebe ajuste de -2; a Agilidade recebe -2 e a VB é reduzida em 5.",
+        "Valores": "EF pela metade; INT -2; AGI -2; VB -5."
+      },
+      "paginas": [30]
+    },
+    {
+      "nome": "Caracterização Nobre",
+      "tipo": "regra",
+      "aliases": ["Nobre", "Criaturas Nobres"],
+      "resumo": "Criaturas que nasceram fadadas a ultrapassar os limites de sua raça e sempre se sobressaem. Recebem de um a sete atributos com +1, cada um dando característica reconhecível. Criaturas nobres são vendidas por até 10 vezes o valor normal.",
+      "campos": {
+        "Como funciona": "De um até sete atributos com +1. Reconhecimento: Aura: leve liberação de energia, pequeno calafrio ao contato físico. Agilidade: muito mais difícil de tocar. Carisma: sente-se empaticamente ligado a ela. Físico: muito mais corpulenta que as da raça. Força: muito mais definida muscularmente. Intelecto: tão astuta que parece racional. Percepção: mantém a atenção em vários pontos ao mesmo tempo.",
+        "Valores": "Preço: 10 vezes o valor normal com os sete atributos; o multiplicador cai 1 por atributo a menos (6 atributos: 9 vezes)."
+      },
+      "paginas": [30]
+    },
+    {
+      "nome": "Exceções de Criaturas",
+      "tipo": "regra",
+      "aliases": ["Exceções"],
+      "resumo": "As caracterizações descrevem o indivíduo mediano, arquetípico, de cada raça, mas existem exceções: o orco criado por humanos e de boa índole, o elfo ambicioso e pervertido, o centauro renegado que vive entre humanos. O Mestre também pode pensar em variações, como um líder ogro com poderes mágicos ou um lagarto gigante com hálito flamejante, para surpreender os jogadores.",
+      "campos": {},
+      "paginas": [30]
+    },
+    {
+      "nome": "Mantícora",
+      "tipo": "criatura",
+      "aliases": ["Mantícoras"],
+      "resumo": "Criatura mágica e poderosa que serve de exemplo para o roteiro de criação de criaturas, com Estágio 12. Vive em florestas e é solitária.",
+      "campos": {
+        "Estágio": "12",
+        "Habitat": "Florestas",
+        "Organização": "Solitário",
+        "Atributos": "FOR 4, AGI 5, FIS 2, AUR 2, PER 3, CAR -1, INT irracional",
+        "Peso e altura": "600 kg, cerca de 2,5 m",
+        "Defesa": "M5",
+        "Energia física (EF)": "50"
+      },
+      "paginas": [25]
+    }
+  ],
+  "relacoes": [
+    { "de": "Descrição de Criatura na Criação", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Estágio na Criação de Criaturas", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Atributos de Criatura", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Altura e Peso na Criação de Criaturas", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Habitat e Organização na Criação de Criaturas", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Velocidade Base de Criatura", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Defesa na Criação de Criaturas", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Cálculo da EF de Criatura", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Combatividade", "para": "Cálculo da EH de Criatura", "tipo": "parte_de" },
+    { "de": "Cálculo da EH de Criatura", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Colunas de Ataque de Criatura", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Dano Natural de Criatura", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Dano de Armas de Criaturas Grandes", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "RM e RF na Criação de Criaturas", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Moral na Criação de Criaturas", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Habilidades, Técnicas e Magias de Criatura", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Caracterização de Criaturas", "para": "Criação de Criaturas", "tipo": "parte_de" },
+    { "de": "Exceções de Criaturas", "para": "Caracterização de Criaturas", "tipo": "relacionado_a" },
+    { "de": "Caracterização Alfa", "para": "Caracterização de Criaturas", "tipo": "tipo_de" },
+    { "de": "Caracterização Celestial", "para": "Caracterização de Criaturas", "tipo": "tipo_de" },
+    { "de": "Caracterização De Guerra", "para": "Caracterização de Criaturas", "tipo": "tipo_de" },
+    { "de": "Caracterização Esqueleto", "para": "Caracterização de Criaturas", "tipo": "tipo_de" },
+    { "de": "Caracterização Gigantes", "para": "Caracterização de Criaturas", "tipo": "tipo_de" },
+    { "de": "Caracterização Infernal", "para": "Caracterização de Criaturas", "tipo": "tipo_de" },
+    { "de": "Caracterização Mini", "para": "Caracterização de Criaturas", "tipo": "tipo_de" },
+    { "de": "Caracterização Zumbis", "para": "Caracterização de Criaturas", "tipo": "tipo_de" },
+    { "de": "Caracterização Nobre", "para": "Caracterização de Criaturas", "tipo": "tipo_de" },
+    { "de": "Caracterização Gigantes", "para": "Caracterização Mini", "tipo": "relacionado_a" },
+    { "de": "Cálculo da EF de Criatura", "para": "Altura e Peso na Criação de Criaturas", "tipo": "relacionado_a" },
+    { "de": "Cálculo da EH de Criatura", "para": "Energia Heroica de Criatura", "tipo": "relacionado_a" },
+    { "de": "Moral na Criação de Criaturas", "para": "Teste de Moral", "tipo": "relacionado_a" },
+    { "de": "Mantícora", "para": "Criação de Criaturas", "tipo": "relacionado_a" }
+  ]
+}

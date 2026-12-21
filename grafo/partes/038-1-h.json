@@ -1,0 +1,673 @@
+{
+  "livro": "038",
+  "paginas": [
+    60,
+    68
+  ],
+  "entidades": [
+    {
+      "nome": "Bahij",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Oscamad, posto por Assur após eliminar os rebeldes. Preocupa-se com funcionários corrompidos pela guilda birsa de Oscamad.",
+      "campos": {
+        "Cargo": "Governador de Oscamad",
+        "Onde está": "Oscamad"
+      },
+      "paginas": [
+        61
+      ]
+    },
+    {
+      "nome": "Djibril",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Nodis, antes diplomata hábil, agora agressivo e tirano, o que descontenta os birsos.",
+      "campos": {
+        "Cargo": "Governador de Nodis",
+        "Onde está": "Nodis",
+        "Segredo": "O verdadeiro Djibril foi substituído por um espião Dzaren que assumiu sua forma."
+      },
+      "paginas": [
+        61
+      ]
+    },
+    {
+      "nome": "Elvir",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Olb, colocado para descobrir os líderes da rebelião birsa. Perspicaz, a família real birsa lhe prometeu ajuda em troca de vantagens.",
+      "campos": {
+        "Cargo": "Governador de Olb",
+        "Onde está": "Olb"
+      },
+      "paginas": [
+        61
+      ]
+    },
+    {
+      "nome": "Ejaz",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Ugarit, que trouxe avanços econômicos e investe em pesquisas navais do Império para enfrentar a frota birsa. O orgulho birso atrapalha, e Ejaz ameaça prender e matar os responsáveis por atrasos.",
+      "campos": {
+        "Cargo": "Governador de Ugarit",
+        "Onde está": "Ugarit"
+      },
+      "paginas": [
+        61,
+        62
+      ]
+    },
+    {
+      "nome": "Faiz",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Gercham, mais chefe militar que administrador, que lidera pessoalmente as tropas contra os rebeldes. Suspeita-se de assassinos contratados para matá-lo.",
+      "campos": {
+        "Cargo": "Governador de Gercham",
+        "Onde está": "Gercham"
+      },
+      "paginas": [
+        62
+      ]
+    },
+    {
+      "nome": "Joxuá",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Hancham, amigo pessoal de Assur, escolhido para as represálias contra a rebelião; cruel, matou até famílias dos rebeldes.",
+      "campos": {
+        "Cargo": "Governador de Hancham",
+        "Onde está": "Hancham",
+        "Rumores": "Uma pequena sociedade de sobreviventes busca vingança contra Joxuá e Assur."
+      },
+      "paginas": [
+        62
+      ]
+    },
+    {
+      "nome": "Galib",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Fem, desvia parte das minas de prata. Rebeldes e membros da Escola Herbária o chantageiam com provas dos desvios.",
+      "campos": {
+        "Cargo": "Governador de Fem",
+        "Onde está": "Fem",
+        "Segredo": "Desvia tributos; está sendo chantageado e procura recuperar as provas."
+      },
+      "paginas": [
+        62
+      ]
+    },
+    {
+      "nome": "Hasib",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Governador de Arad, que lida com bêbados e rebeldes; a família real birsa lhe propõe ajuda em troca de favores.",
+      "campos": {
+        "Cargo": "Governador de Arad",
+        "Onde está": "Arad"
+      },
+      "paginas": [
+        62
+      ]
+    },
+    {
+      "nome": "Noore",
+      "tipo": "personagem",
+      "aliases": [
+        "Comandante Noore"
+      ],
+      "resumo": "General e governador do forte Ur, de 62 anos, que deseja morrer numa batalha épica e se alegra com notícias de investida às cidades dictíneas. Corrupto, permite atrocidades para manter o dinheiro vindo de Isintir.",
+      "campos": {
+        "Cargo": "General governador do forte Ur",
+        "Onde está": "Forte Ur"
+      },
+      "paginas": [
+        54,
+        63
+      ]
+    },
+    {
+      "nome": "O Olho de Aktur",
+      "tipo": "organizacao",
+      "aliases": [
+        "Olho de Aktur"
+      ],
+      "resumo": "Sociedade secreta pouco conhecida, supostamente invenção para amedrontar quem conspira contra sacerdotes de Aktur e o imperador. Seu símbolo aparece discretamente em Aktar, Korsam, outras cidades importantes e em Arbetes.",
+      "campos": {
+        "Símbolo": "Olho de Aktur",
+        "Rumores": "Pode ser pura invenção ou uma sociedade real."
+      },
+      "paginas": [
+        63
+      ]
+    },
+    {
+      "nome": "Ruínas de Arafa",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Ruínas soterradas perto de Arafa, que mudam animais e plantas. Um homem possuído comeu um escravo e teve de ser morto. O grupo que escava a estrutura espera ordem do Imperador.",
+      "campos": {
+        "Onde fica": "Arafa",
+        "Perigos": "Animais enlouquecidos, plantas carnívoras, possessão",
+        "Segredo": "Ninguém sabe o que há na estrutura soterrada."
+      },
+      "paginas": [
+        50,
+        63
+      ]
+    },
+    {
+      "nome": "Híctios",
+      "tipo": "povo",
+      "aliases": [
+        "Hictios",
+        "Híctio",
+        "Povo Híctio"
+      ],
+      "resumo": "Tribo nômade humana que por volta de 100 D.C. se estabeleceu perto da Muralha dos Deuses, em oásis, pelas bênçãos de Bismaral e Sarina; fundou as cidades-estado híctias, criou o Império Híctio e, após a queda, deu origem aos dictíneos. Influenciados pelos povos do deserto, adotaram o culto a Tauram.",
+      "campos": {
+        "Raça": "Humano",
+        "Onde vive": "Oásis perto da Muralha dos Deuses",
+        "Religião": "Bismaral, Sarina e, depois, Tauram"
+      },
+      "paginas": [
+        65,
+        66
+      ]
+    },
+    {
+      "nome": "Birsos",
+      "tipo": "povo",
+      "aliases": [
+        "Birso"
+      ],
+      "resumo": "Povo antigo do oeste, estruturado em cidades-estado, de comerciantes e navegadores habilidosos. Trocaram conhecimentos com os híctios, trazendo a magia arcana, e derrotaram a armada híctia em 580 D.C. no porto de Ístia.",
+      "campos": {
+        "Raça": "Humano",
+        "Onde vive": "Costa noroeste (Cidades-Estado Birsas)",
+        "Economia": "Comércio e navegação"
+      },
+      "paginas": [
+        66
+      ]
+    },
+    {
+      "nome": "Anri Nadab II",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Filho do ex-Imperador Anri Nadab, construiu grande exército e armada que atacaram as cidades birsas em 580 D.C. e foram derrotados em Ístia; fez paz com os birsos.",
+      "campos": {
+        "Cargo": "Imperador Híctio"
+      },
+      "paginas": [
+        66
+      ]
+    },
+    {
+      "nome": "Anri Nadab III",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Imperador híctio que em 600 D.C. contatou os Bestiais e organizou incursões militares para escravizá-los.",
+      "campos": {
+        "Cargo": "Imperador Híctio"
+      },
+      "paginas": [
+        66,
+        13
+      ]
+    },
+    {
+      "nome": "Anri Nadab V",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Imperador híctio durante a última grande rebelião bestial (690 D.C.); seu governo mergulhou em guerra civil de quase dez anos. Pai de Nebuchadrez.",
+      "campos": {
+        "Cargo": "Imperador Híctio"
+      },
+      "paginas": [
+        66
+      ]
+    },
+    {
+      "nome": "Nebuchadrez",
+      "tipo": "personagem",
+      "aliases": [
+        "Nebu I",
+        "Imperador Nebu I"
+      ],
+      "resumo": "Filho de Anri Nadab V, venceu os rebeldes no oásis de Sagarati e tomou o poder como Nebu I; reergueu o Império Híctio, mas morreu defendendo a capital dos Arcondi em 710 D.C.",
+      "campos": {
+        "Cargo": "Imperador Híctio"
+      },
+      "paginas": [
+        66,
+        67
+      ]
+    },
+    {
+      "nome": "Oásis de Sagarati",
+      "tipo": "local",
+      "aliases": [
+        "Batalha de Sagarati"
+      ],
+      "resumo": "Oásis onde Nebuchadrez derrotou os rebeldes bestiais e as cidades descontentes.",
+      "campos": {},
+      "paginas": [
+        66
+      ]
+    },
+    {
+      "nome": "Tartir",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Último foco de resistência na guerra civil híctia; suas muralhas caíram em 709 D.C.",
+      "campos": {},
+      "paginas": [
+        66,
+        67
+      ]
+    },
+    {
+      "nome": "Ístia",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Porto-base da armada híctia, onde os birsos a derrotaram em 580 D.C.",
+      "campos": {
+        "Reino": "Império Híctio"
+      },
+      "paginas": [
+        66
+      ]
+    },
+    {
+      "nome": "Dictos",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Sacerdote sobrevivente do terror Arcondi que, por volta de 798 D.C., sonhou com o casamento de Tauram e Sarina e o nascimento de Bismaral. Instituiu o casamento sagrado e fundou doze cidades; desapareceu rumo à Muralha dos Deuses, e as cidades-estado receberam seu nome.",
+      "campos": {
+        "Cargo": "Sacerdote fundador das Cidades-Estado Dictíneas"
+      },
+      "paginas": [
+        67,
+        68
+      ]
+    },
+    {
+      "nome": "Casamento Sagrado",
+      "tipo": "conceito",
+      "aliases": [
+        "casamento sagrado"
+      ],
+      "resumo": "Cerimônia anual dos dictíneos entre o rei (Tauram) e a sumo-sacerdotisa (Sarina), que assegura a vinda de Bismaral após a seca. Foi ordenada a Dictos no sonho dos três deuses.",
+      "campos": {
+        "Quando": "Anual"
+      },
+      "paginas": [
+        65,
+        67
+      ]
+    },
+    {
+      "nome": "Silas",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Sumo-sacerdote de Cânia, que realiza com a rainha Asana o casamento sagrado anual.",
+      "campos": {
+        "Cargo": "Sumo-sacerdote",
+        "Onde está": "Cânia"
+      },
+      "paginas": [
+        65
+      ]
+    },
+    {
+      "nome": "Asana",
+      "tipo": "personagem",
+      "aliases": [
+        "Rainha Asana"
+      ],
+      "resumo": "Rainha de Cânia há seis anos, que venceu as provas reais, derrotou o exército de Assur e capturou Tiuz pessoalmente. Teve dois maridos e tem Silas como amante sagrado.",
+      "campos": {
+        "Cargo": "Rainha de Cânia",
+        "Onde está": "Cânia"
+      },
+      "paginas": [
+        65
+      ]
+    },
+    {
+      "nome": "Iurit",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Rei de Mirsim, tolo e frívolo, sem sangue frio para decisões difíceis; a sumo-sacerdotisa Hágia governa de fato.",
+      "campos": {
+        "Cargo": "Rei de Mirsim",
+        "Onde está": "Mirsim"
+      },
+      "paginas": [
+        70
+      ]
+    },
+    {
+      "nome": "Hágia",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Sumo-sacerdotisa de Mirsim, que na prática governa a cidade no lugar do rei Iurit.",
+      "campos": {
+        "Cargo": "Sumo-sacerdotisa de Mirsim",
+        "Onde está": "Mirsim"
+      },
+      "paginas": [
+        70
+      ]
+    },
+    {
+      "nome": "Salmanas",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Nobre híctio coordenador da fundação de Mirsim, que tem o nome de sua esposa.",
+      "campos": {
+        "Cargo": "Nobre fundador de Mirsim"
+      },
+      "paginas": [
+        67
+      ]
+    },
+    {
+      "nome": "Chansi",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Nobre híctio coordenador da fundação de Kamaris, que tem o nome de sua esposa.",
+      "campos": {
+        "Cargo": "Nobre fundador de Kamaris"
+      },
+      "paginas": [
+        67
+      ]
+    },
+    {
+      "nome": "Batalha do Oásis de Sipur",
+      "tipo": "evento",
+      "aliases": [
+        "Sipur"
+      ],
+      "resumo": "Batalha nos arredores do oásis de Sipur, em que Zargos de Cânia, com Sanom e Tiraki, derrotou os Radicais de Esagila, que foram banidos para o sul.",
+      "campos": {
+        "Onde": "Oásis de Sipur"
+      },
+      "paginas": [
+        68
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "Bahij",
+      "para": "Oscamad",
+      "tipo": "governa"
+    },
+    {
+      "de": "Djibril",
+      "para": "Nodis",
+      "tipo": "governa"
+    },
+    {
+      "de": "Djibril",
+      "para": "Dzaren",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Elvir",
+      "para": "Olb",
+      "tipo": "governa"
+    },
+    {
+      "de": "Ejaz",
+      "para": "Ugarit",
+      "tipo": "governa"
+    },
+    {
+      "de": "Faiz",
+      "para": "Gercham",
+      "tipo": "governa"
+    },
+    {
+      "de": "Joxuá",
+      "para": "Hancham",
+      "tipo": "governa"
+    },
+    {
+      "de": "Joxuá",
+      "para": "Assur",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Galib",
+      "para": "Fem",
+      "tipo": "governa"
+    },
+    {
+      "de": "Hasib",
+      "para": "Arad",
+      "tipo": "governa"
+    },
+    {
+      "de": "Noore",
+      "para": "Forte Ur",
+      "tipo": "governa"
+    },
+    {
+      "de": "O Olho de Aktur",
+      "para": "Aktur",
+      "tipo": "cultua"
+    },
+    {
+      "de": "O Olho de Aktur",
+      "para": "Aktar",
+      "tipo": "sede_em"
+    },
+    {
+      "de": "O Olho de Aktur",
+      "para": "Arbetes",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Ruínas de Arafa",
+      "para": "Arafa",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Híctios",
+      "para": "Muralha dos Deuses",
+      "tipo": "habita"
+    },
+    {
+      "de": "Híctios",
+      "para": "Império Híctio",
+      "tipo": "criou"
+    },
+    {
+      "de": "Híctios",
+      "para": "Tauram",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Híctios",
+      "para": "Bismaral",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Híctios",
+      "para": "Sarina",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Birsos",
+      "para": "Cidades-Estado Birsas",
+      "tipo": "habita"
+    },
+    {
+      "de": "Birsos",
+      "para": "Híctios",
+      "tipo": "comercia_com"
+    },
+    {
+      "de": "Birsos",
+      "para": "Império Híctio",
+      "tipo": "em_guerra_com"
+    },
+    {
+      "de": "Birsos",
+      "para": "Bestiais",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Anri Nadab II",
+      "para": "Anri Nadab",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Anri Nadab II",
+      "para": "Império Híctio",
+      "tipo": "governa"
+    },
+    {
+      "de": "Anri Nadab III",
+      "para": "Anri Nadab",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Anri Nadab III",
+      "para": "Bestiais",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Anri Nadab V",
+      "para": "Nebuchadrez",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Anri Nadab V",
+      "para": "Império Híctio",
+      "tipo": "governa"
+    },
+    {
+      "de": "Nebuchadrez",
+      "para": "Império Híctio",
+      "tipo": "governa"
+    },
+    {
+      "de": "Nebuchadrez",
+      "para": "Oásis de Sagarati",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Nebuchadrez",
+      "para": "Arcondi",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Tartir",
+      "para": "Império Híctio",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Ístia",
+      "para": "Império Híctio",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Dictos",
+      "para": "Casamento Sagrado",
+      "tipo": "criou"
+    },
+    {
+      "de": "Dictos",
+      "para": "Cidades-Estado Dictíneas",
+      "tipo": "criou"
+    },
+    {
+      "de": "Dictos",
+      "para": "Tauram",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Dictos",
+      "para": "Sarina",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Dictos",
+      "para": "Bismaral",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Casamento Sagrado",
+      "para": "Cidades-Estado Dictíneas",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Silas",
+      "para": "Cânia",
+      "tipo": "sede_em"
+    },
+    {
+      "de": "Asana",
+      "para": "Cânia",
+      "tipo": "governa"
+    },
+    {
+      "de": "Asana",
+      "para": "Assur",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Iurit",
+      "para": "Mirsim",
+      "tipo": "governa"
+    },
+    {
+      "de": "Hágia",
+      "para": "Mirsim",
+      "tipo": "governa"
+    },
+    {
+      "de": "Salmanas",
+      "para": "Mirsim",
+      "tipo": "governa"
+    },
+    {
+      "de": "Chansi",
+      "para": "Kamaris",
+      "tipo": "governa"
+    },
+    {
+      "de": "Batalha do Oásis de Sipur",
+      "para": "Esagila",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Zargos",
+      "para": "Batalha do Oásis de Sipur",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Esagila",
+      "para": "Batalha do Oásis de Sipur",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Radicais",
+      "para": "Híctios",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Silzastrels",
+      "para": "Bestiais",
+      "tipo": "aliado_de"
+    }
+  ]
+}

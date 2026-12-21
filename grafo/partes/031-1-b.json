@@ -1,0 +1,302 @@
+{
+  "livro": "031",
+  "paginas": [16, 28],
+  "entidades": [
+    {
+      "nome": "O Templo de Todos os Deuses",
+      "tipo": "obra",
+      "aliases": ["Aventura O Templo de Todos os Deuses"],
+      "resumo": "Segunda aventura introdutória do livro O Templo e o Casamento. Pode ser jogada isolada ou como continuação de O Casamento. Um estudioso contrata o grupo para explorar um templo antigo revelado por tremores de terra perto de Tória, ocupado por orcos.",
+      "campos": {
+        "Estágio recomendado": "Primeiro estágio; 4 a 6 jogadores",
+        "Onde se passa": "Tória, Forte Águas Profundas, montanhas e vale ao sul de Calco, e as ruínas do Templo de Todos os Deuses",
+        "Sinopse": "Léon, Alto Conselheiro, e o prefeito de Tória pedem ajuda após tremores e a chegada de orcos; um primeiro grupo de cinco jovens sumiu nas montanhas. Jarede Tamuz financia o grupo para recuperar livros do templo. No Forte Águas Profundas o grupo recebe a missão, escolhe estrada ou atalho (aranha gigante, lobos, três patrulhas de orcos), sobe a montanha e desce ao vale. Encontra o pátio coberto de orcos mortos, a antecâmara com portão armadilhado, a nave, a biblioteca com demônios menores, a sala de orações com o fantasma do grão-mestre e o quarto do grão-mestre com o Livro das Revelações. Na volta, na caverna, Garbo avisa que um demônio tipo I, um demônio menor e um demônio tipo III acorrentado exigem o livro. A aventura sugere continuar com O Arado de Ouro.",
+        "Ganchos": ["O Arado de Ouro (continuação prevista)", "Pedir ajuda em Saravossa", "Orcos atacam a cidade", "Complexo subterrâneo sob a montanha, onde zumbis conscientes só aparecem em locais de grande concentração demoníaca", "Escolta de aldeões ou caravana de comerciante", "Comunidade de anões a 30 km a sudoeste da vila de Saupami"]
+      },
+      "paginas": [17, 19, 20, 29]
+    },
+    {
+      "nome": "Léon",
+      "tipo": "personagem",
+      "aliases": ["Alto Conselheiro Léon", "Alto Magistrado Léon"],
+      "resumo": "Alto Conselheiro (e Alto Magistrado) da região de Tória, afamado herói bardo e diplomata renomado, com alto cargo na corte de Calco. Pequenino de aparência de quase 40 anos, veste trajes nobres e porta rapieira de cabo folheado a ouro, com sorriso encantador.",
+      "campos": {"Raça": "Pequenino", "Profissão": "Bardo, Estágio 8 pelo menos", "Cargo": "Alto Conselheiro da região de Tória e Alto Magistrado de Calco", "Onde está": "Tória e Forte Águas Profundas", "Objetivos": "Evitar novo fracasso para proteger a própria posição", "Segredo": "Pode instruir o bardo do grupo numa Confraria quando estiver apto. Um rumor diz que os tremores e os orcos seriam castigo por um pecado antigo que ele cometeu."},
+      "paginas": [17, 19]
+    },
+    {
+      "nome": "Jarede Tamuz",
+      "tipo": "personagem",
+      "aliases": ["Jarede", "Jered"],
+      "resumo": "Pesquisador e colecionador de tomos antigos, estudioso da história perdida de Tagmar, jovem de 30 ou 35 anos, alto, magro, de olhos grandes e cabelo penteado para trás como se molhado. Chegou a Tória junto com uma caravana e financia a expedição ao templo; oferece duas peças de ouro a cada membro do grupo.",
+      "campos": {"Profissão": "Mago e pesquisador", "Onde está": "Tória e Forte Águas Profundas", "Objetivos": "Obter livros e manuscritos do templo", "Segredo": "É mago de um Colégio à escolha do Mestre e pode iniciar um mago do grupo nele no Estágio 5. Um rumor diz que um ladrão jura ter visto o próprio demônio numa carruagem de sua caravana."},
+      "paginas": [17, 20, 21]
+    },
+    {
+      "nome": "Príamo",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Jovem condutor da carroça do grupo, corajoso mas sem capacidade marcial. É filho de um dos mineradores mortos por batedores orcos. Fica no sopé da montanha cuidando de cavalos, carroça e burro.",
+      "campos": {"Profissão": "Condutor de carroça", "Onde está": "Acampamento no sopé da montanha"},
+      "paginas": [23, 27]
+    },
+    {
+      "nome": "Garbo",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Pequenino arqueiro, integrante do primeiro grupo e amigo de infância do Barão Rimbard. Foi capturado pelos orcos no templo e mantido como bichinho de estimação.",
+      "campos": {"Raça": "Pequenino", "Profissão": "Arqueiro (ladino); Estágio 5 se usado como mentor", "Onde está": "Caverna na montanha, a caminho de volta ao forte", "Segredo": "Pode propor ingresso do ladino do grupo em sua guilda e ensinar uma habilidade restrita como Destravar Fechaduras. Tem o relato da chegada do homem de preto, do demônio e do sacerdote de prata que massacrou os orcos."},
+      "paginas": [20, 42, 43, 44]
+    },
+    {
+      "nome": "Lidienne",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Jovem estudante de misticismo do primeiro grupo. Seu noivo Glore foi morto por orcos na estrada e ela queria vingança.",
+      "campos": {"Profissão": "Estudante de misticismo", "Onde está": "Acorrentada na cozinha do templo (área 6)", "Segredo": "Se o grupo chegar em até cinco dias, está viva e conta que as cordas foram cortadas nos barrancos e que os orcos devoraram Iriem; se mais, está morta."},
+      "paginas": [20, 35, 36]
+    },
+    {
+      "nome": "Archedi",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Jovem aspirante a cavaleiro do primeiro grupo que partiu do Forte Águas Profundas.",
+      "campos": {"Profissão": "Aspirante a cavaleiro", "Segredo": "Morreu no vale, com a cabeça destruída por uma lança orca."},
+      "paginas": [20, 36]
+    },
+    {
+      "nome": "Iriem",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Meio-elfo do primeiro grupo.",
+      "campos": {"Raça": "Meio-elfo", "Segredo": "Foi o primeiro devorado pelos orcos; suas orelhas pontudas são achadas na panela da cozinha do templo."},
+      "paginas": [20, 36]
+    },
+    {
+      "nome": "Mariel",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Jovem de mente sagaz, metida a erudita, do primeiro grupo.",
+      "campos": {"Segredo": "Morreu na queda no vale ao bater a cabeça numa pedra."},
+      "paginas": [20, 42]
+    },
+    {
+      "nome": "Glore",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Jovem noivo de Lidienne, morto por orcos na estrada, um dos primeiros a serem vitimados.",
+      "campos": {"Onde está": "Morto"},
+      "paginas": [20]
+    },
+    {
+      "nome": "Arísia Olhos Claros",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Maga de um dos centros de estudos de Saravossa; mestra do aprendiz de mago que o grupo pode ter.",
+      "campos": {"Profissão": "Maga", "Onde está": "Saravossa"},
+      "paginas": [18]
+    },
+    {
+      "nome": "Hospedaria Trevo de 4 Folhas",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Hospedaria de Tória frequentada por festeiros durante a Festa da Colheita.",
+      "campos": {"Onde fica": "Tória", "Função": "Hospedaria"},
+      "paginas": [18]
+    },
+    {
+      "nome": "Floresta de Aberdin",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Floresta no noroeste de Abrasil, de onde vem o rastreador do grupo.",
+      "campos": {"Terreno": "Floresta"},
+      "paginas": [18]
+    },
+    {
+      "nome": "Portis",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade do reino de Plana, tão famosa por seu conhecimento em magia quanto Saravossa e rival dela. Um rumor diz que enviou secretamente magos para estudar os boatos.",
+      "campos": {"Reino": "Plana", "Conhecida por": "Conhecimento em magia"},
+      "paginas": [22]
+    },
+    {
+      "nome": "Plana",
+      "tipo": "reino",
+      "aliases": ["Reino de Plana"],
+      "resumo": "Reino que tem Portis como cidade famosa por magia; vizinho de Calco pelo que o rumor da fronteira indica.",
+      "campos": {},
+      "paginas": [22]
+    },
+    {
+      "nome": "Saupami",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Vila citada como referência: uma comunidade de anões fica a 30 km a sudoeste dela.",
+      "campos": {},
+      "paginas": [43]
+    },
+    {
+      "nome": "Festa da Colheita",
+      "tipo": "evento",
+      "aliases": ["Festival de Tória"],
+      "resumo": "Festa celebrada em Tória no segundo mês do ano; seu sucesso é ameaçado pelos tremores e pela presença dos orcos.",
+      "campos": {"Quando": "Segundo mês do ano", "Onde": "Tória"},
+      "paginas": [17]
+    },
+    {
+      "nome": "Grandes Tremores de Tória",
+      "tipo": "evento",
+      "aliases": ["Tremores de terra"],
+      "resumo": "Tremores sentidos em Tória há cerca de dois meses, muito maiores nas montanhas, onde mataram mineradores em desmoronamentos e abriram uma passagem para um vale com ruínas.",
+      "campos": {"Quando": "Cerca de dois meses antes da aventura", "Onde": "Tória e montanhas próximas", "Consequências": "Surgimento do vale e do templo; orcos ocupam as ruínas"},
+      "paginas": [17]
+    },
+    {
+      "nome": "Primeiro Ciclo",
+      "tipo": "evento",
+      "aliases": [],
+      "resumo": "Era mais antiga da história de Tagmar, quando só existiam Caos e Energia Bruta. Com a separação deles surgiram os reinos inferiores e os materiais, os Demônios e os Titãs.",
+      "campos": {"Quando": "Começo, na primeira pérola do Cordão de Existência"},
+      "paginas": [38]
+    },
+    {
+      "nome": "Segundo Ciclo",
+      "tipo": "evento",
+      "aliases": ["O Tempo dos Filhos"],
+      "resumo": "Período entre a criação dos Filhos (anões, elfos, humanos e pequeninos) e a Grande Falha com a Revelação dos Deuses. A magia era poderosa e concentrada em poucos místicos que governavam com mão de ferro. Os Deuses ficaram afastados e as criaturas pensantes não tiveram prova de sua existência.",
+      "campos": {"Quando": "Da criação dos Filhos até a Grande Falha", "Consequências": "Guerras entre fiéis do Verdadeiro Panteão e descrentes; termina com a Grande Falha"},
+      "paginas": [32, 33]
+    },
+    {
+      "nome": "Grande Falha",
+      "tipo": "evento",
+      "aliases": ["Grande Terremoto", "Cataclismo"],
+      "resumo": "Catástrofe com que os Deuses voltaram a Tagmar e encerraram o Segundo Ciclo: esmagaram os reinos infiéis e cortaram o continente ao meio, separando povos.",
+      "campos": {"Quando": "Fim do Segundo Ciclo", "Consequências": "Continente dividido; Revelação dos Deuses"},
+      "paginas": [33]
+    },
+    {
+      "nome": "Terceiro Ciclo",
+      "tipo": "evento",
+      "aliases": [],
+      "resumo": "Era iniciada pelo Grande Cataclismo. Nela nasceu a Seita Bankdi, os príncipes infernais foram invocados e os demônios quase dominaram o mundo, até a chegada do Mais Sábio.",
+      "campos": {"Quando": "Iniciada pelo Grande Cataclismo; a derrota dos demonistas ocorreu há 100 anos", "Consequências": "Vitória dos povos livres sobre os demonistas, com paz aparente e a suspeita de que os Bankdi estão se reorganizando"},
+      "paginas": [21]
+    },
+    {
+      "nome": "Grande Cataclismo",
+      "tipo": "evento",
+      "aliases": [],
+      "resumo": "Devastação do mundo pelos deuses, castigando infiéis e descrentes, que marcou o início do Terceiro Ciclo; os povos levaram séculos para reconstruir.",
+      "campos": {"Quando": "Início do Terceiro Ciclo"},
+      "paginas": [21]
+    },
+    {
+      "nome": "Seita Bankdi",
+      "tipo": "organizacao",
+      "aliases": ["Bankdi", "Bankdis", "Demonistas"],
+      "resumo": "Culto pagão nascido no Terceiro Ciclo que reverencia criaturas infernais e ensina que a Criação seria obra dos Demônios. Alastrou-se, invocou príncipes infernais e infiltrou-se nas cortes. Foi derrotada com a ajuda do Mais Sábio, mas se diz que se reorganiza.",
+      "campos": {"Objetivo": "Dominar o mundo com a presença infernal", "Doutrina": "A Criação de Tagmar seria obra dos demônios e não dos deuses"},
+      "paginas": [21]
+    },
+    {
+      "nome": "O Mais Sábio",
+      "tipo": "personagem",
+      "aliases": ["Mais Sábio"],
+      "resumo": "Homem de quem se sabe muito pouco, que traçou os planos que levaram à vitória dos povos livres contra os demonistas no Terceiro Ciclo. Teria usado o Livro das Revelações e as cinco armas sagradas.",
+      "campos": {"Cargo": "Estrategista da vitória sobre os Bankdi"},
+      "paginas": [21, 42]
+    },
+    {
+      "nome": "Aranha Gigante",
+      "tipo": "criatura",
+      "aliases": ["Aranha gigante"],
+      "resumo": "Aranha de cerca de 2,5 m de comprimento, que salta sobre a presa. A da aventura defende uma bolsa de ovos entre rochas, perto do sopé da montanha.",
+      "campos": {"Categoria": "Aracnídeos", "Estágio": "4", "Defesa": "L2", "EF": "16", "EH": "56", "Ataques": "Picada; ataque oportuno (5)", "Habitat": "Fendas rochosas", "Tesouro": "Bolsa de ovos que vale pelo menos 2 M.O."},
+      "paginas": [25, 46]
+    },
+    {
+      "nome": "Lobo",
+      "tipo": "criatura",
+      "aliases": ["Lobos"],
+      "resumo": "Animais famintos e assustados pela mudança do ecossistema devido à ocupação orca; devoram corpos na estrada. Fogem ao fogo ou quando sofrem dano em EF.",
+      "campos": {"Comportamento": "Famintos; fogem diante de fogo ou ao perder EF; sem testes de Moral"},
+      "paginas": [25]
+    },
+    {
+      "nome": "Orco Comum",
+      "tipo": "criatura",
+      "aliases": ["Orcos Comuns"],
+      "resumo": "Orco guerreiro padrão das patrulhas, armado com lança leve.",
+      "campos": {"Categoria": "Orcos", "Estágio": "1", "Defesa": "L1", "EF": "18", "EH": "0", "Ataques": "Lança leve", "Nota": "Tabela embaralhada; apenas os primeiros números associados com segurança."},
+      "paginas": [46]
+    },
+    {
+      "nome": "Orco Arqueiro",
+      "tipo": "criatura",
+      "aliases": ["Orcos Arqueiros"],
+      "resumo": "Orco que luta com arco simples e gládio; nas patrulhas, posta-se nos galhos das árvores.",
+      "campos": {"Categoria": "Orcos", "Estágio": "2", "Defesa": "L2", "EF": "17", "EH": "14", "Ataques": ["Arco simples", "Gládio"], "Nota": "Tabela embaralhada; apenas os primeiros números associados com segurança."},
+      "paginas": [26, 46]
+    },
+    {
+      "nome": "Orco Líder",
+      "tipo": "criatura",
+      "aliases": [],
+      "resumo": "Orco chefe de grupo, armado com machado crescente.",
+      "campos": {"Categoria": "Orcos", "Estágio": "3", "Defesa": "L2", "EF": "16", "EH": "21", "Ataques": "Machado Crescente", "Nota": "Tabela embaralhada; apenas os primeiros números associados com segurança."},
+      "paginas": [46]
+    }
+  ],
+  "relacoes": [
+    {"de": "O Templo de Todos os Deuses", "para": "Tória", "tipo": "se_passa_em"},
+    {"de": "O Templo de Todos os Deuses", "para": "Forte Águas Profundas", "tipo": "se_passa_em"},
+    {"de": "O Templo de Todos os Deuses", "para": "O Casamento", "tipo": "relacionado_a"},
+    {"de": "Léon", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Jarede Tamuz", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Príamo", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Garbo", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Lidienne", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Archedi", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Iriem", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Mariel", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Glore", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Léon", "para": "Tória", "tipo": "governa"},
+    {"de": "Léon", "para": "Calco", "tipo": "serve_a"},
+    {"de": "Jarede Tamuz", "para": "Léon", "tipo": "aliado_de"},
+    {"de": "Léon", "para": "Barão Rimbard", "tipo": "aliado_de"},
+    {"de": "Garbo", "para": "Barão Rimbard", "tipo": "aliado_de"},
+    {"de": "Lidienne", "para": "Glore", "tipo": "parente_de"},
+    {"de": "Garbo", "para": "Lidienne", "tipo": "aliado_de"},
+    {"de": "Archedi", "para": "Lidienne", "tipo": "aliado_de"},
+    {"de": "Iriem", "para": "Lidienne", "tipo": "aliado_de"},
+    {"de": "Mariel", "para": "Lidienne", "tipo": "aliado_de"},
+    {"de": "Garbo", "para": "Pequenino", "tipo": "membro_de"},
+    {"de": "Iriem", "para": "Orco", "tipo": "inimigo_de"},
+    {"de": "Arísia Olhos Claros", "para": "Saravossa", "tipo": "fica_em"},
+    {"de": "Hospedaria Trevo de 4 Folhas", "para": "Tória", "tipo": "fica_em"},
+    {"de": "Floresta de Aberdin", "para": "Abrasil", "tipo": "fica_em"},
+    {"de": "Portis", "para": "Plana", "tipo": "fica_em"},
+    {"de": "Portis", "para": "Saravossa", "tipo": "inimigo_de"},
+    {"de": "Plana", "para": "Calco", "tipo": "faz_fronteira_com"},
+    {"de": "Saupami", "para": "Calco", "tipo": "fica_em"},
+    {"de": "Festa da Colheita", "para": "Tória", "tipo": "ocorreu_em"},
+    {"de": "Grandes Tremores de Tória", "para": "Tória", "tipo": "ocorreu_em"},
+    {"de": "Grandes Tremores de Tória", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Terceiro Ciclo", "para": "Grande Cataclismo", "tipo": "parte_de"},
+    {"de": "Grande Cataclismo", "para": "Terceiro Ciclo", "tipo": "parte_de"},
+    {"de": "Grande Falha", "para": "Segundo Ciclo", "tipo": "parte_de"},
+    {"de": "Seita Bankdi", "para": "Terceiro Ciclo", "tipo": "participou_de"},
+    {"de": "O Mais Sábio", "para": "Terceiro Ciclo", "tipo": "participou_de"},
+    {"de": "O Mais Sábio", "para": "Seita Bankdi", "tipo": "inimigo_de"},
+    {"de": "Aranha Gigante", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Lobo", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Orco Comum", "para": "Orco", "tipo": "tipo_de"},
+    {"de": "Orco Arqueiro", "para": "Orco", "tipo": "tipo_de"},
+    {"de": "Orco Líder", "para": "Orco", "tipo": "tipo_de"},
+    {"de": "Orco Comum", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Orco Arqueiro", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Orco Líder", "para": "O Templo de Todos os Deuses", "tipo": "aparece_em"},
+    {"de": "Orco Comum", "para": "Verrogar", "tipo": "originario_de"}
+  ]
+}

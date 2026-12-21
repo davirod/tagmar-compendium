@@ -1,0 +1,506 @@
+{
+ "livro": "023",
+ "paginas": [
+  105,
+  112
+ ],
+ "entidades": [
+  {
+   "nome": "Elixir da Bravura",
+   "tipo": "item",
+   "resumo": "Elixir sagrado em frasco de escudo triangular que remove qualquer medo e dá energia heroica extra; foi ensinado por Crizagom a seus sacerdotes na guerra contra a Seita.",
+   "campos": {
+    "Tipo": "Elixir",
+    "Origem": "Sagrada",
+    "Raridade": "Raro",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Frasco em forma de escudo triangular de 250 ml, líquido branco pálido, aroma e sabor levemente levedados",
+    "Poderes": "Imunidade a qualquer medo, +20 EH (pode ultrapassar o máximo) e +2 na coluna de ataque, por 1 dia",
+    "Requisitos": "Produzido em ritual de 6 horas com sacrifício de 25 m.o. por sacerdotes que invoquem Bravura (10) e Benção (5), gastando 20 Karma",
+    "Maldições": "Se tomado por alguém maligno: por 1 dia, medo de qualquer coisa ameaçadora, -20 EH e -2 na coluna de ataque",
+    "História": "Um mensageiro de Crizagom ensinou ao sumo-sacerdote a produzir o elixir; a fórmula foi enviada a todas as ordens."
+   },
+   "paginas": [
+    106
+   ]
+  },
+  {
+   "nome": "Elixir da Paixão Cega",
+   "tipo": "item",
+   "resumo": "Elixir demoníaco rosa em frasco de coração, que faz o bebedor apaixonar-se cegamente; nasceu da fórmula dada por um necromante a um ancião ex-sacerdote de Plandis.",
+   "campos": {
+    "Tipo": "Elixir",
+    "Origem": "Demoníaca",
+    "Raridade": "Muito raro",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Frasco em forma de coração de 450 ml com líquido rosa encorpado, aroma e sabor de cereja e ferro",
+    "Poderes": "Dose única: o bebedor se apaixona cegamente pelo primeiro ser que olhar. Dose dividida: paixão desenfreada entre os dois que beberem (a segunda dose não simultânea dá o efeito de dose única até ser tomada). Mais de três doses anulam o efeito",
+    "História": "Um ancião sacerdote de Plandis, apaixonado por uma condessa que amava um duque, aceitou pacto com um mago necromante e recebeu o pergaminho; a tragédia terminou com mortes na cachoeira. Plandis poupou a alma do ancião.",
+    "Onde está": "O pergaminho com a fórmula nunca foi encontrado"
+   },
+   "paginas": [
+    106,
+    107
+   ]
+  },
+  {
+   "nome": "Elixir da Vida",
+   "tipo": "item",
+   "resumo": "Lendário elixir prateado que recupera EF e EH, cura doenças e maldições e ressuscita quem morreu há até 10 anos.",
+   "campos": {
+    "Tipo": "Elixir",
+    "Origem": "Divina ou Demoníaca (a escolha do Mestre)",
+    "Raridade": "Muito Raro",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Frasco cúbico de 370 ml, líquido prateado espesso, cheiro de lírios, sabor engordurado como de leite",
+    "Poderes": "Recupera todos os pontos de EF e EH, cura doenças, remove maldições, traz à vida quem morreu há até 10 anos",
+    "Requisitos": "Se divino, só sacerdotes podem usá-lo",
+    "Maldições": "Se demoníaco, qualquer um pode usar, mas o revivido torna-se maligno e assassino, ataca quem não tem pactos com demônios e depois serve aos demônios",
+    "História": "Dizem ser recompensa dos deuses aos fiéis, armadilha dos senhores das trevas ou obra de um sábio do Segundo Ciclo."
+   },
+   "paginas": [
+    107
+   ]
+  },
+  {
+   "nome": "Elixir das Lágrimas de Cruine",
+   "tipo": "item",
+   "resumo": "Líquido negro e viscoso que escorreu da estátua de Cruine na Cordilheira da Navalha, que dá proteção e ressuscita mortos por demônios.",
+   "campos": {
+    "Tipo": "Elixir",
+    "Origem": "Divina",
+    "Raridade": "Muito Raro",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Frasco em forma de gota de 265 ml, líquido negro viscoso, cheiro de barro e salgado",
+    "Poderes": "Proteção idêntica à magia Aura Divina (8); ressuscita quem foi morto por demônios, com corpo intacto e morte há menos de 7 dias, despejado no rosto, voltando com 1 ponto de EF",
+    "Requisitos": "Uso proibido sem autorização do sumo-sacerdote da ordem de Cruine",
+    "História": "Cruine chorava a cada grande batalha dos lordes infernais; devotos recolheram o líquido da estátua. Foi importante na guerra contra a Seita.",
+    "Onde está": "Em templos de Cruine e com aventureiros e colecionadores"
+   },
+   "paginas": [
+    107,
+    108
+   ]
+  },
+  {
+   "nome": "Estátua de Cruine",
+   "tipo": "local",
+   "resumo": "Grande estátua do deus da morte na Cordilheira da Navalha, que exala um líquido escuro como lágrima.",
+   "campos": {
+    "Onde fica": "Cordilheira da Navalha"
+   },
+   "paginas": [
+    108
+   ]
+  },
+  {
+   "nome": "Cordilheira da Navalha",
+   "tipo": "regiao",
+   "resumo": "Cordilheira onde se ergue a estátua de Cruine.",
+   "campos": {
+    "Terreno": "Cordilheira"
+   },
+   "paginas": [
+    108
+   ]
+  },
+  {
+   "nome": "Elixir do Elo Encantado",
+   "tipo": "item",
+   "resumo": "Poção arcana de frasco de dois anéis entrelaçados, deixada pelo arquimestre Diomar, que liga uma arma ao dono com poderes sorteados por d20.",
+   "campos": {
+    "Tipo": "Elixir",
+    "Origem": "Arcana",
+    "Raridade": "Muito Rara",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Frasco de duas argolas de cristal avermelhado entrelaçadas, rolha dourada e fênix de cristal vermelho; cerca de 1,5 L",
+    "Poderes": [
+     "Misturada a parte do corpo de alguém, cria elo mágico com a arma banhada; a arma só manifesta poderes para o primeiro mestre e só muda de dono com a morte dele",
+     "d20: 1 arma +1 com personalidade do mestre e telepatia",
+     "2-4: +1 a +3",
+     "5-6: dano de fogo +2/+4",
+     "7-8: dano de eletricidade +2/+4",
+     "9-10: dano de gelo +2/+4",
+     "11: arma +3 arremessável a 15 m, retorna na rodada seguinte",
+     "12: mágica, arremessável a 15 m, retorna na mesma rodada",
+     "13: arma +1 controlada telecineticamente a 30 m",
+     "14: arma +2, magia de luz/detecção/quebra/sono 2x ao dia",
+     "15: arma +1, magia de dano ou Encolhimento 5 1x ao dia",
+     "16: arma +2, Escuridão/Paralisia/Controle Climático/Clarividência 2x ao dia",
+     "17: arma +1, Aeroataque/Dardos de Gelo/Onda Psíquica/Feixes Incandescentes ou magia do primeiro mestre, 1x ao dia",
+     "18: arma +4, magia de luz/detecção/quebra/sono 3x ao dia",
+     "19: arma +3, magia de dano 2x ao dia",
+     "20: dois efeitos sorteados",
+     "Nível das magias: máximo do livro de regras, se o estágio do mestre for maior; senão igual ao estágio no ritual"
+    ],
+    "Maldições": "Se ingerida por criatura que falhe em Resistência à Magia (força 10), ela vira a arma mais próxima de seu ataque mais usado, ganha o efeito 1 e sorteia outro",
+    "História": "Astar, Alquimestre-Mor do colégio, usou um frasco de Diomar para criar o elo entre o anão Fulgor e seu machado de guerra, em cerimônia secreta."
+   },
+   "paginas": [
+    108,
+    109,
+    110
+   ]
+  },
+  {
+   "nome": "Astar",
+   "tipo": "personagem",
+   "resumo": "Alquimestre-Mor do colégio de sacerdotes de Parom, que dirigiu a cerimônia de honra a Fulgor.",
+   "campos": {
+    "Cargo": "Alquimestre-Mor"
+   },
+   "paginas": [
+    108
+   ]
+  },
+  {
+   "nome": "Fulgor",
+   "tipo": "personagem",
+   "resumo": "Anão guerreiro, destruidor de minotauros, honrado com o elo encantado em seu machado.",
+   "campos": {
+    "Raça": "Anão",
+    "Profissão": "Guerreiro"
+   },
+   "paginas": [
+    108,
+    109
+   ]
+  },
+  {
+   "nome": "Diomar",
+   "tipo": "personagem",
+   "resumo": "Um dos Arquimestres primordiais do colégio, especializado em encantar armas; sua pesquisa se perdeu, restando alguns frascos.",
+   "campos": {
+    "Cargo": "Arquimestre"
+   },
+   "paginas": [
+    108
+   ]
+  },
+  {
+   "nome": "Colégio de Parom",
+   "tipo": "organizacao",
+   "resumo": "Colégio de sacerdotes e alquimistas de Parom que realiza a Festa dos Artífices e guarda frascos de Diomar.",
+   "campos": {
+    "Líder": "Astar, Alquimestre-Mor"
+   },
+   "paginas": [
+    108
+   ]
+  },
+  {
+   "nome": "Elixir do Rejuvenescer",
+   "tipo": "item",
+   "resumo": "Elixir efervescente que rejuvenesce quem o toma em até 2/3 da idade, sem dar imortalidade; teria origem na fonte de um vilarejo na Floresta de Gironde.",
+   "campos": {
+    "Tipo": "Elixir",
+    "Origem": "Desconhecida",
+    "Raridade": "Muito raro",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Frasco achatado e arredondado de 100 ml com líquido transparente cheio de bolhas de gás",
+    "Poderes": "Rejuvenesce permanentemente em até 2/3 da idade atual, a cada dose; causa 10 pontos de dano em EF, recuperáveis; não concede imortalidade",
+    "História": "O mago elemental Pédodes disse ter achado na Floresta de Gironde um vilarejo de jovens muito velhos em torno de uma fonte do Elixir da Juventude, e sumiu; não se sabe se é verdade."
+   },
+   "paginas": [
+    110
+   ]
+  },
+  {
+   "nome": "Pédodes",
+   "tipo": "personagem",
+   "resumo": "Mago Elemental ancião, ex-aventureiro, que liderou uma expedição à Floresta de Gironde e voltou com a história do vilarejo da fonte da juventude.",
+   "campos": {
+    "Profissão": "Mago Elemental"
+   },
+   "paginas": [
+    110
+   ]
+  },
+  {
+   "nome": "Floresta de Gironde",
+   "tipo": "regiao",
+   "resumo": "Floresta de Filanti cheia de lendas de assombrações e criaturas místicas.",
+   "campos": {
+    "Terreno": "Floresta",
+    "Perigos": "Assombrações e criaturas místicas"
+   },
+   "paginas": [
+    110
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "resumo": "Reino onde fica a Floresta de Gironde e cujo nobre patrocinou a expedição de Pédodes.",
+   "paginas": [
+    110
+   ]
+  },
+  {
+   "nome": "Elixir dos Senhores da Guerra",
+   "tipo": "item",
+   "resumo": "Elixir divino de Parom, feito da essência de Enviados Divinos, que dá ao sacerdote os atributos de um Enviado por uma cena.",
+   "campos": {
+    "Tipo": "Elixir",
+    "Origem": "Divina",
+    "Raridade": "Muito Raro",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Frasco em forma de bulbo com um par de asas, 290 ml de licor cristalino de sabor doce e leve; traz gravado o nome do Enviado",
+    "Poderes": "O usuário assume as características do Enviado (escolha do Mestre) por uma cena ou um combate: atributos (exceto Intelecto), Defesa, EF, EH, RF, Resistência à Magia, Karma, Velocidade Base e Tipo de Ataque passam a ser do Enviado; habilidades, técnicas e magias são compartilhadas",
+    "Requisitos": "Só sacerdotes; deve-se professar com fé o nome do Enviado",
+    "Maldições": "Sem votos, não tem efeito; para criatura com laços demoníacos, é veneno mortal; uso inconsequente o torna veneno tipo V como a Morte Rubra; efeitos colaterais a critério do Mestre",
+    "História": "Parom destilou a essência de Enviados que se ofereceram voluntariamente; cada grande sacerdote recebeu certo número de elixires."
+   },
+   "paginas": [
+    110,
+    111
+   ]
+  },
+  {
+   "nome": "Enviado Divino",
+   "tipo": "criatura",
+   "resumo": "Ser celestial cuja essência foi destilada no Elixir dos Senhores da Guerra.",
+   "aliases": [
+    "Enviado",
+    "Enviados Celestes"
+   ],
+   "paginas": [
+    111
+   ]
+  },
+  {
+   "nome": "Morte Rubra",
+   "tipo": "regra",
+   "resumo": "Veneno do tipo V descrito no Manual de Regras, cujos efeitos o Elixir dos Senhores da Guerra pode reproduzir.",
+   "paginas": [
+    111
+   ]
+  },
+  {
+   "nome": "Elixir Ossos de Dragão",
+   "tipo": "item",
+   "resumo": "Elixir arcano feito com sangue de dragão do fogo adulto, que endurece os ossos e multiplica a energia por uma hora; guardado pelo dragão Chenua.",
+   "campos": {
+    "Tipo": "Elixir",
+    "Origem": "Arcana",
+    "Raridade": "Muito Raro",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Frasco em forma de cabeça de dragão de 240 ml com líquido vermelho sangue, cheiro de enxofre",
+    "Poderes": "Ossos rígidos como os de um dragão, imune a esmagamento, peso x2, EF x3, EH x2, velocidade -5, por 1 hora; depois EH zerada e -5 EF recuperáveis",
+    "História": "Criado no Segundo Ciclo por magos que usaram sangue de dragão do fogo adulto (colhido logo após a morte e usado em 3 dias); Chenua exterminou o grupo e ficou com a fórmula e o elixir.",
+    "Onde está": "No tesouro do dragão imperial dourado Chenua, que pode ainda viver"
+   },
+   "paginas": [
+    111,
+    112
+   ]
+  },
+  {
+   "nome": "Chenua",
+   "tipo": "criatura",
+   "resumo": "Poderoso dragão imperial dourado que eliminou os magos do Elixir Ossos de Dragão e guarda a fórmula; está disposto a trocar tesouros.",
+   "campos": {
+    "Categoria": "Dragão imperial dourado"
+   },
+   "paginas": [
+    112
+   ]
+  },
+  {
+   "nome": "Essência de Nevasca",
+   "tipo": "item",
+   "resumo": "Elixir arcano com o sopro do dragão branco Nevasca, que completa a metamorfose dos dragonianos dando asas e hálito mais forte.",
+   "campos": {
+    "Tipo": "Elixir",
+    "Origem": "Arcana",
+    "Raridade": "Muito Rara",
+    "Fórmula": "Desconhecida",
+    "Descrição": "Garrafa esférica de 350 ml, incrustada de pedras semipreciosas azuis, com líquido azul-escuro que emite vapores gelados",
+    "Poderes": "Para dragoniano: ganha asas, voa com velocidade básica 50, dobra a força e o dano do hálito congelante, permanente. Para outros humanoides: 1 dia de metamorfose e 7 dias como dragoniano (voo e hálito de dragoniano líder), depois volta ao normal",
+    "História": "Nevasca presenteou líderes de tribo com garrafas e um pergaminho do ritual de metamorfose de crianças humanas em dragonianos; a lenda da morte de quem bebe era só um modo sádico de estimular adoração."
+   },
+   "paginas": [
+    112
+   ]
+  },
+  {
+   "nome": "Nevasca",
+   "tipo": "criatura",
+   "resumo": "Dragão branco que criou os dragonianos para adorá-lo, buscando poderes semelhantes aos dos deuses.",
+   "campos": {
+    "Categoria": "Dragão branco"
+   },
+   "paginas": [
+    112
+   ]
+  },
+  {
+   "nome": "Dragoniano",
+   "tipo": "raca",
+   "resumo": "Seres criados por Nevasca pela metamorfose de crianças humanas, com hálito congelante.",
+   "aliases": [
+    "Dragonianos"
+   ],
+   "paginas": [
+    112
+   ]
+  },
+  {
+   "nome": "Ordem de Plandis",
+   "tipo": "organizacao",
+   "resumo": "Ordem sacerdotal de Plandis, à qual pertencia o ancião criador do Elixir da Paixão Cega.",
+   "paginas": [
+    106
+   ]
+  },
+  {
+   "nome": "Dragão do Fogo",
+   "tipo": "criatura",
+   "resumo": "Dragão cujo sangue é ingrediente de poções arcanas; um deles destruiu a vila de pequeninos do Elfo Dourado.",
+   "campos": {
+    "Categoria": "Dragão"
+   },
+   "paginas": [
+    112,
+    118
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Elixir da Bravura",
+   "para": "Crizagom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Elixir da Paixão Cega",
+   "para": "Ordem de Plandis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elixir da Paixão Cega",
+   "para": "Plandis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elixir da Bravura",
+   "para": "Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elixir da Vida",
+   "para": "Segundo Ciclo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elixir das Lágrimas de Cruine",
+   "para": "Cruine",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Elixir das Lágrimas de Cruine",
+   "para": "Estátua de Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Estátua de Cruine",
+   "para": "Cordilheira da Navalha",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Estátua de Cruine",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elixir das Lágrimas de Cruine",
+   "para": "Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Astar",
+   "para": "Colégio de Parom",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Astar",
+   "para": "Fulgor",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Colégio de Parom",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Diomar",
+   "para": "Colégio de Parom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Diomar",
+   "para": "Elixir do Elo Encantado",
+   "tipo": "criou"
+  },
+  {
+   "de": "Fulgor",
+   "para": "Anão",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Elixir do Rejuvenescer",
+   "para": "Floresta de Gironde",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Floresta de Gironde",
+   "para": "Filanti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Pédodes",
+   "para": "Floresta de Gironde",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Elixir dos Senhores da Guerra",
+   "para": "Parom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Elixir dos Senhores da Guerra",
+   "para": "Enviado Divino",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elixir dos Senhores da Guerra",
+   "para": "Morte Rubra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elixir Ossos de Dragão",
+   "para": "Chenua",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Elixir Ossos de Dragão",
+   "para": "Dragão do Fogo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Essência de Nevasca",
+   "para": "Nevasca",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Nevasca",
+   "para": "Dragoniano",
+   "tipo": "criou"
+  },
+  {
+   "de": "Dragoniano",
+   "para": "Nevasca",
+   "tipo": "cultua"
+  }
+ ]
+}

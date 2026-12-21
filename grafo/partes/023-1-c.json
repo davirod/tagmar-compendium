@@ -1,0 +1,770 @@
+{
+ "livro": "023",
+ "paginas": [
+  33,
+  41
+ ],
+ "entidades": [
+  {
+   "nome": "A Herança de Menard",
+   "tipo": "item",
+   "aliases": [
+    "Braceletes de Menard"
+   ],
+   "resumo": "Variedade de braceletes de tamanhos e formas diversos, criados pelo necromante Menard Biler, que detectam demônios, mortos-vivos e qualquer criatura ou item maligno. Todos têm gravada a marca pessoal de Menard: um nariz torto sobre um olho aguçado. Foram muito usados para caçar seres malignos.",
+   "campos": {
+    "Tipo": "Bracelete (origem arcana, raridade rara)",
+    "Poderes": "Uma vez por semana rastreia e identifica o mal: diz se há demônios e mortos-vivos, a quantidade exata e o poder aproximado. Dá +1 de defesa contra todo tipo de mortos-vivos.",
+    "História": "Menard Biler desenvolveu também a magia de detecção de mortos-vivos, perdida hoje. Ninguém sabe por que um necromante criaria algo assim.",
+    "Maldições": "Rumor: durante a existência da Seita, alguns braceletes foram amaldiçoados para perverter seu uso original."
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Aleteias",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Par de sandálias de couro gravadas com inúmeros raios, feitas só para os melhores.",
+   "campos": {
+    "Tipo": "Sandália (origem arcana, raridade muito rara)",
+    "Poderes": "Duplicam a velocidade de quem as usa e permitem caminhar ou correr sobre água doce.",
+    "História": "Merfal, mensageiro do Império Molda, as usava ao levar ao último general da frente Leste a notícia de que a Seita cortara o abastecimento das tropas do leste; foi morto por uma flecha enquanto deslizava sobre o rio."
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Anel Bankdi",
+   "tipo": "item",
+   "aliases": [
+    "Anéis bankdis"
+   ],
+   "resumo": "Anel de marfim com inscrições em demoníaco por dentro (descrito na história como de prata sem brilho). Aumenta muito as habilidades, mas não sai do dedo e leva o portador à morte.",
+   "campos": {
+    "Tipo": "Anel (origem profana, raridade raro)",
+    "Poderes": "+2 colunas de resolução em toda habilidade, técnica ou magia. A cada uso perde 1 EH e, no turno seguinte, o dano se replica obrigatoriamente na EF; se usar de novo no turno em que o dano iria à EF, o dano vai à física e à heróica normalmente. O dano só pode ser restaurado removendo o anel.",
+    "História": "No início da guerra da Seita na Moldânia os primeiros ataques bankdis foram rechaçados e os moldas pilharam anéis mágicos poderosos dos mortos. Após o Surgimento do Mais Sábio, a Aliança destruiu todos os que achou; não se sabe quantos foram feitos.",
+    "Maldições": "Não se retira o anel do dedo, exceto amputando o dedo; os portadores demonstravam habilidade superior mas não mantinham o ritmo e morriam."
+   },
+   "paginas": [
+    33,
+    34
+   ]
+  },
+  {
+   "nome": "Anel Camburiano",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Anel dourado com o símbolo da ordem de Cambu gravado em uma superfície circular.",
+   "campos": {
+    "Tipo": "Anel (origem sagrada, raridade única)",
+    "Poderes": "Três vezes ao dia percebe e influencia as intenções de uma pessoa por uma hora; uma vez ao dia faz o mesmo com até 14 pessoas. +2 em habilidades que dependam do carisma. Equivale à magia Empatia nível 5 ou 9, conforme o efeito.",
+    "História": "Seomar, sacerdote enviado por seu mentor, usou o anel para mediar uma aliança entre elfos de Lar e anões de uma cidade a noroeste de Blur contra os bankdis, combinando as máquinas de guerra anãs e a magia élfica em emboscadas."
+   },
+   "paginas": [
+    34,
+    35
+   ]
+  },
+  {
+   "nome": "Anel Coringa",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Anel de bronze com um número de 1 a 10 incrustado em vermelho, cujo efeito muda a cada meia-noite.",
+   "campos": {
+    "Tipo": "Anel (origem divina, raridade muito rara)",
+    "Poderes": "A cada meia-noite o mestre rola 1d10 em segredo: 1) -3 em qualquer dano causado; 2) Dreno Mágico 5, 2x/dia; 3) Resistência 4, 3x/dia; 4) +3 em qualquer dano causado; 5) Energia Infernal 3, 2x/dia; 6) Respirar Água 4, 3x/dia; 7) +2 colunas em tudo; 8) Fantasma 4, 3x/dia; 9) Curas Físicas 7, 2x/dia; 10) -5 colunas em tudo. Para ativar basta ler o número em voz alta; os efeitos 1, 4, 7 e 10 não exigem ativação, e os jogadores não devem saber disso.",
+    "História": "Ligado aos desígnios aparentemente insanos de Plandis: um guerreiro devoto do deus, herói local, perdeu dois dedos num duelo amistoso com o filho de um taverneiro e riu, dizendo que o anel o ajudara na véspera e agora escolhera o rapaz.",
+    "Maldições": "Se o portador falhar em Resistência à Magia contra força de ataque 10 ao colocá-lo, não consegue mais retirá-lo até morrer; só com a magia Sorte nível 10 ou amputando o membro."
+   },
+   "paginas": [
+    35,
+    36
+   ]
+  },
+  {
+   "nome": "Anel das Outras Memórias",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Anel de prata com intrincadas esculturas minúsculas cravejadas de pedras preciosas, que guarda as memórias de seus usuários e as acrescenta às do portador atual.",
+   "campos": {
+    "Tipo": "Anel (origem arcana, raridade muito rara)",
+    "Poderes": "O usuário ganha uma habilidade de sua profissão: mago, bardo ou sacerdote aprende uma magia à escolha do mestre; guerreiro, uma técnica de combate/academia; ladino ou rastreador, uma habilidade maximizada. Uma vez por semana uma memória de um antigo portador pode ser revelada, a critério do mestre.",
+    "História": "Kruque o achou numa tumba em ruínas desenterrada por um vendaval no Deserto de Blirga; passou a viver memórias de vidas que não viveu, em idiomas como malês arcaico, élfico, lanta e khurng.",
+    "Maldições": "Ao colocar, teste de Resistência à Magia contra força de ataque 5; se falhar, nunca mais retira o anel. Se passar, o anel salta do dedo e nunca mais entra."
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Anel de Ganis",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Anel de coral com uma gema de aquamarina, dado a Cartis Onda Rubra por um enviado de Ganis.",
+   "campos": {
+    "Tipo": "Anel (origem divina, raridade único)",
+    "Poderes": "Respirar embaixo d'água sem limite de tempo e compreender o movimento do mar como se tivesse 15 níveis na habilidade Náutica.",
+    "História": "Cartis sobreviveu a um naufrágio e viu uma dama de anil e branco, serva de Ganis, que o salvou em troca do resto de sua vida. Tornou-se justiceiro dos mares, caçando quem predava as criaturas de Ganis; seu destino é desconhecido, mas há rumores nunca comprovados de uma embarcação que sai da água e afunda navios piratas."
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Arnegil",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Robusto anel de ouro em forma de águas-marinhas em espiral, criado pela própria Lena. O nome vem da constelação de oito estrelas em elipse, que em élfico significa Coroa da Dama.",
+   "campos": {
+    "Tipo": "Anel (origem divina, raridade única)",
+    "Poderes": "Dois níveis de dificuldade a menos na habilidade Sedução (exceto usos em nível Impossível); uma vez por mês pode tentar uma sedução Impossível em nível Absurdo.",
+    "Requisitos": "Algum nível em Sedução e Carisma positivo; senão é apenas um anel dourado.",
+    "Maldições": "A cada 6 meses o anel tenta seduzir o usuário, que se não resistir a força de ataque mágico 15 se apaixona por uma criatura escolhida aleatoriamente.",
+    "História": "Era o anel que o príncipe elfo Herbero levava para cortejar Palidá, rainha dos povos bárbaros do sul no Segundo Ciclo. Um rei feiticeiro, o Grande Rei, os separou com uma maldição; seu duelo mágico com a rainha selou a região hoje chamada geleira.",
+    "Onde está": "Acredita-se que com os restos de Herbero, nas geleiras, vagando em noites de lua nova."
+   },
+   "paginas": [
+    37,
+    38
+   ]
+  },
+  {
+   "nome": "Braceletes de Jelar",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Par de braceletes de prata com a Ponte de Palier em relevo, o primeiro item mágico de grande poder de Jelar.",
+   "campos": {
+    "Tipo": "Braceletes (origem sagrada, raridade única)",
+    "Poderes": "Bônus mágico de proteção +2 e, uma vez ao dia, magia Área de Paz 4, dizendo em élfico \"A Paz de Palier\". Só funcionam com os dois braceletes na mesma pessoa.",
+    "História": "Jelar, sacerdote de Palier e pupilo de Alberto Daros, viajava para presentear o mestre quando o caçador Tremur o matou com uma flecha e roubou os braceletes perto de Âmiem. Tremur foi caçado pelos elfos de Âmiem, mas os braceletes nunca foram achados.",
+    "Onde está": "Desaparecidos."
+   },
+   "paginas": [
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Braço de Escudo",
+   "tipo": "item",
+   "aliases": [
+    "Braços de Escudo"
+   ],
+   "resumo": "Bracelete grosso com adornos de gemas variadas e imagens gravadas, criado por um povo guerreiro devoto de Blator para distinguir seus guerreiros.",
+   "campos": {
+    "Tipo": "Braceletes (origem sagrada, raridade raro)",
+    "Poderes": "Absorve 24 pontos de dano, em EH ou EF, e protege de críticos (o bracelete é atingido primeiro). Quando os pontos acabam, quebra. Consertar exige teste de Trabalho em Metal (médio); falha o inutiliza para sempre.",
+    "Requisitos": "Só o usam pessoas que vagam por batalhas.",
+    "História": "O povo sem nome que os criou ergueu um reino forte e belicoso, destruído no Cataclismo."
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Buraco Infernal",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Bracelete de couro de Dragão Negro com inscrições demoníacas, criado por demonistas do Segundo Ciclo e símbolo de posto elevado entre os servidores dos demônios.",
+   "campos": {
+    "Tipo": "Bracelete (origem profana, raridade muito raro)",
+    "Poderes": "Uma vez por dia suga até a mão do usuário objetos de até 10 kg a até 10 m, em linha reta e à vista. Nas mãos de quem domina as Artes Profanas abre um portal para o Inferno que suga um alvo escolhido; ser com aura só é sugado se falhar em Resistência à Magia contra força igual ao nível do possuidor.",
+    "História": "Muito usado pelos bankdis. Paradeiro e quantidade desconhecidos; a menção de sua aparição faz a Ordem de Palier investigar."
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Chapéu do Pirata Fantasma",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Chapéu tricorne com caveira presa por correntes em forma de pentagrama, de olhos de águas-marinhas, que torna o usuário espectral e rouba almas para um demônio.",
+   "campos": {
+    "Tipo": "Chapéu (origem demoníaca, raridade única)",
+    "Poderes": "Ativa-se quando o usuário entra em combate: ele e tudo que usa ou segura ficam espectrais, com +3 na defesa e na Técnica de Esquiva, movendo-se à velocidade normal em qualquer direção (inclusive no ar) e podendo tentar atravessar superfícies (falha em Resistência Física, força de ataque 10, causa 5 de dano na EF). Quem ele mata faz Resistência à Magia contra força 20; se falhar, a alma é tragada até a próxima lua cheia e então vai ao inferno como escrava do demônio criador.",
+    "Maldições": "Uma vez ativado, o usuário não se desconecta mais; só se outra pessoa o colocar por livre vontade e ativar. Quando o usuário morre, sua alma vai ao inferno. Se não matar ninguém até a próxima lua cheia, a alma é destruída e o chapéu passa a outro mortal. É indestrutível a meios mortais; só ajuda divina o remove ou danifica.",
+    "História": "O capitão pirata Bashkar, da caravela Súccubus, fez pacto com uma succubus e atacou o navio Ganas, que levava ouro e jóias reais a Saravosa. Tornou-se milionário recluso; ao ser cobrado, o chapéu ficou no plano mortal e foi herdado por seu imediato."
+   },
+   "paginas": [
+    40,
+    41
+   ]
+  },
+  {
+   "nome": "Menard Biler",
+   "tipo": "personagem",
+   "aliases": [
+    "Menard"
+   ],
+   "resumo": "Mago necromante que desenvolveu a magia, hoje perdida, de detecção de mortos-vivos e criou os braceletes da Herança de Menard.",
+   "campos": {
+    "Profissão": "mago necromante"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Merfal",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mensageiro militar do Império Molda que morreu a caminho do último general da frente Leste usando as Aleteias.",
+   "campos": {},
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Seomar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote mediador que, usando o Anel Camburiano, uniu elfos de Lar e anões de uma cidade a noroeste de Blur contra os bankdis.",
+   "campos": {
+    "Profissão": "sacerdote"
+   },
+   "paginas": [
+    34,
+    35
+   ]
+  },
+  {
+   "nome": "Sturn",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mestre anão que negociou a aliança com os elfos mediada por Seomar.",
+   "campos": {
+    "Raça": "anão"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Raio Voraz",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder elfo da tropa de resistência que negociou a aliança mediada por Seomar.",
+   "campos": {
+    "Raça": "elfo"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Kruque",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Aventureiro que encontrou o Anel das Outras Memórias numa tumba no Deserto de Blirga.",
+   "campos": {},
+   "paginas": [
+    36
+   ]
+  },
+  {
+   "nome": "Cartis Onda Rubra",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Guerreiro náufrago salvo por uma serva de Ganis, que viveu como justiceiro dos mares.",
+   "campos": {
+    "Profissão": "guerreiro"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Palidá",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Rainha dos povos bárbaros do sul no Segundo Ciclo, que formou um império graças às virtudes guerreiras de seu povo e à diplomacia. Separada do amado Herbero por maldição, seu duelo com o Grande Rei selou a região da geleira.",
+   "campos": {
+    "Cargo": "rainha dos povos bárbaros do sul"
+   },
+   "paginas": [
+    37,
+    38
+   ]
+  },
+  {
+   "nome": "Herbero",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Príncipe elfo de florestas distantes que procurou Palidá levando o anel de Lena de seu pai.",
+   "campos": {
+    "Raça": "elfo",
+    "Cargo": "príncipe"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Grande Rei",
+   "tipo": "personagem",
+   "aliases": [
+    "rei feiticeiro"
+   ],
+   "resumo": "Rei feiticeiro rival pelo coração de Palidá, que amaldiçoou Herbero e a separou dele.",
+   "campos": {
+    "Profissão": "feiticeiro"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Jelar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote de Palier, pupilo de Alberto Daros, criador dos Braceletes de Jelar; morto pelo caçador Tremur.",
+   "campos": {
+    "Profissão": "sacerdote de Palier"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Alberto Daros",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mestre de Jelar, que vivia numa cidade nas cercanias de Âmiem.",
+   "campos": {
+    "Onde está": "cidade nas cercanias de Âmiem"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Tremur",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Caçador que matou Jelar e roubou os braceletes; foi depois morto pelos elfos de Âmiem.",
+   "campos": {
+    "Profissão": "caçador"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Bashkar",
+   "tipo": "personagem",
+   "aliases": [
+    "capitão Bashkar"
+   ],
+   "resumo": "Capitão pirata da caravela Súccubus, que fez pacto com uma succubus e primeiro usou o Chapéu do Pirata Fantasma.",
+   "campos": {
+    "Cargo": "capitão pirata"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Ganis",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa dos mares, cujas criaturas Cartis protegeu.",
+   "campos": {
+    "Domínios": [
+     "mares"
+    ]
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Lena",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa cuja constelação Arnegil, Coroa da Dama, é símbolo para os elfos; criou o anel Arnegil.",
+   "campos": {
+    "Símbolo": "constelação Arnegil"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade com sacerdotes e ordem (Ordem de Palier); seu símbolo é a Ponte de Palier. Criou, ou mandou criar, os Elos de Palier.",
+   "campos": {
+    "Símbolo": "Ponte de Palier"
+   },
+   "paginas": [
+    38,
+    42
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus cultuado pelo povo sem nome que criou os Braços de Escudo e pelos anões guerreiros.",
+   "campos": {},
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Cambu",
+   "tipo": "organizacao",
+   "aliases": [
+    "Ordem de Cambu"
+   ],
+   "resumo": "Ordem cujo símbolo está gravado no Anel Camburiano.",
+   "campos": {},
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Ordem de Palier",
+   "tipo": "organizacao",
+   "aliases": [
+    "Sacerdotes de Palier"
+   ],
+   "resumo": "Ordem dos sacerdotes de Palier; investiga qualquer rumor de aparição do Buraco Infernal e guarda um dos Elos de Palier em sua sede na floresta de Âmiem.",
+   "campos": {
+    "Sede": "floresta de Âmiem"
+   },
+   "paginas": [
+    39,
+    42
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "a Seita"
+   ],
+   "resumo": "Poder demoníaco que promoveu guerra de invasão contra Tagmar, cortou o abastecimento do Império Molda e usou bankdis e demonistas.",
+   "campos": {
+    "Objetivo": "invadir e dominar o Mundo Conhecido"
+   },
+   "paginas": [
+    33,
+    34
+   ]
+  },
+  {
+   "nome": "Império Molda",
+   "tipo": "reino",
+   "aliases": [
+    "Moldânia",
+    "Reino da Moldânia"
+   ],
+   "resumo": "Reino hoje extinto, cujas tropas do leste foram abandonadas pela Seita em sua queda; teve casas nobres com símbolos próprios.",
+   "campos": {
+    "Perigos": "guerra da Seita"
+   },
+   "paginas": [
+    33,
+    34
+   ]
+  },
+  {
+   "nome": "Surgimento do Mais Sábio",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Evento após o qual a Aliança destruiu todos os Anéis bankdis que encontrou.",
+   "campos": {},
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Cataclismo",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Evento que destruiu por completo o reino do povo sem nome dos Braços de Escudo.",
+   "campos": {},
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Âmiem",
+   "tipo": "regiao",
+   "aliases": [
+    "floresta de Âmiem"
+   ],
+   "resumo": "Floresta de elfos, onde ficam a sede dos sacerdotes de Palier e as cercanias em que Jelar foi morto.",
+   "campos": {},
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Saravosa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Destino de um carregamento real de ouro e jóias a bordo do navio Ganas, atacado pelo pirata Bashkar. (O livro também escreve Savarossa para a cidade do Colégio Elemental; a identidade não é afirmada.)",
+   "campos": {},
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Elfo",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos"
+   ],
+   "resumo": "Raça citada em diversas histórias de objetos mágicos.",
+   "campos": {},
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Anão",
+   "tipo": "raca",
+   "aliases": [
+    "Anões"
+   ],
+   "resumo": "Raça citada em diversas histórias de objetos mágicos.",
+   "campos": {},
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Blur",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Terra dos anões, de região montanhosa.",
+   "campos": {},
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Lar",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região de florestas élficas.",
+   "campos": {},
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Deserto de Blirga",
+   "tipo": "regiao",
+   "aliases": [
+    "Blirga"
+   ],
+   "resumo": "Deserto onde Kruque achou uma tumba em ruínas.",
+   "campos": {},
+   "paginas": [
+    36
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Menard Biler",
+   "para": "A Herança de Menard",
+   "tipo": "criou"
+  },
+  {
+   "de": "Merfal",
+   "para": "Aleteias",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Merfal",
+   "para": "Império Molda",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Seita",
+   "para": "Império Molda",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Anel Bankdi",
+   "para": "Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Anel Bankdi",
+   "para": "Império Molda",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Anel Bankdi",
+   "para": "Surgimento do Mais Sábio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Anel Camburiano",
+   "para": "Cambu",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Seomar",
+   "para": "Anel Camburiano",
+   "tipo": "usa"
+  },
+  {
+   "de": "Sturn",
+   "para": "Seomar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Raio Voraz",
+   "para": "Seomar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Raio Voraz",
+   "para": "Lar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Sturn",
+   "para": "Blur",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Anel Coringa",
+   "para": "Plandis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Kruque",
+   "para": "Anel das Outras Memórias",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Anel das Outras Memórias",
+   "para": "Deserto de Blirga",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cartis Onda Rubra",
+   "para": "Anel de Ganis",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Anel de Ganis",
+   "para": "Ganis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cartis Onda Rubra",
+   "para": "Ganis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Lena",
+   "para": "Arnegil",
+   "tipo": "criou"
+  },
+  {
+   "de": "Herbero",
+   "para": "Arnegil",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Herbero",
+   "para": "Palidá",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Grande Rei",
+   "para": "Palidá",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Grande Rei",
+   "para": "Herbero",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Jelar",
+   "para": "Braceletes de Jelar",
+   "tipo": "criou"
+  },
+  {
+   "de": "Jelar",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Jelar",
+   "para": "Alberto Daros",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tremur",
+   "para": "Braceletes de Jelar",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Tremur",
+   "para": "Jelar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Alberto Daros",
+   "para": "Âmiem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Braceletes de Jelar",
+   "para": "Palier",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Braço de Escudo",
+   "para": "Blator",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Braço de Escudo",
+   "para": "Cataclismo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Palier",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Palier",
+   "para": "Âmiem",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem de Palier",
+   "para": "Buraco Infernal",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Bashkar",
+   "para": "Chapéu do Pirata Fantasma",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Chapéu do Pirata Fantasma",
+   "para": "Saravosa",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

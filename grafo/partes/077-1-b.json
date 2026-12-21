@@ -1,0 +1,303 @@
+{
+  "livro": "077",
+  "paginas": [16, 35],
+  "entidades": [
+    {
+      "nome": "Dados",
+      "tipo": "regra",
+      "aliases": ["Rolamento", "d10", "d20", "1d20"],
+      "resumo": "O jogo usa dois dados poliédricos: um de dez faces (1 a 10) e um de vinte (1 a 20), que introduzem o fator sorte e resolvem sucesso ou fracasso das ações. 'Rolamento' é jogar os dados e ver o valor obtido.",
+      "campos": {
+        "Como funciona": "Notação 'XdY': role X vezes o dado de Y faces e some. Exemplo: 3d10 = três dados de 10 faces somados; 2d20 +X = dois d20 somados mais X.",
+        "Valores": "d10 (1–10) e d20 (1–20)"
+      },
+      "paginas": [17]
+    },
+    {
+      "nome": "Arquétipo",
+      "tipo": "conceito",
+      "aliases": ["Arquétipos", "Livro dos Arquétipos"],
+      "resumo": "Personagem pré-gerado, com ficha pronta e calculada, recomendado a jogadores iniciantes por permitir focar em como jogar; pode ser personalizado depois. Estão no Livro dos Arquétipos. Quem cria personagem novo deve usar a ficha manual ou, de preferência, a ficha automatizada em Excel.",
+      "campos": {},
+      "paginas": [16, 22]
+    },
+    {
+      "nome": "Estágio",
+      "tipo": "regra",
+      "aliases": ["Estágio e Experiência", "Nível do personagem"],
+      "resumo": "Valor numérico que representa a experiência acumulada e o poder do personagem. Quanto maior o Estágio, mais fáceis ficam os desafios, mas maiores também são os perigos e recompensas. O personagem inicial começa no Estágio 1 com Experiência 0, a menos que o Mestre decida o contrário. Entra no cálculo de Resistência Física, Resistência à Magia e Karma.",
+      "campos": {
+        "Como funciona": "O Mestre concede Experiência após aventuras e missões; ao acumular o suficiente, o personagem avança de Estágio (ver capítulo de Evolução).",
+        "Valores": "Estágio inicial 1; Experiência inicial 0."
+      },
+      "paginas": [19, 22]
+    },
+    {
+      "nome": "Experiência",
+      "tipo": "regra",
+      "aliases": ["Pontos de Experiência"],
+      "resumo": "Pontuação concedida pelo Mestre após aventuras e missões, que permite ao personagem avançar de Estágio. Todo personagem começa com Experiência 0.",
+      "campos": {
+        "Valores": "Experiência inicial 0."
+      },
+      "paginas": [19, 22]
+    },
+    {
+      "nome": "Atributos Principais",
+      "tipo": "regra",
+      "aliases": ["Atributos", "Atributo"],
+      "resumo": "São sete características escolhidas diretamente pelo jogador na criação: Aura, Agilidade, Carisma, Físico, Força, Intelecto e Percepção. Valores variam basicamente de -2 a 6; perto de 0 é humano comum. Aventureiros têm valores acima do normal: valores acima de 0 ajudam, abaixo de 0 prejudicam.",
+      "campos": {
+        "Como funciona": "Cada raça tem Atributos iniciais e ajustes (ver Distribuição de Pontos de Atributo). Os atributos influenciam Habilidades, combate, resistências e Velocidade Base.",
+        "Valores": "Faixa básica -2 a 6; máximo = Atributo Inicial +4; mínimo = Atributo Inicial -2. Exemplo: Guerreiro com Força perto de 3; Mago com Aura perto de 3."
+      },
+      "paginas": [19, 31]
+    },
+    {
+      "nome": "Agilidade",
+      "tipo": "regra",
+      "aliases": ["AGI"],
+      "resumo": "Atributo de reflexos, rapidez e coordenação. É especialmente importante para Habilidades de Subterfúgio e Manobras e torna o personagem mais difícil de ser acertado em combate. Pode dar ajuste a grupos de armas.",
+      "campos": {
+        "Importante para": "Ladino (principal), Guerreiro (evitar golpes), Mago, Rastreador (furtividade)."
+      },
+      "paginas": [19]
+    },
+    {
+      "nome": "Aura",
+      "tipo": "regra",
+      "aliases": ["AUR"],
+      "resumo": "Energia que envolve todos os seres e os conecta a outros planos de existência. Fornece o Karma (poder mágico) e a resistência a efeitos de certas magias (Resistência à Magia). Magia calcula pontos de Karma e de aquisição de magia a partir dela; Aura 0 não dá Karma.",
+      "campos": {
+        "Importante para": "Mago, Sacerdote, Rastreador e Bardo (fonte de Karma/poderes)."
+      },
+      "paginas": [19]
+    },
+    {
+      "nome": "Carisma",
+      "tipo": "regra",
+      "aliases": ["CAR"],
+      "resumo": "Voz de comando, força de vontade e autoestima: a força da personalidade. Dele dependem Habilidades como Persuasão e Liderança. Para o Sacerdote determina a fé e quantos milagres pode evocar.",
+      "campos": {
+        "Importante para": "Bardo (principal), Sacerdote, Ladino (interação social)."
+      },
+      "paginas": [19]
+    },
+    {
+      "nome": "Físico",
+      "tipo": "regra",
+      "aliases": ["FIS"],
+      "resumo": "Resistência ao esforço e à dor; saúde e vigor. Ajuda a resistir à fadiga do combate e a sobreviver aos golpes. Entra na Velocidade Base e na Resistência Física.",
+      "campos": {
+        "Importante para": "Guerreiro, Rastreador."
+      },
+      "paginas": [19]
+    },
+    {
+      "nome": "Força",
+      "tipo": "regra",
+      "aliases": ["FOR"],
+      "resumo": "Capacidade de levantar pesos e usar os músculos em combate. Aumenta o dano e permite usar armas mais pesadas, sendo muito importante em combate.",
+      "campos": {
+        "Importante para": "Guerreiro (principal), Rastreador, Sacerdote."
+      },
+      "paginas": [19]
+    },
+    {
+      "nome": "Intelecto",
+      "tipo": "regra",
+      "aliases": ["INT", "Inteligência"],
+      "resumo": "Capacidade de raciocínio e memória. É importante para o estudo de magia arcana e para Habilidades como Navegação e Medicina.",
+      "campos": {
+        "Importante para": "Mago, Sacerdote (estudo da fé), líderes."
+      },
+      "paginas": [19]
+    },
+    {
+      "nome": "Percepção",
+      "tipo": "regra",
+      "aliases": ["PER"],
+      "resumo": "Capacidade de perceber o ambiente, incluindo atenção e concentração. É de extrema importância para Rastreadores e também para Ladinos e Bardos. Pode dar ajuste a grupos de armas.",
+      "campos": {
+        "Importante para": "Rastreador, Ladino, Bardo."
+      },
+      "paginas": [19]
+    },
+    {
+      "nome": "Atributos Secundários",
+      "tipo": "regra",
+      "aliases": ["Atributos secundários"],
+      "resumo": "Valores calculados a partir dos Atributos Principais e de Estágio, raça e profissão: Resistência Física (RF), Resistência à Magia (RM) e Velocidade Base (VB). No Capítulo de Combate calculam-se ainda Energia Física, Energia Heroica, Defesa e Absorção.",
+      "campos": {
+        "Valores": "RF = Estágio + Físico; RM = Estágio + Aura; VB = número da raça + Físico."
+      },
+      "paginas": [19, 21, 32]
+    },
+    {
+      "nome": "Resistência Física",
+      "tipo": "regra",
+      "aliases": ["RF"],
+      "resumo": "Atributo secundário que representa a capacidade de suportar danos e efeitos de venenos, doenças e outros efeitos físicos. É usada como Força de Defesa no Teste de Resistência.",
+      "campos": {
+        "Como funciona": "Recalculada a cada novo Estágio. Se o Físico for negativo, a RF fica menor que o Estágio.",
+        "Valores": "RF = Estágio + Físico"
+      },
+      "paginas": [21, 32, 34]
+    },
+    {
+      "nome": "Resistência à Magia",
+      "tipo": "regra",
+      "aliases": ["RM"],
+      "resumo": "Atributo secundário que representa a capacidade de resistir a efeitos místicos. Quando algo com Aura (objeto ou criatura) é alvo de magia pura (ataque direto), pode tentar uma Resistência à Magia. Efeitos benéficos também podem ser resistidos, pois é um ato voluntário; o personagem pode escolher falhar automaticamente.",
+      "campos": {
+        "Como funciona": "Usada como Força de Defesa no Teste de Resistência. Recalculada a cada Estágio. Aura negativa reduz a RM.",
+        "Valores": "RM = Estágio + Aura"
+      },
+      "paginas": [21, 32, 34]
+    },
+    {
+      "nome": "Velocidade Base",
+      "tipo": "regra",
+      "aliases": ["VB"],
+      "resumo": "Distância em metros que o personagem pode andar em uma rodada em situações ideais. Detalhes nas regras de Movimentação do capítulo de Combate.",
+      "campos": {
+        "Como funciona": "Soma-se o número da tabela da raça ao Atributo Físico.",
+        "Valores": "Humano 20+Físico; Pequenino 14+Físico; Anão 16+Físico; Elfo florestal e dourado 18+Físico; Meio-elfo 17+Físico."
+      },
+      "paginas": [21, 31, 32]
+    },
+    {
+      "nome": "Distribuição de Pontos de Atributo",
+      "tipo": "regra",
+      "aliases": ["Definindo os Atributos Principais", "Pontos de Atributo"],
+      "resumo": "Na criação, o jogador gasta 15 pontos (16 se humano) entre os 7 Atributos Principais, partindo do Atributo Inicial da raça (0 para os não listados). Subir de 0 ou valor negativo custa 1 ponto por nível; para 2 ou mais, custa o valor do nível desejado; eleva-se um ponto por vez. Diminuir um Atributo rende ½ ponto.",
+      "campos": {
+        "Como funciona": "1) Copie os Atributos Iniciais da raça. 2) Para subir um Atributo de negativo/0 para o seguinte, gaste 1 ponto; de 1 para 2 gasta 2; de 2 para 3 gasta 3 etc. (custo = valor desejado a partir de 2). 3) Reduzir qualquer Atributo rende ½ ponto; são necessárias duas reduções para ganhar 1 ponto. 4) Nível máximo = Atributo Inicial +4; mínimo = Atributo Inicial -2.",
+        "Valores": "Pontos: 16 humano, 15 demais. Exemplo: Força 0→3 custa 1+2+3 = 6 pontos. Anão Agilidade -1→3 custa 1+1+2+3 = 7 pontos. Elfo dourado reduzindo Agilidade de 1 para -1 ganha 1 ponto."
+      },
+      "paginas": [31, 32]
+    },
+    {
+      "nome": "Teste de Resistência",
+      "tipo": "regra",
+      "aliases": ["Teste de RF", "Teste de RM", "Tabela de Resistência", "Teste Resistido"],
+      "resumo": "Teste de d20 usado para saber se um veneno, doença ou magia de efeito direto afeta o personagem. Cruza a Força do Ataque (FA) com a Força de Defesa (FD) na Tabela de Resistência (também na contracapa do livro) para achar o número mínimo a obter. Também serve ao Teste Resistido de Habilidades.",
+      "campos": {
+        "Como funciona": "1) O Mestre informa a Força do Ataque (FA) do veneno, doença ou magia. 2) Seu FD é a Resistência Física (veneno, doença) ou a Resistência à Magia (magia). 3) Ache na Tabela de Resistência o número na interseção da coluna FA com a linha FD. 4) Role 1d20: resultado maior ou igual ao número = resistiu; menor = fracassou e sofre todos os efeitos. Resistir não significa ausência total de efeito: o efeito pode não ocorrer ou ser reduzido, conforme o veneno, doença ou magia.",
+        "Teste Resistido de Habilidade": "O Total do oponente na Habilidade é a FA e o Total do personagem é a FD; o cruzamento dá o mínimo exigido no d20."
+      },
+      "paginas": [34, 40]
+    },
+    {
+      "nome": "Força do Ataque",
+      "tipo": "regra",
+      "aliases": ["FA"],
+      "resumo": "Valor que mede a potência de um veneno, doença, magia ou do Total de um oponente em Teste Resistido; é a coluna da Tabela de Resistência.",
+      "campos": {},
+      "paginas": [34, 40]
+    },
+    {
+      "nome": "Força de Defesa",
+      "tipo": "regra",
+      "aliases": ["FD"],
+      "resumo": "Capacidade de não ser atingido ou de minimizar um efeito: Resistência Física (veneno, doença), Resistência à Magia (magia) ou Total do personagem na Habilidade (Teste Resistido). É a linha da Tabela de Resistência.",
+      "campos": {},
+      "paginas": [34, 40]
+    },
+    {
+      "nome": "Teste de Atributo",
+      "tipo": "regra",
+      "aliases": ["Teste de Atributos"],
+      "resumo": "Usado em situações fora do escopo de qualquer Habilidade, que exigem só o talento inato (Atributo) e não treinamento: Intelecto em quebra-cabeças, Força em queda de braço ou erguer portão, Agilidade para evitar desmoronamento ou alçapão, Físico para esforço prolongado ou prender a respiração.",
+      "campos": {
+        "Como funciona": "A Coluna de Teste é igual ao valor do Atributo x 4. Contra desafio fixo, o Mestre fixa a dificuldade e o jogador rola 1d20 na sua Coluna de Teste da Tabela de Resolução de Ações; se atingir a dificuldade, sucesso. Em disputa entre duas pessoas, cada uma rola 1d20 em sua coluna e vence a que obtiver a cor em nível maior; empate vai ao maior Atributo; se iguais, repete-se.",
+        "Valores": "Coluna de Teste = Valor do Atributo x 4"
+      },
+      "paginas": [35]
+    },
+    {
+      "nome": "Caracterizações",
+      "tipo": "regra",
+      "aliases": ["Caracterização"],
+      "resumo": "Dons, falhas, peculiaridades ou poderes exclusivos que o personagem pode ter, independentes da ficha básica e que modificam outra característica ou regra. Adicionam complexidade, por isso são desaconselhadas a iniciantes; o uso cabe sempre ao Mestre. A lista e as regras estão no Livro de Regras Complementares.",
+      "campos": {},
+      "paginas": [20]
+    },
+    {
+      "nome": "Idade, Altura e Peso",
+      "tipo": "regra",
+      "aliases": ["Altura e Peso"],
+      "resumo": "Idade não tem função prática no jogo. Altura e peso devem seguir a tabela da raça; diferenças de até 10% não alteram regras. Personagens começam a aventurar-se no final da puberdade: humanos e pequeninos entre 16 e 25 anos; anões e meio-elfos entre 25 e 50; elfos entre 25 e 75. Personagens iniciam como pessoas livres (classe social).",
+      "campos": {
+        "Valores": "Humano 1,77 m/77 kg; Pequenino 1,14 m/30 kg; Anão 1,39 m/53 kg; Elfos 1,63 m/53 kg; Meio-elfo 1,68 m/69 kg."
+      },
+      "paginas": [20, 32]
+    },
+    {
+      "nome": "Nome do Personagem",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Os nomes em Tagmar valorizam o português: evite as letras Y e W e palavras terminadas em N (use M); evite fonemas como TH, PH, SH, GH, SW, SC, TW; letras dobradas e K são toleradas com parcimônia. O ideal são nomes originais e neutros, que não soem como língua existente.",
+      "campos": {},
+      "paginas": [33]
+    },
+    {
+      "nome": "Poderes Especiais Raciais",
+      "tipo": "regra",
+      "aliases": ["Poderes Especiais"],
+      "resumo": "Anões enxergam em escuridão parcial 'não mágica'; pequeninos têm -1 Nível de Dificuldade em testes de Ações Furtivas e Acrobacias. As demais raças não têm poderes especiais.",
+      "campos": {},
+      "paginas": [32]
+    },
+    {
+      "nome": "Especialização da Profissão",
+      "tipo": "regra",
+      "aliases": ["Especialização", "Especializações"],
+      "resumo": "Cada profissão tem uma forma de se especializar, entrando para um grupo restrito que dá acesso a poderes exclusivos: Academia (Guerreiro), Colégio (Mago), Confraria (Bardo), Guilda (Ladino), Ordem (Sacerdote) ou Trilha (Rastreador). A entrada não ocorre no 1º Estágio; os detalhes estão no capítulo de Evolução. Não se pode mudar de profissão após concluir a ficha.",
+      "campos": {
+        "Valores": "Guerreiro: Academia; Mago: Colégio; Bardo: Confraria; Ladino: Guilda; Sacerdote: Ordem; Rastreador: Trilha."
+      },
+      "paginas": [27]
+    }
+  ],
+  "relacoes": [
+    { "de": "Agilidade", "para": "Atributos Principais", "tipo": "parte_de" },
+    { "de": "Aura", "para": "Atributos Principais", "tipo": "parte_de" },
+    { "de": "Carisma", "para": "Atributos Principais", "tipo": "parte_de" },
+    { "de": "Físico", "para": "Atributos Principais", "tipo": "parte_de" },
+    { "de": "Força", "para": "Atributos Principais", "tipo": "parte_de" },
+    { "de": "Intelecto", "para": "Atributos Principais", "tipo": "parte_de" },
+    { "de": "Percepção", "para": "Atributos Principais", "tipo": "parte_de" },
+    { "de": "Resistência Física", "para": "Atributos Secundários", "tipo": "parte_de" },
+    { "de": "Resistência à Magia", "para": "Atributos Secundários", "tipo": "parte_de" },
+    { "de": "Velocidade Base", "para": "Atributos Secundários", "tipo": "parte_de" },
+    { "de": "Resistência Física", "para": "Físico", "tipo": "relacionado_a" },
+    { "de": "Resistência Física", "para": "Estágio", "tipo": "relacionado_a" },
+    { "de": "Resistência à Magia", "para": "Aura", "tipo": "relacionado_a" },
+    { "de": "Resistência à Magia", "para": "Estágio", "tipo": "relacionado_a" },
+    { "de": "Velocidade Base", "para": "Físico", "tipo": "relacionado_a" },
+    { "de": "Experiência", "para": "Estágio", "tipo": "relacionado_a" },
+    { "de": "Distribuição de Pontos de Atributo", "para": "Atributos Principais", "tipo": "relacionado_a" },
+    { "de": "Teste de Resistência", "para": "Resistência Física", "tipo": "usa" },
+    { "de": "Teste de Resistência", "para": "Resistência à Magia", "tipo": "usa" },
+    { "de": "Teste de Resistência", "para": "Força do Ataque", "tipo": "usa" },
+    { "de": "Teste de Resistência", "para": "Força de Defesa", "tipo": "usa" },
+    { "de": "Teste de Resistência", "para": "Dados", "tipo": "usa" },
+    { "de": "Teste de Atributo", "para": "Atributos Principais", "tipo": "usa" },
+    { "de": "Teste de Atributo", "para": "Dados", "tipo": "usa" },
+    { "de": "Poderes Especiais Raciais", "para": "Anão", "tipo": "relacionado_a" },
+    { "de": "Poderes Especiais Raciais", "para": "Pequenino", "tipo": "relacionado_a" },
+    { "de": "Especialização da Profissão", "para": "Guerreiro", "tipo": "relacionado_a" },
+    { "de": "Especialização da Profissão", "para": "Mago", "tipo": "relacionado_a" },
+    { "de": "Especialização da Profissão", "para": "Bardo", "tipo": "relacionado_a" },
+    { "de": "Especialização da Profissão", "para": "Ladino", "tipo": "relacionado_a" },
+    { "de": "Especialização da Profissão", "para": "Sacerdote", "tipo": "relacionado_a" },
+    { "de": "Especialização da Profissão", "para": "Rastreador", "tipo": "relacionado_a" },
+    { "de": "Guerreiro", "para": "Força", "tipo": "usa" },
+    { "de": "Mago", "para": "Aura", "tipo": "usa" },
+    { "de": "Sacerdote", "para": "Aura", "tipo": "usa" },
+    { "de": "Rastreador", "para": "Aura", "tipo": "usa" },
+    { "de": "Bardo", "para": "Carisma", "tipo": "usa" },
+    { "de": "Ladino", "para": "Agilidade", "tipo": "usa" }
+  ]
+}

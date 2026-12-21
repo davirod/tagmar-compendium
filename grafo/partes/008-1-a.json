@@ -1,0 +1,553 @@
+{
+ "livro": "008",
+ "paginas": [
+  7,
+  18
+ ],
+ "entidades": [
+  {
+   "nome": "Prólogo de Kerdal",
+   "tipo": "obra",
+   "aliases": [
+    "Prólogo",
+    "Conto de Kerdal"
+   ],
+   "resumo": "Conto introdutório do Livro dos Reinos. No ano de 1450 após o cataclismo, o sacerdote meio-elfo Kerdal dita a seu escriba Eurid, numa torre de Donatar, suas lembranças da Seita, começando pela Batalha dos Mil Mártires em Zanta e pela recuperação da Pedra Negra. Serve de porta de entrada para o mundo de Tagmar.",
+   "campos": {
+    "Fonte": "conto",
+    "Onde se passa": [
+     "Donatar, em Ludgrim (moldura)",
+     "Zanta (lembrança)"
+    ],
+    "Sinopse": "Kerdal e Eurid escrevem a história do mundo. Kerdal recorda a batalha final em Zanta: os paladinos de Crizagom, comandados por Andreus Tonar, enfrentam o exército demonista e o Lorde Infernal; Andreus e Targo morrem, Cavam recupera a Pedra Negra e a entrega a Kerdal, que é teleportado por um amuleto para o templo que construíra com Cavam, com a missão de achar o Grande Sábio."
+   },
+   "paginas": [
+    10,
+    18
+   ]
+  },
+  {
+   "nome": "Kerdal",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote meio-elfo de Crizagom, narrador do prólogo. Em 1450 d.C. ele vive numa torre de Donatar e dita suas memórias ao escriba Eurid. Participou da Batalha dos Mil Mártires como comandante de sacerdotes e recebeu de Cavam a Pedra Negra para levá-la ao Grande Sábio.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Profissão": "Sacerdote de Crizagom",
+    "Onde está": "Torre em Donatar, Ludgrim",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    10,
+    16
+   ]
+  },
+  {
+   "nome": "Eurid",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Escriba de Kerdal, que registra em pergaminhos as lembranças do sacerdote sobre a Seita. Diferente de outros escribas, lê e questiona o que escreve, buscando a veracidade dos fatos.",
+   "campos": {
+    "Profissão": "Escriba",
+    "Onde está": "Torre em Donatar, Ludgrim",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    10,
+    18
+   ]
+  },
+  {
+   "nome": "Andreus Tonar",
+   "tipo": "personagem",
+   "aliases": [
+    "Andreus"
+   ],
+   "resumo": "Mestre da Ordem de Crizagom na Batalha dos Mil Mártires. Decide atacar a maior coluna demonista na rua principal de Zanta para encontrar a Pedra Negra, e morre na batalha.",
+   "campos": {
+    "Cargo": "Mestre da Ordem de Crizagom",
+    "Grito de guerra": "Honra e Força!",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    11,
+    16
+   ]
+  },
+  {
+   "nome": "Cavam",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Paladino de Crizagom, amigo de Kerdal e segundo em comando de Andreus. Recupera a Pedra Negra após a queda do Lorde Infernal, entrega-a a Kerdal com um amuleto de teleporte e fica para guiar as almas dos companheiros, tornando-se o novo mestre da Ordem.",
+   "campos": {
+    "Cargo": "Segundo em comando; depois mestre da Ordem de Crizagom",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    11,
+    17
+   ]
+  },
+  {
+   "nome": "Targo",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Guerreiro de quase dois metros de altura, tutor de Kerdal e o melhor guerreiro que ele conheceu. Morre ferido na Batalha dos Mil Mártires.",
+   "campos": {
+    "Profissão": "Guerreiro de Crizagom",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    12,
+    16
+   ]
+  },
+  {
+   "nome": "Juliam",
+   "tipo": "personagem",
+   "aliases": [
+    "rei Juliam"
+   ],
+   "resumo": "Rei que morreu no primeiro confronto contra os bankdis, ao tentar salvar seu filho de um cerco.",
+   "campos": {
+    "Cargo": "Rei",
+    "Fonte": "conto",
+    "Nota": "O reino de Juliam não é nomeado no prólogo."
+   },
+   "paginas": [
+    11
+   ]
+  },
+  {
+   "nome": "Batalha dos Mil Mártires",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Batalha em Zanta em que pouco mais de mil devotos de Crizagom, sem soldados do reino, enfrentaram o exército demonista e o Lorde Infernal. Marca o começo do fim da Seita: nela foi recuperada a Pedra Negra, arma contra a dominação dos Príncipes Demônios. Enviados alados de Crizagom abateram o Lorde Infernal, mas quase todos os paladinos morreram.",
+   "campos": {
+    "Onde": "Zanta",
+    "Consequências": "Recuperação da Pedra Negra; mortes de Andreus, Targo e do rei Juliam",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    11,
+    17
+   ]
+  },
+  {
+   "nome": "Zanta",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de castelo no alto de uma colina, com uma rua principal larga que leva ao castelo. Foi palco da Batalha dos Mil Mártires, cercada e tomada pelo exército demonista.",
+   "campos": {
+    "Conhecida por": "Batalha dos Mil Mártires",
+    "Nota": "O texto fala em escoltar Kerdal 'para fora de Azanti', sugerindo que Zanta ficava em Azanti, mas isso não é dito claramente."
+   },
+   "paginas": [
+    11,
+    17
+   ]
+  },
+  {
+   "nome": "Cordilheira de Keiss",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Cordilheira citada por um jovem paladino como possível refúgio fora de Zanta.",
+   "campos": {},
+   "paginas": [
+    12
+   ]
+  },
+  {
+   "nome": "Pedra Negra",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Esfera perfeita do tamanho de um punho, artefato necessário para a invocação dos 13 Portões Antigos e usado pelos bankdis para trazer as forças infernais. Pedaços dela foram obtidos pelos bankdis em 1200 d.C. Foi recuperada em Zanta por Cavam e levada por Kerdal para o Grande Sábio, e é descrita como grande arma contra a dominação dos Príncipes Demônios.",
+   "campos": {
+    "Tipo": "Artefato",
+    "Poderes": "Elemento necessário para invocar os 13 Portões Antigos",
+    "Onde está": "Com Kerdal, a caminho do Grande Sábio, no prólogo"
+   },
+   "paginas": [
+    11,
+    16,
+    20
+   ]
+  },
+  {
+   "nome": "Amuleto de Ferro de Cavam",
+   "tipo": "item",
+   "aliases": [
+    "amuleto de Cavam"
+   ],
+   "resumo": "Amuleto de ferro com um símbolo estranho entalhado, entregue por Cavam a Kerdal. Ao ser tocado, transporta o portador do local de perigo para o pequeno templo que Kerdal e Cavam construíram, a muitos quilômetros ao norte de Zanta.",
+   "campos": {
+    "Tipo": "Item mágico",
+    "Poderes": "Teleporte para o templo do outro lado do vale norte",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    17
+   ]
+  },
+  {
+   "nome": "Ordem de Crizagom",
+   "tipo": "organizacao",
+   "aliases": [
+    "paladinos de Crizagom"
+   ],
+   "resumo": "Ordem de paladinos e sacerdotes do deus da justiça e da honra. Seus preceitos são justiça, honra, bravura, disciplina e estratégia, e seu grito é 'Honra e Força!'. Na Batalha dos Mil Mártires quase toda a ordem foi morta em Zanta.",
+   "campos": {
+    "Líder": "Andreus Tonar; depois Cavam",
+    "Objetivo": "Fazer a justiça valer; lutar contra os demonistas",
+    "Grito": "Honra e Força!"
+   },
+   "paginas": [
+    12,
+    13
+   ]
+  },
+  {
+   "nome": "Crizagom",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus da Honra",
+    "deus da justiça"
+   ],
+   "resumo": "Deus da justiça e da honra, cultuado por paladinos e sacerdotes. É chamado de Deus da Honra em Ludgrim, onde é cultuado pela nobreza e pelo exército. Seus devotos cantam 'A Canção da Justiça'.",
+   "campos": {
+    "Domínios": [
+     "Justiça",
+     "Honra"
+    ],
+    "Símbolo": "Um símbolo que Kerdal carrega e beija"
+   },
+   "paginas": [
+    12,
+    13
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cujos portões recebem as almas dos mortos, segundo Cavam. Em Eredra, 'escravos de Cruine' é o nome da pior pena de escravidão.",
+   "campos": {},
+   "paginas": [
+    17,
+    37
+   ]
+  },
+  {
+   "nome": "Lorde Infernal",
+   "tipo": "divindade",
+   "aliases": [
+    "Lorde Demônio",
+    "Senhor Infernal"
+   ],
+   "resumo": "Demônio gigante, quase quatro vezes maior que Targo, de armadura negra e maça-de-armas, com voz grossa e tripla. Liderou o exército demonista em Zanta e foi abatido por enviados alados de Crizagom e por relâmpagos.",
+   "campos": {
+    "Poderes": "Explosões de fogo e pedras; golpes que derrubam vários homens",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    14,
+    16
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "Seita Bankdi",
+    "Seita dos Bankdis"
+   ],
+   "resumo": "Culto demonista surgido na Levânia a partir do clã Bankdi, que se tornou o maior flagelo do Mundo Conhecido. Com o Pacto dos Bankdis e a invocação dos Senhores Infernais, dominou grande parte do mundo por séculos, até ser derrotada em 1407 d.C.",
+   "campos": {
+    "Origem": "Levânia",
+    "Líder": [
+     "Alevos",
+     "Ras'Zoul"
+    ],
+    "Fim": "1407 d.C., derrotada na própria Levânia"
+   },
+   "paginas": [
+    20,
+    21
+   ]
+  },
+  {
+   "nome": "Bankdi",
+   "tipo": "povo",
+   "aliases": [
+    "Bankdis",
+    "bankdis",
+    "clã Bankdi",
+    "demonistas"
+   ],
+   "resumo": "Clã sulista da Levânia que dominou, por casamentos, quase toda a Levânia, e fez o pacto com as forças infernais. Seus seguidores, pintados e fanáticos, formam as hordas demonistas da Seita.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Sul da Levânia",
+    "Costumes": "Pacto de venda de almas; ódio a elfos e meio-elfos"
+   },
+   "paginas": [
+    20,
+    21
+   ]
+  },
+  {
+   "nome": "Grande Sábio",
+   "tipo": "personagem",
+   "aliases": [
+    "Mais Sábio",
+    "O Mais Sábio"
+   ],
+   "resumo": "Figura misteriosa que surgiu em 1390 d.C. emanando esperança e paz, concebeu em 1405 os feitiços que enviaram os Senhores Infernais de volta ao Inferno e unificou os reinos. Ele entra em contato com as resistências de Ludgrim e de Eredra por volta de 1401-1402.",
+   "campos": {
+    "Cargo": "Líder da Unificação"
+   },
+   "paginas": [
+    21
+   ]
+  },
+  {
+   "nome": "Meio-Elfo",
+   "tipo": "raca",
+   "aliases": [
+    "meio-elfo",
+    "meio-elfos",
+    "mestiço",
+    "mestiços"
+   ],
+   "resumo": "Descendentes de humanos e elfos, os primeiros nascidos em Tagmar da união das duas raças em Ludgrim. 'Mestiço' é termo depreciativo usado pelos elfos. O rei Darniar os descreve como unindo a ambição e criatividade humanas à inteligência e longevidade élfica.",
+   "campos": {
+    "Onde vive": "Principalmente Ludgrim",
+    "Pontos fortes": [
+     "Ambição e criatividade dos humanos",
+     "Inteligência e longevidade dos elfos"
+    ]
+   },
+   "paginas": [
+    29,
+    31
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Kerdal",
+   "para": "Prólogo de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Eurid",
+   "para": "Prólogo de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Andreus Tonar",
+   "para": "Prólogo de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Cavam",
+   "para": "Prólogo de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Targo",
+   "para": "Prólogo de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Juliam",
+   "para": "Prólogo de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Batalha dos Mil Mártires",
+   "para": "Prólogo de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Zanta",
+   "para": "Prólogo de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Pedra Negra",
+   "para": "Prólogo de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Amuleto de Ferro de Cavam",
+   "para": "Prólogo de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Lorde Infernal",
+   "para": "Prólogo de Kerdal",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Prólogo de Kerdal",
+   "para": "Donatar",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Prólogo de Kerdal",
+   "para": "Zanta",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Donatar",
+   "para": "Ludgrim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Donatar",
+   "para": "Ludgrim",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Donatar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Eurid",
+   "para": "Donatar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Meio-Elfo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Ordem de Crizagom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Andreus Tonar",
+   "para": "Ordem de Crizagom",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Cavam",
+   "para": "Ordem de Crizagom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Targo",
+   "para": "Ordem de Crizagom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Batalha dos Mil Mártires",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Andreus Tonar",
+   "para": "Batalha dos Mil Mártires",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Cavam",
+   "para": "Batalha dos Mil Mártires",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Targo",
+   "para": "Batalha dos Mil Mártires",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Juliam",
+   "para": "Batalha dos Mil Mártires",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Batalha dos Mil Mártires",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Batalha dos Mil Mártires",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Lorde Infernal",
+   "para": "Batalha dos Mil Mártires",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Batalha dos Mil Mártires",
+   "para": "Zanta",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Pedra Negra",
+   "para": "Kerdal",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Amuleto de Ferro de Cavam",
+   "para": "Kerdal",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Cavam",
+   "para": "Amuleto de Ferro de Cavam",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Crizagom",
+   "para": "Ordem de Crizagom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Bankdi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ordem de Crizagom",
+   "para": "Lorde Infernal",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Lorde Infernal",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Seita",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Kerdal",
+   "para": "Grande Sábio",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Cavam",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

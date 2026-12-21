@@ -1,0 +1,730 @@
+{
+ "livro": "010",
+ "paginas": [
+  163,
+  180
+ ],
+ "entidades": [
+  {
+   "nome": "Domo de Arminus",
+   "tipo": "local",
+   "aliases": [
+    "Domus de Arminus",
+    "Domo"
+   ],
+   "resumo": "Estrutura negra e brilhante de origem e material desconhecidos, de 400 m de diâmetro e 200 m de altura, sem rachaduras nem juntas, no centro do oásis de Eudan, numa região de gelo. É rígida, fria e ondula ao toque. Cada Colégio de magia tem sua teoria; atrai magos e elfos sombrios a Telas.",
+   "campos": {
+    "Onde fica": "Oásis de Eudan, junto a Telas",
+    "Função": "Origem desconhecida; responsável pelo efeito do oásis, que se estende por cerca de 15 km",
+    "Perigos": "Interesse dos elfos sombrios, necromantes e Gregorii"
+   },
+   "paginas": [
+    164,
+    165,
+    171
+   ]
+  },
+  {
+   "nome": "Telas",
+   "tipo": "cidade",
+   "aliases": [
+    "Alcanor"
+   ],
+   "resumo": "Cidade de pedra no oásis de Eudan, desenterrada de uma antiga cidade soterrada por terra negra, chamada Alcanor. Fundada em 952 D.C. por Evan Turner, atrai magos de todo o mundo por causa do Domo. É independente, governada por representantes dos 6 Colégios de Magia, sem muros, e é palco da guerra velada entre sombrios e necromantes.",
+   "campos": {
+    "Governo": "Conselho de representantes dos 6 Colégios de Magia",
+    "População": "Pequena e multirracial, com ex-aventureiros, mercadores e estudiosos; centauros e bestiais são aceitos",
+    "Economia": "Comércio com os Sangar e Blur; estudos místicos",
+    "Clima": "27 °C; neve se desfaz por magia a 15 km",
+    "Perigos": "Guerras secretas noturnas contra Gregorii, vampiros e fantasmas",
+    "Rumores": "A cidade vem retomando as formas do passado: plantas, cores e cortinas copiam quadros antigos."
+   },
+   "paginas": [
+    166,
+    174,
+    175,
+    179,
+    180
+   ]
+  },
+  {
+   "nome": "Evan Turner",
+   "tipo": "personagem",
+   "aliases": [
+    "Evan"
+   ],
+   "resumo": "Explorador de Portis que fundou Telas em 952 D.C. Ficou entre os Sangar, restaurou a amizade após o conflito com Buno e tornou-se representante oficial de Portis e Calco.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Explorador; representante de Portis e Calco"
+   },
+   "paginas": [
+    164,
+    166
+   ]
+  },
+  {
+   "nome": "Buno Diardes",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Encarregado das explorações do sul que chegou a Eudan, tratou os Sangar como inferiores e foi decapitado após a derrota.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Encarregado das explorações do sul"
+   },
+   "paginas": [
+    165,
+    166
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino que enviou Evan Turner em missão de exploração; junto com Calco colonizou a região de Telas.",
+   "paginas": [
+    164,
+    166
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino que, com Portis, enviou exploradores e magos a Telas.",
+   "paginas": [
+    165,
+    166
+   ]
+  },
+  {
+   "nome": "A Beleza Azul",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Grande nau de Evan Turner, danificada numa tempestade e depois encontrada encalhada, com a tripulação morta e marcas de garras e flechas.",
+   "campos": {
+    "Tipo": "Nau"
+   },
+   "paginas": [
+    164,
+    165
+   ]
+  },
+  {
+   "nome": "Azuis",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Povo que guiou os exploradores pelo deserto gelado e passa de tempos em tempos pelo oásis de Eudan.",
+   "campos": {
+    "Onde vive": "Deserto gelado"
+   },
+   "paginas": [
+    164,
+    165
+   ]
+  },
+  {
+   "nome": "Oásis de Eudan",
+   "tipo": "regiao",
+   "aliases": [
+    "Eudan",
+    "Floresta de Eudan",
+    "Região de Eudan"
+   ],
+   "resumo": "Oásis de floresta exuberante no deserto de gelo, estendendo-se por 15 km do Domo de Arminus; clima agradável, rios pouco navegáveis, árvores de mais de 50 m. Lar dos Sangar. Não tem feras realmente perigosas: gorilas, onças, ursos e lobos são as maiores.",
+   "campos": {
+    "Clima": "Agradável, com chuvas fortes nos últimos meses do ano",
+    "Terreno": "Floresta com rios, em meio ao deserto gelado",
+    "Habitantes": [
+     "Sangar"
+    ],
+    "Perigos": "Gorilas, onças, ursos e lobos"
+   },
+   "paginas": [
+    165,
+    167
+   ]
+  },
+  {
+   "nome": "Trisque",
+   "tipo": "cidade",
+   "aliases": [
+    "aldeia de Trisque"
+   ],
+   "resumo": "Aldeia pesqueira e ancoradouro de quem segue para Telas, antigo posto avançado hoje entreposto comercial, habitada por Sangaris. Há 16 dias de viagem dali a Telas. Tem Estaleiro Ceedor, Hospedaria de Falim, Posto Central, Casa Comunal (taberna) e a Pira, altar da Grande Mãe.",
+   "campos": {
+    "Conhecida por": "Pesca, barcos e expedições ao Domo",
+    "Reino": "Região de Eudan"
+   },
+   "paginas": [
+    168,
+    177,
+    178
+   ]
+  },
+  {
+   "nome": "Sangar",
+   "tipo": "povo",
+   "aliases": [
+    "Sangari",
+    "Sangaris",
+    "Sangares",
+    "Povo da Floresta de Eudan"
+   ],
+   "resumo": "Povo místico do oásis de Eudan, descendente de dissidentes de Basttar que fugiram dos elfos sombrios na Grande Caminhada. Vivem em tribos de 20 a 30 pessoas, caçam búfalos, são guias e mão de obra de Telas, crêem no grande espírito e na grande mãe e comerciam com Telas e Blur.",
+   "campos": {
+    "Raça": "Humano",
+    "Onde vive": "Oásis de Eudan, floresta Obriana",
+    "Costumes": "Conselho tribal; tatuagem facial aos 15 anos; ritual de caça de inverno",
+    "Língua": "Falam e escrevem várias línguas de Tagmar; escrita simbólica rudimentar",
+    "Aparência": "Cabelos negros, pele e olhos claros"
+   },
+   "paginas": [
+    165,
+    167,
+    169,
+    170
+   ]
+  },
+  {
+   "nome": "Acadae",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Uma das quatro principais tribos Sangar.",
+   "campos": {
+    "Raça": "Humano"
+   },
+   "paginas": [
+    167
+   ]
+  },
+  {
+   "nome": "Umeria",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Uma das quatro principais tribos Sangar.",
+   "campos": {
+    "Raça": "Humano"
+   },
+   "paginas": [
+    167
+   ]
+  },
+  {
+   "nome": "Ansiria",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Uma das quatro principais tribos Sangar.",
+   "campos": {
+    "Raça": "Humano"
+   },
+   "paginas": [
+    167
+   ]
+  },
+  {
+   "nome": "Amoriania",
+   "tipo": "povo",
+   "aliases": [],
+   "resumo": "Uma das quatro principais tribos Sangar.",
+   "campos": {
+    "Raça": "Humano"
+   },
+   "paginas": [
+    167
+   ]
+  },
+  {
+   "nome": "Olgari",
+   "tipo": "organizacao",
+   "aliases": [
+    "Olgaris"
+   ],
+   "resumo": "Homens sagrados Sangar com poderes concedidos pelos deuses, guardiões da roda da cura. Muitos veem guias espirituais e iniciam o guerreiro no caminho sagrado dos quatro elementos.",
+   "campos": {
+    "Sede": "Praça central das vilas Sangar",
+    "Objetivo": "Mediar forças divinas e naturais"
+   },
+   "paginas": [
+    169,
+    170
+   ]
+  },
+  {
+   "nome": "Grande Espírito",
+   "tipo": "divindade",
+   "aliases": [
+    "grande espírito"
+   ],
+   "resumo": "Força vital que une todos os seres vivos e comanda o destino, cultuada pelos Sangar com a grande mãe. Para eles o mundo tem um fim já determinado.",
+   "paginas": [
+    167
+   ]
+  },
+  {
+   "nome": "Conselho Tribal Sangar",
+   "tipo": "organizacao",
+   "aliases": [
+    "conselho dos mais velhos",
+    "Conselho tribal"
+   ],
+   "resumo": "Conselho dos chefes das famílias Sangar, onde todo homem adulto pode opinar. Antes de cada reunião os anciões usam a erva sagrada para guiarem-se pelo grande espírito.",
+   "paginas": [
+    167,
+    169
+   ]
+  },
+  {
+   "nome": "Rituais Sangar",
+   "tipo": "conceito",
+   "aliases": [
+    "Ritual do Nascimento",
+    "Ritual da Maior Idade",
+    "Ritual das Caças de Inverno",
+    "Ritual dos Espíritos",
+    "Ritual dos Mortos"
+   ],
+   "resumo": "Nascimento (festa com alimentos compartilhados); Maior Idade (aos quinze anos, tatuagem facial); Caças de Inverno (nos últimos três meses do ano, caça aos búfalos nas regiões geladas); Espíritos (últimos dias do ano, dois dias de festa aos mortos com ervas sagradas); Mortos (corpo dissolvido em jarro com solução de seivas e devolvido à terra).",
+   "paginas": [
+    169
+   ]
+  },
+  {
+   "nome": "Guias Espirituais Sangar",
+   "tipo": "conceito",
+   "aliases": [
+    "roda da cura",
+    "disco da vida"
+   ],
+   "resumo": "Quatro animais guiam o destino: águia (visão; guia do conselho), lobo (astúcia e paciência; rastreadores e caçadores), serpente (sabedoria e longevidade; homens sagrados) e búfalo (força e vitalidade). O guerreiro escolhe um dos elementos terra, fogo, água ou ar e usa amuletos do guia.",
+   "paginas": [
+    170
+   ]
+  },
+  {
+   "nome": "Ontuen",
+   "tipo": "conceito",
+   "aliases": [
+    "Ontuen (moradias altas)"
+   ],
+   "resumo": "Casas Sangar em casulo vegetal cultivado por dez anos sobre um tronco de 6 m, para até seis pessoas, em anéis de 20 a 30 em torno de uma praça com quatro totens dos guias espirituais.",
+   "paginas": [
+    177
+   ]
+  },
+  {
+   "nome": "Erva de Obacco",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Planta comum usada como fumo pelos Sangar em cerimônias de batalha para purificar a alma do guerreiro.",
+   "campos": {
+    "Tipo": "Planta"
+   },
+   "paginas": [
+    166
+   ]
+  },
+  {
+   "nome": "Folha doce",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Planta queimada em incenso nas orações Sangar e usada em pasta curativa.",
+   "campos": {
+    "Tipo": "Planta"
+   },
+   "paginas": [
+    166
+   ]
+  },
+  {
+   "nome": "Alvia da neve",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Planta prateada da fronteira do oásis com o gelo cuja resina é consumida nos rituais de caça de inverno.",
+   "campos": {
+    "Tipo": "Planta"
+   },
+   "paginas": [
+    166
+   ]
+  },
+  {
+   "nome": "Ceedor",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Árvore de mais de 4 m usada para lanças de guerra e navios.",
+   "campos": {
+    "Tipo": "Árvore"
+   },
+   "paginas": [
+    166,
+    178
+   ]
+  },
+  {
+   "nome": "A Grande Caminhada",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Exílio dos dissidentes de Basttar, fugindo dos sombrios, das planícies geladas até Eudan, ainda no Segundo Ciclo.",
+   "campos": {
+    "Quando": "Segundo Ciclo"
+   },
+   "paginas": [
+    167
+   ]
+  },
+  {
+   "nome": "Fundação de Telas",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Fundação da colônia por Evan Turner em 952 D.C. sobre a cidade soterrada de Alcanor.",
+   "campos": {
+    "Quando": "952 D.C."
+   },
+   "paginas": [
+    164,
+    166
+   ]
+  },
+  {
+   "nome": "Conflito de Eudan",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Confronto entre os Sangar e as tropas de Buno Diardes após abusos e ataque a jovens; os Sangar venceram e a paz foi restabelecida com Evan.",
+   "paginas": [
+    165,
+    166
+   ]
+  },
+  {
+   "nome": "Cadeia Ergoniana",
+   "tipo": "regiao",
+   "aliases": [
+    "Ergonianas"
+   ],
+   "resumo": "Cadeia cuja travessia a partir dos Mangues é a rota mais difícil até Telas, infestada de orcos e elfos sombrios.",
+   "paginas": [
+    168
+   ]
+  },
+  {
+   "nome": "Planícies Geladas de Enoar",
+   "tipo": "regiao",
+   "aliases": [
+    "Planícies Gélidas de Enoar"
+   ],
+   "resumo": "Planícies de gelo na estrada de Trisque a Telas, perigosas no inverno sem guia. Veem-se mamutes, tigres e ursos brancos, bisões albinos, alces e lobos; Gigantes do Gelo usam as trilhas.",
+   "campos": {
+    "Perigos": "Nevascas, Gigantes do Gelo"
+   },
+   "paginas": [
+    178
+   ]
+  },
+  {
+   "nome": "Floresta Gélida de Gingord",
+   "tipo": "regiao",
+   "aliases": [
+    "Gingord"
+   ],
+   "resumo": "Floresta de árvores congeladas o ano todo, com sussurros e criaturas albinas mágicas, possivelmente fadas das neves de Maira. Lenda diz que o alquimista Gingord transmutou as árvores em gelo.",
+   "campos": {
+    "Perigos": "Criaturas albinas, sussurros"
+   },
+   "paginas": [
+    179
+   ]
+  },
+  {
+   "nome": "Torre Branca do Sul",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Ruína de antigo entreposto militar de Eudan numa colina congelada, ponto de referência da rota a Telas; viajantes evitam pernoitar por causa de vultos.",
+   "campos": {
+    "Onde fica": "Floresta Gélida de Gingord"
+   },
+   "paginas": [
+    179
+   ]
+  },
+  {
+   "nome": "Lago Eudan",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Maior lago da região, de onde nascem os rios Iniaji (abastece Telas) e Calbuem (vai ao lago Uniur, cercado pela floresta de Olbar).",
+   "paginas": [
+    179
+   ]
+  },
+  {
+   "nome": "Floresta Obriana",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Lar das grandes tribos Sangar, sagrada e proibida a estrangeiros; cobre mais de 40% do oásis.",
+   "paginas": [
+    179
+   ]
+  },
+  {
+   "nome": "Mundo das Sombras",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Realidade paralela projetada em Telas à noite onde necromantes combatem Gregorii, vampiros e demônios sem que os moradores percebam.",
+   "paginas": [
+    180
+   ]
+  },
+  {
+   "nome": "Gregorii",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Magos seguidores de Gregorius, interessados nos frutos da pesquisa de Telas; confundidos com os necromantes por muitos.",
+   "paginas": [
+    172,
+    180
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Domo de Arminus",
+   "para": "Oásis de Eudan",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Telas",
+   "para": "Oásis de Eudan",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Telas",
+   "para": "Domo de Arminus",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Evan Turner",
+   "para": "Telas",
+   "tipo": "criou"
+  },
+  {
+   "de": "Evan Turner",
+   "para": "Portis",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Evan Turner",
+   "para": "Sangar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Evan Turner",
+   "para": "A Beleza Azul",
+   "tipo": "usa"
+  },
+  {
+   "de": "Buno Diardes",
+   "para": "Sangar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Buno Diardes",
+   "para": "Calco",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Conflito de Eudan",
+   "para": "Oásis de Eudan",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Fundação de Telas",
+   "para": "Telas",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Azuis",
+   "para": "Sangar",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Sangar",
+   "para": "Oásis de Eudan",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sangar",
+   "para": "Floresta Obriana",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sangar",
+   "para": "Basttar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Sangar",
+   "para": "Elfo Sombrio",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Sangar",
+   "para": "Telas",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Sangar",
+   "para": "Blur",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Sangar",
+   "para": "Grande Espírito",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sangar",
+   "para": "Ganis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sangar",
+   "para": "Olgari",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Sangar",
+   "para": "Conselho Tribal Sangar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Acadae",
+   "para": "Sangar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Umeria",
+   "para": "Sangar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ansiria",
+   "para": "Sangar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Amoriania",
+   "para": "Sangar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "A Grande Caminhada",
+   "para": "Sangar",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Olgari",
+   "para": "Guias Espirituais Sangar",
+   "tipo": "usa"
+  },
+  {
+   "de": "Rituais Sangar",
+   "para": "Sangar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ontuen",
+   "para": "Sangar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Erva de Obacco",
+   "para": "Sangar",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Folha doce",
+   "para": "Sangar",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Alvia da neve",
+   "para": "Oásis de Eudan",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Trisque",
+   "para": "Oásis de Eudan",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Trisque",
+   "para": "Telas",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Sangar",
+   "para": "Trisque",
+   "tipo": "habita"
+  },
+  {
+   "de": "Planícies Geladas de Enoar",
+   "para": "Trisque",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Floresta Gélida de Gingord",
+   "para": "Planícies Geladas de Enoar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Torre Branca do Sul",
+   "para": "Floresta Gélida de Gingord",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lago Eudan",
+   "para": "Oásis de Eudan",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta Obriana",
+   "para": "Oásis de Eudan",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cadeia Ergoniana",
+   "para": "Mangues",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Napóis",
+   "para": "Telas",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Fortaleza de Tar-Neldor",
+   "para": "Telas",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Telas",
+   "para": "Mundo das Sombras",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Gregorii",
+   "para": "Gregorius",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Colégio Necromante",
+   "para": "Gregorii",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Telas",
+   "tipo": "inimigo_de"
+  }
+ ]
+}

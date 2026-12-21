@@ -1,0 +1,1127 @@
+{
+ "livro": "046",
+ "paginas": [
+  37,
+  43
+ ],
+ "entidades": [
+  {
+   "nome": "Região dos Reinos",
+   "tipo": "regiao",
+   "aliases": [
+    "Os Reinos",
+    "Mundo Conhecido",
+    "Região d'Os Reinos"
+   ],
+   "resumo": "Continente a leste de Tagmar, batizado por seus habitantes de Mundo Conhecido, cuja divisão política abrange Abadom, Acordo, Âmiem, Azanti, Calco, as Cidades-Estados, Conti, Dantsem, Dartel, Eredra, Filanti, Levânia, Ludgrim, Luna, Marana, Plana, Portis, Porto Livre e Verrogar, além de povoados e nações menores de elfos, anões e pequeninos. Vive relativa paz após a Unificação, mas sob tensão crescente de guerras e do ressurgimento da Seita.",
+   "campos": {
+    "Clima": "Variado; influenciado por deuses e magia",
+    "Perigos": "Guerra entre Verrogar e Dantsem, peste em Luna, Seita, monstros em Abadom",
+    "Habitantes": [
+     "Humanos",
+     "Elfos",
+     "Anões",
+     "Pequeninos"
+    ]
+   },
+   "paginas": [
+    37,
+    39
+   ]
+  },
+  {
+   "nome": "Região das Terras Selvagens",
+   "tipo": "regiao",
+   "aliases": [
+    "Terras Selvagens"
+   ],
+   "resumo": "Região ao sul de Tagmar, vizinha da Região dos Reinos. Aparece neste livro como origem de bárbaros e monstros a serviço dos bankdis e como local onde os deuses têm nomes e animais sagrados próprios.",
+   "campos": {
+    "Onde fica": "Sul de Tagmar",
+    "Habitantes": [
+     "Sekbets",
+     "Gouras",
+     "Napóis"
+    ]
+   },
+   "paginas": [
+    37,
+    59
+   ]
+  },
+  {
+   "nome": "Região do Império",
+   "tipo": "regiao",
+   "aliases": [
+    "O Império",
+    "Império"
+   ],
+   "resumo": "Região a oeste e sudoeste de Tagmar, pouco conhecida dos Reinos, onde os deuses recebem nomes próprios (Aktur, Bursi, Tauram, Sarina, Bismaral, Trina) e cujas nações adoram Tanis. Sobre ela circulam relatos de uma grande guerra e da queda do Império Híctio.",
+   "campos": {
+    "Onde fica": "Oeste e sudoeste de Tagmar",
+    "Habitantes": [
+     "Dictíneos",
+     "Birsos",
+     "Anões Crinsom"
+    ]
+   },
+   "paginas": [
+    37,
+    60
+   ]
+  },
+  {
+   "nome": "Região das Ilhas Independentes",
+   "tipo": "regiao",
+   "aliases": [
+    "Ilhas Independentes"
+   ],
+   "resumo": "Região no mar ao norte da Região dos Reinos, ligada ao continente apenas por embarcações que param em Novo Porto. Diz-se que há pequeninos com traços culturais levemente diferentes.",
+   "campos": {
+    "Onde fica": "Mar ao norte da Região dos Reinos"
+   },
+   "paginas": [
+    37,
+    41
+   ]
+  },
+  {
+   "nome": "Abadom",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Abadom"
+   ],
+   "resumo": "Antigo e rico reino ancestral de monarquia hereditária, aliado histórico dos levas e amistoso com os moldas. Há algumas décadas, suas cidades foram abandonadas depois que em 1420 D.C. dragões do gelo, dragonianos e depois dragões do fogo o invadiram. Hoje a maioria dos humanos vive como nômades nas margens do Lago Denégrio, entre os rios Mam e Baloc.",
+   "campos": {
+    "Governo": "Monarquia (extinta na prática)",
+    "Governante": "Sem governo; anciãos fazem papel de juízes e prefeitos nos vilarejos",
+    "Raças": [
+     "Humanos",
+     "Anões imigrantes"
+    ],
+    "Perigos": "Dragões do gelo, dragões do fogo, dragonianos e inúmeros monstros",
+    "Economia": "Nômade; Plana evita atravessar suas terras"
+   },
+   "paginas": [
+    22,
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Acordo",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Acordo"
+   ],
+   "resumo": "Pequeno reino nas cordilheiras vizinhas ao Pico de Prussel, a oeste de Plana, e maior fonte de minério de toda a região. Tem administração mista entre humanos e anões, é protegido por trilhas secretas pelas montanhas e exporta pelo porto e pelas rotas para Plana.",
+   "campos": {
+    "Capital": "Porto Áureo",
+    "Governo": "Administração mista humano-anã",
+    "Raças": [
+     "Humanos",
+     "Anões"
+    ],
+    "Religião": [
+     "Maira Mon",
+     "Ganis",
+     "Quiris",
+     "Liris",
+     "Cambu"
+    ],
+    "Economia": "Mineração e comércio de minério",
+    "Terreno": "Cordilheira de Sotopor, litoral"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Âmiem",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Âmiem"
+   ],
+   "resumo": "Reino élfico no coração da Região dos Reinos, místico, onde viajantes relatam águias gigantes e sátiros. Sua sociedade valoriza o saber leigo; há poucos sacerdotes e muitos magos. Os elfos são festivos e desconfiados de estrangeiros, exceto de Ludgrim, e há conflitos internos contra a escola Elemental de magia.",
+   "campos": {
+    "Governo": "Elfos, com Alto Conselho Elfo",
+    "Raças": [
+     "Elfos",
+     "Elfos dourados"
+    ],
+    "Clima": "Nuvens baixas",
+    "Perigos": "Conflitos internos com a escola Elemental",
+    "Economia": "Boas relações comerciais com Ludgrim",
+    "Religião": "Palier"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Azanti",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Azanti"
+   ],
+   "resumo": "Reino de humanos altos, de pele branca, cabelos loiros ou ruivos e olhos claros, fundado por Aza ao norte de Filanti com ideais de pureza étnica. O povo é trabalhador e bom comerciante; a Mesa de Prata, ordem de cavaleiros mercenários, abusa de autoridade. O Duque Lenor mantém boas relações com Filanti e Calco, mas tem Portis como inimigo.",
+   "campos": {
+    "Governo": "Ducado",
+    "Governante": "Duque Lenor, o diplomata",
+    "Raças": [
+     "Humanos"
+    ],
+    "Religião": "Crisagom",
+    "Perigos": "Incursões guerreiras contra Portis, que costumam terminar em tragédia"
+   },
+   "paginas": [
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Calco"
+   ],
+   "resumo": "País mais próspero dos Reinos e modelo de desenvolvimento dos reinos do norte desde a Unificação, berço de atividades culturais, acadêmicas e de pesquisa. Patrocina expedições de exploração e mapeamento. Sua economia se baseia na venda de conhecimento, mapas e fórmulas mágicas, e não tem exército organizado, só milícia. O rei Hemilannor se submete anualmente a verificação mágica de intenções.",
+   "campos": {
+    "Capital": "Saravossa",
+    "Governo": "Monarquia",
+    "Governante": "Rei Hemilannor",
+    "Raças": [
+     "Humanos"
+    ],
+    "Religião": [
+     "Selimom",
+     "Palier"
+    ],
+    "Economia": "Venda de conhecimento, mapas, fórmulas mágicas",
+    "Perigos": "Livros de magia do Segundo Ciclo guardados na Biblioteca Central de Saravossa"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Cidades-Estados",
+   "tipo": "reino",
+   "aliases": [
+    "Cidades-Estado",
+    "Cidades Estado"
+   ],
+   "resumo": "Região árida ao norte de Azanti, com Conti a oeste e Portis a leste, dominada pelas cidades-estado de Pino, Quizes, Estepe, Novo Porto, Ender e Torbel. Hostis entre si, só se aliam para defesa; têm grandes exércitos, frota entre as melhores, manufaturas desenvolvidas e política interna próxima do absolutismo.",
+   "campos": {
+    "Governo": "Cidades-estado absolutistas, sem federação",
+    "Raças": [
+     "Humanos predominantes",
+     "Todas as raças nas cidades costeiras"
+    ],
+    "Terreno": "Quase árido",
+    "Economia": "Manufaturas, frota de guerra e de exploração"
+   },
+   "paginas": [
+    41,
+    42
+   ]
+  },
+  {
+   "nome": "Conti",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Conti"
+   ],
+   "resumo": "País em crescimento de população mediana, humana, com capital em Muli. Basicamente pesqueiro, exporta o espermacete de cachalotes e tem comércio vasto com Calco. Dividido por Melgundi e pelas Montanhas de Virena em norte e sul, com culturas distintas que se unem na devoção a Ganis. O rei Arrab III é fraco, mas estável.",
+   "campos": {
+    "Capital": "Muli",
+    "Governo": "Monarquia",
+    "Governante": "Arrab III",
+    "Raças": [
+     "Humanos"
+    ],
+    "Religião": "Ganis",
+    "Economia": "Pesca e espermacete",
+    "Perigos": "Choques com piratas de Porto Livre"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Dantsem",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Dantsem"
+   ],
+   "resumo": "Reino em miséria e guerra, que perdeu parte do território para Verrogar. Recruta adolescentes, captura monstros e os transforma em soldados, ensina magia a qualquer um e atrai mercenários. Prepara contraofensiva com apoio dos elfos de Âmiem, enquanto seu povo reza a Mon e extrai cobre das minas.",
+   "campos": {
+    "Governo": "Monarquia em guerra",
+    "Raças": [
+     "Humanos",
+     "Pequeninos",
+     "Anões"
+    ],
+    "Religião": [
+     "Mon (Maira Mon)",
+     "Blator"
+    ],
+    "Economia": "Minas de cobre, pequenas lavouras",
+    "Perigos": "Guerra contra Verrogar, recrutamento forçado"
+   },
+   "paginas": [
+    42,
+    46
+   ]
+  },
+  {
+   "nome": "Dartel",
+   "tipo": "regiao",
+   "aliases": [
+    "Terra das Brumas",
+    "Brumas de Dartel"
+   ],
+   "resumo": "Território circular de mais de 100 km de diâmetro, envolto em névoa espessa, entre Verrogar, Levânia, Abadom e o Lago. É o último lar dos pequeninos que desejam abandonar o mundo dos homens e nunca foi visitado por humanos até a expedição de Calco; quem tenta entrar na névoa sai do outro lado do círculo. Ali vivem as ninfas.",
+   "campos": {
+    "Clima": "Névoa espessa",
+    "Terreno": "Circular, de mais de 100 km",
+    "Perigos": "Desorientação: sóis que mudam de lugar, passagem por outro lado do círculo",
+    "Habitantes": [
+     "Pequeninos",
+     "Ninfas"
+    ]
+   },
+   "paginas": [
+    22,
+    42,
+    43
+   ]
+  },
+  {
+   "nome": "Eredra",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Eredra"
+   ],
+   "resumo": "Um dos países mais ricos, produtor de mais da metade de todo o cereal da região graças à Bacia do rio Odem. Domina técnicas de manufatura e tem boa reserva mineral, de modo que é agrícola sem depender dos mais industrializados. Seus habitantes, pacíficos, mantêm boas relações com todos.",
+   "campos": {
+    "Governo": "Reino",
+    "Raças": [
+     "Humanos"
+    ],
+    "Religião": [
+     "Ganis",
+     "Sevides",
+     "Quiris",
+     "Liris"
+    ],
+    "Economia": "Produção de cereais",
+    "Terreno": "Bacia do rio Odem"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Porto Áureo",
+   "tipo": "cidade",
+   "resumo": "Capital de Acordo e porto de onde partem navios carregados de minério; influenciado pelo culto a Cambu.",
+   "campos": {
+    "Reino": "Acordo",
+    "Conhecida por": "Porto de exportação de minério"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Cordilheira de Sotopor",
+   "tipo": "regiao",
+   "aliases": [
+    "Sotopor"
+   ],
+   "resumo": "Cordilheira de Acordo cheia de minérios, ao sopé da qual está Minas Mon.",
+   "campos": {
+    "Terreno": "Montanhas ricas em minério"
+   },
+   "paginas": [
+    39,
+    47
+   ]
+  },
+  {
+   "nome": "Pico de Prussel",
+   "tipo": "regiao",
+   "resumo": "Montanha nas cordilheiras vizinhas de Acordo, a oeste de Plana.",
+   "campos": {
+    "Terreno": "Pico"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Crescente de Ganis",
+   "tipo": "regiao",
+   "resumo": "Área litorânea e ribeirinha de Acordo, entre o Rio Norte e o Rio Sul, onde vivem os humanos do reino em cidades e vilas.",
+   "campos": {
+    "Reino": "Acordo"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Rio Mam",
+   "tipo": "regiao",
+   "resumo": "Rio a oeste do Lago Denégrio, que delimita a região em que vivem os nômades de Abadom.",
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Rio Baloc",
+   "tipo": "regiao",
+   "resumo": "Rio que, junto com o Mam, delimita a região em que vivem os nômades de Abadom, às margens do Lago Denégrio.",
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Duque Lenor",
+   "tipo": "personagem",
+   "aliases": [
+    "Lenor de Azanti",
+    "o diplomata"
+   ],
+   "resumo": "Duque de Azanti, epíteto o diplomata, de grande influência sobre a população, que media a ingerência da Ordem de Crisagom nos assuntos do reino.",
+   "campos": {
+    "Cargo": "Duque de Azanti",
+    "Onde está": "Azanti"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Hemilannor",
+   "tipo": "personagem",
+   "resumo": "Rei de Calco, que anualmente se submete a ritual de verificação mágica de intenções, com Contatos Mentais e Detecções.",
+   "campos": {
+    "Cargo": "Rei de Calco",
+    "Onde está": "Saravossa"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Arrab III",
+   "tipo": "personagem",
+   "resumo": "Rei de Conti, politicamente fraco mas estável.",
+   "campos": {
+    "Cargo": "Rei de Conti",
+    "Onde está": "Muli"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Pino",
+   "tipo": "cidade",
+   "resumo": "Uma das seis cidades-estado ao norte de Azanti.",
+   "campos": {
+    "Reino": "Cidades-Estados"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Quizes",
+   "tipo": "cidade",
+   "resumo": "Uma das seis cidades-estado ao norte de Azanti.",
+   "campos": {
+    "Reino": "Cidades-Estados"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Estepe",
+   "tipo": "cidade",
+   "resumo": "Cidade-estado ao norte da qual parece haver exploração anã dos Montes Basilor.",
+   "campos": {
+    "Reino": "Cidades-Estados"
+   },
+   "paginas": [
+    41,
+    47
+   ]
+  },
+  {
+   "nome": "Novo Porto",
+   "tipo": "cidade",
+   "resumo": "Cidade-estado que é ponto de parada obrigatória das embarcações entre as Ilhas Independentes e o continente.",
+   "campos": {
+    "Reino": "Cidades-Estados",
+    "Conhecida por": "Contato com as Ilhas Independentes"
+   },
+   "paginas": [
+    41,
+    42
+   ]
+  },
+  {
+   "nome": "Ender",
+   "tipo": "cidade",
+   "resumo": "Uma das seis cidades-estado ao norte de Azanti.",
+   "campos": {
+    "Reino": "Cidades-Estados"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Torbel",
+   "tipo": "cidade",
+   "resumo": "Uma das seis cidades-estado ao norte de Azanti.",
+   "campos": {
+    "Reino": "Cidades-Estados"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Montanhas de Virena",
+   "tipo": "regiao",
+   "aliases": [
+    "Virena"
+   ],
+   "resumo": "Montanhas ao centro de Conti que, com Melgundi, separam as populações do norte e do sul; abrigam as Minas de Virena e a cidade de Virena.",
+   "campos": {
+    "Terreno": "Montanhas"
+   },
+   "paginas": [
+    42,
+    46
+   ]
+  },
+  {
+   "nome": "Rio Odem",
+   "tipo": "regiao",
+   "resumo": "Rio cuja bacia corta boa parte de Eredra e garante sua fertilidade.",
+   "campos": {
+    "Reino": "Eredra"
+   },
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Biblioteca Central de Saravossa",
+   "tipo": "local",
+   "resumo": "Biblioteca de Saravossa onde, segundo dizem, ficam trancados a sete chaves raros livros de magia do Segundo Ciclo, com encantos tão poderosos quanto o que se supõe ter criado o Campo Branco.",
+   "campos": {
+    "Onde fica": "Saravossa",
+    "Função": "Biblioteca e arquivo mágico",
+    "Perigos": "Livros de magia poderosa"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Escola Elemental",
+   "tipo": "conceito",
+   "resumo": "Escola de magia que os sacerdotes de Âmiem veem com crescente desconfiança, a ponto de planejarem levar ao Alto Conselho Elfo um projeto de lei para proibi-la no reino.",
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Alto Conselho Elfo",
+   "tipo": "organizacao",
+   "resumo": "Conselho dos elfos de Âmiem, ao qual alguns sacerdotes pretendem levar um projeto de proibição da escola Elemental.",
+   "campos": {
+    "Sede": "Âmiem"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Dragão do Gelo",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragões do gelo"
+   ],
+   "resumo": "Dragões que, em revoada em 1420 D.C., foram os primeiros a invadir Abadom com uma horda de dragonianos.",
+   "campos": {
+    "Categoria": "Dragões"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Dragão do Fogo",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragões do fogo"
+   ],
+   "resumo": "Dragões que se somaram à invasão de Abadom aproveitando a guerra para aumentar seus tesouros.",
+   "campos": {
+    "Categoria": "Dragões"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Dragoniano",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragonianos"
+   ],
+   "resumo": "Seres que formaram a horda que invadiu Abadom depois da revoada de dragões do gelo, causando destruição e pilhagem.",
+   "campos": {
+    "Categoria": "Dragonianos"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Invasão de Abadom",
+   "tipo": "evento",
+   "resumo": "Invasão do reino de Abadom por dragões do gelo e dragonianos, seguidos de dragões do fogo, que selou o fim de um dos reinos mais ricos. Suas cidades foram abandonadas às pressas.",
+   "campos": {
+    "Quando": "1420 D.C.",
+    "Onde": "Abadom",
+    "Consequências": "Humanos fugiram ou viraram nômades; reino infestado de monstros"
+   },
+   "paginas": [
+    38,
+    39
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Abadom",
+   "para": "Região dos Reinos",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Acordo",
+   "para": "Região dos Reinos",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Região dos Reinos",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Azanti",
+   "para": "Região dos Reinos",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Calco",
+   "para": "Região dos Reinos",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cidades-Estados",
+   "para": "Região dos Reinos",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Conti",
+   "para": "Região dos Reinos",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Região dos Reinos",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dartel",
+   "para": "Região dos Reinos",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Eredra",
+   "para": "Região dos Reinos",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Região dos Reinos",
+   "para": "Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Região das Terras Selvagens",
+   "para": "Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Região do Império",
+   "para": "Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Região das Ilhas Independentes",
+   "para": "Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Região das Terras Selvagens",
+   "para": "Região dos Reinos",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Região das Ilhas Independentes",
+   "para": "Região dos Reinos",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Abadom",
+   "para": "Lago Denégrio",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Abadom",
+   "para": "Levânia",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Abadom",
+   "para": "Moldânia",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Dragão do Gelo",
+   "para": "Abadom",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dragão do Fogo",
+   "para": "Abadom",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dragoniano",
+   "para": "Abadom",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dragão do Gelo",
+   "para": "Dragão",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dragão do Fogo",
+   "para": "Dragão",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Invasão de Abadom",
+   "para": "Abadom",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Dragão do Gelo",
+   "para": "Invasão de Abadom",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Dragão do Fogo",
+   "para": "Invasão de Abadom",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Dragoniano",
+   "para": "Invasão de Abadom",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Acordo",
+   "para": "Porto Áureo",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Porto Áureo",
+   "para": "Acordo",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Acordo",
+   "para": "Plana",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Acordo",
+   "para": "Plana",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Cordilheira de Sotopor",
+   "para": "Acordo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Pico de Prussel",
+   "para": "Acordo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Crescente de Ganis",
+   "para": "Acordo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Acordo",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Acordo",
+   "para": "Cambu",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Acordo",
+   "para": "Ganis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Verrogar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Ludgrim",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Eredra",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Levânia",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Ludgrim",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Ludgrim",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Dantsem",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Verrogar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Alto Conselho Elfo",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Alto Conselho Elfo",
+   "para": "Âmiem",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Elfo",
+   "para": "Âmiem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Âmiem",
+   "para": "Escola Elemental",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Floresta de Âmiem",
+   "para": "Âmiem",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Azanti",
+   "para": "Filanti",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Azanti",
+   "para": "Calco",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Azanti",
+   "para": "Portis",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Azanti",
+   "para": "Cidades-Estados",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Azanti",
+   "para": "Crisagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Azanti",
+   "para": "Mesa de Prata",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Duque Lenor",
+   "para": "Azanti",
+   "tipo": "governa"
+  },
+  {
+   "de": "Duque Lenor",
+   "para": "Ordem de Crisagom",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Hemilannor",
+   "para": "Calco",
+   "tipo": "governa"
+  },
+  {
+   "de": "Calco",
+   "para": "Saravossa",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Calco",
+   "para": "Plana",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Calco",
+   "para": "Plana",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Calco",
+   "para": "Conti",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Calco",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Calco",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Saravossa",
+   "para": "Calco",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Biblioteca Central de Saravossa",
+   "para": "Saravossa",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Calco",
+   "para": "Dartel",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Calco",
+   "para": "Vale do Frefo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Pino",
+   "para": "Cidades-Estados",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Quizes",
+   "para": "Cidades-Estados",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Estepe",
+   "para": "Cidades-Estados",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Novo Porto",
+   "para": "Cidades-Estados",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ender",
+   "para": "Cidades-Estados",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torbel",
+   "para": "Cidades-Estados",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cidades-Estados",
+   "para": "Conti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Cidades-Estados",
+   "para": "Portis",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Novo Porto",
+   "para": "Região das Ilhas Independentes",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Conti",
+   "para": "Muli",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Conti",
+   "para": "Calco",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Conti",
+   "para": "Filanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Conti",
+   "para": "Azanti",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Conti",
+   "para": "Cidades-Estados",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Conti",
+   "para": "Lago Denégrio",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Conti",
+   "para": "Ganis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Conti",
+   "para": "Porto Livre",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Arrab III",
+   "para": "Conti",
+   "tipo": "governa"
+  },
+  {
+   "de": "Montanhas de Virena",
+   "para": "Conti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Melgundi",
+   "para": "Conti",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Verrogar",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Dantsem",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Pequenino",
+   "para": "Dantsem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Dartel",
+   "para": "Verrogar",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Dartel",
+   "para": "Levânia",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Dartel",
+   "para": "Abadom",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Pequenino",
+   "para": "Dartel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Rio Odem",
+   "para": "Eredra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Eredra",
+   "para": "Ludgrim",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Eredra",
+   "para": "Verrogar",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

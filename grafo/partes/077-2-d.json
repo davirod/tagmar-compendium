@@ -1,0 +1,582 @@
+{
+ "livro": "077",
+ "paginas": [
+  119,
+  127
+ ],
+ "entidades": [
+  {
+   "nome": "Ajustar Disparo",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Depois de errar um disparo de arco ou besta na rodada anterior, o combatente ajusta a mira e soma a FA da técnica nas colunas do disparo seguinte. Só vale se o disparo for no mesmo alvo da rodada passada.",
+   "campos": {
+    "Atributo": "Percepção",
+    "Duração": "Próximo ataque",
+    "Mecânica": "Bônus de FA",
+    "Restrição": "Só funciona se o disparo for no mesmo alvo da rodada passada."
+   },
+   "paginas": [
+    119
+   ]
+  },
+  {
+   "nome": "Ambidestria",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Permite dois ataques seguidos, um com cada mão, com armas dos grupos Leve ou Médio ou em Combate Desarmado. Cada ataque é rolado com uma das armas. Não funciona com armas de duas mãos nem do grupo pesado.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Bônus Especiais",
+    "Restrição": "Imperícia"
+   },
+   "paginas": [
+    119
+   ]
+  },
+  {
+   "nome": "Animosidade",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Aumenta a EH máxima do usuário na iminência de um combate, podendo passar do máximo normal; a EH excedente se perde ao fim do combate. Deve ser usada antes do combate ou, no máximo, na primeira rodada.",
+   "campos": {
+    "Duração": "1 combate",
+    "Mecânica": "Efeito de níveis",
+    "Restrição": "Limite de uso de uma vez por combate",
+    "Valores": "Nível 1: EH máxima +6. Nível 2: +8. Nível 4: +12. Nível 6: +16. Nível 8: +20. Nível 10: +24."
+   },
+   "paginas": [
+    119
+   ]
+  },
+  {
+   "nome": "Aparar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica defensiva que usa a potência do próprio ataque para reduzir o dano: o jogador anuncia no início da rodada e rola no nível da arma; o dano obtido somado ao bônus do nível vira uma absorção temporária, a primeira energia reduzida até o início do próximo turno. Só contra corpo a corpo e com armas Médias ou Pesadas. Falha (verde) na rolagem a inutiliza na rodada.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Efeito de nível",
+    "Restrição": "Técnica de Defesa; não vale contra magias nem ataques de fogo, frio e outros que não sejam de corte, penetração ou esmagamento.",
+    "Valores": "Nível 1: absorção temporária = dano + 5. Nível 3: dano + 10. Nível 5: dano + 15 e reduz dano de armas arremessadas (machadinhas, dardos). Nível 7: dano + 20. Nível 9: dano + 25 e reduz dano de ataques à distância, como flechas."
+   },
+   "paginas": [
+    119,
+    120
+   ]
+  },
+  {
+   "nome": "Ataque Oportuno",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Dá bônus de colunas de ataque igual à FA (nível da técnica + Percepção) ao primeiro ataque, corpo a corpo ou à distância (não mágico), contra vítima numa situação vantajosa: surpreendida, caída, desequilibrada, correndo ou que tirou Falha (verde) no último ataque, entre outras a critério do Mestre. Se a vítima está indefesa ou em Surpresa Completa, o dano vai direto à EF.",
+   "campos": {
+    "Atributo": "Percepção",
+    "Duração": "1 ataque na rodada",
+    "Mecânica": "Bônus de FA"
+   },
+   "paginas": [
+    120
+   ]
+  },
+  {
+   "nome": "Atirar em Movimento",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Permite ataques à distância mesmo se movendo rapidamente; sem a técnica só se ataca andando ou cavalgando.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: ataque à frente ou lateral numa corrida de fundo. Nível 3: idem numa corrida curta. Nível 5: ataque em qualquer direção numa corrida de fundo. Nível 7: qualquer direção numa corrida curta. Nível 9: ataque para qualquer lado usando a velocidade de movimento total, sem penalidades."
+   },
+   "paginas": [
+    120
+   ]
+  },
+  {
+   "nome": "Atravessar o Oponente",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Quando o oponente direto está fora de combate, atordoado, caído, desequilibrado, incapacitado, sonolento ou tropeçou, o combatente pode se mover e atacar na mesma rodada um ou dois outros oponentes próximos. Precisa de VB suficiente e não pode trocar de arma.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: um oponente extra com 50% a menos de dano. Nível 2: um extra com 25% a menos. Nível 4: um extra sem redução. Nível 6: igual, mais um segundo extra com 50% a menos. Nível 8: segundo extra com 25% a menos. Nível 10: dois extras sem redução."
+   },
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "nome": "Brutalizar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Antes do ataque, o combatente converte colunas de ataque em dano, na proporção de 1 para 1, até o limite da FA da técnica.",
+   "campos": {
+    "Duração": "1 ataque",
+    "Mecânica": "Bônus Especial"
+   },
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "nome": "Carga",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Usa o impulso da corrida para um golpe violento capaz de desequilibrar ou derrubar. Exige correr ao menos 5 metros em linha reta até o alvo; soma a FA da Carga à coluna de ataque. Se acertar a EF ou der 100% ou mais na EH, a vítima faz Teste de Resistência (FA da técnica contra RF) ou cai. Alvos com mais de 2x até 4x o peso do atacante não caem, mas ficam desequilibrados; acima de 4x não são afetados nem testam, mas o atacante mantém o bônus de colunas. Derrubada ou desequilíbrio deixam a vítima vulnerável a Ataque Oportuno até seu próximo turno.",
+   "campos": {
+    "Atributo": "Físico",
+    "Duração": "1 ataque na rodada",
+    "Mecânica": "Bônus de FA",
+    "Teste de resistência": "FA da Técnica contra FD igual à Resistência Física do adversário",
+    "Restrição": "Não pode ser usada com projéteis"
+   },
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "nome": "Carga de Arremesso",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Usa o impulso da corrida para arremessar uma arma com mais alcance e eficiência: exige correr ao menos 5 metros e que a arma possa ser arremessada com uma mão. Soma a FA à coluna de ataque, e a arma ganha 50% a mais de alcance.",
+   "campos": {
+    "Atributo": "Força",
+    "Duração": "1 ataque na rodada",
+    "Mecânica": "Bônus de FA",
+    "Restrição": "Imperícia"
+   },
+   "paginas": [
+    121,
+    122
+   ]
+  },
+  {
+   "nome": "Carga Montada",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Aumenta a capacidade do cavaleiro de manejar a montaria e a eficiência do ataque. Exige percorrer ao menos 10 metros em corrida; o bônus de colunas é o nível da técnica mais o Físico da montaria, e o ataque pode derrubar o oponente e deixá-lo vulnerável a Ataque Oportuno (se causar dano na EF ou 100% ou mais na EH). Em Crítico amarelo ou melhor, o usuário pode trocar o efeito por um nocaute: a vítima fica paralisada por 2 rodadas e é arremessada a 4 m numa direção escolhida (ângulo de 45º), mas só contra criaturas com até 5 vezes o peso da montaria. A corrida não permite Ataque Oportuno contra o cavaleiro se ele terminar o movimento atacando.",
+   "campos": {
+    "Atributo": "Físico (da montaria)",
+    "Duração": "1 ataque na rodada",
+    "Mecânica": "Bônus de FA"
+   },
+   "paginas": [
+    122
+   ]
+  },
+  {
+   "nome": "Centaurizar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Melhora a sinergia entre cavaleiro e montaria, aumentando colunas de ataque, dano e EH da montaria; nos níveis altos o cavaleiro passa automaticamente em testes de Montar Animais e, no 10, a montaria fica imune a medo.",
+   "campos": {
+    "Duração": "1 combate",
+    "Mecânica": "Efeitos de nível",
+    "Restrição": "Limite de 1 uso por dia",
+    "Valores": "Nível 1: +1 coluna de ataque, +5 EH. Nível 2: +2 colunas, +1 dano, +10 EH. Nível 4: +3 colunas, +3 dano, +15 EH; passa em Montar Animais médio (laranja) ou menor para se manter na montaria. Nível 6: +4 colunas, +4 dano, +20 EH; passa até difícil (vermelho). Nível 8: +5 colunas, +5 dano, +25 EH; passa até muito difícil (azul). Nível 10: +6 colunas, +6 dano, +30 EH; passa até muito difícil e a montaria fica imune a medo."
+   },
+   "paginas": [
+    122
+   ]
+  },
+  {
+   "nome": "Combate com Arco",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Permite recarregar e disparar arco ou besta mesmo em corpo a corpo, o que normalmente não é possível.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Bônus Especial",
+    "Restrição": "Imperícia"
+   },
+   "paginas": [
+    123
+   ]
+  },
+  {
+   "nome": "Combate com Escudo",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Permite usar o escudo ativamente, para proteger melhor ou para um ataque extra. Ativa-se um modo no início da rodada; o modo de defesa pode ser desativado no próprio turno sem gastar a ação e é desativado automaticamente se o modo de ataque for ativado.",
+   "campos": {
+    "Atributo": "Força",
+    "Duração": "Uma rodada (ataque) ou um combate (defesa)",
+    "Mecânica": "Bônus especiais",
+    "Restrição": "Imperícia",
+    "Modo de defesa": "Reduz em 25% o dano de ataques corpo a corpo, projéteis, arremessos e alguns ataques mágicos indiretos, mas impõe penalidade de 2 na VB (somada às demais).",
+    "Modo de ataque": "O total somado às colunas L, M ou P é a FA da técnica; o dano soma-se à Força.",
+    "Valores": "Escudo pequeno: colunas L2 M1 P0; danos 25% = 3, 50% = 6, 75% = 9, 100% = 12; defende contra armas arremessáveis, projéteis e magias indiretas de alvo (como raio elétrico). Escudo grande: L1 M2 P0; mesmos danos e defesas. Escudo torre: L0 M1 P2 (leitura provável); danos 2, 4, 6, 8; defende também contra magias indiretas de área (como bola de fogo).",
+    "Nota": "A tabela de escudos saiu embaralhada (colunas L M P de cada escudo e dano 25% a 100%); os números por escudo são os mais prováveis. A absorção restante do escudo não afeta a técnica; o Mestre decide quando o escudo está inutilizado."
+   },
+   "paginas": [
+    123
+   ]
+  },
+  {
+   "nome": "Combate Montado",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica que dá ao cavaleiro EH extra enquanto luta sobre montaria treinada para combate; essa EH vale contra ataques ao cavaleiro e à montaria. Deve ser ativada durante o combate, preparando a montaria. Toda EH acima do máximo normal é perdida ao fim do combate.",
+   "campos": {
+    "Duração": "1 combate",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: 15 EH. Nível 2: 30. Nível 4: 60. Nível 6: 90. Nível 8: 120. Nível 10: 150."
+   },
+   "paginas": [
+    124
+   ]
+  },
+  {
+   "nome": "Combate Não Letal",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Permite subjugar um oponente sem matá-lo: ao dar o golpe que o derrotaria, em vez de ficar com EF negativa ou morrer, ele cai inconsciente com EF igual a zero. Cada nível amplia o valor negativo até o qual não se mata.",
+   "campos": {
+    "Duração": "1 combate",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: até -20 de EF. Nível 3: -25. Nível 5: -30. Nível 7: -35. Nível 9: -40."
+   },
+   "paginas": [
+    124
+   ]
+  },
+  {
+   "nome": "Concentração",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Permite ao místico manter evocações com tempo maior que instantâneo mesmo em situações adversas. Deve ser usada logo no início da evocação e dura todo o período dela.",
+   "campos": {
+    "Duração": "1 combate",
+    "Mecânica": "Efeito de Nível",
+    "Valores": "Nível 1: andar com toda a VB e/ou usar Habilidades e testes mentais e sensoriais. Nível 2: terminar evocação sob tremores ou solavancos. Nível 4: terminar a evocação mesmo usando Habilidades. Nível 6: corrida de fundo e/ou terminar a evocação mesmo após receber 100% ou mais na EH. Nível 8: corrida curta e/ou terminar mesmo se atingido na EF. Nível 10: terminar a evocação em qualquer situação, desde que consciente."
+   },
+   "paginas": [
+    124
+   ]
+  },
+  {
+   "nome": "Conduzir o Oponente",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Por desvios e golpes pesados ou ágeis, o combatente move o oponente de lugar, levando-o a posição desfavorável. O alvo evita passando num teste de RF contra FA igual ao nível do combatente na técnica.",
+   "campos": {
+    "Atributo": "Percepção",
+    "Duração": "Uma rodada",
+    "Mecânica": "Efeito de Nível",
+    "Teste de resistência": "FA da Técnica contra FD igual à Resistência Física do adversário",
+    "Valores": "Nível 1: até 1 m para frente ou para trás (exceto buracos ou precipícios). Nível 2: até 2 m para frente ou para trás. Nível 4: até 3 m em qualquer direção. Nível 6: até 4 m em qualquer direção. Nível 8: até 2 m para trás (inclusive para buracos ou precipícios) ou derrubar o oponente. Nível 10: até 4 m em qualquer direção (inclusive buracos ou precipícios) e derruba o oponente."
+   },
+   "paginas": [
+    125
+   ]
+  },
+  {
+   "nome": "Contra-ataque",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Impede o inimigo de golpear: o usuário precisa ter iniciativa superior e segura a ação até o ataque contra ele, quando ataca primeiro. Se seu dano superar o do adversário, o ataque contra ele não acontece; senão ambos os danos se aplicam normalmente, mas o seu vem primeiro. Só em corpo a corpo.",
+   "campos": {
+    "Duração": "1 ataque",
+    "Mecânica": "Bônus especiais",
+    "Restrição": "Imperícia"
+   },
+   "paginas": [
+    125
+   ]
+  },
+  {
+   "nome": "Dano Agravado",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Aumenta em 25% o dano de um ataque que cause pelo menos 50% de dano.",
+   "campos": {
+    "Duração": "Um ataque",
+    "Mecânica": "Bônus Especial",
+    "Restrição": "Imperícia"
+   },
+   "paginas": [
+    125
+   ]
+  },
+  {
+   "nome": "Defletir Ataque",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Aprimora Aparar: usa a força do adversário para se defender e redireciona o dano prevenido (o que Aparar absorve, ou seja, o dano inferior à absorção) para um alvo ao alcance, desde que também adjacente ao defensor.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Aprimoramento",
+    "Pré-requisito": "Aparar"
+   },
+   "paginas": [
+    126
+   ]
+  },
+  {
+   "nome": "Desequilibrar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Aprimora Dano Agravado: ao atacar com ele causando pelo menos 50% de dano, o oponente faz teste de RF contra a FA da técnica; se falhar, recebe penalidades iguais à FA em Habilidades de Agilidade e nas Colunas de Ataque do próximo ataque (na rodada, ou na seguinte se já atacou). Só corpo a corpo, com armas médias ou pesadas, e não afeta oponentes com mais que o triplo do peso do usuário.",
+   "campos": {
+    "Atributo": "Força",
+    "Duração": "Uma rodada",
+    "Mecânica": "Aprimoramento",
+    "Pré-requisito": "Dano Agravado",
+    "Teste de resistência": "RF do oponente contra FA da técnica"
+   },
+   "paginas": [
+    126
+   ]
+  },
+  {
+   "nome": "Desviar",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Técnica de defesa que usa o golpe do adversário a seu favor, desviando-o com a própria arma. Anuncia-se no início da rodada, só se pode fazer ações de movimento; ao ser atacado, rola-se um «ataque» na FA da técnica, e a porcentagem obtida subtrai a do ataque do oponente. Cinza (Crítico) desarma o adversário; um Crítico inimigo só é defendido por Crítico, e então não desarma.",
+   "campos": {
+    "Atributo": "Agilidade",
+    "Duração": "Uma rodada",
+    "Mecânica": "Rolamento de Dados",
+    "Restrição": "Técnica de Defesa"
+   },
+   "paginas": [
+    126
+   ]
+  },
+  {
+   "nome": "Direcionamento",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Aprimora Mira: anula penalidades que desviam a flecha (chuva, ventos, tremores, distância, alvos sob proteção), sem nunca dar colunas extras. O nível determina o total de penalidade que se pode reduzir.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Aprimoramento",
+    "Pré-requisito": "Mira",
+    "Restrição": "Só anula penalidades; nunca dá colunas a mais",
+    "Valores": "Nível 1: reduz em 1 uma penalidade. Nível 2: reduz 2. Nível 4: reduz 3. Nível 6: reduz 4. Nível 8: reduz 5. Nível 10: reduz 6."
+   },
+   "paginas": [
+    126,
+    127
+   ]
+  },
+  {
+   "nome": "Disparo Certeiro",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Quando o arqueiro acerta uma flecha na EH do oponente, ela se crava na roupa ou armadura e impõe penalidade conforme o nível; as penalidades acumulam, limitadas a -8 por oponente. Se acerta a EF, a flecha se crava no corpo e o alvo perde 1 EF por rodada até retirá-la.",
+   "campos": {
+    "Duração": "Uma rodada",
+    "Mecânica": "Efeito de Nível",
+    "Restrição": "Penalidades cumulativas, limitadas a -8 por oponente",
+    "Valores": "Nível 1: -1 nas colunas de ataque e em Habilidade ou técnica que requeira movimentação. Nível 2: -2. Nível 4: -3. Nível 6: -4. Nível 8: -5, e teste de Acrobacias (fácil) ou tropeça e cai largando o que segura. Nível 10: -6 e teste de Acrobacias (médio) idem."
+   },
+   "paginas": [
+    127
+   ]
+  },
+  {
+   "nome": "Disparo Rápido",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Após o primeiro disparo, permite um segundo disparo com uma única flecha, com 2 níveis a menos no resultado do rolamento.",
+   "campos": {
+    "Duração": "Um ataque",
+    "Mecânica": "Bônus Especial",
+    "Restrição": "Imperícia"
+   },
+   "paginas": [
+    127
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Ajustar Disparo",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ambidestria",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Animosidade",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Aparar",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Ataque Oportuno",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Atirar em Movimento",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Atirar em Movimento",
+   "para": "Correndo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Atravessar o Oponente",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Brutalizar",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Carga",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Carga",
+   "para": "Ataque Oportuno",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Carga de Arremesso",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Carga Montada",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Carga Montada",
+   "para": "Combate Montado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Carga Montada",
+   "para": "Ataque Oportuno",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Centaurizar",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Centaurizar",
+   "para": "Montar Animais",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Combate com Arco",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Combate com Escudo",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Combate Montado",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Combate Montado",
+   "para": "Combate Montado (regra)",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Combate Montado",
+   "para": "Energia Heroica",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Combate Não Letal",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Combate Não Letal",
+   "para": "Energia Física",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Concentração",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Conduzir o Oponente",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Contra-ataque",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Dano Agravado",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Defletir Ataque",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Defletir Ataque",
+   "para": "Aparar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Desequilibrar",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Desequilibrar",
+   "para": "Dano Agravado",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Desviar",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Direcionamento",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Direcionamento",
+   "para": "Mira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Disparo Certeiro",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Disparo Rápido",
+   "para": "Técnicas de Combate",
+   "tipo": "tipo_de"
+  }
+ ]
+}

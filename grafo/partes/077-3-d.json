@@ -1,0 +1,1231 @@
+{
+ "livro": "077",
+ "paginas": [
+  158,
+  185
+ ],
+ "entidades": [
+  {
+   "nome": "Armaduras, Elmos e Escudos ao Evocar Magias",
+   "tipo": "regra",
+   "resumo": "O uso de armadura, elmo e escudo pode impedir a evocação de magias, de acordo com a profissão.",
+   "campos": {
+    "Valores": {
+     "Mago": "qualquer armadura, elmo ou escudo impede evocar magias",
+     "Bardo": "pode usar armaduras de couro; elmos e escudos impedem evocar",
+     "Rastreador": "só até cota de malha parcial; elmos e escudos impedem; armaduras mais pesadas impedem",
+     "Sacerdote": "sem limitação, mas os votos da Ordem restringem os equipamentos de combate"
+    }
+   },
+   "paginas": [
+    165
+   ]
+  },
+  {
+   "nome": "Listas de Magia",
+   "tipo": "regra",
+   "resumo": "O Livro de Regras não traz as magias de cada místico; as Listas de Magia e as descrições estão no Livro de Magias, por profissão e especialização.",
+   "campos": {
+    "Valores": {
+     "Bardos": "Confrarias",
+     "Mago": "Colégios",
+     "Rastreadores": "Trilhas",
+     "Sacerdotes": "Ordens"
+    }
+   },
+   "paginas": [
+    166
+   ]
+  },
+  {
+   "nome": "Pontos para Adquirir Magias",
+   "tipo": "regra",
+   "resumo": "A cada Estágio o místico recebe pontos para comprar magias ou aumentar o nível das que possui: o dobro do atributo da profissão somado a 7, mais os pontos acumulados.",
+   "campos": {
+    "Como funciona": [
+     "Calcule 2 x atributo correlacionado + 7 e some os pontos acumulados do Estágio anterior.",
+     "Só se compram magias da lista básica da profissão; quem entrou em Colégio, Trilha, Confraria ou Ordem compra também da lista da organização.",
+     "As magias têm custos diferentes; pontos que sobrarem podem ser acumulados.",
+     "Anote a magia e o Nível na ficha e preencha a FA (Força do Ataque) = Nível + Aura.",
+     "O Nível de uma magia não pode ser maior que o Estágio."
+    ],
+    "Valores": {
+     "Sacerdote": "2 x Carisma + 7",
+     "Mago": "2 x Intelecto + 7",
+     "Rastreador": "2 x Percepção + 7",
+     "Bardo": "2 x Carisma + 7"
+    },
+    "Exemplo": "Rastreador com Percepção 3 ganha 13 pontos por Estágio (2 x 3 + 7)."
+   },
+   "paginas": [
+    166,
+    167,
+    194
+   ]
+  },
+  {
+   "nome": "Magias Básicas e Especializações",
+   "tipo": "regra",
+   "resumo": "Cada profissão mística tem sua lista básica de magias, totalmente diferente e independente das outras (uma profissão não usa a lista de outra). Além dela há as listas das especializações.",
+   "campos": {
+    "Valores": {
+     "Ordens": "ensinam segredos guardados pelos mestres da religião; nunca se começa em uma Ordem, privilégio de quem é famoso; na Ordem vivem também teólogos, Guerreiros dedicados ao deus, historiadores e sábios",
+     "Colégios": "criados por Magos poderosos que descobriram formas especializadas de manipular o mana; magias mais poderosas que as da lista básica; hierarquia rígida e lealdade; só se pode ser de um tipo de Colégio, pois suas técnicas são opostas; podem existir vários Colégios do mesmo ramo, independentes e em lugares diferentes",
+     "Confrarias": "associações onde Bardos trocam experiência, conhecimento e cultura; não chegam a ser instituições",
+     "Trilhas": "Rastreadores não formam associações: o Mentor transmite o conhecimento oralmente, de mestre para pupilo"
+    }
+   },
+   "paginas": [
+    167,
+    168
+   ]
+  },
+  {
+   "nome": "Ordem Sacerdotal",
+   "tipo": "organizacao",
+   "resumo": "Grupo seletos dos mais fiéis e capazes seguidores de um deus, dentro da igreja. Quem entra aprende segredos e uma lista de magias exclusiva, de custo menor que a da lista básica.",
+   "aliases": [
+    "Ordem"
+   ],
+   "campos": {
+    "Membros": "Sacerdotes",
+    "Objetivo": "aproximar o Sacerdote de sua fonte de poder"
+   },
+   "paginas": [
+    167,
+    193
+   ]
+  },
+  {
+   "nome": "Colégio de Magia",
+   "tipo": "organizacao",
+   "resumo": "Instituição criada por Magos poderosos para proteger segredos de técnicas especializadas de manipular o mana, com hierarquia rígida; seus membros usam magias mais poderosas que as da lista básica.",
+   "aliases": [
+    "Colégio"
+   ],
+   "campos": {
+    "Membros": "Magos"
+   },
+   "paginas": [
+    167
+   ]
+  },
+  {
+   "nome": "Confraria de Bardos",
+   "tipo": "organizacao",
+   "resumo": "Associação em que Bardos se reúnem para trocar experiência, conhecimento e cultura.",
+   "aliases": [
+    "Confraria"
+   ],
+   "campos": {
+    "Membros": "Bardos"
+   },
+   "paginas": [
+    168
+   ]
+  },
+  {
+   "nome": "Trilha de Rastreadores",
+   "tipo": "conceito",
+   "resumo": "Ramo de conhecimento do Rastreador, passado oralmente por um Mestre a um pupilo; não é uma instituição.",
+   "aliases": [
+    "Trilha"
+   ],
+   "campos": {
+    "Membros": "Rastreadores"
+   },
+   "paginas": [
+    168
+   ]
+  },
+  {
+   "nome": "Entrando para uma Ordem, Colégio, Confraria ou Trilha",
+   "tipo": "regra",
+   "resumo": "A admissão é um dos grandes momentos da história do personagem e deve ser trabalhada pelo Mestre em aventuras e sessões individuais.",
+   "campos": {
+    "Como funciona": [
+     "Ao alcançar o 5º Estágio o personagem adquire automaticamente o direito de entrar numa Ordem ou Colégio.",
+     "A admissão antes disso (inclusive como prêmio por boa interpretação), bem como suas condições e pré-requisitos, depende só do Mestre, que tem 4 Estágios para fazer o personagem interagir com a futura organização.",
+     "A organização só busca membros que se afinem com sua filosofia e mostrem potencial."
+    ]
+   },
+   "paginas": [
+    168
+   ]
+  },
+  {
+   "nome": "Ritual de Conformidade",
+   "tipo": "regra",
+   "resumo": "Ritual que envergar e selar a aura do místico para que possa usar os encantos de sua profissão; é o que diferencia quem tem aptidão mística de quem pode usá-la.",
+   "campos": {
+    "Como funciona": "Escolha pessoal e intransferível, que não pode ser imposta nem por meios mágicos. Cada tipo de energia tem sintonia diferente com o ambiente, por isso um místico não pode ser de duas profissões místicas (um Mago não pode ser também Bardo, Sacerdote ou Rastreador) nem de duas especializações (um Mago Elemental não pode ser também Ilusionista)."
+   },
+   "paginas": [
+    169
+   ]
+  },
+  {
+   "nome": "Azurius Lefar",
+   "tipo": "personagem",
+   "resumo": "Arquimago Elementalista citado em epígrafe do livro sobre o Ritual de Conformidade: \"O espírito que se abre para uma nova vertente jamais retrocede ao seu estado natural.\"",
+   "campos": {
+    "Profissão": "Mago (Arquimago Elementalista)"
+   },
+   "paginas": [
+    169
+   ]
+  },
+  {
+   "nome": "Anotando Magias na Ficha como Armas",
+   "tipo": "regra",
+   "resumo": "Opção facultativa de registrar as magias de ataque na seção de armas da ficha para conhecer o dano de forma rápida.",
+   "campos": {
+    "Como funciona": [
+     "Arma: nome da magia e Nível do Efeito usado.",
+     "Alcance: distância máxima do efeito.",
+     "L/M/P: o nível na magia somado à Aura (igual para qualquer defesa).",
+     "Dano (100/75/50/25%): % do dano máximo do efeito + Aura."
+    ],
+    "Exemplo": "Mago Aura 3, nível 4 em Raio Elétrico, efeitos 1, 2 e 4: alcances 5, 15 e 30 m; L/M/P = 7; dano Raio Elétrico 1 = 16+3/12+3/8+3/4+3, Raio Elétrico 2 = 20+3/15+3/10+3/5+3, Raio Elétrico 4 = 28+3/21+3/14+3/7+3."
+   },
+   "paginas": [
+    169
+   ]
+  },
+  {
+   "nome": "Raio Elétrico",
+   "tipo": "magia",
+   "resumo": "Magia de ataque (atuação indireta) usada como exemplo no livro; o dano máximo cresce com o Nível do Efeito.",
+   "campos": {
+    "Níveis": {
+     "Raio Elétrico 1": "dano máximo 16, alcance 5 m",
+     "Raio Elétrico 2": "dano máximo 20, alcance 15 m",
+     "Raio Elétrico 4": "dano máximo 28, alcance 30 m"
+    }
+   },
+   "paginas": [
+    161,
+    169
+   ]
+  },
+  {
+   "nome": "Bola de Fogo",
+   "tipo": "magia",
+   "resumo": "Magia de atuação indireta que cria uma bola de fogo arremessada sobre um oponente, queimando-o.",
+   "paginas": [
+    161
+   ]
+  },
+  {
+   "nome": "Relâmpago",
+   "tipo": "magia",
+   "resumo": "Magia de atuação indireta que atrai raios de tempestade sobre a vítima.",
+   "paginas": [
+    161
+   ]
+  },
+  {
+   "nome": "Transformação",
+   "tipo": "magia",
+   "resumo": "Magia de atuação direta que transforma a vítima em um animal; a vítima pode fazer Resistência à Magia.",
+   "paginas": [
+    160,
+    161
+   ]
+  },
+  {
+   "nome": "Amizade",
+   "tipo": "magia",
+   "resumo": "Magia discreta de Bardo usada para influenciar uma pessoa.",
+   "campos": {
+    "Profissões": "Bardo"
+   },
+   "paginas": [
+    164
+   ]
+  },
+  {
+   "nome": "Empatia",
+   "tipo": "magia",
+   "resumo": "Outra magia discreta de Bardo.",
+   "campos": {
+    "Profissões": "Bardo"
+   },
+   "paginas": [
+    164
+   ]
+  },
+  {
+   "nome": "Sagração",
+   "tipo": "magia",
+   "resumo": "Magia de Sacerdotes usada para fazer água abençoada.",
+   "campos": {
+    "Profissões": "Sacerdote"
+   },
+   "paginas": [
+    178
+   ]
+  },
+  {
+   "nome": "Sistema Monetário de Tagmar",
+   "tipo": "conceito",
+   "resumo": "Todo o dinheiro circulante é em moedas de três tipos: ouro, prata e cobre, de 2 a 3,5 cm de diâmetro e 1,5 a 3 mm de espessura. A principal moeda em circulação é a de prata, seguida pela de cobre.",
+   "aliases": [
+    "Moedas de Tagmar"
+   ],
+   "campos": {
+    "Valores": [
+     "1 Moeda de Ouro (m.o.) = 10 Moedas de Prata (m.p.) = 100 Moedas de Cobre (m.c.)"
+    ],
+    "Siglas": "m.o. ouro, m.p. prata, m.c. cobre"
+   },
+   "paginas": [
+    171
+   ]
+  },
+  {
+   "nome": "Posses Iniciais",
+   "tipo": "regra",
+   "resumo": "Posses iniciais são definidas no capítulo de combate (lista básica de itens). Alternativamente o jogador pode abrir mão de toda a lista básica, exceto a arma, e receber 20 m.p. para comprar o próprio equipamento.",
+   "campos": {
+    "Valores": "20 m.p. para a compra manual (sem os itens da lista básica, exceto a arma)."
+   },
+   "paginas": [
+    171
+   ]
+  },
+  {
+   "nome": "Compra de Equipamentos",
+   "tipo": "regra",
+   "resumo": "As únicas limitações para o personagem comprar itens são o dinheiro e a disponibilidade no local. Iniciantes podem comprar qualquer item da lista de armas e armaduras; não iniciantes podem ter restrições definidas pelo Mestre.",
+   "campos": {
+    "Como funciona": [
+     "O jogador não iniciante precisa estar, na \"História do Jogo\", num local de comércio (geralmente uma cidade).",
+     "Itens caros ou raros (cota de malha, couraças e algumas armas) normalmente só existem em grandes centros comerciais.",
+     "Descontar da ficha o dinheiro gasto.",
+     "Bestas e armas élficas são raras na região dos reinos: o Mestre define onde se compram. Em Âmiem e Lar armas élficas custam 1/4 do preço; em Acordo e Blur as bestas custam 1/4 do preço.",
+     "Reinos e povoados élficos e anões são xenófobos e nunca vendem estas armas a outra raça; mesmo a um semelhante, estrangeiro, é difícil comprar."
+    ]
+   },
+   "paginas": [
+    171,
+    172
+   ]
+  },
+  {
+   "nome": "Armaduras, Elmos e Escudos (preços)",
+   "tipo": "item",
+   "resumo": "Preços de armaduras, elmos e escudos.",
+   "aliases": [
+    "Armaduras, Elmos e Escudos"
+   ],
+   "campos": {
+    "Itens": {
+     "Couro leve": "2 m.p.",
+     "Couro rígido": "10 m.p.",
+     "Cota de malha parcial": "20 m.p.",
+     "Cota de malha completa": "60 m.p.",
+     "Couraça parcial": "15 m.o.",
+     "Couraça completa": "20 m.o.",
+     "Cota de malha para montaria": "80 m.p.",
+     "Cota de malha completa para montaria (elmo incluso)": "15 m.o.",
+     "Escudo pequeno": "2 m.p.",
+     "Escudo grande": "15 m.p.",
+     "Escudo de torre": "30 m.p.",
+     "Elmo aberto": "2 m.p.",
+     "Elmo fechado": "5 m.p."
+    }
+   },
+   "paginas": [
+    171
+   ]
+  },
+  {
+   "nome": "Armas (preços)",
+   "tipo": "item",
+   "resumo": "Lista de todas as armas e preços. Os preços marcados com (*) são de armas raras (bestas e armas élficas).",
+   "campos": {
+    "Itens": {
+     "Arco composto": "20 m.p.",
+     "Arco de guerra": "25 m.p.",
+     "Arco Longo Élfico": "12 m.o. (*)",
+     "Arco simples": "10 m.p.",
+     "Arpão": "60 m.p.",
+     "Axa de armas": "50 m.p.",
+     "Besta": "16 m.o. (*)",
+     "Besta Pesada": "32 m.o. (*)",
+     "Boleadeira": "4 m.p.",
+     "Bumerangue": "20 m.c.",
+     "Bumerangue de Corte": "12 m.p.",
+     "Cajado": "5 m.c.",
+     "Cimitarra": "50 m.p.",
+     "Clava": "15 m.c.",
+     "Espada": "40 m.p.",
+     "Espada de mão e meia": "60 m.p.",
+     "Faca": "2 m.p.",
+     "Flecha (10 unidades)": "10 m.c.",
+     "Funda": "12 m.c.",
+     "Gládio": "12 m.p.",
+     "Lança de cavalaria": "60 m.p.",
+     "Lança de guarda": "17 m.p.",
+     "Lança de justa": "35 m.p.",
+     "Lança leve": "8 m.p.",
+     "Lança pesada": "15 m.p.",
+     "Maça": "15 m.p.",
+     "Maça de armas": "30 m.p.",
+     "Machadinha": "6 m.p.",
+     "Machado": "10 m.p.",
+     "Machado crescente": "22 m.p.",
+     "Machado de batalha": "12 m.p.",
+     "Machado de guerra": "35 m.p.",
+     "Malho": "12 m.p.",
+     "Mangual": "30 m.p.",
+     "Mangual leve": "25 m.p.",
+     "Manopla": "2 m.p.",
+     "Marreta de guerra": "30 m.p.",
+     "Martelo de guerra": "11 m.p.",
+     "Montante": "80 m.p.",
+     "Porrete": "3 m.c.",
+     "Projétil de metal (funda)": "2 m.c.",
+     "Projétil de pedra (funda)": "-",
+     "Punhal": "5 m.p.",
+     "Rapieira": "60 m.p.",
+     "Rede": "80 m.p.",
+     "Sabre Élfico": "28 m.o. (*)",
+     "Tridente": "8 m.p."
+    }
+   },
+   "paginas": [
+    172
+   ]
+  },
+  {
+   "nome": "Âmiem",
+   "tipo": "reino",
+   "resumo": "Lugar de Tagmar onde as armas élficas são encontradas com mais facilidade e custam 1/4 do preço.",
+   "paginas": [
+    172
+   ]
+  },
+  {
+   "nome": "Lar",
+   "tipo": "reino",
+   "resumo": "Lugar de Tagmar onde as armas élficas são encontradas com mais facilidade e custam 1/4 do preço.",
+   "paginas": [
+    172
+   ]
+  },
+  {
+   "nome": "Acordo",
+   "tipo": "reino",
+   "resumo": "Lugar de Tagmar onde as bestas são encontradas com mais facilidade e custam 1/4 do preço.",
+   "paginas": [
+    172
+   ]
+  },
+  {
+   "nome": "Blur",
+   "tipo": "reino",
+   "resumo": "Lugar de Tagmar onde as bestas são encontradas com mais facilidade e custam 1/4 do preço.",
+   "paginas": [
+    172
+   ]
+  },
+  {
+   "nome": "Animais à Venda",
+   "tipo": "item",
+   "resumo": "Animais normalmente encontrados à venda. Animais místicos (unicórnios, pégasos, grifos etc.) nunca estão à venda. Animais treinados custam mais e são mais difíceis de achar; cavalos de guerra já vêm treinados para combate.",
+   "campos": {
+    "Itens": [
+     "Águia domesticada",
+     "Boi",
+     "Búfalo",
+     "Burro",
+     "Canários",
+     "Cabra/Bode",
+     "Cão comum",
+     "Cão de raça (Alão)",
+     "Cavalo comum",
+     "Cavalo de carga",
+     "Cavalo de guerra leve",
+     "Cavalo de guerra pesado",
+     "Cavalo treinado",
+     "Coelho",
+     "Corvo ou pombo treinado",
+     "Galinha",
+     "Ganso/Pato",
+     "Gato de raça",
+     "Gavião domesticado",
+     "Lebre",
+     "Mula",
+     "Ovelha/Carneiro",
+     "Pônei",
+     "Pônei de guerra leve",
+     "Porco",
+     "Vaca"
+    ],
+    "Valores": {
+     "Águia domesticada": "50 m.p.",
+     "Boi": "10 m.p.",
+     "Búfalo": "20 m.p.",
+     "Burro": "2 m.p.",
+     "Canários": "1 m.p.",
+     "Cabra/Bode": "5 m.p.",
+     "Cão comum": "10 m.p.",
+     "Cão de raça (Alão)": "50 m.p."
+    },
+    "Nota": "A coluna de preços tem 25 valores para 26 animais e chegou embaralhada; só os oito primeiros foram associados com segurança. Valores restantes na tabela (em ordem): 75 m.p., 20 m.o., 40 m.o., 10 m.o., 10 m.c., 2 m.p., 3 m.c., 1 m.p., 1 m.p., 30 m.p., 15 m.c., 10 m.p., 20 m.p., 40 m.p., 75 m.p., 10 m.p., 30 m.p. Os cavalos de carga e de guerra custam na faixa de m.o."
+   },
+   "paginas": [
+    173
+   ]
+  },
+  {
+   "nome": "Transportes",
+   "tipo": "item",
+   "resumo": "Transportes pequenos (carroças, canoas, bigas) são fáceis de comprar; barcos, carruagens, veleiros e galeras são difíceis de achar ou só sob encomenda.",
+   "campos": {
+    "Itens": [
+     "Barcaça escravista (45 pessoas + carga)",
+     "Barco a remo",
+     "Barco grande a remo",
+     "Canoa",
+     "Canoa de troncos",
+     "Canoa longa",
+     "Caravela",
+     "Carro de boi",
+     "Carroça",
+     "Carruagem (p/ 2 cavalos)",
+     "Carruagem pesada (p/ 4 cavalos)",
+     "Charrete rápida (p/ 2 cavalos)",
+     "Galera pequena",
+     "Trenó p/ 10 cachorros",
+     "Veleiro pequeno"
+    ],
+    "Valores": "Preços listados na tabela vão de 5 m.p. a 500 m.o. (por exemplo 400 m.o., 500 m.o., 100 m.o.).",
+    "Nota": "Capacidades e preços chegaram embaralhados e não puderam ser associados a cada transporte; só a barcaça escravista (45 pessoas + carga) tem capacidade associada com segurança."
+   },
+   "paginas": [
+    174
+   ]
+  },
+  {
+   "nome": "Residências",
+   "tipo": "item",
+   "resumo": "Moradias e construções à venda ou para construir. Comprar residência é complicado: grande parte é construída com permissão no terreno de outro; quem tem terra raramente vende, e terra sem dono é zona perigosa. Em locais civilizados só se obtém terra por doação do nobre local, rara e como recompensa a servidores de confiança. Quanto mais longe de centros comerciais, mais cara a construção; lembre-se do tempo de construção.",
+   "campos": {
+    "Valores": {
+     "Barraca de lona (1 pessoa)": "5 m.p.",
+     "Casa confortável (5 cômodos)": "50 m.o.",
+     "Casa de ofício (galpão, 1 cômodo extra)": "25 m.o.",
+     "Casa grande (10+ cômodos)": "100 m.o.",
+     "Casa simples (3 cômodos)": "12 m.o.",
+     "Castelo grande (1000 m² x 10 km²)": "100.000 m.o.",
+     "Castelo pequeno (500 m² x 4 km²)": "25.000 m.o.",
+     "Choupana (2 cômodos)": "40 m.p.",
+     "Farol": "1.000 m.o.",
+     "Fortaleza": "10.000 m.o.",
+     "Forte": "2.000 m.o.",
+     "Muralha (50 metros)": "50 m.o.",
+     "Tenda (4 pessoas)": "10 m.p.",
+     "Torreão": "5.000 m.o."
+    },
+    "Nota": "Preços associados pela ordem das colunas, com 14 nomes e 14 valores."
+   },
+   "paginas": [
+    174
+   ]
+  },
+  {
+   "nome": "Estalagens",
+   "tipo": "item",
+   "resumo": "Locais de pernoite ou aluguel por período curto.",
+   "campos": {
+    "Valores": {
+     "Aluguel de uma casa confortável": "10 m.p.",
+     "Aluguel de uma casa simples": "5 m.p.",
+     "Hospedagem barata (individual)": "3 m.c.",
+     "Hospedagem boa (banho e cama de casal)": "1 m.p.",
+     "Hospedagem coletiva (10 pessoas)": "1 m.c.",
+     "Hospedagem média (individual com banho)": "5 m.c.",
+     "Hospedagem nobre (cama de casal, banho e serviçal)": "5 m.p."
+    },
+    "Nota": "Preços associados pela ordem; o período do aluguel não está legível."
+   },
+   "paginas": [
+    175
+   ]
+  },
+  {
+   "nome": "Refeições",
+   "tipo": "item",
+   "resumo": "Alimentos normalmente à venda (os animais da tabela também podem ser consumidos e, conforme o tamanho, alimentam mais de uma pessoa).",
+   "campos": {
+    "Itens": [
+     "Água fresca",
+     "Banquete nobre para 5 pessoas",
+     "Banquete para 5 pessoas",
+     "Barril d'água (5 litros)",
+     "Cesta de frutas",
+     "Condimentos",
+     "Copo de vinho bom",
+     "Copo de vinho comum",
+     "Especiarias",
+     "Grãos (500 g)",
+     "Hortaliças e legumes",
+     "Insetos comestíveis preparados (150 g)",
+     "Odre de vinho bom (1 litro)",
+     "Odre de vinho comum (1 litro)",
+     "Ração para animais (saco médio 20 kg, 3 dias)",
+     "Ração semanal (carne seca e queijo)",
+     "Refeição barata",
+     "Refeição boa",
+     "Refeição cara",
+     "Refeição normal",
+     "Tonel de vinho comum (5 litros)",
+     "Ração para animais (saco grande 40 kg de feno, uma semana para um cavalo)"
+    ],
+    "Valores": {
+     "Água fresca": "1 m.c.",
+     "Banquete nobre para 5 pessoas": "60 m.p.",
+     "Banquete para 5 pessoas": "20 m.p.",
+     "Barril d'água (5 litros)": "5 m.c.",
+     "Cesta de frutas": "3 m.c.",
+     "Condimentos": "5 m.p.",
+     "Copo de vinho bom": "1 m.p.",
+     "Copo de vinho comum": "2 m.c."
+    },
+    "Nota": "22 nomes e 22 preços, mas a ordem das linhas finais é duvidosa; só os oito primeiros foram associados. Demais preços na ordem da tabela: 20 m.p., 6 m.c., 2 m.c., 1 m.c., 1 m.p., 1 m.p., 2 m.c., 3 m.p., 3 m.c., 3 m.p., 5 m.p., 5 m.c., 4 m.p., 4 m.c."
+   },
+   "paginas": [
+    175
+   ]
+  },
+  {
+   "nome": "Vestimentas",
+   "tipo": "item",
+   "resumo": "Roupas e acessórios à venda.",
+   "campos": {
+    "Valores": {
+     "Cachecol de lã": "4 m.c.",
+     "Capa": "3 m.c.",
+     "Capa longa": "6 m.c.",
+     "Casaco de lã": "6 m.c.",
+     "Chapéu de palha": "2 m.c.",
+     "Cinto": "2 m.c.",
+     "Cinto multiuso": "1 m.p.",
+     "Cobertor": "8 m.c.",
+     "Manta de carneiro": "1 m.p.",
+     "Manto com capuz": "8 m.c.",
+     "Par de botas": "5 m.c.",
+     "Par de botas de couro": "1 m.p.",
+     "Par de botas para cavalaria": "5 m.p.",
+     "Par de botas para infantaria": "5 m.p.",
+     "Par de luvas": "3 m.c.",
+     "Par de luvas de couro": "5 m.c.",
+     "Par de luvas metálicas (manoplas)": "2 m.p.",
+     "Par de sandálias": "2 m.c.",
+     "Pele de animal selvagem": "5 m.p.",
+     "Roupa comum": "3 m.c.",
+     "Roupa de linho": "12 m.c.",
+     "Roupa íntima": "1 m.c.",
+     "Roupa para inverno": "2 m.p.",
+     "Roupa tingida": "6 m.c.",
+     "Sobretudo": "3 m.p.",
+     "Tecido bom (1 metro)": "5 m.c.",
+     "Tecido nobre (1 metro)": "5 m.p.",
+     "Traje nobre (pronto)": "30 m.p."
+    },
+    "Nota": "28 nomes e 28 preços associados pela ordem das colunas."
+   },
+   "paginas": [
+    176
+   ]
+  },
+  {
+   "nome": "Material Profissional",
+   "tipo": "item",
+   "resumo": "Grupos de ferramentas com o material essencial para usar certas Habilidades (Carpintaria, Trabalho em Metal e Trabalhos Manuais, além de outras); a maioria é transportável sem transtornos.",
+   "campos": {
+    "Itens": {
+     "Estojo de cirurgia": "50 m.p. (anestésico de beladona, ópio, láudano; seringa, agulhas, serrote, cateteres, colher de flecha, linha, faca, panos limpos)",
+     "Estojo de primeiros socorros": "10 m.p. (bandagens, tala, pomadas cicatrizantes, agulha, fio, sal)",
+     "Estojo para arrombamento": "10 m.p. (pé de cabra, martelo, haste de metal)",
+     "Estojo para disfarces": "25 m.p. (tinta facial, peruca, pó de arroz, acessórios)",
+     "Estojo para higiene pessoal": "5 m.p.",
+     "Estojo para jogos": "1 m.p.",
+     "Estojo para pesca": "12 m.p.",
+     "Estojo para trabalho em metal": "50 m.p.",
+     "Estojo para trabalhos em madeira": "30 m.p.",
+     "Estojo para trabalhos manuais": "3 m.p.",
+     "Material completo para construção, agricultura ou mineração": "80 m.p.",
+     "Material completo para escalada": "20 m.p. (100 m de corda, ganchos, 10 pítons)",
+     "Material completo para laboratório de venefício, herbalismo ou alquimia": "20 m.p.",
+     "Material completo para montaria": "12 m.p.",
+     "Material completo para trabalhos em metais": "10 m.o. (bigorna, fornalha e estojo; não transportável)",
+     "Material para destravar fechaduras": "3 m.p. (gazuas, alicates, serra pequena, lima, pó de chumbo negro, grafite)"
+    }
+   },
+   "paginas": [
+    175,
+    176,
+    177
+   ]
+  },
+  {
+   "nome": "Instrumentos Musicais",
+   "tipo": "item",
+   "resumo": "Instrumentos conhecidos em Tagmar, muito procurados pelos Bardos: para evocar um encanto o Bardo precisa de um instrumento da lista. O Mestre pode exigir um instrumento específico para certo encanto (um apito não permitiria uma magia Ancestral, que exige instrumento mais elaborado, com várias notas).",
+   "campos": {
+    "Valores": {
+     "Alaúde": "30 m.p.",
+     "Apito": "1 m.c.",
+     "Atabaque": "6 m.c.",
+     "Balalaica": "12 m.p.",
+     "Bandolim": "20 m.p.",
+     "Banjo": "10 m.p.",
+     "Berrante": "1 m.p.",
+     "Chocalho": "3 m.c.",
+     "Clarineta": "3 m.p.",
+     "Flauta de madeira": "12 m.c.",
+     "Flauta longa de metal": "3 m.p.",
+     "Gaita": "6 m.p.",
+     "Harpa": "50 m.p.",
+     "Pandeirola": "5 m.c.",
+     "Rabeca": "8 m.p.",
+     "Sino": "2 m.c.",
+     "Tambor": "1 m.p.",
+     "Triângulo de metal": "3 m.c."
+    }
+   },
+   "paginas": [
+    176
+   ]
+  },
+  {
+   "nome": "Gemas e Pedras Preciosas",
+   "tipo": "item",
+   "resumo": "Gemas classificadas por raridade, com preço por grama.",
+   "campos": {
+    "Valores": {
+     "Rotineiro (1 m.p./g)": "Âmbar, Quartzo, Obsidiana",
+     "Fácil (5 m.p./g)": "Ametista, Topázio, Granada, Citrino",
+     "Médio (20 m.p./g)": "Pérola, Opala, Água-marinha",
+     "Difícil (50 m.p./g)": "Opala preta, Pérola negra, Turmalina",
+     "Muito difícil (20 m.o./g)": "Turmalina bicolor, Safira, Esmeralda",
+     "Absurdo (50 m.o./g)": "Rubi e Diamante",
+     "Impossível (500 m.o./g)": "Diamante vermelho"
+    }
+   },
+   "paginas": [
+    177
+   ]
+  },
+  {
+   "nome": "Miscelâneas",
+   "tipo": "item",
+   "resumo": "Itens de uso geral, quase todos facilmente encontrados em qualquer lugar.",
+   "campos": {
+    "Itens": [
+     "Água abençoada (250 ml)",
+     "Alforje grande para montaria",
+     "Algemas",
+     "Algibeira (500 g)",
+     "Aljava",
+     "Ampulheta",
+     "Bacia para banho",
+     "Baú de madeira",
+     "Cadeado",
+     "Cama de palha",
+     "Cantil (1 litro)",
+     "Corda (20 m)",
+     "Corrente de metal",
+     "Escada de madeira",
+     "Espelho de cobre",
+     "Espelho de prata",
+     "Fechadura",
+     "Lamparina e lanterna a óleo",
+     "Mochilas (de aventureiro 50 kg, de couro 10 kg, grande 20 kg)",
+     "Odre (1 L)",
+     "Papiro e pergaminho",
+     "Pederneiras",
+     "Pítons para alpinismo (10)",
+     "Saco de dormir",
+     "Símbolos sagrados (ferro, madeira, ouro, prata)",
+     "Tábuas de madeira e de pedra",
+     "Tochas (10 unidades, 1 hora)",
+     "Utensílios de cozinha",
+     "Vela (10)",
+     "Velas coloridas para ritual (10)"
+    ],
+    "Nota": "Cerca de 100 itens listados; só os principais grupos foram registrados. Os preços chegaram embaralhados e variam de 1 m.c. a 80 m.p. (símbolo sagrado de ouro)."
+   },
+   "paginas": [
+    178,
+    179,
+    180
+   ]
+  },
+  {
+   "nome": "Água Abençoada",
+   "tipo": "item",
+   "resumo": "Frasco de 250 ml de água abençoada, feito por Sacerdotes com a magia Sagração. Funciona contra mortos-vivos e outras criaturas malignas.",
+   "aliases": [
+    "Água abençoada"
+   ],
+   "campos": {
+    "Tipo": "item consumível",
+    "Poderes": "Causa 1 de dano na EF ou 4 na EH e reduz em 1 a Resistência à Magia (não acumula).",
+    "Nota": "O texto cita também uma criatura de nome ilegível na conversão do PDF (provavelmente demônios) além de mortos-vivos."
+   },
+   "paginas": [
+    178
+   ]
+  },
+  {
+   "nome": "Peso Carregado",
+   "tipo": "regra",
+   "resumo": "Método rápido para limitar movimento e habilidades pela carga: o personagem fica em uma de cinco faixas de peso carregado. O Mestre deve verificar a carga no início da aventura e regularmente, aplicando de imediato a penalidade.",
+   "campos": {
+    "Valores": [
+     "Pouco carregado",
+     "Medianamente carregado",
+     "Muito carregado",
+     "Totalmente carregado",
+     "Impossível (consegue erguer, mas não andar)"
+    ],
+    "Como funciona": [
+     "A armadura define a faixa inicial: Leve = Pouco carregado; Média = Medianamente carregado; Pesada = Muito carregado.",
+     "O Mestre sobe uma faixa se o personagem leva armas pesadas, escudo grande e elmo, e mais uma faixa se carrega outras coisas pesadas.",
+     "Força 4 reduz 1 faixa; Força 5 ou mais reduz 2 faixas.",
+     "A faixa influencia a Velocidade (regra de movimentação) e o uso de algumas Habilidades.",
+     "Opcional: a cada 15 kg extras além da armadura sobe uma faixa; cada ponto de Força permite 15 kg extras sem mudar de faixa. Força -1: sem armadura pesada e sobe a cada 10 kg. Força -2: sem armadura média ou pesada e sobe a cada 5 kg."
+    ],
+    "Exemplo": "Ladino Força 1, armadura de couro, espada e escudo pequeno: Pouco carregado; com um baú de 45 kg (só 15 kg sem penalidade, 30 kg extras) sobe duas faixas e fica Muito carregado."
+   },
+   "paginas": [
+    179,
+    181
+   ]
+  },
+  {
+   "nome": "Comércio em Tagmar",
+   "tipo": "regra",
+   "resumo": "O comércio se faz em centros comerciais (cidades) e por mercadores ambulantes. Nas cidades é mais variado e de preço mais equilibrado; itens raros, caros e mão de obra especializada (artesãos, armeiros, mestres de obras, navegadores) só nos grandes centros e portos. Em locais distantes só há mercadores ambulantes. Quem tem a Habilidade Barganha pode conseguir uma boa negociação.",
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "Variação de Preços (Lei da Oferta e Procura)",
+   "tipo": "regra",
+   "resumo": "A Lei da Oferta e da Procura determina o preço de qualquer produto. O Mestre decide qual situação se aplica.",
+   "campos": {
+    "Valores": {
+     "Normal": "sem secas, guerras ou epidemias; os preços do capítulo valem",
+     "Difícil": "dificuldade para obter o produto (guerra entre vizinhos, viagem a regiões desconhecidas); o Mestre pode exigir um teste de Comércio Difícil (ou interpretação); o produto custa o dobro do listado, só para produtos afetados pela crise",
+     "Absurda": "situação terrível (guerra, cerco, região cheia de monstros); exige Comércio Absurdo só para achar; o Mestre pode exigir Persuasão Difícil para convencer o dono a vender; custa o quíntuplo do listado"
+    }
+   },
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "Evolução",
+   "tipo": "regra",
+   "resumo": "Ao fim da aventura os jogadores são premiados com pontos de experiência, que permitem ao personagem evoluir. A experiência simboliza todo o aprendizado do personagem e se divide em experiência atual e experiência para o próximo estágio.",
+   "campos": {
+    "Valores": {
+     "Atual": "experiência acumulada até o momento",
+     "Próximo estágio": "valor de experiência necessário para o próximo estágio; aumenta a cada estágio"
+    }
+   },
+   "paginas": [
+    183
+   ]
+  },
+  {
+   "nome": "Cena",
+   "tipo": "conceito",
+   "resumo": "Em Tagmar, conjunto de eventos delimitados pelo Mestre em que se alcança algum objetivo da história: pode ser só combate, só interpretação ou ambos. Normalmente um combate de duração média ou uma interpretação mais demorada já é uma cena.",
+   "paginas": [
+    183
+   ]
+  },
+  {
+   "nome": "Como Distribuir Experiência",
+   "tipo": "regra",
+   "resumo": "Os jogadores presentes recebem experiência a cada cena, de acordo com a participação. O Mestre avalia o que cada personagem fez e soma o total.",
+   "campos": {
+    "Valores": [
+     "Participou da cena interpretando ou não atrapalhando: +2",
+     "Solução criativa: +1",
+     "Interpretou muito bem o personagem: +1",
+     "Mínimo aconselhável: 2 pontos por cena para cada personagem presente na sessão"
+    ],
+    "Como funciona": "Os valores são base para o Mestre inexperiente; ele pode impor condições extras (por exemplo +1 por enfrentar guardas que abusam de uma jovem, procurar armadilhas na sala principal do templo ou convencer guardas a ajudar no combate).",
+    "Exemplo": "Guerreiro Adrik: +1 (interpretação), +2 (combate), +1 (trancar a porta) = +4; Ladino El Gato: +2, +1, +1 = +4; Sacerdote Mantis: +1 e +2 = +3."
+   },
+   "paginas": [
+    182,
+    183
+   ]
+  },
+  {
+   "nome": "Calculando o Estágio",
+   "tipo": "regra",
+   "resumo": "Todos iniciam no 1º estágio; ao fim de cada aventura soma-se a experiência ganha ao total e consulta-se a tabela para ver o estágio correspondente. A cada estágio há mudança significativa: mais Energia Heroica, Habilidades melhores, mais capacidade com armas e novos encantos.",
+   "campos": {
+    "Valores": {
+     "1": "0 a 10",
+     "2": "11 a 20",
+     "3": "21 a 30",
+     "4": "31 a 45",
+     "5": "46 a 60",
+     "6": "61 a 75",
+     "7": "76 a 95",
+     "8": "96 a 115",
+     "9": "116 a 135",
+     "10": "136 a 165",
+     "11": "166 a 195",
+     "12": "196 a 225",
+     "13": "226 a 265",
+     "14": "266 a 305",
+     "15": "306 a 345",
+     "16": "346 a 385",
+     "17": "386 a 435",
+     "18": "436 a 485",
+     "19": "486 a 535",
+     "20": "536 a 585",
+     "21": "586 a 645",
+     "22": "646 a 705",
+     "23": "706 a 765",
+     "24": "766 a 825",
+     "25": "826 a 895",
+     "26": "896 a 965",
+     "27": "966 a 1035",
+     "28": "1036 a 1105",
+     "29": "1106 a 1185",
+     "30": "1186 a 1265",
+     "31": "1266 a 1345",
+     "32": "1346 a 1425",
+     "33": "1426 a 1515",
+     "34": "1516 a 1605",
+     "35": "1606 a 1695",
+     "36": "1696 a 1785",
+     "37": "1786 a 1885",
+     "38": "1886 a 1985",
+     "39": "1986 a 2085",
+     "40": "2086 a 2185"
+    },
+    "Nota": "A tabela chegou intercalada; as faixas foram reconstruídas por \"De\" de cada estágio e conferidas com a coluna \"Até\"."
+   },
+   "paginas": [
+    185
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Listas de Magia",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Pontos para Adquirir Magias",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Magias Básicas e Especializações",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Armaduras, Elmos e Escudos ao Evocar Magias",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ordem Sacerdotal",
+   "para": "Sacerdote",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Colégio de Magia",
+   "para": "Mago",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Confraria de Bardos",
+   "para": "Bardo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Trilha de Rastreadores",
+   "para": "Rastreador",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem Sacerdotal",
+   "para": "Magias Básicas e Especializações",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Colégio de Magia",
+   "para": "Magias Básicas e Especializações",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Confraria de Bardos",
+   "para": "Magias Básicas e Especializações",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Trilha de Rastreadores",
+   "para": "Magias Básicas e Especializações",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Entrando para uma Ordem, Colégio, Confraria ou Trilha",
+   "para": "Estágio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ritual de Conformidade",
+   "para": "Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Azurius Lefar",
+   "para": "Ritual de Conformidade",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Anotando Magias na Ficha como Armas",
+   "para": "Raio Elétrico",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Anotando Magias na Ficha como Armas",
+   "para": "Ataques Mágicos Indiretos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Raio Elétrico",
+   "para": "Atuação Indireta",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Bola de Fogo",
+   "para": "Atuação Indireta",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Relâmpago",
+   "para": "Atuação Indireta",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Transformação",
+   "para": "Atuação Direta",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Amizade",
+   "para": "Evocação de Magias Discretas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Empatia",
+   "para": "Evocação de Magias Discretas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Amizade",
+   "para": "Bardo",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Empatia",
+   "para": "Bardo",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Sagração",
+   "para": "Sacerdote",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Bardo",
+   "para": "Pontos para Adquirir Magias",
+   "tipo": "usa"
+  },
+  {
+   "de": "Mago",
+   "para": "Pontos para Adquirir Magias",
+   "tipo": "usa"
+  },
+  {
+   "de": "Rastreador",
+   "para": "Pontos para Adquirir Magias",
+   "tipo": "usa"
+  },
+  {
+   "de": "Sacerdote",
+   "para": "Pontos para Adquirir Magias",
+   "tipo": "usa"
+  },
+  {
+   "de": "Mago",
+   "para": "Colégio de Magia",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Bardo",
+   "para": "Confraria de Bardos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Rastreador",
+   "para": "Trilha de Rastreadores",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Sacerdote",
+   "para": "Ordem Sacerdotal",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Compra de Equipamentos",
+   "para": "Armas (preços)",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Compra de Equipamentos",
+   "para": "Armaduras, Elmos e Escudos (preços)",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Posses Iniciais",
+   "para": "Compra de Equipamentos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Posses Iniciais",
+   "para": "Sistema Monetário de Tagmar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Compra de Equipamentos",
+   "para": "Sistema Monetário de Tagmar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Compra de Equipamentos",
+   "para": "Âmiem",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Compra de Equipamentos",
+   "para": "Lar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Compra de Equipamentos",
+   "para": "Acordo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Compra de Equipamentos",
+   "para": "Blur",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Armas Pesadas",
+   "para": "Armas (preços)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Peso Carregado",
+   "para": "Força",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Peso Carregado",
+   "para": "Penalidades por Carga, Armadura e Elmo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Variação de Preços (Lei da Oferta e Procura)",
+   "para": "Comércio em Tagmar",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Instrumentos Musicais",
+   "para": "Bardo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Bardo",
+   "para": "Instrumentos Musicais",
+   "tipo": "usa"
+  },
+  {
+   "de": "Sacerdote",
+   "para": "Água Abençoada",
+   "tipo": "criou"
+  },
+  {
+   "de": "Água Abençoada",
+   "para": "Sagração",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Água Abençoada",
+   "para": "Resistência à Magia",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Como Distribuir Experiência",
+   "para": "Evolução",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Cena",
+   "para": "Como Distribuir Experiência",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Calculando o Estágio",
+   "para": "Evolução",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Calculando o Estágio",
+   "para": "Estágio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Evolução",
+   "para": "Experiência",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Como Distribuir Experiência",
+   "para": "Experiência",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Animais à Venda",
+   "para": "Sistema Monetário de Tagmar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Material Profissional",
+   "para": "Sistema Monetário de Tagmar",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

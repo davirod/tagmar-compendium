@@ -1,0 +1,526 @@
+{
+ "livro": "077",
+ "paginas": [
+  147,
+  156
+ ],
+ "entidades": [
+  {
+   "nome": "Armas Mágicas",
+   "tipo": "regra",
+   "resumo": "Armas mágicas têm bônus numérico (+1 a +5) que aumenta a Coluna de Resolução e o dano. Além disso podem ter magias próprias.",
+   "campos": {
+    "Como funciona": "O bônus (+1 a +5) indicado na descrição da arma é somado a cada categoria de dano (100%, 75%, 50% e 25%) e às Colunas de Resolução (Ataque x Defesa). Pode ser somado direto ao Total da Arma da ficha para refazer a tabela da arma.",
+    "Valores": "Bônus +1, +2, +3, +4 ou +5.",
+    "Exemplo": "Gládio comum (Total 4/7/4/0 em L/M/P, dano 19/15/11/7) vira Gládio +2 com 6/9/6/2 em L/M/P e dano 21/17/13/9."
+   },
+   "paginas": [
+    147
+   ]
+  },
+  {
+   "nome": "Alcance de Armas",
+   "tipo": "regra",
+   "resumo": "Toda arma pode ser arremessada contra alvos a até 2 metros, mas só as armas projetadas para isso (estáveis no voo) têm chance de acertar e dano efetivo além dessa distância.",
+   "campos": {
+    "Como funciona": "Consulte a tabela de armas para ver o alcance de cada arma que o personagem possui e anote o valor na ficha.",
+    "Valores": "Arremesso improvisado de qualquer arma: até 2 m. Alcances da tabela: Arco de guerra 160 m, Arco longo élfico 300 m, Besta 80 m, Besta pesada 140 m."
+   },
+   "paginas": [
+    147
+   ]
+  },
+  {
+   "nome": "Grupos de Armas",
+   "tipo": "regra",
+   "resumo": "As armas do jogo são organizadas em grupos identificados por siglas (corte, esmagamento, penetração, combate desarmado etc.); cada grupo é adquirido como um todo.",
+   "campos": {
+    "Valores": [
+     "CD = combate desarmado",
+     "CI = combate de imobilização",
+     "CL = corte leve",
+     "CLD = combate leve à distância",
+     "EL = esmagamento leve",
+     "CmE = corte médio com espadas",
+     "CmM = corte médio com machados",
+     "EM = esmagamento médio",
+     "PmA = penetração média com arcos",
+     "PmL = penetração média com lanças",
+     "PpA = penetração pesada com arcos",
+     "PpB = penetração pesada com bestas",
+     "CpE = corte pesado com espadas",
+     "CpM = corte pesado com machados",
+     "EP = esmagamento pesado",
+     "PP = penetração pesada"
+    ],
+    "Legendas da tabela de armas": "\"X\" = não permitido; \"-\" = não se aplica; Pq = pequenino, An = anão, El = elfo, Me = meio-elfo, Hu = humano; 1m = uso com uma mão, 2m = uso com duas mãos."
+   },
+   "paginas": [
+    147
+   ]
+  },
+  {
+   "nome": "Armas Pesadas",
+   "tipo": "item",
+   "resumo": "Grupo de armas pesadas da tabela de armas: espadas e machados de duas mãos, armas de esmagamento pesadas, lanças de cavalaria e armas de tiro (arcos de guerra e bestas). Armas de corte e esmagamento pesado podem ser usadas com uma ou duas mãos.",
+   "campos": {
+    "Itens": [
+     "Espada de mão e meia (grupo CpE)",
+     "Montante (CpE)",
+     "Machado de guerra (CpM)",
+     "Axa de armas (CpM)",
+     "Mangual (EP)",
+     "Marreta de guerra (EP)",
+     "Lança de justa (PP)",
+     "Lança de cavalaria (PP)",
+     "Arco de guerra (PpA)",
+     "Arco longo élfico (PpA)",
+     "Besta (PpB)",
+     "Besta pesada (PpB)"
+    ],
+    "Valores": "Custo do grupo 3 para as armas de corte e esmagamento pesado, lança de justa e arcos/bestas. Alcance: arco de guerra 160 m, arco longo élfico 300 m, besta 80 m, besta pesada 140 m.",
+    "Nota": "A tabela chegou embaralhada na conversão do PDF; as colunas de Força mínima, bônus por raça (Pq/An/El/Me/Hu) e alcance por faixa (5/10/15/20) não puderam ser associadas arma a arma com segurança e não foram registradas. Armas de corte/esmagamento têm duas linhas (1m e 2m); o Montante e o Axa de armas aparecem só como uso a duas mãos, e a Lança de justa e a de cavalaria como lança montada."
+   },
+   "paginas": [
+    147
+   ]
+  },
+  {
+   "nome": "Grupo de Armas Aprimorados",
+   "tipo": "regra",
+   "resumo": "Treinamento de aprimoramento recebido pelo Guerreiro ao entrar para uma Academia e pelo Ladino ao entrar para uma Guilda: cada movimento é exaustivamente aperfeiçoado. Dá um ataque extra em troca de pagar mais pelo grupo.",
+   "campos": {
+    "Como funciona": "O jogador escolhe um único Grupo de Armas para se dedicar. A cada três rodadas atacando com a mesma arma (do grupo escolhido), o personagem pode fazer um ataque extra na rodada.",
+    "Valores": "O Grupo de Armas escolhido passa a custar 2 pontos extras."
+   },
+   "paginas": [
+    152
+   ]
+  },
+  {
+   "nome": "Técnicas de Combate",
+   "tipo": "regra",
+   "resumo": "As Técnicas de Combate trazem diversidade e personalização aos combates, e são adquiridas por todas as profissões com pontos de aquisição, na criação do personagem ou ao passar de Estágio.",
+   "campos": {
+    "Como funciona": [
+     "Na criação só é possível comprar 1 nível em qualquer Técnica: anote-a na ficha com Nível 1 e some o bônus do Atributo relacionado (se houver) para obter a Força do Ataque (FA) da Técnica; a maioria não tem bônus de Atributo e a FA é igual ao nível.",
+     "Na passagem de Estágio é possível comprar mais de 1 nível: o custo da Técnica é multiplicado pelos níveis comprados (custo 2 e 3 níveis = 6 pontos).",
+     "O nível da Técnica não pode ser maior que o Estágio do personagem.",
+     "Não é obrigatório comprar Técnicas a cada Estágio; pontos não gastos podem ser acumulados, mas nunca se gasta mais do que se possui.",
+     "A FA é recalculada somando o novo nível ao bônus do Atributo.",
+     "Técnicas que usam a FA como bônus na Coluna de Ataque têm nível máximo 10; as demais (inclusive as que usam a FA em testes de resistência) não são limitadas a 10, também porque as Técnicas com imperícia precisam ser compradas com frequência para acompanhar o nível do Grupo de Armas.",
+     "Colunas das tabelas: Custo (pontos por nível), Profissão/Especialização (quem pode comprar), Custo reduzido em 1 (especialização que paga 1 ponto a menos; se a Técnica foi comprada antes de entrar na especialização, recalcula-se como se sempre tivesse o custo menor), Pré-requisito (Técnica que deve ser comprada antes; a maioria não tem) e Ajuste (Atributo que dá bônus)."
+    ],
+    "Valores": "Pontos de aquisição por profissão: ver Pontos de Aquisição de Técnicas de Combate."
+   },
+   "paginas": [
+    152,
+    153
+   ]
+  },
+  {
+   "nome": "Pontos de Aquisição de Técnicas de Combate",
+   "tipo": "regra",
+   "resumo": "Quantidade de pontos que cada profissão recebe para \"comprar\" Técnicas de Combate, tanto na criação quanto a cada passagem de Estágio.",
+   "campos": {
+    "Valores": {
+     "Bardo": 6,
+     "Guerreiro": 12,
+     "Ladino": 12,
+     "Mago": 3,
+     "Rastreador": 9,
+     "Sacerdote": 9
+    },
+    "Como funciona": "Os pontos podem ser gastos livremente em qualquer Técnica a que a profissão tenha acesso; os não gastos acumulam para os próximos Estágios."
+   },
+   "paginas": [
+    152
+   ]
+  },
+  {
+   "nome": "Listas de Técnicas de Combate",
+   "tipo": "regra",
+   "resumo": "As Técnicas de Combate se dividem em três tipos de lista: básica, restrita e avançada. As tabelas do livro as reagrupam por profissão.",
+   "campos": {
+    "Como funciona": [
+     "Básica: Técnicas acessíveis a todas as profissões desde o primeiro Estágio.",
+     "Restrita: lista à parte de cada segmento, acessível desde o primeiro Estágio, só para Guerreiro e Ladino.",
+     "Avançada: listas específicas das Academias do Guerreiro (Arqueiro, Cavaleiro, Gladiador, de Infantaria) e das Guildas do Ladino (Assassino, Ladrão, Pirata); só podem ser compradas ao entrar na Academia ou Guilda."
+    ],
+    "Valores": [
+     "Bardos, Magos, Rastreadores e Sacerdotes: somente a lista básica",
+     "Ladinos: básica + restrita de Ladino + avançadas das Guildas",
+     "Guerreiros: básica + restrita de Guerreiro + avançadas das Academias"
+    ]
+   },
+   "paginas": [
+    153
+   ]
+  },
+  {
+   "nome": "Lista Básica de Técnicas de Combate",
+   "tipo": "regra",
+   "resumo": "Lista de Técnicas de Combate acessíveis a todas as profissões desde o primeiro Estágio.",
+   "campos": {
+    "Técnicas": [
+     "Ambidestria",
+     "Aparar",
+     "Ataque Oportuno",
+     "Carga",
+     "Combate com Arco",
+     "Combate Montado",
+     "Combate Não Letal",
+     "Concentração",
+     "Desviar",
+     "Esquiva",
+     "Imprevisibilidade",
+     "Luta às Cegas",
+     "Provocar",
+     "Resistência à Dor"
+    ]
+   },
+   "paginas": [
+    153
+   ]
+  },
+  {
+   "nome": "Lista Restrita de Técnicas de Combate",
+   "tipo": "regra",
+   "resumo": "Técnicas de Combate acessíveis desde o primeiro Estágio apenas ao Ladino e ao Guerreiro, cada um com a sua lista.",
+   "campos": {
+    "Ladino": [
+     "Atirar em Movimento",
+     "Conduzir o Oponente",
+     "Disparo Rápido",
+     "Golpe Duplo",
+     "Pugilato",
+     "Remover Debilitações",
+     "Resistência Extrema"
+    ],
+    "Guerreiro": [
+     "Atirar em Movimento",
+     "Atravessar o Oponente",
+     "Carga de Arremesso",
+     "Combate com Escudo",
+     "Conduzir o Oponente",
+     "Contra-ataque",
+     "Dano Agravado",
+     "Disparo Rápido",
+     "Escolta",
+     "Golpe Duplo",
+     "Heroísmo",
+     "Leitura da Batalha",
+     "Pugilato",
+     "Remover Debilitações",
+     "Resistência Extrema",
+     "Segundo Fôlego",
+     "Voz de Comando"
+    ],
+    "Nota": "A separação entre lista restrita e avançada dentro das tabelas do PDF não está legível; a divisão acima é a mais provável, pois as Técnicas restantes aparecem nas listas avançadas das Guildas e Academias."
+   },
+   "paginas": [
+    154,
+    155
+   ]
+  },
+  {
+   "nome": "Lista Avançada de Técnicas de Combate",
+   "tipo": "regra",
+   "resumo": "Técnicas de Combate das Academias do Guerreiro e das Guildas do Ladino, só adquiríveis depois de entrar na especialização.",
+   "campos": {
+    "Academia dos Arqueiros": [
+     "Ajustar Disparo",
+     "Direcionamento",
+     "Disparo Certeiro",
+     "Flechadas Múltiplas",
+     "Mira",
+     "Resguardar",
+     "Ricochetear"
+    ],
+    "Academia dos Cavaleiros": [
+     "Animosidade",
+     "Carga Montada",
+     "Centaurizar",
+     "Defletir Ataque",
+     "Expectativa",
+     "Explorar Fraqueza",
+     "Postura Defensiva"
+    ],
+    "Academia dos Gladiadores": [
+     "Brutalizar",
+     "Desequilibrar",
+     "Fúria",
+     "Intimidar",
+     "Postura Ofensiva",
+     "Retalhar",
+     "Sangramento"
+    ],
+    "Academia de Infantaria": [
+     "Estilhaçar",
+     "Força Interior",
+     "Golpe Giratório",
+     "Golpe Letal",
+     "Inibir Ataques",
+     "Posicionamento",
+     "Pressionar o Oponente"
+    ],
+    "Guildas do Ladino": "As avançadas das Guildas dos Assassinos, Ladrões e Piratas aparecem fundidas numa única tabela (com Defletir Ataque, Disparo Certeiro, Explorar Fraqueza, Golpe Letal, Intimidar, Dano Agravado, Mira, Posicionamento, Postura Defensiva, Contra-ataque, Postura Ofensiva); a distribuição por Guilda não é legível."
+   },
+   "paginas": [
+    154,
+    155,
+    156
+   ]
+  },
+  {
+   "nome": "Bardo",
+   "tipo": "profissao",
+   "resumo": "Profissão mística de Tagmar (usa Karma e magia). Compra 6 pontos de aquisição de Técnicas de Combate; reúne-se em Confrarias; só pode usar armaduras de couro ao evocar magias.",
+   "paginas": [
+    152
+   ]
+  },
+  {
+   "nome": "Guerreiro",
+   "tipo": "profissao",
+   "resumo": "Profissão de combate. Compra 12 pontos de aquisição de Técnicas de Combate e entra para uma Academia (Arqueiros, Cavaleiros, Gladiadores ou Infantaria).",
+   "paginas": [
+    152
+   ]
+  },
+  {
+   "nome": "Ladino",
+   "tipo": "profissao",
+   "resumo": "Profissão de subterfúgio. Compra 12 pontos de aquisição de Técnicas de Combate e entra para uma Guilda (Assassinos, Ladrões ou Piratas).",
+   "paginas": [
+    152
+   ]
+  },
+  {
+   "nome": "Mago",
+   "tipo": "profissao",
+   "resumo": "Profissão mística de Tagmar. Compra 3 pontos de aquisição de Técnicas de Combate; entra para Colégios de Magia; ao usar qualquer armadura, elmo ou escudo fica impedido de evocar magias.",
+   "paginas": [
+    152
+   ]
+  },
+  {
+   "nome": "Rastreador",
+   "tipo": "profissao",
+   "resumo": "Profissão mística de Tagmar. Compra 9 pontos de aquisição de Técnicas de Combate; aprende por Trilhas, com um Mestre Rastreador; só evoca com armadura até cota de malha parcial, sem elmo e escudo.",
+   "paginas": [
+    152
+   ]
+  },
+  {
+   "nome": "Sacerdote",
+   "tipo": "profissao",
+   "resumo": "Profissão mística de Tagmar. Compra 9 pontos de aquisição de Técnicas de Combate; entra em Ordens sacerdotais; não tem limite de armaduras ao evocar, mas os votos da Ordem restringem o equipamento.",
+   "paginas": [
+    152
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Armas Mágicas",
+   "para": "Armas Pesadas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Alcance de Armas",
+   "para": "Armas Pesadas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Armas Pesadas",
+   "para": "Grupos de Armas",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Grupo de Armas Aprimorados",
+   "para": "Grupos de Armas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Grupo de Armas Aprimorados",
+   "para": "Guerreiro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Grupo de Armas Aprimorados",
+   "para": "Ladino",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Pontos de Aquisição de Técnicas de Combate",
+   "para": "Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Listas de Técnicas de Combate",
+   "para": "Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Lista Básica de Técnicas de Combate",
+   "para": "Listas de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Lista Restrita de Técnicas de Combate",
+   "para": "Listas de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Lista Avançada de Técnicas de Combate",
+   "para": "Listas de Técnicas de Combate",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Técnicas de Combate",
+   "para": "Força do Ataque",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Academia dos Arqueiros",
+   "para": "Guerreiro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Academia dos Cavaleiros",
+   "para": "Guerreiro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Academia dos Gladiadores",
+   "para": "Guerreiro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Academia de Infantaria",
+   "para": "Guerreiro",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Guilda dos Assassinos",
+   "para": "Ladino",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Guilda dos Ladrões",
+   "para": "Ladino",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Guilda dos Piratas",
+   "para": "Ladino",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Bardo",
+   "para": "Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Guerreiro",
+   "para": "Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Ladino",
+   "para": "Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Mago",
+   "para": "Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Rastreador",
+   "para": "Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Sacerdote",
+   "para": "Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Guerreiro",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Ladino",
+   "para": "Lista Restrita de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Bardo",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Guerreiro",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Ladino",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Mago",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Rastreador",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Sacerdote",
+   "para": "Lista Básica de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Arqueiros",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Cavaleiros",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia dos Gladiadores",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Academia de Infantaria",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Guilda dos Assassinos",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Guilda dos Ladrões",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "usa"
+  },
+  {
+   "de": "Guilda dos Piratas",
+   "para": "Lista Avançada de Técnicas de Combate",
+   "tipo": "usa"
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "livro": "071",
+ "paginas": [
+  31,
+  43
+ ],
+ "entidades": [
+  {
+   "nome": "Terras Selvagens (criação de personagem)",
+   "tipo": "regra",
+   "aliases": [
+    "Livro de Aventuras nas Terras Selvagens",
+    "LATS"
+   ],
+   "resumo": "O LATS é um suplemento que permite usar o Livro de Ambientação das Terras Selvagens, exigindo o Manual de Regras. Traz cinco novas raças jogáveis (Elfo Sombrio, Goura, Meio-Orco, Napóis, Sekbete), duas novas profissões (Berserker e Feiticeiro), novas especializações, magias, equipamentos e regras de voo e natação. É desaconselhado a grupos iniciantes e ideal para estágio 5 ou maior, grupos que esgotaram o Mundo Conhecido e jogadores em busca de desafios.",
+   "campos": {
+    "Como funciona": "Para criar o personagem siga as etapas do Manual de Regras usando as tabelas deste livro para as novas raças e profissões; raças já existentes usam o Manual. Após a ficha concluída não se pode mudar de profissão. Opcionalmente, o jogador pode trocar o equipamento inicial pela arma da lista mais 20 M.P. e comprar seus equipamentos.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    12,
+    32
+   ]
+  },
+  {
+   "nome": "Compatibilidade entre Raça e Profissão nas Terras Selvagens",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Tabela que diz que profissões cada raça nova pode ter. Personagens cuja raça e profissão não combinam não são aceitos.",
+   "campos": {
+    "Valores": [
+     "Guerreiro: todas as cinco raças novas (Elfo Sombrio, Goura, Meio-Orco, Napóis, Sekbete)",
+     "Ladino: todas as cinco",
+     "Sacerdote: Elfo Sombrio não; Goura não (só um sacerdote, o líder); Meio-Orco, Napóis, Sekbete sim",
+     "Mago: Elfo Sombrio sim (só Colégio Sombrio); Goura não; Meio-Orco sim; Napóis não; Sekbete não",
+     "Rastreador: Elfo Sombrio sim; Goura não; Meio-Orco, Napóis e Sekbete sim",
+     "Bardo: Elfo Sombrio sim; Goura não; Meio-Orco sim; Napóis sim; Sekbete não",
+     "Berserker: Elfo Sombrio não; Goura não; Meio-Orco, Napóis e Sekbete sim",
+     "Feiticeiro: Elfo Sombrio não; Goura, Meio-Orco, Napóis e Sekbete sim",
+     "Raças básicas: Humano, Meio-Elfo, Elfo Florestal e Pequenino podem ser Berserker e Feiticeiro; Elfo Dourado só Feiticeiro; Anão nenhum dos dois"
+    ],
+    "Nota": "A coluna dos Gouras para Feiticeiro diz 'Sim', contradizendo o texto da raça, que diz que só o líder usa magia; a tabela foi lida na ordem das colunas Elfo Sombrio, Goura, Meio-Orco, Napóis, Sekbetes.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    32,
+    33
+   ]
+  },
+  {
+   "nome": "Nomes dos Deuses nas Terras Selvagens",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Nas Terras Selvagens, conforme a raça ou origem, alguns deuses são chamados por outro nome. Demais orientações estão no Manual de Regras.",
+   "campos": {
+    "Valores": [
+     "Blator: Arnor, Senhor da Guerra (Sekbetes)",
+     "Crezir: Malemom, a Furiosa (Sekbetes)",
+     "Crizagom: Urir, O Bravo (Sekbetes)",
+     "Selimom: Cupaqui (Gouras)"
+    ],
+    "Nota": "A tabela lista os 17 deuses (Blator, Cambu, Crezir, Crizagom, Cruíne, Gânis, Lena, Líris, Maira Mon, Maira Nil, Maira Vet, Palier, Parom, Plandis, Quíris, Selimom, Sevides), mas só os nomes acima aparecem embaralhados na linha de Terras Selvagens, e a associação de Cupaqui a Selimom é a mais provável pela descrição dos Gouras.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Ajustes de Atributo das Raças das Terras Selvagens",
+   "tipo": "regra",
+   "aliases": [
+    "Tabela de atributos raciais"
+   ],
+   "resumo": "Ajustes aplicados aos atributos básicos das cinco novas raças: copie-os num papel à parte e depois defina os atributos por um dos dois métodos do Manual de Regras.",
+   "campos": {
+    "Valores": [
+     "Elfo Sombrio: Agilidade +1, Aura +2, Carisma -2, Físico -1, Força -1, Intelecto +2 ou +1 e Percepção +1 ou +2 conforme a herança",
+     "Goura: Carisma -2, Físico +1, Intelecto +2, Percepção +1",
+     "Meio-Orco: Carisma -1, Físico +1, Força +1",
+     "Napóis: Carisma +2, Força -1, Percepção +1",
+     "Sekbete: Carisma -1, Físico +1, Força +2, Intelecto -1, Percepção +1"
+    ],
+    "Nota": "O livro fala em '7 Atributos' mas lista seis (Agilidade, Aura, Carisma, Físico, Força, Intelecto) além de Percepção na tabela.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Velocidade Base",
+   "tipo": "regra",
+   "aliases": [
+    "VB"
+   ],
+   "resumo": "Velocidade de movimentação do personagem, igual à velocidade da raça mais o valor do atributo Físico (que pode ser negativo e subtrair).",
+   "campos": {
+    "Como funciona": "Velocidade Base (VB) = Velocidade da Raça + valor do atributo Físico; anote na ficha.",
+    "Valores": [
+     "Elfo Sombrio: 18",
+     "Goura: 15 (20 nadando)",
+     "Meio-Orco: 18",
+     "Napóis: 14 (30 voando)",
+     "Sekbete: 18 (30 nadando)"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Defesa Ativa e Passiva",
+   "tipo": "regra",
+   "aliases": [
+    "Defesa",
+    "Defesa Ativa",
+    "Defesa Passiva"
+   ],
+   "resumo": "Há três tipos de defesa, conforme a armadura: Leve (L), Média (M) e Pesada (P). Defesa Ativa é a defesa base da armadura mais Agilidade, mais o bônus de escudo e de objetos mágicos; Defesa Passiva exclui Agilidade e escudo e vale quando o personagem não pode se defender.",
+   "campos": {
+    "Como funciona": [
+     "Anote na ficha a letra do tipo e o valor da Defesa ao lado",
+     "Defesa = parte numérica da defesa base da armadura + Agilidade",
+     "+1 com escudo Pequeno ou Grande; +2 com escudo Torre",
+     "Soma-se também bônus de objetos mágicos",
+     "Total é a Defesa Ativa; ao lado anote a Defesa Passiva, sem Agilidade nem bônus de escudo",
+     "A Passiva vale quando o personagem está inconsciente, sofre ataque de surpresa ou está em posição que não permite defesa (pendurado num penhasco)",
+     "Agilidade negativa é tratada como zero para este cálculo"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    34,
+    38
+   ]
+  },
+  {
+   "nome": "Absorção",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Valor que cada equipamento de defesa (armadura, escudo, elmo) acrescenta à Energia Física do personagem. A Absorção de cada peça vem da tabela de equipamentos de defesa e é anotada ao lado dela na ficha.",
+   "campos": {
+    "Como funciona": "Veja a Absorção na tabela, anote-a ao lado de cada peça e some à EF; as colunas Físico Mínimo e Força Mínima indicam o valor mínimo desses atributos para usar o equipamento.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Energia Física (EF)",
+   "tipo": "regra",
+   "aliases": [
+    "EF",
+    "Energia Física"
+   ],
+   "resumo": "Energia Física é a soma dos atributos Força e Físico com a EF Básica da raça, mais a absorção de armaduras, escudos, elmos e itens mágicos usados.",
+   "campos": {
+    "Como funciona": "EF = EF Básica da raça + Força + Físico (+ absorção dos equipamentos de defesa e bônus mágicos). O resultado com os equipamentos é o valor de EF em uso.",
+    "Valores": [
+     "Humano: 17 (exemplo: Força 3 e Físico 2 dá EF 22)",
+     "Elfo Sombrio: 12",
+     "Goura: 16",
+     "Meio-Orco: 18",
+     "Napóis: 14",
+     "Sekbete: 24"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Energia Heroica (EH)",
+   "tipo": "regra",
+   "aliases": [
+    "EH",
+    "Energia Heroica"
+   ],
+   "resumo": "No primeiro estágio, a Energia Heroica é o atributo Físico mais a EH Básica da profissão. Nos estágios seguintes, rola-se 1d10 e o resultado da tabela é somado ao Físico e adicionado à EH.",
+   "campos": {
+    "Valores": [
+     "EH Básica: Berserker 20, Feiticeiro 12",
+     "Por estágio (1d10): Berserker 1-2: 7, 3-5: 8, 6-8: 9, 9-10: 10",
+     "Feiticeiro 1-2: 3, 3-5: 4, 6-8: 5, 9-10: 6"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Idade, Altura e Peso das Raças das Terras Selvagens",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Os personagens começam a aventura no fim da adolescência; a altura pode variar 10% para cima ou para baixo da tabela.",
+   "campos": {
+    "Valores": [
+     "Elfo Sombrio: começa aos 25 anos, vive até cerca de 800; 1,55 m e 45 kg",
+     "Goura: atinge a idade adulta nos primeiros anos, expectativa de 30 anos; 1,80 m e 90 kg",
+     "Meio-Orco: adolescência aos 14 anos, vive cerca de 50; 1,70 m e 70 kg",
+     "Napóis: amadurece por volta dos 18, vive até cerca de 120; 1,65 m e 40 kg",
+     "Sekbete: adolescência por volta dos 40 anos, vive até 300; 2,10 m e 170 kg"
+    ],
+    "Nota": "Os Gouras aparecem aqui com expectativa de 30 anos, e os Sekbetes com adolescência aos 40 anos, enquanto a descrição dos Sekbetes diz maturidade física aos 10 anos; o livro não concilia.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    39
+   ]
+  },
+  {
+   "nome": "Pontos para Aquisição de Habilidades (Terras Selvagens)",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Na criação e a cada estágio, cada profissão recebe pontos para comprar habilidades; a tabela indica também os grupos penalizados e as habilidades aperfeiçoadas das novas profissões.",
+   "campos": {
+    "Valores": [
+     "Berserker: 12 pontos; grupo penalizado Conhecimento; habilidades aperfeiçoadas: Sobrevivência",
+     "Feiticeiro: 14 pontos; grupo penalizado Profissional; habilidades aperfeiçoadas: Sensitividade"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    40
+   ]
+  },
+  {
+   "nome": "Pontos para Grupos de Armas (Terras Selvagens)",
+   "tipo": "regra",
+   "aliases": [
+    "Habilidades de Combate"
+   ],
+   "resumo": "Cada profissão ganha pontos de combate na criação e a cada estágio para comprar níveis nos Grupos de Armas, cada grupo sendo uma habilidade separada. O nível não pode passar do Estágio, pontos sobrantes se acumulam e é permitido comprar mais de um nível de uma vez.",
+   "campos": {
+    "Como funciona": [
+     "Cada grupo custa conforme a dificuldade de manuseio das armas",
+     "Armas têm Força Mínima; com Força menor o personagem não a usa",
+     "O tamanho da raça limita ou facilita armas (X = faixa de altura não usa; 2m = duas mãos; 1m = uma mão; a espada de mão e meia é exceção)",
+     "Total na Arma = atributo da coluna Bônus + nível no grupo; somado às colunas L, M e P de defesa; dano de cada percentual (100/75/50/25%) soma a Força (exemplo: Machado de Guerra 20/15/10/5 com Força 3 dá 23/18/13/8)"
+    ],
+    "Valores": [
+     "Berserker: 8 pontos",
+     "Feiticeiro: 3 pontos"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    45,
+    46
+   ]
+  },
+  {
+   "nome": "Pontos para Técnicas de Combate (Terras Selvagens)",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Todas as profissões compram Técnicas de Combate com Pontos de Aquisição, na criação ou ao subir de estágio.",
+   "campos": {
+    "Valores": [
+     "Berserker: 7 pontos",
+     "Feiticeiro: 3 pontos"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    50,
+    51
+   ]
+  },
+  {
+   "nome": "Posses Iniciais (Terras Selvagens)",
+   "tipo": "regra",
+   "aliases": [
+    "Posses Iniciais"
+   ],
+   "resumo": "Cada personagem começa com equipamentos conforme sua profissão e uma arma simples que saiba usar (tenha nível no grupo).",
+   "campos": {
+    "Valores": [
+     "Berserker: roupa comum, botas, mochila de couro, armadura de couro leve, cinto, pederneiras, capa, par de luvas, uma arma de dano máximo 16 e 15 M.P.",
+     "Feiticeiro: roupa comum, botas, mochila de couro, manto com capuz, cinto, pederneiras, capa, par de luvas, uma arma de dano máximo 12 e 15 M.P."
+    ],
+    "Como funciona": "Opcionalmente, pegar a arma da lista e 20 M.P. e fazer a própria compra.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    32,
+    45
+   ]
+  },
+  {
+   "nome": "Combate às Cegas",
+   "tipo": "regra",
+   "aliases": [
+    "Combate às cegas"
+   ],
+   "resumo": "Regra do Manual de Regras reproduzida no LATS porque se soma às penalidades do combate aéreo e aquático. Cobre três situações, cada uma com um ajuste na Coluna de Resolução; a técnica Luta às Cegas reduz as penalidades.",
+   "campos": {
+    "Valores": [
+     "Escuridão Parcial (pouca luz): ajuste -7 na Coluna de Resolução",
+     "Cego ou Escuridão Total: ajuste -10",
+     "Lutando contra alguém invisível: ajuste -10, e a Falha (cor Verde) só ocorre se o atacante tirar 1 no dado"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Penalidades do Combate Aéreo e Aquático",
+   "tipo": "regra",
+   "aliases": [
+    "Voo e Natação",
+    "Combate Aéreo e Aquático (regras)"
+   ],
+   "resumo": "Regras situacionais para voo e natação, usadas pelo Mestre quando as raças das Terras Selvagens voam, nadam ou respiram debaixo d'água. Penalidades se acumulam entre si e com as de baixa visibilidade; casos não cobertos ficam ao critério do Mestre (arcos e armas à distância são ineficazes debaixo d'água e armas de contusão perdem muita eficácia).",
+   "campos": {
+    "Valores": [
+     "Combate aéreo: poucos ventos e sem precipitação: 0; ventos leves: -2 nos ataques; ventos fortes: -4; precipitação leve (chuva ou neve): -2; precipitação pesada (granizo): -4",
+     "Combate aquático: poucas correntes: 0; correntes leves: -2; correntezas fortes: -4; redemoinhos e turbilhões: -4"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    41,
+    42
+   ]
+  },
+  {
+   "nome": "Segurando a Respiração",
+   "tipo": "regra",
+   "aliases": [
+    "Asfixia"
+   ],
+   "resumo": "Segurar a respiração é dominado pelo atributo Físico. O personagem aguenta 4 + Físico rodadas fazendo outras atividades, ou o triplo se ficar imóvel e concentrado.",
+   "campos": {
+    "Como funciona": [
+     "Duração: 4 + Físico rodadas; imóvel e concentrado, multiplique por 3 (Físico 0: 4 rodadas, ou 12 imóvel)",
+     "A habilidade Aplicar Esforço estende o tempo",
+     "Esgotado o tempo o personagem respira o que houver (afogamento, sufocação) e fica 'asfixiado'",
+     "Asfixiado: age durante duas rodadas com um grau de dificuldade a mais em todos os testes",
+     "Depois cai incapacitado com -11 de EF e sofre 1 ponto de dano máximo a cada [Físico+1] rodadas até a morte aos -16",
+     "Resgate antes da morte: Medicina em 2 rodadas; sucesso médio faz respirar e expelir o líquido",
+     "Pode respirar espontaneamente com sucesso muito difícil no Físico ao passar de -15 de EF; venenos não são extraídos assim",
+     "O resgatado fica estável com a EF que tinha antes ou 1, o que for menor"
+    ],
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Quedas",
+   "tipo": "regra",
+   "aliases": [
+    "Tabela de Atenuação de Queda",
+    "Tabela de Críticos de Quedas"
+   ],
+   "resumo": "A cada 2 metros de queda o personagem sofre 1 ponto de dano na EF e um crítico especial da Tabela de Críticos de Quedas; a Energia Heroica é inútil contra queda. Saltos intencionais contam 2 metros a menos, e quedas na água 8 metros a menos.",
+   "campos": {
+    "Como funciona": [
+     "Armaduras médias somam 1 ponto de dano e pesadas 2 por cada 2 metros de queda (sem afetar o crítico)",
+     "Acrobacias: rolamento com o total na habilidade; a cor reduz a altura para dano e críticos",
+     "O Mestre pode atribuir distâncias maiores para superfícies macias (almofadas, tendas, molas)"
+    ],
+    "Valores": [
+     "Atenuação por cor: Verde +2 m; Branco nada; Amarelo -2 m; Laranja -4 m; Vermelho -6 m; Azul -8 m; Cinza -10 m",
+     "Críticos por altura (m): <4 nenhum; 4-7 torção de pé, manca dois dias; 8-11 quebra um braço (3 semanas); 12-15 quebra uma perna (1 mês); 16-19 quebra as duas pernas (1 mês de cama); 20-24 quebra perna e braço, inconsciente por uma hora; 25-29 hemorragia interna (cura por magia ou morre em um dia); 30-34 quebra da bacia, inconsciente por 3 dias, cura em 6 meses; 35-39 paraplégico; 40-50 tetraplégico; >50 morte instantânea"
+    ],
+    "Nota": "A associação entre faixas de altura e resultados foi reconstruída em ordem; a tabela do PDF veio embaralhada, e há 11 resultados para 10 faixas, por isso a lista pode estar deslocada em uma posição.",
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    42,
+    43
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Compatibilidade entre Raça e Profissão nas Terras Selvagens",
+   "para": "Terras Selvagens (criação de personagem)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Nomes dos Deuses nas Terras Selvagens",
+   "para": "Terras Selvagens (criação de personagem)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ajustes de Atributo das Raças das Terras Selvagens",
+   "para": "Terras Selvagens (criação de personagem)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Velocidade Base",
+   "para": "Terras Selvagens (criação de personagem)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Defesa Ativa e Passiva",
+   "para": "Terras Selvagens (criação de personagem)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Absorção",
+   "para": "Energia Física (EF)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Absorção",
+   "para": "Defesa Ativa e Passiva",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Energia Física (EF)",
+   "para": "Terras Selvagens (criação de personagem)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Energia Heroica (EH)",
+   "para": "Terras Selvagens (criação de personagem)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Idade, Altura e Peso das Raças das Terras Selvagens",
+   "para": "Terras Selvagens (criação de personagem)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Pontos para Aquisição de Habilidades (Terras Selvagens)",
+   "para": "Terras Selvagens (criação de personagem)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Pontos para Grupos de Armas (Terras Selvagens)",
+   "para": "Terras Selvagens (criação de personagem)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Pontos para Técnicas de Combate (Terras Selvagens)",
+   "para": "Terras Selvagens (criação de personagem)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Posses Iniciais (Terras Selvagens)",
+   "para": "Terras Selvagens (criação de personagem)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Penalidades do Combate Aéreo e Aquático",
+   "para": "Combate às Cegas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Segurando a Respiração",
+   "para": "Penalidades do Combate Aéreo e Aquático",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Quedas",
+   "para": "Penalidades do Combate Aéreo e Aquático",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Berserker",
+   "para": "Energia Heroica (EH)",
+   "tipo": "usa"
+  },
+  {
+   "de": "Feiticeiro",
+   "para": "Energia Heroica (EH)",
+   "tipo": "usa"
+  },
+  {
+   "de": "Berserker",
+   "para": "Pontos para Aquisição de Habilidades (Terras Selvagens)",
+   "tipo": "usa"
+  },
+  {
+   "de": "Feiticeiro",
+   "para": "Pontos para Aquisição de Habilidades (Terras Selvagens)",
+   "tipo": "usa"
+  }
+ ]
+}

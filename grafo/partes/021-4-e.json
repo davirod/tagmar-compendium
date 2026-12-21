@@ -1,0 +1,341 @@
+{
+  "livro": "021",
+  "paginas": [295, 304],
+  "entidades": [
+    {
+      "nome": "Gigante de Duas Cabeças",
+      "tipo": "criatura",
+      "aliases": ["Gigantes de Duas Cabeças", "Gigante de duas cabeças"],
+      "resumo": "Aberração de duas cabeças em um só corpo, nascida de um ritual de um elfo sombrio que uniu num só corpo Turagom e Turagor, filhos rivais do chefe gigante do fogo Tourogar, e transformou também seus guerreiros. Os demais gigantes, liderados por Taravor, os baniram. Têm calombos, deformações, cicatrizes, dentes afiados e mal formados; uma cabeça calva e a outra com pelugem rala avermelhada ou negra; chegam a 6,5 m e 2.400 kg. Cada cabeça pensa independente, falam um dialeto rosnado e vivem em cavernas no sul de Tagmar.",
+      "campos": {
+        "Categoria": "Raças Gigantes",
+        "Aparência": "Dois pescoços e cabeças num só corpo, com calombos, cicatrizes e dentes afiados; uma cabeça calva e outra com pelugem rala avermelhada ou negra",
+        "Comportamento": "Ferozes carnívoros e caçadores a qualquer hora; praticam antropofagia mas não apreciam carne de orcos e trols; não atacam grupos com mais de 10 nem criaturas muito mais poderosas; levam a caça viva à caverna; constroem armadilhas; cada cabeça pensa sozinha e discute com a outra",
+        "Organização": "Solitário, ocasionalmente em grupos de caça ou como guardiões de um mago, sem líder",
+        "Habitat": "Montanhas e Cordilheiras do sul de Tagmar, em grandes cavernas bem camufladas",
+        "Estágio": "17",
+        "Energia física (EF)": "101",
+        "Energia heroica (EH)": "238",
+        "Defesa": "M1",
+        "Ataques": "Clava, Porrete, Rochas (arremesso a até 30 m)",
+        "Habilidades": "Escalar Superfícies(16), Manusear Armadilhas(11), Seguir Trilhas(14), Trabalhos Manuais(6), Usar os Sentidos(16) / Fúria(23)",
+        "Magias e poderes especiais": "Visão Noturna 1",
+        "Peso e altura": "2400 Kg / 6,5 m de altura / 6,5 m de largura",
+        "Atributos": "INT(-3), AUR(0), CAR(-2), FOR(6), FIS(4), AGI(1), PER(6)",
+        "Pontos fortes": ["Duas cabeças tornam-no muito alerta e ótimo observador", "Fúria nível 10 (+5 na coluna de ataque) contra elfos e outros gigantes", "Excelente caçador e arremessador de pedras", "Vestes de pele equivalentes a armadura de couro rígido"],
+        "Pontos fracos": ["Baixa inteligência e ataques nervosos", "Odiado por todas as outras raças de gigantes (exceto os Ciclopes), que formam grupo para abatê-lo", "Covis detectáveis com Usar os Sentidos médio ou difícil"],
+        "Tesouro": "Quantidade razoável de tesouros de caçadas e pilhagens, guardados nas cavernas"
+      },
+      "paginas": [295, 296, 297]
+    },
+    {
+      "nome": "Gigante do Fogo",
+      "tipo": "criatura",
+      "aliases": ["Gigantes do Fogo"],
+      "resumo": "Os mais organizados e temidos dos gigantes, dedicados à pilhagem e à caça de escravos em comunidades vizinhas; sustentam-se também de criações mantidas por escravos e, se preciso, de antropofagia. Às vezes um líder mais inteligente unifica tribos em pequenos reinos com até 100 guerreiros, num reinado de terror que normalmente termina com a morte do líder. Modificam e fortificam as cavernas onde vivem e usam muitas armadilhas, sendo difícil tomar suas aldeias.",
+      "campos": {
+        "Categoria": "Raças Gigantes",
+        "Comportamento": "Pilham e caçam escravos; unificam tribos sob líder inteligente; fortificam cavernas e usam armadilhas; comuns usam cota de malha parcial e espadas, o líder couraça parcial e montante",
+        "Organização": "Grupo Médio",
+        "Habitat": "Locais muito quentes",
+        "Estágio": "Comum 17; Líder 20",
+        "Energia física (EF)": "Comum 88; Líder 105(111)",
+        "Energia heroica (EH)": "Comum 187; Líder 220",
+        "Defesa": "Comum M1; Líder P1",
+        "Ataques": "Comum: Espada, Rochas; Líder: Montante, Rochas",
+        "Habilidades": "Comum: Escalar Superfícies(17), Manusear Armadilhas(11), Trabalho em Metal(11), Usar os Sentidos(6); Líder: Escalar Superfícies(18), Liderança(10), Manusear Armadilhas(12), Persuasão(5), Trabalho em Metal(11), Usar os Sentidos(7)",
+        "Peso e altura": "Comum 1800 Kg / 5,5 m; Líder 2600 Kg / 6,5 m",
+        "Atributos": "Comum: INT(-2), AUR(0), CAR(-1), FOR(7), FIS(4), AGI(1), PER(1); Líder: INT(0), AUR(0), CAR(0), FOR(8), FIS(4), AGI(1), PER(2)",
+        "Pontos fortes": ["Muito organizados", "Aldeias fortificadas com armadilhas"],
+        "Pontos fracos": "Reinados de pilhagem normalmente terminam com a morte do líder",
+        "Tesouro": "Guardam tesouros nos lares",
+        "Variantes": ["Gigante do Fogo Comum (17)", "Gigante do Fogo Líder (20)"]
+      },
+      "paginas": [297]
+    },
+    {
+      "nome": "Gigante do Gelo",
+      "tipo": "criatura",
+      "aliases": ["Gigantes do Gelo"],
+      "resumo": "Os menos inteligentes dos gigantes, agressivos e temidos, sem agricultura e quase sem artesanato ou arte; recorrem às vezes à antropofagia e fazem expedições constantes de pilhagem e captura de escravos, por isso vivem em guerra permanente com as comunidades vizinhas, que organizam expedições punitivas. Moram em grandes complexos de cavernas bem camufladas, que não modificam, confiando em sua capacidade de combate.",
+      "campos": {
+        "Categoria": "Raças Gigantes",
+        "Comportamento": "Buscam sempre o combate corpo a corpo; se impossível, arremessam rochas a até 50 m; usam machados de guerra e lanças; peles equivalem a armadura de couro rígido",
+        "Organização": "Grupo Médio",
+        "Habitat": "Glacial, locais de neves eternas",
+        "Estágio": "Comum 14; Líder 17",
+        "Energia física (EF)": "Comum 80(86); Líder 90(96)",
+        "Energia heroica (EH)": "Comum 140; Líder 170",
+        "Defesa": "Comum M0; Líder M1",
+        "Ataques": "Comum: Machado, Rochas; Líder: Machado de Guerra (com uma mão), Rochas",
+        "Peso e altura": "Comum 1500 Kg / 5,5 m; Líder 1900 Kg / 6,5 m",
+        "Atributos": "Comum: INT(-3), AUR(0), CAR(-1), FOR(7), FIS(3), AGI(0), PER(0); Líder: INT(-1), AUR(0), CAR(0), FOR(8), FIS(3), AGI(1), PER(1)",
+        "Pontos fortes": "Imunes a qualquer feitiço baseado em frio",
+        "Pontos fracos": "Sangue quente: não sofrem efeitos adicionais de magias de fogo; menos inteligentes; em guerra permanente com as comunidades vizinhas; cavernas achadas com Usar os Sentidos Difícil",
+        "Tesouro": "Guardam tesouros nos lares",
+        "Variantes": ["Gigante do Gelo Comum (14)", "Gigante do Gelo Líder (17)"]
+      },
+      "paginas": [298]
+    },
+    {
+      "nome": "Raças Selvagens",
+      "tipo": "criatura",
+      "aliases": ["6.17 Raças Selvagens"],
+      "resumo": "Seção do Livro de Criaturas com raças selvagens humanoides, como bestiais, centauros, dragonianos e feratus.",
+      "campos": {},
+      "paginas": [300]
+    },
+    {
+      "nome": "Bestial",
+      "tipo": "criatura",
+      "aliases": ["Bestiais"],
+      "resumo": "Humanoide coberto de pelos, de rosto vagamente de urso com orelhas gigantescas, olhos pequenos, boca grande, dentes afiados, braços e pernas fortes e mãos que servem de garras. O pelo vai do branco ao marrom escuro. Segundo os sábios de Donatar, são exilados do Império, além da cordilheira do Muro, que se estabeleceram em montes e florestas perto das montanhas Morânicas e hoje se espalham pelo sul do continente. São guerreiros temíveis, odeiam anões e têm grande raiva dos humanos, e enxergam bem no escuro.",
+      "campos": {
+        "Categoria": "Raças Selvagens",
+        "Aparência": "Humanoide peludo, rosto com traços de urso, orelhas gigantescas, dentes afiados e mãos em garras; pelo do branco ao marrom escuro",
+        "Comportamento": "Surpreendem vigias e atacam com inteligência; líderes reúnem-se em conselhos para ataques conjuntos a vilas humanas; cada bando tem 3 a 8 cães de guerra e 2 a 4 cães de caça",
+        "Organização": "Grupo Pequeno",
+        "Habitat": "Florestas e montes",
+        "Estágio": "Comum 4; Líder 7",
+        "Energia física (EF)": "Comum 17; Líder 19",
+        "Energia heroica (EH)": "Comum 24; Líder 56",
+        "Defesa": "Comum L2; Líder M1",
+        "Ataques": "Comum: Lança leve, Maça; Líder: Lança leve, Maça de Armas",
+        "Habilidades": "Comum: Ações Furtivas(7), Escalar Superfícies(7), Seguir Trilhas(1), Usar os Sentidos(3) / Ataque Oportuno(4), Esquiva(6), Imprevisibilidade(4); Líder: Ações Furtivas(7), Escalar Superfícies(12), Lidar com Animais(3), Liderança(1), Persuasão(3), Seguir Trilhas(3), Usar os Sentidos(7) / Ataque Oportuno(9), Esquiva(8), Heroísmo(8)",
+        "Peso e altura": "Comum 72 Kg / 1,8 m; Líder 90 Kg / 2,3 m",
+        "Atributos": "Comum: INT(-1), AUR(0), CAR(0), FOR(2), FIS(1), AGI(2), PER(0); Líder: INT(0), AUR(0), CAR(0), FOR(4), FIS(1), AGI(1), PER(2)",
+        "Pontos fortes": ["Enxergam perfeitamente no escuro", "Guerreiros temíveis, capazes de surpreender o vigia mais atento"],
+        "Tesouro": "O bando possui tesouro",
+        "Variantes": ["Bestial Comum (4)", "Bestial Líder (7)"]
+      },
+      "paginas": [300]
+    },
+    {
+      "nome": "Centauro",
+      "tipo": "criatura",
+      "aliases": ["Centauros"],
+      "resumo": "Criatura com tronco e partes superiores de homem ou mulher bastante fortes e o resto do corpo de cavalo. Vive em clãs de 15 a 60 indivíduos, um terço machos, um terço fêmeas e o restante crianças e velhos não combatentes. São bravos, grandes caçadores e temíveis guerreiros, mas dão pouco valor às civilizações. Suas vilas são lideradas por um chefe militar e um conselho de anciãos. Isolacionistas, tratam todos os da raça como irmãos, têm sentimentos fortes e perenes e consideram outras raças forasteiros com quem é melhor não ter contato.",
+      "campos": {
+        "Categoria": "Raças Selvagens",
+        "Aparência": "Tronco humano forte sobre corpo de cavalo",
+        "Comportamento": "Isolacionistas e independentes; se um é atacado todos odeiam o atacante; amigo não-centauro é tratado como irmão",
+        "Organização": "Grupo Médio (clãs de 15 a 60)",
+        "Habitat": "Florestas, morros baixos",
+        "Estágio": "7",
+        "Energia física (EF)": "52",
+        "Energia heroica (EH)": "63",
+        "Defesa": "L1",
+        "Ataques": "Arco composto, Clava (também lanças pesadas)",
+        "Habilidades": "Ações Furtivas(2), Carpintaria(5), Manusear Armadilhas(4), Seguir Trilhas(7), Usar os Sentidos(4) / Ataque Oportuno(8), Carga de Quadrúpede(9)",
+        "Peso e altura": "625 Kg / 1,8 a 2,5 m",
+        "Atributos": "INT(1), AUR(0), CAR(-1), FOR(3), FIS(2), AGI(1), PER(1)",
+        "Pontos fortes": ["Velocidade e precisão com o arco", "Grandes caçadores e guerreiros"],
+        "Pontos fracos": "Ódio duradouro: dificilmente voltam atrás, embora reconheçam o erro quando descobrem que estavam enganados"
+      },
+      "paginas": [301]
+    },
+    {
+      "nome": "Dragoniano",
+      "tipo": "criatura",
+      "aliases": ["Dragonianos", "Povo Dragão"],
+      "resumo": "Raça criada pelo dragão do gelo Nevasca, a partir de crianças humanas transformadas em ritual mágico, para que o cultuassem e lhe dessem poder. Parecem humanos mais fortes e musculosos, de grandes mandíbulas, olhos de pupila fendida, escamas resistentes, cauda e cor do marfim ao areia. Em 1420 invadiram o reino de Abadom com uma revoada de dragões do gelo. Sem poder se reproduzir, formam uma sociedade baseada no ódio aos deuses e seus devotos, atacando cidades para obter crianças para o ritual. Vivem cerca de 500 anos, em tribos nômades de 10 a 30.",
+      "campos": {
+        "Categoria": "Raças Selvagens",
+        "Aparência": "Humanoides musculosos de grandes mandíbulas, olhos de pupilas fendidas, escamas resistentes e longo rabo; cor do marfim ao tom areia",
+        "Comportamento": "Arrogantes, consideram as outras raças inferiores; atacam cidades para obter crianças e sacrificam prisioneiros adultos; protegem muito os filhotes; rezam aos criadores",
+        "Organização": "Grupo Grande; tribos de 10 a 30 indivíduos, nômades",
+        "Habitat": "Abadom",
+        "Estágio": "Comum 3; Mago Menor 3; Rastreador 4; Mago Maior 5; Líder 8",
+        "Energia física (EF)": "Comum 22(25); Mago Menor 20; Rastreador 24(36); Mago Maior 20; Líder 24(40)",
+        "Energia heroica (EH)": "Comum 24; Mago Menor 27; Rastreador 36; Mago Maior 45; Líder 80",
+        "Defesa": "Comum M1; Mago Menor M0; Rastreador M3; Mago Maior M0; Líder P2",
+        "Ataques": "Garras, Hálito Congelante, Mordida; Lança leve (comum), Punhal e Espada (magos), Montante (líder)",
+        "Habilidades": "Comum: Ações Furtivas(4), Escalar Superfícies(6), Trabalhos Manuais(4), Usar os Sentidos(4) / Ataque Oportuno(4), Carga(4); Mago Menor: Liderança(4), Misticismo(4), Navegação(6) / Esquiva(3); Rastreador: Ações Furtivas(9), Escalar Superfícies(7), Lidar com Animais(2), Medicina(3), Seguir Trilhas(9), Usar os Sentidos(9), Venefício(4) / Ataque Oportuno(7), Esquiva(7), Imprevisibilidade(7); Mago Maior: Liderança(8), Medicina(6), Misticismo(11), Navegação(8) / Esquiva(5); Líder: Escalar Superfícies(13), Liderança(12), Usar os Sentidos(8) / Carga(11), Fúria(10), Imprevisibilidade(10), Voz de Comando(10)",
+        "Magias e poderes especiais": "Hálito Congelante uma vez ao dia (se atinge o físico, Resistência à Magia ou paralisia por 3 rodadas). Mago Menor: Dardos de Gelo 3, Armadura Elemental 1, Detecção de Magia 2, Invisibilidade 2; Rastreador: Armadura Elemental 3 e habilidades de rastreamento; Mago Maior: Dardos de Gelo 5, Armadura Elemental 3, Detecção de Magia 4, Invisibilidade 4, Desintegração 4",
+        "Peso e altura": "Comum 115 Kg / 1,7 m; Mago Menor 85 Kg / 1,8 m; Rastreador 126 Kg / 1,9 m; Mago Maior 85 Kg / 2 m; Líder 120 Kg / 2,2 m",
+        "Atributos": "Comum: INT(0), AUR(1), CAR(0), FOR(1), FIS(1), AGI(1), PER(1); Mago Menor: INT(2), AUR(3), CAR(2), FOR(0), FIS(2), AGI(0), PER(2); Rastreador: INT(1), AUR(2), CAR(0), FOR(2), FIS(2), AGI(3), PER(3); Mago Maior: INT(3), AUR(4), CAR(2), FOR(0), FIS(2), AGI(0), PER(2); Líder: INT(1), AUR(2), CAR(2), FOR(3), FIS(3), AGI(2), PER(2)",
+        "Pontos fortes": ["Hálito Congelante", "Escamas resistentes", "+5 colunas para se esconder em desertos de areia ou gelo", "Cauda dá +5 colunas em testes de agilidade contra Carga", "Ao defender os filhotes ganham +30 EH e +5 colunas"],
+        "Pontos fracos": "Incapazes de se reproduzir; incapazes de se tornar devotos fiéis, o que frustrou os criadores",
+        "Variantes": ["Dragoniano Comum (3)", "Dragoniano Mago Menor (3)", "Dragoniano Rastreador (4)", "Dragoniano Mago Maior (5)", "Dragoniano Líder (8)"]
+      },
+      "paginas": [302, 303, 304]
+    },
+    {
+      "nome": "Tourogar",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Líder idoso e inteligente de uma temida tribo de gigantes do fogo perto do Vulcão Forja, com mais de 100 guerreiros e um vasto tesouro. Para acabar com a rixa dos filhos Turagom e Turagor, pagou todo o tesouro a um elfo sombrio que os fundiu num só corpo; morreu aliviado e foi para a morada de Cruine.",
+      "campos": { "Raça": "Gigante do Fogo", "Cargo": "Líder do clã", "Onde está": "Morreu; foi para a morada de Cruine" },
+      "paginas": [295]
+    },
+    {
+      "nome": "Turagom",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Filho mais inteligente e sádico de Tourogar; rival do irmão Turagor, foi fundido a ele num só corpo, originando o primeiro Gigante de Duas Cabeças.",
+      "campos": { "Raça": "Gigante do Fogo", "Personalidade": "Inteligente e sádico" },
+      "paginas": [295]
+    },
+    {
+      "nome": "Turagor",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Filho mais forte e estúpido de Tourogar; rival do irmão Turagom, foi fundido a ele num só corpo, originando o primeiro Gigante de Duas Cabeças.",
+      "campos": { "Raça": "Gigante do Fogo", "Personalidade": "Forte e estúpido" },
+      "paginas": [295]
+    },
+    {
+      "nome": "Taravor",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Fiel capitão de Tourogar; após a transformação dos filhos, liderou o restante da tribo na expulsão dos gigantes de duas cabeças.",
+      "campos": { "Raça": "Gigante do Fogo", "Cargo": "Capitão de Tourogar e líder do restante da tribo" },
+      "paginas": [295, 296]
+    },
+    {
+      "nome": "Vulcão Forja",
+      "tipo": "local",
+      "aliases": ["Forja"],
+      "resumo": "Vulcão perto do qual viveu a tribo de gigantes do fogo de Tourogar, onde o elfo sombrio evocou um servo dos planos inferiores.",
+      "campos": {},
+      "paginas": [295]
+    },
+    {
+      "nome": "Nevasca",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Dragão do gelo que, ao fim do 2º ciclo, entendeu que o poder divino vem da adoração, e criou os Dragonianos para cultuá-lo, escondendo-os nas cavernas da cordilheira de Sotopor.",
+      "campos": { "Raça": "Dragão do Gelo" },
+      "paginas": [302]
+    },
+    {
+      "nome": "Asa do Inverno",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Dragão do gelo que, com Presas Geladas, descobriu o segredo de Nevasca e sugeriu que os dragonianos interagissem com o mundo.",
+      "campos": { "Raça": "Dragão do Gelo" },
+      "paginas": [302]
+    },
+    {
+      "nome": "Presas Geladas",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Dragão do gelo que, com Asa do Inverno, descobriu o segredo de Nevasca e sugeriu que os dragonianos interagissem com o mundo.",
+      "campos": { "Raça": "Dragão do Gelo" },
+      "paginas": [302]
+    },
+    {
+      "nome": "Sotopor",
+      "tipo": "regiao",
+      "aliases": ["cordilheira de Sotopor"],
+      "resumo": "Cordilheira com complexo de cavernas onde Nevasca escondeu os dragonianos e para onde os dragões do gelo se retiraram após a guerra.",
+      "campos": { "Terreno": "Cordilheira" },
+      "paginas": [302]
+    },
+    {
+      "nome": "Abadom",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "Reino rico e próspero do Mundo Conhecido, destruído em 1420 pela invasão de dragões do gelo e dragonianos, e hoje território das tribos dragonianas.",
+      "campos": { "Governo": "Reino" },
+      "paginas": [302]
+    },
+    {
+      "nome": "Invasão de Abadom",
+      "tipo": "evento",
+      "aliases": ["guerra de Abadom"],
+      "resumo": "Em 1420, uma revoada de dragões do gelo seguida por uma horda de dragonianos invadiu Abadom atrás de riquezas; dragões do fogo aproveitaram para aumentar seus tesouros, e meses de destruição selaram o fim do reino.",
+      "campos": { "Quando": "Ano 1420", "Onde": "Abadom", "Consequências": "Fim do reino; dragões do gelo destruíram muitos dragonianos e se retiraram a Sotopor; os remanescentes viraram tribos nômades em Abadom" },
+      "paginas": [302]
+    },
+    {
+      "nome": "Dragão do Fogo",
+      "tipo": "criatura",
+      "aliases": ["Dragões do Fogo"],
+      "resumo": "Dragão que aproveitou a invasão de Abadom para aumentar seu tesouro; o espectro do Dragão Fantasma lembra um dragão do fogo robusto.",
+      "campos": {},
+      "paginas": [302]
+    },
+    {
+      "nome": "Elfo",
+      "tipo": "raca",
+      "aliases": ["Elfos"],
+      "resumo": "Raça citada como alvo do ódio mortal dos gigantes de duas cabeças; sem relação de sentimento dos bestiais.",
+      "campos": {},
+      "paginas": [296]
+    },
+    {
+      "nome": "Humano",
+      "tipo": "raca",
+      "aliases": ["Humanos"],
+      "resumo": "Raça alvo da grande raiva dos bestiais, cujas vilas são atacadas, e cujas crianças são usadas por dragonianos no ritual de criação.",
+      "campos": {},
+      "paginas": [300]
+    },
+    {
+      "nome": "Império",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "Terras a leste do mundo conhecido, além da cordilheira do Muro, de onde vêm os exilados bestiais.",
+      "campos": {},
+      "paginas": [300]
+    },
+    {
+      "nome": "Montanhas Morânicas",
+      "tipo": "regiao",
+      "aliases": ["Morânicas"],
+      "resumo": "Montanhas perto das quais os bestiais se estabeleceram em verdes montes e florestas.",
+      "campos": { "Terreno": "Montanhas" },
+      "paginas": [300]
+    },
+    {
+      "nome": "Donatar",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Lugar de cujos sábios vem a descoberta sobre a origem dos bestiais.",
+      "campos": {},
+      "paginas": [300]
+    }
+  ],
+  "relacoes": [
+    { "de": "Gigante de Duas Cabeças", "para": "Raças Gigantes", "tipo": "tipo_de" },
+    { "de": "Gigante do Fogo", "para": "Raças Gigantes", "tipo": "tipo_de" },
+    { "de": "Gigante do Gelo", "para": "Raças Gigantes", "tipo": "tipo_de" },
+    { "de": "Bestial", "para": "Raças Selvagens", "tipo": "tipo_de" },
+    { "de": "Centauro", "para": "Raças Selvagens", "tipo": "tipo_de" },
+    { "de": "Dragoniano", "para": "Raças Selvagens", "tipo": "tipo_de" },
+    { "de": "Gigante de Duas Cabeças", "para": "Gigante do Fogo", "tipo": "originario_de" },
+    { "de": "Gigante de Duas Cabeças", "para": "Elfo", "tipo": "inimigo_de" },
+    { "de": "Gigante de Duas Cabeças", "para": "Gigante da Colina", "tipo": "inimigo_de" },
+    { "de": "Gigante de Duas Cabeças", "para": "Gigante do Fogo", "tipo": "inimigo_de" },
+    { "de": "Gigante de Duas Cabeças", "para": "Gigante do Gelo", "tipo": "inimigo_de" },
+    { "de": "Gigante de Duas Cabeças", "para": "Orco", "tipo": "relacionado_a" },
+    { "de": "Tourogar", "para": "Gigante do Fogo", "tipo": "membro_de" },
+    { "de": "Tourogar", "para": "Vulcão Forja", "tipo": "habita" },
+    { "de": "Turagom", "para": "Tourogar", "tipo": "parente_de" },
+    { "de": "Turagor", "para": "Tourogar", "tipo": "parente_de" },
+    { "de": "Turagom", "para": "Turagor", "tipo": "inimigo_de" },
+    { "de": "Taravor", "para": "Tourogar", "tipo": "serve_a" },
+    { "de": "Gigante do Fogo", "para": "Vulcão Forja", "tipo": "habita" },
+    { "de": "Tourogar", "para": "Gigante de Duas Cabeças", "tipo": "relacionado_a" },
+    { "de": "Taravor", "para": "Gigante de Duas Cabeças", "tipo": "inimigo_de" },
+    { "de": "Bestial", "para": "Anão", "tipo": "inimigo_de" },
+    { "de": "Bestial", "para": "Humano", "tipo": "inimigo_de" },
+    { "de": "Bestial", "para": "Império", "tipo": "originario_de" },
+    { "de": "Bestial", "para": "Montanhas Morânicas", "tipo": "habita" },
+    { "de": "Bestial", "para": "Donatar", "tipo": "relacionado_a" },
+    { "de": "Nevasca", "para": "Dragoniano", "tipo": "criou" },
+    { "de": "Nevasca", "para": "Dragão do Gelo", "tipo": "tipo_de" },
+    { "de": "Asa do Inverno", "para": "Dragão do Gelo", "tipo": "tipo_de" },
+    { "de": "Presas Geladas", "para": "Dragão do Gelo", "tipo": "tipo_de" },
+    { "de": "Dragoniano", "para": "Nevasca", "tipo": "cultua" },
+    { "de": "Dragoniano", "para": "Abadom", "tipo": "habita" },
+    { "de": "Dragoniano", "para": "Dragão do Gelo", "tipo": "serve_a" },
+    { "de": "Dragoniano", "para": "Invasão de Abadom", "tipo": "participou_de" },
+    { "de": "Dragão do Gelo", "para": "Invasão de Abadom", "tipo": "participou_de" },
+    { "de": "Dragão do Fogo", "para": "Invasão de Abadom", "tipo": "participou_de" },
+    { "de": "Invasão de Abadom", "para": "Abadom", "tipo": "ocorreu_em" },
+    { "de": "Dragão do Gelo", "para": "Sotopor", "tipo": "habita" },
+    { "de": "Dragoniano", "para": "Humano", "tipo": "inimigo_de" }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "livro": "032",
+  "paginas": [1, 38],
+  "entidades": [
+    {
+      "nome": "O Arado de Ouro",
+      "tipo": "obra",
+      "aliases": ["Tagmar – O Arado de Ouro"],
+      "resumo": "Segunda aventura oficial de Tagmar 3, escrita por Marcelo Rodrigues e Flávio Lobo Cordeiro (original de 1992, republicada pelo Projeto Tagmar em 2019). Os personagens são chamados à cidade de Tória, em Calco, durante a festa da colheita, para ajudar o sacerdote Solonius Primus. Exige o Manual de Regras de Tagmar e pode usar miniaturas e tabuleiro de encaixe.",
+      "campos": {
+        "Estágio recomendado": "Aventura para grupo de 3 a 6 personagens; o texto traz PdMs de Estágio 1 a 4 e um mago de Estágio 13 e não indica o Estágio dos jogadores",
+        "Onde se passa": "Tória (Calco) e as montanhas ao redor, até a Cabana da Mina",
+        "Sinopse": "Em 5 partes: (1) chegada a Tória e à Estalagem Trevo de Quatro Folhas; (2) o sumo-sacerdote Augustus Potos revela que o Arado Sagrado de Sevides foi roubado e que Solonius sumiu; (3) investigação: casa de Solonius, o livro 'Mapas de Calco' com página arrancada, o anão Imiril Pégrande que tem outro exemplar, e a trilha para as cabanas nas montanhas; o mago eremita Mildor só indica a cabana certa se o grupo lhe trouxer 3 morcegos de uma caverna (aranhas gigantes, espada mágica Aristarco); (4) a Cabana da Mina, esconderijo subterrâneo do demonista Zoster Nospell, que quer oferecer o arado a Antredom; Solonius está preso na área 19; (5) retorno a Tória, onde Augustus paga 2 moedas de ouro por aventureiro.",
+        "Ganchos": ["Carta de Solonius Primus enviada ao Barão Rimbard (para quem jogou 'O Templo e o Casamento') ou a cada jogador", "Prazo de 3 dias até a cerimônia de oferenda a Sevides", "Recompensa da igreja de Sevides"],
+        "Pontos de Experiência": "Bônus de 1 a 3 pontos por iniciativa, sutileza, bravura ou heroísmo, listados ao fim de cada parte",
+        "Nota": "O livro cita o início por 'O Casamento', 'O Templo e O Casamento' e 'O Templo de Todos os Deuses' como se fossem a mesma aventura anterior."
+      },
+      "paginas": [4, 5, 21, 27]
+    },
+    {
+      "nome": "O Templo de Todos os Deuses",
+      "tipo": "obra",
+      "aliases": ["O Casamento", "O Templo e O Casamento", "O Templo e o Casamento"],
+      "resumo": "Aventura anterior de Tagmar 3, citada como opcional: os personagens que a jogaram salvaram a família Rimbard e já conhecem o Barão Rimbard e o garoto Príamo.",
+      "campos": {},
+      "paginas": [5, 12]
+    },
+    {
+      "nome": "Tória",
+      "tipo": "cidade",
+      "aliases": ["O Celeiro de Tagmar"],
+      "resumo": "Próspera cidade do interior de Calco, no sul do país, chamada por seus habitantes de 'O Celeiro de Tagmar' por sua enorme produção de grãos. Mantém economia agrícola e boas relações com os comerciantes de Plana, que compram parte da colheita e vendem sementes. Cultua Sevides e todo ano, na época da colheita, faz uma grande festa que atrai gente importante de Calco e de países distantes.",
+      "campos": {
+        "Reino": "Calco",
+        "Governante": "Augustus Potos lidera os seguidores de Sevides e tem a palavra final em questões da cidade",
+        "Conhecida por": ["Produtividade agrícola, apesar das terras pouco férteis ao redor", "Festival da colheita", "Arado sagrado de Sevides"],
+        "Religião": "Sevides, deus da agricultura, cultuado pela seita Geofilus",
+        "Economia": "Agricultura; compra sementes de Plana",
+        "Defesa": "Milícia formada por habitantes e soldados contratados, reforçada na época da festa (quase 200 homens)",
+        "Origem": "Lenda diz que foi fundada por Maramar, agricultor abençoado por Sevides"
+      },
+      "paginas": [5, 6, 7]
+    },
+    {
+      "nome": "Calco",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "País cujo sul abriga Tória, que lhe garante boa autonomia na produção de alimentos, de modo que compra de outros países só o mínimo necessário. Tem um rei (Hemilanor), conta com a Floresta de Aberdin e é vizinho de Plana.",
+      "campos": {
+        "Governante": "Rei Hemilanor",
+        "Economia": "Em geral voltada a outras bases; Tória mantém a agricultura",
+        "Jogo típico": "Roxi, jogo de dados muito comum no país"
+      },
+      "paginas": [5, 6]
+    },
+    {
+      "nome": "Plana",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "País vizinho de Calco cujos comerciantes compram boa parte da colheita de Tória e vendem sementes de ótima qualidade. É onde fica o Lago Denégrio e onde Aleki monta outra base da seita de Antredom.",
+      "campos": {},
+      "paginas": [5, 28, 31]
+    },
+    {
+      "nome": "Eredra",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "País tradicionalmente agrícola, de onde vêm os superiores de Augustus Potos e o grande culto a Sevides. Foi lá que Solonius encontrou a seita de Sevides e onde Zoster e Aleki foram criados por seitas que recolhiam órfãos de uma grande peste.",
+      "campos": {
+        "Religião": "Culto a Sevides, Quiris e Liris, entre outros",
+        "Economia": "Agrícola"
+      },
+      "paginas": [5, 27, 28]
+    },
+    {
+      "nome": "Marana",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "Terra natal de Solonius Primus, que ali foi criado por uma família de pequeninos.",
+      "campos": {},
+      "paginas": [28]
+    },
+    {
+      "nome": "Acordo",
+      "tipo": "regiao",
+      "aliases": ["montanhas de Acordo"],
+      "resumo": "Lugar de origem da família de anões mineiros de Imiril Pégrande. Lenda de Calco diz que Imiril teria o mapa de um tesouro escondido nas montanhas de Acordo.",
+      "campos": {
+        "Nota": "O livro não diz se Acordo é reino ou região."
+      },
+      "paginas": [29]
+    },
+    {
+      "nome": "Abrasil",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Localidade na estrada que sai de Tória para noroeste, junto à qual começa a trilha das montanhas. Mildor mora nos limites das matas ao sul de Abrasil.",
+      "campos": {},
+      "paginas": [13, 29]
+    },
+    {
+      "nome": "Lago Denégrio",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Região em Plana aterrorizada pelo mago Cardigam e seus piratas, motivo pelo qual a espada Aristarco foi forjada.",
+      "campos": {},
+      "paginas": [31]
+    },
+    {
+      "nome": "Vulcão Forja",
+      "tipo": "regiao",
+      "aliases": ["Forja"],
+      "resumo": "Vulcão de cujas entranhas vem o aço místico usado para forjar a espada Aristarco.",
+      "campos": {},
+      "paginas": [31]
+    },
+    {
+      "nome": "Floresta de Aberdin",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Floresta onde existe a madeira de lei Alerubra, cuja extração era controlada por uma colônia mista de humanos e meio-elfos fundada por Mildor.",
+      "campos": {
+        "Recursos": "Madeira de lei Alerubra"
+      },
+      "paginas": [29]
+    },
+    {
+      "nome": "Estalagem Trevo de Quatro Folhas",
+      "tipo": "local",
+      "aliases": ["Hospedaria Trevo de Quatro Folhas", "Estalagem e Hospedaria Trevo de Quatro Folhas"],
+      "resumo": "Casa de dois andares no centro de Tória, uma das estalagens mais recomendadas. No térreo há taverna com balcão, mesas e jogo de Roxi; no andar de cima, hospedaria com 10 quartos. É o ponto de encontro marcado por Solonius.",
+      "campos": {
+        "Onde fica": "Centro de Tória, junto à praça",
+        "Dono": "Cheval Torini",
+        "Preços": "Quarto simples 4 m.c.; quarto casal 1 m.p.; casal luxo 3 m.p.; caneca de vinho de Tória 1 m.c.; jarra de vinho de Tória 2 m.c.; prato feito 2 m.c.; refeição completa 6 m.c.; provisões para uma semana 2 m.p. (a tabela do livro está embaralhada)",
+        "Frequentadores": ["Imiril Pégrande", "Raffestin", "Rolf, o lançador"]
+      },
+      "paginas": [7, 8]
+    },
+    {
+      "nome": "Casa de Augustus Potos",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Choupana simples de madeira e palha, arrumada e prática, com sala-biblioteca, quarto, quarto de hóspedes e despensa. Ali Augustus fala em sigilo aos personagens sobre o roubo do arado.",
+      "campos": {
+        "Onde fica": "Tória"
+      },
+      "paginas": [11]
+    },
+    {
+      "nome": "Casa de Solonius Primus",
+      "tipo": "local",
+      "aliases": ["Casa de Solonius"],
+      "resumo": "Choupana parecida com a de Augustus, em Tória. Está com a porta encostada e a fechadura quebrada, revirada, com livros espalhados e sangue seco no chão.",
+      "campos": {
+        "Onde fica": "Tória",
+        "Segredo": "Sobre uma mesinha está aberto o livro 'Mapas de Calco', de Imiril Pégrande, com uma página arrancada. O sangue tem cerca de dois dias (Usar os Sentidos Difícil)."
+      },
+      "paginas": [12]
+    },
+    {
+      "nome": "Cascatinha",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Pequena cascata a noroeste de Tória, na estrada para Abrasil, com pedras arrumadas em um lago que serve de bebedouro. É onde começa a trilha para as montanhas, rio acima, e onde os cavalos ficam com Príamo.",
+      "campos": {
+        "Onde fica": "Noroeste de Tória, na estrada para Abrasil",
+        "Dificuldade": "Achar a trilha exige Usar os Sentidos (Difícil)"
+      },
+      "paginas": [13, 15]
+    },
+    {
+      "nome": "Cabanas Abandonadas",
+      "tipo": "local",
+      "aliases": ["As Cabanas Abandonadas"],
+      "resumo": "Várias cabanas de madeira ao fim de trilhas bifurcadas nas montanhas. Estão vazias, com a fechadura quebrada e apenas objetos velhos. Servem para o Mestre fazer o grupo perder tempo.",
+      "campos": {
+        "Onde fica": "Montanhas acima da Cascatinha, a cerca de duas horas e meia de caminhada",
+        "Segredo": "Nenhuma delas é o esconderijo dos ladrões; a terceira cabana encontrada é a do eremita Mildor."
+      },
+      "paginas": [15, 16]
+    },
+    {
+      "nome": "Cabana de Mildor",
+      "tipo": "local",
+      "aliases": ["Cabana do Eremita"],
+      "resumo": "Cabana simples nas montanhas onde vive o mago eremita Mildor, com prateleiras de livros e frascos de conteúdo exótico. Há uma aura forte e benigna no local e plantores escondidos na mata em volta.",
+      "campos": {
+        "Onde fica": "Montanhas ao sul de Abrasil",
+        "Habitantes": "Mildor e quatro Plantores (3 soldados e 1 líder)",
+        "Segredo": "Mildor ataca com todo o seu poder quem o agredir; seus servos plantores só são percebidos com magia."
+      },
+      "paginas": [16, 17]
+    },
+    {
+      "nome": "Caverna dos Morcegos",
+      "tipo": "local",
+      "aliases": ["A Caverna"],
+      "resumo": "Pequena caverna a cerca de dez metros acima de um córrego de águas cristalinas, perto da cabana de Mildor, onde vivem os morcegos que o eremita pede ao grupo. Só entra uma pessoa por vez e há dois salões.",
+      "campos": {
+        "Onde fica": "A dois minutos de caminhada atrás da Cabana de Mildor",
+        "Perigos": "Aranhas Gigantes (2, mais uma para grupo de 6 e menos uma para grupo de 3)",
+        "Tesouro": "Teia de aranha (1 m.o., Negociação Médio); espada mágica Aristarco no segundo salão",
+        "Segredo": "A segunda aranha sai de um buraco que é passagem para o segundo salão, onde dois esqueletos guardam a espada Aristarco (Sensitividade Difícil percebe o item mágico)."
+      },
+      "paginas": [18, 19, 20]
+    },
+    {
+      "nome": "Cabana da Mina",
+      "tipo": "local",
+      "aliases": ["Esconderijo de Zoster"],
+      "resumo": "Grande cabana numa clareira cercada por barranco de 6 m em forma de U, entrada de um complexo subterrâneo de mina abandonada. É o esconderijo do demonista Zoster Nospell e seus cultistas de Antredom, a dois dias de viagem de Tória.",
+      "campos": {
+        "Onde fica": "Montanhas, a um dia de viagem da cabana de Mildor",
+        "Perigos": ["3 guardas e 1 cachorro", "2 sentinelas em guaritas camufladas", "Fosso camuflado com Mastim Infernal (área 12)", "Cultistas e Zoster no templo (área 13)", "Zumbi Consciente na cela (área 20)"],
+        "Áreas": "Clareira (1), cozinha (6), despensa (7), adega com passagem secreta (8), sala da guarda (10), templo (13), quarto dos cultistas (14), quarto de Zoster (15), celas (17 a 20), sala do tenente (21)",
+        "Segredo": "A garrafa no fundo da adega, girada para a esquerda, abre a passagem secreta; para a direita, abre um alçapão (3 de dano na EF). O cozinheiro Fassete só conhece a casa até a área 8."
+      },
+      "paginas": [21, 22, 23, 24, 25, 26, 27]
+    },
+    {
+      "nome": "Templo de Antredom",
+      "tipo": "local",
+      "aliases": ["Templo (área 13)"],
+      "resumo": "Sala escavada em pedra bruta (3m x 5m) dentro da Cabana da Mina, com pentagrama no chão e esteiras de palha onde os cultistas rezam. É o ponto decisivo da aventura.",
+      "campos": {
+        "Onde fica": "Área 13 da Cabana da Mina",
+        "Perigos": "Zoster, cultistas (em média 2 mais 1 por jogador); porta rangente que abre para fora e só deixa passar 2 pessoas por vez",
+        "Segredo": "O arado repousa sobre o pentagrama envolto por luz púrpura que some quando Zoster sai. Ele foge por passagem secreta trancada por dentro, após usar Escuridão."
+      },
+      "paginas": [24, 25]
+    },
+    {
+      "nome": "Festival da Colheita de Tória",
+      "tipo": "evento",
+      "aliases": ["Grande Festival", "Festa da colheita"],
+      "resumo": "Festa anual de Tória na época da colheita, para comemorar a dádiva de Sevides. É famosa em Calco e em países distantes. Começa com a cerimônia de oferenda ao arado sagrado, que não pode falhar sem trazer a ira divina.",
+      "campos": {
+        "Onde": "Tória"
+      },
+      "paginas": [6, 13]
+    },
+    {
+      "nome": "Cerimônia de Gultar",
+      "tipo": "evento",
+      "aliases": [],
+      "resumo": "Teste secreto a que passou o Rei Hemilanor, destinado a avaliar as intenções e capacidades do rei e dos conselheiros. Desde então Mildor se afastou da Floresta de Aberdin.",
+      "campos": {
+        "Onde": "Calco"
+      },
+      "paginas": [29]
+    }
+  ],
+  "relacoes": [
+    { "de": "O Arado de Ouro", "para": "Tória", "tipo": "se_passa_em" },
+    { "de": "O Arado de Ouro", "para": "Estalagem Trevo de Quatro Folhas", "tipo": "se_passa_em" },
+    { "de": "O Arado de Ouro", "para": "Cascatinha", "tipo": "se_passa_em" },
+    { "de": "O Arado de Ouro", "para": "Cabanas Abandonadas", "tipo": "se_passa_em" },
+    { "de": "O Arado de Ouro", "para": "Cabana de Mildor", "tipo": "se_passa_em" },
+    { "de": "O Arado de Ouro", "para": "Caverna dos Morcegos", "tipo": "se_passa_em" },
+    { "de": "O Arado de Ouro", "para": "Cabana da Mina", "tipo": "se_passa_em" },
+    { "de": "O Arado de Ouro", "para": "O Templo de Todos os Deuses", "tipo": "relacionado_a" },
+    { "de": "Tória", "para": "Calco", "tipo": "fica_em" },
+    { "de": "Tória", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Calco", "para": "Plana", "tipo": "faz_fronteira_com" },
+    { "de": "Tória", "para": "Plana", "tipo": "comercia_com" },
+    { "de": "Estalagem Trevo de Quatro Folhas", "para": "Tória", "tipo": "fica_em" },
+    { "de": "Estalagem Trevo de Quatro Folhas", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Casa de Augustus Potos", "para": "Tória", "tipo": "fica_em" },
+    { "de": "Casa de Augustus Potos", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Casa de Solonius Primus", "para": "Tória", "tipo": "fica_em" },
+    { "de": "Casa de Solonius Primus", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Cascatinha", "para": "Tória", "tipo": "relacionado_a" },
+    { "de": "Cascatinha", "para": "Abrasil", "tipo": "relacionado_a" },
+    { "de": "Cascatinha", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Cabanas Abandonadas", "para": "Cascatinha", "tipo": "relacionado_a" },
+    { "de": "Cabanas Abandonadas", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Cabana de Mildor", "para": "Abrasil", "tipo": "relacionado_a" },
+    { "de": "Cabana de Mildor", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Caverna dos Morcegos", "para": "Cabana de Mildor", "tipo": "relacionado_a" },
+    { "de": "Caverna dos Morcegos", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Cabana da Mina", "para": "Cabana de Mildor", "tipo": "relacionado_a" },
+    { "de": "Cabana da Mina", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Templo de Antredom", "para": "Cabana da Mina", "tipo": "fica_em" },
+    { "de": "Templo de Antredom", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Abrasil", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Floresta de Aberdin", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Lago Denégrio", "para": "Plana", "tipo": "fica_em" },
+    { "de": "Festival da Colheita de Tória", "para": "Tória", "tipo": "ocorreu_em" },
+    { "de": "Festival da Colheita de Tória", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Cerimônia de Gultar", "para": "Calco", "tipo": "ocorreu_em" },
+    { "de": "Marana", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Eredra", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Plana", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Calco", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Acordo", "para": "O Arado de Ouro", "tipo": "aparece_em" },
+    { "de": "Vulcão Forja", "para": "Plana", "tipo": "relacionado_a" }
+  ]
+}

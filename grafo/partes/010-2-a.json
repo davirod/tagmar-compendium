@@ -1,0 +1,1024 @@
+{
+ "livro": "010",
+ "paginas": [
+  64,
+  67
+ ],
+ "entidades": [
+  {
+   "nome": "Mar de Suz",
+   "tipo": "regiao",
+   "aliases": [
+    "Suz"
+   ],
+   "resumo": "Mar a que dá acesso o litoral dos Mangues. Navegá-lo é considerado ato de grande coragem ou completa loucura, por causa das grandes tempestades, sobretudo na região dos Galpas. Na prática é uma barreira que impede o acesso por mar às terras a leste das Estepes Vítreas.",
+   "campos": {
+    "Clima": "Tempestades muito comuns, principalmente perto dos Galpas",
+    "Perigos": [
+     "Grandes tempestades",
+     "Naufrágios"
+    ]
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Arquipélago de Galpas",
+   "tipo": "regiao",
+   "aliases": [
+    "Galpas",
+    "Galpas"
+   ],
+   "resumo": "Arquipélago visível do litoral dos Mangues, olhando para o Sul, adiante no Mar de Suz. Os Napóis contam que parece ter sido habitado: há inúmeras ruínas, marcos e torres espalhadas pelas ilhas, de arquitetura que lembra a anã. Os anões de Blur se irritam quando o assunto surge. Acredita-se que hoje seus únicos moradores sejam os Tritões.",
+   "campos": {
+    "Habitantes": "Tritões (provavelmente)",
+    "Perigos": "Tempestades do Mar de Suz impedem o acesso; a distância impede voo dos Napóis"
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Mangues",
+   "tipo": "regiao",
+   "aliases": [
+    "Pântanos dos Mangues"
+   ],
+   "resumo": "Região de pântanos e lama no litoral do Mar de Suz, habitada por Sekbets, Napóis e Gouras. Nela fica Uno, fundada pelo Capitão Edil Nargo. Há ruínas antigas com profecias, mortos que parecem cada vez mais fortes e histórias de palácios soterrados na lama.",
+   "campos": {
+    "Habitantes": [
+     "Sekbets",
+     "Napóis",
+     "Gouras",
+     "Tritões e aquamarinos (contato)"
+    ],
+    "Perigos": [
+     "Mortos dos mangues",
+     "Transmorfos",
+     "Tensão entre Sekbets e Napóis"
+    ]
+   },
+   "paginas": [
+    64,
+    65
+   ]
+  },
+  {
+   "nome": "Uno",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade fundada e estruturada pelo Capitão Edil Nargo nos Mangues, depois que ele venceu Mini-rum. Cresce exponencialmente, é financiada por Adonias e abriga mercenários, necromantes disfarçados, magos e sacerdotes de Cruine. Os Napóis a veem como porta de comércio para os reinos do Norte e aliança contra os Sekbets.",
+   "campos": {
+    "Governante": "Capitão Edil Nargo",
+    "Conhecida por": "Ponto de contato dos Mangues com os reinos; tesouros dos Mangues são vendidos a partir dela",
+    "Reino": "Mangues",
+    "Rumores": [
+     "Guildas de piratas contratam assassinos para eliminar Edil Nargo, com recompensa digna de um rei",
+     "Navios trazem cada vez mais necromantes disfarçados; sacerdotes de Cruine querem identificá-los, mas Edil recusa",
+     "O nome da Seita é sussurrado entre os mercenários de serviço em Uno",
+     "Os habitantes falam de um pescador num lugar desconhecido dos Mangues que fala com os mortos, fez pactos de não agressão com eles, navega à vontade no Mar de Suz e negocia com tritões e aquamarinos"
+    ]
+   },
+   "paginas": [
+    64,
+    65
+   ]
+  },
+  {
+   "nome": "Estrela do Mar",
+   "tipo": "local",
+   "aliases": [
+    "forte Estrela do Mar"
+   ],
+   "resumo": "Forte fundado e estruturado por Edil Nargo em Uno, nos Mangues.",
+   "campos": {
+    "Onde fica": "Uno"
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Mini-rum",
+   "tipo": "cidade",
+   "aliases": [
+    "Minirum"
+   ],
+   "resumo": "Aldeia sekbet dos Mangues, comandada por Sorek, que também é um labirinto de horrores que Edil Nargo e Cassel venceram. Faror deseja tomá-la, pois é o último entrave à unificação das aldeias sekbets. Sertres é seu sacerdote.",
+   "campos": {
+    "Governante": "Sorek, o Audaz",
+    "Raças": "Sekbets",
+    "Perigos": "Labirinto, vencido por Edil Nargo e Cassel (desafio proposto a Edil por manipulação de Rocar e Sertres)",
+    "Rumores": [
+     "Dizem que Edil Nargo, ao vencer os horrores de Mini-rum, foi amaldiçoado e não pode mais deixar os Mangues",
+     "Outros dizem que Edil foi morto nos salões de Mini-rum e que o atual capitão é um demônio, vampiro ou transmorfo que tomou seu lugar"
+    ]
+   },
+   "paginas": [
+    65,
+    66,
+    67
+   ]
+  },
+  {
+   "nome": "Lui-rem",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Aldeia sekbet dos Mangues chefiada por Faror, o Grande, com o sacerdote conselheiro Rocar.",
+   "campos": {
+    "Governante": "Faror, o Grande",
+    "Raças": "Sekbets"
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Quessedir",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Local dos reinos onde o mercador Adonias pode, às vezes, ser encontrado.",
+   "campos": {},
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Runa",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Local onde fica a casa de Edil Nargo, saqueada pelo Pirata Colizei Prada.",
+   "campos": {},
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Local onde fica a corte dos reis magocratas, para onde Viguinier Alonsi esperava que fossem levados os tesouros dos Mangues.",
+   "campos": {},
+   "paginas": [
+    64,
+    67
+   ]
+  },
+  {
+   "nome": "Estepes Vítreas",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região citada como limite oeste da barreira do Mar de Suz: as terras a leste das Estepes Vítreas não são acessíveis por mar.",
+   "campos": {},
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Blur",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino dos anões, citado como lar dos anões que se irritam quando se fala da arquitetura anã nas ruínas dos Galpas.",
+   "campos": {
+    "Raças": "Anões"
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Sekbet",
+   "tipo": "raca",
+   "aliases": [
+    "Sekbets"
+   ],
+   "resumo": "Raça réptil dos Mangues, de natureza violenta, organizada em tribos e aldeias, como Lui-rem e Mini-rum. Seus chefes disputam poder; o povo está em armistício com os Napóis, mas há pregações de uma guerra étnica.",
+   "campos": {
+    "Aparência": "Répteis; escamas de tons verde-escuro, avermelhado ou amarelado",
+    "Temperamento": "Violento; o mais forte e capaz tem sempre razão",
+    "Onde vive": "Mangues"
+   },
+   "paginas": [
+    65,
+    66
+   ]
+  },
+  {
+   "nome": "Napól",
+   "tipo": "raca",
+   "aliases": [
+    "Napóis",
+    "Napois"
+   ],
+   "resumo": "Povo alado de penas dos Mangues, governado por uma rainha sagrada. Tem nobreza dividida por desconfiança e paranóia após o atentado à Cinza Prateada. Está em armistício com os Sekbets e aberto ao comércio com os reinos do Norte.",
+   "campos": {
+    "Aparência": "Penas, corpo semelhante a uma águia; voam",
+    "Governo": "Rainha sagrada",
+    "Onde vive": "Mangues"
+   },
+   "paginas": [
+    64,
+    66
+   ]
+  },
+  {
+   "nome": "Goura",
+   "tipo": "raca",
+   "aliases": [
+    "Gouras"
+   ],
+   "resumo": "Povo dos Mangues liderado pelo Grande Goura, único com sentimentos e magia. Têm canções sobre o pescador dos Mangues e conhecem um palácio soterrado pela lama. Procuram um êxodo para os Galpas.",
+   "campos": {
+    "Governo": "Grande Goura",
+    "Onde vive": "Mangues",
+    "Religião": "Cupaqui"
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Tritão",
+   "tipo": "raca",
+   "aliases": [
+    "Tritões"
+   ],
+   "resumo": "Povo que se acredita ser o único morador atual do arquipélago de Galpas. Os Gouras procuram contato com eles para negociar um êxodo.",
+   "campos": {
+    "Onde vive": "Galpas"
+   },
+   "paginas": [
+    64,
+    65
+   ]
+  },
+  {
+   "nome": "Aquamarino",
+   "tipo": "raca",
+   "aliases": [
+    "Aquamarinos"
+   ],
+   "resumo": "Raça citada como parceira de negócios do pescador misterioso dos Mangues.",
+   "campos": {},
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Elfo Sombrio",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos Sombrios",
+    "Sombrios"
+   ],
+   "resumo": "Elfos amaldiçoados de pele negra que queima ao sol. Nos Mangues, parecem aliados do Pena Negra e de Sorek, e dizem planejar um novo Levante dos Mortos.",
+   "campos": {
+    "Aparência": "Pele negra, queimada pela luz do sol"
+   },
+   "paginas": [
+    64,
+    66,
+    67
+   ]
+  },
+  {
+   "nome": "Anão",
+   "tipo": "raca",
+   "aliases": [
+    "Anões"
+   ],
+   "resumo": "Raça de grandes ferreiros, reino de Blur.",
+   "campos": {
+    "Onde vive": "Blur"
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Pequenino",
+   "tipo": "raca",
+   "aliases": [
+    "Pequeninos"
+   ],
+   "resumo": "Raça de estatura baixa; jovial, ingênua e hedonista segundo o texto sobre Lar.",
+   "campos": {
+    "Temperamento": "Joviais, ingênuos e hedonistas"
+   },
+   "paginas": [
+    74
+   ]
+  },
+  {
+   "nome": "Edil Nargo",
+   "tipo": "personagem",
+   "aliases": [
+    "Capitão Edil Nargo",
+    "Edil"
+   ],
+   "resumo": "Cavaleiro humano de armadura prateada, venceu Mini-rum e fundou Uno e o forte Estrela do Mar. Respeitado por todas as raças dos Mangues, é invejado entre os seus e confia em poucos, como Cassel. Seu lugar é cobiçado e há muitos rumores a seu respeito.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Cavaleiro",
+    "Cargo": "Líder de Uno",
+    "Onde está": "Uno",
+    "Objetivos": "Manter Uno; achar e proteger sua filha Elena",
+    "Rumores": [
+     "Pode estar amaldiçoado e impedido de deixar os Mangues",
+     "Pode ter sido morto em Mini-rum e substituído por um demônio, vampiro ou transmorfo",
+     "A corte de Perse teme que esteja a serviço dos Elfos Sombrios e planeje um Levante dos Mortos",
+     "Só ele não se interessa pela profecia do Rei Escuro"
+    ]
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Adonias",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Pequenino mercador e pirata, comandante do barco Valente das Marés, principal financiador de Uno depois de ser salvo por Edil. Astuto e rico, patrulha as rotas dos Mangues para que apenas os seus façam contato com Uno.",
+   "campos": {
+    "Raça": "Pequenino",
+    "Profissão": "Mercador e pirata",
+    "Onde está": "Às vezes em Quessedir",
+    "Cargo": "Financiador de Uno"
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Faror, o Grande",
+   "tipo": "personagem",
+   "aliases": [
+    "Faror"
+   ],
+   "resumo": "Chefe sekbet de Lui-rem há mais de 40 anos, gigante de pele verde-escura. Governa de forma rígida e astuta, ouve o sacerdote Rocar e quer tomar Mini-rum para unificar as aldeias sekbets.",
+   "campos": {
+    "Raça": "Sekbet",
+    "Cargo": "Chefe de Lui-rem",
+    "Onde está": "Lui-rem",
+    "Objetivos": "Tomar Mini-rum; acabar com Edil Nargo; achar Kraus"
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Grande Goura",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder dos Gouras, único a ter sentimentos e magia (vinda de Cupaqui). Preocupa-se com a paz, apoia Edil Nargo, vigia os mortos dos Mangues e procura contato com os tritões para um êxodo aos Galpas.",
+   "campos": {
+    "Raça": "Goura",
+    "Cargo": "Líder dos Gouras",
+    "Objetivos": "Preservar a paz; êxodo de sua raça para os Galpas"
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Kraus",
+   "tipo": "personagem",
+   "aliases": [
+    "Kraus, o sacerdote de Malemom"
+   ],
+   "resumo": "Sekbet esguio e ardiloso, sacerdote de Malemom, que prega pelas aldeias menores uma guerra contra todas as demais raças. Seu paradeiro é desconhecido; Faror e Sertres querem achá-lo.",
+   "campos": {
+    "Raça": "Sekbet",
+    "Profissão": "Sacerdote de Malemom"
+   },
+   "paginas": [
+    64,
+    65
+   ]
+  },
+  {
+   "nome": "Pena Negra",
+   "tipo": "personagem",
+   "aliases": [
+    "O Pena Negra"
+   ],
+   "resumo": "Líder misterioso dos Abutres, napóis dissidentes. Descrito de modos contraditórios, mas sempre com grito que perfura tímpanos e olhos vermelhos como brasa. Pode estar aliado aos Elfos Sombrios.",
+   "campos": {
+    "Raça": "Napól (provável)",
+    "Cargo": "Líder dos Abutres"
+   },
+   "paginas": [
+    64,
+    66
+   ]
+  },
+  {
+   "nome": "Cassel",
+   "tipo": "personagem",
+   "aliases": [
+    "Pirata Cassel"
+   ],
+   "resumo": "Humano jovial de pele escura, venceu Mini-rum com Edil e é como um filho para ele. Comanda o navio Flecha Azul, conhece a rota segura pelos mangues e recebeu a missão de achar Elena nos Reinos Conhecidos.",
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Pirata",
+    "Objetivos": "Achar Elena e proteger; caçar Colizei Prada"
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Colizei Prada",
+   "tipo": "personagem",
+   "aliases": [
+    "Pirata Colizei Prada"
+   ],
+   "resumo": "Meio-elfo pirata, líder do motim contra Edil, que levou a última embarcação para fora dos Mangues. Saqueou a casa de Edil em Runa e hoje se esconde e procura Elena para usá-la como moeda de troca.",
+   "campos": {
+    "Raça": "Meio-elfo",
+    "Profissão": "Pirata",
+    "Onde está": "Desaparecido ou escondido"
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Elena",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filha de Edil Nargo, que fugiu após o saque a sua casa em Runa; seu paradeiro é desconhecido e não sabe que o pai está vivo.",
+   "campos": {
+    "Onde está": "Em algum lugar dos Reinos Conhecidos"
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Perse",
+   "tipo": "personagem",
+   "aliases": [
+    "Rainha Perse",
+    "Alta Branca",
+    "Rainha Perse, a Alta Branca"
+   ],
+   "resumo": "Rainha dos Napóis, de penas brancas, criada para o trono. Segue Pi-toutucan; governa de modo firme e justo e vê em Uno um parceiro de comércio e aliança contra os Sekbets.",
+   "campos": {
+    "Raça": "Napól",
+    "Cargo": "Rainha dos Napóis",
+    "Religião": "Pi-toutucan"
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Cinza Prateada",
+   "tipo": "personagem",
+   "aliases": [
+    "Sissa",
+    "Rainha Sissa",
+    "Cinza Prateado"
+   ],
+   "resumo": "Rainha dos Napóis, mãe de Perse, vítima de um atentado interno; por rumores teria sido atacada pelos Abutres.",
+   "campos": {
+    "Raça": "Napól",
+    "Cargo": "Antiga rainha"
+   },
+   "paginas": [
+    64,
+    66
+   ]
+  },
+  {
+   "nome": "Rocar",
+   "tipo": "personagem",
+   "aliases": [
+    "Rocar, o Sacerdote de Arnor"
+   ],
+   "resumo": "Sekbet conselheiro e sacerdote de Arnor em Lui-rem; perspicaz e sangue-frio, mantém aliança secreta com Sertres.",
+   "campos": {
+    "Raça": "Sekbet",
+    "Profissão": "Sacerdote de Arnor",
+    "Onde está": "Lui-rem"
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Sertres",
+   "tipo": "personagem",
+   "aliases": [
+    "Sertres, o sacerdote de Urir"
+   ],
+   "resumo": "Sekbet franzino e avermelhado, sacerdote guerreiro de Urir em Mini-rum. Mantém aliança secreta com Rocar e quer contratar gente de Uno para achar Kraus.",
+   "campos": {
+    "Raça": "Sekbet",
+    "Profissão": "Sacerdote de Urir",
+    "Onde está": "Mini-rum"
+   },
+   "paginas": [
+    66,
+    67
+   ]
+  },
+  {
+   "nome": "Sorek",
+   "tipo": "personagem",
+   "aliases": [
+    "Sorek, o Audaz"
+   ],
+   "resumo": "Sekbet baixo, forte e de escamas amareladas, comanda Mini-rum há mais de 30 anos, desde que sobreviveu ao labirinto. Rival de Faror, tem aliança dos Elfos Sombrios.",
+   "campos": {
+    "Raça": "Sekbet",
+    "Cargo": "Comandante de Mini-rum",
+    "Onde está": "Mini-rum"
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Viguinier Alonsi",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfo, discípulo de Iênim Calaudra e grande mago arcano de Uno; envelheceu nos Mangues. Conselheiro de Edil, hoje conspira em segredo contra ele por causa do destino dos tesouros.",
+   "campos": {
+    "Raça": "Elfo",
+    "Profissão": "Mago arcano",
+    "Onde está": "Uno",
+    "Rumores": "Estaria disposto a pagar bem por um grupo que contasse a verdade aos reis magocratas em Portis"
+   },
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Iênim Calaudra",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago, mestre de Viguinier Alonsi.",
+   "campos": {},
+   "paginas": [
+    67
+   ]
+  },
+  {
+   "nome": "Abutres",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Grupo napól dissidente, fanático, que luta pela ruína da sociedade napól atual. Liderado pelo Pena Negra; apontado como autor do atentado à Cinza Prateada.",
+   "campos": {
+    "Líder": "Pena Negra",
+    "Objetivo": "Ruína da sociedade napól como é hoje"
+   },
+   "paginas": [
+    64,
+    66
+   ]
+  },
+  {
+   "nome": "Valente das Marés",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Barco comandado por Adonias.",
+   "campos": {
+    "Tipo": "Navio",
+    "Onde está": "Com Adonias"
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Flecha Azul",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Navio comandado por Cassel, cedido por Adonias.",
+   "campos": {
+    "Tipo": "Navio",
+    "Onde está": "Com Cassel"
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Malemom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade de Kraus; seu culto prega guerra total contra as demais raças dos Mangues.",
+   "campos": {},
+   "paginas": [
+    64,
+    65
+   ]
+  },
+  {
+   "nome": "Cupaqui",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade dos Gouras, fonte da magia do Grande Goura.",
+   "campos": {},
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Pi-toutucan",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade seguida pela rainha Perse.",
+   "campos": {},
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Arnor",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade a que serve o sacerdote Rocar.",
+   "campos": {},
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Urir",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade a que serve o sacerdote Sertres.",
+   "campos": {},
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus ligado ao submundo e à morte; seus sacerdotes atuam em Uno.",
+   "campos": {
+    "Domínios": [
+     "Morte",
+     "Submundo"
+    ]
+   },
+   "paginas": [
+    64,
+    88
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "A Seita"
+   ],
+   "resumo": "Organização cujo nome é sussurrado entre mercenários de Uno; assola os reinos do Mundo Conhecido com pregações e mentiras.",
+   "campos": {},
+   "paginas": [
+    64,
+    77
+   ]
+  },
+  {
+   "nome": "Rei Escuro",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Entidade de uma velha profecia achada em ruínas dos Mangues: expandirá seus domínios quando o dia e a noite forem um só, talvez num eclipse.",
+   "campos": {
+    "Segredo": "Profecia sobre expansão quando dia e noite forem um só"
+   },
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Pescador dos Mangues",
+   "tipo": "personagem",
+   "aliases": [
+    "O pescador"
+   ],
+   "resumo": "Homem que vive num lugar desconhecido dos Mangues, fala com os mortos e fez pactos de não agressão com eles, navega no Mar de Suz e negocia com tritões e aquamarinos.",
+   "campos": {
+    "Onde está": "Local desconhecido dos Mangues"
+   },
+   "paginas": [
+    64
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Mar de Suz",
+   "para": "Mangues",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Arquipélago de Galpas",
+   "para": "Mar de Suz",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Tritão",
+   "para": "Arquipélago de Galpas",
+   "tipo": "habita"
+  },
+  {
+   "de": "Uno",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Estrela do Mar",
+   "para": "Uno",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mini-rum",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lui-rem",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Napól",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Goura",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Lui-rem",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Mini-rum",
+   "tipo": "habita"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Napól",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Uno",
+   "tipo": "governa"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Estrela do Mar",
+   "tipo": "criou"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Uno",
+   "tipo": "criou"
+  },
+  {
+   "de": "Adonias",
+   "para": "Uno",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Adonias",
+   "para": "Valente das Marés",
+   "tipo": "usa"
+  },
+  {
+   "de": "Adonias",
+   "para": "Quessedir",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Cassel",
+   "para": "Flecha Azul",
+   "tipo": "usa"
+  },
+  {
+   "de": "Cassel",
+   "para": "Edil Nargo",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Cassel",
+   "para": "Colizei Prada",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Colizei Prada",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Edil Nargo",
+   "para": "Elena",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Colizei Prada",
+   "para": "Runa",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Faror, o Grande",
+   "para": "Lui-rem",
+   "tipo": "governa"
+  },
+  {
+   "de": "Faror, o Grande",
+   "para": "Sekbet",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Faror, o Grande",
+   "para": "Sorek",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Rocar",
+   "para": "Lui-rem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rocar",
+   "para": "Faror, o Grande",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Rocar",
+   "para": "Arnor",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sertres",
+   "para": "Mini-rum",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Sertres",
+   "para": "Urir",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sertres",
+   "para": "Sorek",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Sertres",
+   "para": "Rocar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Sorek",
+   "para": "Mini-rum",
+   "tipo": "governa"
+  },
+  {
+   "de": "Sorek",
+   "para": "Elfo Sombrio",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Kraus",
+   "para": "Malemom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Kraus",
+   "para": "Sekbet",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Faror, o Grande",
+   "para": "Kraus",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Grande Goura",
+   "para": "Goura",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Grande Goura",
+   "para": "Cupaqui",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Grande Goura",
+   "para": "Edil Nargo",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Perse",
+   "para": "Napól",
+   "tipo": "governa"
+  },
+  {
+   "de": "Perse",
+   "para": "Pi-toutucan",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Perse",
+   "para": "Cinza Prateada",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Perse",
+   "para": "Sekbet",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Perse",
+   "para": "Uno",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Pena Negra",
+   "para": "Abutres",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Pena Negra",
+   "para": "Elfo Sombrio",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Abutres",
+   "para": "Napól",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Abutres",
+   "para": "Perse",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Viguinier Alonsi",
+   "para": "Uno",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Viguinier Alonsi",
+   "para": "Iênim Calaudra",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Viguinier Alonsi",
+   "para": "Edil Nargo",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Pescador dos Mangues",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Pescador dos Mangues",
+   "para": "Tritão",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Pescador dos Mangues",
+   "para": "Aquamarino",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Blur",
+   "para": "Anão",
+   "tipo": "habita"
+  },
+  {
+   "de": "Cruine",
+   "para": "Uno",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Seita",
+   "para": "Uno",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

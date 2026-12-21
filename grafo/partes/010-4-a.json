@@ -1,0 +1,727 @@
+{
+ "livro": "010",
+ "paginas": [
+  181,
+  188
+ ],
+ "entidades": [
+  {
+   "nome": "Domo",
+   "tipo": "local",
+   "aliases": [
+    "O Domo",
+    "grande Domo",
+    "estrutura negra"
+   ],
+   "resumo": "Estrutura negra e indestrutível envolta em lendas. Segundo a Lenda do Rei Caído, nela foi aprisionada uma entidade maligna; segundo o Castelo de Árien, os anões fecharam ali todas as criaturas malignas de um reino amaldiçoado; para os elfos dourados esconderia uma nau élfica. Atrai pessoas de várias raças, o que intriga os sábios magos.",
+   "campos": {
+    "Lendas": [
+     "Lenda do Rei Caído",
+     "Mito da Caravela Élfica",
+     "Lenda da Grande Prisão",
+     "A Cidadela Proibida",
+     "O Castelo de Árien"
+    ]
+   },
+   "paginas": [
+    181,
+    182
+   ]
+  },
+  {
+   "nome": "Telas",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Lugar que muitos elfos veem como a terra prometida para uma nova vida junto a seu deus, por causa do mito de que a estrutura negra (o Domo) esconde a nau élfica. A cidade exerce um magnetismo sobre pessoas de todas as raças e seu destino parece se encaminhar sozinho.",
+   "campos": {
+    "Nota": "A fatia começa no meio do capítulo; a relação exata entre Telas e o Domo é inferida do texto."
+   },
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "Lenda do Rei Caído",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Lenda do Domo: um rei que perdeu o trono num golpe de nobres fez um pacto maldito com um sacerdote inescrupuloso, sacrificando a filha mais nova. Para manter o trono, a entidade maligna exigiu o sacrifício anual de doze virgens, por mais de vinte anos. Um nobre cavaleiro de outras paragens derrotou o rei, já tornado criatura maligna, e encarcerou a entidade dentro do grande Domo.",
+   "campos": {
+    "Onde": "Domo"
+   },
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "Mito da Caravela Élfica",
+   "tipo": "conceito",
+   "aliases": [
+    "A Caravela Élfica"
+   ],
+   "resumo": "Lenda criada pelos elfos dourados das Florestas de Âmien: a estrutura negra esconderia a grande nau élfica, tão antiga quanto a Criação, destinada a reunir todos os elfos do mundo e levá-los às terras celestiais de Palier, onde viveriam em paz, sem doença nem fome, numa nova idade de ouro.",
+   "campos": {
+    "Origem": "Elfos dourados das Florestas de Âmien"
+   },
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "Lenda da Grande Prisão",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Lenda da princesa Elena, a criatura mais bela da terra, filha da rainha Ebriel de um império mercantil no lago Denégrio. A rainha declarou-a mais bela que a deusa Lena, que a amaldiçoou: a beleza de Elena passou a despertar discórdia, suicídios e uma revolta que matou centenas. Os sacerdotes de Blator, sem poder remover a maldição, aprisionaram Ebriel e seus súditos fanáticos.",
+   "campos": {
+    "Onde": "Lago Denégrio",
+    "Quando": "Segundo ciclo"
+   },
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "A Cidadela Proibida",
+   "tipo": "evento",
+   "aliases": [
+    "Cidadela Proibida"
+   ],
+   "resumo": "Lenda de uma cidadela de ouro e prata dedicada ao sacrifício a um antigo deus pagão, com jogos de morte em honra de deuses malignos. Os deuses enviaram campeões contra os sacerdotes malignos; só um voltou. Os deuses negros criaram uma redoma que impede o acesso ao conhecimento da cidadela; conta-se que o sucessor do herói poderá destruí-la e acabar com os deuses malignos.",
+   "campos": {},
+   "paginas": [
+    181,
+    182
+   ]
+  },
+  {
+   "nome": "O Castelo de Árien",
+   "tipo": "evento",
+   "aliases": [
+    "Castelo de Árien"
+   ],
+   "resumo": "Lenda antiga dos anões, de quando viviam nas planícies centrais do antigo continente: a rainha Árien, a terrível, reinava ao norte e sugava a vida de crianças para manter a juventude. O herói anão Beltor, o justo, e seus companheiros a destruíram sob o desígnio de Blator, dando a vida. Depois, outra comitiva anã, com um sacerdote de Blator, aprisionou as criaturas malignas restantes num Domo indestrutível.",
+   "campos": {},
+   "paginas": [
+    182
+   ]
+  },
+  {
+   "nome": "Lena",
+   "tipo": "divindade",
+   "aliases": [
+    "deusa Lena"
+   ],
+   "resumo": "Deusa citada na Lenda da Grande Prisão, que amaldiçoou a princesa Elena após a rainha Ebriel declarar a filha mais bela que ela. Possui sacerdotisas.",
+   "campos": {},
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus citado nas lendas do Domo: seus sacerdotes aprisionaram a rainha Ebriel e seus súditos, e o anão Beltor agiu sob seu desígnio. Os povos das Geleiras supõem que um reino mágico a sudeste cultuaria um deus negro, talvez Crezir ou Blator.",
+   "campos": {},
+   "paginas": [
+    181,
+    182
+   ]
+  },
+  {
+   "nome": "Palier",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus e criador dos elfos, cujas terras celestiais seriam o destino da nau élfica da lenda.",
+   "campos": {},
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "Elena",
+   "tipo": "personagem",
+   "aliases": [
+    "princesa Elena"
+   ],
+   "resumo": "Princesa do segundo ciclo, filha da rainha Ebriel, de beleza tão rara que foi considerada a mais bela da terra; amaldiçoada por Lena.",
+   "campos": {
+    "Raça": "não informada"
+   },
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "Ebriel",
+   "tipo": "personagem",
+   "aliases": [
+    "rainha Ebriel"
+   ],
+   "resumo": "Rainha de um grande império mercantil do lago Denégrio, mãe de Elena. Sua afirmação de que a filha superava a deusa Lena causou a maldição; foi aprisionada pelos sacerdotes de Blator.",
+   "campos": {
+    "Cargo": "Rainha"
+   },
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "Árien",
+   "tipo": "personagem",
+   "aliases": [
+    "rainha Árien",
+    "Árien, a terrível"
+   ],
+   "resumo": "Rainha de um grande reino ao norte da antiga planície central, com mais de mil anos, que sugava a vida de crianças para manter a juventude. Foi destruída pelo anão Beltor e seus companheiros.",
+   "campos": {
+    "Cargo": "Rainha"
+   },
+   "paginas": [
+    182
+   ]
+  },
+  {
+   "nome": "Beltor",
+   "tipo": "personagem",
+   "aliases": [
+    "Beltor, o justo"
+   ],
+   "resumo": "Herói anão, guerreiro de grande coragem e força, que com seus companheiros enfrentou e destruiu a rainha Árien sob o desígnio de Blator, dando a vida pelos mais fracos.",
+   "campos": {
+    "Raça": "Anão",
+    "Profissão": "Guerreiro"
+   },
+   "paginas": [
+    182
+   ]
+  },
+  {
+   "nome": "Lago Denégrio",
+   "tipo": "regiao",
+   "aliases": [
+    "mar doce"
+   ],
+   "resumo": "Lago onde, há muitos séculos, existiu um grande império mercantil que estendeu sua influência pelas terras ao redor (lenda da princesa Elena).",
+   "campos": {},
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "Florestas de Âmien",
+   "tipo": "regiao",
+   "aliases": [
+    "Amien"
+   ],
+   "resumo": "Florestas onde vivem os elfos dourados, criadores do mito da Caravela Élfica.",
+   "campos": {},
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "Elfo Dourado",
+   "tipo": "raca",
+   "aliases": [
+    "elfos dourados"
+   ],
+   "resumo": "Elfos das Florestas de Âmien, que contam o mito da nau élfica escondida no Domo.",
+   "campos": {
+    "Onde vive": "Florestas de Âmien"
+   },
+   "paginas": [
+    181
+   ]
+  },
+  {
+   "nome": "Anão",
+   "tipo": "raca",
+   "aliases": [
+    "anões"
+   ],
+   "resumo": "Raça que antigamente vivia nas grandes planícies centrais do antigo continente e tem particular interesse no Domo. Nas Geleiras, alguns vivem nas montanhas ao sul e negociam armas de ferro, itens e diamantes glaciais com as tribos.",
+   "campos": {},
+   "paginas": [
+    182,
+    187
+   ]
+  },
+  {
+   "nome": "Guorom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Membro mais velho do conselho tribal Sangari, com quase 80 anos, muito respeitado por conhecer as lendas antigas. Recusou liderar todo o povo Sangar. Jovem, teria ido a Blur e sabe o caminho, mas nega e jamais vende um mapa, apesar de ofertas enormes.",
+   "campos": {
+    "Cargo": "Membro mais velho do conselho tribal",
+    "Raça": "Humano"
+   },
+   "paginas": [
+    182
+   ]
+  },
+  {
+   "nome": "Bolgar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Prefeito de Trisque há 12 anos, eleito aos 42. Quer ir para uma cidade grande, mas ninguém quer substituí-lo. Preocupa-se com Gigantes da Neve famintos nas redondezas e pediu ajuda a Portis e Calco, sem resposta.",
+   "campos": {
+    "Cargo": "Prefeito de Trisque",
+    "Idade": "cerca de 54 anos"
+   },
+   "paginas": [
+    182
+   ]
+  },
+  {
+   "nome": "Sangari",
+   "tipo": "povo",
+   "aliases": [
+    "Sangar",
+    "povo Sangar"
+   ],
+   "resumo": "Povo de uma região inóspita, governado por um conselho tribal; tem Guorom como membro mais velho.",
+   "campos": {},
+   "paginas": [
+    182
+   ]
+  },
+  {
+   "nome": "Trisque",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade de vida tranquila, no fim do mundo, sujeita a incursões de Gigantes da neve. Seu prefeito é Bolgar.",
+   "campos": {
+    "Governante": "Bolgar",
+    "Perigos": "Incursões de Gigantes da neve"
+   },
+   "paginas": [
+    182
+   ]
+  },
+  {
+   "nome": "Blur",
+   "tipo": "reino",
+   "aliases": [
+    "reino secreto"
+   ],
+   "resumo": "Reino secreto cuja localização é desconhecida; segundo as melhores indicações, fica ao sul das Geleiras. Guorom conheceria o caminho.",
+   "campos": {},
+   "paginas": [
+    182,
+    184
+   ]
+  },
+  {
+   "nome": "Portis",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Lugar a que Bolgar pediu ajuda externa contra os Gigantes da Neve, sem resposta.",
+   "campos": {},
+   "paginas": [
+    182
+   ]
+  },
+  {
+   "nome": "Calco",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Lugar a que Bolgar pediu ajuda externa contra os Gigantes da Neve, sem resposta.",
+   "campos": {},
+   "paginas": [
+    182
+   ]
+  },
+  {
+   "nome": "Geleiras",
+   "tipo": "regiao",
+   "aliases": [
+    "Geleira",
+    "Geleiras de Tagmar"
+   ],
+   "resumo": "Enorme área elíptica rodeada por cadeia de montanhas nevadas, onde provavelmente havia uma estepe. Limita-se ao norte com terras de bárbaros e nômades, ao sul com Blur, a oeste com o Muro e a leste com o oceano. Sua natureza é provavelmente mística e responsável pelo clima; é formada por anéis concêntricos cada vez mais frios, com o Grande Branco no centro. Povoada por tribos nômades de Rúbeos e Lazúlis, orcos, gigantes de gelo e feras adaptadas ao frio.",
+   "campos": {
+    "Clima": "Montanhas externas: 10º a 20ºC no verão nos locais baixos, -15ºC no topo; invernos com máxima de -5ºC nos vales e até -30ºC nos picos. Vales internos: 5º a -10ºC. Até o 8º anel: -45ºC, onde ninguém avança.",
+    "Terreno": "Cadeia de montanhas nevadas, vales com cavernas, anéis concêntricos de gelo, partes sobre o mar",
+    "Perigos": "Nevascas, ventos catabálicos, queimadura de frio, hipotermia, fendas abertas pelo Leviatã, escorbuto, feras, orcos, gigantes, o Mal-Sobre-O-Gelo, distâncias enganosas, portais para outros planos",
+    "Habitantes": [
+     "Rúbeo",
+     "Lazúli",
+     "Orco do Vale",
+     "Gigante de Gelo"
+    ],
+    "Melhor época para viajar": "Verão",
+    "Origem": "Meados do 2º Ciclo; lenda de dois dragões em guerra e magia falha congelou o território; os Rúbeos contam a lenda do Grande Rei e da rainha Palidá"
+   },
+   "paginas": [
+    184,
+    185,
+    186
+   ]
+  },
+  {
+   "nome": "Terras Selvagens",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região de bárbaros e tribos de selvagens a norte das Geleiras, de onde algumas tribos tentam há décadas tomar os vales dos Rúbeos. Possui estepes a leste, onde habitam mamutes.",
+   "campos": {},
+   "paginas": [
+    184,
+    186,
+    190
+   ]
+  },
+  {
+   "nome": "Grande Muro",
+   "tipo": "local",
+   "aliases": [
+    "Muro",
+    "o Muro"
+   ],
+   "resumo": "Muralha que marca o limite oeste das Geleiras.",
+   "campos": {},
+   "paginas": [
+    184
+   ]
+  },
+  {
+   "nome": "Grande Branco",
+   "tipo": "local",
+   "aliases": [
+    "O Grande Branco",
+    "Grande Monte Branco"
+   ],
+   "resumo": "Grande montanha no centro das Geleiras, provavelmente a mais alta dos Reinos e possível epicentro das influências místicas. Segundo a lenda dos Rúbeos, é o que restou do pináculo da rainha Palidá após o brilho branco; sob ele vive o Mal-Sobre-O-Gelo, cercado pela Ordem do Urso Glacial.",
+   "campos": {
+    "Perigos": "Frio insuportável; ninguém conseguiu chegar ao centro"
+   },
+   "paginas": [
+    185,
+    186,
+    188
+   ]
+  },
+  {
+   "nome": "Grande Rei",
+   "tipo": "personagem",
+   "aliases": [
+    "Antigo Rei",
+    "Grande Rei Vermelho"
+   ],
+   "resumo": "Lendário senhor das montanhas, capaz de se transformar numa fera alada de escamas vermelhas e coroa de chifres. Amou Palidá de forma doentia e destruiu o reino dela, mas foi vencido quando ela explodiu em luz branca. Para alguns, é o Mal-Sobre-O-Gelo, aprisionado por ela. As torres e galerias das Geleiras teriam sido dele.",
+   "campos": {
+    "Segredo": "Teria sido aprisionado por Palidá e é, segundo conto comum, o Mal-Sobre-O-Gelo."
+   },
+   "paginas": [
+    184,
+    185,
+    188
+   ]
+  },
+  {
+   "nome": "Palidá",
+   "tipo": "personagem",
+   "aliases": [
+    "rainha Palidá",
+    "Rainha Palidá"
+   ],
+   "resumo": "Linda rainha das estepes cercadas pelas montanhas do Grande Rei, com palácio de mármore, ouro e prata (Cidade de Mármore). Amada pelo povo e inatingível, resistiu ao Grande Rei e, ao dizer \"Redenção...\", explodiu numa luz branca que criou o Grande Branco; sua verdadeira forma seria a de uma criatura de asas de morcego, escamas brancas e chifres de diamante. Dizem que criou as geleiras.",
+   "campos": {
+    "Cargo": "Rainha das estepes"
+   },
+   "paginas": [
+    184,
+    185,
+    201
+   ]
+  },
+  {
+   "nome": "Cidade de Mármore",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Cidade e palácio da rainha Palidá no centro das estepes, protegida por muros mágicos; foi o último ponto resistente ao Grande Rei.",
+   "campos": {},
+   "paginas": [
+    184
+   ]
+  },
+  {
+   "nome": "Mal-Sobre-O-Gelo",
+   "tipo": "divindade",
+   "aliases": [
+    "Mal-Sob-O-Gelo",
+    "Mal-sobre-o-Gelo"
+   ],
+   "resumo": "Força maligna que vive ao centro da geleira, sob o Grande Branco. Dizem ser o Grande Rei aprisionado. Responsável por desaparecimentos, uivos e criaturas estranhas que atacam as tribos; seus servos habitam a Cidade de Gelo. É combatida pela Ordem do Urso Glacial.",
+   "campos": {
+    "Seguidores": "Seita de homens de gelo, Vermes do Gelo"
+   },
+   "paginas": [
+    188,
+    200
+   ]
+  },
+  {
+   "nome": "Leviatã",
+   "tipo": "criatura",
+   "aliases": [
+    "Grande Rei do Mar"
+   ],
+   "resumo": "Ser descomunal que a cada treze anos, ao fim de seu ciclo de vida, viaja sob a Geleira pelo mar até emergir num ponto, onde libera um gigantesco esguicho que provoca neve salgada por dias. Sua passagem causa tremores e fendas que engolem expedições, altera a geografia e abre um lago salgado. Alguns clãs o adoram como emissário dos deuses; os Rúbeos celebram sua vinda.",
+   "campos": {
+    "Categoria": "Fenômeno/criatura única",
+    "Habitat": "Mar sob parte das Geleiras",
+    "Comportamento": "Visita as Geleiras a cada 13 anos"
+   },
+   "paginas": [
+    185,
+    186
+   ]
+  },
+  {
+   "nome": "Aménos, o Velho",
+   "tipo": "personagem",
+   "aliases": [
+    "Aménos"
+   ],
+   "resumo": "Mago graduado do Colégio do Conhecimento, autor do relato sobre as Geleiras dirigido aos Grandes Sábios dos Reinos.",
+   "campos": {
+    "Profissão": "Mago",
+    "Cargo": "Mago graduado"
+   },
+   "paginas": [
+    183
+   ]
+  },
+  {
+   "nome": "Colégio do Conhecimento",
+   "tipo": "organizacao",
+   "aliases": [
+    "Colégio"
+   ],
+   "resumo": "Colégio de magia a que pertence Aménos, o Velho. Preocupa-se com as influências negativas que as Geleiras emanam sobre magos e necromantes.",
+   "campos": {},
+   "paginas": [
+    183,
+    188
+   ]
+  },
+  {
+   "nome": "Queimadura de Frio",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Ferimento por contato prolongado com gelo ou neve: dormência, congelamento da pele, depois de tecidos internos; pode ulcerar, apodrecer e levar à amputação, sobretudo de dedos, orelhas e nariz. Os Azuis a usam como tortura contra orcos.",
+   "campos": {
+    "Sintomas": "Dormência, formigamento, congelamento, ulceração"
+   },
+   "paginas": [
+    185
+   ]
+  },
+  {
+   "nome": "Hipotermia",
+   "tipo": "conceito",
+   "aliases": [
+    "Morte Fria"
+   ],
+   "resumo": "Principal causa de morte entre os Rúbeos e forasteiros nas Geleiras. Sintomas: sonolência (leve), dificuldade de respirar (média), retardo dos reflexos (grave). Sem aquecimento a vítima perde os sentidos e morre em poucos minutos. As feiticeiras Vermelhas fazem uma bebida de ervas, com um musgo raro de altas montanhas no verão, que previne e reverte os efeitos. Não se sabe como os Lazúlis lidam com ela.",
+   "campos": {
+    "Tratamento": "Bebida de ervas das feiticeiras Rúbeas, com musgo que cresce sob o gelo no alto das montanhas no verão"
+   },
+   "paginas": [
+    188
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Domo",
+   "para": "Telas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lenda do Rei Caído",
+   "para": "Domo",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Mito da Caravela Élfica",
+   "para": "Domo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elfo Dourado",
+   "para": "Mito da Caravela Élfica",
+   "tipo": "criou"
+  },
+  {
+   "de": "Elfo Dourado",
+   "para": "Florestas de Âmien",
+   "tipo": "habita"
+  },
+  {
+   "de": "Elfo Dourado",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Lenda da Grande Prisão",
+   "para": "Lago Denégrio",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Elena",
+   "para": "Ebriel",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Ebriel",
+   "para": "Lago Denégrio",
+   "tipo": "governa"
+  },
+  {
+   "de": "Lena",
+   "para": "Elena",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Ebriel",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "A Cidadela Proibida",
+   "para": "Domo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "O Castelo de Árien",
+   "para": "Domo",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Beltor",
+   "para": "Árien",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Beltor",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Anão",
+   "para": "O Castelo de Árien",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Anão",
+   "para": "Domo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Guorom",
+   "para": "Sangari",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Guorom",
+   "para": "Blur",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Bolgar",
+   "para": "Trisque",
+   "tipo": "governa"
+  },
+  {
+   "de": "Bolgar",
+   "para": "Portis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Bolgar",
+   "para": "Calco",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Aménos, o Velho",
+   "para": "Colégio do Conhecimento",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Geleiras",
+   "para": "Terras Selvagens",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Geleiras",
+   "para": "Blur",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Geleiras",
+   "para": "Grande Muro",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Grande Branco",
+   "para": "Geleiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cidade de Mármore",
+   "para": "Geleiras",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Palidá",
+   "para": "Cidade de Mármore",
+   "tipo": "governa"
+  },
+  {
+   "de": "Palidá",
+   "para": "Grande Rei",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Palidá",
+   "para": "Grande Branco",
+   "tipo": "criou"
+  },
+  {
+   "de": "Mal-Sobre-O-Gelo",
+   "para": "Grande Branco",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mal-Sobre-O-Gelo",
+   "para": "Grande Rei",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Leviatã",
+   "para": "Geleiras",
+   "tipo": "habita"
+  },
+  {
+   "de": "Queimadura de Frio",
+   "para": "Geleiras",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Hipotermia",
+   "para": "Geleiras",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Colégio do Conhecimento",
+   "para": "Geleiras",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Anão",
+   "para": "Geleiras",
+   "tipo": "habita"
+  }
+ ]
+}

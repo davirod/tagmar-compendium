@@ -1,0 +1,795 @@
+{
+ "livro": "010",
+ "paginas": [
+  47,
+  58
+ ],
+ "entidades": [
+  {
+   "nome": "Levante dos Mortos",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Investida de milhares de mortos-vivos mais cruéis e inteligentes sobre a Cadeia Ergoniana, de 1390 a 1405 D.C., durante a passagem da Seita pelos reinos civilizados. Sekbet, Napóis e Goura forjaram aliança histórica e venceram, mas com baixas irreparáveis. Os mortos chegaram à altura do Krokanon, onde o poder que os movia desfaleceu. Estudiosos de Uno acham que marchariam a Blur pela rota entre Krokanon e Forja.",
+   "campos": {
+    "Quando": "1390–1405 D.C.",
+    "Onde": "Mangues e Cadeia Ergoniana",
+    "Consequências": [
+     "Goura quase extintos",
+     "Napóis perderam colônias ao norte",
+     "Sekbet perderam templos e líderes"
+    ]
+   },
+   "paginas": [
+    48
+   ]
+  },
+  {
+   "nome": "Aliança dos Povos dos Mangues",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Aliança histórica entre Sekbet, Napóis e Goura contra os mortos-vivos no Levante dos Mortos.",
+   "campos": {
+    "Membros": [
+     "Sekbet",
+     "Napól",
+     "Goura"
+    ],
+    "Objetivo": "Deter o Levante dos Mortos"
+   },
+   "paginas": [
+    48
+   ]
+  },
+  {
+   "nome": "Monte Grendel",
+   "tipo": "regiao",
+   "aliases": [
+    "Grendel",
+    "Monte Gendrel"
+   ],
+   "resumo": "Monólito rochoso que se ergue acima das árvores no centro dos Mangues, única porção de terra seca por quilômetros e marco divisor da região, de onde se vê tudo. Abriga Uno e não há mortos-vivos nele. Para os Napóis, Maira o pôs como farol para almas perdidas; para os Sekbets, guarda o nome dos vinte mil mortos de Tindael.",
+   "campos": {
+    "Terreno": "Monólito rochoso cercado por floresta de salgueiros",
+    "Perigos": "Salgueiros dos Mangues ao redor; só chega-se de canoa"
+   },
+   "paginas": [
+    49,
+    58
+   ]
+  },
+  {
+   "nome": "Vale Ranovel",
+   "tipo": "regiao",
+   "aliases": [
+    "Ranovel"
+   ],
+   "resumo": "Vale na fronteira leste dos Mangues, junto aos cumes da Ergoniana, de vegetação ribeirinha exuberante, cortado por rios como Gendar e Ceris, quente e chuvoso. É a região mais amistosa, lar dos Napóis e falcões pantaneiros, mas também de monstros fúngicos, da Fera dos Mangues e de transmorfos. No interior pedregoso das Ergonianas há cânions e cavernas com colônias de transmorfos.",
+   "campos": {
+    "Clima": "Quente e muito chuvoso",
+    "Terreno": "Rios, cipós, cachoeiras; depois cânions e cavernas",
+    "Perigos": [
+     "Transmorfos",
+     "Fera dos Mangues",
+     "Enchentes",
+     "Rios que levam a cachoeiras"
+    ],
+    "Habitantes": [
+     "Napól",
+     "Sekbet",
+     "Transmorfos"
+    ]
+   },
+   "paginas": [
+    49,
+    52,
+    57
+   ]
+  },
+  {
+   "nome": "Rio Gendar",
+   "tipo": "regiao",
+   "aliases": [
+    "Gendar"
+   ],
+   "resumo": "Um dos rios do Vale Ranovel que descem da Ergoniana para os Mangues.",
+   "campos": {},
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Rio Ceris",
+   "tipo": "regiao",
+   "aliases": [
+    "Ceris"
+   ],
+   "resumo": "Um dos rios do Vale Ranovel que descem da Ergoniana para os Mangues.",
+   "campos": {},
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Arquipélago de Galpas",
+   "tipo": "regiao",
+   "aliases": [
+    "Galpas"
+   ],
+   "resumo": "Arquipélago distante da costa no Mar de Suz, ao sul, antes habitado por anões e com muitas ruínas; hoje, acredita-se, seus únicos moradores são os Tritões. Parte do litoral dos Mangues dá partida para ele.",
+   "campos": {
+    "Habitantes": "Tritões",
+    "Perigos": "Mar de Suz"
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Calor dos Mangues",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Poder místico maligno que aquece e sustenta o mangue e afeta mais as criaturas de índole boa, que ficam desconfortáveis, claustrofóbicas, irritadas e, após duas semanas, desesperadas, podendo até se matar. Os de índole má ficam mais introspectivos, cruéis e violentos. A bênção de um sacerdote afasta os efeitos, mas ele não pode abençoar a si mesmo.",
+   "campos": {
+    "Como funciona": "Efeito mental pelo tempo de permanência; bênção de sacerdote anula; força de vontade ou espírito bondoso resiste",
+    "Valores": "Após cerca de 2 semanas o desespero se instala"
+   },
+   "paginas": [
+    49,
+    50
+   ]
+  },
+  {
+   "nome": "Águas Escuras",
+   "tipo": "regra",
+   "aliases": [
+    "águas escuras"
+   ],
+   "resumo": "Trechos de solo instável e lamacento onde quem pisa corre o risco de ser tragado por um sumidouro, dependendo da pressão exercida.",
+   "campos": {
+    "Como funciona": "Peso e pressão sobre o solo determinam se é tragado"
+   },
+   "paginas": [
+    49
+   ]
+  },
+  {
+   "nome": "Salgueiro dos Mangues",
+   "tipo": "criatura",
+   "aliases": [
+    "Salgueiros dos Mangues",
+    "Salgueiro do Mangue"
+   ],
+   "resumo": "Árvore baixa de tronco negro e retorcido, a mais comum nos Mangues, abundante no centro. À noite parece monstros e fantasmas e amplia o desespero. Goura dizem que se alimenta do sangue dos mortos; a casca raspada tem efeito analgésico e soporífero, e os Sekbet fazem um vinho forte das folhas.",
+   "campos": {
+    "Categoria": "Flora dos Mangues",
+    "Habitat": "Centro dos Mangues, Monte Grendel",
+    "Pontos fortes": "Gera sensação de desespero",
+    "Tesouro": "Casca analgésica; vinho dos Sekbet"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Árvore Maldita",
+   "tipo": "criatura",
+   "aliases": [
+    "Árvores Malditas"
+   ],
+   "resumo": "Árvore comum nos vales junto às Ergonianas; muitos acreditam que as árvores malditas criam o Calor dos Mangues.",
+   "campos": {
+    "Categoria": "Flora dos Mangues",
+    "Habitat": "Vales junto à Ergoniana"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Pirlam",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Planta que, em certas épocas, dá um fruto leitoso usado como repelente de insetos; sua produção é incerta e o valor alto.",
+   "campos": {
+    "Tipo": "Planta e repelente"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Monstro do Mangue",
+   "tipo": "criatura",
+   "aliases": [
+    "Monstros do Mangue"
+   ],
+   "resumo": "Jacaré de cerca de 7 metros que ataca ferozmente qualquer coisa que se mova em seu território, vivo ou morto-vivo, podendo destruir uma canoa numa investida. Os Goura o caçam e aproveitam tudo: carne, pele, ossos, dentes, gordura e suco gástrico.",
+   "campos": {
+    "Categoria": "Fauna dos Mangues",
+    "Habitat": "Mangues, brejos",
+    "Comportamento": "Ataca sem pestanejar; vomita restos num brejo e volta para comê-los",
+    "Peso e altura": "Cerca de 7 m",
+    "Tesouro": "Pele, ossos, gordura e suco gástrico aproveitáveis pelos Goura"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Fera do Mangue",
+   "tipo": "criatura",
+   "aliases": [
+    "Feras do Mangue",
+    "Fera dos Mangues"
+   ],
+   "resumo": "Fera perigosa que vive no Vale Ranovel e nos Mangues, citada ao lado dos transmorfos.",
+   "campos": {
+    "Categoria": "Fauna dos Mangues",
+    "Habitat": "Vale Ranovel"
+   },
+   "paginas": [
+    49,
+    50
+   ]
+  },
+  {
+   "nome": "Transmorfo",
+   "tipo": "criatura",
+   "aliases": [
+    "Transmorfos"
+   ],
+   "resumo": "Criaturas de formas distorcidas que habitam cavernas das Ergonianas e vales próximos a Ranovel; em Uno relata-se que alguns batedores eram transmorfos que haviam devorado os expedicionários. Surgiram nos Mangues ao longo dos séculos, junto com os Goura.",
+   "campos": {
+    "Categoria": "Criaturas dos Mangues",
+    "Habitat": "Vale Ranovel, cavernas das Ergonianas",
+    "Comportamento": "Imitam e devoram; emitem gemidos alucinados"
+   },
+   "paginas": [
+    49,
+    57,
+    60
+   ]
+  },
+  {
+   "nome": "Anaconda",
+   "tipo": "criatura",
+   "aliases": [
+    "Anacondas"
+   ],
+   "resumo": "Serpente terrível dos Mangues.",
+   "campos": {
+    "Categoria": "Fauna dos Mangues",
+    "Habitat": "Mangues"
+   },
+   "paginas": [
+    50
+   ]
+  },
+  {
+   "nome": "Mosca dos Mortos",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Inseto verde-esmeralda do tamanho de uma unha que se alimenta da seiva do Salgueiro dos Mangues e põe ovos em corpos em decomposição ou ferimentos abertos; o adulto vive apenas 3 dias. Sem tratar a ferida em 24 horas as larvas eclodem; ainda curável por amputação; em duas semanas o hospedeiro morre e em cinco dias surge uma colônia. Alguns mortos-vivos transmitem larvas com as garras.",
+   "campos": {
+    "Categoria": "Insetos dos Mangues",
+    "Comportamento": "Põe ovos em cadáveres ou feridas",
+    "Pontos fracos": "Fogo ou esterilização do ferimento em 24 horas mata os ovos",
+    "Ataques": "Infecção por larvas"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Falcão Pantaneiro",
+   "tipo": "criatura",
+   "aliases": [
+    "Falcões Pantaneiros"
+   ],
+   "resumo": "Ave de asas marrons e cabeça preta, envergadura de 60 cm, extremamente veloz e inteligente, que caça peixes e crustáceos; muito apreciada pelos Napóis na falcoaria.",
+   "campos": {
+    "Categoria": "Aves dos Mangues",
+    "Habitat": "Mangues e Vale Ranovel",
+    "Peso e altura": "Envergadura de 60 cm"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Ostra Gigante",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Molusco gigante cultivado pelos tritões da região, que produz pérolas enormes e belas.",
+   "campos": {
+    "Categoria": "Fauna marinha",
+    "Habitat": "Costa dos Mangues"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Tritão",
+   "tipo": "raca",
+   "aliases": [
+    "Tritões"
+   ],
+   "resumo": "Seres aquáticos que cultivam ostras gigantes e, ao que se acredita, são os únicos moradores do arquipélago de Galpas.",
+   "campos": {
+    "Onde vive": "Galpas e costa dos Mangues"
+   },
+   "paginas": [
+    49,
+    51
+   ]
+  },
+  {
+   "nome": "Aquamarino",
+   "tipo": "criatura",
+   "aliases": [
+    "Aquamarinos"
+   ],
+   "resumo": "Criaturas selvagens e perigosas que dominam as águas salgadas do Mar de Suz, evitadas pelos Goura.",
+   "campos": {
+    "Habitat": "Mar de Suz"
+   },
+   "paginas": [
+    63
+   ]
+  },
+  {
+   "nome": "Mortos-Vivos dos Mangues",
+   "tipo": "criatura",
+   "aliases": [
+    "desmortos",
+    "mortos dos Mangues"
+   ],
+   "resumo": "Zumbis, esqueletos, espectros e outros mortos erguidos da lama, a princípio os vinte mil de Tindael e depois milhares de outros. À noite ficam mais perigosos e selvagens, de dia muitos são cadáveres sob a lama. Nas últimas décadas parecem mais sagazes, e alguns, poderosos, vivem em torres ou ruínas. Rumor fala de uma cidade só de mortos.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Comportamento": "Caçam os vivos à noite; mais inteligentes nas últimas décadas",
+    "Habitat": "Mangues",
+    "Pontos fracos": "Menos perigosos de dia",
+    "Pontos fortes": "Capacidades físicas e mentais ampliadas à noite"
+   },
+   "paginas": [
+    47,
+    48,
+    56
+   ]
+  },
+  {
+   "nome": "Estepes das Vinte Mil Almas (Mangues)",
+   "tipo": "conceito",
+   "aliases": [],
+   "resumo": "Segundo a origem dos Mangues, a planície a leste das Estepes Centrais onde foram enterrados os vinte mil sacrificados por Edrom (chamado Edron); com o Cataclismo virou o pântano dos Mangues.",
+   "campos": {},
+   "paginas": [
+    47,
+    48
+   ]
+  },
+  {
+   "nome": "Nação Antiga dos Mangues",
+   "tipo": "povo",
+   "aliases": [
+    "povo antigo dos Mangues"
+   ],
+   "resumo": "Povo cruel, rico e estudioso das artes místicas que dominava os vales entre o Grendel e as Ergonianas antes do Cataclismo; teria criado Napóis e Sekbet por feitiços como servos e soldados (versão que eles refutam). Cultuava deuses disformes e deixou pirâmides negras sob a lama.",
+   "campos": {
+    "Onde vive": "Vales dos Mangues (extinto)",
+    "Religião": "Deuses disformes, talvez demônios",
+    "Costumes": "Templos piramidais"
+   },
+   "paginas": [
+    47,
+    48
+   ]
+  },
+  {
+   "nome": "Cidade Escura",
+   "tipo": "local",
+   "aliases": [
+    "A Cidade Escura"
+   ],
+   "resumo": "Cidade de ruínas antigas, construída por povo esquecido, onde mortos-vivos de todo tipo se reuniram sob o Rei Escuro, na Torre Negra. Surge à noite em lugar diferente dos Mangues, com tochas nas torres e lamentos; de dia é impossível achá-la, nem os Napóis a veem. Quem entra e não sai até o amanhecer perde-se para sempre.",
+   "campos": {
+    "Onde fica": "Mangues, localização variável",
+    "Função": "Capital dos mortos-vivos",
+    "Perigos": [
+     "Espectros, Sombras, Fantasmas, Zumbis e Esqueletos",
+     "Lordes Escuros"
+    ],
+    "Segredo": "Os propósitos do Rei Escuro são um enigma"
+   },
+   "paginas": [
+    57,
+    58
+   ]
+  },
+  {
+   "nome": "Torre Negra",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Torre no centro da Cidade Escura, ocupada pelo Rei Escuro.",
+   "campos": {
+    "Onde fica": "Cidade Escura"
+   },
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Rei Escuro",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "O morto-vivo mais poderoso dos Mangues, que ocupou a Torre Negra na Cidade Escura e reúne os mortos; tem muitos servidores e uma enorme rede de influência. Sua origem é desconhecida.",
+   "campos": {
+    "Raça": "Morto-vivo",
+    "Cargo": "Senhor da Cidade Escura",
+    "Onde está": "Cidade Escura",
+    "Segredo": "Sussurra-se que seja Seret Analiom, Edron (Edrom), Áriem Miniel ou outros"
+   },
+   "paginas": [
+    57,
+    59
+   ]
+  },
+  {
+   "nome": "Lordes Escuros",
+   "tipo": "criatura",
+   "aliases": [
+    "Lorde Escuro"
+   ],
+   "resumo": "Aparições inteligentes que cumpriram sua vingança e foram abençoadas pelo Rei Escuro; tomaram torres, erigiram domínios e têm servos e escravos.",
+   "campos": {
+    "Categoria": "Mortos-Vivos",
+    "Habitat": "Cidade Escura e torres dos Mangues",
+    "Comportamento": "Inteligentes, dominam servos e escravos"
+   },
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Seret Analiom",
+   "tipo": "personagem",
+   "aliases": [
+    "O Grande Elfo Sombrio"
+   ],
+   "resumo": "Chamado de O Grande Elfo Sombrio; um dos nomes sussurrados como identidade do Rei Escuro.",
+   "campos": {
+    "Raça": "Elfo Sombrio"
+   },
+   "paginas": [
+    59
+   ]
+  },
+  {
+   "nome": "Áriem Miniel",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Nome sussurrado como possível identidade do Rei Escuro.",
+   "campos": {},
+   "paginas": [
+    59
+   ]
+  },
+  {
+   "nome": "Elfo Sombrio",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos Sombrios",
+    "Elfos Negros"
+   ],
+   "resumo": "Elfos devotos da magia arcana e das artes infernais, incapazes de viver sob a luz do sol, que usam mão de obra escrava. Habitam uma floresta na região rochosa da Ergoniana e dominam grandes templos antigos nos vales, guardados de dia por Sekbets e criaturas infernais. Aliados dos Sekbet; alguns magos suspeitam que o estado dos mortos dos Mangues seja efeito de seus rituais.",
+   "campos": {
+    "Aparência": "Elfos de pele sombria",
+    "Temperamento": "Soberbos, buscam controlar o mundo",
+    "Onde vive": "Caridrândia e templos da Ergoniana",
+    "Pontos fracos": "Incapazes de viver sob a luz do sol"
+   },
+   "paginas": [
+    57
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Levante dos Mortos",
+   "para": "Mangues",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Levante dos Mortos",
+   "para": "Cadeia Ergoniana",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Levante dos Mortos",
+   "para": "Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Aliança dos Povos dos Mangues",
+   "para": "Levante dos Mortos",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Sekbet",
+   "para": "Aliança dos Povos dos Mangues",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Napól",
+   "para": "Aliança dos Povos dos Mangues",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Goura",
+   "para": "Aliança dos Povos dos Mangues",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Mortos-Vivos dos Mangues",
+   "para": "Levante dos Mortos",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Monte Grendel",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Uno",
+   "para": "Monte Grendel",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Vale Ranovel",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Vale Ranovel",
+   "para": "Cadeia Ergoniana",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Rio Gendar",
+   "para": "Vale Ranovel",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rio Ceris",
+   "para": "Vale Ranovel",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Arquipélago de Galpas",
+   "para": "Mar de Suz",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Tritão",
+   "para": "Arquipélago de Galpas",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tritão",
+   "para": "Ostra Gigante",
+   "tipo": "criou"
+  },
+  {
+   "de": "Aquamarino",
+   "para": "Mar de Suz",
+   "tipo": "habita"
+  },
+  {
+   "de": "Calor dos Mangues",
+   "para": "Mangues",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Águas Escuras",
+   "para": "Mangues",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Salgueiro dos Mangues",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Salgueiro dos Mangues",
+   "para": "Monte Grendel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Árvore Maldita",
+   "para": "Calor dos Mangues",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Monstro do Mangue",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Monstro do Mangue",
+   "para": "Goura",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Fera do Mangue",
+   "para": "Vale Ranovel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Transmorfo",
+   "para": "Vale Ranovel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Transmorfo",
+   "para": "Cadeia Ergoniana",
+   "tipo": "habita"
+  },
+  {
+   "de": "Anaconda",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Mosca dos Mortos",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Mosca dos Mortos",
+   "para": "Salgueiro dos Mangues",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Falcão Pantaneiro",
+   "para": "Vale Ranovel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Falcão Pantaneiro",
+   "para": "Napól",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Mortos-Vivos dos Mangues",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Mortos-Vivos dos Mangues",
+   "para": "Napól",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Mortos-Vivos dos Mangues",
+   "para": "Rei Escuro",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Estepes das Vinte Mil Almas (Mangues)",
+   "para": "Estepes das Vinte Mil Almas",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Mangues",
+   "para": "Cataclismo",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Nação Antiga dos Mangues",
+   "para": "Mangues",
+   "tipo": "habita"
+  },
+  {
+   "de": "Nação Antiga dos Mangues",
+   "para": "Napól",
+   "tipo": "criou"
+  },
+  {
+   "de": "Nação Antiga dos Mangues",
+   "para": "Sekbet",
+   "tipo": "criou"
+  },
+  {
+   "de": "Cidade Escura",
+   "para": "Mangues",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torre Negra",
+   "para": "Cidade Escura",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rei Escuro",
+   "para": "Cidade Escura",
+   "tipo": "governa"
+  },
+  {
+   "de": "Rei Escuro",
+   "para": "Torre Negra",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Lordes Escuros",
+   "para": "Rei Escuro",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Lordes Escuros",
+   "para": "Cidade Escura",
+   "tipo": "habita"
+  },
+  {
+   "de": "Seret Analiom",
+   "para": "Elfo Sombrio",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Seret Analiom",
+   "para": "Rei Escuro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Áriem Miniel",
+   "para": "Rei Escuro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Caridrândia",
+   "tipo": "habita"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Cadeia Ergoniana",
+   "tipo": "habita"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Sekbet",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Caridrândia",
+   "para": "Cadeia Ergoniana",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Mortos-Vivos dos Mangues",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Mangues",
+   "para": "Cadeia Ergoniana",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Mangues",
+   "para": "Mar de Suz",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Mangues",
+   "para": "Estepes Vítreas",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Mangues",
+   "para": "Floresta Petrificada",
+   "tipo": "faz_fronteira_com"
+  }
+ ]
+}

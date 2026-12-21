@@ -1,0 +1,679 @@
+{
+ "livro": "072",
+ "paginas": [
+  38,
+  45
+ ],
+ "entidades": [
+  {
+   "nome": "Colégio Naturalista",
+   "tipo": "organizacao",
+   "aliases": [
+    "Naturalistas",
+    "Magos Naturalistas"
+   ],
+   "resumo": "Escola de magos que se alinham com a força inefável que move o mundo: as estações, o crescimento, a migração, o ciclo de morte e renovação. Surgiu há poucas centenas de anos com Mirdam, a partir de uma filosofia tão antiga quanto o culto de Maira. Ao contrário dos outros Colégios, não mantém escolas fechadas: constrói vilas comunais, com palestras e ritos sempre ao ar livre. Crê no Amplexo Vital, em três círculos, e vê a magia como ferramenta utilitária a serviço do equilíbrio.",
+   "campos": {
+    "Sede": "Naturae Domo, em Gironde (maior comunidade); Mirdana, na floresta de Aberdim, em Calco; Floresta de Melram (Âmiem); Escola Naturalista dos Montes Selvagens, perto de Elbrat; Torre dos Mestres da Natureza, em Telas; inexistentes em Verrogar",
+    "Líder": "sem líder único; vertentes lideradas por Harlam (Puristas), Urucam (Rapinantes) e Talesim (Citadinos)",
+    "Hierarquia": [
+     "Hierofantes (grandes mestres; título concedido a muitos, sem hierarquia rígida entre comunidades)",
+     "Grão-Hierofantes (mestres das vertentes)",
+     "Guardadores (fixos numa comunidade) e Andarilhos (vagam pelo mundo)"
+    ],
+    "Objetivo": "adentrar o terceiro círculo do Amplexo Vital, tornando-se emissário e auxiliar dos deuses que regem a vida; só Mirdam teria conseguido",
+    "Doutrina": "Amplexo Vital em três círculos: 1) seres do mundo material e seus ciclos de alimento e morte; 2) magia, conhecimento das leis ocultas das relações do primeiro círculo; 3) compreensão e vivência plenas do Amplexo. Todos têm papel no equilíbrio; fraqueza é desequilíbrio por afastamento da natureza íntima",
+    "Requisitos de ingresso": "valorizam sensibilidade e receptividade mais que intelecto; egoístas superficiais e hedonistas fúteis são dispensados",
+    "Ética": "usar o poder em prol da vida e do equilíbrio como um todo, não só dos seres inteligentes; destruir uma floresta para moradia é equívoco; brutalidade nunca pode ser irracional e monstros que só buscam destruição são caçados",
+    "Símbolo": "Triface, o Rosto de Todos os Rostos: escudo circular de serpente mordendo a cauda com três rostos unidos (reinos mineral, animal e vegetal)",
+    "Vertentes": [
+     "Puristas (naturalismo tradicional)",
+     "Citadinos (levam a Arte às cidades)",
+     "Rapinantes (brutais, entre tribos bárbaras de humanos)"
+    ],
+    "Rumores": [
+     "Terremotos e tempestades devastadoras em regiões selvagens fazem os Naturalistas suspeitarem de perturbação do Amplexo Vital",
+     "Um Grão-Hierofante organiza encontro dos líderes das vertentes para unificar o Colégio, ameaçado por rivalidades",
+     "A Folha da Eternidade, descoberta por Mirdam, foi avistada nas profundezas da Floresta de Melram e é buscada por naturalistas, alquimistas e aventureiros",
+     "Colheitas murcham e fontes secam numa comunidade agrícola após rituais deturpados de um grupo de naturalistas",
+     "Um oráculo perto de Naturae Domo prevê desastre iminente para o continente; os Naturalistas divergem sobre sua credibilidade",
+     "Os Sussurrantes, facção secreta, buscam mergulhar nos segredos da vida e da morte, dividindo opiniões",
+     "Um artefato naturalista de Harlam foi roubado, possivelmente por alguém próximo",
+     "Um pergaminho achado na floresta de Aberdim traz feitiço para se comunicar com a essência do Amplexo Vital",
+     "Naturalistas renegados praticam magia proibida para alcançar o terceiro círculo sem ética",
+     "Os Naturalistas organizam expedições às Terras Selvagens e buscam aventureiros",
+     "Rumores de aliança histórica com o Colégio Necromântico por causa de um poderoso necroarcano"
+    ]
+   },
+   "paginas": [
+    41,
+    42,
+    43,
+    44,
+    45
+   ]
+  },
+  {
+   "nome": "Amplexo Vital",
+   "tipo": "conceito",
+   "aliases": [
+    "Abraço Criador",
+    "Abraço Divinal",
+    "Amplexo"
+   ],
+   "resumo": "Campo de energia que envolve o mundo e todas as criaturas, físicas e não corpóreas, revelado a Mirdam em visões. Divide-se em três círculos de relacionamento: o dos seres do mundo material e seus ciclos de vida e morte; o da magia; e o da compreensão e vivência plenas, onde os seres mergulham no fluxo de vida do próprio Tagmar.",
+   "campos": {
+    "Círculos": [
+     "1º: seres do mundo material",
+     "2º: magia",
+     "3º: compreensão plena, só alcançada por Mirdam"
+    ]
+   },
+   "paginas": [
+    41,
+    42
+   ]
+  },
+  {
+   "nome": "Mirdam",
+   "tipo": "personagem",
+   "aliases": [
+    "Mirdam, a arquimaga"
+   ],
+   "resumo": "Nobre arquimaga de Filanti, fundadora do Colégio Naturalista. Triunfou sobre uma falange Bankdi nas fronteiras de Filanti, quase morreu, e foi curada por montanheses sacerdotes de Maira. Despertou com visões do Amplexo Vital e passou a viver reclusa à borda de Gironde com poucos discípulos. Desapareceu há três anos; dizem que alcançou o nível mais sublime do Abraço ou foi devorada por aberrações. É a única que teria penetrado o terceiro círculo.",
+   "campos": {
+    "Raça": "Meio-Elfo (segundo o prólogo)",
+    "Profissão": "Arquimaga",
+    "Cargo": "Fundadora do Colégio Naturalista",
+    "Onde está": "desaparecida"
+   },
+   "paginas": [
+    38,
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "nome": "Harlam",
+   "tipo": "personagem",
+   "aliases": [
+    "Harlam, o Corvo da Tempestade",
+    "Corvo da Tempestade"
+   ],
+   "resumo": "Humano de idade avançada e olhos negros cintilantes, líder dos Puristas e visto como herdeiro legítimo de Mirdam. Dizem ser consanguíneo de Nabu, o Encapuzado, com quem tem antipatia mútua. Muito respeitado entre tribos bárbaras e comunidades pastoris. Acompanha-o sempre Victor Ibendraco, filho de Nabu. Teve roubado um poderoso artefato naturalista.",
+   "campos": {
+    "Raça": "Humano",
+    "Cargo": "Líder dos Puristas",
+    "Personalidade": "sábio, indômito",
+    "Nota": "O livro dá ao Corvo da Tempestade o nome Arlam no Colégio Alquímico e Harlam aqui; o parentesco de Victor Ibendraco também difere (neto de Arlam lá, filho de Nabu aqui)."
+   },
+   "paginas": [
+    43,
+    44
+   ]
+  },
+  {
+   "nome": "Urucam",
+   "tipo": "personagem",
+   "aliases": [
+    "Urucam, o Lobo Negro"
+   ],
+   "resumo": "Líder bárbaro das estepes verrogares, enorme e poderoso, que comanda as falanges Rapinantes de Naturalistas. Reprime brutalidade gratuita e canaliza as tribos para um modo de vida mais harmônico, mas defende ferozmente seu território contra empreitadas civilizadoras humanas ou élficas.",
+   "campos": {
+    "Raça": "Humano (bárbaro verrogar)",
+    "Cargo": "Líder dos Rapinantes",
+    "Onde está": "estepes verrogares"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Talesim",
+   "tipo": "personagem",
+   "aliases": [
+    "Talesim, o Jovem Mestre",
+    "o Menestrel"
+   ],
+   "resumo": "Mago jovem, sábio e carismático que leva a filosofia Naturalista às cidades, com herbários, boticários e bosques construídos por magia, para mostrar que civilização não é antônimo de vida natural. Apoiado por elfos urbanos e por nobres de Lar e Âmiem, tem em Saravossa a ponta de lança do seu projeto.",
+   "campos": {
+    "Profissão": "Mago naturalista",
+    "Cargo": "Líder dos Citadinos",
+    "Onde está": "Saravossa",
+    "Objetivos": "levar a Arte Naturalista às cidades"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Victor Ibendraco",
+   "tipo": "personagem",
+   "aliases": [
+    "Victor, o Ibendraco"
+   ],
+   "resumo": "Guerreiro humano conhecido por sua força e brutalidade, \"filho do dragão\". No Colégio Naturalista é descrito como acompanhante constante de Harlam e, ironicamente, filho de Nabu.",
+   "campos": {
+    "Profissão": "Guerreiro",
+    "Parentesco": "filho de Nabu (segundo o Colégio Naturalista)",
+    "Nota": "No Colégio Alquímico é neto de Arlam."
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Puristas",
+   "tipo": "organizacao",
+   "aliases": [
+    "Purista"
+   ],
+   "resumo": "Vertente do Colégio Naturalista mais próxima de um naturalismo tradicional, liderada por Harlam.",
+   "campos": {
+    "Líder": "Harlam"
+   },
+   "paginas": [
+    43,
+    44
+   ]
+  },
+  {
+   "nome": "Citadinos",
+   "tipo": "organizacao",
+   "aliases": [
+    "Citadino"
+   ],
+   "resumo": "Vertente do Colégio Naturalista que leva a filosofia e a Arte Naturalista aos ambientes das grandes cidades, liderada por Talesim.",
+   "campos": {
+    "Líder": "Talesim"
+   },
+   "paginas": [
+    43,
+    44
+   ]
+  },
+  {
+   "nome": "Rapinantes",
+   "tipo": "organizacao",
+   "aliases": [
+    "Rapinante"
+   ],
+   "resumo": "Vertente de Naturalistas brutais que grassam entre tribos bárbaras de humanos, liderada por Urucam nas estepes verrogares.",
+   "campos": {
+    "Líder": "Urucam"
+   },
+   "paginas": [
+    43,
+    44
+   ]
+  },
+  {
+   "nome": "Os Sussurrantes",
+   "tipo": "organizacao",
+   "aliases": [
+    "Sussurrantes"
+   ],
+   "resumo": "Facção secreta de naturalistas que crê que o Amplexo Vital é só o começo e busca os segredos ocultos da vida e da morte. Divide o Colégio: uns os veem como visionários, outros como hereges. Existência só por rumores.",
+   "campos": {
+    "Objetivo": "mergulhar nos segredos da vida e da morte"
+   },
+   "paginas": [
+    44,
+    45
+   ]
+  },
+  {
+   "nome": "Hierofante",
+   "tipo": "conceito",
+   "aliases": [
+    "Hierofantes",
+    "Grão-Hierofante",
+    "Grão-Hierofantes"
+   ],
+   "resumo": "Título dos grandes mestres da Arte Naturalista, concedido a muitos magos, de modo que um Hierofante de pequena comunidade pode ser menos poderoso que um naturalista comum de Mirdana. Os Grão-Hierofantes são mestres das diversas vertentes. As relações são regidas pela hospitalidade, não por hierarquia.",
+   "campos": {},
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Naturae Domo",
+   "tipo": "local",
+   "aliases": [
+    "Lar Natural"
+   ],
+   "resumo": "Maior comunidade naturalista, em Gironde. Perto dela tem aparecido um oráculo.",
+   "campos": {
+    "Função": "maior comunidade do Colégio Naturalista",
+    "Onde fica": "Gironde"
+   },
+   "paginas": [
+    41,
+    44
+   ]
+  },
+  {
+   "nome": "Mirdana",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Grande comunidade naturalista recém-estabelecida na floresta de Aberdim, em Calco, com muitos mestres e aprendizes.",
+   "campos": {
+    "Reino": "Calco",
+    "Conhecida por": "comunidade naturalista"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Gironde",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Floresta escura cujas bordas foram o retiro de Mirdam e onde se encontra Naturae Domo. Lendas sobre seres que vagam por suas matas e aberrações nas orlas.",
+   "campos": {
+    "Terreno": "floresta escura",
+    "Perigos": "aberrações nas orlas"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Floresta de Aberdim",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Floresta em Calco onde fica Mirdana. Segundo rumores, abriga criaturas estranhas e hostis e um pergaminho antigo.",
+   "campos": {
+    "Terreno": "floresta",
+    "Perigos": "criaturas estranhas e hostis"
+   },
+   "paginas": [
+    41,
+    45
+   ]
+  },
+  {
+   "nome": "Floresta de Melram",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Floresta em Âmiem com um colégio naturalista; nela teria sido avistada a Folha da Eternidade.",
+   "campos": {
+    "Terreno": "floresta"
+   },
+   "paginas": [
+    42,
+    44
+   ]
+  },
+  {
+   "nome": "Escola Naturalista dos Montes Selvagens",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Escola do Colégio Naturalista perto de Elbrat.",
+   "campos": {
+    "Onde fica": "perto de Elbrat"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Elbrat",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Lugar perto do qual fica a Escola Naturalista dos Montes Selvagens.",
+   "campos": {},
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Torre dos Mestres da Natureza",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Torre em Telas com jardins suspensos, que abriga o Colégio Naturalista.",
+   "campos": {
+    "Função": "sede naturalista",
+    "Onde fica": "Telas"
+   },
+   "paginas": [
+    42
+   ]
+  },
+  {
+   "nome": "Acordo",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Pequena comunidade agrícola citada como exemplo de lugar onde um Hierofante pode ser menos poderoso que um naturalista de Mirdana.",
+   "campos": {},
+   "paginas": [
+    43
+   ]
+  },
+  {
+   "nome": "Filanti",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino de Mirdam, que defendeu suas fronteiras contra uma falange Bankdi. Suas comunidades agrícolas receberam com alegria os primeiros hierofantes naturalistas.",
+   "campos": {
+    "Economia": "agrícola"
+   },
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Bankdi",
+   "tipo": "povo",
+   "aliases": [
+    "Bankdis"
+   ],
+   "resumo": "Povo que enviou uma falange contra as fronteiras de Filanti, derrotada por Mirdam. Rumores dizem que o Colégio Necromântico se aliaria a eles.",
+   "campos": {},
+   "paginas": [
+    41,
+    53
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "aliases": [
+    "Maira, a deusa de três faces"
+   ],
+   "resumo": "Deusa de três faces, cujo culto é tão antigo quanto a filosofia do Colégio Naturalista. Seus sacerdotes montanheses curaram Mirdam. É ligada aos elementos da natureza e à vida, e o Colégio Elemental a cita como exemplo de deus a quem seus membros poderiam ser obrigados a cultuar.",
+   "campos": {
+    "Domínios": [
+     "natureza",
+     "vida",
+     "elementos"
+    ],
+    "Aparência": "três faces",
+    "Seguidores": "montanheses, Naturalistas"
+   },
+   "paginas": [
+    38,
+    41
+   ]
+  },
+  {
+   "nome": "Sevides",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cujos sacerdotes simpatizaram com os naturalistas.",
+   "campos": {},
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Selimom",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cujos sacerdotes simpatizaram com os naturalistas.",
+   "campos": {},
+   "paginas": [
+    41
+   ]
+  },
+  {
+   "nome": "Folha da Eternidade",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Planta misteriosa e rara, que a lenda diz ter sido descoberta por Mirdam, com propriedades curativas poderosas e capaz de prolongar a vida. Avistada nas profundezas da Floresta de Melram, é procurada por naturalistas, alquimistas e aventureiros.",
+   "campos": {
+    "Tipo": "Planta mágica (rumor)",
+    "Poderes": "cura poderosa; prolonga a vida",
+    "Onde está": "Floresta de Melram"
+   },
+   "paginas": [
+    44
+   ]
+  },
+  {
+   "nome": "Triface",
+   "tipo": "conceito",
+   "aliases": [
+    "Rosto de Todos os Rostos"
+   ],
+   "resumo": "Principal símbolo do Colégio Naturalista: escudo circular de serpente mordendo a própria cauda, com três rostos unidos que representam os reinos mineral, animal e vegetal e as trocas da natureza.",
+   "campos": {},
+   "paginas": [
+    42
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Colégio Naturalista",
+   "para": "Colégios de Magia",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Colégio Naturalista",
+   "para": "Naturae Domo",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Naturalista",
+   "para": "Mirdana",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Naturalista",
+   "para": "Floresta de Melram",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Naturalista",
+   "para": "Escola Naturalista dos Montes Selvagens",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Colégio Naturalista",
+   "para": "Torre dos Mestres da Natureza",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Naturae Domo",
+   "para": "Gironde",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mirdana",
+   "para": "Floresta de Aberdim",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Aberdim",
+   "para": "Calco",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Floresta de Melram",
+   "para": "Âmiem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Escola Naturalista dos Montes Selvagens",
+   "para": "Elbrat",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torre dos Mestres da Natureza",
+   "para": "Telas",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mirdam",
+   "para": "Colégio Naturalista",
+   "tipo": "criou"
+  },
+  {
+   "de": "Mirdam",
+   "para": "Filanti",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Mirdam",
+   "para": "Bankdi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Mirdam",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Mirdam",
+   "para": "Amplexo Vital",
+   "tipo": "criou"
+  },
+  {
+   "de": "Mirdam",
+   "para": "Gironde",
+   "tipo": "habita"
+  },
+  {
+   "de": "Mirdam",
+   "para": "Folha da Eternidade",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Harlam",
+   "para": "Puristas",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Harlam",
+   "para": "Colégio Naturalista",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Harlam",
+   "para": "Nabu",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Harlam",
+   "para": "Nabu",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Harlam",
+   "para": "Victor Ibendraco",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Victor Ibendraco",
+   "para": "Nabu",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Urucam",
+   "para": "Rapinantes",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Urucam",
+   "para": "Verrogar",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Urucam",
+   "para": "Colégio Naturalista",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Talesim",
+   "para": "Citadinos",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Talesim",
+   "para": "Saravossa",
+   "tipo": "habita"
+  },
+  {
+   "de": "Talesim",
+   "para": "Colégio Naturalista",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Puristas",
+   "para": "Colégio Naturalista",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Citadinos",
+   "para": "Colégio Naturalista",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Rapinantes",
+   "para": "Colégio Naturalista",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Os Sussurrantes",
+   "para": "Colégio Naturalista",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Hierofante",
+   "para": "Colégio Naturalista",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Amplexo Vital",
+   "para": "Colégio Naturalista",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Triface",
+   "para": "Colégio Naturalista",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Colégio Naturalista",
+   "para": "Maira",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Colégio Naturalista",
+   "para": "Sevides",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Colégio Naturalista",
+   "para": "Selimom",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Colégio Naturalista",
+   "para": "Colégio Necromântico",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Colégio Naturalista",
+   "para": "Verrogar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Folha da Eternidade",
+   "para": "Floresta de Melram",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Bankdi",
+   "para": "Filanti",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Gironde",
+   "para": "Filanti",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

@@ -1,0 +1,668 @@
+{
+ "livro": "038",
+ "paginas": [
+  246,
+  261
+ ],
+ "entidades": [
+  {
+   "nome": "Torre Rubra de Mechur",
+   "tipo": "local",
+   "aliases": [
+    "Torre Rubra",
+    "Torres Rubras"
+   ],
+   "resumo": "Torre de Mechur, em local incerto da Muralha dos Deuses; os relatos dos Palátinus a descrevem como fina, sem portas, de interior amplo e altura que alcança as nuvens, mas os Palátinus mais experientes dizem ser uma ilusão e que ninguém viu a verdadeira. Antes do Cataclismo havia nove Torres Rubras, uma por Rei-Feiticeiro, erguidas no Deserto do Norte; só as de Mechur e Vrichem foram recuperadas.",
+   "campos": {
+    "Onde fica": "Muralha dos Deuses (local incerto)",
+    "Função": "Morada do Rei-Feiticeiro Mechur",
+    "Perigos": "Ilusão poderosa"
+   },
+   "paginas": [
+    246,
+    247,
+    255
+   ]
+  },
+  {
+   "nome": "Torre Rubra de Vrichem",
+   "tipo": "local",
+   "aliases": [
+    "Torre Rubra de Vrichem/Orlac",
+    "Torre Rubra de Orlac"
+   ],
+   "resumo": "Hoje habitada por Danugou desde que Vrichem partiu para o leste. Fica no ponto mais alto da Muralha dos Deuses, coberta por nuvens e gelo, com escalada difícil, ar rarefeito e criaturas guardiãs que quase impedem o acesso.",
+   "campos": {
+    "Onde fica": "Ponto mais alto da Muralha dos Deuses",
+    "Função": "Morada de Danugou",
+    "Perigos": "Escalada, ar rarefeito, criaturas guardiãs"
+   },
+   "paginas": [
+    255
+   ]
+  },
+  {
+   "nome": "Torre Rubra de Marm",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Imensa torre rubra em forma quase de espada, vista sobre a folhagem densa da floresta da ilha de Marm, com a ponta muitas vezes encoberta pelas nuvens. Segundo rumores guarda o tesouro de Marm.",
+   "campos": {
+    "Onde fica": "Ilha do Rei-Feiticeiro Marm",
+    "Função": "Morada de Marm e tesouro",
+    "Perigos": "Criaturas à espreita na ilha"
+   },
+   "paginas": [
+    255,
+    261
+   ]
+  },
+  {
+   "nome": "Chadizar",
+   "tipo": "local",
+   "aliases": [
+    "cidadela de Chadizar",
+    "A cidadela de Chadizar"
+   ],
+   "resumo": "Cidadela subterrânea de Kumbhala, uma das mais belas cidades do mundo, de imensos salões, ligada à Torre Rubra por obras dos Feratus. Nas lendas dos povos do deserto é cidade amaldiçoada, berço de um mal antigo, com tesouros, criaturas amaldiçoadas e seres imortais que criam monstros.",
+   "campos": {
+    "Onde fica": "Subterrâneos da base da Muralha dos Deuses",
+    "Função": "Refúgio e reino de Kumbhala",
+    "Perigos": "Chandiz, Feratus, Reis Feiticeiros",
+    "Rumores": "Lendas falam de tesouros que comprariam reinos, criaturas que vivem de sangue humano e pequenos seres subterrâneos que comem larvas; muitos acham que antigos Reis Feiticeiros podem existir lá."
+   },
+   "paginas": [
+    254,
+    255,
+    260
+   ]
+  },
+  {
+   "nome": "Cordilheira dos Deuses",
+   "tipo": "regiao",
+   "aliases": [
+    "Muralha dos Deuses",
+    "Muralhas dos Deuses"
+   ],
+   "resumo": "Região montanhosa de difícil acesso formada pelo Cataclismo sobre o Império Rindus e as Torres Rubras. A vegetação é abundante nos primeiros 400 metros e some acima, com picos nevados; o clima é de -10 a -20 °C, com ventos fortes. Uma lenda fala de uma trilha perdida que atravessa as montanhas.",
+   "campos": {
+    "Clima": "-10 a -20 °C, ventos paralisantes",
+    "Terreno": "Montanhas nevadas",
+    "Perigos": "Frio, altura, criaturas",
+    "Habitantes": [
+     "Reis Feiticeiros sobreviventes",
+     "Feratus",
+     "Chandiz"
+    ]
+   },
+   "paginas": [
+    247,
+    251,
+    253
+   ]
+  },
+  {
+   "nome": "Deserto do Norte",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Região onde as Torres Rubras foram erguidas e onde hoje está a Cordilheira dos Deuses; antes do Cataclismo era uma floresta subtropical com elefantes e tigres.",
+   "campos": {
+    "Terreno": "Deserto (hoje), antes floresta subtropical"
+   },
+   "paginas": [
+    247
+   ]
+  },
+  {
+   "nome": "Arcondi",
+   "tipo": "cidade",
+   "aliases": [
+    "cidade de Arcondi"
+   ],
+   "resumo": "Cidade humana que cresceu de vila de agricultores a rica cidade de influência política, dedicada a Palier e sede da sociedade secreta de magos Arcondi; foi esquecida, destruída numa das guerras do segundo ciclo.",
+   "campos": {
+    "Governante": "Rei Lechim",
+    "Conhecida por": "Biblioteca de todo o conhecimento e magos Arcondi"
+   },
+   "paginas": [
+    248,
+    249,
+    251
+   ]
+  },
+  {
+   "nome": "Biblioteca de Arcondi",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Grande biblioteca de Arcondi em homenagem a Palier, que reuniu quase todo o conhecimento de todas as raças por meio de mensageiros do rei Lechim; muitos diziam que Palier andava por seus corredores.",
+   "campos": {
+    "Onde fica": "Cidade de Arcondi",
+    "Função": "Biblioteca do conhecimento universal"
+   },
+   "paginas": [
+    248,
+    249
+   ]
+  },
+  {
+   "nome": "Lechim",
+   "tipo": "personagem",
+   "aliases": [
+    "rei Lechim"
+   ],
+   "resumo": "Rei de Arcondi que adotou Palier como patrono da cidade e enviou mensageiros por todo o mundo com mensagens seladas pelos sacerdotes de Palier para catalogar todo o conhecimento.",
+   "campos": {
+    "Cargo": "Rei de Arcondi"
+   },
+   "paginas": [
+    248
+   ]
+  },
+  {
+   "nome": "Rindus",
+   "tipo": "povo",
+   "aliases": [
+    "Rindu"
+   ],
+   "resumo": "Povo humano que por mais de cem anos manteve um reino de fronteiras definidas, o Reino Vimichir. Abandonaram os antigos deuses por falsos deuses animais, e foram o povo escolhido pelos Reis Feiticeiros para iniciar seu domínio dos homens; a sociedade desapareceu no Cataclismo.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Planície do rio Gom, planalto norte",
+    "Costumes": "Culto a deuses animais; templo do Elefante em Baram"
+   },
+   "paginas": [
+    251,
+    253
+   ]
+  },
+  {
+   "nome": "Reino Vimichir",
+   "tipo": "reino",
+   "aliases": [
+    "Império Rindus",
+    "Vimichir"
+   ],
+   "resumo": "Reino dos Rindus composto de grandes estados independentes, cada um governado por um Braram, unidos por aliança militar sob um rei senhor da terra e do céu. Após a morte do rei sem herdeiros, houve guerra civil e os Reis Feiticeiros se apresentaram como deuses animais, tornando-se Deuses-reis e transformando-o em império, destruído no Cataclismo.",
+   "campos": {
+    "Capital": "Baram",
+    "Governo": "Monarquia de estados independentes (Braram); depois teocracia dos Deuses-reis",
+    "Governante": "Reis Feiticeiros (Deuses-reis)",
+    "Religião": "Deuses animais, em especial o Elefante",
+    "Economia": "Moedas de ferro quadradas e furadas com a imagem dos Reis Feiticeiros; minas com escravos"
+   },
+   "paginas": [
+    251,
+    253
+   ]
+  },
+  {
+   "nome": "Baram",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Capital do Reino Vimichir dos Rindus, com templo grandioso dedicado ao deus Elefante.",
+   "campos": {
+    "Reino": "Reino Vimichir",
+    "Conhecida por": "Templo do Elefante"
+   },
+   "paginas": [
+    251
+   ]
+  },
+  {
+   "nome": "Rio Gom",
+   "tipo": "regiao",
+   "aliases": [
+    "planície do rio Gom"
+   ],
+   "resumo": "Rio cuja planície foi dominada pelos Rindus.",
+   "campos": {
+    "Terreno": "Planície fluvial"
+   },
+   "paginas": [
+    251
+   ]
+  },
+  {
+   "nome": "Império Hictio",
+   "tipo": "reino",
+   "aliases": [
+    "novo império Hictio",
+    "império hictio"
+   ],
+   "resumo": "Império de cidades humanas (Aziuut, Khardakha, Atubaram, entre outras) conquistado em 710 d.C. pelas tropas do Círculo Hermético de Arcondi, após anos de infiltração e guerra civil. Os bestiais eram escravizados ali, e a revolta bestial o enfraqueceu. O livro também cita sua época como a em que os magos eram temidos.",
+   "campos": {
+    "Governo": "Cidades-reino (reis e governadores)",
+    "Economia": "Comércio; escravos bestiais"
+   },
+   "paginas": [
+    254,
+    255,
+    259,
+    230
+   ]
+  },
+  {
+   "nome": "Elefante Peregrino",
+   "tipo": "criatura",
+   "aliases": [
+    "Elefantes Peregrinos",
+    "Elefantes peregrinos"
+   ],
+   "resumo": "Criatura monstruosa usada como fortaleza móvel nos exércitos dos Reis Feiticeiros: carrega 10 a 12 lanceiros ou arqueiros, é lenta mas esmaga tudo o que encontra. O exército Arcondi tinha 10 mil.",
+   "campos": {
+    "Categoria": "Montarias de guerra",
+    "Comportamento": "Lento e esmagador"
+   },
+   "paginas": [
+    251,
+    252
+   ]
+  },
+  {
+   "nome": "Sorpion",
+   "tipo": "povo",
+   "aliases": [
+    "Sorpions",
+    "Sorpios",
+    "sorpios"
+   ],
+   "resumo": "Raça não humana do oeste, considerada infiel por recusar servir aos Reis Feiticeiros e extermínada ou escravizada nas minas dos Rindus. A parte inferior de Kumbhala imita a forma deles (escorpião).",
+   "campos": {
+    "Raça": "Não humano"
+   },
+   "paginas": [
+    252,
+    256
+   ]
+  },
+  {
+   "nome": "Dzarens",
+   "tipo": "povo",
+   "aliases": [
+    "Dzaren"
+   ],
+   "resumo": "Raça não humana descoberta com a expansão dos Reis Feiticeiros para o oeste, considerada infiel por se recusar a servir.",
+   "campos": {
+    "Raça": "Não humano"
+   },
+   "paginas": [
+    252
+   ]
+  },
+  {
+   "nome": "Feratus",
+   "tipo": "criatura",
+   "aliases": [
+    "Feratu"
+   ],
+   "resumo": "Criaturas aladas criadas por Vrichem como guarda e servos fiéis dos Reis Feiticeiros, que ampliaram a Torre Rubra e a ligaram a Chadizar. Muitos abandonaram os mestres após a derrota dos Arcondi e vivem na região; criaturas amaldiçoadas, podem transmitir às vítimas uma maldição de fome de sangue, que alimenta as lendas de vampiros.",
+   "campos": {
+    "Categoria": "Servos dos Reis Feiticeiros",
+    "Habitat": "Muralha dos Deuses",
+    "Ataques": "Transmitem maldição de fome de sangue a algumas vítimas que sobrevivem"
+   },
+   "paginas": [
+    254,
+    260,
+    261
+   ]
+  },
+  {
+   "nome": "Chandiz",
+   "tipo": "criatura",
+   "aliases": [
+    "Chandiz"
+   ],
+   "resumo": "Servos ocultos criados por Kumbhala a partir de adoradores atraídos à base da montanha; incapazes de ver novamente a luz do Sol, vivem nos subterrâneos de Chadizar.",
+   "campos": {
+    "Categoria": "Servos dos Reis Feiticeiros",
+    "Habitat": "Subterrâneos de Chadizar",
+    "Pontos fracos": "Incapazes de ver a luz do Sol"
+   },
+   "paginas": [
+    254
+   ]
+  },
+  {
+   "nome": "Cerimônia de Ascensão",
+   "tipo": "evento",
+   "aliases": [
+    "cerimônia de ascensão"
+   ],
+   "resumo": "Ritual em que nove magos Arcondi do segundo ciclo tiveram a consciência transferida para esferas de metal (de até 80 cm de diâmetro) em corpos artificiais de metal líquido à base de mercúrio e chumbo, tornando-se Reis Feiticeiros. O conhecimento se perdeu e só eles o conhecem. Logo mataram os demais membros da sociedade.",
+   "campos": {
+    "Quando": "Segundo ciclo",
+    "Onde": "Cidade de Arcondi",
+    "Consequências": "Nascimento dos Reis Feiticeiros; massacre dos discípulos; criação dos Colares Arcondi"
+   },
+   "paginas": [
+    246,
+    249,
+    250
+   ]
+  },
+  {
+   "nome": "Guerra Santa dos Reis Feiticeiros",
+   "tipo": "evento",
+   "aliases": [
+    "Guerra Santa"
+   ],
+   "resumo": "Conquista do oeste pelo exército Rindus dos Reis Feiticeiros em três momentos: a conquista do Sul em menos de um ano; a descoberta de não-humanos (sorpions, ksaros, dzarens) que se aliaram até serem vencidos; e o contato na Baía Tessaldar com os tessaldarianos, que os detiveram e inspiraram a criação dos Bestiais. Com todos os reinos do oeste dominados, houve sacrifícios em massa e um exército de 300 mil homens, 15 mil cavaleiros, 50 mil carros, 10 mil elefantes peregrinos, 105 mil de infantaria, 30 mil arqueiros e criaturas abomináveis.",
+   "campos": {
+    "Quando": "Segundo ciclo",
+    "Onde": "Oeste do continente, Baía Tessaldar",
+    "Consequências": "Criação dos Bestiais; preparação do Encantamento das Almas; interrompida pelo Cataclismo"
+   },
+   "paginas": [
+    251,
+    252
+   ]
+  },
+  {
+   "nome": "Encantamento das Almas",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Cerimônia planejada pelos Reis Feiticeiros para isolar Tagmar dos deuses e demônios e absorver a energia de todas as almas, exigindo Pilares do Poder em todo o mundo; as tropas marcharam para o leste, mas o Cataclismo impediu.",
+   "campos": {
+    "Quando": "Antes do Cataclismo",
+    "Consequências": "Nunca foi completado"
+   },
+   "paginas": [
+    252
+   ]
+  },
+  {
+   "nome": "Cataclismo",
+   "tipo": "evento",
+   "aliases": [
+    "grande cataclismo",
+    "cataclismo"
+   ],
+   "resumo": "Explosão de luz cegante e raios nas estepes centrais, quando o exército Arcondi marchava ao leste. Destruiu o império Rindus, as Torres Rubras e os Pilares do Poder e ergueu a Cordilheira dos Deuses, pondo fim ao exército Arcondi e a quatro dos nove Reis Feiticeiros. Sobreviveram Mechur, Vrichem, Marm, Danugou e Kumbhala.",
+   "campos": {
+    "Quando": "Fim do segundo ciclo",
+    "Onde": "Estepes centrais, Império Rindus",
+    "Consequências": "Surge a Cordilheira dos Deuses; intervenção divina favorece as ordens sacerdotais"
+   },
+   "paginas": [
+    252,
+    253,
+    224
+   ]
+  },
+  {
+   "nome": "Guerras Purificadoras",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Guerras em que os Treldorcais foram vencidos e expulsos da Baía de Tessaldar; recolhidos pelos Reis Feiticeiros, aceitaram servi-los.",
+   "campos": {
+    "Onde": "Baía de Tessaldar",
+    "Consequências": "Treldorcais tornam-se servos dos Reis Feiticeiros"
+   },
+   "paginas": [
+    254
+   ]
+  },
+  {
+   "nome": "Praga de Marm",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "No ano seguinte à sua instalação na ilha, Marm enviou numa embarcação uma praga à baía de Tessaldar que causou centenas de mortes e atrasou a reconstrução do reino tessaldariano.",
+   "campos": {
+    "Onde": "Baía de Tessaldar"
+   },
+   "paginas": [
+    253
+   ]
+  },
+  {
+   "nome": "Segunda Conquista Arcondi",
+   "tipo": "evento",
+   "aliases": [
+    "Segundo domínio Arcondi",
+    "Conquista de 710 d.C."
+   ],
+   "resumo": "Em 710 d.C. seis generais magos do Círculo Hermético de Arcondi avançaram sobre as fracas cidades hictias e birsas com bestiais convocados magicamente, Treldorcais, servos humanos e criaturas malignas. Os Reis Feiticeiros nunca foram vistos pessoalmente. Os Palátinus, os Sizaltrels e os bestiais libertos levaram a derrota do Círculo, e até 789 d.C. houve libertação.",
+   "campos": {
+    "Quando": "710 d.C. a 789 d.C.",
+    "Onde": "Cidades hictias e birsas",
+    "Consequências": "Domínio, desaparecimentos misteriosos, revoltas dos subjugados e derrota do Círculo Hermético"
+   },
+   "paginas": [
+    254,
+    255
+   ]
+  },
+  {
+   "nome": "Ponte de Palier",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Local no leste, à sombra do qual Vrichem (Orlac) foi destruído por Amiem.",
+   "campos": {},
+   "paginas": [
+    257
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Torre Rubra de Mechur",
+   "para": "Cordilheira dos Deuses",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torre Rubra de Vrichem",
+   "para": "Cordilheira dos Deuses",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Torre Rubra de Marm",
+   "para": "Ilha do Rei-Feiticeiro Marm",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Chadizar",
+   "para": "Cordilheira dos Deuses",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cordilheira dos Deuses",
+   "para": "Deserto do Norte",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Arcondi",
+   "para": "Lechim",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lechim",
+   "para": "Arcondi",
+   "tipo": "governa"
+  },
+  {
+   "de": "Lechim",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Arcondi",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Biblioteca de Arcondi",
+   "para": "Arcondi",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Rindus",
+   "para": "Reino Vimichir",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Rindus",
+   "para": "Rio Gom",
+   "tipo": "habita"
+  },
+  {
+   "de": "Reino Vimichir",
+   "para": "Baram",
+   "tipo": "capital_de"
+  },
+  {
+   "de": "Baram",
+   "para": "Reino Vimichir",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Reino Vimichir",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Reis Feiticeiros Arcondi",
+   "para": "Reino Vimichir",
+   "tipo": "governa"
+  },
+  {
+   "de": "Reis Feiticeiros Arcondi",
+   "para": "Império Hictio",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Reis Feiticeiros Arcondi",
+   "para": "Cordilheira dos Deuses",
+   "tipo": "habita"
+  },
+  {
+   "de": "Reis Feiticeiros Arcondi",
+   "para": "Bestial",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Elefante Peregrino",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Sorpion",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Dzarens",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ksaros",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Feratus",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Feratus",
+   "para": "Cordilheira dos Deuses",
+   "tipo": "habita"
+  },
+  {
+   "de": "Chandiz",
+   "para": "Chadizar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Chandiz",
+   "para": "Kumbhala",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Cerimônia de Ascensão",
+   "para": "Arcondi",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Sociedade Secreta de Magos Arcondi",
+   "para": "Cerimônia de Ascensão",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Guerra Santa dos Reis Feiticeiros",
+   "para": "Baía de Tessaldar",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Reis Feiticeiros Arcondi",
+   "para": "Guerra Santa dos Reis Feiticeiros",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Rindus",
+   "para": "Guerra Santa dos Reis Feiticeiros",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Reis Feiticeiros Arcondi",
+   "para": "Encantamento das Almas",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Cataclismo",
+   "para": "Cordilheira dos Deuses",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Reis Feiticeiros Arcondi",
+   "para": "Cataclismo",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Guerras Purificadoras",
+   "para": "Baía de Tessaldar",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Treldorcais",
+   "para": "Guerras Purificadoras",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Praga de Marm",
+   "para": "Baía de Tessaldar",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Marm",
+   "para": "Praga de Marm",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Segunda Conquista Arcondi",
+   "para": "Império Hictio",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Círculo Hermético de Arcondi",
+   "para": "Segunda Conquista Arcondi",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Segunda Conquista Arcondi",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Danugou",
+   "para": "Treldorcais",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Vrichem",
+   "para": "Ponte de Palier",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "livro": "011",
+ "paginas": [
+  79,
+  88
+ ],
+ "entidades": [
+  {
+   "nome": "Ordem de Parom",
+   "tipo": "organizacao",
+   "aliases": [
+    "Sacro Ofício",
+    "Ordem do Sacro Ofício",
+    "Mestres Artífices"
+   ],
+   "resumo": "Ordem sacerdotal secreta de artífices, formada sobretudo por anões, escavada na rocha da Cordilheira de Sotopor, no reino de Acordo. Reúne Mestres Artífices e almeja reconstruir o mundo, e as mentes, segundo seus princípios de igualdade, justiça e lealdade. Todos os governantes de Acordo parecem ter ligação com a Ordem.",
+   "campos": {
+    "Sede": "Templo Principal na Cordilheira de Sotopor, em Acordo (localização exata desconhecida); congregações quase independentes em capitais de reinos desenvolvidos e em Saravossa",
+    "Líder": "Forje (Grão Mestre)",
+    "Hierarquia": "Segue a estrutura das Ordens Ocultistas; todos os Grão Mestres foram anões",
+    "Objetivo": "Levar a palavra de Parom e a arte, e remodelar o mundo e as mentes segundo seus princípios.",
+    "Doutrina": [
+     "Reconhecer todos os Mestres Artífices como irmãos, independente da raça",
+     "Nunca revelar os segredos da Ordem"
+    ],
+    "Símbolo": "Um M acompanhado de um A invertido (Mestre Artífice)",
+    "Requisitos de ingresso": "Ser artífice; os mais antigos (anões) desagradam a mestiçagem: há humanos, pequeninos e alguns elfos",
+    "Benefícios e restrições em jogo": "Ao ingressar, o membro ganha um anel de ouro com o símbolo; toques e palavras secretos de identificação; reuniões secretas à noite.",
+    "Juramento": "Texto escrito de trás para frente, com letras alternadas em maiúscula e minúscula; promete lealdade a Parom, sigilo, irmandade com os outros mestres e trabalho para que a Ordem alcance seus objetivos.",
+    "Saudação": "Aperto de mãos aparentemente comum e as palavras \"Parom mantenha a sua arte\".",
+    "Relíquias": [
+     "Itens alquímicos de transmutação (boato)",
+     "Item que transmuta materiais em ouro (boato)"
+    ],
+    "Nota": "O texto do juramento aparece embaralhado na conversão; não é legível com segurança."
+   },
+   "paginas": [
+    80,
+    81,
+    82
+   ]
+  },
+  {
+   "nome": "Parom",
+   "tipo": "divindade",
+   "aliases": [
+    "Grande Artífice",
+    "Deus dos artífices"
+   ],
+   "resumo": "Filho legítimo de Palier e Grande Artífice entre os Imortais; ensinou as artes de artífice aos anões, filhos de Blator, que passaram a venerá-lo muitas vezes no lugar do próprio Blator.",
+   "campos": {
+    "Domínios": [
+     "artífices",
+     "arte"
+    ],
+    "Relações com outros deuses": "Filho de Palier; ensinou os anões de Blator"
+   },
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Blator",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deus que criou os anões a sua imagem e semelhança; desgostou-se ao ver seus filhos guerreiros preferirem as artes ao combate e venerarem Parom.",
+   "campos": {
+    "Domínios": [
+     "anões",
+     "guerra"
+    ],
+    "Seguidores": "Anões"
+   },
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Anão",
+   "tipo": "raca",
+   "aliases": [
+    "Anões"
+   ],
+   "resumo": "Raça criada por Blator, grandes artífices por herança de Parom, desconfiada por natureza e fiel a seus juramentos.",
+   "campos": {
+    "Temperamento": "Desconfiados; fiéis a juramentos; vingativos contra traidores"
+   },
+   "paginas": [
+    80,
+    81
+   ]
+  },
+  {
+   "nome": "Elfo",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos"
+   ],
+   "resumo": "Raça criada por Palier a sua imagem e semelhança; seus artífices tiveram que se curvar ao talento dos anões.",
+   "campos": {},
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Votram",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Ancião sacerdote anão que guiou os primeiros anões chegados a Tagmar na construção da Ordem do Sacro Ofício no coração da montanha.",
+   "campos": {
+    "Raça": "Anão",
+    "Profissão": "Sacerdote de Parom",
+    "Cargo": "Fundador da Ordem de Parom"
+   },
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Forje",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder dos Mestres Artífices, anão com mais de 400 anos, carrancudo e de voz forte; poderosíssimo sacerdote e brilhante artífice em metais. Dirige a Ordem com mão de ferro há mais de 100 anos.",
+   "campos": {
+    "Raça": "Anão",
+    "Profissão": "Sacerdote e artífice de metais",
+    "Cargo": "Grão Mestre da Ordem de Parom",
+    "Idade": "mais de 400 anos"
+   },
+   "paginas": [
+    81
+   ]
+  },
+  {
+   "nome": "Cordilheira de Sotopor",
+   "tipo": "regiao",
+   "aliases": [
+    "Sotopor",
+    "cordilheiras de Sotopor"
+   ],
+   "resumo": "Cordilheira no reino de Acordo e no extremo sul de Abadom, fria e perigosa, onde ficam o Templo Principal da Ordem de Parom e o Templo dos Delírios da Ordem de Plandis.",
+   "campos": {
+    "Clima": "Frio",
+    "Perigos": "Dragões e bestas; brumas de Dartel nas proximidades"
+   },
+   "paginas": [
+    80,
+    86
+   ]
+  },
+  {
+   "nome": "Abadom",
+   "tipo": "reino",
+   "aliases": [
+    "Abadrim"
+   ],
+   "resumo": "Reino caído, ao sul do qual fica a Cordilheira de Sotopor e cuja capital foi destruída na Grande Traição. Seu exército era abadrim e lutou contra a Seita e contra a frota bankdi.",
+   "campos": {
+    "Governo": "Reino (caído)"
+   },
+   "paginas": [
+    80,
+    85
+   ]
+  },
+  {
+   "nome": "Plana",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Local de origem dos comerciantes que trouxeram os primeiros anões a terras desconhecidas, segundo os escritos da Ordem de Parom.",
+   "campos": {},
+   "paginas": [
+    80
+   ]
+  },
+  {
+   "nome": "Eberc",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Artífice do conto de abertura da Ordem de Parom, que cria um sino divino perolado por ordem do mestre.",
+   "campos": {
+    "Profissão": "Artífice",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    79
+   ]
+  },
+  {
+   "nome": "Ordem de Plandis",
+   "tipo": "organizacao",
+   "aliases": [
+    "A Divina Demência",
+    "Ordem da Divina Demência"
+   ],
+   "resumo": "Ordem sacerdotal do deus da loucura Plandis, com poucos sacerdotes, pois muitos rezam para que o deus os poupe da loucura. Sede no Templo dos Delírios, nas montanhas de Sotopor, e capelas em grandes capitais. Segue a filosofia de que o mundo é caos e a sanidade é prisão. Divide-se em Oráculos, Pesquisadores da Mente e Guerreiros Perdidos.",
+   "campos": {
+    "Sede": "Templo dos Delírios",
+    "Líder": "Ialas, o Lorde Demente (O Grande Insano)",
+    "Hierarquia": "Sem hierarquia rígida; obedecem ao Sumo Sacerdote como se fosse Plandis. Guerreiros Perdidos agem isolados ou em pares.",
+    "Objetivo": "Espalhar os ensinamentos de Plandis entre os descrentes; defender que a loucura não é um mal.",
+    "Doutrina": [
+     "Nunca penses duas vezes antes de agir",
+     "Nunca esmoreças ou percas as esperanças",
+     "As profecias de Plandis sempre se cumprem",
+     "A loucura é uma benção e não uma maldição"
+    ],
+    "Ramos": [
+     "Oráculos: profetas raros e muito ativos; fazem de tudo para que as profecias se realizem",
+     "Pesquisadores da Mente: ajudam internos em asilos a conviver com a insanidade, sem curá-la",
+     "Guerreiros Perdidos: guerreiros e sacerdotes em combates suicidas, montando corcéis malhados de branco e preto"
+    ],
+    "Símbolo": "Duas serpentes, uma branca e outra negra, devorando-se pela cauda",
+    "Juramento": "Cerimônia chamada Batismo de Plandis: o neófito é mergulhado em líquido branco e depois escuro e jura não ser lógico, coerente, sensato, previsível, equilibrado, responsável nem racional.",
+    "Saudação": "Varia de aperto de mão a bofetadas e socos; termina com \"Loucos por Plandis\".",
+    "Benefícios e restrições em jogo": "Guerreiros Perdidos usam qualquer arma, couraça parcial rústica, escudo redondo e elmo fechado; os mais valorosos recebem a \"Benção de Plandis\", broche cinza que aumenta o poder das magias pela vontade cega. Vestes sempre meio brancas e meio pretas.",
+    "Relíquias": [
+     "Talismãs que levam à loucura (depressão, paranoia, alucinação)",
+     "Tomos de controle mental poderosos",
+     "Objetos que criam ou desfazem ilusões e magias mentais"
+    ]
+   },
+   "paginas": [
+    85,
+    86,
+    87,
+    88
+   ]
+  },
+  {
+   "nome": "Plandis",
+   "tipo": "divindade",
+   "aliases": [
+    "Deus da loucura",
+    "deus da insanidade"
+   ],
+   "resumo": "Deus da loucura, da incoerência e da inconsequência, de natureza quase caótica. Poucos o adoram; muitos rezam para que ele nunca os toque. Aparece em sonhos como sacerdote de meia-idade.",
+   "campos": {
+    "Domínios": [
+     "loucura",
+     "caos",
+     "insanidade"
+    ],
+    "Símbolo": "Serpente branca e serpente negra devorando-se pela cauda",
+    "Personalidade": "Caótico e inconstante",
+    "Seguidores": "Loucos e sacerdotes da Ordem de Plandis"
+   },
+   "paginas": [
+    85,
+    86
+   ]
+  },
+  {
+   "nome": "Ialas",
+   "tipo": "personagem",
+   "aliases": [
+    "Lorde Demente",
+    "O Grande Insano"
+   ],
+   "resumo": "Elfo dourado, único de sua raça na Guarda da Lança do exército abadrim, que sonhou com um sacerdote de Plandis avisando de uma conspiração. Matou por engano o sacerdote, perdeu a sanidade e, perdoado por Plandis, fundou a Ordem. Hoje com mais de 500 anos, está sempre em peregrinação.",
+   "campos": {
+    "Raça": "Elfo dourado",
+    "Profissão": "Sacerdote de Plandis",
+    "Cargo": "Sumo Sacerdote e fundador, Lorde Demente",
+    "Onde está": "Provavelmente nas terras entre Dantsem e Verrogar",
+    "Idade": "mais de 500 anos"
+   },
+   "paginas": [
+    85,
+    87
+   ]
+  },
+  {
+   "nome": "Templo dos Delírios",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Sede da Ordem de Plandis, em platô rochoso de difícil acesso nas cordilheiras de Sotopor, no extremo sul de Abadom, perto das fronteiras de Dartel e Levânia. Sua localização não é secreta, mas o caminho o protege.",
+   "campos": {
+    "Onde fica": "Platô rochoso, Cordilheira de Sotopor, extremo sul de Abadom",
+    "Função": "Sede da Ordem de Plandis",
+    "Perigos": "Dragões e bestas, brumas de Dartel, clima gelado"
+   },
+   "paginas": [
+    85,
+    86
+   ]
+  },
+  {
+   "nome": "A Grande Traição",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Em 1287 D.C., o palácio real de Abadom foi destruído numa celebração em que o comandante da frota abadrim apresentaria a cabeça do comandante bankdi; nobres e família real morreram.",
+   "campos": {
+    "Quando": "1.287 D.C.",
+    "Onde": "Palácio real de Abadom",
+    "Consequências": "Queda da família real; Ialas fundou a Ordem de Plandis"
+   },
+   "paginas": [
+    85
+   ]
+  },
+  {
+   "nome": "Guarda da Lança",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Unidade do exército abadrim da qual Ialas foi o único elfo dourado.",
+   "campos": {
+    "Líder": "Exército Abadrim"
+   },
+   "paginas": [
+    85
+   ]
+  },
+  {
+   "nome": "Dartel",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "País de fronteira com o sul de Abadom, conhecido por suas perigosas brumas arrebatadoras.",
+   "campos": {
+    "Perigos": "Brumas arrebatadoras"
+   },
+   "paginas": [
+    86
+   ]
+  },
+  {
+   "nome": "Levânia",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "País de areias escaldantes, perto da sede da Ordem de Plandis; os dogmas de Sevides alcançaram-no.",
+   "campos": {
+    "Clima": "Quente, areias escaldantes"
+   },
+   "paginas": [
+    86,
+    98
+   ]
+  },
+  {
+   "nome": "Bankdi",
+   "tipo": "povo",
+   "aliases": [
+    "Bankdis"
+   ],
+   "resumo": "Povo cuja frota entrou em guerra com Abadom e cuja horda mais tarde ocupou Ludgrim e atacou Chats.",
+   "campos": {},
+   "paginas": [
+    85,
+    91,
+    102
+   ]
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "País em conflito sangrento com Dantsem, cujas terras assoladas atraem Ialas.",
+   "campos": {},
+   "paginas": [
+    87
+   ]
+  },
+  {
+   "nome": "Benção de Plandis",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Broche acinzentado oferecido aos sacerdotes mais valorosos da Ordem de Plandis, que permite aumentar o poder das magias através da vontade cega.",
+   "campos": {
+    "Tipo": "Broche",
+    "Poderes": "Aumenta o poder das magias do sacerdote"
+   },
+   "paginas": [
+    87
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Parom",
+   "para": "Ordem de Parom",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Parom",
+   "para": "Palier",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Blator",
+   "para": "Anão",
+   "tipo": "criou"
+  },
+  {
+   "de": "Palier",
+   "para": "Elfo",
+   "tipo": "criou"
+  },
+  {
+   "de": "Parom",
+   "para": "Anão",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Anão",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Anão",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Parom",
+   "para": "Cordilheira de Sotopor",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Cordilheira de Sotopor",
+   "para": "Acordo",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Acordo",
+   "para": "Abadom",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Votram",
+   "para": "Ordem de Parom",
+   "tipo": "criou"
+  },
+  {
+   "de": "Forje",
+   "para": "Ordem de Parom",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Forje",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ordem de Parom",
+   "para": "Acordo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Ordem de Parom",
+   "para": "Saravossa",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Eberc",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Plandis",
+   "para": "Ordem de Plandis",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Ordem de Plandis",
+   "para": "Templo dos Delírios",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Templo dos Delírios",
+   "para": "Cordilheira de Sotopor",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Cordilheira de Sotopor",
+   "para": "Abadom",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Templo dos Delírios",
+   "para": "Dartel",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Templo dos Delírios",
+   "para": "Levânia",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Ialas",
+   "para": "Ordem de Plandis",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Ialas",
+   "para": "Ordem de Plandis",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ialas",
+   "para": "Plandis",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Ialas",
+   "para": "Guarda da Lança",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Ialas",
+   "para": "A Grande Traição",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "A Grande Traição",
+   "para": "Abadom",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Guarda da Lança",
+   "para": "Abadom",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Abadom",
+   "para": "Bankdi",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Abadom",
+   "para": "Seita",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Ordem de Plandis",
+   "para": "Guerra da Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Benção de Plandis",
+   "para": "Ordem de Plandis",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Dantsem",
+   "tipo": "em_guerra_com"
+  }
+ ]
+}

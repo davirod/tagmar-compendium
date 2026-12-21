@@ -1,0 +1,744 @@
+{
+ "livro": "038",
+ "paginas": [
+  135,
+  139
+ ],
+ "entidades": [
+  {
+   "nome": "Guilda de Gercham",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guilda de Gercham, tida por muitos como vendida ao Império Aktar. Estimula os rebeldes, mas sua participação efetiva é ridícula; em compensação a cidade nunca recebeu tanto dinheiro, com acordos desvantajosos ao império, como a compra de blocos de rocha e granito a preços acima do mercado. Está em situação desconfortável perante as guildas que buscam liberdade.",
+   "campos": {
+    "Sede": "Gercham"
+   },
+   "paginas": [
+    135
+   ]
+  },
+  {
+   "nome": "Gercham",
+   "tipo": "reino",
+   "aliases": [
+    "cidade-estado de Gercham"
+   ],
+   "resumo": "Cidade-estado birsa dominada pelo Império Aktar, cuja guilda lucra com o invasor vendendo rocha e granito.",
+   "campos": {},
+   "paginas": [
+    135
+   ]
+  },
+  {
+   "nome": "Guilda de Oscamad",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guilda que usa grande parte dos recursos para combater o domínio do Império Aktar, assistindo rebeldes locais. A guilda de Uliça tentou até poucos anos atrás pressionar o transporte de vinho para as cidades birsas, sem manter a pressão. Tem custos altos para melhorar seus rebanhos de cavalos e camelos, pois povos do deserto criam animais melhores e mais baratos.",
+   "campos": {
+    "Sede": "Oscamad"
+   },
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "nome": "Oscamad",
+   "tipo": "reino",
+   "aliases": [
+    "cidade-estado de Oscamad"
+   ],
+   "resumo": "Cidade-estado birsa dominada pelo Império Aktar, com rebeldes locais apoiados pela guilda.",
+   "campos": {},
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "nome": "Guilda de Nodis",
+   "tipo": "organizacao",
+   "aliases": [
+    "Guilda de Nodís"
+   ],
+   "resumo": "Guilda que controla todas as etapas da produção de tecidos. Há dez anos venceu uma guerra secreta e sangrenta contra a guilda de Uliça, que tentara descobrir o segredo dos tecidos. Só três grandes tecelões conhecem o processo completo, com nomes e locais secretos. Auxilia rebeldes locais.",
+   "campos": {
+    "Sede": "Nodis"
+   },
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "nome": "Nodis",
+   "tipo": "reino",
+   "aliases": [
+    "Nodís",
+    "cidade-estado de Nodis"
+   ],
+   "resumo": "Cidade-estado birsa dos tecidos; caiu ante o Império, que capturou seus navios e marinheiros, usados depois para tomar Ugarit.",
+   "campos": {},
+   "paginas": [
+    136,
+    138
+   ]
+  },
+  {
+   "nome": "Guilda de Olb",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guilda cujos artífices fazem joias com pérolas apreciadas por colecionadores, nobres e cortes distantes; controla todo o processo produtivo. Recuperou rotas marítimas tomadas há 3 anos pela guilda de Uliça e ajuda rebeldes com transporte e informações.",
+   "campos": {
+    "Sede": "Olb"
+   },
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "nome": "Olb",
+   "tipo": "reino",
+   "aliases": [
+    "cidade-estado de Olb"
+   ],
+   "resumo": "Cidade-estado birsa famosa por joias de pérolas.",
+   "campos": {},
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "nome": "Guilda de Ugarit",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guilda que por muito tempo, como a de Ascal, deteve o monopólio do transporte de produtos e pessoas para cidades recém-construídas; com a perda do monopólio perdeu poder. Sob o domínio do Império Aktar a cidade voltou a crescer, com novos estaleiros, e a guilda se divide entre os lucros da esquadra imperial e a lealdade às cidades birsas.",
+   "campos": {
+    "Sede": "Ugarit"
+   },
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "nome": "Ugarit",
+   "tipo": "reino",
+   "aliases": [
+    "cidade-estado de Ugarit"
+   ],
+   "resumo": "Cidade-estado birsa capturada de surpresa por tropas imperiais que tinham tomado navios e marinheiros de Nodis. Tem estaleiros que constroem a esquadra imperial.",
+   "campos": {
+    "Rumores": "Ascal, Hazor, Ineg e rebeldes de Ugarit preparam um levante para libertá-la."
+   },
+   "paginas": [
+    136,
+    138
+   ]
+  },
+  {
+   "nome": "Guilda de Fem",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guilda que administra as minas de prata, sob controle do Império Aktar, e obtém 20% do lucro da extração para auxiliar os rebeldes. Comercia plastros, guentos e poções medicinais e busca colocar espiões, que podem virar assassinos, nas casas das autoridades imperiais.",
+   "campos": {
+    "Sede": "Fem"
+   },
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "nome": "Fem",
+   "tipo": "reino",
+   "aliases": [
+    "cidade-estado de Fem"
+   ],
+   "resumo": "Cidade-estado birsa com minas de prata sob controle do Império Aktar.",
+   "campos": {},
+   "paginas": [
+    136
+   ]
+  },
+  {
+   "nome": "Guilda de Arad",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guilda de Arad, enriquecida com a cerveja, consumida em espetáculos nas arenas do império; a tentativa da guilda de Hazor de controlar o transporte ameaça a produção. Sob a fachada de bebidas, mulheres e festas obtém informações secretas dos escalões administrativos e provoca distúrbios para desviar tropas inimigas, ajudando os rebeldes.",
+   "campos": {
+    "Sede": "Arad"
+   },
+   "paginas": [
+    137
+   ]
+  },
+  {
+   "nome": "Arad",
+   "tipo": "reino",
+   "aliases": [
+    "cidade-estado de Arad"
+   ],
+   "resumo": "Cidade-estado birsa dominada pelo Império Aktar, produtora de cerveja.",
+   "campos": {},
+   "paginas": [
+    137
+   ]
+  },
+  {
+   "nome": "Guilda de Hazor",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Guilda de Hazor, que tentou controlar o transporte da cerveja da guilda de Arad.",
+   "campos": {
+    "Sede": "Hazor"
+   },
+   "paginas": [
+    137
+   ]
+  },
+  {
+   "nome": "Guilda Birsa de Magia",
+   "tipo": "organizacao",
+   "aliases": [
+    "Guilda birsa de magia"
+   ],
+   "resumo": "Guilda birsa de magia, criticada por Lina. Os altos lucros das guildas com magia demoníaca são violação e crime contra os deuses, mas dão resultados contra o Império Aktar, os dictíneos e os povos do deserto.",
+   "campos": {},
+   "paginas": [
+    137
+   ]
+  },
+  {
+   "nome": "Quatrum",
+   "tipo": "organizacao",
+   "aliases": [
+    "Quatrum birso"
+   ],
+   "resumo": "Conselho de quatro sumos-sacerdotes birsos (Junaid de Bursi, Lina de Sarina, Taliba de Trina e David de Bismaral). Junaid é o cérebro, Lina o vigor, Taliba a sabedoria e David o carisma. Taliba é a líder informal.",
+   "campos": {
+    "Membros": [
+     "Junaid",
+     "Lina",
+     "Taliba",
+     "David"
+    ],
+    "Líder": "Taliba (informalmente)"
+   },
+   "paginas": [
+    137,
+    138
+   ]
+  },
+  {
+   "nome": "Junaid",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo-sacerdote de Bursi e membro do Quatrum. Homem de meia-idade, ativo, viaja pelas cidades birsas e é o principal articulador da união das Guildas, impedido por rixas. Indeciso sobre a magia demoníaca das guildas, não sabe se repreende, apoia ou se cala.",
+   "campos": {
+    "Profissão": "Sumo-sacerdote de Bursi",
+    "Cargo": "Membro do Quatrum",
+    "Segredo": "Em segredo ama Lina, o que nenhum dos dois admite; só Taliba sabe."
+   },
+   "paginas": [
+    137,
+    138
+   ]
+  },
+  {
+   "nome": "Lina",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo-sacerdotisa de Sarina e a mais jovem do Quatrum, em idade e tempo de conselheira. Ascendeu pela veemência com que critica a Guilda birsa de magia, apoiada por sacerdotes de vários deuses; seus discursos levam à desordem. Irrita-se com a condescendência de Junaid com os demonistas.",
+   "campos": {
+    "Profissão": "Sumo-sacerdotisa de Sarina",
+    "Cargo": "Membro do Quatrum",
+    "Segredo": "Ama Junaid em segredo, mas é orgulhosa demais para amar quem se cala diante de demonistas."
+   },
+   "paginas": [
+    137,
+    138
+   ]
+  },
+  {
+   "nome": "Taliba",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo-sacerdotisa de Trina e membro do Quatrum, anciã de cabelos brancos e enrugada, carismática e orante; considerada pelo povo a personificação de Trina. É a líder informal do Quatrum, e a única que sabe do amor entre Junaid e Lina.",
+   "campos": {
+    "Profissão": "Sumo-sacerdotisa de Trina",
+    "Cargo": "Membro e líder informal do Quatrum"
+   },
+   "paginas": [
+    137,
+    138
+   ]
+  },
+  {
+   "nome": "David",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sumo-sacerdote de Bismaral e membro do Quatrum. Filho de imigrantes dictíneos, simples e humilde, elevado por seus talentos em magia divina e carisma; visto como milagreiro porque sua presença traz chuvas em secas. Principal aliado de Lina contra os demonistas, mas a aconselha moderação. Taliba desdenha dele.",
+   "campos": {
+    "Profissão": "Sumo-sacerdote de Bismaral",
+    "Raça": "Filho de imigrantes dictíneos",
+    "Cargo": "Membro do Quatrum"
+   },
+   "paginas": [
+    137,
+    138
+   ]
+  },
+  {
+   "nome": "Sarina",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cultuada pelos birsos e uma das três mais seguidas pelos povos do deserto.",
+   "campos": {
+    "Seguidores": "Lina, birsos, povos do deserto"
+   },
+   "paginas": [
+    137,
+    152
+   ]
+  },
+  {
+   "nome": "Trina",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa mais adorada pelos birsos, a quem Taliba é considerada uma personificação. Uma estátua de 12 metros de altura, de braços abertos, recebe os navegantes na baía de Ascal. Protegeu navegantes de Gati na fuga de um forte além da Muralha dos Deuses.",
+   "campos": {
+    "Símbolo": "Estátua de 12 metros na baía de Ascal",
+    "Seguidores": "Taliba, os birsos"
+   },
+   "paginas": [
+    137,
+    138
+   ]
+  },
+  {
+   "nome": "Bismaral",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cultuada por David e por algumas tribos seminômades ou sedentárias do deserto.",
+   "campos": {
+    "Seguidores": "David, algumas tribos seminômadas"
+   },
+   "paginas": [
+    137,
+    152
+   ]
+  },
+  {
+   "nome": "Ascal",
+   "tipo": "cidade",
+   "aliases": [
+    "cidade de Ascal"
+   ],
+   "resumo": "Cidade birsa numa baía de ancoradouro natural, com a estátua de Trina numa ilhota. No porto ficam armazéns e escritórios das guildas; escadarias levam à parte alta, onde ficam o palácio, o grande templo e as casas da nobreza. Nela está sendo fundada a Escola de Navegação das Guildas. Sua guilda teve monopólio de transporte como a de Ugarit.",
+   "campos": {
+    "Conhecida por": "Estátua de Trina, Escola de Navegação das Guildas",
+    "Rumores": "Junto com Hazor e Ineg e rebeldes de Ugarit prepara um levante para libertar Ugarit."
+   },
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Estátua de Trina",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Estátua de 12 metros de Trina, de braços abertos, numa pequena ilha na baía de Ascal, voltada para a cidade; obra de escultura e engenharia.",
+   "campos": {
+    "Onde fica": "Ilha na baía de Ascal"
+   },
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Escola de Navegação das Guildas",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Escola em fundação em Ascal onde navegantes das guildas trocarão ideias e invenções, passo da unificação das guildas.",
+   "campos": {
+    "Sede": "Ascal"
+   },
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Sídom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mestre navegante de Ireg que chega a Ascal com seu aprendiz Biblos.",
+   "campos": {
+    "Onde está": "Ascal (de Ireg)"
+   },
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Biblos",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Jovem aprendiz de Sídom.",
+   "campos": {
+    "Onde está": "Ascal"
+   },
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Ireg",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade birsa, de onde vêm Sídom e Biblos; as tribos do deserto comerciam com Ireg.",
+   "campos": {},
+   "paginas": [
+    138,
+    146
+   ]
+  },
+  {
+   "nome": "Ineg",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade birsa que, com Ascal e Hazor, prepara o levante de Ugarit; tribos do deserto comerciam com Ineg.",
+   "campos": {},
+   "paginas": [
+    138,
+    146
+   ]
+  },
+  {
+   "nome": "Levante de Ugarit",
+   "tipo": "evento",
+   "aliases": [
+    "Levante da cidade-estado de Ugarit"
+   ],
+   "resumo": "Levante planejado por Ascal, Hazor, Ineg e rebeldes de Ugarit para libertá-la do Império, aproveitando a fraqueza da marinha imperial. Esperam o Imperador sair em campanha contra os dictíneos ou rebeldes de Kavadiz; após a queda das tropas imperiais em Itlam, uma delegação levará presentes e perdão de dívidas em troca da liberdade. Se recusarem, haverá guerra.",
+   "campos": {
+    "Onde": "Ugarit",
+    "Quando": "Em preparação"
+   },
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Kavadiz",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Local onde há rebeldes contra o Império, citado no plano do levante de Ugarit.",
+   "campos": {},
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Itlam",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Local onde se espera a queda de tropas imperiais, citado no plano do levante de Ugarit.",
+   "campos": {},
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Muralha dos Deuses",
+   "tipo": "regiao",
+   "aliases": [
+    "a Muralha"
+   ],
+   "resumo": "Cordilheira de montanhas escarpadas no extremo norte do Grande Deserto do Norte, de topo perdido nas nuvens e reputada intransponível; além dela fica uma terra desconhecida. Ver lendas adiante.",
+   "campos": {
+    "Terreno": "Montanhas escarpadas, ventos violentos e gélidos",
+    "Perigos": "Plantas espinhentas, serpentes, tribos sub-humanas canibais"
+   },
+   "paginas": [
+    138,
+    152,
+    162
+   ]
+  },
+  {
+   "nome": "Forte além da Muralha dos Deuses",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Forte no litoral além da Muralha dos Deuses, alcançado por navegantes de Gati, que viram névoas, criaturas monstruosas voadoras e montanhas com pontes de pedra. Seus habitantes, de armaduras estranhas, trocaram víveres e cristais por mercadorias e pediram dados sobre rotas e navios, e perseguiram os birsos que fugiram.",
+   "campos": {
+    "Onde fica": "Litoral além da Muralha dos Deuses",
+    "Segredo": "Os homens do forte dizem que as estradas pertencem a senhores de fortalezas nas montanhas."
+   },
+   "paginas": [
+    138
+   ]
+  },
+  {
+   "nome": "Desaparecimentos em Trial",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Desaparecimentos de colonos que começaram nos primeiros anos de Trial, pararam por 5 anos e voltaram, repetindo-se ao longo de 60 anos sem se saber a causa nem o destino das vítimas.",
+   "campos": {
+    "Onde": "Trial",
+    "Quando": "Há 60 anos até hoje; o último desaparecimento foi há 5 anos"
+   },
+   "paginas": [
+    138,
+    139
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Guilda de Gercham",
+   "para": "Gercham",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Gercham",
+   "para": "Império Aktar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Guilda de Gercham",
+   "para": "Império Aktar",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Guilda de Oscamad",
+   "para": "Oscamad",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda de Oscamad",
+   "para": "Império Aktar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Guilda de Oscamad",
+   "para": "Guilda de Uliça",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Oscamad",
+   "para": "Império Aktar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Guilda de Nodis",
+   "para": "Nodis",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda de Nodis",
+   "para": "Guilda de Uliça",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Guilda de Olb",
+   "para": "Olb",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda de Olb",
+   "para": "Guilda de Uliça",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Guilda de Ugarit",
+   "para": "Ugarit",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ugarit",
+   "para": "Império Aktar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Guilda de Fem",
+   "para": "Fem",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Fem",
+   "para": "Império Aktar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Guilda de Arad",
+   "para": "Arad",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Guilda de Arad",
+   "para": "Guilda de Hazor",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Guilda de Hazor",
+   "para": "Hazor",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Nodis",
+   "para": "Império Aktar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Arad",
+   "para": "Império Aktar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Quatrum",
+   "para": "Guilda Birsa de Magia",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Junaid",
+   "para": "Quatrum",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Lina",
+   "para": "Quatrum",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Taliba",
+   "para": "Quatrum",
+   "tipo": "lidera"
+  },
+  {
+   "de": "David",
+   "para": "Quatrum",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Junaid",
+   "para": "Bursi",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Lina",
+   "para": "Sarina",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Taliba",
+   "para": "Trina",
+   "tipo": "cultua"
+  },
+  {
+   "de": "David",
+   "para": "Bismaral",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Lina",
+   "para": "Guilda Birsa de Magia",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "David",
+   "para": "Lina",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Junaid",
+   "para": "Lina",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Taliba",
+   "para": "Junaid",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Quatrum",
+   "para": "Birso",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Trina",
+   "para": "Birso",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Estátua de Trina",
+   "para": "Ascal",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Ascal",
+   "para": "Birso",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Escola de Navegação das Guildas",
+   "para": "Ascal",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Sídom",
+   "para": "Ireg",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Biblos",
+   "para": "Sídom",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Ireg",
+   "para": "Birso",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Ineg",
+   "para": "Birso",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Levante de Ugarit",
+   "para": "Ugarit",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Ascal",
+   "para": "Levante de Ugarit",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Hazor",
+   "para": "Levante de Ugarit",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Ineg",
+   "para": "Levante de Ugarit",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Levante de Ugarit",
+   "para": "Império Aktar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Forte além da Muralha dos Deuses",
+   "para": "Muralha dos Deuses",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Guilda de Gati",
+   "para": "Forte além da Muralha dos Deuses",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Desaparecimentos em Trial",
+   "para": "Trial",
+   "tipo": "ocorreu_em"
+  }
+ ]
+}

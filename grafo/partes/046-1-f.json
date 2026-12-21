@@ -1,0 +1,490 @@
+{
+ "livro": "046",
+ "paginas": [
+  31,
+  35
+ ],
+ "entidades": [
+  {
+   "nome": "Arquidecira",
+   "tipo": "personagem",
+   "resumo": "Grande erudito e profeta do Segundo Ciclo cujos escritos, preservados como anotações escondidas sob canções (palimpsestos) no Deserto de Blirga, complementam a cosmologia do Livro de Maudi e incluem o desenho do Escudo de Tagmar com os reinos planares conhecidos na época.",
+   "campos": {
+    "Profissão": "Erudito e profeta",
+    "Onde está": "Escritos achados no Deserto de Blirga"
+   },
+   "paginas": [
+    31,
+    33
+   ]
+  },
+  {
+   "nome": "Relpek",
+   "tipo": "personagem",
+   "aliases": [
+    "Mestre Relpek"
+   ],
+   "resumo": "Coordenador de pesquisas levas no museu de Calco, autor do relatório ao Grande Conselho da Levânia sobre os palimpsestos do Deserto de Blirga. Afirma que os titãs-segundos são criaturas de deuses e demônios juntos, e pede ao conselho que mantenha o apoio à pesquisa.",
+   "campos": {
+    "Profissão": "Erudito",
+    "Cargo": "Coordenador de pesquisas levas no museu de Calco",
+    "Onde está": "Calco"
+   },
+   "paginas": [
+    31,
+    33
+   ]
+  },
+  {
+   "nome": "Relatório sobre os Palimpsestos de Blirga",
+   "tipo": "obra",
+   "aliases": [
+    "Relatório ao Grande conselho da Levânia"
+   ],
+   "resumo": "Relatório de Relpek ao Grande Conselho da Levânia sobre textos do Deserto de Blirga que eram palimpsestos: sob canções do início do 3º Ciclo havia anotações de Arquidecira sobre a cosmologia, dos sete destruidores originais, de Tanis como filha de Blator e Ekisis, do reino de Cruine e do mana divino.",
+   "campos": {
+    "Onde se passa": "Museu de Calco",
+    "Sinopse": "Revela que os titãs-segundos nasceram de deuses e demônios, que Cruine ocupou os reinos de Luz e Treva, que a solidão (limbo) acolhe os rejeitados e que o mana divino deriva de ideia de Palier."
+   },
+   "paginas": [
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "nome": "Grande Conselho da Levânia",
+   "tipo": "organizacao",
+   "resumo": "Conselho da Levânia ao qual Relpek endereçou o relatório; seu grande sábio citado é Kaliaf.",
+   "campos": {
+    "Sede": "Levânia",
+    "Líder": "Kaliaf"
+   },
+   "paginas": [
+    31,
+    33
+   ]
+  },
+  {
+   "nome": "Kaliaf",
+   "tipo": "personagem",
+   "aliases": [
+    "Grande Kaliaf"
+   ],
+   "resumo": "Membro do Grande Conselho da Levânia saudado por Relpek no fim do relatório.",
+   "campos": {
+    "Cargo": "Conselheiro da Levânia"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Guilhe, o Reto",
+   "tipo": "personagem",
+   "aliases": [
+    "Guilhe"
+   ],
+   "resumo": "Alto Sacerdote da Ordem da Luz em Calco, que em aula de abertura aos noviços sobre os céus e a terra rebate o relatório dos eruditos levas: defende que os deuses nunca se associaram a demônios, que os titãs-segundos têm origem nos dragões de coração nobre, e que a descoberta pode ter sido armadilha de banidos.",
+   "campos": {
+    "Profissão": "Sacerdote",
+    "Cargo": "Alto Sacerdote da Ordem da Luz em Calco",
+    "Onde está": "Calco"
+   },
+   "paginas": [
+    34,
+    35
+   ]
+  },
+  {
+   "nome": "Ordem da Luz",
+   "tipo": "organizacao",
+   "resumo": "Ordem sacerdotal sediada em Calco, ligada ao panteão e a Palier, de cujo alto sacerdote é Guilhe, o Reto.",
+   "campos": {
+    "Sede": "Calco",
+    "Líder": "Guilhe, o Reto"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Sobre os Céus e a Terra",
+   "tipo": "obra",
+   "aliases": [
+    "Aula de abertura de Guilhe, o Reto"
+   ],
+   "resumo": "Aula de Guilhe, o Reto, que apresenta a cosmologia segundo a ordem sacerdotal: caos que se rompeu em titãs e demônios, deuses que trouxeram o tempo e a ordem, mana como resultado do impulso criativo dos titãs vivos, e reinos planares projetando os seis elementos no mundo material.",
+   "campos": {
+    "Onde se passa": "Ordem da Luz, Calco",
+    "Sinopse": "Rebate o relatório de Relpek e explica a origem do mana, dos elementos e dos reinos planares."
+   },
+   "paginas": [
+    34,
+    35
+   ]
+  },
+  {
+   "nome": "Reino Astral",
+   "tipo": "conceito",
+   "aliases": [
+    "Astral"
+   ],
+   "resumo": "Reino planar entre o Reino Material e o Reino Divino, ausente do Escudo de Arquidecira. Segundo Guilhe, para ele vão as almas dos não escolhidos, e não para o limbo.",
+   "campos": {
+    "Onde fica": "Entre o Reino Material e o Reino Divino"
+   },
+   "paginas": [
+    33,
+    35
+   ]
+  },
+  {
+   "nome": "Limbo",
+   "tipo": "conceito",
+   "aliases": [
+    "Reino da Solidão"
+   ],
+   "resumo": "Reino que separa o Reino Infernal do material. Segundo o papiro, é para onde vão os rejeitados por Cruine, condenados a viver na solidão sem interagir com ninguém; segundo eruditos, é um vácuo estéril que serve de depósito, prisão ou exílio e impede a entrada de seres infernais no mundo material.",
+   "campos": {
+    "Onde fica": "Entre o Reino Infernal e o Reino Material"
+   },
+   "paginas": [
+    32,
+    35
+   ]
+  },
+  {
+   "nome": "Reino de Cruine",
+   "tipo": "conceito",
+   "resumo": "Reino formado pelos antigos reinos de Luz e Treva, tomados por Cruine com ajuda de Palier e ocupados com suas criações e as almas dignas. Os deuses advogam por almas perante Cruine, que decide enviá-las ao seu reino, de volta ao mundo ou ao limbo.",
+   "campos": {
+    "Onde fica": "Antigos reinos de Luz e Treva"
+   },
+   "paginas": [
+    32,
+    35
+   ]
+  },
+  {
+   "nome": "Reinos Infernais",
+   "tipo": "conceito",
+   "aliases": [
+    "Reino Infernal",
+    "Inferno",
+    "Caos Infernal"
+   ],
+   "resumo": "Reinos de onde vêm os demônios, separados do reino material pelo limbo. Os demônios tendem a corromper almas de mortais para alimentar seu poder.",
+   "paginas": [
+    32,
+    35
+   ]
+  },
+  {
+   "nome": "Reinos Elementais",
+   "tipo": "conceito",
+   "aliases": [
+    "Reinos elementais de Aqua, Terra, Fogo e Ar"
+   ],
+   "resumo": "Reinos dos titãs que fugiram da Lei: Aqua, Terra, Fogo e Ar, com Étere ocupando o vazio entre eles. O mana está mesclado a eles.",
+   "paginas": [
+    10,
+    33
+   ]
+  },
+  {
+   "nome": "Reino dos Deuses",
+   "tipo": "conceito",
+   "aliases": [
+    "Reino Divino"
+   ],
+   "resumo": "Reino planar que está acima de todos os outros, que por isso são chamados reinos inferiores.",
+   "paginas": [
+    33,
+    34
+   ]
+  },
+  {
+   "nome": "Escudo de Tagmar",
+   "tipo": "conceito",
+   "resumo": "Diagrama dos reinos planares. A versão de Arquidecira omite o Reino Astral (que fica entre o Material e o Divino), o que levanta a pergunta se ele não era conhecido ou se foi criado após a Grande Falha.",
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Karma",
+   "tipo": "conceito",
+   "resumo": "Habilidade de transformar o mana em potencialidade de realização de feitos místicos, usada pelos sacerdotes. Segundo o papiro, os deuses compartilham sua essência infinita com seus fiéis como mana divino.",
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Mana",
+   "tipo": "conceito",
+   "aliases": [
+    "Mana (essência)"
+   ],
+   "resumo": "Essência do titã Maná, espalhada e mesclada com a de todos os reinos, mesmo os infernais e elementais. Palier tornou possível a afinidade das criaturas dos deuses com ele. Titãs vivos o liberam ao criar, originando efeitos mágicos.",
+   "paginas": [
+    33,
+    35
+   ]
+  },
+  {
+   "nome": "Seis Elementos Básicos",
+   "tipo": "conceito",
+   "aliases": [
+    "Elementos básicos"
+   ],
+   "resumo": "Luz, treva, água, fogo, terra e ar, que são projeções imperfeitas dos reinos planares no mundo material e formam toda a matéria. A imperfeição das projeções explica a luz da noite e as sombras do dia.",
+   "campos": {
+    "Elementos": [
+     "luz",
+     "treva",
+     "água",
+     "fogo",
+     "terra",
+     "ar"
+    ]
+   },
+   "paginas": [
+    35
+   ]
+  },
+  {
+   "nome": "Tulã",
+   "tipo": "divindade",
+   "aliases": [
+    "Tulã, o fogo elétrico"
+   ],
+   "resumo": "Titã segundo, o fogo elétrico.",
+   "paginas": [
+    32
+   ]
+  },
+  {
+   "nome": "Metalicana",
+   "tipo": "divindade",
+   "resumo": "Titã segundo que ensinou o uso das espadas aos humanos.",
+   "paginas": [
+    32
+   ]
+  },
+  {
+   "nome": "Raiz",
+   "tipo": "divindade",
+   "resumo": "Titã segundo que se apaixonou pelas criações de Palier.",
+   "paginas": [
+    32
+   ]
+  },
+  {
+   "nome": "Cristália",
+   "tipo": "divindade",
+   "resumo": "Titã segundo, a mais bela e transparente.",
+   "paginas": [
+    32
+   ]
+  },
+  {
+   "nome": "Astro",
+   "tipo": "divindade",
+   "resumo": "Titã segundo que permeia os céus.",
+   "paginas": [
+    32
+   ]
+  },
+  {
+   "nome": "Nébula",
+   "tipo": "divindade",
+   "resumo": "Titã segundo, a incorpórea.",
+   "paginas": [
+    32
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Arquidecira",
+   "para": "Relatório sobre os Palimpsestos de Blirga",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Relpek",
+   "para": "Relatório sobre os Palimpsestos de Blirga",
+   "tipo": "criou"
+  },
+  {
+   "de": "Relpek",
+   "para": "Calco",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Relpek",
+   "para": "Grande Conselho da Levânia",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Grande Conselho da Levânia",
+   "para": "Levânia",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Kaliaf",
+   "para": "Grande Conselho da Levânia",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Relatório sobre os Palimpsestos de Blirga",
+   "para": "Deserto de Blirga",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Guilhe, o Reto",
+   "para": "Ordem da Luz",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Guilhe, o Reto",
+   "para": "Sobre os Céus e a Terra",
+   "tipo": "criou"
+  },
+  {
+   "de": "Ordem da Luz",
+   "para": "Calco",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Ordem da Luz",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Sobre os Céus e a Terra",
+   "para": "Calco",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Guilhe, o Reto",
+   "para": "Relpek",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Reino Astral",
+   "para": "Plano Material",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Limbo",
+   "para": "Reinos Infernais",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Limbo",
+   "para": "Cruine",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Reino de Cruine",
+   "para": "Cruine",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Reino de Cruine",
+   "para": "Titã Luz",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Reino de Cruine",
+   "para": "Titã Treva",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Palier",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Morrigalti",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Plandis",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Reinos Elementais",
+   "para": "Titãs Primordiais",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Karma",
+   "para": "Mana",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Mana",
+   "para": "Maná",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Palier",
+   "para": "Mana",
+   "tipo": "criou"
+  },
+  {
+   "de": "Seis Elementos Básicos",
+   "para": "Plano Material",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Escudo de Tagmar",
+   "para": "Arquidecira",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tulã",
+   "para": "Titãs-Segundos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Metalicana",
+   "para": "Titãs-Segundos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Raiz",
+   "para": "Titãs-Segundos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Cristália",
+   "para": "Titãs-Segundos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Astro",
+   "para": "Titãs-Segundos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Nébula",
+   "para": "Titãs-Segundos",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Metalicana",
+   "para": "Humano",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Raiz",
+   "para": "Palier",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

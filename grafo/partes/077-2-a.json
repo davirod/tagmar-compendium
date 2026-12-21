@@ -1,0 +1,311 @@
+{
+  "livro": "077",
+  "paginas": [75, 87],
+  "entidades": [
+    {
+      "nome": "Operação de Cerco",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Continuação da Habilidade Operação de Cerco, cujo texto começou na página anterior; esta parte traz apenas os Níveis de Dificuldade mais altos (Difícil a Impossível).",
+      "campos": {
+        "Valores (continuação)": "Difícil: manter ofensiva de cerco por mais de uma semana; racionar água e mantimentos para durarem o triplo do tempo sem perda de rendimento das tropas; estabelecer pontos estratégicos para dispositivos de cerco; determinar em teoria os pontos estratégicos mais eficazes. Muito Difícil: obter vantagem tática sobre qualquer ação do inimigo; coordenar até quatro armas de cerco simultaneamente. Absurdo: achar brecha nas defesas inimigas para infiltrar um pelotão pequeno; achar brecha no cerco para receber suprimentos (reinicia o racionamento) ou para ataque mais efetivo; preparar várias máquinas para dispararem em sincronia completa; encaixar torre de cerco em local sem defesas imediatas (tempo extra de ocupação). Impossível: coordenar ao mesmo tempo equipes com armas ou ações diferentes (por exemplo disparar e movimentar); determinar pontos estratégicos desconhecidos, como as passagens secretas de um castelo."
+      },
+      "paginas": [75]
+    },
+    {
+      "nome": "Persuasão",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade de falar e argumentar convincentemente, por eloquência ou intimidação, usada principalmente para implantar um ponto de vista em outras pessoas, mas também para interpretação dramática, declamar poesias e narrar histórias de forma atraente. O Nível de Dificuldade é decidido pelo Mestre conforme o argumento do jogador.",
+      "campos": {
+        "Grupo": "Influência",
+        "Atributo base": "Carisma",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "O Mestre fixa o Nível de Dificuldade a partir do argumento. Penalizam: raça do persuadido diferente da do persuasor, ambiente hostil ou preconceituoso, dicção limitada. Dão bônus: persuasor é morador local, tem boa fama ou influência sobre o persuadido, persuadido tem sentimentos positivos pelo persuasor ou está em condições desfavoráveis. O Mestre deve considerar magias que tornem um ambiente hostil em amistoso e vice-versa.",
+        "Valores": "Rotineiro: coisas claramente óbvias (três armados dizendo a um desarmado para entregar o dinheiro). Fácil: convencer quem já está predisposto a acreditar. Médio: persuadir alguém não muito inclinado, mas não hostil (obter informação que pode embaraçar o informante). Difícil: persuadir alguém hostil (guardas desconfiados). Muito Difícil: persuadir alguém com intenções perigosas ou violentas contra o personagem, ou quando apanhado em situação comprometedora. Absurdo: confundir testemunha ou juiz e persuadi-los do contrário. Impossível: persuadir um inimigo/rival declarado."
+      },
+      "paginas": [75]
+    },
+    {
+      "nome": "Religião",
+      "tipo": "regra",
+      "aliases": ["Religião (Deuses)", "Religião (Demônios)", "Religião (Itens Sagrados)"],
+      "resumo": "Conhecimento dos dogmas e tradições das religiões, de deuses, enviados e demônios. Permite reconhecer símbolos sagrados e profanos, identificar criaturas dos planos infernal e divinos e ligar itens mágicos de origem divina ou profana a seus criadores. Tem três ramos de conhecimento (Deuses, Demônios e Itens Sagrados) e é a Habilidade Aperfeiçoada do Sacerdote.",
+      "campos": {
+        "Grupo": "Conhecimento",
+        "Atributo base": "Intelecto",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Ramos de conhecimento": [
+          "Deuses: dogmas e tradições do panteão de Tagmar, símbolos e personalidades das congregações e ordens sagradas, simpatias, rituais e lendas.",
+          "Demônios: dogmas e tradições dos demônios seguidos pelos demonistas, símbolos, ídolos e rituais da Seita. Conhecimento raro e mal visto; estudado em Runa e Saravossa, nas Ordens, em alguns Colégios de Magia e em poucos círculos secretos.",
+          "Itens Sagrados: origem de itens mágicos; reconhece item de origem divina ou profana pelas marcas e símbolos (se houver) e pode deduzir uma ou todas as suas capacidades, a critério do Mestre."
+        ],
+        "Como funciona": "O ramo é escolhido ao adquirir o primeiro nível; testes fora do ramo têm um Nível de Dificuldade a mais. Em qualquer ramo vale saber se uma criatura (enviado, demônio, criatura dos planos divinos e infernais) pode ser esconjurada ou invocada, se é amistosa ou hostil e suas capacidades superficiais. Sacerdote tem como ramo Religião (Deuses) e faz qualquer teste de Religião com um Nível de Dificuldade a menos; se pertencer a uma Ordem Sacerdotal, testes sobre a própria Ordem têm dois níveis a menos. Só um teste por milagre, vestígio, item ou criatura; uma Falha dá informação errada que passa a fazer parte do conhecimento do personagem.",
+        "Valores": "Rotineiro: conceitos principais de um deus (Palier, elfos, conhecimento; Blator, anões, guerra; Cambu, comércio), de um demônio (Anasmadis, vício; Diatrimis, vingança; Mocna, selvageria), saber que enviados são divinos e demônios infernais. Fácil: identificar o deus patrono pelos símbolos e vestes; reconhecer item como sagrado ou profano se tiver marca; reconhecer criatura divina ou infernal. Médio: conhecer a fundo um deus e identificar seguidores e rituais; deduzir a relação de um item com seu patrono; identificar o tipo da criatura (enviado tipo I, demônio tipo I). Difícil: perceber que um Sacerdote realiza milagre; reconhecer vestígios de pequeno ritual profano antigo; resgatar o propósito de item sagrado; saber a melhor forma de interagir com criatura divina ou infernal (evita combate por 1 rodada). Muito Difícil: perceber que pessoa ou animal é enviado disfarçado; identificar de qual deus veio um enviado; lembrar poderes de item; saber o poder mais perigoso de uma criatura. Absurdo: identificar exatamente o milagre realizado; perceber demônio disfarçado; descobrir marca que revela o criador de um item; reconhecer criatura exata da descrição do livro (acesso total à ficha). Impossível: decifrar hieróglifos ou gravuras antigas para saber que ritual ou milagre se pode realizar."
+      },
+      "paginas": [76, 77]
+    },
+    {
+      "nome": "Sabedoria",
+      "tipo": "regra",
+      "aliases": ["Sabedoria (Molda)", "Sabedoria (Runa)", "Sabedoria (Águas)", "Sabedoria (Verrogari)", "Sabedoria (Leva)", "Sabedoria (Élfica)", "Sabedoria (Anã)"],
+      "resumo": "Habilidade dos anciões e conselheiros: conhecimento de história, lendas, natureza, geografia, monstros que supostamente habitam uma região, pessoas e símbolos comuns, adquirido por leitura, observação ou experiência. Por ser ampla, deve ser adquirida por área de atuação, pois o sábio de um lugar pode ser o tolo de outro.",
+      "campos": {
+        "Grupo": "Conhecimento",
+        "Atributo base": "Carisma",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Áreas de atuação": [
+          "Molda: noroeste dos Reinos (Calco, Conti, Plana, Azanti, Filanti e Acordo).",
+          "Runa: nordeste dos Reinos (Portis, Cidades-Estado, Luna e Marana).",
+          "Águas: conhecimento dos marinheiros e homens do mar; povos de Porto Livre, navegantes do Lago Denégrio, códigos dos piratas, lendas de tesouros e ilhas nunca cartografadas, possivelmente as Ilhas Independentes.",
+          "Verrogari: sudeste dos Reinos (Verrogar, Dantsem, Eredra) e alguns conhecimentos sobre os bárbaros do sul da Muralha, suas terras e lendas.",
+          "Leva: sudoeste dos Reinos (Levânia, Abadom e Ludgrim), lendas sobre a origem dos bankdis e demonistas, símbolos, heróis e lendas.",
+          "Élfica: natureza e todas as terras e culturas élficas, incluindo Âmien e Lar, comunidades élficas pelo continente e lendas de Dartel; não abrange os elfos sombrios.",
+          "Anã: o mundo debaixo de Tagmar; flora e fauna subterrâneas, clãs dos anões, lendas, histórias e inimigos tradicionais."
+        ],
+        "Como funciona": "As áreas são limites culturais, não só políticos: um sábio que navega pelo Rio Sevides no interior de Eredra usa Sabedoria (Águas) para saber das criaturas do rio. O Mestre fixa o Nível de Dificuldade pela área e pela familiaridade do personagem (um elfo de Âmien sabe menos de Lar, mesmo com Sabedoria Élfica).",
+        "Valores": "Rotineiro: nomes de formações naturais locais, lendas comuns, governantes importantes; modo de agir de monstros comuns da região. Fácil: lendas de heróis famosos; relacionar descrição de leigo a monstro comum (orcos, ogros, animais selvagens). Médio: nomes de grandes personalidades de terras distantes; histórias de itens famosos; movimentos de monstros incomuns ao ambiente (limitados ao Estágio 9). Difícil: pontos de interesse não registrados em mapas; prever ações importantes de uma pessoa pelas tradições de seu clã; monstros raros de terras pouco familiares (até Estágio 13). Muito Difícil: deduzir se um local é berço de lenda; reconhecer símbolos de sociedades secretas; monstros muito raros (até Estágio 20). Absurdo: prever o resultado de negociação entre dois povos que nunca interagiram; movimentos de monstros únicos (sem limite de Estágio). Impossível: reconhecer símbolos de sociedades desconhecidas; histórias sem testemunhas; apontar locais em regiões nunca exploradas; monstros únicos sem histórico."
+      },
+      "paginas": [77, 78]
+    },
+    {
+      "nome": "Seguir Trilhas",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade técnica para encontrar e seguir trilhas deixadas por qualquer criatura (visuais, auditivas e olfativas, limitadas pelas capacidades físicas do personagem) e para ocultar as próprias. Quem a usa se desloca à metade da VB; é a Habilidade Aperfeiçoada do Rastreador.",
+      "campos": {
+        "Grupo": "Geral",
+        "Atributo base": "Percepção",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Elmo",
+        "Como funciona": "Um teste por dia de rastreamento ou a cada mudança drástica do ambiente (chuva torrencial, mudança de terreno como areia para pedra ou estrada para cidade, cruzar rio). Se o rastreado tenta ocultar a trilha, o Mestre ordena um Teste Resistido; empate mantém a situação anterior. O Mestre pode ajustar o nível ou torná-la Impossível (humano não segue odor com um quilômetro de atraso, um cão talvez). A base do teste considera só o tempo da trilha; clima, terreno e número de perseguidos entram como modificadores (níveis de dificuldade ou Colunas no Teste Resistido).",
+        "Modificadores": [
+          "Clima instável (chuvas ou ventos moderados): +1 nível ou +5 Colunas para quem oculta; extremo (tempestade forte, calor escaldante): +2 níveis ou +10 Colunas.",
+          "Terreno fofo e facilmente marcado: -1 nível ou +5 Colunas para quem persegue; areia, solo ou grama: padrão; pedregoso: +1 nível ou +5 Colunas para quem oculta; coberto por água: +2 níveis ou +10 Colunas para quem oculta.",
+          "Perseguidos (humanos ou equivalentes, de tamanho humano): até 5 sem bônus; até 30: -1 nível ou +5 Colunas para quem persegue; até 100: -2 níveis ou +10 Colunas; mais de 100: -3 níveis ou +15 Colunas."
+        ],
+        "Valores": "Rotineiro: trilha fresca (menos de 2 horas) deixada sem preocupação de ocultar. Fácil: feita há menos de 12 horas; +5 na rolagem de quem persegue. Médio: entre 12 e 48 horas; sem modificadores. Difícil: entre 2 e 4 dias; +5 na rolagem de quem oculta. Muito Difícil: entre 4 e 7 dias; +10 na rolagem de quem oculta. Absurdo: o personagem já conhece o caminho e sabe para onde vão até o próximo teste; desloca-se à velocidade normal. Impossível: trilha com mais de dez dias."
+      },
+      "paginas": [78, 79]
+    },
+    {
+      "nome": "Sensitividade",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade de interpretar de forma prática os sinais deixados no mundo por magias, espíritos e conexões com planos paralelos, sentidos como sensações estranhas, emoções ou intuições, ligada à força e flexibilidade da Aura. Suas respostas são sempre vagas e nunca servem para resistir ou quebrar encantos, só para percebê-los.",
+      "campos": {
+        "Grupo": "Geral",
+        "Atributo base": "Aura",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Armadura",
+        "Como funciona": "Pode ser exigida para pressentir uma Aura impregnada num ambiente, magia sendo realizada ou encantamento ativo, objetos ou criaturas incorpóreos ou sob magia, portais mágicos intra ou interdimensionais. Resposta vem como sensação (calafrios, receio, alívio, humor, vazio), sem apontar com precisão o que é mágico. Misticismo pode, às vezes, detalhar as impressões. Sacerdotes e especialmente Magos são os que mais a desenvolvem.",
+        "Valores": "Rotineiro: perceber algo errado com a Aura de pessoa afetivamente próxima. Fácil: pressentir se um ambiente é maligno ou benigno. Médio: sentir criatura incorpórea nas proximidades (sensações positivas se amigável ou neutra, negativas se hostil); algo errado com a Aura de amigo. Difícil: intuição com portais (apreensão com portal ativo para local desconhecido, esperança se leva a onde se deseja estar). Muito Difícil: sentir vazio ao interagir com pessoa sob magia, de Aura dominada. Absurdo: a Aura do local ou objeto afina-se com a sua e você relembra momentos fortes alterados de modo a dar respostas visuais sobre o local ou objeto. Impossível: perceber encantamento lançado sobre si mesmo; resistir a magias; ativar objetos mágicos."
+      },
+      "paginas": [80]
+    },
+    {
+      "nome": "Sobrevivência",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Conhecimentos teóricos e de campo para sobreviver, com alguns protegidos, em ermos e condições inóspitas: achar comida, água e abrigo, evitar fenômenos naturais perigosos, reconhecer plantas venenosas, animais hostis e monstros ameaçadores (sem detalhes sobre a criatura) e preparar alimentos e bebidas. Conhece ervas in natura, mas não as usa como veneno.",
+      "campos": {
+        "Grupo": "Geral",
+        "Atributo base": "Percepção",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Ramos de conhecimento": "floresta/selva, cerrado/savana, praia/montanha, geleira/tundra, mangue/pântano e deserto/semiárido; testes em terreno de outro ramo têm um Nível de Dificuldade a mais.",
+        "Como funciona": "Só informa que a criatura é ameaça quando o personagem a encontra, nunca antes. Serve para procurar e colher ervas in natura (uso condimentar, nutricional e de sobrevivência).",
+        "Valores": "Rotineiro: planejar suprimentos de viagem conhecida; comida para si em ambiente favorável; fogueira com pederneiras; plantas venenosas comuns; predadores comuns; chá, café ou mate. Fácil: fogueira sem equipamento; evitar chuva, calor, frio, insetos; reconhecer monstros predadores da região; misturas de forte odor que atraem ou afugentam criaturas num raio de 30 m; comida para até 3 pessoas. Médio: evitar doenças e contaminações naturais; reconhecer animais selvagens de pequeno porte ou maiores e criaturas comuns; bebidas destiladas e fermentadas; comida para até 10 pessoas (ou para si em condições desfavoráveis). Difícil: evitar furacões, terremotos, tempestades de areia; reconhecer insetos comestíveis e criaturas raras; comida para 20 pessoas (2 em condições desfavoráveis). Muito Difícil: estimar suprimentos para viagem desconhecida em ambiente perigoso; reconhecer criatura única da região; comida para 50 (5 em condições desfavoráveis). Absurdo: abrigo em local improvável; conhecer nome e história de criatura inteligente da região; comida para 100. Impossível: acampar em terreno hostil e desconhecido providenciando alimento em situações adversas; detalhes de criatura única de região fora do ramo."
+      },
+      "paginas": [81, 82]
+    },
+    {
+      "nome": "Trabalho em Metal",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade restrita de fazer, reparar e melhorar objetos de metal, inclusive armas e armaduras. Dá o conhecimento, não os instrumentos nem o material: sem instalações adequadas (um torno, por exemplo) o resultado piora. Um Absurdo produz uma obra-prima.",
+      "campos": {
+        "Grupo": "Profissional",
+        "Atributo base": "Físico",
+        "Teste sem nível": "Sim",
+        "Restrita": "Sim",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Fabricar: o Mestre fixa o tempo, rola em segredo contra o Total do jogador. Sucesso: objeto pronto. Fracasso: pronto mas inutilizável por defeito. Falha: utilizável, mas quebra na primeira grande tensão (uma espada quebra no primeiro ataque 100%); detectar exige teste Muito Difícil de quem não o criou. Cada tentativa custa metade do preço de compra. Reparar: sucesso conserta; fracasso permite nova tentativa por 1/4 do custo; Falha destrói o objeto. Melhorar arma ou armadura: tentada como reparo, sempre em Difícil (Muito Difícil se exótica ao personagem); Falha deixa o objeto danificado (armadura com absorção 0); fracasso sem prejuízo; sucesso dá +1 nos modificadores Leve, Médio e Pesado da arma, ou +1 na defesa da armadura, até avaria ou manutenção. Reparo e melhoria são testes separados. Absurdo: obra-prima, com arma ganhando 2 pontos distribuídos entre Leve, Médio e Pesado (não em um só) e armadura +1 de defesa permanente; nova melhoria com Falha retira a qualidade.",
+        "Valores": "Rotineiro: pequenos reparos com pedra de amolar, martelo, rebites (1 hora). Fácil: pregos ou barras cunhadas. Médio: martelo, maça, martelo de armas; cota de malha parcial; reparar danos graves de armadura ou escudo (reparo 24 h e 1/3 do material; fabricação 3 dias). Difícil: todas as espadas e adagas; cota de malha completa ou placa; reparos simples sem ferramentas (reparo 8 h; fabricação uma semana). Muito Difícil: forjar brasões ou cunhar moedas com os moldes originais. Absurdo: obra-prima; reparo na metade do tempo. Impossível: brasões sem ferramentas ou moedas sem moldes (falsificação exige também Enganação)."
+      },
+      "paginas": [82, 83]
+    },
+    {
+      "nome": "Trabalhos Manuais",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade para fazer, reparar e melhorar objetos que não são de metal nem de madeira (couro, corda, tecido). Segue o mesmo procedimento de Trabalho em Metal, e um resultado Absurdo produz uma obra-prima.",
+      "campos": {
+        "Grupo": "Profissional",
+        "Atributo base": "Agilidade",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Fabricar: Mestre fixa o tempo e rola em segredo. Sucesso: pronto. Fracasso: pronto mas inutilizável. Falha: utilizável, mas quebra na primeira grande tensão (corda parte no primeiro peso de humano adulto); detectar exige teste Muito Difícil de quem não o fez. Reparar: sucesso conserta; fracasso permite nova tentativa a 1/4 do custo; Falha destrói. Melhorar objetos e armaduras: como reparo, sempre Difícil (Muito Difícil se exótico ou delicado); Falha danifica (armadura com absorção 0); sucesso dá +1 de defesa à armadura até manutenção, e outros objetos dão benefícios limitados a critério do Mestre (sela de cavalaria: +1 em Montar Animais para se manter na montaria por 1 semana). Absurdo: obra-prima, com armadura +1 de defesa permanente ou objeto com +1 na Coluna de Resolução em situação específica.",
+        "Valores": "Rotineiro: empenagem de flechas; capas de pano ou couro; punhos de espadas; reparar vestuário comum (1 hora). Fácil: fazer calças, gibões, camisas; reparar sapatos; fazer cordas; reparar armadura de couro leve (reparos 8 h, fabricação 24 h). Médio: armadura de couro rígido; sapatos, botas e itens de couro (72 h). Difícil: cobertura de selas em couro, velas de navio. Muito Difícil: estandartes de brasões de famílias; reparar velas de navio em condições impróprias. Absurdo: obra-prima; reparo na metade do tempo. Impossível: peças personalizadas sem instrumental."
+      },
+      "paginas": [83, 84]
+    },
+    {
+      "nome": "Usar os Sentidos",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Capacidade de empregar visão, audição, olfato, tato e paladar para obter sensações físicas do meio com precisão. Exige que o personagem esteja alerta (guarda ou procurando algo); quem dorme ou está concentrado usa só teste de Atributo de Percepção, sem detalhes. Normalmente talento natural, mas treinável. Não identifica venenos: no máximo percebe que há algo diferente.",
+      "campos": {
+        "Grupo": "Geral",
+        "Atributo base": "Percepção",
+        "Teste sem nível": "Sim",
+        "Restrita": "Não",
+        "Penalidades": "Elmo",
+        "Como funciona": "As regras consideram uma pessoa mediana; talentos extras ou inaptidões ficam com o Mestre. Humanos e seres de olfato equivalente precisam passar neste teste antes de seguir trilha de odor com Seguir Trilhas; animais de olfato apurado não precisam. Para venenos, ver Venefício.",
+        "Valores": "Rotineiro: ver movimento rápido e próximo com pouca luz; reconhecer cheiro, gosto, rosto ao toque, voz conhecida através de porta fina. Fácil: desvio de padrão em objeto colorido; diferenciar voz de animais conhecidos; imagem mental de relevo ao tato. Médio: ouvir alguém de armadura pesada a 15 m ou menos em ambiente urbano; achar odor logo após cheirar amostra; saber pelo gosto se a água é potável; achar passagem secreta em madeira pelo tato. Difícil: notar documento falsificado sem procurar; ouvir alguém sem armadura a menos de 15 m; reconhecer pessoa ou animal pelo cheiro; perceber veneno no vinho; passagem secreta em pedra pelo tato. Muito Difícil: perceber animal camuflado e parado; ouvir moedas numa algibeira em local movimentado a 15 m; alterações sutis de paladar ou odor; pressentir muitas pessoas ou objetos se movendo no solo a até 200 m. Absurdo: notar algo em local de visibilidade quase nula; ouvir alguém escrevendo no mesmo recinto; odor conhecido disfarçado entre outros mais fortes; todos os ingredientes mundanos conhecidos de uma comida ou fórmula; presumir a força de golpe ou o peso de alguém pela deformação ao tato. Impossível: enxergar através de sólidos; escutar numa área de Silêncio; achar odor dentro da água; gosto sutil entre outros muito picantes; conclusões elaboradas de superfície perfeitamente lisa."
+      },
+      "paginas": [85, 86]
+    },
+    {
+      "nome": "Venefício",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidade restrita de conhecer, reconhecer, preparar e aplicar venenos, drogas e antídotos. Existem inúmeros venenos em Tagmar, todos enquadrados em cinco tipos (detalhados no Livro Regras Complementares). Ser reconhecido como envenenador é sentença de morte em quase todo o mundo conhecido, e ninguém confessa dominá-la.",
+      "campos": {
+        "Grupo": "Conhecimento",
+        "Atributo base": "Intelecto",
+        "Teste sem nível": "Não",
+        "Restrita": "Sim",
+        "Penalidades": "Nenhuma",
+        "Como funciona": "Preparar: o personagem especifica o tipo; sucesso extrai ou produz o veneno ou droga (com os equipamentos necessários); fracasso consome o material e o produto é inútil; Falha envenena o próprio personagem. Nível e custo variam com o tipo, e efeitos, força de ataque e aplicação mudam de um tipo para outro. Veneno em arma é sempre visível a quem a examina; em combate exige Usar os Sentidos (médio). Veneno de ingestão tem sabor identificável e costuma ir em bebidas fortes ou comida condimentada; a vítima faz teste de Usar os Sentidos (Fácil em alimentos sem sabor como água, Médio em carnes e vinhos, Difícil em aguardente ou comida condimentada), mas notar o gosto estranho não é saber que é veneno; sem razão para desconfiar, não há teste. Aplicar corretamente (misturar na comida ou fixar na arma) é Fácil: fracasso faz o veneno ser percebido ou soltar-se da arma após duas rodadas (ainda funciona se ingerido ou injetado); Falha o denuncia (camada amarelada no vinho) ou o solta de imediato. Drogas sempre dão um benefício inicial, mas viciam e causam crises de abstinência se não usadas no fim do ciclo; a descrição dá quantas vezes se pode usar sem vício; os cinco tipos aumentam dependência, efeitos colaterais e benefícios. Antídotos exigem ter identificado o veneno ou droga e os ingredientes; em geral o nível é o mesmo do veneno; método especial de aplicação (vaporização) exige teste Fácil de Medicina. Não se compra nível 1 sem professor; convencê-lo custa somas absurdas (pelo menos 15 ou 20 moedas de ouro).",
+        "Valores": "Rotineiro: examinar arma à procura de veneno; preparar veneno/antídoto/droga Tipo I em laboratório equipado. Fácil: aplicar corretamente um veneno; Tipo I com estojo de venefício ou Tipo II em laboratório. Médio: observar veneno na arma em combate; Tipo II com estojo ou Tipo III em laboratório. Difícil: Tipo III com estojo ou Tipo IV em laboratório. Muito Difícil: Tipo IV com estojo ou Tipo V em laboratório. Absurdo: Tipo V com estojo de venefício. Impossível: Tipo V sem estojo, buscando os itens nas redondezas."
+      },
+      "paginas": [85, 86, 87]
+    },
+    {
+      "nome": "Teste Resistido",
+      "tipo": "regra",
+      "aliases": ["Testes Resistidos"],
+      "resumo": "Disputa entre dois personagens, como quem segue uma trilha contra quem a oculta, resolvida comparando os testes de ambos. Em Seguir Trilhas, empate mantém a situação anterior.",
+      "campos": {},
+      "paginas": [79]
+    },
+    {
+      "nome": "Anasmadis",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Demônio ligado ao vício, citado como exemplo de conhecimento rotineiro em Religião (Demônios).",
+      "campos": {"Domínios": "Vício"},
+      "paginas": [76]
+    },
+    {
+      "nome": "Diatrimis",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Demônio ligado à vingança, citado como exemplo de conhecimento rotineiro em Religião (Demônios).",
+      "campos": {"Domínios": "Vingança"},
+      "paginas": [76]
+    },
+    {
+      "nome": "Mocna",
+      "tipo": "divindade",
+      "aliases": [],
+      "resumo": "Demônio ligado à selvageria, citado como exemplo de conhecimento rotineiro em Religião (Demônios).",
+      "campos": {"Domínios": "Selvageria"},
+      "paginas": [76]
+    },
+    {
+      "nome": "Runa",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Nome dado ao nordeste dos Reinos, que reúne Portis, as Cidades-Estado, Luna e Marana; área de atuação da Sabedoria (Runa) e lugar onde se estuda Religião (Demônios).",
+      "campos": {"Reinos": ["Portis", "Cidades-Estado", "Luna", "Marana"]},
+      "paginas": [76, 77]
+    },
+    {
+      "nome": "Saravossa",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Lugar citado, junto com Runa, onde se estuda Religião (Demônios).",
+      "campos": {},
+      "paginas": [76]
+    },
+    {
+      "nome": "Molda",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Nome dado ao noroeste dos Reinos, com Calco, Conti, Plana, Azanti, Filanti e Acordo; área de atuação da Sabedoria (Molda).",
+      "campos": {"Reinos": ["Calco", "Conti", "Plana", "Azanti", "Filanti", "Acordo"]},
+      "paginas": [77]
+    },
+    {
+      "nome": "Verrogari",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Nome dado ao sudeste dos Reinos, com Verrogar, Dantsem e Eredra, mais alguns conhecimentos sobre os bárbaros do sul da Muralha; área de atuação da Sabedoria (Verrogari).",
+      "campos": {"Reinos": ["Verrogar", "Dantsem", "Eredra"]},
+      "paginas": [77]
+    },
+    {
+      "nome": "Leva",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Nome dado ao sudoeste dos Reinos, com Levânia, Abadom e Ludgrim, e lendas sobre a origem dos bankdis e demonistas; área de atuação da Sabedoria (Leva).",
+      "campos": {"Reinos": ["Levânia", "Abadom", "Ludgrim"]},
+      "paginas": [77]
+    }
+  ],
+  "relacoes": [
+    {"de": "Persuasão", "para": "Grupo Influência", "tipo": "tipo_de"},
+    {"de": "Persuasão", "para": "Carisma", "tipo": "relacionado_a"},
+    {"de": "Religião", "para": "Grupo Conhecimento", "tipo": "tipo_de"},
+    {"de": "Religião", "para": "Intelecto", "tipo": "relacionado_a"},
+    {"de": "Sacerdote", "para": "Religião", "tipo": "usa"},
+    {"de": "Religião", "para": "Anasmadis", "tipo": "relacionado_a"},
+    {"de": "Religião", "para": "Diatrimis", "tipo": "relacionado_a"},
+    {"de": "Religião", "para": "Mocna", "tipo": "relacionado_a"},
+    {"de": "Religião", "para": "Palier", "tipo": "relacionado_a"},
+    {"de": "Religião", "para": "Blator", "tipo": "relacionado_a"},
+    {"de": "Religião", "para": "Cambu", "tipo": "relacionado_a"},
+    {"de": "Religião", "para": "Parom", "tipo": "relacionado_a"},
+    {"de": "Saravossa", "para": "Religião", "tipo": "relacionado_a"},
+    {"de": "Runa", "para": "Religião", "tipo": "relacionado_a"},
+    {"de": "Sabedoria", "para": "Grupo Conhecimento", "tipo": "tipo_de"},
+    {"de": "Sabedoria", "para": "Carisma", "tipo": "relacionado_a"},
+    {"de": "Sabedoria", "para": "Molda", "tipo": "relacionado_a"},
+    {"de": "Sabedoria", "para": "Runa", "tipo": "relacionado_a"},
+    {"de": "Sabedoria", "para": "Verrogari", "tipo": "relacionado_a"},
+    {"de": "Sabedoria", "para": "Leva", "tipo": "relacionado_a"},
+    {"de": "Seguir Trilhas", "para": "Grupo Geral", "tipo": "tipo_de"},
+    {"de": "Seguir Trilhas", "para": "Percepção", "tipo": "relacionado_a"},
+    {"de": "Seguir Trilhas", "para": "Teste Resistido", "tipo": "usa"},
+    {"de": "Seguir Trilhas", "para": "Usar os Sentidos", "tipo": "relacionado_a"},
+    {"de": "Rastreador", "para": "Seguir Trilhas", "tipo": "usa"},
+    {"de": "Sensitividade", "para": "Grupo Geral", "tipo": "tipo_de"},
+    {"de": "Sensitividade", "para": "Aura", "tipo": "relacionado_a"},
+    {"de": "Sensitividade", "para": "Misticismo", "tipo": "relacionado_a"},
+    {"de": "Sobrevivência", "para": "Grupo Geral", "tipo": "tipo_de"},
+    {"de": "Sobrevivência", "para": "Percepção", "tipo": "relacionado_a"},
+    {"de": "Trabalho em Metal", "para": "Grupo Profissional", "tipo": "tipo_de"},
+    {"de": "Trabalho em Metal", "para": "Físico", "tipo": "relacionado_a"},
+    {"de": "Trabalho em Metal", "para": "Enganação", "tipo": "relacionado_a"},
+    {"de": "Trabalhos Manuais", "para": "Grupo Profissional", "tipo": "tipo_de"},
+    {"de": "Trabalhos Manuais", "para": "Agilidade", "tipo": "relacionado_a"},
+    {"de": "Usar os Sentidos", "para": "Grupo Geral", "tipo": "tipo_de"},
+    {"de": "Usar os Sentidos", "para": "Percepção", "tipo": "relacionado_a"},
+    {"de": "Usar os Sentidos", "para": "Venefício", "tipo": "relacionado_a"},
+    {"de": "Venefício", "para": "Grupo Conhecimento", "tipo": "tipo_de"},
+    {"de": "Venefício", "para": "Intelecto", "tipo": "relacionado_a"},
+    {"de": "Venefício", "para": "Medicina", "tipo": "relacionado_a"}
+  ]
+}

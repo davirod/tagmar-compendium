@@ -1,0 +1,843 @@
+{
+ "livro": "023",
+ "paginas": [
+  89,
+  97
+ ],
+ "entidades": [
+  {
+   "nome": "Alidar, O Cajado Demoníaco",
+   "tipo": "item",
+   "resumo": "Cajado de madeira de Enida Negra encimado por uma caveira demoníaca de pedra negra, criado por Alidar Olhos Negros para invocar e escravizar demônios sem pactos. Jaz ao lado do cadáver do criador.",
+   "campos": {
+    "Tipo": "Cajado",
+    "Origem": "Profana",
+    "Raridade": "Única",
+    "Descrição": "Madeira nobre cuja haste parece vinhas em espiral, com caveira demoníaca de 3 chifres em pedra negra reluzente no topo",
+    "Poderes": [
+     "Gastando Karma, o evocador traz ao Plano Material Demônios do Tipo I (5 Karma + 2 por hora), Tipo II (10 Karma + 3 por hora) ou Tipo III (15 Karma + 4 por hora)",
+     "Pode invocar quantos demônios quiser até o limite do Karma; sem Karma para mantê-lo, o demônio é banido",
+     "Enquanto mantido, o demônio obedece, mas perverte as ordens e guarda memória do ocorrido",
+     "Pode invocar criatura específica se souber o nome; banir antes do fim do período exige magias apropriadas"
+    ],
+    "Requisitos": "Usado por um Místico",
+    "História": "Criado no 2º Ciclo pelo Arcano Alidar Olhos Negros, morto por uma súcubo; sem seu poder, os demônios foram banidos de volta ao Inferno.",
+    "Onde está": "Em algum lugar de Tagmar, ao lado do cadáver de Alidar"
+   },
+   "paginas": [
+    89
+   ]
+  },
+  {
+   "nome": "Alidar Olhos Negros",
+   "tipo": "personagem",
+   "resumo": "Arcano humano do 2º Ciclo que estudou Contratos Demoníacos e criou um encanto para invocar e escravizar demônios sem pactos; morreu degolado por uma súcubo.",
+   "aliases": [
+    "Alidar"
+   ],
+   "campos": {
+    "Raça": "Humano",
+    "Profissão": "Arcano"
+   },
+   "paginas": [
+    89
+   ]
+  },
+  {
+   "nome": "Súcubo",
+   "tipo": "criatura",
+   "resumo": "Demônio que degolou Alidar durante o sono.",
+   "aliases": [
+    "Sucubus"
+   ],
+   "paginas": [
+    89
+   ]
+  },
+  {
+   "nome": "Enida Negra",
+   "tipo": "conceito",
+   "resumo": "Madeira nobre usada no cajado de Alidar.",
+   "paginas": [
+    89
+   ]
+  },
+  {
+   "nome": "Cajado Misterioso de Ior",
+   "tipo": "item",
+   "resumo": "Cajado de mogno com esfera de cristal e lâmina de prata, de origem desconhecida, que amplia imensamente o poder mágico do usuário, mas corrompe-o e lhe dá Fúria Mística.",
+   "campos": {
+    "Tipo": "Cajado",
+    "Origem": "Profana",
+    "Raridade": "Única",
+    "Descrição": "Haste de mogno lisa e reta; esfera de cristal do tamanho de um punho numa ponta e lâmina triangular de prata, como adaga de arremesso, na outra",
+    "Poderes": [
+     "Poderes totais nunca revelados",
+     "+2 colunas em todos os testes que envolvam poderes mágicos e +15 pontos de Karma",
+     "Lança qualquer magia com dois níveis a mais"
+    ],
+    "Maldições": [
+     "Fúria Mística: ao ser ofendido ou contrariado, teste de Resistência à Magia contra força 12 (Mestre pode aplicar redutores); se falhar entra em frenesi, ataca com magias destrutivas até esgotar o Karma, fica imune a medo, ataca com +3, não pode defender-se; depois ataca fisicamente até destruir o alvo ou chegar a -11 EF",
+     "Influência maligna: toda vez que tiver chance de fazer mal, teste de Resistência à Magia contra força 12; falhas acumuladas levam a ações cada vez mais perversas, anotadas pelo Mestre"
+    ],
+    "História": "Achado por Ior ainda jovem, que o estudou a vida inteira; passou a se dizer criador do cajado e tornou-se frio e presunçoso. Num rompante, destruiu uma cidade pelo fogo e matou um amigo.",
+    "Onde está": "Com Ior, que supostamente vive disfarçado como comerciante em Portis"
+   },
+   "paginas": [
+    89,
+    90
+   ]
+  },
+  {
+   "nome": "Ior",
+   "tipo": "personagem",
+   "resumo": "Mago poderoso corrompido pelo Cajado Misterioso, que destruiu uma cidade e matou um amigo; mudou de nome e, dizem, tornou-se comerciante em Portis, caçado por Simões.",
+   "campos": {
+    "Profissão": "Mago, depois comerciante",
+    "Onde está": "Possivelmente em Portis, sob outro nome",
+    "Segredo": "Destruiu uma cidade e nunca confessou o crime"
+   },
+   "paginas": [
+    90
+   ]
+  },
+  {
+   "nome": "Simões",
+   "tipo": "personagem",
+   "resumo": "Único filho vivo do amigo morto por Ior, que há quarenta anos caça o vilão.",
+   "campos": {
+    "Objetivos": "Fazer Ior pagar pelo crime"
+   },
+   "paginas": [
+    90
+   ]
+  },
+  {
+   "nome": "Cetro Dourado",
+   "tipo": "item",
+   "resumo": "Cetro de ouro incrustado de gemas, uma das maiores relíquias do Mundo Conhecido, criado por Parom a pedido de Maira para expulsar Morrigalti; só pode ser tocado pela Regente de Âmiem.",
+   "campos": {
+    "Tipo": "Cetro",
+    "Origem": "Divina",
+    "Raridade": "Único",
+    "Descrição": "Cetro todo de ouro com pequenas gemas no topo reproduzindo um padrão de afrescos",
+    "Poderes": [
+     "Comunhão perfeita com a floresta por vários quilômetros, semelhante a Comunhão Natural (8)",
+     "Protege todas as árvores ao alcance com Armadura Elemental (8) e Geoproteção (6), de forma passiva",
+     "Magia poderosa que aprisionou Morrigalti num bloco de cristal"
+    ],
+    "Maldições": "Quem o profanar sofre terrível maldição, a cargo do Mestre",
+    "História": "Entregue ao governante de Âmiem pelo Mais Sábio, responsável pela queda da Seita.",
+    "Onde está": "Na sexta torre guardiã, uma pequena torre toda de ouro na floresta de Brindel, cercada por um círculo de dez Enidas"
+   },
+   "paginas": [
+    90,
+    91
+   ]
+  },
+  {
+   "nome": "Parom",
+   "tipo": "divindade",
+   "resumo": "Criador do Cetro Dourado a pedido de Maira.",
+   "paginas": [
+    91
+   ]
+  },
+  {
+   "nome": "Maira",
+   "tipo": "divindade",
+   "resumo": "Divindade que pediu a criação do Cetro Dourado para ajudar os elfos de Âmiem; seus devotos élficos (Maira Vet) criaram o Elfenidaris.",
+   "aliases": [
+    "Maira Vet"
+   ],
+   "paginas": [
+    91,
+    94
+   ]
+  },
+  {
+   "nome": "Âmiem",
+   "tipo": "reino",
+   "resumo": "Reino de elfos governado por uma Regente, que guarda o Cetro Dourado.",
+   "campos": {
+    "Governante": "Regente de Âmiem",
+    "Raças": "Elfos"
+   },
+   "paginas": [
+    91
+   ],
+   "aliases": [
+    "Amiêm"
+   ]
+  },
+  {
+   "nome": "Morrigalti",
+   "tipo": "personagem",
+   "resumo": "Ser que ameaçava os elfos de Âmiem e foi aprisionado num bloco de cristal pelo Cetro Dourado.",
+   "paginas": [
+    91
+   ]
+  },
+  {
+   "nome": "Mais Sábio",
+   "tipo": "personagem",
+   "resumo": "Responsável pela queda da Seita; entregou o Cetro Dourado ao governante de Âmiem.",
+   "paginas": [
+    91
+   ]
+  },
+  {
+   "nome": "Brindel",
+   "tipo": "regiao",
+   "resumo": "Floresta de Âmiem onde está a sexta torre guardiã.",
+   "campos": {
+    "Terreno": "Floresta"
+   },
+   "paginas": [
+    91
+   ]
+  },
+  {
+   "nome": "Enida",
+   "tipo": "criatura",
+   "resumo": "Criatura mística, árvore viva, amiga dos elfos florestais; dez Enidas guardam a torre do Cetro Dourado.",
+   "campos": {
+    "Categoria": "Criaturas místicas da floresta"
+   },
+   "paginas": [
+    91,
+    94
+   ]
+  },
+  {
+   "nome": "Clarividência de Selimom",
+   "tipo": "item",
+   "resumo": "Cetro branco marfim com pena dourada, dado por Selimom ao sacerdote Misaías para prever crimes e tragédias.",
+   "campos": {
+    "Tipo": "Cetro",
+    "Origem": "Sagrada",
+    "Raridade": "Única",
+    "Descrição": "Cetro branco como marfim de metal resistente, 1,5 cm de diâmetro e 60 cm de comprimento, com fina pena dourada no topo",
+    "Poderes": "Efeitos semelhantes à magia Clarividência (5), mas só mostra visões de crimes, atos violentos e tragédias",
+    "História": "Dado a Misaías numa visão após 24 dias de oração, para deter assassinatos em Dantsen.",
+    "Onde está": "Desaparecido com Misaías; uns dizem que está com a Ordem da Paz, outros que foi ocultado por guildas de assassinos"
+   },
+   "paginas": [
+    91
+   ]
+  },
+  {
+   "nome": "Misaías",
+   "tipo": "personagem",
+   "resumo": "Jovem sacerdote de Selimom que recebeu o cetro Clarividência de Selimom e prendeu o assassino de Dantsen.",
+   "campos": {
+    "Profissão": "Sacerdote de Selimom"
+   },
+   "paginas": [
+    91
+   ]
+  },
+  {
+   "nome": "Dantsen",
+   "tipo": "reino",
+   "resumo": "Reino abalado por uma série de assassinatos brutais.",
+   "paginas": [
+    91
+   ]
+  },
+  {
+   "nome": "Conversor de Islar",
+   "tipo": "item",
+   "resumo": "Cetro comum de madeira, com duas marcas em X, que converte energia física ou heroica em Karma.",
+   "campos": {
+    "Tipo": "Cetro",
+    "Origem": "Arcana",
+    "Raridade": "Única",
+    "Descrição": "Cetro de madeira comum com duas marcas em forma de X unidas em volta da madeira",
+    "Poderes": "Permite ao místico gastar EF (1 EF por 1 Karma) ou EH (3 EH por 1 Karma) em vez de Karma; sem limite diário; Karma ganho não usado em 10 rodadas é perdido",
+    "Maldições": "Falha crítica (cor verde) em magia com o Karma extra impede recuperar a energia convertida por uma semana",
+    "História": "Criado por Islar com seu velho cetro de sacerdote; perdido após uma aventura no deserto de Blirga.",
+    "Onde está": "Perdido no deserto de Blirga"
+   },
+   "paginas": [
+    92
+   ]
+  },
+  {
+   "nome": "Islar",
+   "tipo": "personagem",
+   "resumo": "Mago e sacerdote que descobriu como usar energia física como Karma e criou o Conversor de Islar.",
+   "campos": {
+    "Profissão": "Místico"
+   },
+   "paginas": [
+    92
+   ]
+  },
+  {
+   "nome": "Blirga",
+   "tipo": "regiao",
+   "resumo": "Deserto onde Islar perdeu o Conversor.",
+   "campos": {
+    "Terreno": "Deserto"
+   },
+   "paginas": [
+    92
+   ]
+  },
+  {
+   "nome": "Curandeiro de Batalhas",
+   "tipo": "item",
+   "resumo": "Cajado dourado com símbolos de todos os deuses verdadeiros que cura em massa os crentes num raio de 6 metros.",
+   "campos": {
+    "Tipo": "Cajado",
+    "Origem": "Sagrada",
+    "Raridade": "Única",
+    "Descrição": "Cajado de 1,4 m, 5 cm de espessura, banhado a ouro, haste hexagonal, ponta em estrela, símbolos sagrados de todos os deuses verdadeiros",
+    "Poderes": "12 pontos de Karma para curas físicas (6) ou curas heroicas (6) em todos os crentes de um deus verdadeiro em 6 m; é preciso invocar o nome de um deus e só os crentes dele são curados",
+    "Requisitos": "Somente Sacerdotes",
+    "História": "Criado por sacerdotes de tendas de cura liderados por Enforti, enchido de pedaços de relíquias; roubado por mercenários nômades.",
+    "Onde está": "Com mercenários nômades que o roubaram (paradeiro desconhecido)"
+   },
+   "paginas": [
+    92,
+    93
+   ]
+  },
+  {
+   "nome": "Enforti",
+   "tipo": "personagem",
+   "resumo": "Alto-Sacerdote de Selimom, curandeiro das tropas dos fiéis, que liderou a criação do Curandeiro de Batalhas.",
+   "campos": {
+    "Cargo": "Alto-Sacerdote de Selimom"
+   },
+   "paginas": [
+    92
+   ]
+  },
+  {
+   "nome": "Danciram, O Par que Valsa na Guerra",
+   "tipo": "item",
+   "resumo": "Par de cetros de madeira prateada que permitem desviar e redirecionar magias lançadas especificamente contra o portador.",
+   "aliases": [
+    "Sortec-os de Angsikmar"
+   ],
+   "campos": {
+    "Tipo": "Par de cetros",
+    "Origem": "Arcana",
+    "Raridade": "Única",
+    "Descrição": "Par de cetros de madeira prateada com empunhadura, parecem pedaços de pau",
+    "Poderes": [
+     "Rotineiro: fracassa",
+     "Fácil: desvia magia 5 níveis inferior ao nível do personagem",
+     "Médio: desvia magia de nível igual ou inferior",
+     "Difícil: desvia e redireciona magia de nível igual ou inferior",
+     "Muito Difícil: desvia e redireciona até 3 magias, soma dos níveis igual ou inferior ao nível do personagem",
+     "Absurdo: até 3 magias, soma igual ou inferior a 2x o nível"
+    ],
+    "Requisitos": "Místico com 10 níveis simultâneos em Esmagamento Leve, esquiva e arte; um cetro em cada mão; teste pela menor das graduações",
+    "Restrições": "Só contra magias que tenham o portador como alvo único; magias de área não podem ser desviadas",
+    "História": "Criado por Iolaus, discípulo de Ramkisgna, que chamou os cetros de Sortec-os de Angsikmar. Indícios apontam que a arte e as relíquias foram reivindicadas pela ordem de Palier."
+   },
+   "paginas": [
+    93,
+    94
+   ]
+  },
+  {
+   "nome": "Ramkisgna",
+   "tipo": "personagem",
+   "resumo": "Grande mestre de Karma e artes marciais que criou a técnica de desviar magias, e teve apenas um discípulo, Iolaus.",
+   "aliases": [
+    "Ramksigna"
+   ],
+   "campos": {
+    "Profissão": "Mestre"
+   },
+   "paginas": [
+    93
+   ]
+  },
+  {
+   "nome": "Iolaus",
+   "tipo": "personagem",
+   "resumo": "Sábio, único discípulo de Ramkisgna, que criou o par de cetros Danciram.",
+   "campos": {
+    "Profissão": "Sábio"
+   },
+   "paginas": [
+    93
+   ]
+  },
+  {
+   "nome": "Elfenidaris",
+   "tipo": "item",
+   "resumo": "Cetro de elfos e Enidas que transforma elfo florestal em Enida e vice-versa por uma semana; perdido na guerra trazida pelos elfos sombrios.",
+   "campos": {
+    "Tipo": "Cetro, Fócus 8",
+    "Origem": "Sagrada",
+    "Raridade": "Única",
+    "Descrição": "Cetro de 1 m e 2 cm de diâmetro; haste com brilho pulsante verde musgo a marrom claro, com pequena cabeça metade elfo, metade Enida",
+    "Poderes": [
+     "Transforma elfo florestal em Enida (ou Enida em elfo florestal) por uma semana, dizendo 'Elfenidaris'; ativar custa 10 Karma",
+     "Lança Auxílio Natural (9), Raízes Místicas (10) e Fitogênese (10)"
+    ],
+    "História": "Feito por artesãos devotos de Maira Vet, que trabalharam cinco semanas entre os Enidas; usado por mensageiros élficos. Perdido quando elfos sombrios trouxeram a guerra ao Lar."
+   },
+   "paginas": [
+    94
+   ]
+  },
+  {
+   "nome": "Elfo Florestal",
+   "tipo": "raca",
+   "resumo": "Elfos que viviam em amizade com os Enidas.",
+   "aliases": [
+    "Elfos florestais"
+   ],
+   "paginas": [
+    94
+   ]
+  },
+  {
+   "nome": "Elfo Sombrio",
+   "tipo": "raca",
+   "resumo": "Elfos que trouxeram a guerra ao Lar dos Enidas.",
+   "aliases": [
+    "Elfos sombrios"
+   ],
+   "paginas": [
+    94
+   ]
+  },
+  {
+   "nome": "Lar",
+   "tipo": "local",
+   "resumo": "Território dos Enidas atacado pela guerra dos elfos sombrios.",
+   "paginas": [
+    94
+   ]
+  },
+  {
+   "nome": "Eximerus, O que se Forjou do Amor",
+   "tipo": "item",
+   "resumo": "Cetro de madeira e mármore com coração de mármore branco, forjado do amor e das almas de um casal; permite sacrificar a vida para reviver a pessoa amada.",
+   "campos": {
+    "Tipo": "Cetro",
+    "Origem": "Demoníaco ou Divino (a escolha do Mestre)",
+    "Raridade": "Único",
+    "Descrição": "Cetro de 80 cm, cerca de 0,5 kg, madeira marrom escura com linhas finas de mármore e, no topo, semicírculo fechado por um pequeno coração de mármore branco",
+    "Poderes": "Uma pessoa sacrifica a vida para reviver a pessoa amada; a alma fica presa no item até o amado morrer, quando partem juntos. Se demoníaco, o revivido torna-se maligno, vingativo e solitário; se divino, torna-se melhor e busca trazer o amado de volta; em ambos protege o cetro a todo custo",
+    "História": "Surgiu quando um plebeu implorou aos céus ao ver morta a princesa que o salvara de uma flecha do rei; ela reviveu e tomou o lugar dele, depois se matou. O rei construiu um mausoléu.",
+    "Onde está": "Dentro de uma estátua no mausoléu da princesa e do plebeu",
+    "Nota": "O texto traz uma observação perdida de autor no fim da história ('A idéia é mostrar que...')."
+   },
+   "paginas": [
+    94,
+    95
+   ]
+  },
+  {
+   "nome": "Fio de Crônus",
+   "tipo": "item",
+   "resumo": "Cajado de Anilien com lâmina em argola costurada por fio luminoso, talvez um fio do Titã Crônus; permite suspender e viajar mentalmente no tempo.",
+   "campos": {
+    "Tipo": "Cajado",
+    "Origem": "Divina",
+    "Raridade": "Única",
+    "Descrição": "Cajado de Anilien com, no topo, lâmina em formato de argola costurada por fio luminoso multicolor, invisível em alguns pontos",
+    "Poderes": [
+     "Verdadeiros poderes só com os deuses; mortais acessam 15 pontos de Karma",
+     "Suspender no tempo (3 Karma): suspende um alvo por 3 turnos; teste de resistência à magia contra força 13",
+     "Avançar/Recuar no tempo (15 Karma): 1 ano, apenas mentalmente, por até 24 horas; usuário fica catatônico, invisível e sem interagir, mas pode usar magias sobre si"
+    ],
+    "Restrições": "Não pode ser usado como arma em combate, ou os dois lados podem ser implodidos no tempo",
+    "História": "Achado por exploradores de Portis na tumba do herói Mergus, ao sul de Maginor; murais mostram Plandis entregando o cajado a Mergus. Ao ser retirado, a tumba ruiu e um dragão vermelho com mancha dourada de chama na fronte o levou.",
+    "Onde está": "Com um dragão vermelho de mancha dourada na fronte"
+   },
+   "paginas": [
+    95,
+    96
+   ]
+  },
+  {
+   "nome": "Crônus",
+   "tipo": "personagem",
+   "resumo": "Titã gigante cujo fio de cabelo, segundo os estudiosos, foi arrancado por Crezir e Cruine; origem possível do Fio de Crônus.",
+   "aliases": [
+    "Titã Crônus"
+   ],
+   "paginas": [
+    95
+   ]
+  },
+  {
+   "nome": "Titãs",
+   "tipo": "conceito",
+   "resumo": "Seres gigantes que, segundo murais, lutaram contra os deuses.",
+   "aliases": [
+    "Titã"
+   ],
+   "paginas": [
+    95
+   ]
+  },
+  {
+   "nome": "Mergus",
+   "tipo": "personagem",
+   "resumo": "Grande herói de eras passadas, enterrado num suntuoso túmulo ao sul de Maginor, que recebeu de Plandis o cajado ornado com o fio.",
+   "campos": {
+    "Profissão": "Herói, ancião"
+   },
+   "paginas": [
+    95
+   ]
+  },
+  {
+   "nome": "Maginor",
+   "tipo": "local",
+   "resumo": "Local ao sul do qual está o túmulo de Mergus.",
+   "paginas": [
+    95
+   ]
+  },
+  {
+   "nome": "Guardião dos Sonhos",
+   "tipo": "item",
+   "resumo": "Cajado de marfim com gema cor de mel que permite invadir e controlar o sonho de uma vítima para obter a verdade.",
+   "campos": {
+    "Tipo": "Cajado",
+    "Origem": "Arcana",
+    "Raridade": "Única",
+    "Descrição": "Cajado longo de madeira cor de marfim, termina em discreta gema cor de mel envolta pela madeira retorcida",
+    "Poderes": "13 pontos de Karma; efeitos semelhantes a Canção do Alento (4) ou Pesadelo (1), com controle mental do sonho da vítima para obter a verdade",
+    "Requisitos": "Usuário deve ter falado pessoalmente com a vítima e saber seu nome (depois o alcance é ilimitado); só personagens de profissão que use magia",
+    "História": "Criado no fim do Segundo Ciclo por magos e bardos ateus para interrogar adversários religiosos; hoje usado por saqueadores que assaltam casas comerciais e nobres.",
+    "Onde está": "Com um grupo de saqueadores"
+   },
+   "paginas": [
+    96,
+    97
+   ]
+  },
+  {
+   "nome": "Lunia",
+   "tipo": "personagem",
+   "resumo": "Velha, com cajado, que interroga o guarda Soriem por meio do sonho.",
+   "campos": {
+    "Segredo": "Usa o Guardião dos Sonhos para obter informações de guardas"
+   },
+   "paginas": [
+    96,
+    97
+   ]
+  },
+  {
+   "nome": "Soriem",
+   "tipo": "personagem",
+   "resumo": "Jovem guarda de um abastado comerciante, interrogado em sonho.",
+   "campos": {
+    "Profissão": "Guarda"
+   },
+   "paginas": [
+    96,
+    97
+   ]
+  },
+  {
+   "nome": "Lágrima de Ganis, O Cajado dos Mares",
+   "tipo": "item",
+   "resumo": "Cajado de mármore verde com esfera azul em forma de lágrima, dado por Ganis a Lemior para salvar uma aldeia de uma inundação.",
+   "campos": {
+    "Tipo": "Cajado",
+    "Origem": "Divina",
+    "Raridade": "Único",
+    "Descrição": "Cajado todo em mármore verde cor de alga, com esfera azul em forma de lágrima na ponta",
+    "Poderes": "25 pontos de Karma, a magia Hidromanipulação (10), e controle do volume das águas de uma praia ou rio por 30 Karma; frase de ativação: 'que o suspiro de Ganis envolva-te'",
+    "História": "Concedido a Lemior em troca de um pacto; Ganis levou Lemior e o cetro depois, e eles nunca mais foram vistos.",
+    "Onde está": "Com Lemior, desaparecido"
+   },
+   "paginas": [
+    97
+   ]
+  },
+  {
+   "nome": "Lemior",
+   "tipo": "personagem",
+   "resumo": "Líder de uma aldeia perto de Porto Livre que recebeu o cajado de Ganis; desapareceu com ele.",
+   "campos": {
+    "Cargo": "Líder de aldeia"
+   },
+   "paginas": [
+    97
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Alidar, O Cajado Demoníaco",
+   "para": "Alidar Olhos Negros",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Alidar Olhos Negros",
+   "para": "Alidar, O Cajado Demoníaco",
+   "tipo": "criou"
+  },
+  {
+   "de": "Súcubo",
+   "para": "Alidar Olhos Negros",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Alidar, O Cajado Demoníaco",
+   "para": "Enida Negra",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Alidar Olhos Negros",
+   "para": "Segundo Ciclo",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Cajado Misterioso de Ior",
+   "para": "Ior",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Simões",
+   "para": "Ior",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ior",
+   "para": "Portis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Parom",
+   "para": "Cetro Dourado",
+   "tipo": "criou"
+  },
+  {
+   "de": "Maira",
+   "para": "Cetro Dourado",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Cetro Dourado",
+   "para": "Âmiem",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Cetro Dourado",
+   "para": "Brindel",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Brindel",
+   "para": "Âmiem",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Mais Sábio",
+   "para": "Seita",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cetro Dourado",
+   "para": "Morrigalti",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Morrigalti",
+   "para": "Âmiem",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Enida",
+   "para": "Brindel",
+   "tipo": "habita"
+  },
+  {
+   "de": "Clarividência de Selimom",
+   "para": "Selimom",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Misaías",
+   "para": "Clarividência de Selimom",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Misaías",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Misaías",
+   "para": "Dantsen",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Conversor de Islar",
+   "para": "Islar",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Islar",
+   "para": "Conversor de Islar",
+   "tipo": "criou"
+  },
+  {
+   "de": "Conversor de Islar",
+   "para": "Blirga",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Curandeiro de Batalhas",
+   "para": "Enforti",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Enforti",
+   "para": "Curandeiro de Batalhas",
+   "tipo": "criou"
+  },
+  {
+   "de": "Enforti",
+   "para": "Selimom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Danciram, O Par que Valsa na Guerra",
+   "para": "Iolaus",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Iolaus",
+   "para": "Danciram, O Par que Valsa na Guerra",
+   "tipo": "criou"
+  },
+  {
+   "de": "Iolaus",
+   "para": "Ramkisgna",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Danciram, O Par que Valsa na Guerra",
+   "para": "Palier",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elfenidaris",
+   "para": "Maira",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Elfenidaris",
+   "para": "Enida",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elfo Florestal",
+   "para": "Enida",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Lar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Enida",
+   "para": "Lar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Elfo Sombrio",
+   "para": "Elfo Florestal",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Elfenidaris",
+   "para": "Lar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Fio de Crônus",
+   "para": "Crônus",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fio de Crônus",
+   "para": "Mergus",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Plandis",
+   "para": "Mergus",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Mergus",
+   "para": "Maginor",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Crônus",
+   "para": "Titãs",
+   "tipo": "tipo_de"
+  },
+  {
+   "de": "Crezir",
+   "para": "Crônus",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Cruine",
+   "para": "Crônus",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Fio de Crônus",
+   "para": "Dragão Vermelho",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Fio de Crônus",
+   "para": "Plandis",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Guardião dos Sonhos",
+   "para": "Lunia",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Lunia",
+   "para": "Soriem",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Guardião dos Sonhos",
+   "para": "Segundo Ciclo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Lágrima de Ganis, O Cajado dos Mares",
+   "para": "Ganis",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Lemior",
+   "para": "Lágrima de Ganis, O Cajado dos Mares",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Lemior",
+   "para": "Porto Livre",
+   "tipo": "fica_em"
+  }
+ ]
+}

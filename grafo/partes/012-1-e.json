@@ -1,0 +1,629 @@
+{
+ "livro": "012",
+ "paginas": [
+  33,
+  44
+ ],
+ "entidades": [
+  {
+   "nome": "O Amaldiçoado Servo de Cruine",
+   "tipo": "obra",
+   "aliases": [],
+   "resumo": "Conto de Nelson Rodrigues Rosa sobre Listam, ex-sacerdote caçador de mortos-vivos de Cruine, transformado em vampiro ao perseguir uma criatura num templo profanado.",
+   "campos": {
+    "Autor": "Nelson Rodrigues Rosa",
+    "Onde se passa": "Fortim abandonado nas montanhas, perto da cordilheira de Keiss",
+    "Sinopse": "Listam, fiel de Cruine, entra num templo antigo tomado por uma criatura infernal, é mordido e vira vampiro. Anos depois, abandonado por seu deus, vive num fortim e se alimenta do gado dos aldeões, que vêm armados expulsá-lo. Ele resolve lutar, pois seu instinto maligno vence sua fé.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    33,
+    35
+   ]
+  },
+  {
+   "nome": "Listam",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Antigo sacerdote guerreiro de Cruine, de longos cabelos negros, outrora o mais fervoroso caçador de mortos-vivos. Transformado em vampiro, vive num fortim abandonado nas montanhas.",
+   "campos": {
+    "Raça": "Humano, depois vampiro",
+    "Profissão": "Sacerdote guerreiro de Cruine",
+    "Onde está": "Fortim abandonado nas montanhas",
+    "Personalidade": "Corajoso, devoto, atormentado pela perda da fé",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    33,
+    35
+   ]
+  },
+  {
+   "nome": "Cruine",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Grande deus da morte, que governa a linha entre a vida e a morte. Seus seguidores odeiam o que burla a morte e caçam fantasmas, zumbis e mortos-vivos.",
+   "campos": {
+    "Domínios": [
+     "Morte"
+    ],
+    "Símbolo": "Símbolo sagrado gravado na armadura de Listam",
+    "Seguidores": "Caçadores de mortos-vivos",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    33
+   ]
+  },
+  {
+   "nome": "Vampiro",
+   "tipo": "criatura",
+   "aliases": [
+    "Vampiros"
+   ],
+   "resumo": "Morto-vivo veloz e forte que agarra a vítima, drena seu sangue e a transforma em vampiro. No conto, a criatura do templo profanado transformou Listam em um.",
+   "campos": {
+    "Categoria": "Mortos-vivos",
+    "Ataques": "Garras e mordida, que adormece a vítima",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Cordilheira de Keiss",
+   "tipo": "regiao",
+   "aliases": [
+    "Keiss"
+   ],
+   "resumo": "Cordilheira de ventos fortes e paredões de pedra, citada como termo de comparação.",
+   "campos": {
+    "Terreno": "Paredões de pedra",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    34
+   ]
+  },
+  {
+   "nome": "Fortim abandonado de Listam",
+   "tipo": "local",
+   "aliases": [
+    "Fortim"
+   ],
+   "resumo": "Fortim antigo nas montanhas, perto de uma aldeia, usado por Listam como refúgio.",
+   "campos": {
+    "Onde fica": "Montanhas, perto de uma aldeia",
+    "Função": "Refúgio de Listam",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    33,
+    35
+   ]
+  },
+  {
+   "nome": "Templo profanado",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Antigo templo tomado por uma criatura infernal que o transformou em covil de cadáveres e sangue.",
+   "campos": {
+    "Perigos": "Vampiro, cadáveres",
+    "Nota": "Não tem nome nem localização no texto",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    33,
+    34
+   ]
+  },
+  {
+   "nome": "Canção dos sapos",
+   "tipo": "obra",
+   "aliases": [],
+   "resumo": "Conto de Renato de Holanda Cavalcanti narrado por Jesse, jovem que sonhava ser maga em Tanus e engana sapos-demônios, ficando rica como dona de loja de aventureiros.",
+   "campos": {
+    "Autor": "Renato de Holanda Cavalcanti",
+    "Onde se passa": "Cidade de Tanus, reino de Portis",
+    "Sinopse": "A narradora, camponesa que vai a Tanus para virar maga, trabalha numa taverna e aprende com um arcano apenas uma magia de sono. Atraída por um sapo falante a um pântano, vê que é uma armadilha de sapos-demônios. Usa a magia para adormecê-los e mata-os, e vende um deles por 40 peças de ouro. Com o lucro abre a loja que dirige como Jesse Sapinho.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Jesse Sapinho",
+   "tipo": "personagem",
+   "aliases": [
+    "Jesse"
+   ],
+   "resumo": "Narradora, ex-camponesa de 17 anos que virou comerciante de equipamentos para aventureiros em Tanus. Adotou o nome Jesse Sapinho depois do episódio com os sapos.",
+   "campos": {
+    "Profissão": "Comerciante, antes taberneira",
+    "Onde está": "Empório em Tanus",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Empório da Jesse Sapinho",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Loja em Tanus de equipamentos, artefatos e bugigangas para aventureiros, fundada com o dinheiro dos sapos-demônios.",
+   "campos": {
+    "Onde fica": "Tanus",
+    "Função": "Loja de equipamentos para aventureiros",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "Tanus",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade do reino de Portis com tavernas frequentadas por mercenários, um pântano nos limites e a loja de Jesse Sapinho.",
+   "campos": {
+    "Reino": "Portis",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    36,
+    37
+   ]
+  },
+  {
+   "nome": "Sapo-demônio",
+   "tipo": "criatura",
+   "aliases": [
+    "Sapos-demônios"
+   ],
+   "resumo": "Espécie rara de sapos venenosos e falantes, que atraem vítimas, em especial moças, e se alimentam de sangue de virgens. O sangue vale 40 peças de ouro por exemplar, por servir a certos rituais.",
+   "campos": {
+    "Categoria": "Anfíbios demoníacos",
+    "Habitat": "Pântano nos limites de Tanus",
+    "Comportamento": "Atraem vítimas com mentiras e as envenenam pelo beijo",
+    "Pontos fracos": "Dormem sob a magia de sono",
+    "Tesouro": "Um exemplar vale 40 peças de ouro",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    37
+   ]
+  },
+  {
+   "nome": "O Príncipe do Gelo",
+   "tipo": "obra",
+   "aliases": [],
+   "resumo": "Conto de Alexandre Romero Inforzato, aparentemente trecho de uma aventura maior, em que cinco heróis, projetados na alma de uma elfa profetisa adormecida, enfrentam o demônio de gelo Ruwac'Ra.",
+   "campos": {
+    "Autor": "Alexandre Romero Inforzato",
+    "Onde se passa": "Paisagem montanhosa nevada dentro da alma de uma elfa adormecida",
+    "Sinopse": "O Rei dos pequeninos projetou Wallace, Thalad, Ludwig, Hasfor e Hudson para dentro da alma da donzela. Eles chegam a um lago congelado com um obelisco de gelo. Ao detonar a barragem, despertam o demônio Ruwac'Ra, que mata Ludwig, empala Hasfor e é derrotado com uma flecha de fogo de Thalad. O trecho não tem começo nem desfecho.",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    38,
+    44
+   ]
+  },
+  {
+   "nome": "Wallace",
+   "tipo": "personagem",
+   "aliases": [
+    "Sir Wallace"
+   ],
+   "resumo": "Cavaleiro-mago do grupo, que lança esferas flamejantes e usa uma escama de dragão azul para amplificar um raio elétrico.",
+   "campos": {
+    "Profissão": "Cavaleiro-mago",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    38,
+    44
+   ]
+  },
+  {
+   "nome": "Thalad",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Elfo arqueiro do grupo, portador do arco dourado com gema vermelha, capaz de incendiar flechas.",
+   "campos": {
+    "Raça": "Elfo",
+    "Profissão": "Arqueiro",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    38,
+    44
+   ]
+  },
+  {
+   "nome": "Ludwig",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Guerreiro cínico do grupo, que usa escudo e montante. Morre transformado em estátua de gelo por Ruwac'Ra.",
+   "campos": {
+    "Profissão": "Guerreiro",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    38,
+    43
+   ]
+  },
+  {
+   "nome": "Hasfor",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Mago do grupo, conhecedor de possessões, que usa invisibilidade e esferas flamejantes. Morre empalado por estalagmites de gelo.",
+   "campos": {
+    "Profissão": "Mago",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    38,
+    43
+   ]
+  },
+  {
+   "nome": "Hudson",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Bardo do grupo, portador do alaúde mágico, cuja magia sai fora de controle e drena sua energia vital.",
+   "campos": {
+    "Profissão": "Bardo",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    38,
+    42
+   ]
+  },
+  {
+   "nome": "Ruwac'Ra",
+   "tipo": "personagem",
+   "aliases": [
+    "Ruwac´Ra"
+   ],
+   "resumo": "Demônio de gelo com seis ou sete metros, asas membranosas, cornos retorcidos e escamas cristalinas, que habita a alma da elfa. Lança estacas de gelo, congela e gera estalagmites, e é morto por flechas de fogo.",
+   "campos": {
+    "Perigos": "Rajada de gelo, congelamento, estalagmites",
+    "Pontos fracos": "Fogo",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    40,
+    44
+   ]
+  },
+  {
+   "nome": "Rei dos pequeninos",
+   "tipo": "personagem",
+   "aliases": [
+    "Rei-mago",
+    "Rei dos pequeninos"
+   ],
+   "resumo": "Rei-mago pequenino que, segundo Wallace, projetou o grupo para dentro da alma da donzela élfica. Só é citado.",
+   "campos": {
+    "Raça": "Pequenino",
+    "Cargo": "Rei",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    38,
+    39
+   ]
+  },
+  {
+   "nome": "Arco dourado de Thalad",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Arco dourado com gema vermelha que incendeia flechas e, sem Karma, drena o sangue do arqueiro.",
+   "campos": {
+    "Tipo": "Arco mágico",
+    "Poderes": "Flechas incendiárias",
+    "Quem possui": "Thalad",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    41,
+    44
+   ]
+  },
+  {
+   "nome": "Alaúde mágico de Hudson",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Alaúde com runas que ativam magias ao dedilhar, mas que drena a energia vital do usuário se faltar Karma.",
+   "campos": {
+    "Tipo": "Instrumento mágico",
+    "Poderes": "Ilusões e magias ao tocar",
+    "Quem possui": "Hudson",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    40,
+    42
+   ]
+  },
+  {
+   "nome": "Escama de dragão azul",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Escama fosforescente de dragão azul que controla eletricidade, usada por Wallace como prancha e para amplificar um raio elétrico.",
+   "campos": {
+    "Tipo": "Escama de dragão",
+    "Poderes": "Amplifica magias elétricas",
+    "Quem possui": "Hudson, depois Wallace",
+    "Fonte": "conto"
+   },
+   "paginas": [
+    42,
+    43
+   ]
+  },
+  {
+   "nome": "Pequenino",
+   "tipo": "raca",
+   "aliases": [
+    "Pequeninos"
+   ],
+   "resumo": "Raça de que faz parte o Rei-mago.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    38
+   ]
+  },
+  {
+   "nome": "Elfo",
+   "tipo": "raca",
+   "aliases": [
+    "Elfos"
+   ],
+   "resumo": "Raça de arqueiros e magos.",
+   "campos": {
+    "Fonte": "conto"
+   },
+   "paginas": [
+    38
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Listam",
+   "para": "O Amaldiçoado Servo de Cruine",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Cruine",
+   "para": "O Amaldiçoado Servo de Cruine",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Fortim abandonado de Listam",
+   "para": "O Amaldiçoado Servo de Cruine",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Templo profanado",
+   "para": "O Amaldiçoado Servo de Cruine",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "O Amaldiçoado Servo de Cruine",
+   "para": "Fortim abandonado de Listam",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Listam",
+   "para": "Cruine",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Cruine",
+   "para": "Vampiro",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Listam",
+   "para": "Vampiro",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Listam",
+   "para": "Fortim abandonado de Listam",
+   "tipo": "habita"
+  },
+  {
+   "de": "Listam",
+   "para": "Templo profanado",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Vampiro",
+   "para": "Templo profanado",
+   "tipo": "habita"
+  },
+  {
+   "de": "Fortim abandonado de Listam",
+   "para": "Cordilheira de Keiss",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Jesse Sapinho",
+   "para": "Canção dos sapos",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Tanus",
+   "para": "Canção dos sapos",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Sapo-demônio",
+   "para": "Canção dos sapos",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Empório da Jesse Sapinho",
+   "para": "Canção dos sapos",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Canção dos sapos",
+   "para": "Tanus",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Canção dos sapos",
+   "para": "Portis",
+   "tipo": "se_passa_em"
+  },
+  {
+   "de": "Tanus",
+   "para": "Portis",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Empório da Jesse Sapinho",
+   "para": "Tanus",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Jesse Sapinho",
+   "para": "Empório da Jesse Sapinho",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Sapo-demônio",
+   "para": "Tanus",
+   "tipo": "habita"
+  },
+  {
+   "de": "Jesse Sapinho",
+   "para": "Sapo-demônio",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Wallace",
+   "para": "O Príncipe do Gelo",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Thalad",
+   "para": "O Príncipe do Gelo",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ludwig",
+   "para": "O Príncipe do Gelo",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Hasfor",
+   "para": "O Príncipe do Gelo",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Hudson",
+   "para": "O Príncipe do Gelo",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Ruwac'Ra",
+   "para": "O Príncipe do Gelo",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Rei dos pequeninos",
+   "para": "O Príncipe do Gelo",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Arco dourado de Thalad",
+   "para": "O Príncipe do Gelo",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Alaúde mágico de Hudson",
+   "para": "O Príncipe do Gelo",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Escama de dragão azul",
+   "para": "O Príncipe do Gelo",
+   "tipo": "aparece_em"
+  },
+  {
+   "de": "Thalad",
+   "para": "Elfo",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Rei dos pequeninos",
+   "para": "Pequenino",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Arco dourado de Thalad",
+   "para": "Thalad",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Alaúde mágico de Hudson",
+   "para": "Hudson",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Escama de dragão azul",
+   "para": "Wallace",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Wallace",
+   "para": "Ruwac'Ra",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Thalad",
+   "para": "Ruwac'Ra",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Ludwig",
+   "para": "Ruwac'Ra",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Hasfor",
+   "para": "Ruwac'Ra",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Hudson",
+   "para": "Ruwac'Ra",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Wallace",
+   "para": "Thalad",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Wallace",
+   "para": "Rei dos pequeninos",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

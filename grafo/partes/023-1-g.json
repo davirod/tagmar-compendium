@@ -1,0 +1,215 @@
+{
+ "livro": "023",
+ "paginas": [
+  64,
+  76
+ ],
+ "entidades": [
+  {
+   "nome": "Conti",
+   "tipo": "cidade",
+   "aliases": [],
+   "resumo": "Cidade cuja fundação marca o desaparecimento de Sagae.",
+   "campos": {},
+   "paginas": [
+    69
+   ]
+  },
+  {
+   "nome": "Saravos",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Território conquistado pela Aliança de moldas, elfos, anões e pequeninos na guerra contra Korumba.",
+   "campos": {},
+   "paginas": [
+    69
+   ]
+  },
+  {
+   "nome": "Planalto de Hongor",
+   "tipo": "regiao",
+   "aliases": [],
+   "resumo": "Local da batalha em que a tempestade divina destruiu o exército dos Rurbom.",
+   "campos": {},
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Larcor",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Terra onde o clã anão Rurbom tomou o poder.",
+   "campos": {},
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Clã Rurbom",
+   "tipo": "organizacao",
+   "aliases": [
+    "Rurbom"
+   ],
+   "resumo": "Clã anão que tomou o poder em Larcor com magia maligna e foi derrotado pela tempestade divina.",
+   "campos": {},
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Grullen",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Anão do Clã Vurbom, portador da Hongor-Tun, morto na batalha da Coalizão Magna contra os Demônios.",
+   "campos": {
+    "Raça": "anão"
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Clã Vurbom",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Clã anão ao qual só pertence quem pode empunhar a Hongor-Tun, junto com o Clã Turbom.",
+   "campos": {},
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Clã Turbom",
+   "tipo": "organizacao",
+   "aliases": [
+    "Turbom"
+   ],
+   "resumo": "Clã anão ao qual pertence Olber.",
+   "campos": {},
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Olber",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder do clã Turbom que enterrou Grullen com a maça.",
+   "campos": {
+    "Raça": "anão"
+   },
+   "paginas": [
+    64
+   ]
+  },
+  {
+   "nome": "Liris",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa das águas, que dá nome ao rio Liris e foi invocada por Jersero.",
+   "campos": {
+    "Domínios": [
+     "água"
+    ]
+   },
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Eredra",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino em cujo interior houve a seca; teve uma de suas últimas fortificações sitiada por Verrogar.",
+   "campos": {},
+   "paginas": [
+    66,
+    67
+   ]
+  },
+  {
+   "nome": "Âmiem",
+   "tipo": "regiao",
+   "aliases": [
+    "floresta de Âmiem"
+   ],
+   "resumo": "Floresta de elfos, alvo da política expansionista de Verrogar.",
+   "campos": {},
+   "paginas": [
+    70
+   ]
+  },
+  {
+   "nome": "Enida",
+   "tipo": "criatura",
+   "aliases": [
+    "Enidas"
+   ],
+   "resumo": "Seres místicos e pacíficos de Âmiem, de corpos entrelaçados, que cedem sua madeira voluntariamente.",
+   "campos": {},
+   "paginas": [
+    70
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "a Seita"
+   ],
+   "resumo": "Poder demoníaco que promoveu a guerra contra Tagmar.",
+   "campos": {},
+   "paginas": [
+    65
+   ]
+  },
+  {
+   "nome": "Lena",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Deusa cujas sacerdotisas, as irmãs dançarinas, peregrinaram pela Cordilheira da Navalha.",
+   "campos": {},
+   "paginas": [
+    66
+   ]
+  },
+  {
+   "nome": "Maira Nil",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cujas bênçãos permitiram criar a armadura Asas de Fênix.",
+   "campos": {},
+   "paginas": [
+    75
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Clã Rurbom",
+   "para": "Larcor",
+   "tipo": "governa"
+  },
+  {
+   "de": "Grullen",
+   "para": "Hongor-Tun, A Maça das Tempestades",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Grullen",
+   "para": "Clã Vurbom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Olber",
+   "para": "Clã Turbom",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Enida",
+   "para": "Âmiem",
+   "tipo": "habita"
+  }
+ ]
+}

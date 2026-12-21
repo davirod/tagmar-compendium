@@ -1,0 +1,921 @@
+{
+ "livro": "038",
+ "paginas": [
+  153,
+  157
+ ],
+ "entidades": [
+  {
+   "nome": "Oásis de Nadal",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Última parada antes da Muralha dos Deuses e única fonte de água para quem faz esse trajeto, na porção mais ao norte do deserto. Tem cerca de 1 km², vegetação de grande porte e cinco pequenos lagos; ao sul há grandes rochas e a ruína de um assentamento que não prosperou.",
+   "campos": {
+    "Onde fica": "Deserto do Norte, a 55 dias de Kamaris",
+    "Função": "Parada antes da Muralha dos Deuses"
+   },
+   "paginas": [
+    152,
+    153
+   ]
+  },
+  {
+   "nome": "Oásis de Rabdal",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Conhecido como a flor do deserto, é um dos mais belos oásis, protegido por uma formação rochosa; a nascente some sob a terra e a água só se obtém em três poços. Nele cresce a rosa branca do norte, cobiçada por colecionadores, cujas raízes servem de antídoto contra o veneno do escorpião violeta.",
+   "campos": {
+    "Onde fica": "Deserto do Norte, a 35 dias de Kamaris",
+    "Perigos": "Escorpião violeta"
+   },
+   "paginas": [
+    153
+   ]
+  },
+  {
+   "nome": "Oásis de Acharim",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Antigo oásis importante na rota comercial entre Kamaris e Mirtos. As guerras contra o Império Aktar e o uso predatório destruíram boa parte da vegetação e secaram poços; mesmo com a proteção da tribo Riadjar, a destruição continua.",
+   "campos": {
+    "Onde fica": "Deserto do Norte, a 15 dias de Kamaris e 27 de Mirtos"
+   },
+   "paginas": [
+    153
+   ]
+  },
+  {
+   "nome": "Península de Tessaldar",
+   "tipo": "regiao",
+   "aliases": [
+    "Tessaldar"
+   ],
+   "resumo": "Região perigosa governada pelos Tessaldarianos, de montanhas e floresta densa e exuberante, contrastando com o deserto ao norte. As tribos Ahmad e Riadjar têm contato frequente e laços de comércio com seu povo.",
+   "campos": {
+    "Terreno": "Montanhas e floresta densa",
+    "Habitantes": "Tessaldarianos"
+   },
+   "paginas": [
+    153,
+    166
+   ]
+  },
+  {
+   "nome": "Tessaldarianos",
+   "tipo": "raca",
+   "aliases": [
+    "Tessaldariano",
+    "Tessaldariana"
+   ],
+   "resumo": "Raça mística espiritualmente ligada à natureza, que governa a Península de Tessaldar. Seus soldados eram capazes de se transformar em feras e derrotaram tropas dos Reis Feiticeiros. Fazem comércio com bestiais e tribos do deserto.",
+   "campos": {
+    "Onde vive": "Península de Tessaldar",
+    "Temperamento": "Místicos ligados à natureza"
+   },
+   "paginas": [
+    153,
+    165,
+    166
+   ]
+  },
+  {
+   "nome": "Oásis de Otasa",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Parada obrigatória de todo viajante que queira alcançar a fortaleza de Elbist ou evitá-la. Mantém a vegetação central, mas em volta há casas de pedra e barro, armazéns e estalagens, em luta contra o vento que tenta engoli-las.",
+   "campos": {
+    "Onde fica": "Deserto do Sul, a 6 dias do Forte Elbist"
+   },
+   "paginas": [
+    153,
+    154
+   ]
+  },
+  {
+   "nome": "Oásis de Quria",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Oásis belo e agradável por estar próximo dos Gêiseres, com águas mornas que revigoram viajantes. Tem guarnição de cavaleiros e administradores imperiais que inspecionam quem fica ou busca água, por isso é evitado por fugitivos do Império.",
+   "campos": {
+    "Onde fica": "Deserto do Sul, a 20 dias de Sarnal",
+    "Perigos": "Guarnição imperial"
+   },
+   "paginas": [
+    154
+   ]
+  },
+  {
+   "nome": "Oásis de Kartim",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Grande oásis entre Katna e Elbist onde caravanas se encontram e partem para rotas do Deserto do Sul. O trabalho dos semi-nômades da tribo Dajabi o expandiu com irrigação subterrânea, árvores frutíferas e jardins, e criam belos e fortes camelos; paga ao Império Aktar pela 'proteção e uso' da terra.",
+   "campos": {
+    "Onde fica": "9 dias de Katna",
+    "Função": "Ponto de encontro de caravanas"
+   },
+   "paginas": [
+    154
+   ]
+  },
+  {
+   "nome": "Oásis de Ormai",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Único oásis conhecido no Planalto Vermelho e parada obrigatória para quem entra nele: 3 lagos pequenos e 4 poços, de água potável com forte gosto de ferrugem e às vezes quase vermelha. A 10 metros a leste há ruínas cobertas por areia vermelha, com portas muito maiores que as humanas, sinal de um antigo povo.",
+   "campos": {
+    "Onde fica": "Planalto Vermelho, a 42 dias de Katna e 7 do Mar Morto",
+    "Perigos": "Ruínas de antigo povo"
+   },
+   "paginas": [
+    154
+   ]
+  },
+  {
+   "nome": "Tribo Ahmad",
+   "tipo": "povo",
+   "aliases": [
+    "Ahmad",
+    "tribo de Ahmad",
+    "tribo Ahmar"
+   ],
+   "resumo": "Tribo Digi que ficou no Deserto do Norte, liderada por Gersal Anverkeel, que fixou assentamento e busca conquistar Hisar e Tepes com técnicas de guerrilha aprendidas com os rebeldes. É aliada da tribo Riadjar e comercia com Tessaldar. Sofre perseguição do Império.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Deserto do Norte",
+    "Líder": "Gersal Anverkeel",
+    "Famílias": [
+     "Anverkeel",
+     "Arbeef"
+    ]
+   },
+   "paginas": [
+    154,
+    155
+   ]
+  },
+  {
+   "nome": "Tribo Amanã",
+   "tipo": "povo",
+   "aliases": [
+    "Amaná",
+    "tribo Amaná"
+   ],
+   "resumo": "Tribo do sul de famílias que disputam o poder; os últimos seis Xamar buscaram aumentar sua influência e fizeram tratados comerciais com cidades birsas, mas perdem prestígio pelas perdas de caravanas. Grande parte vive de pequenos saques a caravanas imperiais.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Deserto do Sul",
+    "Líder": "Aturf Bichmer",
+    "Famílias": [
+     "Bichmer",
+     "Karham",
+     "Kanteb"
+    ]
+   },
+   "paginas": [
+    155
+   ]
+  },
+  {
+   "nome": "Tribo Bachara",
+   "tipo": "povo",
+   "aliases": [
+    "Bachara"
+   ],
+   "resumo": "Tribo do sul mais adaptada à vida comercial: todas as famílias transportam e fabricam tecidos simples para cidades do Império e dictíneas. Deixou de ser guerreira e é defendida por mercenários dictíneos; tem alianças proveitosas com os birsos.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Deserto do Sul",
+    "Líder": "Halbib Fauvaz",
+    "Famílias": [
+     "Fauvaz",
+     "Durriesel"
+    ]
+   },
+   "paginas": [
+    141,
+    156
+   ]
+  },
+  {
+   "nome": "Tribo Dajabi",
+   "tipo": "povo",
+   "aliases": [
+    "Dajabi"
+   ],
+   "resumo": "Tribo semi-nômade do sul, guerreira, com domínio da vasta região ao sul perto de Katna. Cria camelos em Kartim. Mantém tensão armada com os soldados de Katna, que cobram proteção das caravanas. A tribo de Burlan-Daar.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Região ao sul, perto de Katna",
+    "Líder": "Farvazim Hursaim",
+    "Famílias": [
+     "Hursaim",
+     "Aamil",
+     "Labirb",
+     "Farheem"
+    ]
+   },
+   "paginas": [
+    154,
+    156,
+    157
+   ]
+  },
+  {
+   "nome": "Tribo Hassanim",
+   "tipo": "povo",
+   "aliases": [
+    "Hassanim"
+   ],
+   "resumo": "Cavaleiros corajosos que vagam nas fronteiras do Planalto Vermelho, atacam vilas e outras tribos e se refugiam em terras inexploradas; muitos acreditam que tenham acordo com povos não humanos da região. Vestem túnicas avermelhadas e degolam vítimas para manchar a terra de sangue.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Fronteiras do Planalto Vermelho",
+    "Líder": "Hamid Girlad",
+    "Famílias": [
+     "Girlad",
+     "Humzir"
+    ]
+   },
+   "paginas": [
+    157
+   ]
+  },
+  {
+   "nome": "Tribo Hinraj",
+   "tipo": "povo",
+   "aliases": [
+    "Hinraj"
+   ],
+   "resumo": "Comerciantes com as maiores rotas das regiões centrais do Império Aktar, ricos mas sem grande poder militar ou político; alguns membros compraram residências e títulos de nobreza em cidades imperiais. O comércio local paga valores exorbitantes por produtos 'em segurança' nas rotas Hinraj.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Regiões centrais do Império Aktar",
+    "Líder": "Humam Arkeel",
+    "Famílias": [
+     "Arkeel",
+     "Azizmir",
+     "Basmirar"
+    ]
+   },
+   "paginas": [
+    157,
+    158
+   ]
+  },
+  {
+   "nome": "Tribo Lataib",
+   "tipo": "povo",
+   "aliases": [
+    "Lataib"
+   ],
+   "resumo": "Tribo que mais mantém hábitos nômades, que transporta mercadorias apenas para subsistir e vive de semear a palavra de Tauram. São vistos como pregadores e poupados em confrontos e saques.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Deserto do Sul",
+    "Líder": "El-ernir Farjied",
+    "Famílias": [
+     "Farjied",
+     "Hafeem"
+    ],
+    "Religião": "Tauram"
+   },
+   "paginas": [
+    158
+   ]
+  },
+  {
+   "nome": "Tribo Najaram",
+   "tipo": "povo",
+   "aliases": [
+    "Najaram"
+   ],
+   "resumo": "Tribo criadora de cavalos de corrida, para a qual as corridas são meio de vida e poder: venceu sete das últimas dez Grandes Corridas dos Desertos. Famílias abandonaram o comércio pela criação de cavalos; outras tribos as acusam de ladrões de cavalos.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Deserto do Sul",
+    "Líder": "Raasid Jarna",
+    "Famílias": [
+     "Jarna",
+     "Hassanaar",
+     "Marjeend"
+    ]
+   },
+   "paginas": [
+    158,
+    159
+   ]
+  },
+  {
+   "nome": "Tribo Rancham",
+   "tipo": "povo",
+   "aliases": [
+    "Rancham"
+   ],
+   "resumo": "Tribo que há décadas se alia ao Império Aktar, vendendo serviços como mercenários, transportando provisões e assassinando rebeldes de cidades dominadas. É vista como traidora pelas tribos Ahmad e Riadjar.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Deserto do Sul",
+    "Líder": "Saáram Abdulmuied",
+    "Famílias": [
+     "Abdulmuied",
+     "Abulbacar"
+    ]
+   },
+   "paginas": [
+    159
+   ]
+  },
+  {
+   "nome": "Tribo Riadjar",
+   "tipo": "povo",
+   "aliases": [
+    "Riadjar"
+   ],
+   "resumo": "Tribo Digi do Deserto do Norte, próxima da extinção pela guerra com o Império; sobreviventes fugiram para cidades dictíneas ou para a tribo Ahmad. As duas maiores famílias iniciaram a guerra sagrada contra o mal e atacam povoamentos civis do Império, massacrando populações. Protege o oásis de Acharim e é aliada de Ahmad.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Deserto do Norte",
+    "Líder": "Al-Jahed Bichmir",
+    "Famílias": [
+     "Bichmir",
+     "Elidrajah"
+    ]
+   },
+   "paginas": [
+    160
+   ]
+  },
+  {
+   "nome": "Tribo Tiharai",
+   "tipo": "povo",
+   "aliases": [
+    "Tiharai"
+   ],
+   "resumo": "Tribo do sul de menor expressão, de simples comerciantes de rotas alternativas e pequenos bandos de saqueadores que agem em áreas de outros bandos fazendo-se passar por eles, o que estigmatiza toda a tribo como farsante. Corre risco de esfacelamento.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Deserto do Sul",
+    "Líder": "Narjee Ahmmad",
+    "Famílias": [
+     "Ahmmad",
+     "Hachaim",
+     "Sadduim"
+    ]
+   },
+   "paginas": [
+    160,
+    161
+   ]
+  },
+  {
+   "nome": "Tribo Iambul",
+   "tipo": "povo",
+   "aliases": [
+    "Iambul"
+   ],
+   "resumo": "Tribo que foi uma das mais poderosas; muitas famílias tornaram-se semi-nômades criando camelos e ovelhas. Dona exclusiva das rotas mais ao sul, tem poder econômico crescente nas aldeias próximas às cidades imperiais.",
+   "campos": {
+    "Raça": "Humanos",
+    "Onde vive": "Região sul da cidade imperial de Eridu",
+    "Líder": "Obanir Ichalarat",
+    "Famílias": [
+     "Ichalarat",
+     "Chabbar"
+    ]
+   },
+   "paginas": [
+    161
+   ]
+  },
+  {
+   "nome": "Gersal Anverkeel",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder da tribo Ahmad. Capturado criança pelo Império, serviu como escravo no palácio de Hisar até fugir aos 21 anos, aprendendo defesas e técnicas imperiais. Fixou um assentamento, quebrando a tradição nômade, e busca aliados para conquistar Hisar, ao custo do descontentamento dos patriarcas.",
+   "campos": {
+    "Raça": "Humano do deserto",
+    "Cargo": "Líder da tribo Ahmad (família Anverkeel)",
+    "Onde está": "Deserto do Norte",
+    "Objetivos": "Conquistar Hisar"
+   },
+   "paginas": [
+    154,
+    155
+   ]
+  },
+  {
+   "nome": "Afir Arbeef",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Antes do retorno de Gersal, o líder da tribo Ahmad era Afir Arbeef, grande guerreiro que morreu na disputa com Gersal. O texto chama também de Afir o novo líder da família Arbeef, que busca criar discórdia entre as famílias atacando os novos hábitos de Gersal.",
+   "campos": {
+    "Cargo": "Líder da família Arbeef",
+    "Nota": "O texto chama de Afir tanto o antigo líder morto quanto o novo líder da família; registrado como um verbete só."
+   },
+   "paginas": [
+    155
+   ]
+  },
+  {
+   "nome": "Aturf Bichmer",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Quarto líder consecutivo da tribo Amanã pela família Bichmer, que luta para manter o poder diante das perdas de caravanas para saqueadores.",
+   "campos": {
+    "Cargo": "Xamar da tribo Amanã (família Bichmer)"
+   },
+   "paginas": [
+    155
+   ]
+  },
+  {
+   "nome": "Duham Karham",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Principal opositor da liderança na tribo Amanã; de família enfraquecida pelos fracassos, é culto e de personalidade forte, apoiado por poucos patriarcas, e espera o momento de buscar a liderança.",
+   "campos": {
+    "Cargo": "Líder da família Karham"
+   },
+   "paginas": [
+    155
+   ]
+  },
+  {
+   "nome": "Anizam Kanteb",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Astuto concorrente à liderança da tribo Amanã, tido como esperto para negócios e tranquilo.",
+   "campos": {
+    "Cargo": "Líder da família Kanteb",
+    "Segredo": "Passa informações sobre rotas e mercadorias valiosas aos saqueadores para minar a confiança na família Bichmer."
+   },
+   "paginas": [
+    155
+   ]
+  },
+  {
+   "nome": "Halbib Fauvaz",
+   "tipo": "personagem",
+   "aliases": [
+    "Halbib Fawwaz"
+   ],
+   "resumo": "Líder da tribo Bachara, de 45 anos, bolachudo e bem-humorado; sua família é há cinco gerações capaz no comércio de tecidos.",
+   "campos": {
+    "Cargo": "Líder da tribo Bachara (família Fauvaz)",
+    "Nota": "O livro escreve Fawwaz na epígrafe (p. 141) e Fauvaz na seção de personagens (p. 156)."
+   },
+   "paginas": [
+    141,
+    156
+   ]
+  },
+  {
+   "nome": "Emir Durriesel",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Patriarca da família Durriesel, rival de Halbib na tribo Bachara; deseja a liderança, mesmo ao custo dos acordos comerciais.",
+   "campos": {
+    "Cargo": "Patriarca da família Durriesel"
+   },
+   "paginas": [
+    156
+   ]
+  },
+  {
+   "nome": "Farvazim Hursaim",
+   "tipo": "personagem",
+   "aliases": [
+    "Farvazim Hursain"
+   ],
+   "resumo": "Líder da tribo Dajabi: político e grande guerreiro, com alianças que reúnem centenas de homens em poucos dias e que causa confusão entre administradores de Katna. A lenda diz que escuta uma garrafa vazia com um demônio aprisionado que lhe conta o futuro.",
+   "campos": {
+    "Cargo": "Líder da tribo Dajabi (família Hursaim)"
+   },
+   "paginas": [
+    156
+   ]
+  },
+  {
+   "nome": "Daaha Aamil",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder de uma das famílias mais belicosas da tribo Dajabi, de 35 anos, de longos bigodes, cicatrizes no pescoço e queimadura no lado esquerdo do rosto. Vive de saquear aldeias, vilas e caravanas e ataca cada vez mais as caravanas imperiais.",
+   "campos": {
+    "Cargo": "Líder da família Aamil"
+   },
+   "paginas": [
+    156
+   ]
+  },
+  {
+   "nome": "Aalok Labirb",
+   "tipo": "personagem",
+   "aliases": [
+    "Chacal do Sul"
+   ],
+   "resumo": "Chefe de família Dajabi apelidado de Chacal do Sul: ataca caravanas já saqueadas, prende sobreviventes e os vende como escravos nas cidades imperiais.",
+   "campos": {
+    "Cargo": "Líder da família Labirb"
+   },
+   "paginas": [
+    156
+   ]
+  },
+  {
+   "nome": "Jinad Farheem",
+   "tipo": "personagem",
+   "aliases": [
+    "O carniceiro do Planalto de Vuldam"
+   ],
+   "resumo": "Chefe de família Dajabi, o carniceiro do Planalto de Vuldam por destruir uma pequena vila imperial que se instalava na região; hábil estrategista e espadachim que combate à frente de seus soldados.",
+   "campos": {
+    "Cargo": "Líder da família Farheem"
+   },
+   "paginas": [
+    157
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Oásis de Nadal",
+   "para": "Deserto do Norte",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Oásis de Nadal",
+   "para": "Muralha dos Deuses",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Oásis de Rabdal",
+   "para": "Deserto do Norte",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Oásis de Acharim",
+   "para": "Deserto do Norte",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Oásis de Acharim",
+   "para": "Kamaris",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Oásis de Acharim",
+   "para": "Mirtos",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tribo Riadjar",
+   "para": "Oásis de Acharim",
+   "tipo": "patrono_de"
+  },
+  {
+   "de": "Tessaldarianos",
+   "para": "Península de Tessaldar",
+   "tipo": "governa"
+  },
+  {
+   "de": "Tessaldarianos",
+   "para": "Península de Tessaldar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tribo Ahmad",
+   "para": "Tessaldarianos",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Tribo Riadjar",
+   "para": "Tessaldarianos",
+   "tipo": "comercia_com"
+  },
+  {
+   "de": "Oásis de Otasa",
+   "para": "Deserto do Sul",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Oásis de Otasa",
+   "para": "Forte Elbist",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Oásis de Quria",
+   "para": "Deserto do Sul",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Oásis de Quria",
+   "para": "Sarnal",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Oásis de Kartim",
+   "para": "Deserto do Sul",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Oásis de Kartim",
+   "para": "Katna",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Oásis de Kartim",
+   "para": "Forte Elbist",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tribo Dajabi",
+   "para": "Oásis de Kartim",
+   "tipo": "habita"
+  },
+  {
+   "de": "Oásis de Kartim",
+   "para": "Império Aktar",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Oásis de Ormai",
+   "para": "Planalto Vermelho",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Oásis de Ormai",
+   "para": "Mar Morto",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Oásis de Ormai",
+   "para": "Katna",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Tribo Ahmad",
+   "para": "Povos do Deserto",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tribo Amanã",
+   "para": "Povos do Deserto",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tribo Bachara",
+   "para": "Povos do Deserto",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tribo Dajabi",
+   "para": "Povos do Deserto",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tribo Hassanim",
+   "para": "Povos do Deserto",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tribo Hinraj",
+   "para": "Povos do Deserto",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tribo Lataib",
+   "para": "Povos do Deserto",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tribo Najaram",
+   "para": "Povos do Deserto",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tribo Rancham",
+   "para": "Povos do Deserto",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tribo Riadjar",
+   "para": "Povos do Deserto",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tribo Tiharai",
+   "para": "Povos do Deserto",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tribo Iambul",
+   "para": "Povos do Deserto",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Tribo Ahmad",
+   "para": "Deserto do Norte",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tribo Riadjar",
+   "para": "Deserto do Norte",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tribo Amanã",
+   "para": "Deserto do Sul",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tribo Bachara",
+   "para": "Deserto do Sul",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tribo Dajabi",
+   "para": "Katna",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Tribo Hassanim",
+   "para": "Planalto Vermelho",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tribo Lataib",
+   "para": "Deserto do Sul",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tribo Najaram",
+   "para": "Deserto do Sul",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tribo Rancham",
+   "para": "Deserto do Sul",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tribo Tiharai",
+   "para": "Deserto do Sul",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tribo Hinraj",
+   "para": "Império Aktar",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tribo Iambul",
+   "para": "Deserto do Sul",
+   "tipo": "habita"
+  },
+  {
+   "de": "Tribo Ahmad",
+   "para": "Tribo Riadjar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Tribo Ahmad",
+   "para": "Hisar",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Tribo Ahmad",
+   "para": "Tepes",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Tribo Riadjar",
+   "para": "Império Aktar",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Tribo Rancham",
+   "para": "Império Aktar",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Tribo Rancham",
+   "para": "Tribo Ahmad",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Tribo Rancham",
+   "para": "Tribo Riadjar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Tribo Lataib",
+   "para": "Tauram",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Tribo Bachara",
+   "para": "Birso",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Tribo Najaram",
+   "para": "Corrida dos Desertos",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Gersal Anverkeel",
+   "para": "Tribo Ahmad",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Gersal Anverkeel",
+   "para": "Hisar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Afir Arbeef",
+   "para": "Gersal Anverkeel",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Afir Arbeef",
+   "para": "Tribo Ahmad",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Aturf Bichmer",
+   "para": "Tribo Amanã",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Duham Karham",
+   "para": "Tribo Amanã",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Duham Karham",
+   "para": "Aturf Bichmer",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Anizam Kanteb",
+   "para": "Tribo Amanã",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Anizam Kanteb",
+   "para": "Aturf Bichmer",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Halbib Fauvaz",
+   "para": "Tribo Bachara",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Emir Durriesel",
+   "para": "Tribo Bachara",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Emir Durriesel",
+   "para": "Halbib Fauvaz",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Farvazim Hursaim",
+   "para": "Tribo Dajabi",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Farvazim Hursaim",
+   "para": "Katna",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Daaha Aamil",
+   "para": "Tribo Dajabi",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Daaha Aamil",
+   "para": "Império Aktar",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Aalok Labirb",
+   "para": "Tribo Dajabi",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Jinad Farheem",
+   "para": "Tribo Dajabi",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Burlan-Daar",
+   "para": "Tribo Dajabi",
+   "tipo": "membro_de"
+  }
+ ]
+}

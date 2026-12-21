@@ -1,0 +1,327 @@
+{
+ "livro": "038",
+ "paginas": [
+  194,
+  197
+ ],
+ "entidades": [
+  {
+   "nome": "Palátinus",
+   "tipo": "organizacao",
+   "aliases": [
+    "Palátinus",
+    "paladinos",
+    "Companhia dos Palátinus",
+    "Sociedade da Companhia Real"
+   ],
+   "resumo": "Guerreiros que juraram defender todos os povos contra a tirania dos Reis Feiticeiros Arcondi e seus servos, os 'paladinos'. Têm poderes mentais que manipulam o mana, sem usar karma nem magia ou objetos mágicos. Nascidos como Companhia dos Palátinus no império híctio, foram ilegalizados em 345 d.C., ficaram clandestinos mais de 200 anos e voltaram a lutar contra os arcondi em 710 d.C., libertando os bestiais e aliando-se aos tessaldarianos Silzastrels. São uma das sociedades secretas mais ricas do mundo.",
+   "campos": {
+    "Sede": "Hatusa, secreta, na Baía de Tessaldar, com muitos esconderijos (tabernas e estalagens)",
+    "Líder": "Os Doze Pares, que ocupam as cadeiras da grande tábula de pedra",
+    "Objetivo": "Defender os povos livres dos Reis Feiticeiros Arcondi",
+    "Hierarquia": [
+     "Palátinus",
+     "Argentuns (conhecem esconderijos com tesouros)",
+     "Auruns (Doze Pares)"
+    ],
+    "Doutrina": "Controle da mente; recusa da magia e de objetos mágicos",
+    "Requisitos de ingresso": "Aceitação, anos de estudo de corpo e mente, juramento de fidelidade; textos secretos só para membros",
+    "Benefícios e restrições em jogo": "Poderes mentais em 4 níveis, mais limitados em quantidade de uso e que não evoluem como o karma"
+   },
+   "paginas": [
+    194,
+    195,
+    197
+   ]
+  },
+  {
+   "nome": "Doze Pares",
+   "tipo": "organizacao",
+   "aliases": [
+    "Auruns"
+   ],
+   "resumo": "Conselho que governa os Palátinus, formado por Palátinus que chegaram ao título de Aurun, exemplos de virtude, poderosos guerreiros e líderes; cada qual ocupa uma das doze cadeiras da tábula de pedra em Hatusa. Inapiz é o Terceiro dos Doze Pares.",
+   "campos": {
+    "Sede": "Hatusa",
+    "Líder": "Os doze Auruns"
+   },
+   "paginas": [
+    194,
+    197
+   ]
+  },
+  {
+   "nome": "Hatusa",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Sede dos Palátinus onde fica a grande tábula de pedra dos Doze Pares.",
+   "campos": {
+    "Onde fica": "Secreta, na região da Baía de Tessaldar",
+    "Função": "Sede dos Palátinus"
+   },
+   "paginas": [
+    197,
+    195
+   ]
+  },
+  {
+   "nome": "Inapiz",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Terceiro dos Doze Pares, autor da frase de alerta de que o mal se apresenta de muitas formas e nunca desaparece.",
+   "campos": {
+    "Cargo": "Terceiro dos Doze Pares",
+    "Profissão": "Palátinus"
+   },
+   "paginas": [
+    194
+   ]
+  },
+  {
+   "nome": "Morgar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Último mago do Círculo Hermético Arcondi, o mais poderoso e perigoso dos servos dos Reis Feiticeiros; morto numa batalha por um bestial moribundo e um Palátinus.",
+   "campos": {
+    "Profissão": "Mago",
+    "Cargo": "Servo dos Reis Feiticeiros Arcondi"
+   },
+   "paginas": [
+    194
+   ]
+  },
+  {
+   "nome": "Unfira Chandi",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Comandante híctio que em 164 d.C. propôs a sociedade de soldados nobres que seria a Companhia dos Palátinus.",
+   "campos": {
+    "Cargo": "Comandante",
+    "Quando": "164 d.C."
+   },
+   "paginas": [
+    195
+   ]
+  },
+  {
+   "nome": "Nanbaddari III",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Rei do império híctio, manipulável e incapaz, enganado pela nobreza que inventou uma conspiração da Sociedade da Companhia Real, levando à sua ilegalização em 345 d.C.",
+   "campos": {
+    "Cargo": "Rei híctio"
+   },
+   "paginas": [
+    196
+   ]
+  },
+  {
+   "nome": "Perseguição aos Palátinus",
+   "tipo": "evento",
+   "aliases": [
+    "Caça às bruxas dos Palátinus"
+   ],
+   "resumo": "Em 345 d.C. a Sociedade foi considerada ilegal e lançada na clandestinidade; seus membros e associados foram perseguidos, mortos ou presos com bens confiscados, e a caça foi usada para atacar inimigos políticos. Durou mais de 200 anos de clandestinidade.",
+   "campos": {
+    "Quando": "345 d.C.",
+    "Onde": "Império híctio",
+    "Consequências": "Palátinus tornam-se sociedade secreta e quase lenda"
+   },
+   "paginas": [
+    196
+   ]
+  },
+  {
+   "nome": "Guerra contra os Arcondi",
+   "tipo": "evento",
+   "aliases": [
+    "reaparecimento dos Reis Feiticeiros Arcondi"
+   ],
+   "resumo": "Com o ressurgimento dos Reis Feiticeiros Arcondi em 710 d.C., os Palátinus se aliaram a tessaldarianos Silzastrels e libertaram os bestiais; em guerra declarada e guerrilha, destruíram os últimos redutos arcondi em 795 d.C.",
+   "campos": {
+    "Quando": "710 d.C. a 795 d.C.",
+    "Onde": "Baía de Tessaldar e região"
+   },
+   "paginas": [
+    196,
+    197
+   ]
+  },
+  {
+   "nome": "Tessaldarianos Silzastrels",
+   "tipo": "povo",
+   "aliases": [
+    "Silzastrels"
+   ],
+   "resumo": "Tessaldarianos com quem os Palátinus firmaram tratado na Baía de Tessaldar.",
+   "campos": {
+    "Raça": "Tessaldarianos",
+    "Onde vive": "Baía de Tessaldar"
+   },
+   "paginas": [
+    196
+   ]
+  },
+  {
+   "nome": "Poderes Mentais dos Palátinus",
+   "tipo": "regra",
+   "aliases": [],
+   "resumo": "Poderes dos Palátinus: manipulam o mana pela mente, sem karma, em quatro níveis: (1) controle dos aspectos sutis, com Alterar Percepção, Ilusão e Acesso à Mente; (2) controle da matéria, com telecinese sobre terra, água, ar e fogo; (3) controle de energia, criando chamas, luz e raios; (4) controle da existência, convertendo matéria em energia e alterando o corpo, até desacelerar o envelhecimento.",
+   "campos": {
+    "Como funciona": "Poder mental que manipula o mana, não karma; mais limitado em quantidade de uso e não evolui como o karma",
+    "Valores": "Quatro níveis de poder"
+   },
+   "paginas": [
+    194,
+    195
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Palátinus",
+   "para": "Doze Pares",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Doze Pares",
+   "para": "Palátinus",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Doze Pares",
+   "para": "Hatusa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Hatusa",
+   "tipo": "sede_em"
+  },
+  {
+   "de": "Hatusa",
+   "para": "Baía de Tessaldar",
+   "tipo": "fica_em"
+  },
+  {
+   "de": "Inapiz",
+   "para": "Doze Pares",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Morgar",
+   "para": "Círculo Hermético Arcondi",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Morgar",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Reis Feiticeiros Arcondi",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Círculo Hermético Arcondi",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Bestial",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Tessaldarianos",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Tessaldarianos Silzastrels",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Tessaldarianos Silzastrels",
+   "para": "Tessaldarianos",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Império Híctio",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Unfira Chandi",
+   "para": "Palátinus",
+   "tipo": "criou"
+  },
+  {
+   "de": "Nanbaddari III",
+   "para": "Império Híctio",
+   "tipo": "governa"
+  },
+  {
+   "de": "Nanbaddari III",
+   "para": "Perseguição aos Palátinus",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Perseguição aos Palátinus",
+   "para": "Palátinus",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Perseguição aos Palátinus",
+   "para": "Império Híctio",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Guerra contra os Arcondi",
+   "para": "Baía de Tessaldar",
+   "tipo": "ocorreu_em"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Guerra contra os Arcondi",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Bestial",
+   "para": "Guerra contra os Arcondi",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Reis Feiticeiros Arcondi",
+   "para": "Guerra contra os Arcondi",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Poderes Mentais dos Palátinus",
+   "tipo": "usa"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Império Aktar",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Dictíneo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Birso",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Palátinus",
+   "para": "Crinsom",
+   "tipo": "inimigo_de"
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+  "livro": "077",
+  "paginas": [88, 93],
+  "entidades": [
+    {
+      "nome": "Aquisição de Habilidades",
+      "tipo": "regra",
+      "aliases": ["Criação 2ª Parte", "Comprando as Habilidades"],
+      "resumo": "Segunda parte da criação de personagem: cada profissão recebe Pontos de Aquisição para «comprar» Habilidades, com custos variáveis por Habilidade. Quem usa as fichas prontas do Livro dos Arquétipos pula esta parte. O livro recomenda a ficha automatizada em Excel (que calcula tudo) em vez da ficha manual.",
+      "campos": {
+        "Como funciona": "1) Veja os Pontos de Aquisição da profissão. 2) Consulte as tabelas de Habilidades por grupo e gaste pontos conforme o Custo de cada uma (custo maior que 1 exige gastar 2 ou mais pontos por nível). 3) Ao comprar pela primeira vez, anote nível 1 na ficha. 4) Habilidades restritas exigem professor. 5) Calcule o Total na Habilidade de cada uma. Marcas da tabela: sem uso sem nível, restrita, com área de atuação (…), penalidade por armadura, por elmo ou por carga.",
+        "Nota": "A tabela de custos e ajustes por Habilidade saiu embaralhada na conversão do PDF (colunas de Custo e Ajuste fora de ordem). Ver Pontos de Aquisição."
+      },
+      "paginas": [88, 89]
+    },
+    {
+      "nome": "Pontos de Aquisição",
+      "tipo": "regra",
+      "aliases": ["Pontos de Aquisição de Habilidades"],
+      "resumo": "Pontos que cada profissão ganha por Estágio para «comprar» Habilidades de qualquer grupo. Pontos não gastos podem ser acumulados para o próximo Estágio. A quantidade ganha por Estágio deve ser anotada na seção Habilidades da ficha.",
+      "campos": {
+        "Valores": [
+          "Bardo: 16 pontos; nenhum grupo penalizado; Habilidade Aperfeiçoada: Arte.",
+          "Guerreiro: 14 pontos; grupo penalizado: Influência; aperfeiçoada: Aplicar Esforço.",
+          "Ladino: 22 pontos; nenhum grupo penalizado; aperfeiçoada: Ações Furtivas.",
+          "Mago: 12 pontos; grupo penalizado: Manobra; aperfeiçoada: Misticismo.",
+          "Rastreador: 14 pontos; grupo penalizado: Profissional; aperfeiçoada: Seguir Trilhas.",
+          "Sacerdote: 12 pontos; grupo penalizado: Subterfúgio; aperfeiçoada: Religião."
+        ],
+        "Custos por Habilidade (ordem do livro)": "Profissional: Agricultura, Carpintaria, Engenharia, Náutica, Operação de Cerco, Trabalho em Metal, Trabalhos Manuais. Manobra: Acrobacias, Aplicar Esforço, Corrida, Escalar Superfícies, Malabarismo, Montar Animais, Natação (custos aparentes 1, 1, 2, 1, 1, 2, 2). Conhecimento: Escrita, Língua, Medicina, Misticismo, Religião, Sabedoria, Venefício. Subterfúgio: Ações Furtivas, Códigos, Destravar Fechaduras, Enganação, Escapar, Furtar Objetos, Jogatina, Manusear Armadilhas. Influência: Arte, Empatia, Etiqueta, Extrair Informação, Liderança, Negociação, Persuasão. Geral: Lidar com Animais, Navegação, Seguir Trilhas, Sensitividade, Sobrevivência, Usar os Sentidos. Custos 1 ou 2 por nível; o limite de 7 pontos de Especialização do Ladino usa só custos 1 e 2.",
+        "Nota": "A tabela de Custo e Ajuste (Atributo) por Habilidade está com as colunas trocadas na extração do PDF (por exemplo, atributos incoerentes com as descrições das Habilidades); os custos listados são prováveis e o Atributo base correto de cada Habilidade é o dado na descrição individual dela. Os pontos por profissão e os grupos penalizados são claros."
+      },
+      "paginas": [89, 90]
+    },
+    {
+      "nome": "Grupo Penalizado",
+      "tipo": "regra",
+      "aliases": ["Grupos Penalizados"],
+      "resumo": "Cada profissão (exceto Bardo e Ladino) é menos proficiente em um grupo de Habilidades: comprar Habilidades desse grupo custa 1 ponto a mais por nível. Exemplo do livro: Etiqueta custa 1 para todos, mas 2 por nível para o Guerreiro, penalizado em Influência.",
+      "campos": {
+        "Valores": "Guerreiro: Influência. Mago: Manobra. Rastreador: Profissional. Sacerdote: Subterfúgio. Bardo e Ladino: nenhum."
+      },
+      "paginas": [90]
+    },
+    {
+      "nome": "Habilidade Aperfeiçoada",
+      "tipo": "regra",
+      "aliases": ["Habilidades Aperfeiçoadas das Profissões"],
+      "resumo": "Habilidade em que a profissão recebe 1 nível gratuito, sem gastar pontos, e cujos testes são feitos com um Nível de Dificuldade a menos. Se a Habilidade tiver área de atuação ou ramo de conhecimento, o jogador escolhe uma só para receber o benefício. Não conta no limite de quantidade de Habilidades.",
+      "campos": {
+        "Valores": "Bardo: Arte. Guerreiro: Aplicar Esforço. Ladino: Ações Furtivas. Mago: Misticismo. Rastreador: Seguir Trilhas. Sacerdote: Religião."
+      },
+      "paginas": [93]
+    },
+    {
+      "nome": "Habilidades Restritas",
+      "tipo": "regra",
+      "aliases": ["Habilidade Restrita"],
+      "resumo": "Habilidades que não se aprendem sozinho: antes de comprar o primeiro nível o personagem precisa conseguir um professor, de preferência por interpretação (dinheiro ou favores). O Mestre deve lembrar que nem toda vila tem um envenenador ou médico. Outro personagem de jogador pode virar o mestre, se o jogador quiser.",
+      "campos": {
+        "Itens": "Códigos, Destravar Fechaduras, Engenharia, Escrita, Extrair Informação, Medicina, Misticismo, Náutica, Operação de Cerco, Trabalho em Metal e Venefício."
+      },
+      "paginas": [90]
+    },
+    {
+      "nome": "Aumentando o Nível de uma Habilidade",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Comprar de novo uma Habilidade que o personagem já tem sobe seu nível em 1 (Negociação 1 vira 2). Pode-se comprar a mesma Habilidade mais de uma vez por Estágio, desde que o nível nunca passe do Estágio do personagem.",
+      "campos": {},
+      "paginas": [90]
+    },
+    {
+      "nome": "Acumulando Pontos de Aquisição",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Pontos de Aquisição não gastos não se perdem: ficam anotados na ficha e podem ser usados na próxima passagem de Estágio, por exemplo para juntar pontos e comprar uma Habilidade muito cara.",
+      "campos": {},
+      "paginas": [90]
+    },
+    {
+      "nome": "Nível Máximo de uma Habilidade",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Nenhuma Habilidade pode ter nível maior que o Estágio do personagem, mesmo que sobrem Pontos de Aquisição. O Total na Habilidade pode passar disso por ajustes de característica.",
+      "campos": {},
+      "paginas": [91]
+    },
+    {
+      "nome": "Limite de Quantidade de Habilidades",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "O número de Habilidades diferentes na ficha não pode passar dos Pontos de Aquisição que a profissão ganha por Estágio somados à quantidade de Estágios pares do personagem. A Habilidade Aperfeiçoada não entra na conta.",
+      "campos": {
+        "Como funciona": "Máximo = Pontos de Aquisição da profissão + número de Estágios pares do personagem. Exemplo: o Guerreiro Aldrabar, Estágio 10, tem no máximo 19 Habilidades (14 da profissão + 5 dos Estágios 2, 4, 6, 8 e 10)."
+      },
+      "paginas": [91]
+    },
+    {
+      "nome": "Total nas Habilidades Adquiridas",
+      "tipo": "regra",
+      "aliases": ["Total na Habilidade com nível"],
+      "resumo": "O Total é a capacidade real do personagem na Habilidade: soma do treinamento (nível) com o talento, que é o ajuste do Atributo associado. Anota-se na coluna Total da ficha.",
+      "campos": {
+        "Como funciona": "Total = nível na Habilidade + ajuste do Atributo ligado a ela. Exemplo: Ladino com Agilidade 3 e nível 1 em Escapar (Agilidade) tem Total 4."
+      },
+      "paginas": [91]
+    },
+    {
+      "nome": "Total nas Habilidades Sem Nível",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Habilidades sem nível, que podem ser usadas sem nível, têm Total igual ao Atributo associado menos 7. Habilidades marcadas como não utilizáveis sem nível ficam em branco. Se o Atributo for negativo, o teste é feito na coluna -7.",
+      "campos": {
+        "Como funciona": "Total = -7 + ajuste do Atributo associado. Exemplo: Ladino com Agilidade 3 sem nível em Escapar tem Total -3 (a conta do livro usa 4 como valor do atributo, -7+4). Se o Atributo for negativo, o teste é na coluna -7.",
+        "Nota": "O exemplo do livro diz «Agilidade 3» e depois soma -7+4 (resultado -3); o número do atributo no exemplo parece inconsistente, mas a regra (-7 mais o ajuste) é clara."
+      },
+      "paginas": [91]
+    },
+    {
+      "nome": "Habilidades Especializadas dos Ladinos",
+      "tipo": "regra",
+      "aliases": ["Especialização do Ladino", "Habilidades Especializadas dos Ladrões, Assassinos e Piratas"],
+      "resumo": "Ao ser aceito por uma Guilda, o Ladino ganha mestres para qualquer Habilidade e pode se Especializar em algumas dela: testes nessas Habilidades têm um Nível de Dificuldade a menos (exceto Absurdo e Impossível). A escolha é definitiva e depende da Guilda. A Especialização não gasta pontos; é um bônus de ingresso.",
+      "campos": {
+        "Como funciona": "O Ladino pode se Especializar em Habilidades cujos custos somem até 7 pontos, de duas formas: três Habilidades de custo 2 e uma de custo 1, ou duas de custo 2 e três de custo 1. As Habilidades devem ser compradas normalmente com Pontos de Aquisição; a Especialização é diferente da Habilidade Aperfeiçoada. Marca-se na ficha com um símbolo próprio.",
+        "Guilda dos Ladrões": "Ações Furtivas, Destravar Fechaduras, Enganação, Escalar Superfícies, Escapar, Furtar Objetos, Jogatina e Manusear Armadilhas.",
+        "Guilda dos Assassinos": "Ações Furtivas, Corrida, Enganação, Escalar Superfícies, Escapar, Manusear Armadilhas e Venefício.",
+        "Guilda dos Piratas": "Acrobacias, Escalar Superfícies, Escapar, Jogatina, Malabarismo, Natação, Náutica, Navegação e Negociação."
+      },
+      "paginas": [93]
+    },
+    {
+      "nome": "Guilda dos Ladrões",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Guilda que aceita Ladinos, dá-lhes mestres para qualquer Habilidade e permite que se Especializem em oito Habilidades de furtividade e roubo.",
+      "campos": {"Habilidades Especializadas permitidas": "Ações Furtivas, Destravar Fechaduras, Enganação, Escalar Superfícies, Escapar, Furtar Objetos, Jogatina e Manusear Armadilhas."},
+      "paginas": [93]
+    },
+    {
+      "nome": "Guilda dos Assassinos",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Guilda que aceita Ladinos, dá-lhes mestres para qualquer Habilidade e permite que se Especializem em sete Habilidades, incluindo Venefício.",
+      "campos": {"Habilidades Especializadas permitidas": "Ações Furtivas, Corrida, Enganação, Escalar Superfícies, Escapar, Manusear Armadilhas e Venefício."},
+      "paginas": [93]
+    },
+    {
+      "nome": "Guilda dos Piratas",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Guilda que aceita Ladinos, dá-lhes mestres para qualquer Habilidade e permite que se Especializem em nove Habilidades de mar e movimento.",
+      "campos": {"Habilidades Especializadas permitidas": "Acrobacias, Escalar Superfícies, Escapar, Jogatina, Malabarismo, Natação, Náutica, Navegação e Negociação."},
+      "paginas": [93]
+    },
+    {
+      "nome": "Combate",
+      "tipo": "regra",
+      "aliases": ["Regras para Combate", "Capítulo IV — Combate"],
+      "resumo": "Sistema de resolução de lutas de Tagmar. Quando personagens entram em conflito começa um combate, dividido em rodadas de 15 segundos, que se repetem até a vitória (um lado todo fora de combate) ou a desistência (fuga ou rendição). Cobre atributos de combate (EF, EH, Defesa, Absorção), iniciativa, ataque pela Tabela de Resolução, dano, Crítico e Falha, movimentação e Técnicas de Combate.",
+      "campos": {
+        "Como funciona": "Declaradas as intenções, segue-se a Sequência de Combate a cada rodada. Situações não previstas ficam a critério do Mestre («a decisão do Mestre é lei»). Regras de criaturas (hálitos encantados, ataques especiais, Críticos para criaturas grandes ou imateriais, Técnicas Especiais, magia, moral) ficam no Livro de Criaturas.",
+        "Valores": "Rodada = 15 segundos."
+      },
+      "paginas": [95, 96]
+    },
+    {
+      "nome": "Energia Física",
+      "tipo": "regra",
+      "aliases": ["EF"],
+      "resumo": "Quantidade máxima de punição física que uma criatura resiste (cortes, contusões, queimaduras, quedas, veneno). Varia com raça, Força, Físico e equipamentos de defesa. Abaixo de 0 o personagem está fora de combate; abaixo de -15, morre. A ficha traz também a EF sem contar a Absorção.",
+      "campos": {
+        "Como funciona": "Danos sofridos na EF são descontados do valor da ficha; o dano só chega à EF depois que a EH acaba (exceto nos casos em que a EH não vale). O campo EF da ficha já inclui a Absorção; «EF sem Absorção» é a EF só do corpo e é o teto para magias de cura como Curas Físicas.",
+        "Valores": "Maior que 0: ferido, em condições normais. 0 a -5: fora de combate, consciente. -6 a -10: fora de combate e inconsciente. -11 a -15: inconsciente e gravemente ferido (sem Medicina Média, morre em uma hora). Menor que -15: morto. «Fora de combate»: caído, sem usar Habilidades que dependam de Força, Físico ou Agilidade (nem combater ou usar magias), apenas se arrasta lentamente."
+      },
+      "paginas": [95, 100, 106]
+    },
+    {
+      "nome": "Energia Heroica",
+      "tipo": "regra",
+      "aliases": ["EH"],
+      "resumo": "Energia presente só em poucos indivíduos: capacidade de desafiar o perigo, escapar de golpes mortais e usar conhecimento e experiência para evitar golpes fatais. Normalmente todo dano é descontado primeiro da EH, só depois da EF. Começa baixa, mais alta nos de grande ímpeto para lutas, e cresce com os Estágios. Indivíduos normais não têm EH, só EF.",
+      "campos": {
+        "Como funciona": "Se um golpe leva a EH a zero ou menos, o excedente é descartado; o próximo ataque passa a descontar da EF. A EH representa desgaste físico e emocional (sorte, competência, astúcia, instinto, tática, perda de confiança, cansaço): perder EH não significa ferimento profundo. Danos de 25% a 75% na EH são golpes na armadura ou que passam perto; 100% na EH encosta no adversário de raspão (necessário para envenenar por arranhão), sem dano na EF. Vale também para esqueletos e zumbis.",
+        "Casos em que a EH não pode ser usada": [
+          "Queda: dano direto na EF (considerado Crítico, sem Absorção); Acrobacias reduz o dano.",
+          "Crítico: todo o dano atinge a EF, ignorando Absorção.",
+          "Surpresa Completa: dano na EF normal (com Absorção); a EH não serve no primeiro ataque.",
+          "Personagem indefeso (inconsciente, atordoado, amarrado): ataque conta como Crítico, dano direto na EF, sem EH nem Absorção."
+        ]
+      },
+      "paginas": [95, 100, 105, 106, 110]
+    },
+    {
+      "nome": "Defesa",
+      "tipo": "regra",
+      "aliases": ["Defesa Leve", "Defesa Média", "Defesa Pesada"],
+      "resumo": "Reduz a Coluna de Ataque dos oponentes. Há três tipos conforme a armadura (ou proteção natural da criatura): Leve (sem armadura ou armadura de couro), Média (cota de malha) e Pesada (couraça metálica). Na ficha é anotada como L, M ou P seguida de um número, que é o quanto reduz a Coluna de Ataque.",
+      "campos": {
+        "Valores": "L = Defesa Leve; M = Defesa Média; P = Defesa Pesada. Há dois valores na ficha: Defesa Ativa e Defesa Passiva."
+      },
+      "paginas": [96]
+    },
+    {
+      "nome": "Defesa Ativa",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Defesa usada normalmente em combate, quando o personagem sabe que está sendo atacado e pode se defender. É a que vale quando o Mestre pergunta «Qual a sua defesa?» sem especificar.",
+      "campos": {},
+      "paginas": [96]
+    },
+    {
+      "nome": "Defesa Passiva",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Defesa usada quando o personagem é atacado de surpresa ou não pode se defender (inconsciente, amarrado, pendurado em um penhasco). É bem menos eficaz: não conta o ajuste de Agilidade nem bônus de escudo.",
+      "campos": {},
+      "paginas": [96]
+    },
+    {
+      "nome": "Absorção",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Benefício da armadura: cada armadura tem sua Absorção, que funciona como energia usada no lugar da EF quando a EH está esgotada. Quando se esgota, a armadura está avariada e já não protege dos impactos até ser reparada. Por isso o campo EF da ficha já a inclui.",
+      "campos": {
+        "Como funciona": "Ao final de cada combate o Mestre analisa as avarias de armaduras, elmos e escudos e avisa quais reparos precisam (testes de Carpintaria, Trabalhos Manuais e/ou Trabalho em Metal conforme o material). Absorção esgotada significa corpo surrado e armadura cheia de brechas: os próximos golpes tiram EF. Crítico e queda ignoram a Absorção (sem avariá-la). Curas Físicas curam EF só até a «EF sem Absorção»."
+      },
+      "paginas": [96, 106]
+    },
+    {
+      "nome": "Rodada",
+      "tipo": "regra",
+      "aliases": ["Rodada de combate"],
+      "resumo": "Unidade de tempo do combate: 15 segundos. Normalmente cada um faz um ataque por rodada; interpreta-se que durante os 15 segundos o personagem golpeia e se defende várias vezes, e só um golpe é eficaz e conta como o ataque. Com arcos e armas arremessáveis inclui recarregar, mirar e esperar o momento certo.",
+      "campos": {
+        "Valores": "1 rodada = 15 segundos. Algumas Técnicas de Combate permitem mais de um ataque por rodada."
+      },
+      "paginas": [95, 106]
+    },
+    {
+      "nome": "Sequência de Combate",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Ordem de ações em cada rodada: determina-se a iniciativa, quem tem a mais alta age primeiro (move, ataca e/ou usa Técnicas), consulta a Defesa do alvo e a tabela da arma, rola o dado e lê o resultado; depois age o de iniciativa imediatamente menor, até todos agirem, quando a rodada termina.",
+      "campos": {
+        "Como funciona": "1) Determinar a iniciativa de cada um. 2) O mais alto se move e/ou ataca e/ou usa Técnicas de Combate. 3) Se ataca, recebe a Defesa do alvo. 4) Consulta a tabela da arma para a Coluna de Resolução. 5) Rola o dado e cruza coluna e linha para ver Falha, erro, dano ou Crítico. 6) O de iniciativa imediatamente mais baixa repete 2 a 5. 7) Quando o último termina, a rodada acaba e outra começa, se restarem participantes. 8) Repete-se até o fim do combate.",
+        "Exemplo": "Guerreiro contra um cão da raça Alão (Est 2, EF 10, EH 14, Defesa L2, Mordida): o Guerreiro vence a iniciativa (8 contra 5), ataca com a espada na coluna 4, tira 18 e causa 100% de dano (18), zerando a EH do cão (o excedente é descartado). O cão ataca o Guerreiro (Defesa L5) na coluna 0 (5-5), tira 16 e causa 75% (8) de dano na EH, que vai de 20 a 12. Na rodada seguinte o Guerreiro tira 11 (25% = 6) e, sem EH, o cão perde EF e fica com 4. O cão rola 9 na coluna 0, branco, e erra. Para criaturas sempre se usa a mecânica das armas secundárias, subtraindo a Defesa das colunas L, M ou P."
+      },
+      "paginas": [96, 97, 103]
+    },
+    {
+      "nome": "Iniciativa",
+      "tipo": "regra",
+      "aliases": [],
+      "resumo": "Indica quem pensou mais rápido ou agiu com mais velocidade e, por isso, age primeiro na rodada. Cada jogador e cada PDM rola 1D10; os maiores resultados agem primeiro.",
+      "campos": {
+        "Como funciona": "Rola-se 1D10 por combatente; empates são desempatados por novos dados entre os empatados (exemplo: 10 age primeiro, 1 por último, três com 7 desempatam entre si). O Mestre pode rolar uma iniciativa única para todos os PDM do mesmo lado, mas deve rolar separado sempre que puder; pode também somar Agilidade, Intelecto e/ou Percepção ao d10 (aconselhado só em combates muito pequenos). Quem tem a vez pode segurar a ação para agir depois.",
+        "Segurando a Ação": "Só quem ganhou a iniciativa pode segurar a ação para atacar após o oponente. Segurar quando perdeu a iniciativa significa não fazer nada na rodada, mas ganha automaticamente a iniciativa da próxima. Se dois oponentes seguram ao mesmo tempo há impasse e ninguém ataca. Segurar a ação não impede de se defender."
+      },
+      "paginas": [97, 109]
+    },
+    {
+      "nome": "Coluna de Resolução",
+      "tipo": "regra",
+      "aliases": ["Coluna de Ataque"],
+      "resumo": "Coluna da Tabela de Resolução de Ações na qual se rola o ataque. Para achá-la, pergunta-se a Defesa do oponente e consulta-se a tabela da arma na ficha. Nas armas principais cruza-se a linha com o valor da Defesa e a coluna com o tipo (L, M ou P); nas secundárias subtrai-se o valor da Defesa do número que está na linha da arma, na coluna do tipo de Defesa.",
+      "campos": {
+        "Como funciona": "Armas principais: sem cálculo; por exemplo, machado de batalha contra Defesa L1 dá coluna 3 (cruzamento da linha 1 com a coluna L). Armas secundárias: por exemplo, arco simples contra M1: valor 4 na coluna M menos 1 resulta na coluna 3. Criaturas sempre usam a mecânica das secundárias."
+      },
+      "paginas": [98]
+    }
+  ],
+  "relacoes": [
+    {"de": "Aquisição de Habilidades", "para": "Habilidades", "tipo": "parte_de"},
+    {"de": "Pontos de Aquisição", "para": "Aquisição de Habilidades", "tipo": "parte_de"},
+    {"de": "Grupo Penalizado", "para": "Aquisição de Habilidades", "tipo": "parte_de"},
+    {"de": "Habilidade Aperfeiçoada", "para": "Aquisição de Habilidades", "tipo": "parte_de"},
+    {"de": "Habilidades Restritas", "para": "Aquisição de Habilidades", "tipo": "parte_de"},
+    {"de": "Aumentando o Nível de uma Habilidade", "para": "Aquisição de Habilidades", "tipo": "parte_de"},
+    {"de": "Acumulando Pontos de Aquisição", "para": "Pontos de Aquisição", "tipo": "parte_de"},
+    {"de": "Nível Máximo de uma Habilidade", "para": "Estágio", "tipo": "relacionado_a"},
+    {"de": "Limite de Quantidade de Habilidades", "para": "Pontos de Aquisição", "tipo": "relacionado_a"},
+    {"de": "Total nas Habilidades Adquiridas", "para": "Total na Habilidade", "tipo": "tipo_de"},
+    {"de": "Total nas Habilidades Sem Nível", "para": "Total na Habilidade", "tipo": "tipo_de"},
+    {"de": "Habilidades Especializadas dos Ladinos", "para": "Habilidade Aperfeiçoada", "tipo": "relacionado_a"},
+    {"de": "Ladino", "para": "Habilidades Especializadas dos Ladinos", "tipo": "usa"},
+    {"de": "Ladino", "para": "Guilda dos Ladrões", "tipo": "membro_de"},
+    {"de": "Ladino", "para": "Guilda dos Assassinos", "tipo": "membro_de"},
+    {"de": "Ladino", "para": "Guilda dos Piratas", "tipo": "membro_de"},
+    {"de": "Bardo", "para": "Pontos de Aquisição", "tipo": "usa"},
+    {"de": "Guerreiro", "para": "Pontos de Aquisição", "tipo": "usa"},
+    {"de": "Mago", "para": "Pontos de Aquisição", "tipo": "usa"},
+    {"de": "Rastreador", "para": "Pontos de Aquisição", "tipo": "usa"},
+    {"de": "Sacerdote", "para": "Pontos de Aquisição", "tipo": "usa"},
+    {"de": "Bardo", "para": "Arte", "tipo": "usa"},
+    {"de": "Guerreiro", "para": "Aplicar Esforço", "tipo": "usa"},
+    {"de": "Ladino", "para": "Ações Furtivas", "tipo": "usa"},
+    {"de": "Mago", "para": "Misticismo", "tipo": "usa"},
+    {"de": "Energia Física", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Energia Heroica", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Defesa", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Defesa Ativa", "para": "Defesa", "tipo": "tipo_de"},
+    {"de": "Defesa Passiva", "para": "Defesa", "tipo": "tipo_de"},
+    {"de": "Absorção", "para": "Defesa", "tipo": "relacionado_a"},
+    {"de": "Absorção", "para": "Energia Física", "tipo": "relacionado_a"},
+    {"de": "Energia Heroica", "para": "Energia Física", "tipo": "relacionado_a"},
+    {"de": "Rodada", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Sequência de Combate", "para": "Combate", "tipo": "parte_de"},
+    {"de": "Iniciativa", "para": "Sequência de Combate", "tipo": "parte_de"},
+    {"de": "Coluna de Resolução", "para": "Sequência de Combate", "tipo": "parte_de"},
+    {"de": "Coluna de Resolução", "para": "Tabela de Resolução de Ações", "tipo": "relacionado_a"},
+    {"de": "Coluna de Resolução", "para": "Defesa", "tipo": "relacionado_a"}
+  ]
+}

@@ -1,0 +1,803 @@
+{
+ "livro": "071",
+ "paginas": [
+  116,
+  132
+ ],
+ "entidades": [
+  {
+   "nome": "Dragão",
+   "tipo": "criatura",
+   "aliases": [
+    "Dragões"
+   ],
+   "resumo": "Criatura citada como tutor do místico que usa Draconificar: as escamas do evocador têm a cor das do seu tutor dragão e o nível mais alto lhe dá chifres como os do 'seu mestre'.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    121,
+    122
+   ]
+  },
+  {
+   "nome": "Draconiano",
+   "tipo": "criatura",
+   "aliases": [
+    "Draconianos"
+   ],
+   "resumo": "Criatura reptiliana a quem o místico se assemelha ao usar a magia Draconificar.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "nome": "Animal Sombrio",
+   "tipo": "criatura",
+   "aliases": [
+    "animais sombrios",
+    "animal sombrio"
+   ],
+   "resumo": "Categoria de animais com a qual o místico pode criar um elo pela magia Elo Sombrio, aceitando o evocador como Alpha ao falhar na resistência, ou o vendo como rival se resistir.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    125
+   ]
+  },
+  {
+   "nome": "Cetros e Cajados",
+   "tipo": "item",
+   "aliases": [
+    "Cetro",
+    "Cajado",
+    "cetros e cajados mágicos"
+   ],
+   "resumo": "Objetos feitos sob medida para portar gemas, as Matrizes de Poder, que guardam magias encantadas; um cetro carrega uma ou duas magias e só um cajado carrega três. Suas regras de uso são as dos cetros e cajados mágicos descritos em outro capítulo.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    126
+   ]
+  },
+  {
+   "nome": "Desestabilização Mística",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Campo de vibrações vocais que, durante uma rodada, só ajuda ou só prejudica as magias evocadas por todos no raio: altera a força de ataque ou o nível das magias, ou o custo de karma em 50%. No nível 9 escolhe-se quem é afetado.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Instantânea",
+    "Alcance": "Variável",
+    "Duração": "1 rodada",
+    "Níveis": [
+     "1: raio 10 m, altera a força de ataque das magias em 3",
+     "3: raio 10 m, altera o nível das magias em 2",
+     "5: raio 20 m, 2 níveis",
+     "7: raio 20 m, custo de karma 50% maior ou menor",
+     "9: idem, só nas pessoas escolhidas"
+    ]
+   },
+   "paginas": [
+    116
+   ]
+  },
+  {
+   "nome": "Desintegração",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Destrói a coesão da matéria, reduzindo objetos ou criaturas a uma nuvem tênue. Muito eficiente contra objetos; seres com aura resistem (RM) e só caem se toda a aura for ameaçada. Os níveis definem material, dimensões, número de alvos e alcance; os alvos precisam estar à vista do mago.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "1 rodada",
+    "Alcance": "Variável",
+    "Duração": "Instantânea",
+    "Níveis": [
+     "1: minerais até 10 cm de lado; 5 m",
+     "2: 50 cm; 10 m",
+     "4: minerais 1 m, vegetais 10 cm; 2 alvos; 20 m",
+     "6: minerais 2 m, vegetais 50 cm; 3 alvos; 30 m; permite 'desenhar' (habilidade Arte)",
+     "8: minerais 3 m, vegetais 1 m, animais 20 cm; 4 alvos; 40 m",
+     "10: minerais 4 m, vegetais 2 m, animais 60 cm; 5 alvos; 50 m"
+    ]
+   },
+   "paginas": [
+    116,
+    117
+   ]
+  },
+  {
+   "nome": "Despistamento",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Cria uma trilha falsa a partir do ponto de evocação, em ambientes naturais ou terra, que o perseguidor segue até perceber o engano. Não funciona se houver contato visual. Dificulta a detecção da trilha falsa e, a partir do nível 6, o rastreio da verdadeira, além de reduzir a dificuldade de Manusear Armadilhas.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "1 rodada",
+    "Alcance": "Toque",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: 1 hora; +1 nível de dificuldade para ver que é falsa",
+     "2: +2 níveis",
+     "4: 3 horas; +3",
+     "6: 6 horas; +1 para rastrear a verdadeira; -1 em Manusear Armadilha",
+     "8: 12 horas; +4; +2 rastreio; -2",
+     "10: 24 horas; +5; +3 rastreio; -3"
+    ]
+   },
+   "paginas": [
+    117,
+    118
+   ]
+  },
+  {
+   "nome": "Destreza Animal",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Imbui a agilidade animal, permitindo um segundo ataque corpo a corpo logo após o primeiro na mesma rodada, mais fraco (reduz colunas e níveis). Evocada sem gastar ação, mas declarada antes do primeiro ataque; se o primeiro for falha crítica a magia se perde. Não pode ser evocada depois de mais de uma semana fora de ambientes naturais.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Instantânea",
+    "Alcance": "Pessoal",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: segundo golpe -4 colunas e -2 níveis; 2 rodadas",
+     "3: -2 colunas, -2 níveis; 4 rodadas",
+     "5: -2 níveis; 6 rodadas",
+     "7: -4 colunas, -1 nível; 8 rodadas",
+     "9: -1 nível; 10 rodadas"
+    ],
+    "Restrição": "Na rodada da evocação não se pode evocar outra magia."
+   },
+   "paginas": [
+    118,
+    119
+   ]
+  },
+  {
+   "nome": "Detecção de Magia",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Detecta e lê auras e magias em locais, objetos ou seres a até 5 m e, nos níveis altos, revela o funcionamento e os poderes de objetos mágicos. Cada aura brilha de modo diferente; seres com aura própria resistem com RM. O resultado é sempre o do encanto mais forte sobre cada alvo.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Variável (instantânea para detectar, ritual para revelar)",
+    "Alcance": "5 m",
+    "Duração": "1 rodada",
+    "Níveis": [
+     "1: 1 alvo tocado",
+     "2: 1 alvo a até 2,5 m ou revela 1 poder de nível até 2",
+     "4: área de 5 m ou revela 2 poderes de nível até 4",
+     "6: natureza da magia (arcana, divina, demoníaca, natural, profana, sagrada, titânica); até 3 poderes de nível até 6",
+     "8: toda magia à vista, especialização e nível; todos os poderes até nível 8",
+     "10: todos os poderes de um objeto"
+    ]
+   },
+   "paginas": [
+    119
+   ]
+  },
+  {
+   "nome": "Disparo de Vácuo",
+   "tipo": "magia",
+   "aliases": [
+    "Disparo de vácuo"
+   ],
+   "resumo": "Raio semitransparente, escuro como sombra, que o evocador dispara com um gesto de arremesso, perfurando com dano mágico quem atingir. Exige linha de visão clara e é resolvido na Tabela de Resolução com a Força de Ataque do místico na magia.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Instantânea",
+    "Alcance": "50 m",
+    "Duração": "Instantânea",
+    "Níveis": [
+     "1: dano base 8",
+     "3: 16",
+     "5: 24",
+     "7: 32",
+     "9: 40"
+    ]
+   },
+   "paginas": [
+    119,
+    120
+   ]
+  },
+  {
+   "nome": "Distorção",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Distorce a interação dos alvos com o tempo, acelerando ou retardando-os; nos últimos níveis adiciona ou remove ações extras. Pode haver níveis diferentes ativos em alvos distintos.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Instantânea",
+    "Alcance": "50 m",
+    "Duração": "10 minutos",
+    "Níveis": [
+     "1: -25% velocidade base e -3 em atividades físicas e iniciativa; 3 alvos",
+     "2: +25% e +3; 3 alvos",
+     "4: -50%, -5; 2 alvos",
+     "6: +50%, +5; 2 alvos",
+     "8: -75%, -7; perde uma ação a cada cinco rodadas; 1 alvo",
+     "10: +100%, +7; ganha uma ação extra a cada cinco rodadas; 1 alvo"
+    ]
+   },
+   "paginas": [
+    120
+   ]
+  },
+  {
+   "nome": "Domínio Demoníaco",
+   "tipo": "magia",
+   "aliases": [
+    "Controle Demoníaco"
+   ],
+   "resumo": "Força um tipo de demônio à servidão temporária (o demônio faz RM; se resistir fica livre). O evocador deve instruir o demônio, que tende a distorcer ordens mal formuladas.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "10 rodadas",
+    "Alcance": "10 m",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: Demônio Menor",
+     "2: Tipo I",
+     "4: Tipo II",
+     "6: Tipo III",
+     "8: dois demônios de tipos diferentes (o mais fraco sucumbe automaticamente)",
+     "10: dois do mesmo tipo (um sucumbe automaticamente)"
+    ]
+   },
+   "paginas": [
+    120,
+    121
+   ]
+  },
+  {
+   "nome": "Domo Protetor",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Cria um domo de energia de até 6 m de raio que expulsa quem o místico não quer proteger e bloqueia ataques nos dois sentidos. O místico deve ficar concentrado e sem movimentos bruscos; o domo só quebra com um único dano maior que sua absorção.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "1 rodada",
+    "Alcance": "6 m de raio",
+    "Duração": "15 rodadas",
+    "Níveis": [
+     "1: absorção 8, defesa P1",
+     "2: 12, P2",
+     "4: 20, P3",
+     "6: 32, P4",
+     "8: 40, P5",
+     "10: igual, mas pode ativar e desativar uma vez por rodada"
+    ]
+   },
+   "paginas": [
+    121
+   ]
+  },
+  {
+   "nome": "Draconificar",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Transforma gradualmente o corpo do evocador numa forma semelhante à dos draconianos: pupilas fendidas, garras, mordida, escamas coloridas como as de seu tutor dragão, cauda, chifres e asas. Pode ser evocada (1 rodada, 10 min) ou ritual (5 M.P. por nível, 7 dias), e deixa vestígios (olhos reptilianos, unhas grandes, dentes afiados).",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Variável",
+    "Alcance": "Pessoal",
+    "Duração": "Variável",
+    "Ataques": "Colunas: Garras L+3/M0/P-3, Mordida L1/M0/P-1, Cauda L0/M1/P-2; coluna base é a FA na magia; dano do efeito somado à Força.",
+    "Níveis": [
+     "1: -1 nível de dificuldade em testes de percepção",
+     "2: garras, dano base 8",
+     "4: escamas e cabeça reptiliana; mordida dano base 12",
+     "6: defesa M, +9 EF, imune a fogo e calor não mágico",
+     "8: cauda, dano base 12",
+     "10: forma completa: garras 16, mordida 20, cauda 16, defesa P, +15 EF, asas, voo VB 60 m por rodada"
+    ]
+   },
+   "paginas": [
+    121,
+    122
+   ]
+  },
+  {
+   "nome": "Dueto Místico",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Ritual que equaliza a aura de dois místicos próximos, ligando-os energeticamente: cada magia de um gasta karma extra do outro (um quinto), perdas de vida para evocar são divididas, e ambos podem somar a Aura do parceiro nos testes de RM. Custa 3 moedas de prata por nível e cessa se um perder o karma, morrer ou correr risco.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Ritual",
+    "Alcance": "Variável",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: distância 2 m, 1 dia",
+     "3: 6 m, 3 dias",
+     "5: 10 m, 5 dias",
+     "7: 14 m, 7 dias",
+     "9: 18 m, 9 dias"
+    ]
+   },
+   "paginas": [
+    122,
+    123
+   ]
+  },
+  {
+   "nome": "Égide",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "O berserker estende a aura para formar um escudo preso ao seu braço (15 rodadas) ou imbui um escudo com a aura (12 horas). Permite atacar, adicionalmente aos ataques normais, e bloquear ataques, inclusive mágicos, e ferir criaturas imunes a armas não mágicas. Ao bloquear, o resultado do ataque com o escudo é dobrado para reduzir o dano e há contra-ataques iguais à Aura.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Instantânea",
+    "Alcance": "Toque",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: escudo leve, dano 8",
+     "3: médio, 12",
+     "5: pesado, 16",
+     "7: bloqueia ataques para aliado a 1 m",
+     "9: aliado a 2 m"
+    ]
+   },
+   "paginas": [
+    123,
+    124
+   ]
+  },
+  {
+   "nome": "Elo Animal",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Permite ao místico se comunicar com animais e transmitir emoções, firmando um favor, um elo temporário (1 rodada de evocação) ou um elo permanente (ritual de 1 hora, 1 M.O. por nível, até 3 elos). O animal resiste com RM. A comunicação é muito simples (4 palavras) a até 5 km. Trair o animal é ofensa gravíssima; no nível 10, um ritual com talismã comunica com todos os animais pequenos de 5 km.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Variável",
+    "Alcance": "Variável",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: elo com animal de Estágio 3 ou menos; temporário 1 dia",
+     "2: pede um favor a 1 animal, 30 min, alcance 15 m",
+     "4: até 2 animais de Estágio 7; 3 dias",
+     "6: até 3 animais de Estágio 11; 5 dias",
+     "8: até 3 animais de Estágio 15; 7 dias",
+     "10: todos os animais pequenos de 5 km, ritual, enquanto tiver o talismã em ambientes naturais"
+    ]
+   },
+   "paginas": [
+    124,
+    125
+   ]
+  },
+  {
+   "nome": "Elo Sombrio",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Como Elo Animal, mas voltado a animais sombrios: o vínculo é de domínio pela força, com o evocador aceito como Alpha por quem falha na RM; quem resiste vê o evocador como rival. O elo permanente dura até a morte de um ou até o evocador ficar frágil o bastante para ser desafiado. Os elos permanentes contam no limite total de 3.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Variável",
+    "Alcance": "Variável",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: animal sombrio de Estágio 3 ou menos",
+     "3: ordena 1 animal sombrio por 30 min, alcance 15 m",
+     "5: até 2 de Estágio 7; 3 dias",
+     "7: até 3 de Estágio 11; 5 dias",
+     "9: até 3 de Estágio 15; 7 dias"
+    ],
+    "Nota": "O texto numera os níveis como 'Elo Animal 1, 3, 5, 7, 9' dentro de Elo Sombrio."
+   },
+   "paginas": [
+    125,
+    126
+   ]
+  },
+  {
+   "nome": "Encantamento",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Ritual que imbui magias que o místico conhece (ou possui por Assimilação ou Capturar no Tempo) em objetos comuns, cetros ou cajados, sem torná-los mágicos de outra forma. Objetos comuns têm usos diários limitados; cetros e cajados usam Matrizes de Poder (gemas que retêm karma). Materiais custam 15 moedas de prata por nível; no máximo três itens encantados por místico; magias rituais não podem ser encantadas.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Ritual",
+    "Alcance": "Toque",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: objeto comum, 1 magia nível 1, 1 uso/dia; 3 dias",
+     "2: nível 1, 3 usos/dia; 1 semana",
+     "4: nível até 2; 1 mês",
+     "6: nível até 4, ou cetro menor com magia nível 6; 3 meses",
+     "8: objeto com 2 magias até nível 6, ou cetro maior com 2 magias até 8; 6 meses",
+     "10: objeto com 3 magias até 8, ou cajado comum com 3 magias até 10; 1 ano e 1 dia"
+    ],
+    "Matriz de Poder": "Cada gema retém uma magia e karma igual ao total do místico na magia; reencantar custa 3 M.O."
+   },
+   "paginas": [
+    126,
+    127
+   ]
+  },
+  {
+   "nome": "Encantamento Musical",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Anima objetos ao som de música tocada ou cantada, dando-lhes pernas e braços para se mover até 20 m e pegar coisas leves. Exige concentração na música; não funciona em objetos mágicos. Em níveis altos anima vestimentas e armas em posse de outros (RM) para penalizar ou forçar uma falha.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Instantânea",
+    "Alcance": "5 m",
+    "Duração": "10 rodadas",
+    "Níveis": [
+     "1: até 10 cm e 0,5 kg; não de posse alheia",
+     "2: 50 cm, 2 kg; vestimentas, -2",
+     "4: 50 cm, 5 kg; -4",
+     "6: 1 m, 10 kg; -6 ou teste de falha",
+     "8: 1,5 m, 20 kg; -8; até 2 objetos",
+     "10: 2 m, 50 kg; -10; até 3 objetos"
+    ]
+   },
+   "paginas": [
+    127,
+    128
+   ]
+  },
+  {
+   "nome": "Encantar Arte",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Ritual (1 M.O. por nível) que encanta obras de arte: alerta de localização, pinturas que espionam, pasmam ou se animam, livros iluminados que dão habilidades, artefatos ornamentados que guardam uma magia, esculturas animadas ou guardiãs e vitrais que formam santuário contra magia.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Ritual",
+    "Alcance": "Toque",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: qualquer objeto de arte, 6 meses; dono sente direção e alerta de movimento",
+     "2: pintura, 1 mês: espionar, pasmar (1 hora) ou animar (10 min, 1x por dia)",
+     "4: livro, 3 meses: +3 em uma habilidade e 2 tarefas aperfeiçoadas por 24 h",
+     "6: artefato, 15 dias: guarda uma magia usável 1x por dia",
+     "8: escultura, 6 meses: animar ou defender (defesa P8, EF 40, ataque 8/8/8, dano 24)",
+     "10: vitral ou mural, 1 ano: santuário contra magia de 25 m²"
+    ]
+   },
+   "paginas": [
+    128
+   ]
+  },
+  {
+   "nome": "Encantar Focus",
+   "tipo": "magia",
+   "aliases": [
+    "Encantar Fócus"
+   ],
+   "resumo": "Ritual (1 moeda de ouro por efeito) que torna um objeto um item focus ou o melhora com karma adicional, criando vínculo com o usuário. Cada místico só usa um focus por vez e o encanto não pode ser repetido no mesmo item; um novo ritual cancela a ligação anterior.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Ritual",
+    "Alcance": "Toque",
+    "Duração": "1 ano e 1 dia",
+    "Níveis": [
+     "1: torna objeto focus com 2 de karma",
+     "2: +4 karma",
+     "4: +8",
+     "6: +12",
+     "8: +16",
+     "10: +20, permanente"
+    ]
+   },
+   "paginas": [
+    128,
+    129
+   ]
+  },
+  {
+   "nome": "Encarcerar",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Transfere a alma de um ser de raça civilizada, se falhar na RM, para uma gema previamente preparada (2 M.O.), deixando o corpo inanimado mas vivo. Só três almas por vez; a alma não percebe o tempo. Ao fim do prazo a alma volta ao corpo (disputando-o se outra alma o ocupa) ou vira alma penada em busca de vingança.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Variável",
+    "Alcance": "5 m",
+    "Duração": "Variável",
+    "Níveis": [
+     "1: alvo até estágio 3; 1 semana",
+     "2: estágio 5; 1 mês",
+     "4: estágio 7; 3 meses",
+     "6: estágio 9; 6 meses",
+     "8: estágio 11; 1 ano e 1 dia",
+     "10: estágio 13; até ser removida"
+    ]
+   },
+   "paginas": [
+    129,
+    130
+   ]
+  },
+  {
+   "nome": "Energia Infernal",
+   "tipo": "magia",
+   "aliases": [
+    "Energia infernal"
+   ],
+   "resumo": "Libera energia dos planos infernais das mãos do evocador numa faixa de 3 m por 15 m, causando dano e mais 25% do dano base direto na EF como queimaduras dolorosas que deixam cicatrizes. O cheiro de enxofre fica no usuário por até 3 dias.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Instantânea",
+    "Alcance": "15 m",
+    "Duração": "Instantânea",
+    "Níveis": [
+     "1: 12 de dano",
+     "2: 16",
+     "4: 20",
+     "6: 28",
+     "8: 32",
+     "10: 36"
+    ]
+   },
+   "paginas": [
+    130
+   ]
+  },
+  {
+   "nome": "Enfraquecer Espírito",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Ataque espiritual com arma corpo a corpo: uma série de golpes de intimidação cujo dano (menos 25%) é deduzido do karma da vítima, até um limite por nível; sem karma, atinge a EH. A coluna de ataque é o menor valor entre a FA na magia (nível + Aura) e o total na arma.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "Instantânea",
+    "Alcance": "Toque",
+    "Duração": "Instantânea",
+    "Níveis": [
+     "1: perde no máximo 4 de karma",
+     "3: 8",
+     "5: 12",
+     "7: 18",
+     "9: 24"
+    ],
+    "Exemplo": "O berserker Sekbetes Artrog contra o feiticeiro Ilis, nível 7: causa 20 mas o limite é 18."
+   },
+   "paginas": [
+    130,
+    131
+   ]
+  },
+  {
+   "nome": "Enlaçar",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Cria um laço mágico entre dois pontos, geralmente a vítima e um ponto sólido, que a prende. Se a vítima falha na RM, o laço vira um tubo flexível de 5 cm do material em que está fixado. Para cortá-lo é preciso causar de uma vez dano igual à EF do laço. Em zona sem magia o laço se desfaz.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "não informada",
+    "Níveis": [
+     "1: 10 m, EF 10, sustenta 200 kg",
+     "3: 8 a 10 m, EF 15, 400 kg",
+     "5: 6 a 10 m, EF 20, 800 kg",
+     "7: 4 a 10 m, EF 25, 1200 kg",
+     "9: 2 a 10 m, EF 30, 2000 kg"
+    ]
+   },
+   "paginas": [
+    131
+   ]
+  },
+  {
+   "nome": "Enxame de Pragas",
+   "tipo": "magia",
+   "aliases": [
+    "Exame de Pragas"
+   ],
+   "resumo": "Invoca um enxame de insetos (marimbondos, moscas, mutucas etc.) que causa dano por rodada a alvos escolhidos enquanto o evocador se concentra; pode transmitir doenças como malária e dengue (RF) e faz fugir quem fica sem EH (RM). Penaliza ataques à distância em -7. Só em ambiente natural ou lugar cheio de pragas.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)",
+    "Evocação": "1 rodada",
+    "Alcance": "20 m",
+    "Duração": "10 rodadas",
+    "Níveis": [
+     "1: 1 alvo, dano 8, raio 2 m",
+     "3: 1 alvo, 12, raio 3 m",
+     "5: até 2 alvos, 12, raio 4 m",
+     "7: até 2 alvos, 16, raio 5 m",
+     "9: até 3 alvos, 16, raio 6 m"
+    ],
+    "Nota": "O título dos efeitos no livro grafa 'Exame de Pragas'."
+   },
+   "paginas": [
+    131,
+    132
+   ]
+  },
+  {
+   "nome": "Receptáculo",
+   "tipo": "magia",
+   "aliases": [],
+   "resumo": "Magia citada em Capturar no Tempo como meio de guardar um encanto capturado em um recipiente previamente preparado.",
+   "campos": {
+    "Fonte": "extraoficial (prévia)"
+   },
+   "paginas": [
+    100
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Desestabilização Mística",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Desintegração",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Despistamento",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Destreza Animal",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Detecção de Magia",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Disparo de Vácuo",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Distorção",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Domínio Demoníaco",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Domo Protetor",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Draconificar",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Dueto Místico",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Égide",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Elo Animal",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Elo Sombrio",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Encantamento",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Encantamento Musical",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Encantar Arte",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Encantar Focus",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Encarcerar",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Energia Infernal",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Enfraquecer Espírito",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Enlaçar",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Enxame de Pragas",
+   "para": "Magias de Aventuras nas Terras Selvagens (prévia)",
+   "tipo": "parte_de"
+  },
+  {
+   "de": "Berserker",
+   "para": "Égide",
+   "tipo": "usa"
+  },
+  {
+   "de": "Berserker",
+   "para": "Enfraquecer Espírito",
+   "tipo": "usa"
+  },
+  {
+   "de": "Domínio Demoníaco",
+   "para": "Demônio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Draconificar",
+   "para": "Dragão",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Draconificar",
+   "para": "Draconiano",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elo Sombrio",
+   "para": "Animal Sombrio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Elo Sombrio",
+   "para": "Elo Animal",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Encantamento",
+   "para": "Cetros e Cajados",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Encantamento",
+   "para": "Assimilação",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Encantamento",
+   "para": "Capturar no Tempo",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Capturar no Tempo",
+   "para": "Receptáculo",
+   "tipo": "relacionado_a"
+  }
+ ]
+}

@@ -1,0 +1,829 @@
+{
+  "livro": "078",
+  "paginas": [
+    1,
+    143
+  ],
+  "entidades": [
+    {
+      "nome": "Estandarte Sangrento",
+      "tipo": "obra",
+      "aliases": [
+        "Tagmar – Estandarte Sangrento"
+      ],
+      "resumo": "Livro-jogo (romance interativo, de leitura por parágrafos numerados e com regras próprias de combate) publicado em 1995 e adaptado para o Projeto Tagmar. O leitor encarna Artigue, um jovem caçador da Floresta de Fiorna que parte para a capital do Reino de Marana à procura do mago Rofir, de quem não há notícias desde a coroação do Rei Augustu.",
+      "campos": {
+        "Autor": "Ricardo Andreiolo Martins",
+        "Ilustração da capa": "Eliane Bettocchi Godinho",
+        "Ilustrações internas": "Mário Alberto Lopes",
+        "Tipo": "Livro-jogo (romance interativo)",
+        "Onde se passa": [
+          "Reino de Marana",
+          "Floresta de Fiorna",
+          "Torca",
+          "Solmeram",
+          "Sensera"
+        ],
+        "Sinopse": "Na primavera, a aldeia de Artigue na Floresta de Fiorna teme a chegada de tropas da Legião Real acompanhadas de orcos, e nada se sabe de Rofir, seu representante no Conselho dos Sábios desde a morte do Rei Elberto. Artigue, o guerreiro Branor e o elfo Erno partem para Sensera para contatá-lo. Pelo caminho atravessam Torca, vilarejo camponês em insurreição contra o novo Rei Augustu, e Solmeram, cidade sob lei marcial, onde conhecem o alquimista Azipur. Em Sensera, Artigue descobre que Rofir foi preso pela polícia secreta no antigo Palácio do Conhecimento, condenado por conspiração contra a Coroa, e tenta libertá-lo por um túnel secreto, enfrentando o Capitão Vitirraque, chefe da guarda de Augustu. O livro tem muitos finais possíveis, com vários desfechos de fracasso e morte conforme as escolhas do leitor.",
+        "Segredo": "Desfecho do caminho vitorioso: Artigue chega a Rofir, que já está cego e mutilado pela tortura; o mago se recusa a fugir porque Augustu lhe propôs clemência em troca de silêncio e exílio, e ele prefere enfrentar a morte de cabeça erguida para que sua mensagem se transmita. Artigue enfrenta e mata Vitirraque. No dia seguinte Rofir é decapitado em praça pública, sob a estátua de Augustu; Artigue arremessa a cabeça de Vitirraque contra a estátua, o povo se exalta e Artigue promete que os dias de Augustu estão contados. Depois, Artigue dedica a vida a continuar o trabalho de Rofir e se tornará um dos principais líderes da rebelião popular que assolará o Reino de Marana.",
+        "Estágio recomendado": "Personagem único criado pelas regras próprias do livro (cinco atributos, de 2 a 12)",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        12,
+        142
+      ]
+    },
+    {
+      "nome": "Artigue",
+      "tipo": "personagem",
+      "aliases": [
+        "Doutor Artigue",
+        "novato"
+      ],
+      "resumo": "Jovem caçador e pescador de uma aldeia de cerca de cem habitantes na Floresta de Fiorna, protagonista do livro (encarnado pelo leitor). Foi discípulo informal e amigo do mago Rofir, que lhe ensinou a ler, e parte à capital para encontrá-lo. É hábil com armas e a floresta, mas não com a magia.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Caçador e guerreiro",
+        "Onde está": "Viaja da Floresta de Fiorna a Sensera",
+        "Objetivos": "Encontrar e salvar Rofir",
+        "Segredo": "Em finais posteriores ao livro, torna-se um dos principais líderes da rebelião popular contra Augustu em Marana.",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        12,
+        142
+      ]
+    },
+    {
+      "nome": "Rofir",
+      "tipo": "personagem",
+      "aliases": [
+        "velho Rofir"
+      ],
+      "resumo": "Feiticeiro de poderes admirados e temidos em todo o Mundo Conhecido, e profundo conhecedor da alma humana. Representou a região da Floresta de Fiorna no Conselho dos Sábios em Sensera, e queria transformar o Palácio do Conhecimento em universidade. É amigo e mentor de Artigue. Foi preso pelo Rei Augustu sob acusação de conspiração contra a Coroa.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Mago e filósofo",
+        "Cargo": "Representante da região de Fiorna no Conselho dos Sábios",
+        "Onde está": "Preso nas masmorras do Palácio do Conhecimento, em Sensera",
+        "Segredo": "Foi torturado e cegado; recusa ser libertado e é executado em praça pública, decapitado, por ordem de Augustu, depois de recusar delatar nomes.",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        12,
+        95,
+        140
+      ]
+    },
+    {
+      "nome": "Branor",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Guerreiro mais experiente da aldeia de Artigue, de altura colossal e normalmente de riso aberto. Nascido em Torca, filho de um camponês também chamado Branor, morto por defender melhores condições para os servos, e de uma mãe que fugiu grávida para a Floresta de Fiorna. Acompanha Artigue à capital e, em Torca, decide lutar ao lado dos camponeses.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Guerreiro",
+        "Onde está": "Acompanha Artigue; luta em Torca",
+        "Ataque (no livro)": "11",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        13,
+        70
+      ]
+    },
+    {
+      "nome": "Erno",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Elfo dos bosques enviado pelos elfos de Fiorna como representante de seu povo na expedição para encontrar Rofir. É bom arqueiro e brincalhão. Pode ser picado por escorpiões vermelhos e ficar sob os cuidados de Azipur em Solmeram.",
+      "campos": {
+        "Raça": "Elfo dos Bosques",
+        "Onde está": "Acompanha Artigue; pode ficar em Solmeram",
+        "Pontaria (no livro)": "10",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        14,
+        55
+      ]
+    },
+    {
+      "nome": "Saldam",
+      "tipo": "personagem",
+      "aliases": [
+        "ancião Saldam"
+      ],
+      "resumo": "Ancião da aldeia de Artigue, dotado de modestos poderes telepáticos. Organiza a defesa da aldeia e envia Artigue, Branor e Erno em busca de Rofir. Depois escreve a Artigue por um corvo contando que, com ajuda dos elfos, a aldeia repeliu as tropas reais.",
+      "campos": {
+        "Raça": "Humano",
+        "Cargo": "Ancião da aldeia",
+        "Onde está": "Aldeia de Artigue / entre as tribos élficas",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        13,
+        61
+      ]
+    },
+    {
+      "nome": "Augustu",
+      "tipo": "personagem",
+      "aliases": [
+        "Rei Augustu",
+        "Augustu o Magnânime"
+      ],
+      "resumo": "Filho e sucessor do Rei Elberto no trono de Marana. Extinguiu o Conselho dos Sábios, restabeleceu o direito de propriedade da terra apenas para os nobres, transformou o Palácio do Conhecimento em quartel da polícia secreta e favorece as corporações e guildas. Tem uma enorme estátua em bronze em Sensera.",
+      "campos": {
+        "Raça": "Humano",
+        "Cargo": "Rei de Marana",
+        "Onde está": "Sensera",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        12,
+        211,
+        256
+      ]
+    },
+    {
+      "nome": "Elberto",
+      "tipo": "personagem",
+      "aliases": [
+        "Rei Elberto"
+      ],
+      "resumo": "Rei falecido de Marana, pai de Augustu. Propôs à região da Floresta de Fiorna a integração política com representação no Conselho dos Sábios e autorizou a posse da terra aos camponeses.",
+      "campos": {
+        "Raça": "Humano",
+        "Cargo": "Antigo Rei de Marana",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        12,
+        13
+      ]
+    },
+    {
+      "nome": "Vitirraque",
+      "tipo": "personagem",
+      "aliases": [
+        "Capitão Vitirraque",
+        "Comandante Vitirraque"
+      ],
+      "resumo": "Capitão e chefe da guarda pessoal do Rei Augustu, braço direito do rei e comandante no quartel da polícia secreta. Foi oficial de infantaria e é tido como um dos maiores guerreiros do Mundo Conhecido; diz-se que na batalha de Lubliana dizimou vinte e seis oponentes do exército de Verrogar. Maneja um montante de um metro e meio e um sabre.",
+      "campos": {
+        "Raça": "Humano",
+        "Cargo": "Chefe da guarda pessoal do Rei",
+        "Onde está": "Quartel da polícia secreta, no Palácio do Conhecimento",
+        "Ataque/Defesa (no livro)": "Com o montante At10 Df10 (ou At13 Df9 no corpo a corpo), Resistência 49; com o sabre At11 Df14",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        35,
+        36,
+        94,
+        136
+      ]
+    },
+    {
+      "nome": "Azipur",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Alquimista de Solmeram, conhecido de Erno, de trajes impecáveis e fala extremamente rebuscada. Hospeda Artigue, trata Erno e presenteia o jovem com poções. Apaixonado por alquimia e literatura, critica o gosto estético do Rei Augustu.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Alquimista",
+        "Onde está": "Alquimia das Fantasias Azuis, em Solmeram",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        54,
+        55,
+        80
+      ]
+    },
+    {
+      "nome": "Volparra Rudim",
+      "tipo": "personagem",
+      "aliases": [
+        "bardo",
+        "menestrel"
+      ],
+      "resumo": "Bardo de grande talento que toca alaúde na Estalagem da Ferradura. Suas canções, líricas e provocadoras, têm teor revolucionário e pacifista. Dá a Artigue o pó de lótus vermelha e lhe pede que não mate o oponente em que o usar.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Bardo",
+        "Onde está": "Estalagem da Ferradura",
+        "Personalidade": "Irreverente, pacifista, desrespeitoso com as autoridades",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        28,
+        122,
+        134
+      ]
+    },
+    {
+      "nome": "Xafferdol",
+      "tipo": "personagem",
+      "aliases": [
+        "o escriba"
+      ],
+      "resumo": "Escriba de Sensera, amigo de Rofir, que pesquisava com ele na biblioteca do Palácio do Conhecimento. Vive num casebre cheio de livros e conhece uma passagem subterrânea até as masmorras.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Escriba",
+        "Onde está": "Sensera",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        75,
+        104
+      ]
+    },
+    {
+      "nome": "Larco",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Jovem acólito de Lena, de túnica branca e rosa, que conhece uma galeria subterrânea até o Palácio do Conhecimento. Pede a Artigue que liberte também sua irmã Lima.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Acólito de Lena",
+        "Onde está": "Sensera, pequeno templo de Plandis",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        105
+      ]
+    },
+    {
+      "nome": "Lima",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Irmã de Larco, presa pela polícia secreta por protestar contra os maus-tratos aos prisioneiros. Está numa cela das masmorras do Palácio do Conhecimento.",
+      "campos": {
+        "Raça": "Humano",
+        "Onde está": "Masmorras do Palácio do Conhecimento",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        32,
+        68
+      ]
+    },
+    {
+      "nome": "Jossomar",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Homem encapuzado e de olhar penetrante, encontrado na Estalagem da Ferradura. Coleta informações sobre a região a mando dos magos de Portis, vindo de Runa.",
+      "campos": {
+        "Raça": "Humano",
+        "Onde está": "Estalagem da Ferradura",
+        "Cargo": "Informante dos magos de Portis",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        133
+      ]
+    },
+    {
+      "nome": "Conrade",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Jovem soldado da Cavalaria Real que deserta e vai a Torca para se unir aos camponeses, trazendo dez espadas. Sonhava ser soldado para proteger os súditos de Marana.",
+      "campos": {
+        "Raça": "Humano",
+        "Profissão": "Cavaleiro desertor",
+        "Onde está": "Torca",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        39,
+        62
+      ]
+    },
+    {
+      "nome": "Sinegal",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Velho de barba branca que dorme nos estábulos da Estalagem da Ferradura e se julga caçador de dragões. Possui uma espada antiga de lâmina azulada.",
+      "campos": {
+        "Raça": "Humano",
+        "Onde está": "Estalagem da Ferradura",
+        "Personalidade": "Visionário, aparentemente louco",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        123,
+        128,
+        129
+      ]
+    },
+    {
+      "nome": "Legião Real",
+      "tipo": "organizacao",
+      "aliases": [
+        "Legião"
+      ],
+      "resumo": "Exército de infantaria de Marana a serviço do Rei Augustu, que age ao lado da Cavalaria Real e de batalhões de orcos para reprimir a insurreição de Torca e invadiu Fiorna. Seus oficiais usam armaduras de escamas douradas com ornamentos de prata e tecido púrpura.",
+      "campos": {
+        "Líder": "Rei Augustu",
+        "Membros": "Legionários e oficiais; aliada de orcos",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        13,
+        173
+      ]
+    },
+    {
+      "nome": "Cavalaria Real",
+      "tipo": "organizacao",
+      "aliases": [
+        "Cavalaria"
+      ],
+      "resumo": "Corpo de cavaleiros do exército de Marana, cuja insígnia marca selas e espadas. Compõe a força enviada contra Torca.",
+      "campos": {
+        "Líder": "Rei Augustu",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        32,
+        173
+      ]
+    },
+    {
+      "nome": "Rastreadores",
+      "tipo": "organizacao",
+      "aliases": [
+        "Rastreador"
+      ],
+      "resumo": "Companhia de batedores do exército de Marana, que usa mantos verdes e atua em emboscadas e na comunicação com informantes.",
+      "campos": {
+        "Líder": "Exército de Marana",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        49,
+        105,
+        114
+      ]
+    },
+    {
+      "nome": "Conselho dos Sábios",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Conselho do Reino de Marana, em que a região de Fiorna tinha representante (Rofir). Foi extinto por Augustu, e quem não se dobrou à vontade do rei sofreu perseguições.",
+      "campos": {
+        "Sede": "Sensera",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        12,
+        117
+      ]
+    },
+    {
+      "nome": "Polícia Secreta de Augustu",
+      "tipo": "organizacao",
+      "aliases": [
+        "polícia secreta"
+      ],
+      "resumo": "Força de repressão do Rei Augustu, com quartel e masmorras no antigo Palácio do Conhecimento, onde prende e tortura opositores.",
+      "campos": {
+        "Sede": "Palácio do Conhecimento, Sensera",
+        "Líder": "Capitão Vitirraque",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        93,
+        104
+      ]
+    },
+    {
+      "nome": "Magos de Portis",
+      "tipo": "organizacao",
+      "aliases": [
+        "governo de Runa"
+      ],
+      "resumo": "Magos de Portis, que enviam Jossomar para colher informações sobre Marana; o governo de Runa lamenta a transformação do Palácio do Conhecimento em quartel.",
+      "campos": {
+        "Sede": "Portis",
+        "Fonte": "conto"
+      },
+      "paginas": [
+        133
+      ]
+    },
+    {
+      "nome": "Exército de Verrogar",
+      "tipo": "organizacao",
+      "aliases": [],
+      "resumo": "Exército bem treinado de Verrogar, enfrentado por Vitirraque na batalha de Lubliana.",
+      "campos": {
+        "Fonte": "conto"
+      },
+      "paginas": [
+        36
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "Artigue",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Rofir",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Branor",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Erno",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Saldam",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Augustu",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Elberto",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Vitirraque",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Azipur",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Volparra Rudim",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Xafferdol",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Larco",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Lima",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Jossomar",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Conrade",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Sinegal",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Legião Real",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Cavalaria Real",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Rastreadores",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Conselho dos Sábios",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Polícia Secreta de Augustu",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Magos de Portis",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Exército de Verrogar",
+      "para": "Estandarte Sangrento",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Estandarte Sangrento",
+      "para": "Marana",
+      "tipo": "se_passa_em"
+    },
+    {
+      "de": "Estandarte Sangrento",
+      "para": "Floresta de Fiorna",
+      "tipo": "se_passa_em"
+    },
+    {
+      "de": "Estandarte Sangrento",
+      "para": "Torca",
+      "tipo": "se_passa_em"
+    },
+    {
+      "de": "Estandarte Sangrento",
+      "para": "Solmeram",
+      "tipo": "se_passa_em"
+    },
+    {
+      "de": "Estandarte Sangrento",
+      "para": "Sensera",
+      "tipo": "se_passa_em"
+    },
+    {
+      "de": "Artigue",
+      "para": "Aldeia de Artigue",
+      "tipo": "originario_de"
+    },
+    {
+      "de": "Artigue",
+      "para": "Rofir",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Artigue",
+      "para": "Branor",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Artigue",
+      "para": "Erno",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Artigue",
+      "para": "Conrade",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Artigue",
+      "para": "Volparra Rudim",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Artigue",
+      "para": "Vitirraque",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Artigue",
+      "para": "Augustu",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Artigue",
+      "para": "Elfo dos Bosques",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Rofir",
+      "para": "Conselho dos Sábios",
+      "tipo": "membro_de"
+    },
+    {
+      "de": "Rofir",
+      "para": "Palácio do Conhecimento",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Rofir",
+      "para": "Execução de Rofir",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Rofir",
+      "para": "Xafferdol",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Branor",
+      "para": "Aldeia de Artigue",
+      "tipo": "originario_de"
+    },
+    {
+      "de": "Branor",
+      "para": "Torca",
+      "tipo": "originario_de"
+    },
+    {
+      "de": "Branor",
+      "para": "Insurreição de Torca",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Erno",
+      "para": "Elfo dos Bosques",
+      "tipo": "membro_de"
+    },
+    {
+      "de": "Erno",
+      "para": "Azipur",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Saldam",
+      "para": "Aldeia de Artigue",
+      "tipo": "governa"
+    },
+    {
+      "de": "Augustu",
+      "para": "Marana",
+      "tipo": "governa"
+    },
+    {
+      "de": "Augustu",
+      "para": "Elberto",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Augustu",
+      "para": "Palácio do Conhecimento",
+      "tipo": "governa"
+    },
+    {
+      "de": "Augustu",
+      "para": "Conselho dos Sábios",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Elberto",
+      "para": "Marana",
+      "tipo": "governa"
+    },
+    {
+      "de": "Vitirraque",
+      "para": "Augustu",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Vitirraque",
+      "para": "Polícia Secreta de Augustu",
+      "tipo": "lidera"
+    },
+    {
+      "de": "Vitirraque",
+      "para": "Batalha de Lubliana",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Vitirraque",
+      "para": "Exército de Verrogar",
+      "tipo": "inimigo_de"
+    },
+    {
+      "de": "Azipur",
+      "para": "Solmeram",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Azipur",
+      "para": "Alquimia das Fantasias Azuis",
+      "tipo": "governa"
+    },
+    {
+      "de": "Volparra Rudim",
+      "para": "Estalagem da Ferradura",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Xafferdol",
+      "para": "Sensera",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Larco",
+      "para": "Lena",
+      "tipo": "cultua"
+    },
+    {
+      "de": "Larco",
+      "para": "Lima",
+      "tipo": "parente_de"
+    },
+    {
+      "de": "Lima",
+      "para": "Palácio do Conhecimento",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Jossomar",
+      "para": "Magos de Portis",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Jossomar",
+      "para": "Estalagem da Ferradura",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Conrade",
+      "para": "Cavalaria Real",
+      "tipo": "membro_de"
+    },
+    {
+      "de": "Conrade",
+      "para": "Torca",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Sinegal",
+      "para": "Estalagem da Ferradura",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Legião Real",
+      "para": "Augustu",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Legião Real",
+      "para": "Orco",
+      "tipo": "aliado_de"
+    },
+    {
+      "de": "Legião Real",
+      "para": "Insurreição de Torca",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Cavalaria Real",
+      "para": "Augustu",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Cavalaria Real",
+      "para": "Insurreição de Torca",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Conselho dos Sábios",
+      "para": "Sensera",
+      "tipo": "sede_em"
+    },
+    {
+      "de": "Conselho dos Sábios",
+      "para": "Marana",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Polícia Secreta de Augustu",
+      "para": "Palácio do Conhecimento",
+      "tipo": "sede_em"
+    },
+    {
+      "de": "Polícia Secreta de Augustu",
+      "para": "Augustu",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Magos de Portis",
+      "para": "Portis",
+      "tipo": "sede_em"
+    },
+    {
+      "de": "Exército de Verrogar",
+      "para": "Batalha de Lubliana",
+      "tipo": "participou_de"
+    }
+  ]
+}

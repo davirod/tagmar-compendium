@@ -1,0 +1,323 @@
+{
+  "livro": "055",
+  "paginas": [1, 12],
+  "entidades": [
+    {
+      "nome": "A Grande Feira",
+      "tipo": "obra",
+      "aliases": ["Grande Feira"],
+      "resumo": "Aventura curta para 3 a 4 jogadores de estágios 1 a 2, passada numa enorme feira comemorativa da safra em Ender. Criada por Marcelo Bouzas Barbosa Teixeira para a campanha 4 do PBF do Tagmar e ampliada na wiki. Os personagens se envolvem com hereges do culto ao Mais Sábio e com o roubo de um anel.",
+      "campos": {
+        "Estágio recomendado": "Estágios 1 a 2; 3 a 4 jogadores",
+        "Onde se passa": "Ender, uma das Cidades-Estado",
+        "Sinopse": "Seis cenas: (1) chegada à feira, com o templo de Selimon vigiado por guardas; um sacerdote (Dário) pode pedir ajuda para achar o esconderijo dos hereges; (2) o sumo sacerdote Altenus Gravisdel chega para leiloar um anel da família; o herege Tavares prega sobre o Mais Sábio na estátua enquanto dois hereges tentam esfaquear Altenus e roubar o anel; (3) no templo de Cambu, Altenus oferece 1 m.o. por jogador ou contrata o grupo para achar o anel antes do fim da feira (10 dias, já no terceiro); (4) investigação por barracas, tavernas, ladrões e a loja de bebidas; (5) esconderijo dos hereges num porão sob a loja, com fuga pelo túnel e com o líder levando o mapa e o anel; (6) entrega da lista de nomes a Altenus (2 m.o.) ou, via sacerdote, ao Oligarca Dario de Marum, no castelo, onde hereges tentam roubá-la.",
+        "Ganchos": ["Ir atrás do líder dos hereges", "Outro acontecimento relacionado à feira", "Disfarçar-se de herege para achar o esconderijo principal"]
+      },
+      "paginas": [4, 5, 11, 12]
+    },
+    {
+      "nome": "Ender",
+      "tipo": "reino",
+      "aliases": ["Cidade-Estado de Ender"],
+      "resumo": "Cidade-Estado situada mais ao sul. Tem a leste o rio Edaim, que serve de fronteira com Estepe e favorece a agricultura, a oeste o reino de Conti, ao sul Azanti, ao norte Quizes e Pino e a nordeste Novo Porto e Torbel. A maioria dos vilarejos fica perto de montanhas ou oásis. Governada por oligarquias de clãs, sendo Dario de Marum o Oligarca e Altenus Gravisdel o líder da oligarquia Nariska.",
+      "campos": {"Capital": "Cidade de Ender (a feira se faz na capital)", "Governo": "Oligarquias de clãs, com conselho de anciões e regência por ordem genealógica", "Governante": "Dario de Marum, Oligarca", "Clima": "Terra de montanhas e oásis", "Terreno": "Montanhas e oásis, com rio Edaim na fronteira leste", "Economia": "Agricultura (safra excepcional) e comércio", "Religião": "Cultos de Selimon e Cambu; hereges do Mais Sábio"},
+      "paginas": [4, 12]
+    },
+    {
+      "nome": "Cidades-Estado",
+      "tipo": "conceito",
+      "aliases": ["Cidades Estado"],
+      "resumo": "Conjunto de cidades-estado do qual Ender faz parte; Altenus Gravisdel é o Sumo Sacerdote de maior poder nelas.",
+      "campos": {},
+      "paginas": [4, 12]
+    },
+    {
+      "nome": "Estepe",
+      "tipo": "regiao",
+      "aliases": [],
+      "resumo": "Terra a leste de Ender, separada dela pelo rio Edaim.",
+      "campos": {},
+      "paginas": [4]
+    },
+    {
+      "nome": "Rio Edaim",
+      "tipo": "regiao",
+      "aliases": ["Edaim"],
+      "resumo": "Rio a leste de Ender que serve de fronteira com Estepe e favorece a agricultura.",
+      "campos": {"Terreno": "Rio"},
+      "paginas": [4]
+    },
+    {
+      "nome": "Conti",
+      "tipo": "reino",
+      "aliases": ["Reino de Conti"],
+      "resumo": "Reino a oeste de Ender.",
+      "campos": {},
+      "paginas": [4]
+    },
+    {
+      "nome": "Azanti",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "Território ao sul de Ender.",
+      "campos": {},
+      "paginas": [4]
+    },
+    {
+      "nome": "Quizes",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "Território ao norte de Ender.",
+      "campos": {},
+      "paginas": [4]
+    },
+    {
+      "nome": "Pino",
+      "tipo": "reino",
+      "aliases": [],
+      "resumo": "Território ao norte de Ender.",
+      "campos": {},
+      "paginas": [4]
+    },
+    {
+      "nome": "Novo Porto",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade a nordeste de Ender.",
+      "campos": {},
+      "paginas": [4]
+    },
+    {
+      "nome": "Torbel",
+      "tipo": "cidade",
+      "aliases": [],
+      "resumo": "Cidade a nordeste de Ender.",
+      "campos": {},
+      "paginas": [4]
+    },
+    {
+      "nome": "Oligarquia Nariska",
+      "tipo": "organizacao",
+      "aliases": ["Nariska"],
+      "resumo": "Oligarquia de Ender responsável pela organização dos cultos dos deuses em todas as cidades; dela vêm os maiores sacerdotes do reino. Organizou a grande feira da safra e a divulgou em regiões próximas.",
+      "campos": {"Sede": "Ender", "Líder": "Altenus Gravisdel", "Objetivo": "Organizar os cultos e promover a feira da safra"},
+      "paginas": [5, 12]
+    },
+    {
+      "nome": "Altenus Gravisdel",
+      "tipo": "personagem",
+      "aliases": ["Altenus"],
+      "resumo": "Sumo Sacerdote de Cambu, de maior poder nas Cidades-Estado, grande comerciante e devoto sincero. Líder da oligarquia Nariska. De aparência exótica, veste trajes refinados e joias de símbolos do deus, com voz convincente. Leiloa um anel de sua família na feira.",
+      "campos": {"Raça": "Humano", "Profissão": "Sumo Sacerdote e comerciante", "Cargo": "Sumo Sacerdote de Cambu; líder da oligarquia Nariska", "Onde está": "Templo de Cambu, Ender", "Objetivos": "Recuperar o anel da família antes do fim da feira", "Segredo": "Sofre uma facada na cena 2 se os personagens não impedirem; promete 2 m.o. por jogador se receber a lista de nomes. O texto às vezes confunde seu templo (Cambu) com o de Selimon, e o sacerdote Dário oferece audiência com ele."},
+      "paginas": [5, 6, 12]
+    },
+    {
+      "nome": "Dario de Marum",
+      "tipo": "personagem",
+      "aliases": ["Oligarca Dario de Marum"],
+      "resumo": "Oligarca de Ender, o mais antigo e o mais próximo de Adessa na linha genealógica. De aparência bonachona, cabelos longos cor de castanha, barba longa e modos rudes, usa roupas nobres nunca repetidas. Parece relapso, mas é hábil política e manipulador.",
+      "campos": {"Cargo": "Oligarca de Ender", "Onde está": "Castelo de Ender", "Personalidade": "Bonachão, ávido por refeições, luxuoso e manipulador", "Segredo": "Na cena 6 recebe a lista com traidores e agradece com 2 m.o. por jogador e aposentos."},
+      "paginas": [11, 12]
+    },
+    {
+      "nome": "Adessa",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Figura de linhagem de Ender, da qual Dario de Marum é o parente mais próximo em linha de ascensão.",
+      "campos": {},
+      "paginas": [12]
+    },
+    {
+      "nome": "Dário",
+      "tipo": "personagem",
+      "aliases": ["Sacerdote de Selimon"],
+      "resumo": "Sacerdote do templo de Selimon que pede ajuda aos personagens para achar o esconderijo dos hereges. Reclama que os hereges roubam seus fiéis.",
+      "campos": {"Profissão": "Sacerdote de Selimon", "Onde está": "Templo de Selimon, Ender", "Objetivos": "Achar o esconderijo dos hereges", "Segredo": "Pode conseguir audiência com Altenus ou ajudar o ingresso na ordem de Selimon; oferece só algumas moedas de prata. Não confundir com Dario de Marum."},
+      "paginas": [5, 6, 8]
+    },
+    {
+      "nome": "Tavares",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Herege franzino que sobe numa estátua da praça para pregar sobre o Mais Sábio, seguidor de uma ordem de magos fundada por ele. Diz que chegou a hora da reencarnação do Mais Sábio derrubar a ostentação dos falsos sacerdotes.",
+      "campos": {"Profissão": "Seguidor de ordem de magos do Mais Sábio", "Onde está": "Praça da feira, Ender", "Segredo": "Todas as informações que dá são falsas. Foge quando chegam mais guardas."},
+      "paginas": [6, 7]
+    },
+    {
+      "nome": "Hereges do Mais Sábio",
+      "tipo": "organizacao",
+      "aliases": ["Hereges", "Seita do Mais Sábio"],
+      "resumo": "Culto herege de Ender que presta culto a O Mais Sábio, a quem atribuem os poderes de todos os deuses. Têm espiões na cidade e atacam sacerdotes e a nobreza. Escondem-se num porão sob uma loja de bebidas, tendo como senha 'Azulis'.",
+      "campos": {"Sede": "Porão sob a loja de bebidas, Ender", "Líder": "Líder não nomeado, que foge com o mapa e o anel", "Objetivo": "Financiar a heresia vendendo o anel roubado", "Doutrina": "Culto ao Mais Sábio, que teria os poderes de todos os deuses e reencarnaria"},
+      "paginas": [6, 9, 10]
+    },
+    {
+      "nome": "Herege",
+      "tipo": "criatura",
+      "aliases": ["Hereges"],
+      "resumo": "Seguidor armado do culto ao Mais Sábio, usado como combatente nas emboscadas e na proteção do esconderijo.",
+      "campos": {"Categoria": "Humanos", "Estágio": "1", "Defesa": "L2", "EF": "16", "EH": "10", "Ataques": "Punhal"},
+      "paginas": [12]
+    },
+    {
+      "nome": "Anel da Família de Altenus",
+      "tipo": "item",
+      "aliases": ["Anel de Altenus", "Anel de rosa"],
+      "resumo": "Anel de ouro com pequenos diamantes e rubis incrustados formando uma rosa, que Altenus Gravisdel exibia numa caixa de vidro para leiloar na feira.",
+      "campos": {"Tipo": "Joia de família", "Onde está": "Roubado pelos hereges; o líder foge com ele", "Segredo": "Será vendido a um vendedor de objetos raros ou de joias; o anel em perseguição na feira pode ser falso."},
+      "paginas": [5, 8]
+    },
+    {
+      "nome": "Templo de Selimon",
+      "tipo": "local",
+      "aliases": ["Templo de Selimom"],
+      "resumo": "Templo de Selimon perto da praça da feira, protegido por dois guardas que revistam os fiéis e não deixam entrar armados, por causa dos ataques dos hereges.",
+      "campos": {"Onde fica": "Ender, próximo à praça", "Função": "Templo", "Perigos": "Ataques de hereges"},
+      "paginas": [5, 8]
+    },
+    {
+      "nome": "Templo de Cambu",
+      "tipo": "local",
+      "aliases": ["Templo de Cambú"],
+      "resumo": "Templo onde Altenus é tratado após a facada e onde recebe os personagens num grande salão com trono.",
+      "campos": {"Onde fica": "Ender", "Função": "Templo e sede do Sumo Sacerdote de Cambu"},
+      "paginas": [7, 8]
+    },
+    {
+      "nome": "Taverna dos Deuses",
+      "tipo": "local",
+      "aliases": ["Taverna do Norte"],
+      "resumo": "Taverna mais cara, frequentada por pessoas de mais dinheiro. O taverneiro sabe que existe uma guilda de ladrões na cidade e que se encontra nas ruas dos casebres.",
+      "campos": {"Onde fica": "Norte da praça da feira, Ender", "Função": "Taverna"},
+      "paginas": [8]
+    },
+    {
+      "nome": "Taverna do Sul",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Taverna suja e mal cuidada, de clientela de cara fechada, usada pelos hereges para buscar informantes. Dois informantes dos hereges ficam numa mesa ao fundo.",
+      "campos": {"Onde fica": "Sul da praça da feira, Ender", "Função": "Taverna", "Perigos": "Clientes defendem o taverneiro e um homem louro de bigode largo"},
+      "paginas": [9]
+    },
+    {
+      "nome": "Ruas dos Casebres",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Beco estreito de casebres a sudeste da praça, onde se encontram ladrões que dão informações em troca de ajuda num roubo à barraca de armas.",
+      "campos": {"Onde fica": "Sudeste da praça da feira, Ender", "Função": "Beco da guilda de ladrões"},
+      "paginas": [8, 9]
+    },
+    {
+      "nome": "Loja de Bebidas",
+      "tipo": "local",
+      "aliases": [],
+      "resumo": "Loja de Ender onde o vendedor pergunta que bebida o cliente procura. Atrás do balcão há uma porta para depósito com um alçapão que leva ao esconderijo dos hereges.",
+      "campos": {"Onde fica": "Ender", "Função": "Loja e entrada do esconderijo herege", "Segredo": "Herege identifica-se dizendo 'Azulis'; o alçapão fica sob um tapete (Manusear Armadilhas fácil); o salão tem quatro hereges, estante com livros da seita e a lista de nomes; túnel de fuga leva para fora da cidade"},
+      "paginas": [9, 10, 11]
+    },
+    {
+      "nome": "Guilda de Ladrões de Ender",
+      "tipo": "organizacao",
+      "aliases": ["Guilda de ladrões"],
+      "resumo": "Guilda de ladrões que atua em Ender, escondida em ruas escuras e casa velha; rouba na feira e é distinta dos hereges.",
+      "campos": {"Sede": "Casa velha e ruas dos casebres", "Objetivo": "Roubos na feira"},
+      "paginas": [8, 9, 10]
+    },
+    {
+      "nome": "Homem Louro de Bigode",
+      "tipo": "personagem",
+      "aliases": [],
+      "resumo": "Homem louro de bigode largo que desconfia dos personagens e parece fugir de alguém; procurou vender o anel.",
+      "campos": {"Onde está": "Taverna do Sul, nos 2º, 4º e 6º dias", "Segredo": "Velocidade Base 19; foge pela multidão; leva ao esconderijo, a loja de bebidas, se seguido sem ser notado"},
+      "paginas": [8, 9]
+    },
+    {
+      "nome": "Selimon",
+      "tipo": "divindade",
+      "aliases": ["Selimom"],
+      "resumo": "Deus cultuado em Ender; seu templo é protegido por guardas.",
+      "campos": {"Domínios": "Paz, amor"},
+      "paginas": [5]
+    },
+    {
+      "nome": "Cambu",
+      "tipo": "divindade",
+      "aliases": ["Cambú"],
+      "resumo": "Deus cultuado em Ender, de quem Altenus é Sumo Sacerdote.",
+      "campos": {"Domínios": "Comércio, diplomacia"},
+      "paginas": [7]
+    },
+    {
+      "nome": "O Mais Sábio",
+      "tipo": "personagem",
+      "aliases": ["Mais Sábio"],
+      "resumo": "Figura cultuada pelos hereges de Ender como um escolhido com o poder de todos os deuses, cuja reencarnação voltaria a Tagmar para derrubar os falsos sacerdotes.",
+      "campos": {"Cargo": "Fundador de uma ordem de magos (segundo Tavares, cujas informações são falsas)"},
+      "paginas": [6, 7]
+    }
+  ],
+  "relacoes": [
+    {"de": "A Grande Feira", "para": "Ender", "tipo": "se_passa_em"},
+    {"de": "Ender", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Ender", "para": "Cidades-Estado", "tipo": "parte_de"},
+    {"de": "Ender", "para": "Estepe", "tipo": "faz_fronteira_com"},
+    {"de": "Ender", "para": "Conti", "tipo": "faz_fronteira_com"},
+    {"de": "Ender", "para": "Azanti", "tipo": "faz_fronteira_com"},
+    {"de": "Ender", "para": "Quizes", "tipo": "faz_fronteira_com"},
+    {"de": "Ender", "para": "Pino", "tipo": "faz_fronteira_com"},
+    {"de": "Ender", "para": "Novo Porto", "tipo": "faz_fronteira_com"},
+    {"de": "Ender", "para": "Torbel", "tipo": "faz_fronteira_com"},
+    {"de": "Rio Edaim", "para": "Ender", "tipo": "fica_em"},
+    {"de": "Rio Edaim", "para": "Estepe", "tipo": "faz_fronteira_com"},
+    {"de": "Dario de Marum", "para": "Ender", "tipo": "governa"},
+    {"de": "Dario de Marum", "para": "Adessa", "tipo": "parente_de"},
+    {"de": "Dario de Marum", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Adessa", "para": "Ender", "tipo": "originario_de"},
+    {"de": "Altenus Gravisdel", "para": "Oligarquia Nariska", "tipo": "lidera"},
+    {"de": "Altenus Gravisdel", "para": "Cambu", "tipo": "cultua"},
+    {"de": "Altenus Gravisdel", "para": "Templo de Cambu", "tipo": "governa"},
+    {"de": "Altenus Gravisdel", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Altenus Gravisdel", "para": "Anel da Família de Altenus", "tipo": "pertence_a"},
+    {"de": "Oligarquia Nariska", "para": "Ender", "tipo": "sede_em"},
+    {"de": "Oligarquia Nariska", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Anel da Família de Altenus", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Dário", "para": "Templo de Selimon", "tipo": "fica_em"},
+    {"de": "Dário", "para": "Selimon", "tipo": "cultua"},
+    {"de": "Dário", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Dário", "para": "Hereges do Mais Sábio", "tipo": "inimigo_de"},
+    {"de": "Tavares", "para": "Hereges do Mais Sábio", "tipo": "membro_de"},
+    {"de": "Tavares", "para": "O Mais Sábio", "tipo": "cultua"},
+    {"de": "Tavares", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Hereges do Mais Sábio", "para": "O Mais Sábio", "tipo": "cultua"},
+    {"de": "Hereges do Mais Sábio", "para": "Ender", "tipo": "sede_em"},
+    {"de": "Hereges do Mais Sábio", "para": "Loja de Bebidas", "tipo": "sede_em"},
+    {"de": "Hereges do Mais Sábio", "para": "Altenus Gravisdel", "tipo": "inimigo_de"},
+    {"de": "Hereges do Mais Sábio", "para": "Templo de Selimon", "tipo": "inimigo_de"},
+    {"de": "Hereges do Mais Sábio", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Herege", "para": "Hereges do Mais Sábio", "tipo": "membro_de"},
+    {"de": "Herege", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Templo de Selimon", "para": "Ender", "tipo": "fica_em"},
+    {"de": "Templo de Selimon", "para": "Selimon", "tipo": "relacionado_a"},
+    {"de": "Templo de Selimon", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Templo de Cambu", "para": "Ender", "tipo": "fica_em"},
+    {"de": "Templo de Cambu", "para": "Cambu", "tipo": "relacionado_a"},
+    {"de": "Templo de Cambu", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Taverna dos Deuses", "para": "Ender", "tipo": "fica_em"},
+    {"de": "Taverna dos Deuses", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Taverna do Sul", "para": "Ender", "tipo": "fica_em"},
+    {"de": "Taverna do Sul", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Ruas dos Casebres", "para": "Ender", "tipo": "fica_em"},
+    {"de": "Ruas dos Casebres", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Loja de Bebidas", "para": "Ender", "tipo": "fica_em"},
+    {"de": "Loja de Bebidas", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Guilda de Ladrões de Ender", "para": "Ender", "tipo": "sede_em"},
+    {"de": "Guilda de Ladrões de Ender", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Homem Louro de Bigode", "para": "Taverna do Sul", "tipo": "fica_em"},
+    {"de": "Homem Louro de Bigode", "para": "Hereges do Mais Sábio", "tipo": "aliado_de"},
+    {"de": "Homem Louro de Bigode", "para": "A Grande Feira", "tipo": "aparece_em"},
+    {"de": "Selimon", "para": "Ender", "tipo": "patrono_de"},
+    {"de": "Cambu", "para": "Ender", "tipo": "patrono_de"},
+    {"de": "O Mais Sábio", "para": "Hereges do Mais Sábio", "tipo": "patrono_de"},
+    {"de": "O Mais Sábio", "para": "A Grande Feira", "tipo": "aparece_em"}
+  ]
+}

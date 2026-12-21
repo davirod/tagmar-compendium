@@ -1,0 +1,1049 @@
+{
+ "livro": "023",
+ "paginas": [
+  51,
+  64
+ ],
+ "entidades": [
+  {
+   "nome": "Alma dos Mártires",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Espada de mão e meia de empunhadura de prata e lâmina de metal esbranquiçado, com o emblema da casa Lâmina Branca (espada misturada a uma balança) gravado. Aprisiona almas de justos e as libera para lutar ao lado do portador.",
+   "campos": {
+    "Tipo": "Espada de Mão e Meia (origem sacro-profana, raridade única)",
+    "Poderes": "Espada de mão e meia +1, com 25% de dano adicional em demônios e mortos-vivos enquanto o usuário está vivo (EF acima de -15). Abaixo de -15 de EF vira +4, brilha e libera um número de guerreiros igual ao estágio do portador (com os mesmos poderes); o portador recupera toda a EF e dobra a EH por um número de rodadas igual a Estágio mais Físico, depois vira pó e sua alma fica presa na espada.",
+    "Maldições": "O portador não consegue largá-la depois de perder toda a EH. Só justos e bravos a empunham.",
+    "História": "Azherim, paladino de Crizagom, teve a alma selada na arma pelo malefício do bankdi Tressar. Após 99 guerreiros perderem a alma nela, Azherim sacrificou a sua para quebrar a maldição e só a tornou sagrada.",
+    "Onde está": "Enterrada com seu último portador, paladino de Crizagom morto na Batalha dos Mil Mártires, em cripta selada e apagada dos registros da ordem."
+   },
+   "paginas": [
+    51,
+    52
+   ]
+  },
+  {
+   "nome": "Arco de Aglaio",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Arco composto de ameixeira de cor entre negro e púrpura, corda avermelhada como cobre e o nome Aglaio gravado em élfico na empunhadura.",
+   "campos": {
+    "Tipo": "Arco Composto (origem sagrada, raridade único)",
+    "Poderes": "Arco composto +2 que dobra o dano causado à EF, sem ignorar a EH (exceto nos casos do Livro de Regras). Para ativar, o usuário sacrifica metade da EF e mantém a flecha na corda por uma rodada; a flecha avermelhada rompe qualquer magia que a desviasse.",
+    "História": "Aglaio, herói humano, com o arco consagrado pelo sacerdote de Parom Eindar, matou de longe o demonista Darnug em seu castelo, no topo de uma castanheira."
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Arco Negro",
+   "tipo": "item",
+   "aliases": [
+    "Arco Negro de Cruine",
+    "O Maldito Arco Infernal"
+   ],
+   "resumo": "Arco composto negro de pontas de chifres entalhados e corda de cânhamo negra, construído pelo lenhador Uven sob as ordens de uma voz misteriosa.",
+   "campos": {
+    "Tipo": "Arco Composto (origem sagrada ou demoníaca, a escolha do mestre; raridade única ou dupla, a escolha do mestre)",
+    "Poderes": "Arco composto +2; toda falha (campo branco da Tabela de resolução) vira acerto de 25%. Só funcionam flechas negras, como as feitas por Uven.",
+    "História": "Dizem que a voz era a de Cruine, que escolheu Uven como enviado; os sacerdotes de Cruine negam que Uven fosse da ordem e sugerem poder demoníaco dos Príncipes do Inferno. Desapareceu após a guerra contra a Seita e virou mito de taverna.",
+    "Onde está": "Desaparecido."
+   },
+   "paginas": [
+    52,
+    53
+   ]
+  },
+  {
+   "nome": "Arien, A Luz-Guia",
+   "tipo": "item",
+   "aliases": [
+    "Arien"
+   ],
+   "resumo": "Arco de guerra de madeira levemente dourada das Florestas Douradas Élficas de Âmiem, com runas mágicas, uma gema verde e corda que parece de ouro. Batizado com o nome da nora do criador.",
+   "campos": {
+    "Tipo": "Arco de Guerra (origem arcana, raridade única)",
+    "Poderes": "Dispara flechas de luz 2 vezes ao dia. Depois de mais de 2 meses de uso, uma vez por mês dispara uma flecha brilhante que marca o alvo indefinidamente, e o dono sente a direção do alvo. Arco de guerra +3 contra humanos.",
+    "Requisitos": "Só pode ser usado por elfos.",
+    "História": "Genliri do Cair-da-Folha o fez ao filho Lerin, rastreador de elite; depois que humanos destruíram a vila e mataram a família de Lerin, o mais antigo arcano da Floresta Dourada o encantou, com a condição de Genliri nunca criar outra arma."
+   },
+   "paginas": [
+    53,
+    54
+   ]
+  },
+  {
+   "nome": "Axa do Fogo Invernal",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Aparentemente apenas um anel dourado com inscrições em demoníaco, forjado por Mesgior em metal dos planos infernais; sua verdadeira função é roubar almas valiosas e corromper os usuários.",
+   "campos": {
+    "Tipo": "Axa de Armas, na forma de anel (origem demoníaca, raridade única)",
+    "Poderes": "Ao dizer \"Eu aceito\", o anel libera uma chama que sempre toma a forma de uma Axa de Armas, de cor variável conforme o dono; por ser imaterial, +5 na tabela de ataque e +5 de dano por frio.",
+    "Maldições": "Rouba a alma do portador e a envia ao inferno; sem a alma o usuário não pode evoluir até recuperá-la.",
+    "História": "Era para ser presente a Dirval Pétala Cinza, elfo dourado devoto de Palier recém-iniciado na Ordem da Luz; um andarilho o entregou como agradecimento por hospedagem e levou algo muito importante dele."
+   },
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "nome": "Blur'ator",
+   "tipo": "item",
+   "aliases": [
+    "Blur'ator, O Guarda do Salão das Estrelas"
+   ],
+   "resumo": "Machado de guerra de lâmina com diamantes incrustados lembrando o topo do Salão das Estrelas de Blur e haste branca com inscrições em anão, as palavras de Bodorl. Feito de uma liga chamada Bordorlum por mestres ferreiros anões.",
+   "campos": {
+    "Tipo": "Machado de Guerra (origem sagrada, raridade única)",
+    "Poderes": "Machado de guerra +4. Quando o alvo é acertado pela primeira vez na EF (ou 100% da EH), seu Karma cai a 0 se falhar em Resistência à Magia contra força de ataque 15; se resistir, cai 50%. Causa dano adicional na EH igual ao Karma eliminado dividido por 2 (arredondado para cima). Uma vez por combate.",
+    "Requisitos": "Só anões; um não anão que o use fica com Karma 0 até largar a arma e descansar.",
+    "História": "Entregue a Bodorl, sacerdote de Blator que salvou o povo anão e do qual vem Blur; passou aos líderes do clã Turbom e foi portado por Nader na batalha da Planície Cinzenta. Olber o sepultou em segredo na cripta de Nader.",
+    "Onde está": "Em cripta secreta, rumores dizem que perto da entrada de Blur, num vale que Olber visitou."
+   },
+   "paginas": [
+    54,
+    55
+   ]
+  },
+  {
+   "nome": "Condenação Eterna & Salvação Final",
+   "tipo": "item",
+   "aliases": [
+    "Condenação Eterna",
+    "Salvação Final",
+    "Marreta da Condenação Eterna",
+    "Mangual da Salvação"
+   ],
+   "resumo": "Par de armas opostas: a Marreta de Guerra da Condenação Eterna (haste negra, ponta vermelho-escura com duas runas demoníacas de cada lado), profana, e o Mangual da Salvação Final (cabo de marfim, esfera branca pulsante com a runa élfica Liberdade), sagrado.",
+   "campos": {
+    "Tipo": "Marreta de Guerra e Mangual (origem profana e sagrada respectivamente, raridade únicas)",
+    "Poderes": "Ambas são armas +3. Os que morrem pela Condenação Eterna fazem Resistência à Magia contra força 8 ou viram zumbis; o encanto só cessa se tocados pela Salvação Final.",
+    "História": "Um guerreiro da Seita levantava seus mortos com a marreta, ao nomear um príncipe infernal. Sacerdotes de Palier, ajudados pelo Mais Sábio, obtiveram o mangual, que libertava os zumbis. Depois da guerra nunca mais se ouviu delas; rumores dizem que a Seita reachou a marreta e que a Ordem de Palier procura o mangual, o que ela nega."
+   },
+   "paginas": [
+    55,
+    56
+   ]
+  },
+  {
+   "nome": "Coração de Jade",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Cimitarra de aço de coloração levemente esmeralda, com pequenas pedras verdes ao longo da lâmina e uma gema lapidada em forma de coração no cabo. Forjada por Jizrel, sacerdote meio-elfo de Maira Vet.",
+   "campos": {
+    "Tipo": "Cimitarra (origem sagrada, raridade único)",
+    "Poderes": "Criada para combater demônios e mortos-vivos: +5 contra mortos-vivos e +8 contra demônios; contra outras criaturas causa metade do dano e não dá bônus.",
+    "História": "Jizrel obteve o aço com os anões dos montes Crássios e a jade de um Dragão de Gelo, Névoa Gélida, perdendo o braço esquerdo; forjou num oásis ao sul da terra das brumas. O rastreador Jamal Vento Vivo levou a cimitarra e matou o demônio Azenlort nos Campos Brancos, morrendo numa caravana; pediu que a arma fosse enterrada com ele no deserto.",
+    "Onde está": "Enterrada com Jamal no deserto."
+   },
+   "paginas": [
+    56,
+    57
+   ]
+  },
+  {
+   "nome": "Doruntar, A Lâmina que Retorna",
+   "tipo": "item",
+   "aliases": [
+    "Doruntar"
+   ],
+   "resumo": "Machado crescente que, encontrado, é só um machado de pedra negra; após um mês nas mãos de um guerreiro hábil a haste vira vermelho vivo com sulcos azuis e a lâmina brilha do rosa ao azul. Criado pelos anões no Segundo Ciclo, considerado a mais bela lâmina já forjada.",
+   "campos": {
+    "Tipo": "Machado Crescente (origem sagrada, raridade único)",
+    "Poderes": "Machado crescente +4, indestrutível por meios mundanos, que só sofre dano de magias muito poderosas. Revela o poder após 1 mês com guerreiro com ao menos CmM 15; após 6 meses retorna instantaneamente à mão do dono dizendo a palavra Mon, a qualquer distância, absorvendo 5 de karma por uso. O artefato não informa esse poder.",
+    "Requisitos": "Que reconheça o invocador como mestre.",
+    "História": "Haste de liga de anilien e sangue de dragão. Foi dado ao sacerdote Doruntar Forja-Fria, invencível até morrer defendendo uma fortaleza anã contra os Esquecidos, num lugar perdido após a Grande Falha."
+   },
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Epona, A Rainha dos Cavalos",
+   "tipo": "item",
+   "aliases": [
+    "Epona"
+   ],
+   "resumo": "Lança de cavalaria que parece um chifre de unicórnio gigante, branca e pálida, de osso espiralado, com guarda para a mão. Feita do chifre de um unicórnio morto, transformado por um Sidhe.",
+   "campos": {
+    "Tipo": "Lança de Cavalaria (origem arcana, raridade única)",
+    "Poderes": "Lança de cavalaria +5, praticamente indestrutível por meios mundanos ou mágicos conhecidos. Lança automaticamente sobre a montaria do usuário a magia Elo Animal nível 15, só se a montaria for equina.",
+    "História": "Líliam Rio-Verde, guerreira de Verrogar, matou três caçadores que atacavam unicórnios; o unicórnio ferido lhe prometeu um presente e um elfo muito alto e muito branco (Sidhe) transformou o chifre em lança."
+   },
+   "paginas": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "nome": "Espada de Meriam",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Espada comum cujo nome do alvo aparece em letras de luz na lâmina quando seu efeito é ativado. Fruto do fracasso de Meriam em salvar a mãe, Elar, do demônio Huihran.",
+   "campos": {
+    "Tipo": "Espada (origem sagrada, raridade única)",
+    "Poderes": "O usuário escolhe um demônio específico (basta tê-lo visto); após 2 dias a arma dá +5 em Dano, Ataque e testes de habilidades relacionados contra ele, e envia sonhos dos lugares por onde ele passa. Duram 12 dias.",
+    "Requisitos": "Só sacerdotes e pessoas de muita fé, estágio 13 ou superior.",
+    "Maldições": "Se o usuário fracassar (não matar o alvo), fica com -3 em Dano, Ataque e Habilidades por 7 dias, mesmo sem empunhar a espada.",
+    "História": "Meriam, meio-elfo e sacerdote de Crizagom, usou o sangue seco da espada encontrada nas ruínas para localizar Huihran e o matou perto das Florestas de Siltam; voltou a Donatar sem a espada, hoje uma lenda.",
+    "Onde está": "Desconhecido."
+   },
+   "paginas": [
+    59,
+    60
+   ]
+  },
+  {
+   "nome": "Esquecimento Profano",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Gládio feito de estuanor, de negro tão forte que parece engolir a luz, com imagem meio borrada. Usado pelos assassinos da Seita para raptar líderes e guerreiros adversários, apagando suas memórias para convertê-los aos bankdis.",
+   "campos": {
+    "Tipo": "Gládio (origem profana, raridade única)",
+    "Poderes": "Gládio +3 que absorve a luz ao redor da lâmina. Uma vez por mês, um ataque que atinja a EF ou 100% da EH rouba lembranças como a magia Esquecimento nível 10, mas permanente; resistência à magia contra força 13. Recupera-se destruindo o artefato ou com Quebra de Encantos no nível adequado.",
+    "História": "Abandonado pela Seita após o aparecimento dos Príncipes infernais; paradeiro desconhecido.",
+    "Nota": "O livro grafa o metal \"Estuanor\" e também \"estuanor\"; o sumário e a tabela de materiais chamam o minério de esteanor."
+   },
+   "paginas": [
+    60
+   ]
+  },
+  {
+   "nome": "Etos Seranatiel, A Semente do Mal",
+   "tipo": "item",
+   "aliases": [
+    "A Semente do Mal",
+    "Etos Seranatiel"
+   ],
+   "resumo": "Espada de lâmina negra, levemente mais fina que o normal, de bainha ornada com ônix e opalas, que jaz com o corpo de Seret Analiom, elfo que descobriu o karma infernal.",
+   "campos": {
+    "Tipo": "Espada (origem profana, raridade única)",
+    "Poderes": "Espada +2 que corrompe progressivamente o usuário, tornando-o maligno, arrogante e com senso de realidade distorcido. Nas mãos de um elfo negro, o espírito de Seret Analiom reencarna, destruindo a alma do elfo.",
+    "História": "Seret, grande líder de Lar, lançou uma maldição que transforma pele e alma de quem usar o karma infernal que descobriu; supõe-se que a espada sirva de catalisador. Seu filho Sirgrad escondeu o corpo numa caverna fora de Lar antes que os Arquimagos do Conselho Élfico o destruíssem.",
+    "Onde está": "Na tumba de Seret Analiom, num salão com armadilhas, numa caverna fora de Lar."
+   },
+   "paginas": [
+    61
+   ]
+  },
+  {
+   "nome": "Garra de Ocantir",
+   "tipo": "item",
+   "aliases": [],
+   "resumo": "Punhal de empunhadura em forma de chave de várias pontas, branca na guarda e vermelha na lâmina, feito de uma garra do Dragão Vermelho Ocantir.",
+   "campos": {
+    "Tipo": "Punhal (origem arcana, raridade única)",
+    "Poderes": "Ignora qualquer equipamento de defesa, mesmo mágico, causando dano como se o alvo não usasse armadura (defesa L), mas conta a Agilidade; não soma a absorção da armadura na EF.",
+    "História": "Ocantir governava um pequeno reino em Abadom com seus moradores como servos. Ariadne Escama Dourada o matou, mas Naliel, a jovem entregue a ele como esposa, a matou com a garra quebrada. O punhal virou chave da Sala Mortuária do Dragão, guardada por Naliel; o reino foi destruído por outros dragões em 1478.",
+    "Onde está": "Desconhecido."
+   },
+   "paginas": [
+    61,
+    62
+   ]
+  },
+  {
+   "nome": "Guardião da Rosa dos Ventos",
+   "tipo": "item",
+   "aliases": [
+    "Guardiões da Rosa dos Ventos",
+    "Rosa dos Ventos"
+   ],
+   "resumo": "Quatro armas de mesmo nome, cada uma ligada a um ponto cardeal e a um elemento: lança leve (Norte), axa de armas (Leste), arco simples (Oeste) e espada montante (Sul), cada uma com uma runa ancestral. Criadas por arcanos para defender sua cidadela de cultistas de falsos deuses e depois espalhadas pelo mago-rei Noctes aos quatro cantos do mundo.",
+   "campos": {
+    "Tipo": "Lança Leve, Arco Simples, Axa de Armas e Espada Montante (origem arcana, raridade única)",
+    "Poderes": "Cada arma tem Manipulação do seu elemento (Geo, Aero, Piro ou Hidro). Sozinha: nível 3; com 2 armas a pelo menos 500 m: 5; 3 armas: 7; 4 armas: 9. Se a Rosa dos Ventos for invocada, o alcance da sinergia aumenta dez vezes e liberta o verdadeiro poder. Norte: lança +4, Aeromanipulação 3x/dia; arremessada vira raio que ignora armadura e causa 40 pontos extras (Raio Elétrico 10). Leste: axa +4, Piromanipulação 3x/dia; vira magma, +10 de dano e derrete armaduras. Oeste: arco +4, Hidromanipulação 3x/dia; as flechas viram Dardos de Gelo nível 10. Sul: espada montante +4, Geomanipulação 3x/dia; transforma em estátua por 2 horas quem corta, se falhar em Resistência Física contra força 12.",
+    "História": "No fim do Segundo Ciclo, durante a guerra entre a Nação Livre Ragim e Gerpum, o mago-rei Noctes Chama-Anil achou as ruínas do Templo dos Ventos Ancestrais e dispôs de pergaminhos com a localização das armas. Depois da guerra as escondeu em lugares de difícil acesso nos quatro cantos do mundo.",
+    "Onde está": "Escondidas em quatro pontos distantes do mundo."
+   },
+   "paginas": [
+    62,
+    63,
+    64
+   ]
+  },
+  {
+   "nome": "Azherim",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Paladino de Crizagom, filho de Joscar Lâmina Branca, que empunhou a espada que se tornou Alma dos Mártires.",
+   "campos": {
+    "Profissão": "paladino de Crizagom",
+    "Raça": "humano"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Tressar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Poderoso mago bankdi, outrora convertido pela Seita, que matou Azherim e selou sua alma na espada.",
+   "campos": {
+    "Profissão": "mago demonista"
+   },
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Aglaio",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Herói humano que matou o demonista Darnug com um disparo único.",
+   "campos": {
+    "Raça": "humano"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Eindar",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote de Parom que consagrou o arco de Aglaio.",
+   "campos": {
+    "Profissão": "sacerdote de Parom"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Darnug",
+   "tipo": "personagem",
+   "aliases": [
+    "Darnug o Demonista"
+   ],
+   "resumo": "Demonista líder, senhor de uma fortaleza e de exércitos de mortos-vivos, morto por Aglaio.",
+   "campos": {
+    "Profissão": "demonista"
+   },
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Uven",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Jovem lenhador humano que, guiado por uma voz, construiu o Arco Negro.",
+   "campos": {
+    "Raça": "humano",
+    "Profissão": "lenhador"
+   },
+   "paginas": [
+    53
+   ]
+  },
+  {
+   "nome": "Genliri do Cair-da-Folha",
+   "tipo": "personagem",
+   "aliases": [
+    "Genliri"
+   ],
+   "resumo": "Artesão da Floresta Dourada, criador do arco Arien para o filho Lerin.",
+   "campos": {
+    "Raça": "elfo dourado",
+    "Profissão": "artesão"
+   },
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "nome": "Lerin",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Rastreador de elite elfo, filho de Genliri, que perdeu a família para invasores humanos e recebeu o arco Arien.",
+   "campos": {
+    "Raça": "elfo",
+    "Profissão": "rastreador"
+   },
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "nome": "Mesgior",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Demônio antigo que forjou a Axa do Fogo Invernal.",
+   "campos": {},
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "nome": "Dirval Pétala Cinza",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Nobre guerreiro elfo dourado, devoto de Palier, recém-iniciado na Ordem da Luz, que recebeu a Axa do Fogo Invernal e perdeu a alma. Paradeiro desconhecido.",
+   "campos": {
+    "Raça": "elfo dourado"
+   },
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "nome": "Bodorl",
+   "tipo": "personagem",
+   "aliases": [
+    "Bordorl"
+   ],
+   "resumo": "Sacerdote de Blator que se dedicou à salvação do povo anão; Blur é seu maior legado. O Blur'ator foi forjado em sua homenagem.",
+   "campos": {
+    "Raça": "anão",
+    "Profissão": "sacerdote de Blator"
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Nader",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Último portador do Blur'ator, que pereceu na batalha da Planície Cinzenta.",
+   "campos": {
+    "Raça": "anão"
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Olber",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Líder do clã Turbom que sepultou em segredo o Blur'ator e, por outra passagem, a maça Hongor-Tun junto a Grullen.",
+   "campos": {
+    "Raça": "anão",
+    "Cargo": "líder do clã Turbom"
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Jizrel",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote meio-elfo de Maira Vet que forjou a Coração de Jade, perdendo o braço esquerdo ao obter a gema.",
+   "campos": {
+    "Raça": "meio-elfo",
+    "Profissão": "sacerdote de Maira Vet"
+   },
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Jamal Vento Vivo",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Rastreador devoto de Maira Vet que acompanhou Jizrel e matou o demônio Azenlort com a cimitarra.",
+   "campos": {
+    "Profissão": "rastreador"
+   },
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Névoa Gélida",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Dragão de Gelo dono da gema de jade usada na Coração de Jade.",
+   "campos": {},
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Azenlort",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Demônio que caça almas nos Campos Brancos, morto por Jamal.",
+   "campos": {},
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Doruntar Forja-Fria",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Sacerdote anão que recebeu o machado e criou a magia para fazê-lo voltar à mão; morreu defendendo uma fortaleza anã contra os Esquecidos.",
+   "campos": {
+    "Raça": "anão",
+    "Profissão": "sacerdote"
+   },
+   "paginas": [
+    57
+   ]
+  },
+  {
+   "nome": "Líliam Rio-Verde",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Guerreira de Verrogar, vinda de uma vila próxima aos Montes Crássios, que matou três caçadores de unicórnios e recebeu a lança Epona.",
+   "campos": {
+    "Profissão": "guerreira"
+   },
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Ferrian",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Cavalo de Líliam, que passou a falar em sua mente após ela receber Epona.",
+   "campos": {},
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Meriam",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Meio-elfo, sacerdote de Crizagom de patente renomada, que criou a Espada de Meriam para matar o demônio Huihran.",
+   "campos": {
+    "Raça": "meio-elfo",
+    "Profissão": "sacerdote de Crizagom"
+   },
+   "paginas": [
+    59,
+    60
+   ]
+  },
+  {
+   "nome": "Huihran",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Demônio que raptou Elar e outras quatro moças e foi morto por Meriam.",
+   "campos": {},
+   "paginas": [
+    59,
+    60
+   ]
+  },
+  {
+   "nome": "Seret Analiom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Grande líder de Lar que se perdeu ao descobrir o karma infernal e lançou uma maldição duradoura; seu corpo jaz numa tumba com a espada.",
+   "campos": {
+    "Raça": "elfo"
+   },
+   "paginas": [
+    61
+   ]
+  },
+  {
+   "nome": "Sirgrad Analiom",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Filho de Seret, que escondeu o corpo do pai numa caverna e a transformou em tumba.",
+   "campos": {
+    "Raça": "elfo"
+   },
+   "paginas": [
+    61
+   ]
+  },
+  {
+   "nome": "Ocantir",
+   "tipo": "criatura",
+   "aliases": [],
+   "resumo": "Dragão Vermelho territorial e altivo que formou um pequeno reino em Abadom, com os moradores como servos; morto por Ariadne Escama Dourada.",
+   "campos": {
+    "Categoria": "Dragão Vermelho",
+    "Habitat": "Abadom"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Ariadne Escama Dourada",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Renomada caçadora de dragões, única sobrevivente do grupo que matou Ocantir; morta por Naliel.",
+   "campos": {
+    "Profissão": "caçadora de dragões"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Naliel",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Virgem entregue como esposa a Ocantir, que matou Ariadne com a garra do dragão e guardou a Sala Mortuária.",
+   "campos": {},
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Noctes Chama-Anil",
+   "tipo": "personagem",
+   "aliases": [
+    "Noctes"
+   ],
+   "resumo": "Mago-rei de Gerpum no fim do Segundo Ciclo, que reuniu e depois espalhou os Guardiões da Rosa dos Ventos.",
+   "campos": {
+    "Profissão": "mago-rei"
+   },
+   "paginas": [
+    62,
+    63
+   ]
+  },
+  {
+   "nome": "Gerpum",
+   "tipo": "reino",
+   "aliases": [
+    "Reino de Gerpum"
+   ],
+   "resumo": "Reino comandado pelo mago-rei Noctes, em guerra contra a Nação Livre Ragim.",
+   "campos": {
+    "Governante": "Noctes Chama-Anil"
+   },
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Nação Livre Ragim",
+   "tipo": "reino",
+   "aliases": [
+    "Ragim"
+   ],
+   "resumo": "Potência bélica expansionista que fez guerra contra Gerpum no fim do Segundo Ciclo.",
+   "campos": {},
+   "paginas": [
+    62
+   ]
+  },
+  {
+   "nome": "Templo dos Ventos Ancestrais",
+   "tipo": "local",
+   "aliases": [],
+   "resumo": "Ruínas onde Noctes achou os pergaminhos com a localização das armas; depois o pergaminho foi encantado para ficar invisível e carregado pelo vento.",
+   "campos": {},
+   "paginas": [
+    63
+   ]
+  },
+  {
+   "nome": "Verrogar",
+   "tipo": "reino",
+   "aliases": [],
+   "resumo": "Reino belicoso e expansionista, pátria de Líliam; faz fronteira com Dantsem.",
+   "campos": {},
+   "paginas": [
+    58
+   ]
+  },
+  {
+   "nome": "Clã Turbom",
+   "tipo": "organizacao",
+   "aliases": [
+    "Turbom"
+   ],
+   "resumo": "Clã anão que herdou o Blur'ator; seu líder Olber sepultou secretamente a arma.",
+   "campos": {
+    "Líder": "Olber"
+   },
+   "paginas": [
+    55
+   ]
+  },
+  {
+   "nome": "Ordem da Luz",
+   "tipo": "organizacao",
+   "aliases": [],
+   "resumo": "Ordem em que Dirval foi iniciado e depois expulso.",
+   "campos": {},
+   "paginas": [
+    54
+   ]
+  },
+  {
+   "nome": "Sidhe",
+   "tipo": "raca",
+   "aliases": [],
+   "resumo": "Ser élfico, muito alto, magro e de pele estranhamente branca, que encantou a lança Epona.",
+   "campos": {},
+   "paginas": [
+    58,
+    59
+   ]
+  },
+  {
+   "nome": "Seita",
+   "tipo": "organizacao",
+   "aliases": [
+    "a Seita"
+   ],
+   "resumo": "Poder demoníaco que promoveu guerra de invasão contra Tagmar.",
+   "campos": {},
+   "paginas": [
+    51
+   ]
+  },
+  {
+   "nome": "Mais Sábio",
+   "tipo": "personagem",
+   "aliases": [],
+   "resumo": "Figura cujo surgimento ajudou a Ordem de Palier a obter a Salvação Final e virou a guerra contra a Seita; o livro não o descreve.",
+   "campos": {},
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Maira Vet",
+   "tipo": "divindade",
+   "aliases": [],
+   "resumo": "Divindade cultuada por Jizrel e Jamal.",
+   "campos": {},
+   "paginas": [
+    56
+   ]
+  },
+  {
+   "nome": "Batalha dos Mil Mártires",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Batalha em que morreu o último portador da Alma dos Mártires.",
+   "campos": {},
+   "paginas": [
+    52
+   ]
+  },
+  {
+   "nome": "Batalha da Planície Cinzenta",
+   "tipo": "evento",
+   "aliases": [],
+   "resumo": "Batalha da coalizão Magna contra as Legiões Infernais, em que Nader morreu portando o Blur'ator.",
+   "campos": {},
+   "paginas": [
+    55
+   ]
+  }
+ ],
+ "relacoes": [
+  {
+   "de": "Azherim",
+   "para": "Alma dos Mártires",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Azherim",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Tressar",
+   "para": "Azherim",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Tressar",
+   "para": "Seita",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Alma dos Mártires",
+   "para": "Batalha dos Mil Mártires",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Aglaio",
+   "para": "Arco de Aglaio",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Eindar",
+   "para": "Arco de Aglaio",
+   "tipo": "criou"
+  },
+  {
+   "de": "Eindar",
+   "para": "Parom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Aglaio",
+   "para": "Darnug",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Uven",
+   "para": "Arco Negro",
+   "tipo": "criou"
+  },
+  {
+   "de": "Arco Negro",
+   "para": "Cruine",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Genliri do Cair-da-Folha",
+   "para": "Arien, A Luz-Guia",
+   "tipo": "criou"
+  },
+  {
+   "de": "Lerin",
+   "para": "Arien, A Luz-Guia",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Genliri do Cair-da-Folha",
+   "para": "Lerin",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Arien, A Luz-Guia",
+   "para": "Âmiem",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Mesgior",
+   "para": "Axa do Fogo Invernal",
+   "tipo": "criou"
+  },
+  {
+   "de": "Dirval Pétala Cinza",
+   "para": "Axa do Fogo Invernal",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Dirval Pétala Cinza",
+   "para": "Ordem da Luz",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Dirval Pétala Cinza",
+   "para": "Palier",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Bodorl",
+   "para": "Blur",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Bodorl",
+   "para": "Blator",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Blur'ator",
+   "para": "Bodorl",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Nader",
+   "para": "Blur'ator",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Nader",
+   "para": "Clã Turbom",
+   "tipo": "membro_de"
+  },
+  {
+   "de": "Olber",
+   "para": "Clã Turbom",
+   "tipo": "lidera"
+  },
+  {
+   "de": "Nader",
+   "para": "Batalha da Planície Cinzenta",
+   "tipo": "participou_de"
+  },
+  {
+   "de": "Blur'ator",
+   "para": "Clã Turbom",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Condenação Eterna & Salvação Final",
+   "para": "Seita",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Condenação Eterna & Salvação Final",
+   "para": "Ordem de Palier",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Condenação Eterna & Salvação Final",
+   "para": "Mais Sábio",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Jizrel",
+   "para": "Coração de Jade",
+   "tipo": "criou"
+  },
+  {
+   "de": "Jizrel",
+   "para": "Maira Vet",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Jamal Vento Vivo",
+   "para": "Maira Vet",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Jamal Vento Vivo",
+   "para": "Coração de Jade",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Jamal Vento Vivo",
+   "para": "Azenlort",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Jizrel",
+   "para": "Névoa Gélida",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Jizrel",
+   "para": "Jamal Vento Vivo",
+   "tipo": "aliado_de"
+  },
+  {
+   "de": "Doruntar Forja-Fria",
+   "para": "Doruntar, A Lâmina que Retorna",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Doruntar, A Lâmina que Retorna",
+   "para": "Anilien",
+   "tipo": "relacionado_a"
+  },
+  {
+   "de": "Líliam Rio-Verde",
+   "para": "Epona, A Rainha dos Cavalos",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Líliam Rio-Verde",
+   "para": "Verrogar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Ferrian",
+   "para": "Líliam Rio-Verde",
+   "tipo": "serve_a"
+  },
+  {
+   "de": "Sidhe",
+   "para": "Epona, A Rainha dos Cavalos",
+   "tipo": "criou"
+  },
+  {
+   "de": "Verrogar",
+   "para": "Dantsem",
+   "tipo": "faz_fronteira_com"
+  },
+  {
+   "de": "Meriam",
+   "para": "Espada de Meriam",
+   "tipo": "criou"
+  },
+  {
+   "de": "Meriam",
+   "para": "Crizagom",
+   "tipo": "cultua"
+  },
+  {
+   "de": "Meriam",
+   "para": "Huihran",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Esquecimento Profano",
+   "para": "Seita",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Seret Analiom",
+   "para": "Etos Seranatiel, A Semente do Mal",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Sirgrad Analiom",
+   "para": "Seret Analiom",
+   "tipo": "parente_de"
+  },
+  {
+   "de": "Seret Analiom",
+   "para": "Lar",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Ocantir",
+   "para": "Abadom",
+   "tipo": "habita"
+  },
+  {
+   "de": "Garra de Ocantir",
+   "para": "Ocantir",
+   "tipo": "originario_de"
+  },
+  {
+   "de": "Naliel",
+   "para": "Garra de Ocantir",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Ariadne Escama Dourada",
+   "para": "Ocantir",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Naliel",
+   "para": "Ariadne Escama Dourada",
+   "tipo": "inimigo_de"
+  },
+  {
+   "de": "Noctes Chama-Anil",
+   "para": "Gerpum",
+   "tipo": "governa"
+  },
+  {
+   "de": "Gerpum",
+   "para": "Nação Livre Ragim",
+   "tipo": "em_guerra_com"
+  },
+  {
+   "de": "Guardião da Rosa dos Ventos",
+   "para": "Noctes Chama-Anil",
+   "tipo": "pertence_a"
+  },
+  {
+   "de": "Guardião da Rosa dos Ventos",
+   "para": "Templo dos Ventos Ancestrais",
+   "tipo": "relacionado_a"
+  }
+ ]
+}
