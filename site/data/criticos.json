@@ -1,0 +1,95 @@
+{
+ "fonte": "Tabelas de Resolução (Projeto Tagmar), p. 2 — Tabela de Críticos",
+ "criticos": {
+  "Corte": {
+   "C": "O Oponente é decapitado",
+   "E": "100%. Corte vaza o olho. A dor paralisa o adversário por duas rodadas",
+   "Z": "100%. Corte grande no músculo inutiliza um braço por uma semana.",
+   "R": "75%. Corte mediano no músculo inutiliza um braço por 2 dias.",
+   "L": "75%. Corte na cabeça põe adversário em coma por 1 dia se ele não tiver usando elmo.",
+   "A": "50%. Com um belo golpe, não só atinge como desarma o inimigo.",
+   "B": "50%. Corte no ombro, impõe um ajuste de – 4 por 1 dia.",
+   "V": "25%. Corte leve no músculo do braço dá um ajuste de – 4 na próxima rodada."
+  },
+  "Esmagamento": {
+   "C": "Afundamento torácico destrói os pulmões.",
+   "E": "100%. Golpe no pulso destrói a articulação, obrigando a amputação em 2 dias. O inimigo é paralisado por duas rodadas.",
+   "Z": "100%. Pancada na cabeça. Elmo se parte (caso não seja mágico). Se não tiver Elmo entra em coma por 2 dias.",
+   "R": "75%. Pancada na cabeça. Elmo se parte (caso não seja mágico). Se não tiver Elmo fica desacordado por 2 horas e incapacito por 2 dias.",
+   "L": "75%. Escudo do inimigo se quebra (caso não seja mágico). Na ausência deste o braço quebra (cura em um mês).",
+   "A": "50%. Golpe no tórax derruba o adversário, que deixa cair o que tiver segurando.",
+   "B": "50%. Golpe duro no ombro, paralisa o oponente na próxima rodada",
+   "V": "25%. Golpe no ombro desequilibra o adversário na próxima rodada, dando um ajuste de – 4."
+  },
+  "Penetração": {
+   "C": "Golpe perfura o coração.",
+   "E": "100%. Estocada na mão, inutiliza permanentemente. A dor paralisa o inimigo por duas rodadas.",
+   "Z": "100%. Perfura o músculo do braço e o inutiliza por uma semana.",
+   "R": "75%. Perfura o músculo do braço e o inutiliza por 2 dias.",
+   "L": "75%. Golpe no tronco derruba o adversário se estiver usando escudo. Caso contrário incapacita- o por 2 dias.",
+   "A": "50% Estocada no peito paralisa o adversário nas próximas 2 rodadas.",
+   "B": "50%. Penetração causa ajuste de – 4 por 2 dias. Se for flecha o ajuste é de - 6 até que a mesma seja retirada.",
+   "V": "25% Estocada na perna reduz o movimento à metade e causa um ajuste de – 2 por 1 hora."
+  },
+  "Garras/Mordida": {
+   "C": "Força do golpe rasga a carótida.",
+   "E": "100%. Ataque no olho arranca o globo ocular e paralisa o adversário por duas rodadas.",
+   "Z": "100%. Ataque arranca uma orelha e paralisa o adversário por uma rodada.",
+   "R": "75%. Ataque rasga o braço causando um ajuste de - 8 por 2 dias.",
+   "L": "75%. A ferocidade do golpe derruba o adversário impedindo de atacar nas próximas 3 rodadas.",
+   "A": "50%. Feroz ataque na mão desarma o inimigo.",
+   "B": "50%. Rasgo na mão impede o adversário de realizar seu próximo ataque.",
+   "V": "25%. Ataque desequilibra o inimigo, levando-o a cair e perder uma rodada."
+  },
+  "Magia": {
+   "C": "Impacto total da magia mata o adversário.",
+   "E": "100% Impacto no pé do adversário o destrói, e ele fica paralisado por duas rodadas.",
+   "Z": "100%. O poder da magia leva o inimigo a inconsciência por um dia.",
+   "R": "75%. O poder da magia leva o inimigo a inconsciência por meia hora.",
+   "L": "75%. O potente impacto paralisa o adversário, impedindo de atacar nas próximas 3 rodadas.",
+   "A": "50%. A força da magia arremessa o adversário a 2 metros de distância, e ele deixa cair sua arma.",
+   "B": "50%. O poder da magia atordoa o inimigo, impedindo de realizar seu próximo ataque.",
+   "V": "25%. A magia foi evocada com maestria. Economizando 1 de karma OU causando +2 na FA."
+  },
+  "10 a 50 vezes o peso do atacante": {
+   "C": "100%. Golpe paralisa por uma rodada causando um ferimento fatal e impondo um ajuste de – 10, depois de 7 rodadas o oponente morre.",
+   "E": "100%. Ferimento no oponente reduz o número de ataques pela metade (se for só 1, passa a ser um a cada duas rodadas).",
+   "Z": "100%. Golpe paralisa o oponente por duas rodadas e impõe um ajuste de – 5 por 10 rodadas.",
+   "R": "75%. Golpe paralisa o oponente por uma rodada e impõe um ajuste de – 5 por 10 rodadas.",
+   "L": "75%. Ferimento desnorteia o oponente impedindo-o de atacar por duas rodadas.",
+   "A": "50%. Golpe faz com que o adversário se atrapalhe, impedindo-o de realizar sua próxima ação.",
+   "B": "50%. Golpe reduz a velocidade base à metade e impõe ao adversário um ajuste de – 3 por 5 rodadas.",
+   "V": "25%. Golpe impõe ao adversário um ajuste de - 3 por 5 rodadas."
+  },
+  "Peso acima de 50 vezes": {
+   "C": "100%. Ferimento no oponente reduz o número de ataques pela metade (se for só 1, passa a ser um a cada duas rodadas).",
+   "E": "100%. Golpe paralisa o oponente por uma rodada e impõe um ajuste de – 5 por 10 rodadas.",
+   "Z": "100%. Ferimento desnorteia o oponente impedindo-o de atacar por uma rodada.",
+   "R": "75%. Golpe reduz a velocidade base à metade e o impede de realizar sua próxima ação.",
+   "L": "75%. Golpe reduz a velocidade base à metade e impõe ao adversário um ajuste de – 3 por 5 rodadas",
+   "A": "50%. Golpe impõe ao adversário um ajuste de – 3 por 5 rodadas.",
+   "B": "50%. Golpe impõe ao adversário um ajuste de – 3 por 3 rodadas.",
+   "V": "25%. ataque preciso causa um ajuste de –5 no próximo ataque."
+  },
+  "Combate Desarmado": {
+   "C": "100%. Nocaute, oponente fica desmaiado por 1 hora e incapacitado por 2 dias.",
+   "E": "100%. Nocaute, oponente fica desmaiado por meia hora.",
+   "Z": "100%. Oponente tonto não ataca por duas rodadas.",
+   "R": "75%. Golpe desarma o oponente e o derruba, a arma cai a 3m dele.",
+   "L": "75%. A dor ou falta de ar deixam o oponente grogue. Ajuste de - 5 por 4 rodadas.",
+   "A": "50%. Inchaço e sangramento facial atrapalham a visão. Ajuste de - 3 por 6 rodadas.",
+   "B": "50%. Golpe desarma o oponente, e a arma cai a 2 m dele.",
+   "V": "25%. Golpe no ouvido causa desorientação. Ajuste de -3 por 3 rodadas."
+  }
+ },
+ "falha": {
+  "C": "Um golpe ruim. Erra o adversário.",
+  "E": "Descontrole dá um ajuste de – 3 nas próximas duas rodadas.",
+  "Z": "Descontrole dá um ajuste de – 4 nas próximas 3 rodadas.",
+  "R": "Ataque precipitado causa 25 % de dano em si mesmo.",
+  "L": "Ataque desastroso causa 50 % de dano em si mesmo.",
+  "A": "Sua arma escapa da sua mão, caindo a 3 metros de distância.",
+  "B": "Tropeção o impede de realizar seu próximo ataque.",
+  "V": "Faça um ataque no seu companheiro mais próximo."
+ }
+}
