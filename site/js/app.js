@@ -228,6 +228,9 @@ function listarEntidades() {
 function mostrarExplorar(id) {
   prepararExplorar();
   const ficha = $("#ficha");
+  // No celular a lista e a ficha se alternam: com um verbete aberto, só a ficha aparece.
+  $(".explorar").classList.toggle("com-ficha", Boolean(id));
+  ficha.scrollTop = 0;
   $$("#lista-entidades a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#/explorar/${encodeURIComponent(id)}`));
   const e = estado.porId.get(id);
   if (!e) {
@@ -247,6 +250,7 @@ function mostrarExplorar(id) {
   }
   const trechos = el("div", {}, el("p", { class: "nota" }, "Carregando trechos dos livros…"));
   const partes = [
+    el("a", { class: "voltar", href: "#/explorar" }, "‹ Todos os verbetes"),
     el("div", { class: "tipo", style: `color:${info.cor}` }, info.rotulo),
     el("h1", {}, e.nome),
     e.aliases?.length ? el("p", { class: "nota" }, `Também: ${e.aliases.join(", ")}`) : null,
