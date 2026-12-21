@@ -104,7 +104,7 @@ async function conversar({ modelo, mensagens, ferramentas, sinal }) {
   if (!r.ok || dados.error) {
     const erro = new Error(traduzirErro(r.status, dados.error));
     erro.status = r.status;
-    erro.bruto = dados.error?.message || "";
+    erro.bruto = `${dados.error?.message || ""} ${dados.error?.metadata?.raw || ""}`;
     throw erro;
   }
   const msg = dados.choices?.[0]?.message;
@@ -277,7 +277,40 @@ let modoAtual = "jogador";
 export async function perguntar({ pergunta, modo, historico = [], aoPasso = () => {}, sinal }) {
   modoAtual = modo;
   const uso = { entidades: new Set(), trechos: new Map() };
-  const modelo = modeloAtual() || "openrouter/auto";
+  // Modelos grátis caem com frequência (limite de uso, provedor fora do ar): há uma fila de reservas.
+  const escolhido = modeloAtual() || "openrouter/auto";
+  const catalogo = await listarModelos().catch(() => []);
+  const reservas = catalogo
+    .filter((m) => m.gratis && m.ferramentas && m.id !== escolhido)
+    .sort((a, b) => b.contexto - a.contexto)
+    .slice(0, 4)
+    .map((m) => m.id);
+  const fila = [escolhido, ...reservas];
+  let modelo = fila.shift();
+  const nomeDe = (id) => catalogo.find((m) => m.id === id)?.nome || id;
+  const trocavel = (e) => e.name !== "AbortError" && e.status !== 401 && fila.length > 0;
+  const chamar = async (ferr) => {
+    for (;;) {
+      try {
+        const msg = await conversar({ modelo, mensagens, ferramentas: ferr, sinal });
+        if (!(msg.tool_calls || []).length && !(msg.content || "").trim()) throw new Error("O modelo devolveu uma resposta vazia. Tente de novo ou troque de modelo.");
+        return msg;
+      } catch (e) {
+        // Modelo ou provedor sem suporte a ferramentas: segue só com a pré-busca.
+        if (ferr && (e.status === 404 || e.status === 400) && /tool/i.test(e.bruto || "")) {
+          ferramentas = ferr = null;
+          continue;
+        }
+        if (!trocavel(e)) {
+          if (modelo !== escolhido) e.message += " Os modelos de reserva também falharam.";
+          throw e;
+        }
+        const anterior = modelo;
+        modelo = fila.shift();
+        aoPasso(`${nomeDe(anterior)} não respondeu; tentando ${nomeDe(modelo)}…`);
+      }
+    }
+  };
 
   // Pré-busca: garante contexto mesmo com modelos que não usam ferramentas.
   aoPasso("Consultando o grafo…");
@@ -310,20 +343,10 @@ export async function perguntar({ pergunta, modo, historico = [], aoPasso = () =
     const ultima = rodada === MAX_RODADAS - 1;
     if (ultima) mensagens.push({ role: "user", content: "Agora escreva a resposta final com o que já foi encontrado." });
     aoPasso(rodada === 0 ? "Pensando…" : "Organizando a resposta…");
-    let msg;
-    try {
-      msg = await conversar({ modelo, mensagens, ferramentas: ultima ? null : ferramentas, sinal });
-    } catch (e) {
-      // Modelo ou provedor sem suporte a ferramentas: segue só com a pré-busca.
-      if (ferramentas && (e.status === 404 || e.status === 400) && /tool|function/i.test(e.bruto)) {
-        ferramentas = null;
-        msg = await conversar({ modelo, mensagens, ferramentas: null, sinal });
-      } else throw e;
-    }
+    const msg = await chamar(ultima ? null : ferramentas);
     const chamadas = msg.tool_calls || [];
     if (!chamadas.length) {
       const texto = (msg.content || "").trim();
-      if (!texto) throw new Error("O modelo devolveu uma resposta vazia. Tente de novo ou troque de modelo.");
       return { texto, entidades: [...uso.entidades].map((id) => estado.porId.get(id)), trechos: [...uso.trechos.values()], modelo };
     }
     mensagens.push({ role: "assistant", content: msg.content || "", tool_calls: chamadas });
