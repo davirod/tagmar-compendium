@@ -16,6 +16,7 @@ import * as ia from "./ia.js";
 import { normalizar } from "./texto.js";
 import { ehNumero, porVirgulas } from "./campos.js";
 import { montarFicha, blocosDeTexto, paragrafos } from "./conteudo.js";
+import * as caderno from "./caderno.js";
 
 const $ = (s, raiz = document) => raiz.querySelector(s);
 const $$ = (s, raiz = document) => [...raiz.querySelectorAll(s)];
@@ -170,7 +171,7 @@ const chipEntidade = (e) =>
 
 // ---------- navegação ----------
 
-const ABAS = ["perguntar", "explorar", "grafo", "sobre"];
+const ABAS = ["perguntar", "explorar", "grafo", "caderno", "sobre"];
 function rota() {
   const [, aba = "perguntar", resto = ""] = location.hash.split("/");
   const atual = ABAS.includes(aba) ? aba : "perguntar";
@@ -181,6 +182,7 @@ function rota() {
   }
   if (atual === "explorar") mostrarExplorar(decodeURIComponent(resto));
   if (atual === "grafo") mostrarGrafo();
+  if (atual === "caderno") mostrarCaderno();
   if (atual === "sobre") mostrarSobre();
 }
 
@@ -247,6 +249,8 @@ async function enviar() {
     if (livros.length) rodape.append(el("p", { class: "nota" }, `Consultado em: ${livros.join(" · ")}. Modelo: ${r.modelo}.`));
     cartao.append(rodape);
     historico.push({ pergunta, resposta: r.texto });
+    const salvo = caderno.guardar({ tipo: "pergunta", titulo: pergunta, corpo: r.texto, modo });
+    cartao.append(el("p", { class: "nota" }, "Guardada no seu ", el("a", { href: "#/caderno" }, "Caderno"), ". ", el("button", { type: "button", class: "link", onclick: (ev) => (caderno.apagar(salvo.id), ev.target.parentElement.remove()) }, "Não guardar")));
   } catch (e) {
     $$("li", passos).forEach((li) => li.classList.remove("ativo"));
     corpo.append(el("p", { class: "erro" }, e.message || String(e)));
@@ -367,6 +371,8 @@ function mostrarExplorar(id) {
         "Perguntar ao Compendium sobre isto"
       )
     ),
+    el("h2", {}, "Minhas notas"),
+    blocoDeNotas(e),
     grupos.size ? el("h2", {}, "Ligações") : null,
     grupos.size
       ? el("ul", { class: "relacoes" }, [...grupos.entries()].map(([rel, outros]) => el("li", {}, el("span", { class: "rel" }, rel), el("span", { class: "fichas" }, outros.map(chipEntidade)))))
@@ -413,6 +419,163 @@ async function carregarTrechosDaFicha(e, alvo) {
     alvo.replaceChildren(el("p", { class: "nota" }, `Fontes: ${e.fontes.map((f) => `${tituloLivro(f.l)}, p. ${f.p}`).join("; ")}`));
   }
 }
+
+// ---------- caderno: perguntas guardadas e notas do usuário ----------
+
+const dataCurta = (iso) => (iso ? new Date(iso).toLocaleDateString("pt-BR", { day: "2-digit", month: "short", year: "numeric" }) : "");
+
+function cartaoDeNota(n, { comVerbete = false } = {}) {
+  const verbete = n.verbete && estado.porId.get(n.verbete);
+  const texto = el("p", { class: "nota-texto" }, n.corpo);
+  const cartao = el("div", { class: "nota-cartao" }, [
+    comVerbete && verbete ? el("div", {}, chipEntidade(verbete)) : null,
+    texto,
+    el("div", { class: "nota-acoes" }, [
+      el("span", {}, dataCurta(n.atualizado_em)),
+      el("button", { type: "button", class: "link", onclick: () => editarNota(n, cartao) }, "Editar"),
+      el("button", { type: "button", class: "link", onclick: () => confirm("Apagar esta nota?") && caderno.apagar(n.id) }, "Apagar"),
+    ]),
+  ]);
+  return cartao;
+}
+
+function editarNota(n, cartao) {
+  const campo = el("textarea", { rows: "4", "aria-label": "Editar nota" });
+  campo.value = n.corpo;
+  cartao.replaceChildren(
+    campo,
+    el("div", { class: "nota-acoes" }, [
+      el("button", { type: "button", class: "btn-secundario", onclick: () => campo.value.trim() && caderno.guardar({ id: n.id, corpo: campo.value.trim() }) }, "Salvar"),
+      el("button", { type: "button", class: "link", onclick: () => cartao.replaceWith(cartaoDeNota(n, { comVerbete: !cartao.closest(".ficha") })) }, "Cancelar"),
+    ])
+  );
+  campo.focus();
+}
+
+function formDeNota(verbete, rotulo) {
+  const campo = el("textarea", { rows: "3", placeholder: rotulo, "aria-label": rotulo });
+  return el(
+    "form",
+    {
+      class: "nota-nova",
+      onsubmit: (ev) => {
+        ev.preventDefault();
+        const corpo = campo.value.trim();
+        if (!corpo) return;
+        caderno.guardar({ tipo: "nota", verbete: verbete || null, corpo });
+        campo.value = "";
+      },
+    },
+    campo,
+    el("button", { type: "submit", class: "btn-secundario" }, "Guardar nota")
+  );
+}
+
+// Notas do usuário sobre o verbete aberto. Redesenha sozinho quando o caderno muda.
+function blocoDeNotas(e) {
+  const caixa = el("div", { class: "minhas-notas", "data-verbete": e.id });
+  const desenhar = () => {
+    const minhas = caderno.notas(e.id);
+    caixa.replaceChildren(
+      ...minhas.map((n) => cartaoDeNota(n)),
+      formDeNota(e.id, `Anote algo sobre ${e.nome}…`),
+      el("p", { class: "nota" }, caderno.usuarioAtual() ? "Suas notas ficam na sua conta." : "Suas notas ficam só neste navegador. ", caderno.usuarioAtual() ? null : el("a", { href: "#/caderno" }, caderno.configurado() ? "Entre para levá-las a outros aparelhos." : "Veja todas no Caderno."))
+    );
+  };
+  desenhar();
+  caixa.desenhar = desenhar;
+  return caixa;
+}
+
+function caixaDeConta() {
+  const u = caderno.usuarioAtual();
+  if (!caderno.configurado())
+    return el("div", { class: "conta" }, el("p", {}, "Seu caderno fica guardado neste navegador. Para não perdê-lo, exporte uma cópia de vez em quando."));
+  if (u)
+    return el("div", { class: "conta" }, [
+      el("p", { class: "ok" }, `Você entrou como ${u.email || "usuário"}. O caderno acompanha a sua conta em qualquer aparelho.`),
+      caderno.erroDeSincronia() ? el("p", { class: "erro" }, `Não consegui sincronizar agora: ${caderno.erroDeSincronia()}. O que você escrever fica guardado neste navegador.`) : null,
+      el("button", { type: "button", class: "btn-secundario", onclick: () => caderno.sair() }, "Sair"),
+    ]);
+  const email = el("input", { type: "email", required: "", placeholder: "seu@email.com", "aria-label": "Seu e-mail", autocomplete: "email" });
+  const aviso = el("p", { class: "nota" });
+  const botao = el("button", { type: "submit", class: "btn-primario" }, "Enviar link de entrada");
+  return el("div", { class: "conta" }, [
+    el("p", {}, "Entre para guardar suas perguntas e notas na sua conta e vê-las em qualquer aparelho. Sem senha: você recebe um link por e-mail. Sem entrar, o caderno fica só neste navegador."),
+    el(
+      "form",
+      {
+        class: "conta-form",
+        onsubmit: async (ev) => {
+          ev.preventDefault();
+          botao.disabled = true;
+          aviso.textContent = "Enviando…";
+          try {
+            await caderno.entrarComEmail(email.value.trim());
+            aviso.textContent = "Link enviado. Abra o e-mail neste aparelho e clique nele para entrar.";
+          } catch (e) {
+            aviso.textContent = `Não consegui enviar: ${e.message}`;
+            botao.disabled = false;
+          }
+        },
+      },
+      email,
+      botao
+    ),
+    aviso,
+  ]);
+}
+
+function mostrarCaderno() {
+  const perguntas = caderno.perguntas();
+  const notas = caderno.notas();
+  const arquivo = el("input", { type: "file", accept: "application/json,.json", hidden: "" });
+  arquivo.addEventListener("change", async () => {
+    const f = arquivo.files[0];
+    if (!f) return;
+    try {
+      alert(`${caderno.importar(await f.text())} itens importados.`);
+    } catch (e) {
+      alert(`Não consegui ler o arquivo: ${e.message}`);
+    }
+  });
+  const baixar = () => {
+    const a = el("a", { href: URL.createObjectURL(new Blob([caderno.exportar()], { type: "application/json" })), download: `caderno-tagmar-${new Date().toISOString().slice(0, 10)}.json` });
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  $("#caderno").replaceChildren(
+    el("h1", {}, "Meu caderno"),
+    caixaDeConta(),
+    el("h2", {}, `Notas (${notas.length})`),
+    formDeNota(null, "Uma nota solta: ideia de aventura, lembrete de regra…"),
+    notas.length ? el("div", { class: "notas-lista" }, notas.map((n) => cartaoDeNota(n, { comVerbete: true }))) : el("p", { class: "vazio" }, "Nenhuma nota ainda. Você também pode anotar dentro de qualquer verbete, em Explorar."),
+    el("h2", {}, `Perguntas guardadas (${perguntas.length})`),
+    perguntas.length
+      ? el("div", { class: "perguntas-lista" }, perguntas.map((q) =>
+          el("details", { class: "pergunta-guardada" }, [
+            el("summary", {}, el("span", { class: "pg-titulo" }, q.titulo), el("span", { class: "pg-meta" }, `${q.modo === "mestre" ? "Mestre" : "Jogador"} · ${dataCurta(q.criado_em)}`)),
+            el("div", { class: "corpo", html: md(q.corpo) }),
+            el("div", { class: "nota-acoes" }, [
+              el("button", { type: "button", class: "link", onclick: () => ((location.hash = "#/perguntar"), ($("#campo-pergunta").value = q.titulo), $("#campo-pergunta").focus()) }, "Perguntar de novo"),
+              el("button", { type: "button", class: "link", onclick: () => confirm("Apagar esta pergunta do caderno?") && caderno.apagar(q.id) }, "Apagar"),
+            ]),
+          ])
+        ))
+      : el("p", { class: "vazio" }, "As perguntas que você fizer em Perguntar aparecem aqui, com a resposta."),
+    el("h2", {}, "Cópia de segurança"),
+    el("p", { class: "caderno-copia" }, [
+      el("button", { type: "button", class: "btn-secundario", onclick: baixar }, "Exportar caderno"),
+      el("button", { type: "button", class: "btn-secundario", onclick: () => arquivo.click() }, "Importar arquivo"),
+      arquivo,
+    ])
+  );
+}
+
+caderno.aoMudar(() => {
+  if (!$("#aba-caderno").hidden) mostrarCaderno();
+  $$(".minhas-notas").forEach((c) => c.desenhar?.());
+});
 
 // ---------- grafo ----------
 
@@ -586,6 +749,7 @@ async function iniciar() {
   });
   atualizarModo();
 
+  await caderno.iniciar(); // antes do OpenRouter: a volta do link de entrada também traz ?code=
   try {
     if (await ia.concluirLogin()) {
       const modelos = await ia.listarModelos().catch(() => []);

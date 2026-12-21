@@ -223,6 +223,28 @@ a.cita:hover { color: var(--acento); }
 .ficha nav.indice button:hover { border-color: var(--acento); color: var(--acento); }
 .ficha h2 { scroll-margin-top: .6rem; }
 .trecho p.fala { padding-left: 1rem; text-indent: -1rem; }
+button.link { background: none; border: 0; padding: 0; font: inherit; color: var(--acento); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.caderno h1 { margin-top: .6rem; }
+.caderno .conta { border: 1px solid var(--linha); border-radius: 10px; background: var(--papel); padding: .9rem 1rem; }
+.caderno .conta p { margin: 0 0 .6rem; }
+.caderno .conta p:last-child { margin-bottom: 0; }
+.conta-form { display: flex; gap: .5rem; flex-wrap: wrap; }
+.conta-form input { flex: 1 1 14rem; min-width: 0; padding: .55rem .7rem; border: 1px solid var(--linha); border-radius: 8px; background: var(--fundo); color: var(--tinta); font: inherit; }
+.nota-nova { display: flex; flex-direction: column; gap: .45rem; align-items: flex-start; margin: .6rem 0; }
+.nota-nova textarea, .nota-cartao textarea {
+  width: 100%; box-sizing: border-box; padding: .6rem .7rem; border: 1px solid var(--linha); border-radius: 8px;
+  background: var(--papel); color: var(--tinta); font: inherit; resize: vertical;
+}
+.nota-cartao { border-left: 3px solid var(--acento); background: var(--papel); border-radius: 0 8px 8px 0; padding: .6rem .85rem; margin: .55rem 0; }
+.nota-cartao .nota-texto { margin: .25rem 0; white-space: pre-wrap; }
+.nota-acoes { display: flex; gap: .9rem; align-items: center; font: .8rem var(--sans); color: var(--tinta-2); margin-top: .35rem; }
+.pergunta-guardada { border: 1px solid var(--linha); border-radius: 10px; background: var(--papel); margin: .55rem 0; padding: 0 .9rem; }
+.pergunta-guardada summary { cursor: pointer; padding: .7rem 0; display: flex; flex-wrap: wrap; gap: .2rem .8rem; justify-content: space-between; align-items: baseline; }
+.pergunta-guardada .pg-titulo { font-weight: 600; flex: 1 1 16rem; }
+.pergunta-guardada .pg-meta { font: .78rem var(--sans); color: var(--tinta-2); }
+.pergunta-guardada .corpo { border-top: 1px solid var(--linha); padding-top: .4rem; }
+.pergunta-guardada .nota-acoes { padding-bottom: .8rem; }
+.caderno-copia { display: flex; gap: .5rem; flex-wrap: wrap; }
 .ficha .campo { margin: 1.35rem 0; }
 .ficha .campo h3 {
   font: 600 .74rem var(--sans); text-transform: uppercase; letter-spacing: .08em;
