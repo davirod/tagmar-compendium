@@ -169,10 +169,50 @@ main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 .ficha > * { max-width: 48rem; }
 .ficha h1 { margin-top: 0; color: var(--acento); }
 .ficha .tipo { font: 600 .78rem var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--tinta-2); }
-.ficha dl { display: grid; grid-template-columns: max-content 1fr; gap: .3rem 1rem; margin: .8rem 0; }
-.ficha dt { font-weight: 600; color: var(--tinta-2); }
-.ficha dd { margin: 0; }
-.ficha dd ul { margin: 0; padding-left: 1.1rem; }
+/* Fatos rápidos: rótulo pequeno em cima, valor embaixo */
+.ficha dl.fatos {
+  display: flex; flex-wrap: wrap;
+  gap: 1px; margin: 1.1rem 0; background: var(--linha);
+  border: 1px solid var(--linha); border-radius: 10px; overflow: hidden;
+}
+.ficha dl.fatos > div { background: var(--papel); padding: .55rem .8rem; flex: 1 1 11.5rem; }
+.ficha dl.fatos dt { font: 600 .7rem var(--sans); text-transform: uppercase; letter-spacing: .07em; color: var(--tinta-2); }
+.ficha dl.fatos dd { margin: .12rem 0 0; font-size: .98rem; line-height: 1.3; }
+
+/* Cada campo longo vira uma seção com título */
+.ficha .campo { margin: 1.35rem 0; }
+.ficha .campo h3 {
+  font: 600 .74rem var(--sans); text-transform: uppercase; letter-spacing: .08em;
+  color: var(--tinta-2); margin: 0 0 .45rem; padding-bottom: .3rem; border-bottom: 1px solid var(--linha);
+}
+.ficha .campo p { margin: 0; }
+.ficha .campo ul { margin: 0; padding-left: 1.15rem; }
+.ficha .campo li { margin: .18rem 0; }
+
+.etiquetas { display: flex; flex-wrap: wrap; gap: .3rem; }
+.etiqueta {
+  display: inline-flex; align-items: baseline; gap: .4rem;
+  background: var(--papel); border: 1px solid var(--linha); border-radius: 999px;
+  padding: .12rem .62rem; font: .86rem var(--sans); line-height: 1.5;
+}
+.etiqueta b { font-variant-numeric: tabular-nums; color: var(--acento); }
+
+/* Tabelas de dados */
+.rolagem { overflow-x: auto; border: 1px solid var(--linha); border-radius: 10px; background: var(--papel); }
+table.dados { border-collapse: collapse; width: 100%; font: .9rem var(--sans); }
+table.dados th, table.dados td { padding: .42rem .8rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--linha); }
+table.dados tbody tr:last-child > * { border-bottom: 0; }
+table.dados thead th {
+  font: 600 .7rem var(--sans); text-transform: uppercase; letter-spacing: .07em;
+  color: var(--tinta-2); background: var(--fundo-2); white-space: nowrap;
+}
+table.dados tbody th { font-weight: 600; white-space: nowrap; }
+table.dados .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.dados tbody tr:hover > * { background: color-mix(in srgb, var(--acento-2) 9%, transparent); }
+table.dados.matriz td { text-align: right; font-variant-numeric: tabular-nums; }
+table.dados.pares tbody th { width: 1%; color: var(--tinta-2); }
+table.dados.niveis tbody th { width: 1%; text-align: right; color: var(--acento); font-size: 1rem; }
+table.dados.niveis td { font-family: var(--serifa); font-size: .95rem; line-height: 1.45; }
 .relacoes { list-style: none; padding: 0; margin: .4rem 0; display: grid; gap: .3rem; }
 .relacoes li { display: flex; gap: .5rem; align-items: baseline; flex-wrap: wrap; }
 .relacoes .rel { color: var(--tinta-2); font-size: .86rem; min-width: 9rem; }

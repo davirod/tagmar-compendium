@@ -14,6 +14,7 @@ import {
 } from "./dados.js";
 import * as ia from "./ia.js";
 import { normalizar } from "./texto.js";
+import { analisarCampos, ehNumero, porVirgulas } from "./campos.js";
 
 const $ = (s, raiz = document) => raiz.querySelector(s);
 const $$ = (s, raiz = document) => [...raiz.querySelectorAll(s)];
@@ -29,6 +30,54 @@ const el = (tag, attrs = {}, ...filhos) => {
   return n;
 };
 const md = (texto) => DOMPurify.sanitize(marked.parse(texto, { gfm: true, breaks: false }));
+
+// ---------- campos da ficha ----------
+
+const celula = (v, tag = "td") => el(tag, ehNumero(v) || /^[LMP]\d+$/i.test(String(v).trim()) ? { class: "num" } : {}, v === "" || v == null ? "–" : String(v));
+
+// "Ações Furtivas(2), Escalar(3)" vira etiquetas com o nível em destaque.
+function valorComNiveis(texto) {
+  const partes = porVirgulas(String(texto));
+  const ms = partes.map((x) => x.match(/^(.+?)\s*\(?\s*([+-]?\d+)\s*\)?$/));
+  const curtas = partes.every((x) => x.length <= 90);
+  if (partes.length < 2 || !curtas || ms.filter(Boolean).length < partes.length * 0.6) return document.createTextNode(String(texto));
+  return el("span", { class: "etiquetas" }, partes.map((x, i) => el("span", { class: "etiqueta" }, ms[i] ? [ms[i][1], el("b", {}, ms[i][2])] : x)));
+}
+
+function tabela({ cabecalho, linhas, classe = "" }) {
+  return el("div", { class: "rolagem" }, el("table", { class: `dados ${classe}` }, [
+    cabecalho ? el("thead", {}, el("tr", {}, cabecalho.map((c, i) => el("th", { scope: "col", ...(c.title ? { title: c.title } : {}), ...(i && c.num !== false ? { class: "num" } : {}) }, c.texto ?? c)))) : null,
+    el("tbody", {}, linhas.map((l) => el("tr", {}, [l[0] === null ? null : el("th", { scope: "row" }, l[0] || "–"), ...l.slice(1).map((v) => (v instanceof Node ? el("td", {}, v) : celula(v)))]))),
+  ]));
+}
+
+function renderSecao(s) {
+  let corpo;
+  if (s.tipo === "texto") corpo = el("p", {}, valorComNiveis(s.texto));
+  else if (s.tipo === "lista") corpo = el("ul", {}, s.itens.map((i) => el("li", {}, i)));
+  else if (s.tipo === "etiquetas") corpo = el("div", { class: "etiquetas" }, s.itens.map((i) => {
+      const m = i.match(/^(.+?)\s*\(\s*([+-]?\d+)\s*\)$/);
+      return el("span", { class: "etiqueta" }, m ? [m[1], el("b", {}, m[2])] : i);
+    }));
+  else if (s.tipo === "tabela") corpo = tabela({ linhas: s.linhas.map(([k, v]) => [k, v]), classe: "pares" });
+  else if (s.tipo === "definicoes") corpo = tabela({ linhas: s.linhas.map(([k, v]) => [k, valorComNiveis(v)]), classe: "pares" });
+  else if (s.tipo === "niveis") corpo = tabela({ cabecalho: [{ texto: "Nível" }, { texto: "Efeito", num: false }], linhas: s.linhas.map(([n, t]) => [n, el("span", {}, t)]), classe: "niveis" });
+  else if (s.tipo === "matriz") corpo = tabela({ cabecalho: [s.linhas.some((l) => l.rotulo) ? "" : null, ...s.colunas].filter((c) => c !== null), linhas: s.linhas.map((l) => [s.linhas.some((x) => x.rotulo) ? l.rotulo : null, ...l.celulas]), classe: "matriz" });
+  else if (s.tipo === "variantes") corpo = tabela({ cabecalho: ["Variante", ...s.colunas], linhas: s.linhas.map((l) => [l.rotulo, ...s.colunas.map((c) => l.celulas[c] ?? (l.nota && c === s.colunas[0] ? l.nota : ""))]) });
+  return el("section", { class: `campo campo-${s.tipo}` }, el("h3", {}, s.titulo), corpo);
+}
+
+function renderCampos(entradas) {
+  if (!entradas.length) return [];
+  const { fatos, tabelaVariantes: tv, secoes } = analisarCampos(entradas);
+  return [
+    fatos.length ? el("dl", { class: "fatos" }, fatos.map(([k, v]) => el("div", {}, el("dt", {}, k), el("dd", {}, v)))) : null,
+    tv
+      ? el("section", { class: "campo campo-variantes" }, el("h3", {}, "Números por variante"), tabela({ cabecalho: ["Variante", ...tv.colunas.map((c) => ({ texto: c.curto, title: c.nome }))], linhas: tv.linhas.map((l) => [l.rotulo, ...l.celulas]) }))
+      : null,
+    ...secoes.map(renderSecao),
+  ].filter(Boolean);
+}
 
 const chipEntidade = (e) =>
   el("a", { class: "chip", href: `#/explorar/${encodeURIComponent(e.id)}`, style: `--cor:${tipoInfo(e.tipo).cor}`, title: tipoInfo(e.tipo).rotulo }, el("i"), e.nome);
@@ -197,17 +246,16 @@ function mostrarExplorar(id) {
     grupos.get(rotulo).push(v.outro);
   }
   const trechos = el("div", {}, el("p", { class: "nota" }, "Carregando trechos dos livros…"));
-  const valorCampo = (v) => (Array.isArray(v) ? (v.length > 3 || v.some((x) => String(x).length > 60) ? el("ul", {}, v.map((x) => el("li", {}, String(x)))) : v.join(", ")) : String(v));
   const partes = [
     el("div", { class: "tipo", style: `color:${info.cor}` }, info.rotulo),
     el("h1", {}, e.nome),
     e.aliases?.length ? el("p", { class: "nota" }, `Também: ${e.aliases.join(", ")}`) : null,
     el("div", { html: md(e.resumo || "") }),
-    campos.length ? el("dl", {}, campos.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, valorCampo(v))])) : null,
+    ...renderCampos(campos),
     reservados.length
       ? el("details", { class: "reservado", ...(modo === "mestre" ? { open: "" } : {}) }, [
           el("summary", {}, "Só para o mestre (pode estragar surpresas)"),
-          el("dl", {}, reservados.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, valorCampo(v))])),
+          ...renderCampos(reservados),
         ])
       : null,
     el(
