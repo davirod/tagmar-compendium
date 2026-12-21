@@ -1,0 +1,201 @@
+{
+  "livro": "060",
+  "paginas": [
+    1,
+    4
+  ],
+  "entidades": [
+    {
+      "nome": "GSA Entretenimento Editorial",
+      "tipo": "organizacao",
+      "aliases": [
+        "GSA",
+        "GSA - Entretenimento Editorial"
+      ],
+      "resumo": "Editora do Rio de Janeiro, fundada por jogadores que sonhavam em criar RPGs nacionais investindo em autores brasileiros. Publicou os primeiros RPGs criados por brasileiros, Tagmar e O Desafio dos Bandeirantes, e divulgou jovens ilustradores como Eliane Bettocchi, Mário Proença e Thais Quintella. No início de 1994 lançava o boletim RPG News e o Livro de Criaturas de Tagmar, e desenvolvia complementos de regras avançadas para os dois jogos e novos RPGs nacionais.",
+      "campos": {
+        "Sede": "Rio de Janeiro (Caixa Postal 34025, CEP 22462-970)",
+        "Objetivo": "Criar e publicar RPGs nacionais, investindo em autores brasileiros",
+        "Publicações": [
+          "Tagmar",
+          "O Desafio dos Bandeirantes",
+          "RPG News"
+        ]
+      },
+      "paginas": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "nome": "RPG News",
+      "tipo": "conceito",
+      "aliases": [
+        "RPGNews"
+      ],
+      "resumo": "Boletim da GSA Entretenimento Editorial, criado para integrar os jogadores de RPG em um espaço aberto, apoiando e divulgando jogadores, mestres, lojistas e criadores de RPG no Brasil. O primeiro número faz um balanço de 1993 para os RPGs brasileiros e anuncia o Livro de Criaturas de Tagmar.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Conteúdo": "Lançamentos, eventos, clubes, entrevistas, debates, dicas e opiniões, com participação dos leitores"
+      },
+      "paginas": [
+        1
+      ]
+    },
+    {
+      "nome": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "obra",
+      "aliases": [
+        "TAGMAR",
+        "Tagmar (RPG)"
+      ],
+      "resumo": "RPG de fantasia medieval publicado pela GSA, apresentado como o primeiro RPG totalmente desenvolvido no Brasil. É inspirado nas lendas da Idade Média e na obra de J.R.R. Tolkien, e traz a emoção de um RPG tradicional de fantasia medieval.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Gênero": "Fantasia medieval",
+        "Inspiração": "Lendas da Idade Média e obra de J.R.R. Tolkien",
+        "Tipo": "Livro básico de RPG"
+      },
+      "paginas": [
+        2,
+        4
+      ]
+    },
+    {
+      "nome": "Tagmar - Livro de Criaturas",
+      "tipo": "obra",
+      "aliases": [
+        "TAGMAR - Livro de Criaturas",
+        "Livro de Criaturas"
+      ],
+      "resumo": "Complemento para o RPG Tagmar publicado pela GSA: um bestiário com mais de 50 criaturas diferentes e cerca de 90 variações. Traz também regras novas, como colunas de ataque e habilidades acima de 20, evolução de criaturas e críticos especiais para seres gigantescos e imateriais. No primeiro RPG News é dado como já terminado e chegando ao mercado.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Complemento (bestiário)",
+        "Conteúdo": [
+          "Mais de 50 criaturas e cerca de 90 variações",
+          "Colunas de ataque e habilidades acima de 20",
+          "Evolução de criaturas",
+          "Críticos especiais para seres gigantescos e imateriais"
+        ]
+      },
+      "paginas": [
+        2
+      ]
+    },
+    {
+      "nome": "Lançamento do Livro de Criaturas",
+      "tipo": "evento",
+      "resumo": "Evento de lançamento do Tagmar - Livro de Criaturas promovido pela GSA na Alfarrabista do Rio Livraria, na Tijuca, com sorteio de vários RPGs.",
+      "campos": {
+        "Quando": "12 de março, das 10 às 17 h (o boletim não informa o ano)",
+        "Onde": "Alfarrabista do Rio Livraria, rua Conde de Bonfim, 100, Tijuca, Rio de Janeiro"
+      },
+      "paginas": [
+        2
+      ]
+    },
+    {
+      "nome": "Tagmar - Livro de Regras Avançadas",
+      "tipo": "obra",
+      "aliases": [
+        "Tagmar - Regras Avançadas",
+        "Regras Avançadas"
+      ],
+      "resumo": "Complemento de regras avançadas para Tagmar. No primeiro RPG News aparece como projeto em desenvolvimento na GSA, ao lado de um complemento equivalente para O Desafio dos Bandeirantes.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Complemento de regras",
+        "Situação": "Em desenvolvimento"
+      },
+      "paginas": [
+        2
+      ]
+    },
+    {
+      "nome": "IV RPG Rio",
+      "tipo": "evento",
+      "resumo": "Quarta edição da convenção RPG Rio, realizada em 15 de novembro de 1993 como parte da II Bienal Internacional de Quadrinhos. A GSA coordenou mestres de jogo, sorteou brindes e levou atores fantasiados de bandeirante e de guerreira medieval, que duelaram diante das câmeras da TV Manchete. A editora conta o episódio como o momento em que percebeu o quanto havia avançado com os RPGs nacionais.",
+      "campos": {
+        "Quando": "15 de novembro de 1993",
+        "Onde": "Rio de Janeiro, na II Bienal Internacional de Quadrinhos"
+      },
+      "paginas": [
+        2
+      ]
+    },
+    {
+      "nome": "Ilustradores do Tagmar",
+      "tipo": "conceito",
+      "resumo": "Jovens ilustradores cujo talento a GSA divulgou ao publicar seus RPGs: Eliane Bettocchi, Mário Proença e Thais Quintella, esta última depois editora da HQ independente Grimoire.",
+      "campos": {
+        "Nomes": [
+          "Eliane Bettocchi",
+          "Mário Proença",
+          "Thais Quintella"
+        ]
+      },
+      "paginas": [
+        2
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "RPG News",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - Livro de Criaturas",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - Livro de Regras Avançadas",
+      "tipo": "criou"
+    },
+    {
+      "de": "Tagmar - Livro de Criaturas",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Tagmar - Livro de Regras Avançadas",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Lançamento do Livro de Criaturas",
+      "para": "Tagmar - Livro de Criaturas",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Lançamento do Livro de Criaturas",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "IV RPG Rio",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Ilustradores do Tagmar",
+      "para": "GSA Entretenimento Editorial",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Ilustradores do Tagmar",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "relacionado_a"
+    }
+  ]
+}

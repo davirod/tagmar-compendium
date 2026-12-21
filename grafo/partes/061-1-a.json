@@ -1,0 +1,373 @@
+{
+  "livro": "061",
+  "paginas": [
+    1,
+    8
+  ],
+  "entidades": [
+    {
+      "nome": "GSA Entretenimento Editorial",
+      "tipo": "organizacao",
+      "aliases": [
+        "GSA",
+        "GSA - Entretenimento Editorial"
+      ],
+      "resumo": "Editora do Rio de Janeiro que publica o RPG Tagmar, seus complementos e o boletim gratuito RPG News. Em meados de 1994 apoiava a revista Dragão Dourado, promovia convenções com a Gibiteria Bárbaras Magias e levava os autores de Tagmar e de O Desafio dos Bandeirantes a eventos no Rio de Janeiro e em Vitória. Convidava leitores a enviar desenhos, histórias e aventuras para revelar novos talentos.",
+      "campos": {
+        "Sede": "Rua Senador Dantas 117/1537, Rio de Janeiro",
+        "Objetivo": "Apoiar e divulgar jogadores, mestres, lojistas e criadores de RPG no Brasil",
+        "Publicações": [
+          "Tagmar - RPG de Aventuras Medievais",
+          "O Arado de Ouro",
+          "A Fronteira",
+          "Tagmar - Livro de Criaturas",
+          "O Desafio dos Bandeirantes",
+          "A Floresta do Medo",
+          "Os Quilombos da Lua",
+          "Era uma Vez... A Vingança de Mag Mor"
+        ]
+      },
+      "paginas": [
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "nome": "RPG News",
+      "tipo": "conceito",
+      "aliases": [
+        "RPGNews"
+      ],
+      "resumo": "Boletim bimestral, sem fins lucrativos e de distribuição gratuita, produzido pela GSA Entretenimento Editorial. O número 2 tem 8 páginas, inaugura as seções fixas \"RPG, RPG, RPG...\" e \"Notícias da GSA\" e oferece assinatura grátis por formulário.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Editor": "Marcelo Rodrigues",
+        "Periodicidade": "Bimestral",
+        "Distribuição": "Gratuita"
+      },
+      "paginas": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "nome": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "obra",
+      "aliases": [
+        "TAGMAR",
+        "Tagmar (RPG)",
+        "TAGMAR - RPG de Aventuras Medievais"
+      ],
+      "resumo": "RPG de fantasia medieval da GSA, o primeiro totalmente desenvolvido no Brasil, inspirado nas lendas da Idade Média. O jogador vive um herói, como um bravo guerreiro, um poderoso mago ou um destemido sacerdote, de raças como Elfos, Anões e Pequeninos, e enfrenta monstros, criaturas das sombras, bruxos perversos e campeões do mal. Nasceu da procura de um grupo de jogadores pelo sistema ideal e levou três anos para ser criado.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Gênero": "Fantasia medieval",
+        "Tipo": "Livro básico de RPG",
+        "Personagens": "Guerreiros, magos e sacerdotes; Elfos, Anões e Pequeninos entre as raças"
+      },
+      "paginas": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "nome": "Tagmar - Livro de Criaturas",
+      "tipo": "obra",
+      "aliases": [
+        "TAGMAR - Livro de Criaturas",
+        "Livro de Criaturas"
+      ],
+      "resumo": "Complemento de criaturas para o RPG Tagmar, de Julio Augusto Cezar Junior e Ygor Morais Esteves da Silva, publicado pela GSA e já nas livrarias em meados de 1994. É um bestiário voltado aos Mestres de Jogo, com mais de 50 criaturas diferentes e cerca de 90 variações. Tem ainda uma parte especial de regras inéditas, algumas delas cortadas do livro básico e outras criadas depois.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Autores": [
+          "Julio Augusto Cezar Junior",
+          "Ygor Morais Esteves da Silva"
+        ],
+        "Tipo": "Complemento (bestiário)",
+        "Criaturas citadas": [
+          "Senhores do Caos",
+          "Necro'Arcanos do 2º Ciclo",
+          "Sidhes e seus palácios místicos",
+          "Dragões Imperiais",
+          "Licantropos de Tesaldar"
+        ],
+        "Regras inéditas": [
+          "Colunas de ataque e habilidades acima de 20",
+          "Evolução de criaturas",
+          "Críticos especiais para seres gigantescos ou imateriais"
+        ],
+        "Ilustração": "Quase todas as ilustrações são de Eliane Bettocchi",
+        "Colaboração": "Cassiano Conheti criou duas das criaturas do livro"
+      },
+      "paginas": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "nome": "Sidhe",
+      "tipo": "criatura",
+      "aliases": [
+        "Sidhes"
+      ],
+      "resumo": "Criatura do Livro de Criaturas de Tagmar, citada no anúncio do livro por seus palácios místicos, onde os heróis podem dançar.",
+      "paginas": [
+        5
+      ]
+    },
+    {
+      "nome": "Tagmar - Livro de Regras Avançadas",
+      "tipo": "obra",
+      "aliases": [
+        "TAGMAR - Livro de Regras Avançadas",
+        "Regras Avançadas"
+      ],
+      "resumo": "Complemento anunciado pela GSA para lançamento ainda em 1994, que mostraria o Tagmar como foi criado ao longo de três anos, com todas as variações que tiveram de ser cortadas do livro básico.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Complemento de regras",
+        "Situação": "Anunciado para 1994"
+      },
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "nome": "O Arado de Ouro",
+      "tipo": "obra",
+      "resumo": "Aventura pronta para Tagmar publicada pela GSA. Flávio Lobo Cordeiro é um de seus co-autores.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Aventura pronta",
+        "Co-autor": "Flávio Lobo Cordeiro"
+      },
+      "paginas": [
+        4,
+        7
+      ]
+    },
+    {
+      "nome": "A Fronteira",
+      "tipo": "obra",
+      "resumo": "Módulo com três aventuras prontas para Tagmar publicado pela GSA. Duas das aventuras foram escritas por Carlos Augusto Assumpção de Figueiredo e Paulo Vicente dos Santos Alves.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Módulo com três aventuras prontas",
+        "Autores de duas das aventuras": [
+          "Carlos Augusto Assumpção de Figueiredo",
+          "Paulo Vicente dos Santos Alves"
+        ]
+      },
+      "paginas": [
+        4,
+        7
+      ]
+    },
+    {
+      "nome": "Criação do Tagmar",
+      "tipo": "conceito",
+      "aliases": [
+        "TAGMAR, um RPG de controvérsias"
+      ],
+      "resumo": "Relato da GSA, no artigo \"TAGMAR, um RPG de controvérsias\", sobre a origem do jogo. Em vez de adaptar um sistema existente, o grupo de jogadores construiu o seu, e daí saiu o primeiro RPG publicado no Brasil criado por brasileiros. O jogo levou três anos para ser criado, mas nem tudo foi publicado: o RPG era pouco conhecido, o livro básico já estava muito grande e ficaram de fora regras, magias, habilidades, armas e criaturas, além de mais colégios, ordens e as magias até o nível 30. Parte desse material entrou no Livro de Criaturas e o restante foi prometido para o Livro de Regras Avançadas.",
+      "campos": {
+        "Duração da criação": "Três anos",
+        "Material cortado do livro básico": [
+          "Regras opcionais e variantes",
+          "Magias (até o nível 30)",
+          "Habilidades",
+          "Armas",
+          "Criaturas",
+          "Mais colégios e ordens"
+        ]
+      },
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "nome": "Autores do Tagmar",
+      "tipo": "conceito",
+      "resumo": "Criadores do RPG Tagmar, ligados à GSA. Em 1994 participavam de eventos para conversar com mestres e jogadores, como o primeiro encontro de RPG de Vitória e a Comic Mania. Julio Augusto Cezar Junior e Ygor Morais Esteves da Silva assinam o Livro de Criaturas.",
+      "campos": {
+        "Autores do Livro de Criaturas": [
+          "Julio Augusto Cezar Junior",
+          "Ygor Morais Esteves da Silva"
+        ],
+        "Nota": "Este boletim não lista nominalmente os autores do livro básico."
+      },
+      "paginas": [
+        3,
+        5
+      ]
+    },
+    {
+      "nome": "Ilustradores do Tagmar",
+      "tipo": "conceito",
+      "resumo": "Artistas que ilustraram os livros de Tagmar da GSA. Eliane Bettocchi, que assina como Lilith, fez a capa colorida de Tagmar e quase todas as ilustrações do Livro de Criaturas. Thais Quintela de Linhares ilustrou o livro básico e suas duas aventuras prontas, e depois editou a revista Grimoire. Antônio Alexandre \"Lobo\" dos Santos também participou do livro básico.",
+      "campos": {
+        "Eliane Bettocchi (Lilith)": "Capas coloridas de Tagmar e de O Desafio dos Bandeirantes; quase todas as ilustrações do Livro de Criaturas",
+        "Thais Quintela de Linhares": "Ilustrações do livro básico e das duas aventuras prontas",
+        "Antônio Alexandre \"Lobo\" dos Santos": "Ilustrações do livro básico"
+      },
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "nome": "Primeiro Encontro de RPG de Vitória",
+      "tipo": "evento",
+      "resumo": "Primeiro encontro de RPG de Vitória, no Espírito Santo, realizado na Livraria Capixaba, sede do clube Beholders. Os autores de Tagmar e de O Desafio dos Bandeirantes estiveram presentes e trocaram ideias com os mestres de jogo locais.",
+      "campos": {
+        "Quando": "Sábado, 21 de maio (o boletim não diz o ano; provavelmente 1994)",
+        "Onde": "Livraria Capixaba, rua Madeira de Freitas, 88, Vitória"
+      },
+      "paginas": [
+        5
+      ]
+    },
+    {
+      "nome": "Campeonato de RPG da Comic Mania",
+      "tipo": "evento",
+      "resumo": "Campeonato de RPG realizado durante a 1ª Comic Mania, convenção de quadrinhos no Castelinho do Flamengo, no Rio de Janeiro. Foi dividido em torneios de Tagmar, O Desafio dos Bandeirantes e Marvel Superheroes, em horários diferentes, com inscrições grátis na Livraria Cabala. A GSA manteve estande no evento, onde o público podia conhecer os autores de Tagmar.",
+      "campos": {
+        "Quando": "Comic Mania de 25 de maio a 5 de junho de 1994; inscrições até sábado, dia 28",
+        "Onde": "Castelinho do Flamengo, Praia do Flamengo, 158, Rio de Janeiro",
+        "Prêmios": "RPGs nacionais e importados, revistas, dados, cards e miniaturas",
+        "Nota": "O texto corrido diz \"5 de julho\", mas o cartaz do evento traz 25/5 a 5/6/94."
+      },
+      "paginas": [
+        3,
+        5
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "RPG News",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - Livro de Criaturas",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - Livro de Regras Avançadas",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "O Arado de Ouro",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "A Fronteira",
+      "tipo": "criou"
+    },
+    {
+      "de": "Tagmar - Livro de Criaturas",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Tagmar - Livro de Regras Avançadas",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "O Arado de Ouro",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "A Fronteira",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Sidhe",
+      "para": "Tagmar - Livro de Criaturas",
+      "tipo": "aparece_em"
+    },
+    {
+      "de": "Criação do Tagmar",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Criação do Tagmar",
+      "para": "Tagmar - Livro de Criaturas",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Criação do Tagmar",
+      "para": "Tagmar - Livro de Regras Avançadas",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Autores do Tagmar",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "criou"
+    },
+    {
+      "de": "Autores do Tagmar",
+      "para": "Tagmar - Livro de Criaturas",
+      "tipo": "criou"
+    },
+    {
+      "de": "Autores do Tagmar",
+      "para": "GSA Entretenimento Editorial",
+      "tipo": "membro_de"
+    },
+    {
+      "de": "Ilustradores do Tagmar",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Ilustradores do Tagmar",
+      "para": "Tagmar - Livro de Criaturas",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Ilustradores do Tagmar",
+      "para": "GSA Entretenimento Editorial",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Autores do Tagmar",
+      "para": "Primeiro Encontro de RPG de Vitória",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Primeiro Encontro de RPG de Vitória",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Campeonato de RPG da Comic Mania",
+      "tipo": "participou_de"
+    },
+    {
+      "de": "Autores do Tagmar",
+      "para": "Campeonato de RPG da Comic Mania",
+      "tipo": "participou_de"
+    }
+  ]
+}

@@ -187,6 +187,17 @@
   "txt": "055 - A Grande Feira.txt"
  },
  {
+  "id": "056",
+  "titulo": "A Torre Voadora de Ramat",
+  "categoria": "Extraoficial",
+  "canon": "extraoficial",
+  "paginas": 124,
+  "palavras": 2830,
+  "trechos": 10,
+  "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=56",
+  "txt": "056 - A Torre Voadora de Ramat.txt"
+ },
+ {
   "id": "071",
   "titulo": "Aventuras nas Terras Selvagens (prévia 1)",
   "categoria": "Extraoficial",
@@ -196,6 +207,50 @@
   "trechos": 638,
   "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=71",
   "txt": "071 - Aventuras nas Terras Selvagens (prévia 1).txt"
+ },
+ {
+  "id": "060",
+  "titulo": "RPG News 1",
+  "categoria": "Informativo",
+  "canon": "informativo",
+  "paginas": 4,
+  "palavras": 1448,
+  "trechos": 6,
+  "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=60",
+  "txt": "060 - RPG News 1.txt"
+ },
+ {
+  "id": "061",
+  "titulo": "RPG News 2",
+  "categoria": "Informativo",
+  "canon": "informativo",
+  "paginas": 8,
+  "palavras": 3390,
+  "trechos": 13,
+  "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=61",
+  "txt": "061 - RPG News 2.txt"
+ },
+ {
+  "id": "062",
+  "titulo": "RPG News 3",
+  "categoria": "Informativo",
+  "canon": "informativo",
+  "paginas": 8,
+  "palavras": 3385,
+  "trechos": 12,
+  "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=62",
+  "txt": "062 - RPG News 3.txt"
+ },
+ {
+  "id": "063",
+  "titulo": "RPG News 4",
+  "categoria": "Informativo",
+  "canon": "informativo",
+  "paginas": 8,
+  "palavras": 3910,
+  "trechos": 14,
+  "url": "https://tagmar.com.br/DownLoads/download.aspx?IDDownload=63",
+  "txt": "063 - RPG News 4.txt"
  },
  {
   "id": "064",

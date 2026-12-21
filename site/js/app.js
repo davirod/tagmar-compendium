@@ -14,7 +14,8 @@ import {
 } from "./dados.js";
 import * as ia from "./ia.js";
 import { normalizar } from "./texto.js";
-import { analisarCampos, ehNumero, porVirgulas } from "./campos.js";
+import { ehNumero, porVirgulas } from "./campos.js";
+import { montarFicha, blocosDeTexto, paragrafos } from "./conteudo.js";
 
 const $ = (s, raiz = document) => raiz.querySelector(s);
 const $$ = (s, raiz = document) => [...raiz.querySelectorAll(s)];
@@ -56,6 +57,7 @@ function renderSecao(s) {
   if (s.tipo === "texto") corpo = el("p", {}, valorComNiveis(s.texto));
   else if (s.tipo === "lista") corpo = el("ul", {}, s.itens.map((i) => el("li", {}, i)));
   else if (s.tipo === "etiquetas") corpo = el("div", { class: "etiquetas" }, s.itens.map((i) => {
+      if (typeof i === "object") return el("span", { class: "etiqueta" }, [i.texto, el("b", { class: i.sinal }, i.valor)]);
       const m = i.match(/^(.+?)\s*\(\s*([+-]?\d+)\s*\)$/);
       return el("span", { class: "etiqueta" }, m ? [m[1], el("b", {}, m[2])] : i);
     }));
@@ -67,17 +69,40 @@ function renderSecao(s) {
   return el("section", { class: `campo campo-${s.tipo}` }, el("h3", {}, s.titulo), corpo);
 }
 
-function renderCampos(entradas) {
-  if (!entradas.length) return [];
-  const { fatos, tabelaVariantes: tv, secoes } = analisarCampos(entradas);
-  return [
-    fatos.length ? el("dl", { class: "fatos" }, fatos.map(([k, v]) => el("div", {}, el("dt", {}, k), el("dd", {}, v)))) : null,
-    tv
-      ? el("section", { class: "campo campo-variantes" }, el("h3", {}, "Números por variante"), tabela({ cabecalho: ["Variante", ...tv.colunas.map((c) => ({ texto: c.curto, title: c.nome }))], linhas: tv.linhas.map((l) => [l.rotulo, ...l.celulas]) }))
-      : null,
-    ...secoes.map(renderSecao),
-  ].filter(Boolean);
+const valorDeFato = (f) =>
+  f.numero
+    ? el("dd", { class: "contador" }, [f.numero.qualificador ? el("small", {}, f.numero.qualificador + " ") : null, el("b", {}, f.numero.numero), f.numero.unidade ? el("small", {}, " " + f.numero.unidade) : null])
+    : el("dd", {}, f.valor);
+
+// Desenha um bloco conforme o tipo que o motor de conteúdo (conteudo.js) reconheceu.
+function renderBloco(b) {
+  const secao = (corpo, classe = b.tipo) => el("section", { class: `campo campo-${classe}` }, b.titulo ? el("h3", {}, b.titulo) : null, corpo);
+  switch (b.tipo) {
+    case "subtitulo":
+      return el("h2", { class: "grupo" }, b.texto);
+    case "fatos":
+      return el("dl", { class: "fatos" }, b.itens.map((f) => el("div", {}, el("dt", {}, f.rotulo), valorDeFato(f))));
+    case "paragrafos":
+      return secao(b.itens.length === 1 ? el("p", {}, valorComNiveis(b.itens[0])) : b.itens.map((t) => el("p", {}, t)));
+    case "passos":
+      return secao([b.antes ? el("p", { class: "nota" }, b.antes) : null, el("ol", { class: "passos" }, b.itens.map((i) => el("li", {}, i)))]);
+    case "aviso":
+      return el("aside", { class: "aviso" }, el("h3", {}, b.titulo), b.itens.map((t) => el("p", {}, t)));
+    case "omitido":
+      return el("p", { class: "nota omitido" }, "(Aqui o livro traz uma tabela; ela aparece inteira na ficha, acima.)");
+    case "tabela-livro":
+      return secao([
+        tabela({ cabecalho: b.colunas.map((c) => c || ""), linhas: b.linhas.map((l) => l.map((c) => c || "\u00a0")), classe: b.linhas.some((l) => l.some((c) => c.length > 45)) ? "do-livro com-texto" : "do-livro" }),
+        el("p", { class: "nota" }, `Como está no livro: ${tituloLivro(b.l)}, p. ${b.p}.${b.nota ? ` ${b.nota}` : ""}`),
+      ], "livro");
+    case "variantes-juntas":
+      return secao(tabela({ cabecalho: ["Variante", ...b.colunas.map((c) => ({ texto: c.curto, title: c.nome }))], linhas: b.linhas.map((l) => [l.rotulo, ...l.celulas]) }), "variantes");
+    default:
+      return renderSecao(b);
+  }
 }
+
+const renderFicha = (e, entradas, opcoes) => montarFicha(e, entradas, opcoes).blocos.map(renderBloco);
 
 const chipEntidade = (e) =>
   el("a", { class: "chip", href: `#/explorar/${encodeURIComponent(e.id)}`, style: `--cor:${tipoInfo(e.tipo).cor}`, title: tipoInfo(e.tipo).rotulo }, el("i"), e.nome);
@@ -249,24 +274,18 @@ function mostrarExplorar(id) {
     grupos.get(rotulo).push(v.outro);
   }
   const trechos = el("div", {}, el("p", { class: "nota" }, "Carregando trechos dos livros…"));
+  const ficha0 = montarFicha(e, campos);
   const partes = [
     el("a", { class: "voltar", href: "#/explorar" }, "‹ Todos os verbetes"),
-    el("div", { class: "tipo", style: `color:${info.cor}` }, info.rotulo),
+    el("div", { class: "tipo", style: `color:${info.cor}` }, [info.rotulo, ...ficha0.selos.map((x) => el("span", { class: "selo" }, x))]),
     el("h1", {}, e.nome),
     e.aliases?.length ? el("p", { class: "nota" }, `Também: ${e.aliases.join(", ")}`) : null,
-    el("div", { html: md(e.resumo || "") }),
-    ...(e.tabelas || []).map((t) =>
-      el("section", { class: "campo campo-livro" }, [
-        el("h3", {}, t.titulo || "Tabela"),
-        tabela({ cabecalho: t.colunas.map((c) => c || ""), linhas: t.linhas.map((l) => l.map((c) => c || "\u00a0")), classe: t.linhas.some((l) => l.some((c) => c.length > 45)) ? "do-livro com-texto" : "do-livro" }),
-        el("p", { class: "nota" }, `Como está no livro: ${tituloLivro(t.l)}, p. ${t.p}.${t.nota ? ` ${t.nota}` : ""}`),
-      ])
-    ),
-    ...renderCampos(campos),
+    el("div", { class: "resumo", html: md(paragrafos(e.resumo || "", 380).join("\n\n")) }),
+    ...ficha0.blocos.map(renderBloco),
     reservados.length
       ? el("details", { class: "reservado", ...(modo === "mestre" ? { open: "" } : {}) }, [
           el("summary", {}, "Só para o mestre (pode estragar surpresas)"),
-          ...renderCampos(reservados),
+          ...renderFicha(e, reservados, { agrupar: false, tabelas: [] }),
         ])
       : null,
     el(
@@ -309,7 +328,7 @@ async function carregarTrechosDaFicha(e, alvo) {
     }
     if (estado.porId.get(decodeURIComponent(location.hash.split("/")[2] || ""))?.id !== e.id) return;
     alvo.replaceChildren(
-      ...blocos.map((t) => el("blockquote", { class: "trecho" }, el("cite", {}, rotuloTrecho(t)), el("p", {}, t.t))),
+      ...blocos.map((t) => el("blockquote", { class: "trecho" }, el("cite", {}, rotuloTrecho(t)), blocosDeTexto(t.t).map((b) => (b.tipo === "subtitulo" ? el("h4", {}, b.texto) : renderBloco(b))))),
       el("p", { class: "nota" }, `Fontes: ${e.fontes.map((f) => `${tituloLivro(f.l)}, p. ${f.p}`).join("; ")}`)
     );
   } catch (erro) {

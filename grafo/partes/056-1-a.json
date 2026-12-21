@@ -1,0 +1,550 @@
+{
+  "livro": "056",
+  "paginas": [
+    1,
+    124
+  ],
+  "entidades": [
+    {
+      "nome": "Torre Voadora de Ramat",
+      "tipo": "local",
+      "aliases": [
+        "A Torre Voadora de Ramat",
+        "Torre Voadora"
+      ],
+      "resumo": "Torre mágica voadora criada pelo mago Ramat 1º, o historiador, com muitas magias hoje esquecidas ou perdidas. Voa a uma altura baseada no pico mais alto de Tagmar; a lenda diz que ela surgiu desse pico e que até hoje falta o topo da montanha. É uma moradia aconchegante e prática para viajantes, sem luxo, mas com tudo o que é preciso para viver com conforto: terreno com poço, macieiras, forja, estábulo e criação de animais, e quatro andares de quartos e salões acima do térreo. Quem a possui recebe sete anéis, três servos mágicos e pode conduzi-la pelo mapa de Tagmar.",
+      "campos": {
+        "Função": "Moradia e meio de transporte de seu dono e de até seis convidados",
+        "Onde fica": "No ar, deslocando-se sobre Tagmar; disfarçada como uma nuvem errante",
+        "Andares": [
+          "Térreo: terreno com poço, quatro macieiras, pasto, forja, estábulo, chiqueiro, galinheiro, corte de lenha, área de testes, cozinha, despensa e sala de estar e jantar",
+          "1º andar: três quartos, atrás de porta reforçada com ferro",
+          "2º andar: mais três quartos, atrás de porta reforçada com ferro",
+          "3º andar: quarto principal, que ocupa o pavimento inteiro",
+          "4º andar: Grande Salão dos Estudos, com o pilar da chama azul",
+          "Telhado"
+        ],
+        "Velocidade": "60 km/h, em linha reta, sem parar",
+        "Custo": "10 MO por mês",
+        "Defesas": "Disfarce de nuvem criado pela Pedra Vermelha; os servos podem teletransportá-la 50 km se for atacada",
+        "Perigos": "Só cai se a Pedra Vermelha for destruída",
+        "Bandeira": "Quem tiver trabalhos manuais pode fazer a própria bandeira da torre no tear",
+        "Fonte": "Material extraoficial de Vinícius Fernandez Iago (Pirata)"
+      },
+      "paginas": [
+        4,
+        9,
+        10,
+        12
+      ]
+    },
+    {
+      "nome": "Ramat 1º",
+      "tipo": "personagem",
+      "aliases": [
+        "Ramat",
+        "Ramat, o historiador",
+        "Ramat o historiador"
+      ],
+      "resumo": "Mago muito poderoso e gentil, conhecido como o historiador, que criou a Torre Voadora usando muitas magias diferentes, hoje há muito esquecidas ou perdidas. As lendas dizem que ele não faz mais parte deste mundo.",
+      "campos": {
+        "Profissão": "Mago",
+        "Personalidade": "Gentil",
+        "Onde está": "Segundo as lendas, não faz mais parte deste mundo"
+      },
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "nome": "Anel de Ramat o historiador",
+      "tipo": "item",
+      "aliases": [
+        "Anel de Ramat"
+      ],
+      "resumo": "Anel de prata com uma safira azul que dá ao portador o domínio da Torre Voadora de Ramat. Quem o olha bem tem a impressão de ver um portal azulado em contínuo movimento de redemoinho. É o anel diferente entre os sete que o dono da torre recebe: funciona como chave de todos os cômodos e só o seu portador pode indicar o caminho da torre.",
+      "campos": {
+        "Tipo": "Anel mágico",
+        "Poderes": [
+          "Teletransporta o portador da torre para o chão exatamente abaixo dela, bastando desejar de qualquer lugar da torre",
+          "Teletransporta o portador do chão para a torre, desde que esteja exatamente embaixo dela",
+          "Quem estiver sendo tocado pelo portador é transportado junto para a torre",
+          "Dá acesso a qualquer sala e quarto da torre, como se fosse uma chave",
+          "Só o dono deste anel pode indicar o caminho que a torre vai percorrer",
+          "O portador decide a quem dar os outros seis anéis, que quarto cada um abre, e pode removê-los por sua vontade",
+          "Permite ver uma tênue linha dourada até o chão indicando a posição exata da torre"
+        ],
+        "Restrições": "Ao ser colocado, funde-se ao dedo e só pode ser removido com a morte do portador"
+      },
+      "paginas": [
+        5
+      ]
+    },
+    {
+      "nome": "Anel de convidados e amigos",
+      "tipo": "item",
+      "aliases": [
+        "Anéis de convidados e amigos"
+      ],
+      "resumo": "Cada um dos seis anéis que o portador do Anel de Ramat pode dar a quem decidir, para que convidados e amigos usem a Torre Voadora. Dá acesso a um quarto designado pelo dono da torre e permite ir e voltar dela por teletransporte.",
+      "campos": {
+        "Tipo": "Anel mágico",
+        "Quantidade": "6",
+        "Poderes": [
+          "Teletransporta o portador da torre para o chão exatamente abaixo dela e, estando exatamente embaixo dela, de volta à torre",
+          "Quem estiver sendo tocado pelo portador é transportado junto para a torre",
+          "Dá acesso a um quarto designado pelo portador do Anel de Ramat; as demais áreas acessíveis são definidas pelo dono da torre",
+          "Permite ver uma tênue linha dourada até o chão indicando a posição exata da torre"
+        ],
+        "Restrições": "Uma vez colocado, só sai com a morte de seu portador ou pela vontade do portador do Anel de Ramat; se o portador morre, o anel se desintegra"
+      },
+      "paginas": [
+        5
+      ]
+    },
+    {
+      "nome": "Macieiras da Torre Voadora",
+      "tipo": "item",
+      "aliases": [
+        "As quatro macieiras",
+        "Maçã amarela"
+      ],
+      "resumo": "Quatro macieiras plantadas no terreno fora da Torre Voadora de Ramat. Estão sempre com maçãs que podem ser consumidas normalmente. Algumas vezes, não muitas e a critério do MJ, geram uma maçã amarela com leve luminescência, que não estraga e recupera Energia Heroica de quem a come.",
+      "campos": {
+        "Tipo": "Árvores mágicas",
+        "Poderes": "A maçã amarela não estraga e, quando comida, recupera (1D10 x nível) + nível de dano na EH",
+        "Frequência": "Rara, a critério do MJ",
+        "Onde está": "Terreno externo da torre"
+      },
+      "paginas": [
+        6,
+        12,
+        29
+      ]
+    },
+    {
+      "nome": "Poço da Torre Voadora",
+      "tipo": "local",
+      "aliases": [
+        "O poço"
+      ],
+      "resumo": "Pequeno poço no terreno fora da Torre Voadora de Ramat, que fornece 1.000 litros de água potável por dia.",
+      "campos": {
+        "Onde fica": "Terreno externo da Torre Voadora de Ramat",
+        "Função": "Fornece 1.000 litros de água potável por dia"
+      },
+      "paginas": [
+        6,
+        12
+      ]
+    },
+    {
+      "nome": "Servo da Torre",
+      "tipo": "criatura",
+      "aliases": [
+        "Servos da torre",
+        "Bifu",
+        "Tatus",
+        "Tilda"
+      ],
+      "resumo": "Pequeno ser de orelhas e nariz pontiagudos que serve à Torre Voadora de Ramat. São três, chamados Bifu, Tatus e Tilda, e o dono da torre obtém controle sobre eles. Têm poderes peculiares de teletransporte, telecinese e consertar, que só podem ser usados em tarefas da torre. O dono determina as tarefas, e cada servo assume um único grupo delas, como cozinhar, limpar ou cuidar dos animais.",
+      "campos": {
+        "Aparência": "Pequenos, com orelhas e narizes pontiagudos",
+        "Nomes": [
+          "Bifu",
+          "Tatus",
+          "Tilda"
+        ],
+        "Magias e poderes especiais": [
+          "Teletransporte, telecinese e consertar, apenas para tarefas da torre",
+          "Não precisam estar abaixo da torre para voltar a ela",
+          "Fazem as compras da torre e trazem todos os mantimentos de uma só vez da cidade mais próxima, a no máximo 100 km",
+          "Em conjunto, se a torre for atacada, podem teletransportá-la para 50 km de distância; só podem repetir isso depois de 1 semana"
+        ],
+        "Comportamento": "Cada um faz um único grupo de tarefas determinado pelo dono da torre",
+        "Nota": "O título no texto aparece como \"Cervos da torre\"; o restante do texto os chama de servos."
+      },
+      "paginas": [
+        7,
+        10
+      ]
+    },
+    {
+      "nome": "Custo da Torre Voadora",
+      "tipo": "regra",
+      "aliases": [
+        "Custo da torre"
+      ],
+      "resumo": "Regra de manutenção da Torre Voadora de Ramat: os custos gerais para a torre funcionar são de 10 MO por mês. Os próprios servos podem fazer as compras, desde que haja uma cidade a no máximo 100 km da torre. Os animais de criação precisam ser adquiridos à parte.",
+      "campos": {
+        "Como funciona": "O dono paga o custo mensal; os servos buscam os mantimentos na cidade mais próxima e os trazem de uma só vez",
+        "Valores": [
+          "10 MO por mês",
+          "Cidade a no máximo 100 km da torre"
+        ],
+        "Observação": "Os animais devem ser adquiridos para criação"
+      },
+      "paginas": [
+        7
+      ]
+    },
+    {
+      "nome": "Armas e escudos da Torre Voadora",
+      "tipo": "item",
+      "resumo": "Conjunto de armas, munições e escudos listado em tabelas de itens e quantidades no livro da Torre Voadora de Ramat.",
+      "campos": {
+        "Tipo": "Armas, munição e escudos comuns",
+        "Itens": [
+          "Lança pesada: 6",
+          "Lança de arremesso: 6",
+          "Arpão: 6",
+          "Lança de guarda: 6",
+          "Mangual leve: 8",
+          "Mangual: 8",
+          "Machadinha: 6",
+          "Machado crescente: 3",
+          "Martelo de guerra: 4",
+          "Maça de arma: 3",
+          "Porrete com pregos: 4",
+          "Martelo de guerra: 3",
+          "Faca: 12",
+          "Punhal: 12",
+          "Montante: 6",
+          "Espada: 9",
+          "Gládio: 9",
+          "Arco simples: 6",
+          "Arco composto: 6",
+          "Besta pesada: 8",
+          "Aljava de flechas grandes com 25 flechas: 9",
+          "Aljava de flechas comuns com 25 flechas: 9",
+          "Aljava de virotes com 15: 18",
+          "Escudo torre de ferro e madeira: 8",
+          "Escudo grande de ferro e madeira: 6",
+          "Escudo pequeno de ferro e madeira: 28"
+        ],
+        "Nota": "A página traz só as tabelas, sem título nem indicação do cômodo onde ficam. \"Martelo de guerra\" aparece duas vezes na mesma tabela (4 e 3)."
+      },
+      "paginas": [
+        8
+      ]
+    },
+    {
+      "nome": "Movimentação da Torre Voadora",
+      "tipo": "regra",
+      "aliases": [
+        "Como movimentar a torre"
+      ],
+      "resumo": "Procedimento para conduzir a Torre Voadora de Ramat. O destino é escolhido em um mapa de Tagmar coberto por um grid de quadrados de 100 km, com símbolos arcanos em cada intersecção. O dono escreve em um pedaço de pergaminho os símbolos da intersecção mais próxima do destino e o joga no fogo azul do pilar; a torre então voa em linha reta até lá. Como o ponto de chegada é aproximado, uma rolagem de D100 define a que distância do local desejado a torre para.",
+      "campos": {
+        "Como funciona": [
+          "Localizar no mapa com grid os dois símbolos arcanos que chegam mais perto do destino",
+          "Escrever os símbolos em um pedaço de pergaminho e jogá-lo no fogo azul",
+          "A torre acelera lentamente até a velocidade máxima, voa em linha reta sem parar e desacelera lentamente perto do destino",
+          "Ao chegar, rolar D100 (ou 2D10, um para a dezena e outro para a unidade): cada ponto equivale a 1 km de distância do local desejado",
+          "Para mudar de ideia durante a viagem, jogar outro papel com o novo destino ou com o símbolo de parar"
+        ],
+        "Valores": [
+          "Velocidade: 60 km/h",
+          "Grid: quadrados de 100 km",
+          "Distância do destino: resultado do D100 em km; acima de 50, considerar 50 km"
+        ],
+        "Restrições": "Somente o dono da torre pode dar um destino a ela",
+        "Exemplo": "Para chegar a Donatar, o dono escreve os dois símbolos mais próximos da cidade e os joga no fogo azul; um 34 no D100 deixa a torre a 34 km do local desejado"
+      },
+      "paginas": [
+        9,
+        17
+      ]
+    },
+    {
+      "nome": "Pedra Vermelha",
+      "tipo": "item",
+      "aliases": [
+        "A Pedra Vermelha"
+      ],
+      "resumo": "Pedra que detém todas as magias da Torre Voadora de Ramat. Destruí-la é a única maneira de derrubar a torre, tarefa difícil por ela ser muito forte, mas não impossível. Fica próxima aos animais da torre, que beneficia, e cria o disfarce que faz a torre parecer uma nuvem errante.",
+      "campos": {
+        "Tipo": "Pedra mágica",
+        "Poderes": [
+          "Sustenta todas as magias da torre",
+          "Mantém sempre aflorada a fertilidade dos porcos e ovelhas",
+          "Recupera a fadiga dos cavalos",
+          "Faz a vaca dar leite todos os dias e as galinhas e patas botarem ovos grandes e fortes todos os dias",
+          "Disfarça a torre como uma nuvem errante, dificultando muito sua localização sem a ajuda dos anéis (o que pode parecer estranho em um dia de céu limpo)"
+        ],
+        "Onde está": "Na Torre Voadora de Ramat, próxima aos animais",
+        "Pontos fracos": "Se for destruída, a torre cai"
+      },
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "nome": "Pilar da Chama Azul",
+      "tipo": "item",
+      "aliases": [
+        "Fogo azul",
+        "Pilar"
+      ],
+      "resumo": "Pilar curioso no centro do Grande Salão dos Estudos, no quarto andar da Torre Voadora de Ramat, que emana uma intrigante chama azul. É o segredo de como levar a torre ao destino: os símbolos arcanos escritos em pergaminho são jogados nesse fogo.",
+      "campos": {
+        "Tipo": "Pilar mágico",
+        "Poderes": "Recebe o pergaminho com os símbolos arcanos do destino e põe a torre em movimento",
+        "Onde está": "Centro do Grande Salão dos Estudos"
+      },
+      "paginas": [
+        4,
+        9
+      ]
+    },
+    {
+      "nome": "Grande Salão dos Estudos",
+      "tipo": "local",
+      "aliases": [
+        "Grande salão dos estudos"
+      ],
+      "resumo": "Salão realmente grande que ocupa o quarto andar da Torre Voadora de Ramat, alcançado por uma escada exclusiva que sai do quarto principal. Guarda muitos pergaminhos usados e novos, livros, penas, tintas, uma mesa dedicada à alquimia e, ao centro, o pilar da chama azul. Um púlpito traz o mapa de Tagmar com as informações dos pontos para as viagens da torre.",
+      "campos": {
+        "Onde fica": "4º andar da Torre Voadora de Ramat",
+        "Função": "Biblioteca, estudo, alquimia e condução da torre",
+        "Salas secretas": "Três salas atrás de grupos de prateleiras que se movem como portas, sem engrenagens complexas; só o portador do anel pode abri-las, simplesmente empurrando",
+        "Livros": "Guardam conhecimentos mundanos, histórias e romances; qualquer informação específica depende do conhecimento do personagem",
+        "Alquimia": "Há todo o material base, mas os ingredientes devem ser adquiridos"
+      },
+      "paginas": [
+        4,
+        16,
+        17,
+        80
+      ]
+    },
+    {
+      "nome": "Quarto Principal da Torre Voadora",
+      "tipo": "local",
+      "aliases": [
+        "Quarto principal"
+      ],
+      "resumo": "Quarto grande que ocupa todo o terceiro andar da Torre Voadora de Ramat. É provavelmente o mais equipado, embora também simples, e parece o quarto ideal para o dono da torre. Dentro dele há uma escada exclusiva para o quarto andar.",
+      "campos": {
+        "Onde fica": "3º andar da Torre Voadora de Ramat",
+        "Função": "Aposento do dono da torre e único acesso ao Grande Salão dos Estudos"
+      },
+      "paginas": [
+        4,
+        15,
+        74,
+        76
+      ]
+    },
+    {
+      "nome": "Quartos da Torre Voadora",
+      "tipo": "local",
+      "resumo": "Seis quartos de hóspedes da Torre Voadora de Ramat, três no primeiro andar (quartos 1 a 3) e três no segundo (quartos 4 a 6). Cada andar é protegido por uma porta reforçada com ferro. São simples, porém limpos, com o suficiente para descansar e estudar. Cada anel de convidados e amigos dá acesso a um quarto designado pelo dono da torre.",
+      "campos": {
+        "Onde fica": "1º e 2º andares da Torre Voadora de Ramat",
+        "Função": "Aposentos dos convidados e amigos do dono"
+      },
+      "paginas": [
+        4,
+        13,
+        14
+      ]
+    },
+    {
+      "nome": "Sala de estar e jantar da Torre Voadora",
+      "tipo": "local",
+      "resumo": "Sala de estar e de jantar no interior do térreo da Torre Voadora de Ramat, logo após a entrada. Tem uma lareira tão convidativa que provavelmente será o local mais utilizado da casa.",
+      "campos": {
+        "Onde fica": "Térreo da Torre Voadora de Ramat"
+      },
+      "paginas": [
+        4,
+        45,
+        48,
+        50
+      ]
+    },
+    {
+      "nome": "Térreo da Torre Voadora",
+      "tipo": "local",
+      "aliases": [
+        "Térreo"
+      ],
+      "resumo": "Terreno e pavimento térreo da Torre Voadora de Ramat, que reúnem o necessário para o sustento dos moradores. Há poço, cozinha, despensa e uma forja aparelhada com tudo o que é preciso para fazer as mais belas peças em metal, madeira, tecido e couro. O estábulo e as áreas de criação comportam 7 cavalos grandes, uma vaca, 2 ovelhas, 4 porcos e aves como galinhas e patos. As plantas mostram ainda pasto, chiqueiro, galinheiro, depósito e corte de lenha, as quatro macieiras e uma área de testes.",
+      "campos": {
+        "Onde fica": "Base da Torre Voadora de Ramat",
+        "Áreas": [
+          "Forja",
+          "Estábulo",
+          "Chiqueiro",
+          "Galinheiro",
+          "Pasto",
+          "Poço",
+          "Macieiras",
+          "Cozinha",
+          "Despensa",
+          "Lenha e corte de lenha",
+          "Área de testes"
+        ],
+        "Capacidade de animais": "7 cavalos grandes, 1 vaca, 2 ovelhas, 4 porcos e aves (galinhas e patos)"
+      },
+      "paginas": [
+        4,
+        12,
+        30,
+        33
+      ]
+    },
+    {
+      "nome": "Donatar",
+      "tipo": "cidade",
+      "resumo": "Cidade de Tagmar usada como exemplo de destino na regra de movimentação da Torre Voadora de Ramat.",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "nome": "Tagmar",
+      "tipo": "regiao",
+      "resumo": "Mundo onde a Torre Voadora de Ramat voa; a lenda diz que a torre surgiu do seu pico mais alto, ao qual até hoje falta o topo.",
+      "paginas": [
+        4,
+        9
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "Ramat 1º",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "criou"
+    },
+    {
+      "de": "Torre Voadora de Ramat",
+      "para": "Tagmar",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Donatar",
+      "para": "Tagmar",
+      "tipo": "fica_em",
+      "de_tipo": "cidade",
+      "para_tipo": "regiao"
+    },
+    {
+      "de": "Anel de Ramat o historiador",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Anel de Ramat o historiador",
+      "para": "Ramat 1º",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Anel de convidados e amigos",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Anel de convidados e amigos",
+      "para": "Anel de Ramat o historiador",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Anel de convidados e amigos",
+      "para": "Quartos da Torre Voadora",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Macieiras da Torre Voadora",
+      "para": "Térreo da Torre Voadora",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Poço da Torre Voadora",
+      "para": "Térreo da Torre Voadora",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Térreo da Torre Voadora",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Sala de estar e jantar da Torre Voadora",
+      "para": "Térreo da Torre Voadora",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Quartos da Torre Voadora",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Quarto Principal da Torre Voadora",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Grande Salão dos Estudos",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Pilar da Chama Azul",
+      "para": "Grande Salão dos Estudos",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Pedra Vermelha",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Servo da Torre",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "habita"
+    },
+    {
+      "de": "Servo da Torre",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "serve_a"
+    },
+    {
+      "de": "Armas e escudos da Torre Voadora",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "fica_em"
+    },
+    {
+      "de": "Custo da Torre Voadora",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Custo da Torre Voadora",
+      "para": "Servo da Torre",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Movimentação da Torre Voadora",
+      "para": "Torre Voadora de Ramat",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Movimentação da Torre Voadora",
+      "para": "Pilar da Chama Azul",
+      "tipo": "usa"
+    },
+    {
+      "de": "Movimentação da Torre Voadora",
+      "para": "Anel de Ramat o historiador",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Movimentação da Torre Voadora",
+      "para": "Grande Salão dos Estudos",
+      "tipo": "relacionado_a"
+    }
+  ]
+}

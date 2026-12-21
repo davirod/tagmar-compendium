@@ -1,24 +1,45 @@
 ===== página 1 =====
+RPG
 
+ARTIGAS
+
+Tabuleiros de Aventuras
 
 ===== página 2 =====
-Créditos & Licenciamento
-Autor
-Brian Rollins
-Capa
-Sergio Artigas
-Ilustrações Internas
-Brian Rollins
-Coordenação
-Marcelo Rodrigues
-Publicação
-Publicado pelo Projeto Tagmar em 2/6/2012 e disponível para download gratuito em www.tagmar.com.br
-Licenciamento
-Este material foi adaptado dos materiais publicados em http://www.dungeoneering.net de autoria de Brian Rollins que estão licenciados de acordo as seguintes condições: Attribution-NonCommercial-ShareAlike 3.0 United States (CC BY-NC-SA 3.0). Você pode:  Copiar, distribuir, exibir e executar a obra.  Criar obras derivadas. Sob as seguintes condições:
-Atribuição. Você deve dar crédito ao autor original.
-Uso Não-Comercial. Você não pode utilizar esta obra com finalidades comerciais.
-Compartilhamento pela mesma Licença. Se você alterar, transformar, ou criar outra obra com base nesta, você somente poderá distribuir a obra resultante sob uma licença idêntica a esta.
-Para cada novo uso ou distribuição, você deve deixar claro para outros os termos da licença desta obra. Qualquer uma destas condições pode ser renunciada, desde que Você obtenha permissão do autor. Este licenciamento segue um padrão obra aberta e está registrado pela seguinte licença da Creative Commons: http://creativecommons.org/licenses/by-nc-sa/3.0/us/ com validade legal no Estados Unidos, Brasil e por muitos outros países.
+Créditos & Licenciamento 
+ 
+Autor 
+Brian Rollins 
+Capa 
+Sergio Artigas 
+Ilustrações Internas 
+Brian Rollins 
+Coordenação 
+Marcelo Rodrigues 
+Publicação 
+Publicado pelo Projeto Tagmar em 2/6/2012 e disponível para download gratuito em www.tagmar.com.br 
+Licenciamento 
+Este material foi adaptado dos materiais publicados em http://www.dungeoneering.net de autoria de Brian Rollins 
+que estão licenciados de acordo as seguintes condições: Attribution-NonCommercial-ShareAlike 3.0 United States 
+(CC BY-NC-SA 3.0). 
+Você pode: 
+ Copiar, distribuir, exibir e executar a obra. 
+ Criar obras derivadas. 
+Sob as seguintes condições: 
+ 
+Atribuição. Você deve dar crédito ao autor original. 
+ 
+Uso Não-Comercial. Você não pode utilizar esta obra com finalidades 
+comerciais. 
+ 
+Compartilhamento pela mesma Licença. Se você alterar, transformar, ou 
+criar outra obra com base nesta, você somente poderá distribuir a obra 
+resultante sob uma licença idêntica a esta. 
+Para cada novo uso ou distribuição, você deve deixar claro para outros os termos da licença desta obra.  
+Qualquer uma destas condições pode ser renunciada, desde que Você obtenha permissão do autor.  
+Este licenciamento segue um padrão obra aberta e está registrado pela seguinte licença da Creative Commons: 
+http://creativecommons.org/licenses/by-nc-sa/3.0/us/ com validade legal no Estados Unidos, Brasil e por muitos 
+outros países.
 
 ===== página 3 =====
 
@@ -60,7 +81,7 @@ Para cada novo uso ou distribuição, você deve deixar claro para outros os ter
 
 
 ===== página 16 =====
-
+H
 
 ===== página 17 =====
 
@@ -72,7 +93,9 @@ Para cada novo uso ou distribuição, você deve deixar claro para outros os ter
 
 
 ===== página 20 =====
+T
 
+日
 
 ===== página 21 =====
 
@@ -144,7 +167,7 @@ Para cada novo uso ou distribuição, você deve deixar claro para outros os ter
 
 
 ===== página 44 =====
-
+VVV
 
 ===== página 45 =====
 
@@ -171,19 +194,32 @@ Para cada novo uso ou distribuição, você deve deixar claro para outros os ter
 
 
 ===== página 53 =====
+H
 
+4
+in
 
 ===== página 54 =====
+O
+H
 
+O
+H H
+
+日
 
 ===== página 55 =====
+OTTO
+TTO
 
+O
 
 ===== página 56 =====
-
+M
 
 ===== página 57 =====
-
+100
+00
 
 ===== página 58 =====
-
+国

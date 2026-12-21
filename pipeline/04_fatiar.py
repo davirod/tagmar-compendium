@@ -136,7 +136,8 @@ def main() -> None:
     livros, total = [], 0
     for item in catalogo:
         for k, t in enumerate(item.get("textos") or []):
-            if t["palavras"] < 300 or t["palavras"] / max(t["paginas"], 1) < 40 or item["id"] in REPETIDOS:
+            ralo = t["palavras"] / max(t["paginas"], 1) < 40 and not (t.get("ocr") and t["palavras"] >= 1000)  # livro de plantas lido por OCR entra
+            if t["palavras"] < 300 or ralo or item["id"] in REPETIDOS:
                 continue  # mapas, fichas, PDFs escaneados e arquivos repetidos
             livro = f"{item['id']:03d}" + (chr(ord("a") + k) if len(item["textos"]) > 1 else "")
             titulo = item["titulo"] + (f" — {Path(t['interno']).stem}" if t.get("interno") and len(item["textos"]) > 1 else "")

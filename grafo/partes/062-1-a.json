@@ -1,0 +1,221 @@
+{
+  "livro": "062",
+  "paginas": [
+    1,
+    8
+  ],
+  "entidades": [
+    {
+      "nome": "GSA Entretenimento Editorial",
+      "tipo": "organizacao",
+      "aliases": [
+        "GSA",
+        "GSA - Entretenimento Editorial"
+      ],
+      "resumo": "Editora de Tagmar e de O Desafio dos Bandeirantes. No fim de 1994 anunciava, com algum atraso, vários lançamentos: o RPG de ficção científica Millenia, o livro-jogo A Vingança de Mag Mor, o complemento Os Quilombos da Lua, o Tagmar - Regras Avançadas e as reedições das aventuras de Tagmar. Também criou, com a IDD Miniaturas, a revista Dragão Dourado.",
+      "campos": {
+        "Sede": "Rua Senador Dantas 117/1537, Rio de Janeiro",
+        "Lançamentos anunciados": [
+          "Millenia",
+          "A Vingança de Mag Mor",
+          "Os Quilombos da Lua",
+          "Tagmar - Regras Avançadas",
+          "Reedições de O Arado de Ouro e A Fronteira"
+        ]
+      },
+      "paginas": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "nome": "RPG News",
+      "tipo": "conceito",
+      "aliases": [
+        "RPGNews"
+      ],
+      "resumo": "Boletim gratuito da GSA Entretenimento Editorial. O número 3 marca a volta da publicação depois de um longo intervalo, com novo editor, Luiz Eduardo Ricon, tiragem de 10.000 exemplares e a promessa de edições bimestrais. Convida os leitores a enviar desenhos, quadrinhos, contos, criaturas novas e regras opcionais para os RPGs da GSA.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Editor": "Luiz Eduardo Ricon",
+        "Tiragem": "10.000 exemplares",
+        "Periodicidade": "Bimestral",
+        "Distribuição": "Gratuita"
+      },
+      "paginas": [
+        1,
+        4
+      ]
+    },
+    {
+      "nome": "Tagmar - Livro de Regras Avançadas",
+      "tipo": "obra",
+      "aliases": [
+        "Tagmar - Regras Avançadas",
+        "Regras Avançadas"
+      ],
+      "resumo": "Primeiro complemento de regras avançadas de Tagmar, anunciado pela GSA entre os lançamentos do fim de 1994. É descrito como um livro completo, com regras inéditas e abrangentes, novas classes de personagem, novas habilidades, muitas novas magias e novos colégios místicos, para os fãs que desejavam regras mais complexas.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Complemento de regras",
+        "Conteúdo": [
+          "Novas classes de personagem",
+          "Novas habilidades",
+          "Muitas novas magias",
+          "Novos colégios místicos"
+        ]
+      },
+      "paginas": [
+        2
+      ]
+    },
+    {
+      "nome": "O Arado de Ouro",
+      "tipo": "obra",
+      "resumo": "Módulo de aventura pronta para Tagmar, relançado pela GSA em nova edição revisada, com capa colorida de Eliane Bettocchi. É indicado para mestres de jogo iniciantes ou sem tempo de preparar aventuras.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Aventura pronta",
+        "Edição": "Nova edição revisada, com capa colorida de Eliane Bettocchi"
+      },
+      "paginas": [
+        2,
+        7
+      ]
+    },
+    {
+      "nome": "A Fronteira",
+      "tipo": "obra",
+      "resumo": "Módulo de aventuras prontas para Tagmar, relançado pela GSA em nova edição revisada, com capa colorida de Eliane Bettocchi. Paulo Vicente Alves é co-autor de uma de suas aventuras.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Módulo de aventuras prontas",
+        "Edição": "Nova edição revisada, com capa colorida de Eliane Bettocchi"
+      },
+      "paginas": [
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "nome": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "obra",
+      "aliases": [
+        "Tagmar (RPG)",
+        "TAGMAR - RPG de Aventuras Medievais"
+      ],
+      "resumo": "O RPG Tagmar, publicado pela GSA, apresentado neste boletim como o primeiro RPG brasileiro e um dos RPGs mais vendidos do Brasil.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Livro básico de RPG"
+      },
+      "paginas": [
+        2
+      ]
+    },
+    {
+      "nome": "Autores do Tagmar",
+      "tipo": "conceito",
+      "resumo": "Criadores do RPG Tagmar. Ygor Morais é apontado como um deles; com Paulo Vicente Alves, co-autor de uma das aventuras de A Fronteira, ele criou também o RPG de ficção científica Millenia, da GSA.",
+      "campos": {
+        "Nomes citados": [
+          "Ygor Morais (Ygor Moraes Esteves da Silva)"
+        ]
+      },
+      "paginas": [
+        5
+      ]
+    },
+    {
+      "nome": "Críticas de revista especializada ao Tagmar",
+      "tipo": "conceito",
+      "resumo": "Postura da revista de RPG Dragão Brasil (lançada com o nome Dragon, igual ao da revista da TSR americana) em relação a Tagmar. Segundo o RPG News, a linha editorial da revista a leva a malhar jogos de que seus colunistas não gostam, como GURPS, Tagmar e Vampire.",
+      "campos": {
+        "Revista": "Dragão Brasil"
+      },
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "nome": "VI RPG Rio",
+      "tipo": "evento",
+      "aliases": [
+        "RPG Rio VI"
+      ],
+      "resumo": "Sexta edição da convenção RPG Rio, realizada pela primeira vez na Universidade SUAM, em Bonsucesso, sob calor de mais de 40 graus. A GSA esteve presente com várias mesas de Tagmar e de O Desafio dos Bandeirantes.",
+      "campos": {
+        "Quando": "17 de dezembro (o boletim não diz o ano; provavelmente 1994)",
+        "Onde": "SUAM, Av. Paris, Bonsucesso, Rio de Janeiro",
+        "Organização": "Gibiteria e Bárbaras Magias"
+      },
+      "paginas": [
+        8
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "RPG News",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - Livro de Regras Avançadas",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "O Arado de Ouro",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "A Fronteira",
+      "tipo": "criou"
+    },
+    {
+      "de": "Tagmar - Livro de Regras Avançadas",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "O Arado de Ouro",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "A Fronteira",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Autores do Tagmar",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "criou"
+    },
+    {
+      "de": "Autores do Tagmar",
+      "para": "GSA Entretenimento Editorial",
+      "tipo": "membro_de"
+    },
+    {
+      "de": "Críticas de revista especializada ao Tagmar",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "VI RPG Rio",
+      "tipo": "participou_de"
+    }
+  ]
+}

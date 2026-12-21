@@ -479,7 +479,8 @@
       {
         "txt": "056 - A Torre Voadora de Ramat.txt",
         "paginas": 124,
-        "palavras": 2394
+        "palavras": 2830,
+        "ocr": 101
       }
     ]
   },
@@ -521,7 +522,8 @@
       {
         "txt": "060 - RPG News 1.txt",
         "paginas": 4,
-        "palavras": 16
+        "palavras": 1448,
+        "ocr": 4
       }
     ]
   },
@@ -542,7 +544,8 @@
       {
         "txt": "061 - RPG News 2.txt",
         "paginas": 8,
-        "palavras": 32
+        "palavras": 3390,
+        "ocr": 8
       }
     ]
   },
@@ -563,7 +566,8 @@
       {
         "txt": "062 - RPG News 3.txt",
         "paginas": 8,
-        "palavras": 32
+        "palavras": 3385,
+        "ocr": 8
       }
     ]
   },
@@ -584,7 +588,8 @@
       {
         "txt": "063 - RPG News 4.txt",
         "paginas": 8,
-        "palavras": 32
+        "palavras": 3910,
+        "ocr": 8
       }
     ]
   },
@@ -794,7 +799,8 @@
       {
         "txt": "039 - Tabuleiro de Aventuras.txt",
         "paginas": 58,
-        "palavras": 418
+        "palavras": 443,
+        "ocr": 10
       }
     ]
   },

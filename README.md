@@ -27,6 +27,14 @@ O site é 100% estático (GitHub Pages). A IA roda no navegador de quem usa, com
 [OpenRouter](https://openrouter.ai) da própria pessoa (login ou chave colada, guardada só no
 navegador). Explorar os verbetes e o grafo funciona sem conta.
 
+## Como a ficha é desenhada
+
+A tela não tem um layout por categoria. O motor em [`site/js/conteudo.js`](site/js/conteudo.js)
+olha para cada pedaço de um verbete, ou de um trecho de livro, e diz o que ele é: parágrafo,
+subtítulo, lista, sequência de passos, fato curto, contador (número com unidade), etiquetas,
+tabela, nota. [`site/js/app.js`](site/js/app.js) só desenha o bloco do tipo que recebeu. Para um
+tipo novo de conteúdo, ensine o motor a reconhecê-lo e acrescente um `case` em `renderBloco`.
+
 ## Estrutura
 
 | pasta | conteúdo |
@@ -36,6 +44,8 @@ navegador). Explorar os verbetes e o grafo funciona sem conta.
 | `fontes/catalogo.json` | catálogo dos downloads oficiais |
 | `fontes/txt/` | texto dos livros, página a página |
 | `grafo/partes/` | extrações do grafo, uma por livro ou fatia de livro |
+| `grafo/tabelas/` | tabelas lidas direto dos PDFs, pela posição na página (`pipeline/09_tabelas.py`) |
+| `grafo/tabelas_manuais.json` | tabelas conferidas à mão (páginas em imagem, fichas de uma linha) |
 
 Os PDFs ficam fora do repositório (`fontes/pdf/`, ignorado pelo git); o script os baixa de novo.
 
@@ -55,6 +65,13 @@ npm run catalogar       # lê a página de downloads do site oficial
 npm run baixar          # baixa o que falta para fontes/pdf/
 npm run texto           # PDF -> fontes/txt/
 npm run dados           # trechos + índice + grafo -> site/data/
+```
+
+Dois passos extras, só quando entram livros novos (`pip install pymupdf rapidocr onnxruntime`):
+
+```bash
+python pipeline/09_tabelas.py   # tabelas dos PDFs -> grafo/tabelas/
+python pipeline/10_ocr.py       # OCR local dos PDFs escaneados -> fontes/txt/
 ```
 
 Para incluir um livro novo no grafo, extraia os verbetes dele seguindo

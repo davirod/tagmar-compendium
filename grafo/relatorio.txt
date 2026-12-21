@@ -1,10 +1,10 @@
-partes: 283
-verbetes: 5674  (sem nenhuma ligação: 539)
-ligações: 12445  (descartadas por ponta desconhecida: 0)
+partes: 288
+verbetes: 5709  (sem nenhuma ligação: 539)
+ligações: 12514  (descartadas por ponta desconhecida: 0)
 linhas de ficha de combate sem verbete: 032 p.33: Arqueiros (milícia); 034 p.40: Capitão; 034 p.40: Patriarca Gliferom; 035 p.30: Arqueiros; 035 p.30: Capitão; 035 p.30: Ladrões; 036 p.62: Companheiros de Alexis; 036 p.62: Arqueiro 1; 036 p.62: Arqueiro 2; 036 p.62: Arqueiro 3; 036 p.62: Guerreiro 1; 036 p.62: Guerreiro 2; 036 p.62: Guerreiro 3
 tabelas dos PDFs: 252 fichas de combate, 27 outras ligadas a verbetes, 370 sem verbete (ficam só na busca)
 
-verbetes por tipo: Personagem 1295, Magia 711, Regra 606, Item 498, Organização 382, Local 358, Criatura 355, Evento 337, Cidade 280, Região 263, Conceito 251, Povo 99, Divindade 85, Reino 54, Profissão 45, Aventura ou conto 40, Raça 15
-ligações por tipo: relacionado_a 1524, fica_em 1214, parte_de 1046, aparece_em 792, pertence_a 732, inimigo_de 664, habita 583, membro_de 526, tipo_de 510, cultua 499, serve_a 446, governa 415, aliado_de 374, faz_fronteira_com 336, participou_de 316, criou 313, originario_de 306, usa 292, sede_em 267, parente_de 265, ocorreu_em 254, lidera 206, patrono_de 156, comercia_com 148, se_passa_em 93, em_guerra_com 70, capital_de 64, pode_ser 31, descende_de 2, disfarcado_como 1
+verbetes por tipo: Personagem 1296, Magia 711, Regra 609, Item 504, Organização 383, Local 365, Criatura 356, Evento 343, Cidade 280, Região 263, Conceito 256, Povo 99, Divindade 85, Reino 54, Aventura ou conto 45, Profissão 45, Raça 15
+ligações por tipo: relacionado_a 1549, fica_em 1225, parte_de 1054, aparece_em 793, pertence_a 732, inimigo_de 664, habita 584, membro_de 527, tipo_de 510, cultua 499, serve_a 447, governa 415, aliado_de 374, faz_fronteira_com 336, criou 326, participou_de 323, originario_de 306, usa 293, sede_em 267, parente_de 265, ocorreu_em 254, lidera 206, patrono_de 156, comercia_com 148, se_passa_em 93, em_guerra_com 70, capital_de 64, pode_ser 31, descende_de 2, disfarcado_como 1
 
 pontas desconhecidas mais comuns: 

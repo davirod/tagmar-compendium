@@ -1,0 +1,355 @@
+{
+  "livro": "063",
+  "paginas": [
+    1,
+    8
+  ],
+  "entidades": [
+    {
+      "nome": "GSA Entretenimento Editorial",
+      "tipo": "organizacao",
+      "aliases": [
+        "GSA",
+        "GSA - Entretenimento Editorial"
+      ],
+      "resumo": "Editora de Tagmar. Em julho de 1995 preparava a Edição de Luxo do jogo, o Livro de Regras Avançadas, o Livro de Criaturas II e a aventura O Torneio, além do RPG Millenia. Lançou o concurso Criadores e Criaturas, participava de convenções em vários estados e respondia publicamente às acusações de plágio feitas a Tagmar.",
+      "campos": {
+        "Sede": "Rua Senador Dantas 117/1537, Rio de Janeiro",
+        "Lançamentos em preparação": [
+          "Tagmar - Edição de Luxo",
+          "Tagmar - Livro de Regras Avançadas",
+          "Tagmar - Livro de Criaturas II",
+          "O Torneio",
+          "Millenia"
+        ]
+      },
+      "paginas": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "nome": "RPG News",
+      "tipo": "conceito",
+      "aliases": [
+        "RPGNews"
+      ],
+      "resumo": "Boletim bimestral e gratuito da GSA Entretenimento Editorial. O número 4, de julho de 1995, editado por Luiz Eduardo Ricon com tiragem de 10.000 exemplares, antecipa os próximos lançamentos de Tagmar, publica o regulamento do concurso Criadores e Criaturas e rebate críticas ao jogo.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Editor": "Luiz Eduardo Ricon",
+        "Edição": "Nº 4, julho de 1995",
+        "Tiragem": "10.000 exemplares",
+        "Periodicidade": "Bimestral"
+      },
+      "paginas": [
+        1,
+        4
+      ]
+    },
+    {
+      "nome": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "obra",
+      "aliases": [
+        "Tagmar (RPG)",
+        "TAGMAR - RPG de Aventuras Medievais",
+        "Tagmar de caixinha"
+      ],
+      "resumo": "Livro básico do RPG Tagmar, um dos RPGs mais populares entre os jogadores e o primeiro criado em solo brasileiro. A edição original vinha em caixa (o \"Tagmar de caixinha\"), e seu capítulo XIII descreve as criaturas do jogo.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Livro básico de RPG"
+      },
+      "paginas": [
+        3,
+        6
+      ]
+    },
+    {
+      "nome": "Tagmar - Edição de Luxo",
+      "tipo": "obra",
+      "aliases": [
+        "TAGMAR - Edição de Luxo"
+      ],
+      "resumo": "Edição especial de Tagmar anunciada pela GSA, provavelmente para o segundo semestre de 1995, pensada para quem tem saudade do \"Tagmar de caixinha\". Viria em uma caixa luxuosa, com ilustrações inéditas, o livro básico, um par de dados, uma aventura pronta e material inédito de ambientação.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Edição especial em caixa",
+        "Conteúdo": [
+          "Livro básico",
+          "Par de dados",
+          "Uma aventura pronta",
+          "Material inédito de ambientação",
+          "Ilustrações inéditas"
+        ],
+        "Situação": "Anunciada, provavelmente para o 2º semestre de 1995"
+      },
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "nome": "Tagmar - Livro de Regras Avançadas",
+      "tipo": "obra",
+      "aliases": [
+        "TAGMAR - Livro de Regras Avançadas",
+        "Regras Avançadas"
+      ],
+      "resumo": "Complemento de regras de Tagmar, um dos mais aguardados por jogadores e mestres. Em julho de 1995 a produção seguia a todo vapor, mas a versão final ainda não estava pronta, o que atrasaria o lançamento.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Complemento de regras",
+        "Situação": "Em produção, com lançamento atrasado"
+      },
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "nome": "Tagmar - Livro de Criaturas",
+      "tipo": "obra",
+      "aliases": [
+        "Livro de Criaturas"
+      ],
+      "resumo": "Bestiário de Tagmar publicado pela GSA, descrito em 1995 como um best-seller e um dos grandes sucessos do mercado de RPG, a ponto de ganhar uma continuação.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Complemento (bestiário)"
+      },
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "nome": "Tagmar - Livro de Criaturas II",
+      "tipo": "obra",
+      "aliases": [
+        "Livro de Criaturas II"
+      ],
+      "resumo": "Continuação do Livro de Criaturas de Tagmar, anunciada pela GSA devido aos constantes pedidos de jogadores e mestres. Parte das criaturas seria escolhida entre as enviadas pelos leitores no concurso Criadores e Criaturas.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Complemento (bestiário)",
+        "Situação": "Anunciado"
+      },
+      "paginas": [
+        3,
+        6
+      ]
+    },
+    {
+      "nome": "O Torneio",
+      "tipo": "obra",
+      "resumo": "Aventura para Tagmar em preparação pela GSA em julho de 1995. O livro já estava escrito e em fase final de testes.",
+      "campos": {
+        "Editora": "GSA Entretenimento Editorial",
+        "Tipo": "Aventura pronta",
+        "Situação": "Escrita, em fase final de testes"
+      },
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "nome": "Concurso Criadores e Criaturas",
+      "tipo": "evento",
+      "aliases": [
+        "Criadores e Criaturas"
+      ],
+      "resumo": "Concurso lançado pela GSA no RPG News nº 4 para selecionar criaturas inéditas criadas pelos leitores para Tagmar, que poderiam figurar no Livro de Criaturas II. Cada criatura devia ser original, sem se basear em outro sistema de RPG ou mitologia conhecida, e descrita como as do capítulo XIII do livro básico. Os vencedores receberiam um kit de produtos autografado pelos autores e teriam a criatura publicada com crédito.",
+      "campos": {
+        "Quando": "Envio até 31 de setembro de 1995 (data como impressa no regulamento), valendo o carimbo do correio; resultado em 1º de novembro",
+        "Prêmio": "Um exemplar do Livro de Criaturas II e qualquer outro produto da GSA à escolha, autografados pelos autores, entregues no lançamento do livro ou pelo correio",
+        "Formato da criatura": [
+          "Texto de meia página a uma página, manuscrito legível, datilografado ou impresso",
+          "Características: altura, peso, intelecto, habitat, organização e velocidade base",
+          "Descrição física",
+          "História do surgimento (origem)",
+          "Modo de agir",
+          "Localização",
+          "Habilidades, magias e poderes especiais, se houver",
+          "Tabela de Ataque x Defesa"
+        ],
+        "Regras": [
+          "Envio por carta registrada, com declaração datada e assinada de aceitação do regulamento; menores precisam de autorização dos responsáveis",
+          "Ilustrações não contam na avaliação",
+          "Cada participante pode enviar quantas criaturas quiser, cada uma concorrendo separadamente",
+          "O critério de avaliação é exclusivo da GSA; entre criaturas semelhantes, uma é escolhida",
+          "O material enviado não é devolvido e passa a ser propriedade da GSA; se uma criatura não selecionada for usada no futuro, o autor recebe premiação equivalente",
+          "A GSA mantém uma lista de criaturas próprias já registradas, consultável após o concurso"
+        ]
+      },
+      "paginas": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "nome": "Críticas de revista especializada ao Tagmar",
+      "tipo": "conceito",
+      "aliases": [
+        "Os cães ladram..."
+      ],
+      "resumo": "Polêmica tratada no artigo \"Os cães ladram...\", de Marcelo Rodrigues: uma revista especializada, que o RPG News não nomeia, publicava matérias apontando \"falhas terríveis\" em Tagmar e acusando os autores de plágio. A GSA rebate três pontos. A tabela colorida não seria cópia do Marvel Super Heroes, pois RPGs mais antigos como Star Frontiers, Gamma World e James Bond, além de muitos war games, já usavam tabelas de resolução coloridas. As regras não seriam cópia de um \"famoso jogo americano\", pois magia, habilidades, dano e Ataque x Defesa funcionam de outro modo. E a ambientação com elfos, anões, guerreiros e magia é comum a todos os RPGs baseados no universo de Tolkien.",
+      "campos": {
+        "Acusações": [
+          "Tabela colorida copiada do Marvel Super Heroes",
+          "Regras copiadas de um famoso jogo americano (Ataque x Defesa como cópia de \"Thac0 x AC\")",
+          "Ambientação igual à do mesmo jogo"
+        ],
+        "Resposta da GSA": "As regras de magia, de uso de habilidades, de dano e de Ataque x Defesa de Tagmar são diferentes; a GSA promete expor os fatos sempre que as acusações se repetirem"
+      },
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "nome": "Ataque x Defesa",
+      "tipo": "regra",
+      "aliases": [
+        "Tabela de Ataque x Defesa"
+      ],
+      "resumo": "Regra de combate de Tagmar, como explicada pela GSA ao rebater acusações de plágio. Em vez de uma progressão linear, em que quanto melhor a armadura maior tem de ser o rolamento, Tagmar divide a tabela em três áreas, que representam armaduras leves, médias e pesadas. Assim, uma armadura pode ser muito boa contra ataques de espada e péssima contra um montante. Cada criatura do jogo traz sua tabela de Ataque x Defesa.",
+      "campos": {
+        "Como funciona": "A tabela de resolução é dividida em três áreas (armaduras leves, médias e pesadas), e o resultado de um ataque depende da combinação entre a arma e o tipo de armadura",
+        "Nota": "Descrição resumida tirada de um artigo de boletim, não do livro de regras."
+      },
+      "paginas": [
+        4,
+        6
+      ]
+    },
+    {
+      "nome": "Autores do Tagmar",
+      "tipo": "conceito",
+      "resumo": "Criadores do RPG Tagmar, que a GSA defende das acusações de plágio feitas por uma revista especializada. Autografam os prêmios do concurso Criadores e Criaturas. Marcelo Rodrigues, Ygor Moraes Esteves da Silva e Julio Augusto Cezar Junior assinam reportagens deste RPG News.",
+      "campos": {
+        "Nota": "Este boletim não lista nominalmente os autores do jogo."
+      },
+      "paginas": [
+        1,
+        4,
+        6
+      ]
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "RPG News",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - Edição de Luxo",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - Livro de Regras Avançadas",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - Livro de Criaturas",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Tagmar - Livro de Criaturas II",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "O Torneio",
+      "tipo": "criou"
+    },
+    {
+      "de": "GSA Entretenimento Editorial",
+      "para": "Concurso Criadores e Criaturas",
+      "tipo": "criou"
+    },
+    {
+      "de": "Tagmar - Edição de Luxo",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Tagmar - Livro de Regras Avançadas",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Tagmar - Livro de Criaturas",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Tagmar - Livro de Criaturas II",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Tagmar - Livro de Criaturas II",
+      "para": "Tagmar - Livro de Criaturas",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "O Torneio",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Concurso Criadores e Criaturas",
+      "para": "Tagmar - Livro de Criaturas II",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Concurso Criadores e Criaturas",
+      "para": "RPG News",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Concurso Criadores e Criaturas",
+      "para": "Ataque x Defesa",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Críticas de revista especializada ao Tagmar",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Críticas de revista especializada ao Tagmar",
+      "para": "Ataque x Defesa",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Críticas de revista especializada ao Tagmar",
+      "para": "Autores do Tagmar",
+      "tipo": "relacionado_a"
+    },
+    {
+      "de": "Ataque x Defesa",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "parte_de"
+    },
+    {
+      "de": "Autores do Tagmar",
+      "para": "Tagmar - RPG de Aventuras Medievais",
+      "tipo": "criou"
+    },
+    {
+      "de": "Autores do Tagmar",
+      "para": "GSA Entretenimento Editorial",
+      "tipo": "membro_de"
+    }
+  ]
+}
