@@ -200,15 +200,18 @@ export async function buscarTrechos(consulta, { livro = null, limite = 6 } = {})
 
 export async function lerPaginas(livro, ini, fim) {
   const mapa = await carregarTrechos(livro);
-  return [...mapa.values()].filter((t) => t.p[1] >= ini && t.p[0] <= fim);
+  return [...mapa.values()].filter((t) => (t.p[1] ?? t.p[0]) >= ini && t.p[0] <= fim);
 }
 
+// Trechos de tabela trazem uma página só ([10]); os de texto, o intervalo ([2, 4]).
+const paginasDe = (t) => (t.p.length < 2 || t.p[0] === t.p[1] ? `p. ${t.p[0]}` : `p. ${t.p[0]}–${t.p[1]}`);
+
 export function formatarTrecho(t) {
-  const pag = t.p[0] === t.p[1] ? `p. ${t.p[0]}` : `p. ${t.p[0]}–${t.p[1]}`;
+  const pag = paginasDe(t);
   return `[${tituloLivro(t.livro)}, ${pag}${t.s ? ` — ${t.s}` : ""}] (livro: ${t.livro})\n${t.t}`;
 }
 
 export function rotuloTrecho(t) {
-  const pag = t.p[0] === t.p[1] ? `p. ${t.p[0]}` : `p. ${t.p[0]}–${t.p[1]}`;
+  const pag = paginasDe(t);
   return `${tituloLivro(t.livro)}, ${pag}${t.s ? ` · ${t.s}` : ""}`;
 }
