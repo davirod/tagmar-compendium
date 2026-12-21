@@ -171,7 +171,8 @@ const chipEntidade = (e) =>
 
 // ---------- navegação ----------
 
-const ABAS = ["perguntar", "explorar", "grafo", "caderno", "sobre"];
+const ABAS = ["perguntar", "explorar", "grafo", "rolar", "caderno", "sobre"];
+let rolarPronto = false;
 function rota() {
   const [, aba = "perguntar", resto = ""] = location.hash.split("/");
   const atual = ABAS.includes(aba) ? aba : "perguntar";
@@ -182,6 +183,10 @@ function rota() {
   }
   if (atual === "explorar") mostrarExplorar(decodeURIComponent(resto));
   if (atual === "grafo") mostrarGrafo();
+  if (atual === "rolar" && !rolarPronto) {
+    rolarPronto = true;
+    import("./rolar.js").then((m) => m.montar($("#rolar"))).catch((e) => ((rolarPronto = false), $("#rolar").replaceChildren(el("p", { class: "erro" }, `Não consegui abrir o rolador: ${e.message}`))));
+  }
   if (atual === "caderno") mostrarCaderno();
   if (atual === "sobre") mostrarSobre();
 }
