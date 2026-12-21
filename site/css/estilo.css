@@ -288,6 +288,7 @@ table.dados.niveis td { font-family: var(--serifa); font-size: .95rem; line-heig
 .relacoes li { display: flex; gap: .5rem; align-items: baseline; flex-wrap: wrap; }
 .relacoes .rel { color: var(--tinta-2); font-size: .86rem; min-width: 9rem; }
 .trecho { border-left: 3px solid var(--linha); padding: .1rem .9rem; margin: .7rem 0; font-family: var(--serifa); }
+.trecho cite .versao { display: inline-block; margin-left: .5rem; padding: .05rem .45rem; border: 1px solid var(--linha); border-radius: 999px; font-weight: 500; font-size: .72rem; white-space: nowrap; }
 .trecho cite { display: block; font: 600 .78rem var(--sans); color: var(--tinta-2); font-style: normal; margin-bottom: .2rem; }
 .trecho p { margin: .3rem 0; white-space: pre-wrap; }
 

@@ -155,7 +155,7 @@ function renderBloco(b) {
     case "tabela-livro":
       return secao([
         tabela({ cabecalho: b.colunas.map((c) => c || ""), linhas: b.linhas.map((l) => l.map((c) => c || "\u00a0")), classe: b.linhas.some((l) => l.some((c) => c.length > 45)) ? "do-livro com-texto" : "do-livro" }),
-        el("p", { class: "nota" }, `Como está no livro: ${tituloLivro(b.l)}, p. ${b.p}.${b.nota ? ` ${b.nota}` : ""}`),
+        el("p", { class: "nota" }, `Como está no livro: ${livroComVersao(b.l)}, p. ${b.p}.${b.nota ? ` ${b.nota}` : ""}`),
       ], "livro");
     case "variantes-juntas":
       return secao(tabela({ cabecalho: ["Variante", ...b.colunas.map((c) => ({ texto: c.curto, title: c.nome }))], linhas: b.linhas.map((l) => [l.rotulo, ...l.celulas]) }), "variantes");
@@ -250,7 +250,7 @@ async function enviar() {
     const citadas = r.entidades.filter((e) => e && textoNorm.includes(normalizar(e.nome)));
     const rodape = el("div", { class: "rodape-resposta" });
     if (citadas.length) rodape.append(el("h4", {}, "Verbetes relacionados"), el("div", { class: "fichas" }, citadas.slice(0, 14).map(chipEntidade)));
-    const livros = [...new Set(r.trechos.map((t) => t.livro))].map(tituloLivro);
+    const livros = [...new Set(r.trechos.map((t) => t.livro))].map(livroComVersao);
     if (livros.length) rodape.append(el("p", { class: "nota" }, `Consultado em: ${livros.join(" · ")}. Modelo: ${r.modelo}.`));
     cartao.append(rodape);
     historico.push({ pergunta, resposta: r.texto });
@@ -417,11 +417,11 @@ async function carregarTrechosDaFicha(e, alvo) {
     if (!blocos.length && reserva) blocos.push(reserva);
     if (estado.porId.get(decodeURIComponent(location.hash.split("/")[2] || ""))?.id !== e.id) return;
     alvo.replaceChildren(
-      ...blocos.map((t) => el("blockquote", { class: "trecho" }, el("cite", {}, rotuloTrecho(t)), blocosDeTexto(t.t).map((b) => (b.tipo === "subtitulo" ? el("h4", {}, b.texto) : renderBloco(b))))),
-      el("p", { class: "nota" }, `Fontes: ${e.fontes.map((f) => `${tituloLivro(f.l)}, p. ${f.p}`).join("; ")}`)
+      ...blocos.map((t) => el("blockquote", { class: "trecho" }, el("cite", {}, rotuloTrecho(t), versaoCurta(t.livro) ? el("span", { class: "versao", title: "Versão do livro de onde este trecho foi tirado" }, versaoCurta(t.livro)) : null), blocosDeTexto(t.t).map((b) => (b.tipo === "subtitulo" ? el("h4", {}, b.texto) : renderBloco(b))))),
+      el("p", { class: "nota" }, `Fontes: ${e.fontes.map((f) => `${livroComVersao(f.l)}, p. ${f.p}`).join("; ")}`)
     );
   } catch (erro) {
-    alvo.replaceChildren(el("p", { class: "nota" }, `Fontes: ${e.fontes.map((f) => `${tituloLivro(f.l)}, p. ${f.p}`).join("; ")}`));
+    alvo.replaceChildren(el("p", { class: "nota" }, `Fontes: ${e.fontes.map((f) => `${livroComVersao(f.l)}, p. ${f.p}`).join("; ")}`));
   }
 }
 
@@ -671,6 +671,16 @@ async function mostrarGrafo() {
 }
 
 // ---------- sobre ----------
+
+// Versão do livro em poucas palavras, para acompanhar cada citação: "versão 3.02", "revisão 4" ou "PDF de 07/2026".
+function versaoCurta(livro) {
+  const v = estado.livroPorId.get(livro)?.versao;
+  if (!v) return "";
+  if (v.versao) return `versão ${v.versao}${v.revisao ? `, revisão ${v.revisao}` : ""}`;
+  if (v.revisao) return `revisão ${v.revisao}`;
+  return v.pdf_data ? `PDF de ${v.pdf_data.slice(5, 7)}/${v.pdf_data.slice(0, 4)}` : "";
+}
+const livroComVersao = (livro) => tituloLivro(livro) + (versaoCurta(livro) ? ` (${versaoCurta(livro)})` : "");
 
 const dataBr = (iso) => (iso ? iso.split("-").reverse().join("/") : "");
 function notaDeVersoes() {
