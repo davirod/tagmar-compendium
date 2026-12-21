@@ -9,9 +9,9 @@
 //   - Resistência: cruza a Força do Ataque com a Força de Defesa (RF, RM ou o Total, no Teste Resistido);
 //     resiste quem tira no d20 o número da tabela ou mais (p. 34 e 40). Tabela em data/resistencia.json.
 //   - Iniciativa: 1d10 para cada um, maior age primeiro; empate se resolve com novo dado (p. 97).
-//   - Queda: 1 de dano na EF a cada 2 m; pulo de proposito conta 2 m a menos (8 m na agua); armadura media
-//     e pesada somam dano que nao conta para o critico; Acrobacias atenua pela cor (p. 41-42). data/queda.json.
-//   - Tabelas de Criticos Opcionais (leve, medio, pesado): so as tabelas, do PDF oficial, p. 3.
+//   - Queda: 1 de dano na EF a cada 2 m; pulo de propósito conta 2 m a menos (8 m na água); armadura média
+//     e pesada somam dano que não conta para o crítico; Acrobacias atenua pela cor (p. 41-42). data/queda.json.
+//   - Tabelas de Críticos Opcionais (leve, médio, pesado): só as tabelas, do PDF oficial, p. 3.
 //   - Coluna acima de 20: tira 20 e soma dois níveis de dano (+50%) a cada 20 tiradas (p. 105).
 
 const h = (tag, attrs = {}, ...filhos) => {
