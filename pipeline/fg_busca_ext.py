@@ -6,7 +6,7 @@ EXTENSION_XML = """<?xml version="1.0" encoding="utf-8"?>
 		<name>Tagmar: Compendium - Busca</name>
 		<version>{versao}</version>
 		<author>Compendium de Tagmar</author>
-		<description>Busca por texto, com tolerância a erro de digitação, nos verbetes do módulo Tagmar: Compendium. Comando /compendium.</description>
+		<description>Busca por texto, com tolerância a erro de digitação, nos verbetes do módulo Tagmar: Compendium. Comandos /compendium e /mapa.</description>
 		<loadorder>60</loadorder>
 		<ruleset>
 			<name>Tagmar</name>
@@ -17,6 +17,8 @@ EXTENSION_XML = """<?xml version="1.0" encoding="utf-8"?>
 		<string name="compendium_busca_vazio">Digite um nome ou um assunto…</string>
 		<string name="sidebar_tooltip_compendium_busca">Compendium: pesquisar</string>
 		<script name="CompendiumIndice" file="scripts/compendium_indice.lua" />
+		<script name="CompendiumLugares" file="scripts/compendium_lugares.lua" />
+		<script name="CompendiumMapa" file="scripts/compendium_mapa.lua" />
 		<script name="CompendiumBusca" file="scripts/compendium_busca.lua" />
 		<includefile source="xml/compendium_busca.xml" />
 	</base>
@@ -302,7 +304,21 @@ local function comando(_, sParams)
 	end
 end
 
+local function abrirMapa(sComando, sParametros)
+	local sQual = normalizar(sParametros or "");
+	local sMapa = "image.mundo_conhecido@" .. MODULO;
+	if sQual:find("reino") then
+		sMapa = "image.mapa-geral@Tagmar - Livro dos Reinos";
+	end
+	if not DB.findNode(sMapa) then
+		ChatManager.SystemMessage("Compendium: mapa não encontrado. Ative o módulo correspondente em Biblioteca > Módulos.");
+		return;
+	end
+	Interface.openWindow("imagewindow", sMapa);
+end
+
 function onInit()
+	Comm.registerSlashHandler("mapa", abrirMapa);
 	Comm.registerSlashHandler("compendium", comando);
 	Comm.registerSlashHandler("buscar", comando);
 	if DesktopManager and DesktopManager.registerSidebarToolButton then
@@ -312,5 +328,37 @@ function onInit()
 			tooltipres = "sidebar_tooltip_compendium_busca",
 		});
 	end
+end
+"""
+
+# Os lugares vêm no módulo como peças (tokens) do mapa, porque os marcadores nativos gravados em módulo não são
+# desenhados na 5.1.18. Aqui o duplo clique na peça abre o verbete, achado pelo nome dela.
+MAPA_LUA = """local tPorNome = {};
+
+function onInit()
+	for _,v in ipairs(CompendiumLugares.lista()) do
+		tPorNome[v[1]] = v;
+	end
+	Token.addEventHandler("onDoubleClick", aoClicarDuasVezes);
+end
+
+local function doCompendium(token)
+	return tPorNome[token.getName() or ""];
+end
+
+function aoClicarDuasVezes(token, cImage)
+	local node = token.getContainerNode();
+	if not node or not DB.getPath(node):find("mundo_conhecido", 1, true) then
+		return;
+	end
+	local v = doCompendium(token);
+	if not v then
+		return;
+	end
+	Interface.openWindow(v[2], v[3]);
+	if cImage then
+		cImage.clearSelectedTokens();
+	end
+	return true;
 end
 """

@@ -1,6 +1,6 @@
 """Gera o módulo "Tagmar - Compendium" para o Fantasy Grounds (ruleset Tagmar): o grafo inteiro.
 
-  python pipeline/14_fg_compendium.py
+  python -P pipeline/14_fg_compendium.py     (-P por causa do Pillow, usado só para o mapa)
 
 Cada verbete do grafo vira um registro pesquisável (Locais para lugares, História para o resto),
 com o resumo, os campos, as tabelas, as fontes e as LIGAÇÕES com os outros verbetes, clicáveis.
@@ -16,7 +16,7 @@ import json
 import re
 import unicodedata
 import zipfile
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 from xml.sax.saxutils import escape
 import xml.etree.ElementTree as ET
@@ -63,7 +63,59 @@ def sem_acento(s):
 paragrafos, campo, tabela = fg_formato.paragrafos, fg_formato.campo, fg_formato.tabela
 
 
-def empacotar(nome, arquivo_db, db, exibicao):
+MAPA_ZIP = RAIZ / "fontes/pdf/015 - Mapa do O Mundo Conhecido.zip"
+MAPA_LARGURA = 5025  # metade do original: nítido até as cidades e ainda leve para o Fantasy Grounds
+
+
+def dados_mapa_altura(jpg):
+    import io
+    from PIL import Image
+    return Image.open(io.BytesIO(jpg)).height
+
+
+def mapa_do_mundo():
+    """(bytes do JPG, fator de redução) do mapa oficial, ou None sem o arquivo ou sem o Pillow. Guarda em saida/."""
+    cache = SAIDA / "_mapa_mundo.jpg"
+    try:
+        from PIL import Image
+    except ImportError:
+        print("  mapa: sem o Pillow (rode com python -P); o módulo sai sem o mapa")
+        return None
+    Image.MAX_IMAGE_PIXELS = None
+    largura_original = json.load(open(RAIZ / "site/mapa/mapa.json"))["largura"]
+    if not cache.exists():
+        if not MAPA_ZIP.exists():
+            print("  mapa: falta", MAPA_ZIP.name, "(baixe com pipeline/02_baixar.py); o módulo sai sem o mapa")
+            return None
+        import io
+        z = zipfile.ZipFile(MAPA_ZIP)
+        im = Image.open(io.BytesIO(z.read(z.infolist()[0]))).convert("RGB")
+        im = im.resize((MAPA_LARGURA, round(im.height * MAPA_LARGURA / im.width)), Image.LANCZOS)
+        SAIDA.mkdir(parents=True, exist_ok=True)
+        im.save(cache, quality=82, optimize=True, progressive=True)
+    return cache.read_bytes(), MAPA_LARGURA / largura_original
+
+
+TAMANHO_PINO = {"reino": 48, "cidade": 32, "regiao": 32, "local": 32}  # em pixels do mapa de 5025 de largura
+ACIMA_DO_NOME = {"reino": 68, "cidade": 36, "regiao": 36, "local": 36}  # o ponto do mapa é o centro do nome escrito
+CORES_PINO = {"reino": "#b3261e", "cidade": "#f2b705", "regiao": "#2e7d32", "local": "#6a3fb5"}
+
+
+def icone_pino(cor):
+    """PNG 100x100 de um botão redondo com aro escuro, legível sobre qualquer parte do mapa."""
+    import io
+    from PIL import Image, ImageDraw
+    im = Image.new("RGBA", (400, 400))
+    d = ImageDraw.Draw(im)
+    d.ellipse((16, 16, 384, 384), fill="#1b1410")
+    d.ellipse((48, 48, 352, 352), fill="#fff8e7")
+    d.ellipse((96, 96, 304, 304), fill=cor)
+    b = io.BytesIO()
+    im.resize((100, 100), Image.LANCZOS).save(b, "PNG")
+    return b.getvalue()
+
+
+def empacotar(nome, arquivo_db, db, exibicao, extras=None):
     ET.fromstring(db)  # falha aqui se o XML saiu malformado
     definicao = ("<?xml version='1.0' encoding='utf-8'?>\n"
                  '<root version="5.1" dataversion="20251111" release="CoreRPG:7">\n'
@@ -75,6 +127,8 @@ def empacotar(nome, arquivo_db, db, exibicao):
         z.writestr("definition.xml", definicao)
         z.writestr(arquivo_db, db)
         z.writestr("LICENCA.txt", LICENCA.format(nome=exibicao))
+        for caminho_no_zip, dados in (extras or {}).items():
+            z.writestr(zipfile.ZipInfo(caminho_no_zip), dados)  # imagem já comprimida: guarda sem recomprimir
     return destino
 
 
@@ -156,6 +210,9 @@ def main():
                 "<h>Ligações</h>"
                 "<p>Cada verbete termina com as Ligações: quem governa, onde fica, de que faz parte, quem é inimigo. "
                 "Cada linha abre o outro verbete. A seta ← indica que a ligação vem do outro para este.</p>"
+                "<h>Mapa</h>"
+                "<p>Em Imagens há o Mapa do Mundo Conhecido com uma peça em cada lugar do Compendium: passe o mouse para ver o nome e dê duplo clique para abrir o verbete (pede a extensão de busca). "
+                "A grade vale 100 km por quadrado, então a régua do Fantasy Grounds mede distâncias em km.</p>"
                 "<h>Fichas jogáveis</h>"
                 "<p>Criaturas, magias, itens, raças e profissões que existem nos módulos oficiais do Projeto Tagmar trazem, logo no "
                 "começo, a ligação para a ficha jogável. Para ela abrir, o módulo oficial precisa estar ativo (Livro de Criaturas, "
@@ -214,6 +271,53 @@ def main():
             o.append("</category>")
         o.append(f"</{raiz}>")
 
+    # ---- mapa do Mundo Conhecido, com um marcador por lugar do grafo e a escala em km
+    extras, n_pinos, lugares = {}, 0, []
+    mapa = mapa_do_mundo()
+    if mapa:
+        jpg, fator = mapa
+        dados_mapa = json.load(open(RAIZ / "site/data/mapa.json", encoding="utf-8"))
+        cem_km = dados_mapa["px_por_km"] * fator * 100
+        # O centro da imagem é a origem das peças, com y para cima.
+        meio_x, meio_y = MAPA_LARGURA / 2, dados_mapa_altura(jpg) / 2
+        por_id = {e["id"]: e for e in ents}
+        pinos, camadas = [], []
+        # Verbetes no mesmo ponto (Calco reino e Calco cidade): fica o de mais ligações, senão um esconde o outro.
+        graus = Counter(v for r in grafo["relacoes"] for v in (r["de"], r["para"]))
+        por_ponto = {}
+        for l in dados_mapa["locais"]:
+            atual = por_ponto.get((l["x"], l["y"]))
+            if l["id"] in caminho and (atual is None or graus[l["id"]] > graus[atual["id"]]):
+                por_ponto[l["x"], l["y"]] = l
+        for l in por_ponto.values():
+            if l["id"] in caminho:
+                classe, rec = caminho[l["id"]]
+                e = por_id[l["id"]]
+                nome = f"{e['nome']} · {tipos[e['tipo']]['rotulo']}".replace('"', "'")
+                pinos.append(f'\t{{ "{nome}", "{classe}", "{rec}@{MOD}" }},')
+                # mesma estrutura que o Fantasy Grounds 5.1 grava; o parentid negativo é a ordem de desenho
+                icone = f"tokens/lugar_{e['tipo']}.png@{x(MOD)}"
+                escala = TAMANHO_PINO[e["tipo"]] / 100
+                i = len(pinos)
+                camadas.append(f"<layer><name>{icone}</name><id>{i}</id><parentid>{{{i}}}</parentid><type>token</type><token>"
+                               f"<name>{x(nome)}</name><prototype>{icone}</prototype><prototype3Dflat /><id>{i}</id>"
+                               f"<visibility>visible</visibility></token><matrix>{escala},0,0,0,0,{escala},0,0,0,0,0,0,"
+                               f"{round(l['x'] * fator - meio_x)},{round(meio_y - l['y'] * fator) + ACIMA_DO_NOME[e['tipo']]},0,1</matrix></layer>")
+        lugares = pinos
+        total = len(camadas)
+        camadas = [c.replace(f"{{{i}}}", str(i - total - 1)) for i, c in enumerate(camadas, 1)]
+        for tipo, cor in CORES_PINO.items():
+            extras[f"tokens/lugar_{tipo}.png"] = icone_pino(cor)
+        n_pinos = len(pinos)
+        extras["images/mundo_conhecido.jpg"] = jpg
+        o.append('<image static="true"><mundo_conhecido><name type="string">Mapa do Mundo Conhecido · lugares do Compendium</name>'
+                 "<image type=\"image\"><layers><layer><name>mundo_conhecido.jpg</name><id>0</id>"
+                 f"<parentid>{-total - 1}</parentid><type>image</type>"
+                 f"<bitmap>images/mundo_conhecido.jpg@{x(MOD)}</bitmap></layer>{''.join(camadas)}</layers><allowplayerdrawing>on</allowplayerdrawing>"
+                 f"<gridsize>{cem_km:.4f},{cem_km:.4f}</gridsize><gridsnap>off</gridsnap><distancebaseunit>100</distancebaseunit>"
+                 "<distancediagmult>0</distancediagmult><distancesuffix> km</distancesuffix>"
+                 "</image></mundo_conhecido></image>")
+
     def entrada(tag, nome, tipo):
         return (f'<{tag}><name type="string">{x(nome)}</name><librarylink type="windowreference"><class>reference_list</class>'
                 f'<recordname>..</recordname></librarylink><recordtype type="string">{tipo}</recordtype></{tag}>')
@@ -222,9 +326,10 @@ def main():
              '<name type="string">Tagmar: Compendium</name><entries>'
              '<story_book><name type="string">Índice do Compendium</name><librarylink type="windowreference"><class>reference_manual</class>'
              "<recordname>reference.refmanualindex</recordname></librarylink></story_book>"
+             + (entrada("image", f"Mapa do Mundo Conhecido ({n_pinos} lugares marcados)", "image") if n_pinos else "")
              + entrada("location", f"Lugares ({n_loc})", "location") + entrada("story", f"Todo o resto ({n_his})", "story")
              + "</entries></tagmar_compendium></library></root>")
-    d1 = empacotar(MOD, "client.xml", "\n".join(o), "Tagmar: Compendium")
+    d1 = empacotar(MOD, "client.xml", "\n".join(o), "Tagmar: Compendium", extras)
 
     # ---- módulo do mestre: segredos e rumores
     m = list(cabeca) + ['<encounter static="true"><category name="Compendium · Segredos e rumores">']
@@ -270,15 +375,19 @@ def main():
               "local sDados = [==[\n" + "\n".join(linhas) + "\n]==];\nfunction dados()\n\treturn sDados;\nend\n")
     d3 = SAIDA / "Tagmar_Compendium_Busca.ext"
     with zipfile.ZipFile(d3, "w", zipfile.ZIP_DEFLATED) as z:
-        z.writestr("extension.xml", fg_busca_ext.EXTENSION_XML.format(versao="1.1.0"))
+        z.writestr("extension.xml", fg_busca_ext.EXTENSION_XML.format(versao="1.3.0"))
         z.writestr("xml/compendium_busca.xml", fg_busca_ext.JANELA_XML)
         z.writestr("scripts/compendium_janela.lua", fg_busca_ext.JANELA_LUA)
         z.writestr("scripts/compendium_busca.lua", fg_busca_ext.BUSCA_LUA)
         z.writestr("scripts/compendium_indice.lua", indice)
+        z.writestr("scripts/compendium_mapa.lua", fg_busca_ext.MAPA_LUA)
+        z.writestr("scripts/compendium_lugares.lua", "-- Lugares do mapa (gerado por pipeline/14_fg_compendium.py; não editar).\n"
+                   "-- nome, classe, registro\nlocal tLista = {\n" + "\n".join(lugares) + "\n};\nfunction lista()\n\treturn tLista;\nend\n")
     print(f"  índice de busca: {len(indice) / 1e6:.1f} MB de texto")
 
     for d in (d1, d2, d3):
         print(f"{d.name} · {d.stat().st_size / 1e6:.1f} MB")
+    print(f"  mapa: {n_pinos} lugares marcados")
     print(f"  lugares: {n_loc} · demais verbetes: {n_his} · páginas do índice: {len(paginas)} · verbetes com segredo: {n_seg}")
 
 
